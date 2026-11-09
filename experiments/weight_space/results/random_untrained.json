@@ -1,0 +1,117 @@
+{
+  "parameters": 7597,
+  "splits": {
+    "val": {
+      "teacher_forced": {
+        "accuracy": 0.1320754736661911,
+        "loss": 2.5574740043976023,
+        "steps": 636
+      },
+      "closed_loop": {
+        "scenarios": 96,
+        "task_success": 0.0,
+        "completion": 0.0,
+        "protocol_correctness": 0.0,
+        "recovery_success": 0.0,
+        "recovery_scenarios": 11,
+        "illegal_instruction_rate": 0.00276529554096094,
+        "mean_steps": 30.135416666666668,
+        "by_operation": {
+          "read": {
+            "scenarios": 24,
+            "task_success": 0.0
+          },
+          "write": {
+            "scenarios": 24,
+            "task_success": 0.0
+          },
+          "close": {
+            "scenarios": 24,
+            "task_success": 0.0
+          },
+          "exit": {
+            "scenarios": 24,
+            "task_success": 0.0
+          }
+        }
+      }
+    },
+    "test": {
+      "teacher_forced": {
+        "accuracy": 0.11398354917764664,
+        "loss": 2.5584767002056403,
+        "steps": 851
+      },
+      "closed_loop": {
+        "scenarios": 128,
+        "task_success": 0.0,
+        "completion": 0.0078125,
+        "protocol_correctness": 0.0,
+        "recovery_success": 0.0,
+        "recovery_scenarios": 13,
+        "illegal_instruction_rate": 0.0017985611510791368,
+        "mean_steps": 30.40625,
+        "by_operation": {
+          "read": {
+            "scenarios": 32,
+            "task_success": 0.0
+          },
+          "write": {
+            "scenarios": 32,
+            "task_success": 0.0
+          },
+          "close": {
+            "scenarios": 32,
+            "task_success": 0.0
+          },
+          "exit": {
+            "scenarios": 32,
+            "task_success": 0.0
+          }
+        }
+      }
+    },
+    "ood": {
+      "teacher_forced": {
+        "accuracy": 0.13532109558582306,
+        "loss": 2.5541885795943235,
+        "steps": 872
+      },
+      "closed_loop": {
+        "scenarios": 128,
+        "task_success": 0.0,
+        "completion": 0.046875,
+        "protocol_correctness": 0.0,
+        "recovery_success": 0.0,
+        "recovery_scenarios": 19,
+        "illegal_instruction_rate": 0.001029336078229542,
+        "mean_steps": 30.359375,
+        "by_operation": {
+          "read": {
+            "scenarios": 32,
+            "task_success": 0.0
+          },
+          "write": {
+            "scenarios": 32,
+            "task_success": 0.0
+          },
+          "close": {
+            "scenarios": 32,
+            "task_success": 0.0
+          },
+          "exit": {
+            "scenarios": 32,
+            "task_success": 0.0
+          }
+        }
+      }
+    }
+  },
+  "inference": {
+    "batch_1_us_per_example": 85.01915999659104,
+    "batch_1_examples_per_second": 11762.054577345816,
+    "batch_256_us_per_example": 0.43266437499411836,
+    "batch_256_examples_per_second": 2311260.315836251
+  },
+  "peak_rss_mb": 231.40625
+}

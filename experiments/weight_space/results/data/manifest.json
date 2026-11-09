@@ -1,0 +1,26 @@
+{
+  "format": 1,
+  "splits": {
+    "ood": {
+      "scenarios": 128,
+      "sha256": "a36c4a920c3dde1befe2b111248eeefe2fc8740ecc7bbad0a0a30c9431321a01",
+      "steps": 872
+    },
+    "test": {
+      "scenarios": 128,
+      "sha256": "9d6137ecc698d5243ce54a5c26b06c5b41c0e018af041e171ebc8ed0384bda67",
+      "steps": 851
+    },
+    "train": {
+      "scenarios": 320,
+      "sha256": "181ec74b604670b8782f52db610852a8cdc45d6572b29cd1d39208d96244f04f",
+      "steps": 2174
+    },
+    "val": {
+      "scenarios": 96,
+      "sha256": "37b4b1ee4d1ce27b9982fdf49fc11702c6f94fd6f921e12f4893841ff0b055b2",
+      "steps": 636
+    }
+  },
+  "verification": "every reference trace executed and final outcome checked"
+}

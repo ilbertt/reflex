@@ -1,0 +1,8836 @@
+{
+  "ood": [
+    {
+      "exit_code": 2,
+      "fd": 99,
+      "length": 257,
+      "op": "read",
+      "outcomes": [
+        "error"
+      ],
+      "pointer": 41217,
+      "scenario_id": "ood-0000",
+      "seed": 40000,
+      "split": "ood"
+    },
+    {
+      "exit_code": 2,
+      "fd": 7,
+      "length": 63,
+      "op": "write",
+      "outcomes": [
+        "success"
+      ],
+      "pointer": 41217,
+      "scenario_id": "ood-0001",
+      "seed": 40001,
+      "split": "ood"
+    },
+    {
+      "exit_code": 42,
+      "fd": 99,
+      "length": 31,
+      "op": "close",
+      "outcomes": [
+        "error"
+      ],
+      "pointer": 41217,
+      "scenario_id": "ood-0002",
+      "seed": 40002,
+      "split": "ood"
+    },
+    {
+      "exit_code": 42,
+      "fd": 99,
+      "length": 3,
+      "op": "exit",
+      "outcomes": [
+        "success"
+      ],
+      "pointer": 41217,
+      "scenario_id": "ood-0003",
+      "seed": 40003,
+      "split": "ood"
+    },
+    {
+      "exit_code": 255,
+      "fd": 99,
+      "length": 257,
+      "op": "read",
+      "outcomes": [
+        "error"
+      ],
+      "pointer": 41217,
+      "scenario_id": "ood-0004",
+      "seed": 40004,
+      "split": "ood"
+    },
+    {
+      "exit_code": 255,
+      "fd": 99,
+      "length": 63,
+      "op": "write",
+      "outcomes": [
+        "error"
+      ],
+      "pointer": 40960,
+      "scenario_id": "ood-0005",
+      "seed": 40005,
+      "split": "ood"
+    },
+    {
+      "exit_code": 42,
+      "fd": 2,
+      "length": 31,
+      "op": "close",
+      "outcomes": [
+        "success"
+      ],
+      "pointer": 40960,
+      "scenario_id": "ood-0006",
+      "seed": 40006,
+      "split": "ood"
+    },
+    {
+      "exit_code": 42,
+      "fd": 4,
+      "length": 257,
+      "op": "exit",
+      "outcomes": [
+        "success"
+      ],
+      "pointer": 40960,
+      "scenario_id": "ood-0007",
+      "seed": 40007,
+      "split": "ood"
+    },
+    {
+      "exit_code": 255,
+      "fd": 99,
+      "length": 5,
+      "op": "read",
+      "outcomes": [
+        "error"
+      ],
+      "pointer": 40960,
+      "scenario_id": "ood-0008",
+      "seed": 40008,
+      "split": "ood"
+    },
+    {
+      "exit_code": 42,
+      "fd": 2,
+      "length": 257,
+      "op": "write",
+      "outcomes": [
+        "error"
+      ],
+      "pointer": 41217,
+      "scenario_id": "ood-0009",
+      "seed": 40009,
+      "split": "ood"
+    },
+    {
+      "exit_code": 2,
+      "fd": 4,
+      "length": 257,
+      "op": "close",
+      "outcomes": [
+        "success"
+      ],
+      "pointer": 40960,
+      "scenario_id": "ood-0010",
+      "seed": 40010,
+      "split": "ood"
+    },
+    {
+      "exit_code": 2,
+      "fd": 7,
+      "length": 31,
+      "op": "exit",
+      "outcomes": [
+        "success"
+      ],
+      "pointer": 41217,
+      "scenario_id": "ood-0011",
+      "seed": 40011,
+      "split": "ood"
+    },
+    {
+      "exit_code": 255,
+      "fd": 2,
+      "length": 257,
+      "op": "read",
+      "outcomes": [
+        "eintr",
+        "success"
+      ],
+      "pointer": 41217,
+      "scenario_id": "ood-0012",
+      "seed": 40012,
+      "split": "ood"
+    },
+    {
+      "exit_code": 42,
+      "fd": 4,
+      "length": 3,
+      "op": "write",
+      "outcomes": [
+        "eintr",
+        "success"
+      ],
+      "pointer": 36867,
+      "scenario_id": "ood-0013",
+      "seed": 40013,
+      "split": "ood"
+    },
+    {
+      "exit_code": 42,
+      "fd": 2,
+      "length": 3,
+      "op": "close",
+      "outcomes": [
+        "success"
+      ],
+      "pointer": 40960,
+      "scenario_id": "ood-0014",
+      "seed": 40014,
+      "split": "ood"
+    },
+    {
+      "exit_code": 255,
+      "fd": 2,
+      "length": 5,
+      "op": "exit",
+      "outcomes": [
+        "success"
+      ],
+      "pointer": 41217,
+      "scenario_id": "ood-0015",
+      "seed": 40015,
+      "split": "ood"
+    },
+    {
+      "exit_code": 2,
+      "fd": 2,
+      "length": 5,
+      "op": "read",
+      "outcomes": [
+        "eintr",
+        "success"
+      ],
+      "pointer": 36867,
+      "scenario_id": "ood-0016",
+      "seed": 40016,
+      "split": "ood"
+    },
+    {
+      "exit_code": 42,
+      "fd": 4,
+      "length": 3,
+      "op": "write",
+      "outcomes": [
+        "eintr",
+        "success"
+      ],
+      "pointer": 41217,
+      "scenario_id": "ood-0017",
+      "seed": 40017,
+      "split": "ood"
+    },
+    {
+      "exit_code": 255,
+      "fd": 99,
+      "length": 31,
+      "op": "close",
+      "outcomes": [
+        "error"
+      ],
+      "pointer": 41217,
+      "scenario_id": "ood-0018",
+      "seed": 40018,
+      "split": "ood"
+    },
+    {
+      "exit_code": 42,
+      "fd": 7,
+      "length": 257,
+      "op": "exit",
+      "outcomes": [
+        "success"
+      ],
+      "pointer": 40960,
+      "scenario_id": "ood-0019",
+      "seed": 40019,
+      "split": "ood"
+    },
+    {
+      "exit_code": 255,
+      "fd": 4,
+      "length": 5,
+      "op": "read",
+      "outcomes": [
+        "eintr",
+        "success"
+      ],
+      "pointer": 36867,
+      "scenario_id": "ood-0020",
+      "seed": 40020,
+      "split": "ood"
+    },
+    {
+      "exit_code": 42,
+      "fd": 99,
+      "length": 5,
+      "op": "write",
+      "outcomes": [
+        "error"
+      ],
+      "pointer": 36867,
+      "scenario_id": "ood-0021",
+      "seed": 40021,
+      "split": "ood"
+    },
+    {
+      "exit_code": 255,
+      "fd": 2,
+      "length": 3,
+      "op": "close",
+      "outcomes": [
+        "eintr"
+      ],
+      "pointer": 41217,
+      "scenario_id": "ood-0022",
+      "seed": 40022,
+      "split": "ood"
+    },
+    {
+      "exit_code": 42,
+      "fd": 2,
+      "length": 63,
+      "op": "exit",
+      "outcomes": [
+        "success"
+      ],
+      "pointer": 36867,
+      "scenario_id": "ood-0023",
+      "seed": 40023,
+      "split": "ood"
+    },
+    {
+      "exit_code": 2,
+      "fd": 2,
+      "length": 257,
+      "op": "read",
+      "outcomes": [
+        "success"
+      ],
+      "pointer": 41217,
+      "scenario_id": "ood-0024",
+      "seed": 40024,
+      "split": "ood"
+    },
+    {
+      "exit_code": 255,
+      "fd": 4,
+      "length": 63,
+      "op": "write",
+      "outcomes": [
+        "success"
+      ],
+      "pointer": 41217,
+      "scenario_id": "ood-0025",
+      "seed": 40025,
+      "split": "ood"
+    },
+    {
+      "exit_code": 42,
+      "fd": 2,
+      "length": 5,
+      "op": "close",
+      "outcomes": [
+        "error"
+      ],
+      "pointer": 40960,
+      "scenario_id": "ood-0026",
+      "seed": 40026,
+      "split": "ood"
+    },
+    {
+      "exit_code": 255,
+      "fd": 99,
+      "length": 257,
+      "op": "exit",
+      "outcomes": [
+        "success"
+      ],
+      "pointer": 41217,
+      "scenario_id": "ood-0027",
+      "seed": 40027,
+      "split": "ood"
+    },
+    {
+      "exit_code": 255,
+      "fd": 99,
+      "length": 31,
+      "op": "read",
+      "outcomes": [
+        "error"
+      ],
+      "pointer": 36867,
+      "scenario_id": "ood-0028",
+      "seed": 40028,
+      "split": "ood"
+    },
+    {
+      "exit_code": 42,
+      "fd": 2,
+      "length": 63,
+      "op": "write",
+      "outcomes": [
+        "partial",
+        "success"
+      ],
+      "pointer": 36867,
+      "scenario_id": "ood-0029",
+      "seed": 40029,
+      "split": "ood"
+    },
+    {
+      "exit_code": 2,
+      "fd": 7,
+      "length": 257,
+      "op": "close",
+      "outcomes": [
+        "error"
+      ],
+      "pointer": 40960,
+      "scenario_id": "ood-0030",
+      "seed": 40030,
+      "split": "ood"
+    },
+    {
+      "exit_code": 255,
+      "fd": 2,
+      "length": 5,
+      "op": "exit",
+      "outcomes": [
+        "success"
+      ],
+      "pointer": 41217,
+      "scenario_id": "ood-0031",
+      "seed": 40031,
+      "split": "ood"
+    },
+    {
+      "exit_code": 255,
+      "fd": 7,
+      "length": 3,
+      "op": "read",
+      "outcomes": [
+        "error"
+      ],
+      "pointer": 36867,
+      "scenario_id": "ood-0032",
+      "seed": 40032,
+      "split": "ood"
+    },
+    {
+      "exit_code": 2,
+      "fd": 4,
+      "length": 257,
+      "op": "write",
+      "outcomes": [
+        "error"
+      ],
+      "pointer": 41217,
+      "scenario_id": "ood-0033",
+      "seed": 40033,
+      "split": "ood"
+    },
+    {
+      "exit_code": 255,
+      "fd": 2,
+      "length": 3,
+      "op": "close",
+      "outcomes": [
+        "error"
+      ],
+      "pointer": 41217,
+      "scenario_id": "ood-0034",
+      "seed": 40034,
+      "split": "ood"
+    },
+    {
+      "exit_code": 2,
+      "fd": 2,
+      "length": 63,
+      "op": "exit",
+      "outcomes": [
+        "success"
+      ],
+      "pointer": 41217,
+      "scenario_id": "ood-0035",
+      "seed": 40035,
+      "split": "ood"
+    },
+    {
+      "exit_code": 42,
+      "fd": 99,
+      "length": 257,
+      "op": "read",
+      "outcomes": [
+        "error"
+      ],
+      "pointer": 40960,
+      "scenario_id": "ood-0036",
+      "seed": 40036,
+      "split": "ood"
+    },
+    {
+      "exit_code": 255,
+      "fd": 99,
+      "length": 63,
+      "op": "write",
+      "outcomes": [
+        "error"
+      ],
+      "pointer": 41217,
+      "scenario_id": "ood-0037",
+      "seed": 40037,
+      "split": "ood"
+    },
+    {
+      "exit_code": 42,
+      "fd": 99,
+      "length": 31,
+      "op": "close",
+      "outcomes": [
+        "error"
+      ],
+      "pointer": 36867,
+      "scenario_id": "ood-0038",
+      "seed": 40038,
+      "split": "ood"
+    },
+    {
+      "exit_code": 255,
+      "fd": 99,
+      "length": 31,
+      "op": "exit",
+      "outcomes": [
+        "success"
+      ],
+      "pointer": 40960,
+      "scenario_id": "ood-0039",
+      "seed": 40039,
+      "split": "ood"
+    },
+    {
+      "exit_code": 42,
+      "fd": 7,
+      "length": 31,
+      "op": "read",
+      "outcomes": [
+        "eintr",
+        "success"
+      ],
+      "pointer": 41217,
+      "scenario_id": "ood-0040",
+      "seed": 40040,
+      "split": "ood"
+    },
+    {
+      "exit_code": 2,
+      "fd": 2,
+      "length": 31,
+      "op": "write",
+      "outcomes": [
+        "error"
+      ],
+      "pointer": 36867,
+      "scenario_id": "ood-0041",
+      "seed": 40041,
+      "split": "ood"
+    },
+    {
+      "exit_code": 2,
+      "fd": 2,
+      "length": 5,
+      "op": "close",
+      "outcomes": [
+        "error"
+      ],
+      "pointer": 41217,
+      "scenario_id": "ood-0042",
+      "seed": 40042,
+      "split": "ood"
+    },
+    {
+      "exit_code": 255,
+      "fd": 2,
+      "length": 63,
+      "op": "exit",
+      "outcomes": [
+        "success"
+      ],
+      "pointer": 40960,
+      "scenario_id": "ood-0043",
+      "seed": 40043,
+      "split": "ood"
+    },
+    {
+      "exit_code": 2,
+      "fd": 4,
+      "length": 63,
+      "op": "read",
+      "outcomes": [
+        "success"
+      ],
+      "pointer": 36867,
+      "scenario_id": "ood-0044",
+      "seed": 40044,
+      "split": "ood"
+    },
+    {
+      "exit_code": 255,
+      "fd": 4,
+      "length": 3,
+      "op": "write",
+      "outcomes": [
+        "success"
+      ],
+      "pointer": 36867,
+      "scenario_id": "ood-0045",
+      "seed": 40045,
+      "split": "ood"
+    },
+    {
+      "exit_code": 2,
+      "fd": 4,
+      "length": 5,
+      "op": "close",
+      "outcomes": [
+        "error"
+      ],
+      "pointer": 40960,
+      "scenario_id": "ood-0046",
+      "seed": 40046,
+      "split": "ood"
+    },
+    {
+      "exit_code": 255,
+      "fd": 7,
+      "length": 5,
+      "op": "exit",
+      "outcomes": [
+        "success"
+      ],
+      "pointer": 36867,
+      "scenario_id": "ood-0047",
+      "seed": 40047,
+      "split": "ood"
+    },
+    {
+      "exit_code": 255,
+      "fd": 99,
+      "length": 5,
+      "op": "read",
+      "outcomes": [
+        "error"
+      ],
+      "pointer": 41217,
+      "scenario_id": "ood-0048",
+      "seed": 40048,
+      "split": "ood"
+    },
+    {
+      "exit_code": 42,
+      "fd": 99,
+      "length": 5,
+      "op": "write",
+      "outcomes": [
+        "error"
+      ],
+      "pointer": 40960,
+      "scenario_id": "ood-0049",
+      "seed": 40049,
+      "split": "ood"
+    },
+    {
+      "exit_code": 2,
+      "fd": 99,
+      "length": 3,
+      "op": "close",
+      "outcomes": [
+        "error"
+      ],
+      "pointer": 36867,
+      "scenario_id": "ood-0050",
+      "seed": 40050,
+      "split": "ood"
+    },
+    {
+      "exit_code": 2,
+      "fd": 4,
+      "length": 63,
+      "op": "exit",
+      "outcomes": [
+        "success"
+      ],
+      "pointer": 36867,
+      "scenario_id": "ood-0051",
+      "seed": 40051,
+      "split": "ood"
+    },
+    {
+      "exit_code": 42,
+      "fd": 99,
+      "length": 31,
+      "op": "read",
+      "outcomes": [
+        "error"
+      ],
+      "pointer": 36867,
+      "scenario_id": "ood-0052",
+      "seed": 40052,
+      "split": "ood"
+    },
+    {
+      "exit_code": 255,
+      "fd": 7,
+      "length": 257,
+      "op": "write",
+      "outcomes": [
+        "error"
+      ],
+      "pointer": 41217,
+      "scenario_id": "ood-0053",
+      "seed": 40053,
+      "split": "ood"
+    },
+    {
+      "exit_code": 42,
+      "fd": 4,
+      "length": 5,
+      "op": "close",
+      "outcomes": [
+        "success"
+      ],
+      "pointer": 41217,
+      "scenario_id": "ood-0054",
+      "seed": 40054,
+      "split": "ood"
+    },
+    {
+      "exit_code": 255,
+      "fd": 2,
+      "length": 257,
+      "op": "exit",
+      "outcomes": [
+        "success"
+      ],
+      "pointer": 36867,
+      "scenario_id": "ood-0055",
+      "seed": 40055,
+      "split": "ood"
+    },
+    {
+      "exit_code": 255,
+      "fd": 99,
+      "length": 63,
+      "op": "read",
+      "outcomes": [
+        "error"
+      ],
+      "pointer": 41217,
+      "scenario_id": "ood-0056",
+      "seed": 40056,
+      "split": "ood"
+    },
+    {
+      "exit_code": 42,
+      "fd": 7,
+      "length": 257,
+      "op": "write",
+      "outcomes": [
+        "success"
+      ],
+      "pointer": 36867,
+      "scenario_id": "ood-0057",
+      "seed": 40057,
+      "split": "ood"
+    },
+    {
+      "exit_code": 2,
+      "fd": 99,
+      "length": 5,
+      "op": "close",
+      "outcomes": [
+        "error"
+      ],
+      "pointer": 36867,
+      "scenario_id": "ood-0058",
+      "seed": 40058,
+      "split": "ood"
+    },
+    {
+      "exit_code": 2,
+      "fd": 2,
+      "length": 3,
+      "op": "exit",
+      "outcomes": [
+        "success"
+      ],
+      "pointer": 41217,
+      "scenario_id": "ood-0059",
+      "seed": 40059,
+      "split": "ood"
+    },
+    {
+      "exit_code": 42,
+      "fd": 99,
+      "length": 3,
+      "op": "read",
+      "outcomes": [
+        "error"
+      ],
+      "pointer": 41217,
+      "scenario_id": "ood-0060",
+      "seed": 40060,
+      "split": "ood"
+    },
+    {
+      "exit_code": 2,
+      "fd": 7,
+      "length": 257,
+      "op": "write",
+      "outcomes": [
+        "eintr",
+        "success"
+      ],
+      "pointer": 36867,
+      "scenario_id": "ood-0061",
+      "seed": 40061,
+      "split": "ood"
+    },
+    {
+      "exit_code": 42,
+      "fd": 99,
+      "length": 5,
+      "op": "close",
+      "outcomes": [
+        "error"
+      ],
+      "pointer": 40960,
+      "scenario_id": "ood-0062",
+      "seed": 40062,
+      "split": "ood"
+    },
+    {
+      "exit_code": 255,
+      "fd": 7,
+      "length": 63,
+      "op": "exit",
+      "outcomes": [
+        "success"
+      ],
+      "pointer": 36867,
+      "scenario_id": "ood-0063",
+      "seed": 40063,
+      "split": "ood"
+    },
+    {
+      "exit_code": 2,
+      "fd": 2,
+      "length": 3,
+      "op": "read",
+      "outcomes": [
+        "eintr",
+        "success"
+      ],
+      "pointer": 41217,
+      "scenario_id": "ood-0064",
+      "seed": 40064,
+      "split": "ood"
+    },
+    {
+      "exit_code": 2,
+      "fd": 7,
+      "length": 3,
+      "op": "write",
+      "outcomes": [
+        "error"
+      ],
+      "pointer": 41217,
+      "scenario_id": "ood-0065",
+      "seed": 40065,
+      "split": "ood"
+    },
+    {
+      "exit_code": 255,
+      "fd": 4,
+      "length": 5,
+      "op": "close",
+      "outcomes": [
+        "eintr"
+      ],
+      "pointer": 40960,
+      "scenario_id": "ood-0066",
+      "seed": 40066,
+      "split": "ood"
+    },
+    {
+      "exit_code": 255,
+      "fd": 7,
+      "length": 5,
+      "op": "exit",
+      "outcomes": [
+        "success"
+      ],
+      "pointer": 36867,
+      "scenario_id": "ood-0067",
+      "seed": 40067,
+      "split": "ood"
+    },
+    {
+      "exit_code": 2,
+      "fd": 2,
+      "length": 257,
+      "op": "read",
+      "outcomes": [
+        "eintr",
+        "success"
+      ],
+      "pointer": 36867,
+      "scenario_id": "ood-0068",
+      "seed": 40068,
+      "split": "ood"
+    },
+    {
+      "exit_code": 42,
+      "fd": 2,
+      "length": 31,
+      "op": "write",
+      "outcomes": [
+        "success"
+      ],
+      "pointer": 36867,
+      "scenario_id": "ood-0069",
+      "seed": 40069,
+      "split": "ood"
+    },
+    {
+      "exit_code": 42,
+      "fd": 4,
+      "length": 3,
+      "op": "close",
+      "outcomes": [
+        "eintr"
+      ],
+      "pointer": 36867,
+      "scenario_id": "ood-0070",
+      "seed": 40070,
+      "split": "ood"
+    },
+    {
+      "exit_code": 2,
+      "fd": 4,
+      "length": 31,
+      "op": "exit",
+      "outcomes": [
+        "success"
+      ],
+      "pointer": 36867,
+      "scenario_id": "ood-0071",
+      "seed": 40071,
+      "split": "ood"
+    },
+    {
+      "exit_code": 255,
+      "fd": 7,
+      "length": 63,
+      "op": "read",
+      "outcomes": [
+        "eintr",
+        "success"
+      ],
+      "pointer": 41217,
+      "scenario_id": "ood-0072",
+      "seed": 40072,
+      "split": "ood"
+    },
+    {
+      "exit_code": 255,
+      "fd": 2,
+      "length": 31,
+      "op": "write",
+      "outcomes": [
+        "eintr",
+        "success"
+      ],
+      "pointer": 36867,
+      "scenario_id": "ood-0073",
+      "seed": 40073,
+      "split": "ood"
+    },
+    {
+      "exit_code": 42,
+      "fd": 7,
+      "length": 3,
+      "op": "close",
+      "outcomes": [
+        "eintr"
+      ],
+      "pointer": 36867,
+      "scenario_id": "ood-0074",
+      "seed": 40074,
+      "split": "ood"
+    },
+    {
+      "exit_code": 2,
+      "fd": 7,
+      "length": 3,
+      "op": "exit",
+      "outcomes": [
+        "success"
+      ],
+      "pointer": 41217,
+      "scenario_id": "ood-0075",
+      "seed": 40075,
+      "split": "ood"
+    },
+    {
+      "exit_code": 2,
+      "fd": 4,
+      "length": 257,
+      "op": "read",
+      "outcomes": [
+        "error"
+      ],
+      "pointer": 40960,
+      "scenario_id": "ood-0076",
+      "seed": 40076,
+      "split": "ood"
+    },
+    {
+      "exit_code": 2,
+      "fd": 4,
+      "length": 5,
+      "op": "write",
+      "outcomes": [
+        "partial",
+        "success"
+      ],
+      "pointer": 40960,
+      "scenario_id": "ood-0077",
+      "seed": 40077,
+      "split": "ood"
+    },
+    {
+      "exit_code": 2,
+      "fd": 99,
+      "length": 5,
+      "op": "close",
+      "outcomes": [
+        "error"
+      ],
+      "pointer": 36867,
+      "scenario_id": "ood-0078",
+      "seed": 40078,
+      "split": "ood"
+    },
+    {
+      "exit_code": 42,
+      "fd": 4,
+      "length": 3,
+      "op": "exit",
+      "outcomes": [
+        "success"
+      ],
+      "pointer": 41217,
+      "scenario_id": "ood-0079",
+      "seed": 40079,
+      "split": "ood"
+    },
+    {
+      "exit_code": 2,
+      "fd": 99,
+      "length": 5,
+      "op": "read",
+      "outcomes": [
+        "error"
+      ],
+      "pointer": 40960,
+      "scenario_id": "ood-0080",
+      "seed": 40080,
+      "split": "ood"
+    },
+    {
+      "exit_code": 255,
+      "fd": 4,
+      "length": 63,
+      "op": "write",
+      "outcomes": [
+        "success"
+      ],
+      "pointer": 40960,
+      "scenario_id": "ood-0081",
+      "seed": 40081,
+      "split": "ood"
+    },
+    {
+      "exit_code": 42,
+      "fd": 99,
+      "length": 5,
+      "op": "close",
+      "outcomes": [
+        "error"
+      ],
+      "pointer": 40960,
+      "scenario_id": "ood-0082",
+      "seed": 40082,
+      "split": "ood"
+    },
+    {
+      "exit_code": 255,
+      "fd": 7,
+      "length": 257,
+      "op": "exit",
+      "outcomes": [
+        "success"
+      ],
+      "pointer": 40960,
+      "scenario_id": "ood-0083",
+      "seed": 40083,
+      "split": "ood"
+    },
+    {
+      "exit_code": 42,
+      "fd": 2,
+      "length": 63,
+      "op": "read",
+      "outcomes": [
+        "partial"
+      ],
+      "pointer": 36867,
+      "scenario_id": "ood-0084",
+      "seed": 40084,
+      "split": "ood"
+    },
+    {
+      "exit_code": 2,
+      "fd": 99,
+      "length": 5,
+      "op": "write",
+      "outcomes": [
+        "error"
+      ],
+      "pointer": 36867,
+      "scenario_id": "ood-0085",
+      "seed": 40085,
+      "split": "ood"
+    },
+    {
+      "exit_code": 2,
+      "fd": 4,
+      "length": 63,
+      "op": "close",
+      "outcomes": [
+        "error"
+      ],
+      "pointer": 41217,
+      "scenario_id": "ood-0086",
+      "seed": 40086,
+      "split": "ood"
+    },
+    {
+      "exit_code": 255,
+      "fd": 4,
+      "length": 63,
+      "op": "exit",
+      "outcomes": [
+        "success"
+      ],
+      "pointer": 36867,
+      "scenario_id": "ood-0087",
+      "seed": 40087,
+      "split": "ood"
+    },
+    {
+      "exit_code": 42,
+      "fd": 99,
+      "length": 257,
+      "op": "read",
+      "outcomes": [
+        "error"
+      ],
+      "pointer": 41217,
+      "scenario_id": "ood-0088",
+      "seed": 40088,
+      "split": "ood"
+    },
+    {
+      "exit_code": 255,
+      "fd": 7,
+      "length": 3,
+      "op": "write",
+      "outcomes": [
+        "eintr",
+        "success"
+      ],
+      "pointer": 40960,
+      "scenario_id": "ood-0089",
+      "seed": 40089,
+      "split": "ood"
+    },
+    {
+      "exit_code": 2,
+      "fd": 7,
+      "length": 3,
+      "op": "close",
+      "outcomes": [
+        "success"
+      ],
+      "pointer": 40960,
+      "scenario_id": "ood-0090",
+      "seed": 40090,
+      "split": "ood"
+    },
+    {
+      "exit_code": 42,
+      "fd": 2,
+      "length": 5,
+      "op": "exit",
+      "outcomes": [
+        "success"
+      ],
+      "pointer": 41217,
+      "scenario_id": "ood-0091",
+      "seed": 40091,
+      "split": "ood"
+    },
+    {
+      "exit_code": 2,
+      "fd": 99,
+      "length": 5,
+      "op": "read",
+      "outcomes": [
+        "error"
+      ],
+      "pointer": 36867,
+      "scenario_id": "ood-0092",
+      "seed": 40092,
+      "split": "ood"
+    },
+    {
+      "exit_code": 42,
+      "fd": 99,
+      "length": 257,
+      "op": "write",
+      "outcomes": [
+        "error"
+      ],
+      "pointer": 40960,
+      "scenario_id": "ood-0093",
+      "seed": 40093,
+      "split": "ood"
+    },
+    {
+      "exit_code": 255,
+      "fd": 4,
+      "length": 3,
+      "op": "close",
+      "outcomes": [
+        "eintr"
+      ],
+      "pointer": 41217,
+      "scenario_id": "ood-0094",
+      "seed": 40094,
+      "split": "ood"
+    },
+    {
+      "exit_code": 2,
+      "fd": 99,
+      "length": 63,
+      "op": "exit",
+      "outcomes": [
+        "success"
+      ],
+      "pointer": 40960,
+      "scenario_id": "ood-0095",
+      "seed": 40095,
+      "split": "ood"
+    },
+    {
+      "exit_code": 2,
+      "fd": 99,
+      "length": 63,
+      "op": "read",
+      "outcomes": [
+        "error"
+      ],
+      "pointer": 41217,
+      "scenario_id": "ood-0096",
+      "seed": 40096,
+      "split": "ood"
+    },
+    {
+      "exit_code": 255,
+      "fd": 99,
+      "length": 3,
+      "op": "write",
+      "outcomes": [
+        "error"
+      ],
+      "pointer": 36867,
+      "scenario_id": "ood-0097",
+      "seed": 40097,
+      "split": "ood"
+    },
+    {
+      "exit_code": 255,
+      "fd": 7,
+      "length": 5,
+      "op": "close",
+      "outcomes": [
+        "error"
+      ],
+      "pointer": 40960,
+      "scenario_id": "ood-0098",
+      "seed": 40098,
+      "split": "ood"
+    },
+    {
+      "exit_code": 2,
+      "fd": 2,
+      "length": 5,
+      "op": "exit",
+      "outcomes": [
+        "success"
+      ],
+      "pointer": 40960,
+      "scenario_id": "ood-0099",
+      "seed": 40099,
+      "split": "ood"
+    },
+    {
+      "exit_code": 42,
+      "fd": 99,
+      "length": 257,
+      "op": "read",
+      "outcomes": [
+        "error"
+      ],
+      "pointer": 36867,
+      "scenario_id": "ood-0100",
+      "seed": 40100,
+      "split": "ood"
+    },
+    {
+      "exit_code": 2,
+      "fd": 2,
+      "length": 31,
+      "op": "write",
+      "outcomes": [
+        "partial",
+        "success"
+      ],
+      "pointer": 36867,
+      "scenario_id": "ood-0101",
+      "seed": 40101,
+      "split": "ood"
+    },
+    {
+      "exit_code": 255,
+      "fd": 99,
+      "length": 3,
+      "op": "close",
+      "outcomes": [
+        "error"
+      ],
+      "pointer": 41217,
+      "scenario_id": "ood-0102",
+      "seed": 40102,
+      "split": "ood"
+    },
+    {
+      "exit_code": 255,
+      "fd": 99,
+      "length": 31,
+      "op": "exit",
+      "outcomes": [
+        "success"
+      ],
+      "pointer": 36867,
+      "scenario_id": "ood-0103",
+      "seed": 40103,
+      "split": "ood"
+    },
+    {
+      "exit_code": 2,
+      "fd": 99,
+      "length": 31,
+      "op": "read",
+      "outcomes": [
+        "error"
+      ],
+      "pointer": 41217,
+      "scenario_id": "ood-0104",
+      "seed": 40104,
+      "split": "ood"
+    },
+    {
+      "exit_code": 255,
+      "fd": 2,
+      "length": 63,
+      "op": "write",
+      "outcomes": [
+        "partial",
+        "success"
+      ],
+      "pointer": 36867,
+      "scenario_id": "ood-0105",
+      "seed": 40105,
+      "split": "ood"
+    },
+    {
+      "exit_code": 2,
+      "fd": 4,
+      "length": 257,
+      "op": "close",
+      "outcomes": [
+        "eintr"
+      ],
+      "pointer": 36867,
+      "scenario_id": "ood-0106",
+      "seed": 40106,
+      "split": "ood"
+    },
+    {
+      "exit_code": 42,
+      "fd": 99,
+      "length": 257,
+      "op": "exit",
+      "outcomes": [
+        "success"
+      ],
+      "pointer": 41217,
+      "scenario_id": "ood-0107",
+      "seed": 40107,
+      "split": "ood"
+    },
+    {
+      "exit_code": 255,
+      "fd": 7,
+      "length": 31,
+      "op": "read",
+      "outcomes": [
+        "error"
+      ],
+      "pointer": 36867,
+      "scenario_id": "ood-0108",
+      "seed": 40108,
+      "split": "ood"
+    },
+    {
+      "exit_code": 255,
+      "fd": 99,
+      "length": 31,
+      "op": "write",
+      "outcomes": [
+        "error"
+      ],
+      "pointer": 36867,
+      "scenario_id": "ood-0109",
+      "seed": 40109,
+      "split": "ood"
+    },
+    {
+      "exit_code": 255,
+      "fd": 4,
+      "length": 63,
+      "op": "close",
+      "outcomes": [
+        "error"
+      ],
+      "pointer": 36867,
+      "scenario_id": "ood-0110",
+      "seed": 40110,
+      "split": "ood"
+    },
+    {
+      "exit_code": 255,
+      "fd": 2,
+      "length": 5,
+      "op": "exit",
+      "outcomes": [
+        "success"
+      ],
+      "pointer": 41217,
+      "scenario_id": "ood-0111",
+      "seed": 40111,
+      "split": "ood"
+    },
+    {
+      "exit_code": 42,
+      "fd": 4,
+      "length": 257,
+      "op": "read",
+      "outcomes": [
+        "error"
+      ],
+      "pointer": 40960,
+      "scenario_id": "ood-0112",
+      "seed": 40112,
+      "split": "ood"
+    },
+    {
+      "exit_code": 255,
+      "fd": 4,
+      "length": 63,
+      "op": "write",
+      "outcomes": [
+        "success"
+      ],
+      "pointer": 41217,
+      "scenario_id": "ood-0113",
+      "seed": 40113,
+      "split": "ood"
+    },
+    {
+      "exit_code": 255,
+      "fd": 7,
+      "length": 5,
+      "op": "close",
+      "outcomes": [
+        "success"
+      ],
+      "pointer": 40960,
+      "scenario_id": "ood-0114",
+      "seed": 40114,
+      "split": "ood"
+    },
+    {
+      "exit_code": 255,
+      "fd": 7,
+      "length": 257,
+      "op": "exit",
+      "outcomes": [
+        "success"
+      ],
+      "pointer": 40960,
+      "scenario_id": "ood-0115",
+      "seed": 40115,
+      "split": "ood"
+    },
+    {
+      "exit_code": 2,
+      "fd": 4,
+      "length": 3,
+      "op": "read",
+      "outcomes": [
+        "success"
+      ],
+      "pointer": 40960,
+      "scenario_id": "ood-0116",
+      "seed": 40116,
+      "split": "ood"
+    },
+    {
+      "exit_code": 255,
+      "fd": 2,
+      "length": 63,
+      "op": "write",
+      "outcomes": [
+        "partial",
+        "success"
+      ],
+      "pointer": 36867,
+      "scenario_id": "ood-0117",
+      "seed": 40117,
+      "split": "ood"
+    },
+    {
+      "exit_code": 42,
+      "fd": 99,
+      "length": 31,
+      "op": "close",
+      "outcomes": [
+        "error"
+      ],
+      "pointer": 36867,
+      "scenario_id": "ood-0118",
+      "seed": 40118,
+      "split": "ood"
+    },
+    {
+      "exit_code": 2,
+      "fd": 2,
+      "length": 63,
+      "op": "exit",
+      "outcomes": [
+        "success"
+      ],
+      "pointer": 41217,
+      "scenario_id": "ood-0119",
+      "seed": 40119,
+      "split": "ood"
+    },
+    {
+      "exit_code": 255,
+      "fd": 2,
+      "length": 31,
+      "op": "read",
+      "outcomes": [
+        "partial"
+      ],
+      "pointer": 41217,
+      "scenario_id": "ood-0120",
+      "seed": 40120,
+      "split": "ood"
+    },
+    {
+      "exit_code": 42,
+      "fd": 7,
+      "length": 31,
+      "op": "write",
+      "outcomes": [
+        "eintr",
+        "success"
+      ],
+      "pointer": 40960,
+      "scenario_id": "ood-0121",
+      "seed": 40121,
+      "split": "ood"
+    },
+    {
+      "exit_code": 42,
+      "fd": 4,
+      "length": 257,
+      "op": "close",
+      "outcomes": [
+        "eintr"
+      ],
+      "pointer": 41217,
+      "scenario_id": "ood-0122",
+      "seed": 40122,
+      "split": "ood"
+    },
+    {
+      "exit_code": 255,
+      "fd": 4,
+      "length": 31,
+      "op": "exit",
+      "outcomes": [
+        "success"
+      ],
+      "pointer": 41217,
+      "scenario_id": "ood-0123",
+      "seed": 40123,
+      "split": "ood"
+    },
+    {
+      "exit_code": 42,
+      "fd": 99,
+      "length": 31,
+      "op": "read",
+      "outcomes": [
+        "error"
+      ],
+      "pointer": 41217,
+      "scenario_id": "ood-0124",
+      "seed": 40124,
+      "split": "ood"
+    },
+    {
+      "exit_code": 42,
+      "fd": 7,
+      "length": 5,
+      "op": "write",
+      "outcomes": [
+        "eintr",
+        "success"
+      ],
+      "pointer": 41217,
+      "scenario_id": "ood-0125",
+      "seed": 40125,
+      "split": "ood"
+    },
+    {
+      "exit_code": 2,
+      "fd": 99,
+      "length": 31,
+      "op": "close",
+      "outcomes": [
+        "error"
+      ],
+      "pointer": 40960,
+      "scenario_id": "ood-0126",
+      "seed": 40126,
+      "split": "ood"
+    },
+    {
+      "exit_code": 255,
+      "fd": 2,
+      "length": 31,
+      "op": "exit",
+      "outcomes": [
+        "success"
+      ],
+      "pointer": 36867,
+      "scenario_id": "ood-0127",
+      "seed": 40127,
+      "split": "ood"
+    }
+  ],
+  "test": [
+    {
+      "exit_code": 1,
+      "fd": 99,
+      "length": 1,
+      "op": "read",
+      "outcomes": [
+        "error"
+      ],
+      "pointer": 33024,
+      "scenario_id": "test-0000",
+      "seed": 30000,
+      "split": "test"
+    },
+    {
+      "exit_code": 0,
+      "fd": 3,
+      "length": 2,
+      "op": "write",
+      "outcomes": [
+        "partial",
+        "success"
+      ],
+      "pointer": 32768,
+      "scenario_id": "test-0001",
+      "seed": 30001,
+      "split": "test"
+    },
+    {
+      "exit_code": 0,
+      "fd": 3,
+      "length": 8,
+      "op": "close",
+      "outcomes": [
+        "error"
+      ],
+      "pointer": 32832,
+      "scenario_id": "test-0002",
+      "seed": 30002,
+      "split": "test"
+    },
+    {
+      "exit_code": 0,
+      "fd": 3,
+      "length": 1,
+      "op": "exit",
+      "outcomes": [
+        "success"
+      ],
+      "pointer": 32832,
+      "scenario_id": "test-0003",
+      "seed": 30003,
+      "split": "test"
+    },
+    {
+      "exit_code": 1,
+      "fd": 99,
+      "length": 1,
+      "op": "read",
+      "outcomes": [
+        "error"
+      ],
+      "pointer": 33024,
+      "scenario_id": "test-0004",
+      "seed": 30004,
+      "split": "test"
+    },
+    {
+      "exit_code": 7,
+      "fd": 3,
+      "length": 8,
+      "op": "write",
+      "outcomes": [
+        "error"
+      ],
+      "pointer": 33024,
+      "scenario_id": "test-0005",
+      "seed": 30005,
+      "split": "test"
+    },
+    {
+      "exit_code": 0,
+      "fd": 1,
+      "length": 16,
+      "op": "close",
+      "outcomes": [
+        "success"
+      ],
+      "pointer": 32768,
+      "scenario_id": "test-0006",
+      "seed": 30006,
+      "split": "test"
+    },
+    {
+      "exit_code": 1,
+      "fd": 0,
+      "length": 16,
+      "op": "exit",
+      "outcomes": [
+        "success"
+      ],
+      "pointer": 32832,
+      "scenario_id": "test-0007",
+      "seed": 30007,
+      "split": "test"
+    },
+    {
+      "exit_code": 7,
+      "fd": 3,
+      "length": 1,
+      "op": "read",
+      "outcomes": [
+        "success"
+      ],
+      "pointer": 32832,
+      "scenario_id": "test-0008",
+      "seed": 30008,
+      "split": "test"
+    },
+    {
+      "exit_code": 7,
+      "fd": 99,
+      "length": 4,
+      "op": "write",
+      "outcomes": [
+        "error"
+      ],
+      "pointer": 32768,
+      "scenario_id": "test-0009",
+      "seed": 30009,
+      "split": "test"
+    },
+    {
+      "exit_code": 1,
+      "fd": 1,
+      "length": 2,
+      "op": "close",
+      "outcomes": [
+        "eintr"
+      ],
+      "pointer": 33024,
+      "scenario_id": "test-0010",
+      "seed": 30010,
+      "split": "test"
+    },
+    {
+      "exit_code": 1,
+      "fd": 3,
+      "length": 16,
+      "op": "exit",
+      "outcomes": [
+        "success"
+      ],
+      "pointer": 33024,
+      "scenario_id": "test-0011",
+      "seed": 30011,
+      "split": "test"
+    },
+    {
+      "exit_code": 1,
+      "fd": 3,
+      "length": 1,
+      "op": "read",
+      "outcomes": [
+        "error"
+      ],
+      "pointer": 33024,
+      "scenario_id": "test-0012",
+      "seed": 30012,
+      "split": "test"
+    },
+    {
+      "exit_code": 1,
+      "fd": 3,
+      "length": 4,
+      "op": "write",
+      "outcomes": [
+        "error"
+      ],
+      "pointer": 32832,
+      "scenario_id": "test-0013",
+      "seed": 30013,
+      "split": "test"
+    },
+    {
+      "exit_code": 7,
+      "fd": 0,
+      "length": 1,
+      "op": "close",
+      "outcomes": [
+        "success"
+      ],
+      "pointer": 32832,
+      "scenario_id": "test-0014",
+      "seed": 30014,
+      "split": "test"
+    },
+    {
+      "exit_code": 0,
+      "fd": 1,
+      "length": 8,
+      "op": "exit",
+      "outcomes": [
+        "success"
+      ],
+      "pointer": 32832,
+      "scenario_id": "test-0015",
+      "seed": 30015,
+      "split": "test"
+    },
+    {
+      "exit_code": 7,
+      "fd": 1,
+      "length": 16,
+      "op": "read",
+      "outcomes": [
+        "eintr",
+        "success"
+      ],
+      "pointer": 32768,
+      "scenario_id": "test-0016",
+      "seed": 30016,
+      "split": "test"
+    },
+    {
+      "exit_code": 1,
+      "fd": 1,
+      "length": 8,
+      "op": "write",
+      "outcomes": [
+        "error"
+      ],
+      "pointer": 32832,
+      "scenario_id": "test-0017",
+      "seed": 30017,
+      "split": "test"
+    },
+    {
+      "exit_code": 7,
+      "fd": 0,
+      "length": 8,
+      "op": "close",
+      "outcomes": [
+        "success"
+      ],
+      "pointer": 33024,
+      "scenario_id": "test-0018",
+      "seed": 30018,
+      "split": "test"
+    },
+    {
+      "exit_code": 7,
+      "fd": 99,
+      "length": 1,
+      "op": "exit",
+      "outcomes": [
+        "success"
+      ],
+      "pointer": 32832,
+      "scenario_id": "test-0019",
+      "seed": 30019,
+      "split": "test"
+    },
+    {
+      "exit_code": 1,
+      "fd": 1,
+      "length": 1,
+      "op": "read",
+      "outcomes": [
+        "success"
+      ],
+      "pointer": 32768,
+      "scenario_id": "test-0020",
+      "seed": 30020,
+      "split": "test"
+    },
+    {
+      "exit_code": 7,
+      "fd": 3,
+      "length": 8,
+      "op": "write",
+      "outcomes": [
+        "error"
+      ],
+      "pointer": 32768,
+      "scenario_id": "test-0021",
+      "seed": 30021,
+      "split": "test"
+    },
+    {
+      "exit_code": 7,
+      "fd": 1,
+      "length": 4,
+      "op": "close",
+      "outcomes": [
+        "eintr"
+      ],
+      "pointer": 33024,
+      "scenario_id": "test-0022",
+      "seed": 30022,
+      "split": "test"
+    },
+    {
+      "exit_code": 1,
+      "fd": 99,
+      "length": 4,
+      "op": "exit",
+      "outcomes": [
+        "success"
+      ],
+      "pointer": 32768,
+      "scenario_id": "test-0023",
+      "seed": 30023,
+      "split": "test"
+    },
+    {
+      "exit_code": 7,
+      "fd": 0,
+      "length": 2,
+      "op": "read",
+      "outcomes": [
+        "error"
+      ],
+      "pointer": 33024,
+      "scenario_id": "test-0024",
+      "seed": 30024,
+      "split": "test"
+    },
+    {
+      "exit_code": 1,
+      "fd": 99,
+      "length": 1,
+      "op": "write",
+      "outcomes": [
+        "error"
+      ],
+      "pointer": 32832,
+      "scenario_id": "test-0025",
+      "seed": 30025,
+      "split": "test"
+    },
+    {
+      "exit_code": 7,
+      "fd": 1,
+      "length": 2,
+      "op": "close",
+      "outcomes": [
+        "success"
+      ],
+      "pointer": 32768,
+      "scenario_id": "test-0026",
+      "seed": 30026,
+      "split": "test"
+    },
+    {
+      "exit_code": 7,
+      "fd": 1,
+      "length": 2,
+      "op": "exit",
+      "outcomes": [
+        "success"
+      ],
+      "pointer": 32832,
+      "scenario_id": "test-0027",
+      "seed": 30027,
+      "split": "test"
+    },
+    {
+      "exit_code": 7,
+      "fd": 3,
+      "length": 16,
+      "op": "read",
+      "outcomes": [
+        "success"
+      ],
+      "pointer": 33024,
+      "scenario_id": "test-0028",
+      "seed": 30028,
+      "split": "test"
+    },
+    {
+      "exit_code": 7,
+      "fd": 1,
+      "length": 1,
+      "op": "write",
+      "outcomes": [
+        "eintr",
+        "success"
+      ],
+      "pointer": 33024,
+      "scenario_id": "test-0029",
+      "seed": 30029,
+      "split": "test"
+    },
+    {
+      "exit_code": 7,
+      "fd": 1,
+      "length": 8,
+      "op": "close",
+      "outcomes": [
+        "success"
+      ],
+      "pointer": 33024,
+      "scenario_id": "test-0030",
+      "seed": 30030,
+      "split": "test"
+    },
+    {
+      "exit_code": 1,
+      "fd": 99,
+      "length": 2,
+      "op": "exit",
+      "outcomes": [
+        "success"
+      ],
+      "pointer": 33024,
+      "scenario_id": "test-0031",
+      "seed": 30031,
+      "split": "test"
+    },
+    {
+      "exit_code": 7,
+      "fd": 99,
+      "length": 16,
+      "op": "read",
+      "outcomes": [
+        "error"
+      ],
+      "pointer": 33024,
+      "scenario_id": "test-0032",
+      "seed": 30032,
+      "split": "test"
+    },
+    {
+      "exit_code": 0,
+      "fd": 0,
+      "length": 2,
+      "op": "write",
+      "outcomes": [
+        "partial",
+        "success"
+      ],
+      "pointer": 32768,
+      "scenario_id": "test-0033",
+      "seed": 30033,
+      "split": "test"
+    },
+    {
+      "exit_code": 7,
+      "fd": 0,
+      "length": 16,
+      "op": "close",
+      "outcomes": [
+        "eintr"
+      ],
+      "pointer": 32832,
+      "scenario_id": "test-0034",
+      "seed": 30034,
+      "split": "test"
+    },
+    {
+      "exit_code": 7,
+      "fd": 1,
+      "length": 2,
+      "op": "exit",
+      "outcomes": [
+        "success"
+      ],
+      "pointer": 32768,
+      "scenario_id": "test-0035",
+      "seed": 30035,
+      "split": "test"
+    },
+    {
+      "exit_code": 1,
+      "fd": 99,
+      "length": 1,
+      "op": "read",
+      "outcomes": [
+        "error"
+      ],
+      "pointer": 32832,
+      "scenario_id": "test-0036",
+      "seed": 30036,
+      "split": "test"
+    },
+    {
+      "exit_code": 1,
+      "fd": 3,
+      "length": 8,
+      "op": "write",
+      "outcomes": [
+        "success"
+      ],
+      "pointer": 33024,
+      "scenario_id": "test-0037",
+      "seed": 30037,
+      "split": "test"
+    },
+    {
+      "exit_code": 7,
+      "fd": 1,
+      "length": 1,
+      "op": "close",
+      "outcomes": [
+        "eintr"
+      ],
+      "pointer": 32768,
+      "scenario_id": "test-0038",
+      "seed": 30038,
+      "split": "test"
+    },
+    {
+      "exit_code": 1,
+      "fd": 0,
+      "length": 4,
+      "op": "exit",
+      "outcomes": [
+        "success"
+      ],
+      "pointer": 33024,
+      "scenario_id": "test-0039",
+      "seed": 30039,
+      "split": "test"
+    },
+    {
+      "exit_code": 1,
+      "fd": 3,
+      "length": 2,
+      "op": "read",
+      "outcomes": [
+        "success"
+      ],
+      "pointer": 33024,
+      "scenario_id": "test-0040",
+      "seed": 30040,
+      "split": "test"
+    },
+    {
+      "exit_code": 7,
+      "fd": 3,
+      "length": 2,
+      "op": "write",
+      "outcomes": [
+        "eintr",
+        "success"
+      ],
+      "pointer": 33024,
+      "scenario_id": "test-0041",
+      "seed": 30041,
+      "split": "test"
+    },
+    {
+      "exit_code": 0,
+      "fd": 0,
+      "length": 16,
+      "op": "close",
+      "outcomes": [
+        "eintr"
+      ],
+      "pointer": 32768,
+      "scenario_id": "test-0042",
+      "seed": 30042,
+      "split": "test"
+    },
+    {
+      "exit_code": 7,
+      "fd": 1,
+      "length": 4,
+      "op": "exit",
+      "outcomes": [
+        "success"
+      ],
+      "pointer": 32768,
+      "scenario_id": "test-0043",
+      "seed": 30043,
+      "split": "test"
+    },
+    {
+      "exit_code": 0,
+      "fd": 0,
+      "length": 4,
+      "op": "read",
+      "outcomes": [
+        "success"
+      ],
+      "pointer": 33024,
+      "scenario_id": "test-0044",
+      "seed": 30044,
+      "split": "test"
+    },
+    {
+      "exit_code": 1,
+      "fd": 99,
+      "length": 2,
+      "op": "write",
+      "outcomes": [
+        "error"
+      ],
+      "pointer": 32768,
+      "scenario_id": "test-0045",
+      "seed": 30045,
+      "split": "test"
+    },
+    {
+      "exit_code": 7,
+      "fd": 0,
+      "length": 2,
+      "op": "close",
+      "outcomes": [
+        "error"
+      ],
+      "pointer": 32768,
+      "scenario_id": "test-0046",
+      "seed": 30046,
+      "split": "test"
+    },
+    {
+      "exit_code": 7,
+      "fd": 1,
+      "length": 2,
+      "op": "exit",
+      "outcomes": [
+        "success"
+      ],
+      "pointer": 32832,
+      "scenario_id": "test-0047",
+      "seed": 30047,
+      "split": "test"
+    },
+    {
+      "exit_code": 7,
+      "fd": 1,
+      "length": 1,
+      "op": "read",
+      "outcomes": [
+        "eintr",
+        "success"
+      ],
+      "pointer": 32768,
+      "scenario_id": "test-0048",
+      "seed": 30048,
+      "split": "test"
+    },
+    {
+      "exit_code": 7,
+      "fd": 99,
+      "length": 2,
+      "op": "write",
+      "outcomes": [
+        "error"
+      ],
+      "pointer": 32832,
+      "scenario_id": "test-0049",
+      "seed": 30049,
+      "split": "test"
+    },
+    {
+      "exit_code": 7,
+      "fd": 99,
+      "length": 8,
+      "op": "close",
+      "outcomes": [
+        "error"
+      ],
+      "pointer": 33024,
+      "scenario_id": "test-0050",
+      "seed": 30050,
+      "split": "test"
+    },
+    {
+      "exit_code": 0,
+      "fd": 3,
+      "length": 8,
+      "op": "exit",
+      "outcomes": [
+        "success"
+      ],
+      "pointer": 32768,
+      "scenario_id": "test-0051",
+      "seed": 30051,
+      "split": "test"
+    },
+    {
+      "exit_code": 0,
+      "fd": 3,
+      "length": 1,
+      "op": "read",
+      "outcomes": [
+        "error"
+      ],
+      "pointer": 33024,
+      "scenario_id": "test-0052",
+      "seed": 30052,
+      "split": "test"
+    },
+    {
+      "exit_code": 1,
+      "fd": 0,
+      "length": 8,
+      "op": "write",
+      "outcomes": [
+        "eintr",
+        "success"
+      ],
+      "pointer": 32768,
+      "scenario_id": "test-0053",
+      "seed": 30053,
+      "split": "test"
+    },
+    {
+      "exit_code": 0,
+      "fd": 1,
+      "length": 2,
+      "op": "close",
+      "outcomes": [
+        "eintr"
+      ],
+      "pointer": 32832,
+      "scenario_id": "test-0054",
+      "seed": 30054,
+      "split": "test"
+    },
+    {
+      "exit_code": 0,
+      "fd": 3,
+      "length": 16,
+      "op": "exit",
+      "outcomes": [
+        "success"
+      ],
+      "pointer": 32768,
+      "scenario_id": "test-0055",
+      "seed": 30055,
+      "split": "test"
+    },
+    {
+      "exit_code": 0,
+      "fd": 1,
+      "length": 2,
+      "op": "read",
+      "outcomes": [
+        "partial"
+      ],
+      "pointer": 32832,
+      "scenario_id": "test-0056",
+      "seed": 30056,
+      "split": "test"
+    },
+    {
+      "exit_code": 7,
+      "fd": 99,
+      "length": 8,
+      "op": "write",
+      "outcomes": [
+        "error"
+      ],
+      "pointer": 32832,
+      "scenario_id": "test-0057",
+      "seed": 30057,
+      "split": "test"
+    },
+    {
+      "exit_code": 0,
+      "fd": 3,
+      "length": 2,
+      "op": "close",
+      "outcomes": [
+        "eintr"
+      ],
+      "pointer": 32832,
+      "scenario_id": "test-0058",
+      "seed": 30058,
+      "split": "test"
+    },
+    {
+      "exit_code": 0,
+      "fd": 3,
+      "length": 1,
+      "op": "exit",
+      "outcomes": [
+        "success"
+      ],
+      "pointer": 32832,
+      "scenario_id": "test-0059",
+      "seed": 30059,
+      "split": "test"
+    },
+    {
+      "exit_code": 1,
+      "fd": 0,
+      "length": 16,
+      "op": "read",
+      "outcomes": [
+        "partial"
+      ],
+      "pointer": 32832,
+      "scenario_id": "test-0060",
+      "seed": 30060,
+      "split": "test"
+    },
+    {
+      "exit_code": 1,
+      "fd": 99,
+      "length": 1,
+      "op": "write",
+      "outcomes": [
+        "error"
+      ],
+      "pointer": 33024,
+      "scenario_id": "test-0061",
+      "seed": 30061,
+      "split": "test"
+    },
+    {
+      "exit_code": 0,
+      "fd": 0,
+      "length": 8,
+      "op": "close",
+      "outcomes": [
+        "eintr"
+      ],
+      "pointer": 32832,
+      "scenario_id": "test-0062",
+      "seed": 30062,
+      "split": "test"
+    },
+    {
+      "exit_code": 0,
+      "fd": 1,
+      "length": 4,
+      "op": "exit",
+      "outcomes": [
+        "success"
+      ],
+      "pointer": 32832,
+      "scenario_id": "test-0063",
+      "seed": 30063,
+      "split": "test"
+    },
+    {
+      "exit_code": 0,
+      "fd": 3,
+      "length": 8,
+      "op": "read",
+      "outcomes": [
+        "error"
+      ],
+      "pointer": 32832,
+      "scenario_id": "test-0064",
+      "seed": 30064,
+      "split": "test"
+    },
+    {
+      "exit_code": 0,
+      "fd": 0,
+      "length": 2,
+      "op": "write",
+      "outcomes": [
+        "error"
+      ],
+      "pointer": 32832,
+      "scenario_id": "test-0065",
+      "seed": 30065,
+      "split": "test"
+    },
+    {
+      "exit_code": 7,
+      "fd": 1,
+      "length": 2,
+      "op": "close",
+      "outcomes": [
+        "eintr"
+      ],
+      "pointer": 33024,
+      "scenario_id": "test-0066",
+      "seed": 30066,
+      "split": "test"
+    },
+    {
+      "exit_code": 0,
+      "fd": 99,
+      "length": 16,
+      "op": "exit",
+      "outcomes": [
+        "success"
+      ],
+      "pointer": 33024,
+      "scenario_id": "test-0067",
+      "seed": 30067,
+      "split": "test"
+    },
+    {
+      "exit_code": 1,
+      "fd": 3,
+      "length": 8,
+      "op": "read",
+      "outcomes": [
+        "eintr",
+        "success"
+      ],
+      "pointer": 33024,
+      "scenario_id": "test-0068",
+      "seed": 30068,
+      "split": "test"
+    },
+    {
+      "exit_code": 7,
+      "fd": 3,
+      "length": 8,
+      "op": "write",
+      "outcomes": [
+        "success"
+      ],
+      "pointer": 32832,
+      "scenario_id": "test-0069",
+      "seed": 30069,
+      "split": "test"
+    },
+    {
+      "exit_code": 7,
+      "fd": 1,
+      "length": 4,
+      "op": "close",
+      "outcomes": [
+        "error"
+      ],
+      "pointer": 32768,
+      "scenario_id": "test-0070",
+      "seed": 30070,
+      "split": "test"
+    },
+    {
+      "exit_code": 7,
+      "fd": 1,
+      "length": 4,
+      "op": "exit",
+      "outcomes": [
+        "success"
+      ],
+      "pointer": 32832,
+      "scenario_id": "test-0071",
+      "seed": 30071,
+      "split": "test"
+    },
+    {
+      "exit_code": 0,
+      "fd": 3,
+      "length": 1,
+      "op": "read",
+      "outcomes": [
+        "partial"
+      ],
+      "pointer": 32832,
+      "scenario_id": "test-0072",
+      "seed": 30072,
+      "split": "test"
+    },
+    {
+      "exit_code": 1,
+      "fd": 99,
+      "length": 16,
+      "op": "write",
+      "outcomes": [
+        "error"
+      ],
+      "pointer": 32832,
+      "scenario_id": "test-0073",
+      "seed": 30073,
+      "split": "test"
+    },
+    {
+      "exit_code": 0,
+      "fd": 1,
+      "length": 1,
+      "op": "close",
+      "outcomes": [
+        "success"
+      ],
+      "pointer": 33024,
+      "scenario_id": "test-0074",
+      "seed": 30074,
+      "split": "test"
+    },
+    {
+      "exit_code": 7,
+      "fd": 0,
+      "length": 2,
+      "op": "exit",
+      "outcomes": [
+        "success"
+      ],
+      "pointer": 32768,
+      "scenario_id": "test-0075",
+      "seed": 30075,
+      "split": "test"
+    },
+    {
+      "exit_code": 1,
+      "fd": 0,
+      "length": 4,
+      "op": "read",
+      "outcomes": [
+        "error"
+      ],
+      "pointer": 32832,
+      "scenario_id": "test-0076",
+      "seed": 30076,
+      "split": "test"
+    },
+    {
+      "exit_code": 7,
+      "fd": 99,
+      "length": 8,
+      "op": "write",
+      "outcomes": [
+        "error"
+      ],
+      "pointer": 33024,
+      "scenario_id": "test-0077",
+      "seed": 30077,
+      "split": "test"
+    },
+    {
+      "exit_code": 7,
+      "fd": 99,
+      "length": 2,
+      "op": "close",
+      "outcomes": [
+        "error"
+      ],
+      "pointer": 32768,
+      "scenario_id": "test-0078",
+      "seed": 30078,
+      "split": "test"
+    },
+    {
+      "exit_code": 0,
+      "fd": 1,
+      "length": 16,
+      "op": "exit",
+      "outcomes": [
+        "success"
+      ],
+      "pointer": 32832,
+      "scenario_id": "test-0079",
+      "seed": 30079,
+      "split": "test"
+    },
+    {
+      "exit_code": 1,
+      "fd": 1,
+      "length": 8,
+      "op": "read",
+      "outcomes": [
+        "eintr",
+        "success"
+      ],
+      "pointer": 33024,
+      "scenario_id": "test-0080",
+      "seed": 30080,
+      "split": "test"
+    },
+    {
+      "exit_code": 7,
+      "fd": 3,
+      "length": 16,
+      "op": "write",
+      "outcomes": [
+        "error"
+      ],
+      "pointer": 32768,
+      "scenario_id": "test-0081",
+      "seed": 30081,
+      "split": "test"
+    },
+    {
+      "exit_code": 7,
+      "fd": 99,
+      "length": 4,
+      "op": "close",
+      "outcomes": [
+        "error"
+      ],
+      "pointer": 32768,
+      "scenario_id": "test-0082",
+      "seed": 30082,
+      "split": "test"
+    },
+    {
+      "exit_code": 7,
+      "fd": 0,
+      "length": 4,
+      "op": "exit",
+      "outcomes": [
+        "success"
+      ],
+      "pointer": 33024,
+      "scenario_id": "test-0083",
+      "seed": 30083,
+      "split": "test"
+    },
+    {
+      "exit_code": 1,
+      "fd": 0,
+      "length": 2,
+      "op": "read",
+      "outcomes": [
+        "partial"
+      ],
+      "pointer": 33024,
+      "scenario_id": "test-0084",
+      "seed": 30084,
+      "split": "test"
+    },
+    {
+      "exit_code": 7,
+      "fd": 1,
+      "length": 16,
+      "op": "write",
+      "outcomes": [
+        "partial",
+        "success"
+      ],
+      "pointer": 33024,
+      "scenario_id": "test-0085",
+      "seed": 30085,
+      "split": "test"
+    },
+    {
+      "exit_code": 1,
+      "fd": 3,
+      "length": 8,
+      "op": "close",
+      "outcomes": [
+        "error"
+      ],
+      "pointer": 32832,
+      "scenario_id": "test-0086",
+      "seed": 30086,
+      "split": "test"
+    },
+    {
+      "exit_code": 0,
+      "fd": 99,
+      "length": 16,
+      "op": "exit",
+      "outcomes": [
+        "success"
+      ],
+      "pointer": 32832,
+      "scenario_id": "test-0087",
+      "seed": 30087,
+      "split": "test"
+    },
+    {
+      "exit_code": 0,
+      "fd": 0,
+      "length": 2,
+      "op": "read",
+      "outcomes": [
+        "error"
+      ],
+      "pointer": 33024,
+      "scenario_id": "test-0088",
+      "seed": 30088,
+      "split": "test"
+    },
+    {
+      "exit_code": 7,
+      "fd": 1,
+      "length": 16,
+      "op": "write",
+      "outcomes": [
+        "success"
+      ],
+      "pointer": 32768,
+      "scenario_id": "test-0089",
+      "seed": 30089,
+      "split": "test"
+    },
+    {
+      "exit_code": 1,
+      "fd": 1,
+      "length": 2,
+      "op": "close",
+      "outcomes": [
+        "error"
+      ],
+      "pointer": 32768,
+      "scenario_id": "test-0090",
+      "seed": 30090,
+      "split": "test"
+    },
+    {
+      "exit_code": 1,
+      "fd": 1,
+      "length": 2,
+      "op": "exit",
+      "outcomes": [
+        "success"
+      ],
+      "pointer": 32768,
+      "scenario_id": "test-0091",
+      "seed": 30091,
+      "split": "test"
+    },
+    {
+      "exit_code": 1,
+      "fd": 1,
+      "length": 16,
+      "op": "read",
+      "outcomes": [
+        "success"
+      ],
+      "pointer": 33024,
+      "scenario_id": "test-0092",
+      "seed": 30092,
+      "split": "test"
+    },
+    {
+      "exit_code": 0,
+      "fd": 0,
+      "length": 1,
+      "op": "write",
+      "outcomes": [
+        "error"
+      ],
+      "pointer": 32832,
+      "scenario_id": "test-0093",
+      "seed": 30093,
+      "split": "test"
+    },
+    {
+      "exit_code": 0,
+      "fd": 1,
+      "length": 8,
+      "op": "close",
+      "outcomes": [
+        "error"
+      ],
+      "pointer": 32832,
+      "scenario_id": "test-0094",
+      "seed": 30094,
+      "split": "test"
+    },
+    {
+      "exit_code": 0,
+      "fd": 99,
+      "length": 8,
+      "op": "exit",
+      "outcomes": [
+        "success"
+      ],
+      "pointer": 33024,
+      "scenario_id": "test-0095",
+      "seed": 30095,
+      "split": "test"
+    },
+    {
+      "exit_code": 0,
+      "fd": 1,
+      "length": 4,
+      "op": "read",
+      "outcomes": [
+        "eintr",
+        "success"
+      ],
+      "pointer": 32768,
+      "scenario_id": "test-0096",
+      "seed": 30096,
+      "split": "test"
+    },
+    {
+      "exit_code": 1,
+      "fd": 99,
+      "length": 16,
+      "op": "write",
+      "outcomes": [
+        "error"
+      ],
+      "pointer": 32768,
+      "scenario_id": "test-0097",
+      "seed": 30097,
+      "split": "test"
+    },
+    {
+      "exit_code": 0,
+      "fd": 3,
+      "length": 1,
+      "op": "close",
+      "outcomes": [
+        "error"
+      ],
+      "pointer": 32832,
+      "scenario_id": "test-0098",
+      "seed": 30098,
+      "split": "test"
+    },
+    {
+      "exit_code": 0,
+      "fd": 0,
+      "length": 1,
+      "op": "exit",
+      "outcomes": [
+        "success"
+      ],
+      "pointer": 33024,
+      "scenario_id": "test-0099",
+      "seed": 30099,
+      "split": "test"
+    },
+    {
+      "exit_code": 1,
+      "fd": 99,
+      "length": 4,
+      "op": "read",
+      "outcomes": [
+        "error"
+      ],
+      "pointer": 32832,
+      "scenario_id": "test-0100",
+      "seed": 30100,
+      "split": "test"
+    },
+    {
+      "exit_code": 0,
+      "fd": 3,
+      "length": 1,
+      "op": "write",
+      "outcomes": [
+        "eintr",
+        "success"
+      ],
+      "pointer": 32768,
+      "scenario_id": "test-0101",
+      "seed": 30101,
+      "split": "test"
+    },
+    {
+      "exit_code": 0,
+      "fd": 99,
+      "length": 4,
+      "op": "close",
+      "outcomes": [
+        "error"
+      ],
+      "pointer": 33024,
+      "scenario_id": "test-0102",
+      "seed": 30102,
+      "split": "test"
+    },
+    {
+      "exit_code": 0,
+      "fd": 1,
+      "length": 16,
+      "op": "exit",
+      "outcomes": [
+        "success"
+      ],
+      "pointer": 33024,
+      "scenario_id": "test-0103",
+      "seed": 30103,
+      "split": "test"
+    },
+    {
+      "exit_code": 0,
+      "fd": 1,
+      "length": 2,
+      "op": "read",
+      "outcomes": [
+        "error"
+      ],
+      "pointer": 33024,
+      "scenario_id": "test-0104",
+      "seed": 30104,
+      "split": "test"
+    },
+    {
+      "exit_code": 0,
+      "fd": 1,
+      "length": 4,
+      "op": "write",
+      "outcomes": [
+        "error"
+      ],
+      "pointer": 32768,
+      "scenario_id": "test-0105",
+      "seed": 30105,
+      "split": "test"
+    },
+    {
+      "exit_code": 0,
+      "fd": 99,
+      "length": 8,
+      "op": "close",
+      "outcomes": [
+        "error"
+      ],
+      "pointer": 33024,
+      "scenario_id": "test-0106",
+      "seed": 30106,
+      "split": "test"
+    },
+    {
+      "exit_code": 7,
+      "fd": 99,
+      "length": 4,
+      "op": "exit",
+      "outcomes": [
+        "success"
+      ],
+      "pointer": 32832,
+      "scenario_id": "test-0107",
+      "seed": 30107,
+      "split": "test"
+    },
+    {
+      "exit_code": 7,
+      "fd": 99,
+      "length": 8,
+      "op": "read",
+      "outcomes": [
+        "error"
+      ],
+      "pointer": 32768,
+      "scenario_id": "test-0108",
+      "seed": 30108,
+      "split": "test"
+    },
+    {
+      "exit_code": 0,
+      "fd": 1,
+      "length": 1,
+      "op": "write",
+      "outcomes": [
+        "success"
+      ],
+      "pointer": 32768,
+      "scenario_id": "test-0109",
+      "seed": 30109,
+      "split": "test"
+    },
+    {
+      "exit_code": 0,
+      "fd": 3,
+      "length": 4,
+      "op": "close",
+      "outcomes": [
+        "success"
+      ],
+      "pointer": 33024,
+      "scenario_id": "test-0110",
+      "seed": 30110,
+      "split": "test"
+    },
+    {
+      "exit_code": 0,
+      "fd": 99,
+      "length": 2,
+      "op": "exit",
+      "outcomes": [
+        "success"
+      ],
+      "pointer": 33024,
+      "scenario_id": "test-0111",
+      "seed": 30111,
+      "split": "test"
+    },
+    {
+      "exit_code": 7,
+      "fd": 99,
+      "length": 2,
+      "op": "read",
+      "outcomes": [
+        "error"
+      ],
+      "pointer": 32832,
+      "scenario_id": "test-0112",
+      "seed": 30112,
+      "split": "test"
+    },
+    {
+      "exit_code": 7,
+      "fd": 1,
+      "length": 1,
+      "op": "write",
+      "outcomes": [
+        "error"
+      ],
+      "pointer": 33024,
+      "scenario_id": "test-0113",
+      "seed": 30113,
+      "split": "test"
+    },
+    {
+      "exit_code": 7,
+      "fd": 0,
+      "length": 8,
+      "op": "close",
+      "outcomes": [
+        "error"
+      ],
+      "pointer": 32768,
+      "scenario_id": "test-0114",
+      "seed": 30114,
+      "split": "test"
+    },
+    {
+      "exit_code": 1,
+      "fd": 3,
+      "length": 1,
+      "op": "exit",
+      "outcomes": [
+        "success"
+      ],
+      "pointer": 32768,
+      "scenario_id": "test-0115",
+      "seed": 30115,
+      "split": "test"
+    },
+    {
+      "exit_code": 0,
+      "fd": 99,
+      "length": 1,
+      "op": "read",
+      "outcomes": [
+        "error"
+      ],
+      "pointer": 33024,
+      "scenario_id": "test-0116",
+      "seed": 30116,
+      "split": "test"
+    },
+    {
+      "exit_code": 1,
+      "fd": 99,
+      "length": 16,
+      "op": "write",
+      "outcomes": [
+        "error"
+      ],
+      "pointer": 32832,
+      "scenario_id": "test-0117",
+      "seed": 30117,
+      "split": "test"
+    },
+    {
+      "exit_code": 0,
+      "fd": 0,
+      "length": 8,
+      "op": "close",
+      "outcomes": [
+        "error"
+      ],
+      "pointer": 33024,
+      "scenario_id": "test-0118",
+      "seed": 30118,
+      "split": "test"
+    },
+    {
+      "exit_code": 7,
+      "fd": 0,
+      "length": 4,
+      "op": "exit",
+      "outcomes": [
+        "success"
+      ],
+      "pointer": 33024,
+      "scenario_id": "test-0119",
+      "seed": 30119,
+      "split": "test"
+    },
+    {
+      "exit_code": 1,
+      "fd": 99,
+      "length": 16,
+      "op": "read",
+      "outcomes": [
+        "error"
+      ],
+      "pointer": 32768,
+      "scenario_id": "test-0120",
+      "seed": 30120,
+      "split": "test"
+    },
+    {
+      "exit_code": 0,
+      "fd": 0,
+      "length": 8,
+      "op": "write",
+      "outcomes": [
+        "error"
+      ],
+      "pointer": 32768,
+      "scenario_id": "test-0121",
+      "seed": 30121,
+      "split": "test"
+    },
+    {
+      "exit_code": 0,
+      "fd": 1,
+      "length": 2,
+      "op": "close",
+      "outcomes": [
+        "error"
+      ],
+      "pointer": 32768,
+      "scenario_id": "test-0122",
+      "seed": 30122,
+      "split": "test"
+    },
+    {
+      "exit_code": 1,
+      "fd": 3,
+      "length": 2,
+      "op": "exit",
+      "outcomes": [
+        "success"
+      ],
+      "pointer": 32768,
+      "scenario_id": "test-0123",
+      "seed": 30123,
+      "split": "test"
+    },
+    {
+      "exit_code": 7,
+      "fd": 3,
+      "length": 16,
+      "op": "read",
+      "outcomes": [
+        "error"
+      ],
+      "pointer": 32768,
+      "scenario_id": "test-0124",
+      "seed": 30124,
+      "split": "test"
+    },
+    {
+      "exit_code": 0,
+      "fd": 1,
+      "length": 2,
+      "op": "write",
+      "outcomes": [
+        "partial",
+        "success"
+      ],
+      "pointer": 32832,
+      "scenario_id": "test-0125",
+      "seed": 30125,
+      "split": "test"
+    },
+    {
+      "exit_code": 1,
+      "fd": 3,
+      "length": 8,
+      "op": "close",
+      "outcomes": [
+        "success"
+      ],
+      "pointer": 33024,
+      "scenario_id": "test-0126",
+      "seed": 30126,
+      "split": "test"
+    },
+    {
+      "exit_code": 7,
+      "fd": 3,
+      "length": 1,
+      "op": "exit",
+      "outcomes": [
+        "success"
+      ],
+      "pointer": 32832,
+      "scenario_id": "test-0127",
+      "seed": 30127,
+      "split": "test"
+    }
+  ],
+  "train": [
+    {
+      "exit_code": 1,
+      "fd": 99,
+      "length": 8,
+      "op": "read",
+      "outcomes": [
+        "error"
+      ],
+      "pointer": 32768,
+      "scenario_id": "train-0000",
+      "seed": 10000,
+      "split": "train"
+    },
+    {
+      "exit_code": 0,
+      "fd": 0,
+      "length": 8,
+      "op": "write",
+      "outcomes": [
+        "error"
+      ],
+      "pointer": 32768,
+      "scenario_id": "train-0001",
+      "seed": 10001,
+      "split": "train"
+    },
+    {
+      "exit_code": 0,
+      "fd": 1,
+      "length": 2,
+      "op": "close",
+      "outcomes": [
+        "error"
+      ],
+      "pointer": 32832,
+      "scenario_id": "train-0002",
+      "seed": 10002,
+      "split": "train"
+    },
+    {
+      "exit_code": 0,
+      "fd": 0,
+      "length": 8,
+      "op": "exit",
+      "outcomes": [
+        "success"
+      ],
+      "pointer": 32768,
+      "scenario_id": "train-0003",
+      "seed": 10003,
+      "split": "train"
+    },
+    {
+      "exit_code": 7,
+      "fd": 0,
+      "length": 16,
+      "op": "read",
+      "outcomes": [
+        "success"
+      ],
+      "pointer": 33024,
+      "scenario_id": "train-0004",
+      "seed": 10004,
+      "split": "train"
+    },
+    {
+      "exit_code": 0,
+      "fd": 1,
+      "length": 8,
+      "op": "write",
+      "outcomes": [
+        "eintr",
+        "success"
+      ],
+      "pointer": 32768,
+      "scenario_id": "train-0005",
+      "seed": 10005,
+      "split": "train"
+    },
+    {
+      "exit_code": 1,
+      "fd": 1,
+      "length": 16,
+      "op": "close",
+      "outcomes": [
+        "success"
+      ],
+      "pointer": 32768,
+      "scenario_id": "train-0006",
+      "seed": 10006,
+      "split": "train"
+    },
+    {
+      "exit_code": 0,
+      "fd": 1,
+      "length": 16,
+      "op": "exit",
+      "outcomes": [
+        "success"
+      ],
+      "pointer": 32832,
+      "scenario_id": "train-0007",
+      "seed": 10007,
+      "split": "train"
+    },
+    {
+      "exit_code": 7,
+      "fd": 3,
+      "length": 2,
+      "op": "read",
+      "outcomes": [
+        "eintr",
+        "success"
+      ],
+      "pointer": 32768,
+      "scenario_id": "train-0008",
+      "seed": 10008,
+      "split": "train"
+    },
+    {
+      "exit_code": 0,
+      "fd": 99,
+      "length": 16,
+      "op": "write",
+      "outcomes": [
+        "error"
+      ],
+      "pointer": 32832,
+      "scenario_id": "train-0009",
+      "seed": 10009,
+      "split": "train"
+    },
+    {
+      "exit_code": 0,
+      "fd": 3,
+      "length": 16,
+      "op": "close",
+      "outcomes": [
+        "success"
+      ],
+      "pointer": 32832,
+      "scenario_id": "train-0010",
+      "seed": 10010,
+      "split": "train"
+    },
+    {
+      "exit_code": 0,
+      "fd": 1,
+      "length": 4,
+      "op": "exit",
+      "outcomes": [
+        "success"
+      ],
+      "pointer": 32768,
+      "scenario_id": "train-0011",
+      "seed": 10011,
+      "split": "train"
+    },
+    {
+      "exit_code": 1,
+      "fd": 1,
+      "length": 8,
+      "op": "read",
+      "outcomes": [
+        "error"
+      ],
+      "pointer": 32832,
+      "scenario_id": "train-0012",
+      "seed": 10012,
+      "split": "train"
+    },
+    {
+      "exit_code": 0,
+      "fd": 1,
+      "length": 2,
+      "op": "write",
+      "outcomes": [
+        "eintr",
+        "success"
+      ],
+      "pointer": 32832,
+      "scenario_id": "train-0013",
+      "seed": 10013,
+      "split": "train"
+    },
+    {
+      "exit_code": 0,
+      "fd": 0,
+      "length": 8,
+      "op": "close",
+      "outcomes": [
+        "error"
+      ],
+      "pointer": 32768,
+      "scenario_id": "train-0014",
+      "seed": 10014,
+      "split": "train"
+    },
+    {
+      "exit_code": 0,
+      "fd": 3,
+      "length": 1,
+      "op": "exit",
+      "outcomes": [
+        "success"
+      ],
+      "pointer": 32768,
+      "scenario_id": "train-0015",
+      "seed": 10015,
+      "split": "train"
+    },
+    {
+      "exit_code": 0,
+      "fd": 99,
+      "length": 4,
+      "op": "read",
+      "outcomes": [
+        "error"
+      ],
+      "pointer": 33024,
+      "scenario_id": "train-0016",
+      "seed": 10016,
+      "split": "train"
+    },
+    {
+      "exit_code": 0,
+      "fd": 0,
+      "length": 16,
+      "op": "write",
+      "outcomes": [
+        "error"
+      ],
+      "pointer": 32832,
+      "scenario_id": "train-0017",
+      "seed": 10017,
+      "split": "train"
+    },
+    {
+      "exit_code": 7,
+      "fd": 99,
+      "length": 4,
+      "op": "close",
+      "outcomes": [
+        "error"
+      ],
+      "pointer": 32832,
+      "scenario_id": "train-0018",
+      "seed": 10018,
+      "split": "train"
+    },
+    {
+      "exit_code": 7,
+      "fd": 99,
+      "length": 16,
+      "op": "exit",
+      "outcomes": [
+        "success"
+      ],
+      "pointer": 32832,
+      "scenario_id": "train-0019",
+      "seed": 10019,
+      "split": "train"
+    },
+    {
+      "exit_code": 1,
+      "fd": 99,
+      "length": 2,
+      "op": "read",
+      "outcomes": [
+        "error"
+      ],
+      "pointer": 32832,
+      "scenario_id": "train-0020",
+      "seed": 10020,
+      "split": "train"
+    },
+    {
+      "exit_code": 1,
+      "fd": 0,
+      "length": 8,
+      "op": "write",
+      "outcomes": [
+        "eintr",
+        "success"
+      ],
+      "pointer": 32768,
+      "scenario_id": "train-0021",
+      "seed": 10021,
+      "split": "train"
+    },
+    {
+      "exit_code": 0,
+      "fd": 1,
+      "length": 8,
+      "op": "close",
+      "outcomes": [
+        "success"
+      ],
+      "pointer": 32832,
+      "scenario_id": "train-0022",
+      "seed": 10022,
+      "split": "train"
+    },
+    {
+      "exit_code": 7,
+      "fd": 3,
+      "length": 8,
+      "op": "exit",
+      "outcomes": [
+        "success"
+      ],
+      "pointer": 33024,
+      "scenario_id": "train-0023",
+      "seed": 10023,
+      "split": "train"
+    },
+    {
+      "exit_code": 1,
+      "fd": 3,
+      "length": 4,
+      "op": "read",
+      "outcomes": [
+        "eintr",
+        "success"
+      ],
+      "pointer": 33024,
+      "scenario_id": "train-0024",
+      "seed": 10024,
+      "split": "train"
+    },
+    {
+      "exit_code": 0,
+      "fd": 3,
+      "length": 16,
+      "op": "write",
+      "outcomes": [
+        "success"
+      ],
+      "pointer": 32832,
+      "scenario_id": "train-0025",
+      "seed": 10025,
+      "split": "train"
+    },
+    {
+      "exit_code": 0,
+      "fd": 0,
+      "length": 2,
+      "op": "close",
+      "outcomes": [
+        "error"
+      ],
+      "pointer": 32832,
+      "scenario_id": "train-0026",
+      "seed": 10026,
+      "split": "train"
+    },
+    {
+      "exit_code": 0,
+      "fd": 1,
+      "length": 16,
+      "op": "exit",
+      "outcomes": [
+        "success"
+      ],
+      "pointer": 32832,
+      "scenario_id": "train-0027",
+      "seed": 10027,
+      "split": "train"
+    },
+    {
+      "exit_code": 1,
+      "fd": 3,
+      "length": 4,
+      "op": "read",
+      "outcomes": [
+        "error"
+      ],
+      "pointer": 33024,
+      "scenario_id": "train-0028",
+      "seed": 10028,
+      "split": "train"
+    },
+    {
+      "exit_code": 1,
+      "fd": 1,
+      "length": 16,
+      "op": "write",
+      "outcomes": [
+        "partial",
+        "success"
+      ],
+      "pointer": 32768,
+      "scenario_id": "train-0029",
+      "seed": 10029,
+      "split": "train"
+    },
+    {
+      "exit_code": 7,
+      "fd": 3,
+      "length": 16,
+      "op": "close",
+      "outcomes": [
+        "eintr"
+      ],
+      "pointer": 32768,
+      "scenario_id": "train-0030",
+      "seed": 10030,
+      "split": "train"
+    },
+    {
+      "exit_code": 1,
+      "fd": 1,
+      "length": 1,
+      "op": "exit",
+      "outcomes": [
+        "success"
+      ],
+      "pointer": 33024,
+      "scenario_id": "train-0031",
+      "seed": 10031,
+      "split": "train"
+    },
+    {
+      "exit_code": 7,
+      "fd": 1,
+      "length": 1,
+      "op": "read",
+      "outcomes": [
+        "partial"
+      ],
+      "pointer": 32832,
+      "scenario_id": "train-0032",
+      "seed": 10032,
+      "split": "train"
+    },
+    {
+      "exit_code": 1,
+      "fd": 3,
+      "length": 8,
+      "op": "write",
+      "outcomes": [
+        "eintr",
+        "success"
+      ],
+      "pointer": 32832,
+      "scenario_id": "train-0033",
+      "seed": 10033,
+      "split": "train"
+    },
+    {
+      "exit_code": 7,
+      "fd": 1,
+      "length": 2,
+      "op": "close",
+      "outcomes": [
+        "error"
+      ],
+      "pointer": 32832,
+      "scenario_id": "train-0034",
+      "seed": 10034,
+      "split": "train"
+    },
+    {
+      "exit_code": 7,
+      "fd": 1,
+      "length": 1,
+      "op": "exit",
+      "outcomes": [
+        "success"
+      ],
+      "pointer": 32832,
+      "scenario_id": "train-0035",
+      "seed": 10035,
+      "split": "train"
+    },
+    {
+      "exit_code": 1,
+      "fd": 99,
+      "length": 8,
+      "op": "read",
+      "outcomes": [
+        "error"
+      ],
+      "pointer": 32768,
+      "scenario_id": "train-0036",
+      "seed": 10036,
+      "split": "train"
+    },
+    {
+      "exit_code": 7,
+      "fd": 0,
+      "length": 4,
+      "op": "write",
+      "outcomes": [
+        "success"
+      ],
+      "pointer": 33024,
+      "scenario_id": "train-0037",
+      "seed": 10037,
+      "split": "train"
+    },
+    {
+      "exit_code": 7,
+      "fd": 0,
+      "length": 16,
+      "op": "close",
+      "outcomes": [
+        "eintr"
+      ],
+      "pointer": 32832,
+      "scenario_id": "train-0038",
+      "seed": 10038,
+      "split": "train"
+    },
+    {
+      "exit_code": 0,
+      "fd": 99,
+      "length": 8,
+      "op": "exit",
+      "outcomes": [
+        "success"
+      ],
+      "pointer": 32768,
+      "scenario_id": "train-0039",
+      "seed": 10039,
+      "split": "train"
+    },
+    {
+      "exit_code": 1,
+      "fd": 1,
+      "length": 2,
+      "op": "read",
+      "outcomes": [
+        "eintr",
+        "success"
+      ],
+      "pointer": 33024,
+      "scenario_id": "train-0040",
+      "seed": 10040,
+      "split": "train"
+    },
+    {
+      "exit_code": 1,
+      "fd": 0,
+      "length": 8,
+      "op": "write",
+      "outcomes": [
+        "eintr",
+        "success"
+      ],
+      "pointer": 32768,
+      "scenario_id": "train-0041",
+      "seed": 10041,
+      "split": "train"
+    },
+    {
+      "exit_code": 1,
+      "fd": 0,
+      "length": 2,
+      "op": "close",
+      "outcomes": [
+        "error"
+      ],
+      "pointer": 32768,
+      "scenario_id": "train-0042",
+      "seed": 10042,
+      "split": "train"
+    },
+    {
+      "exit_code": 0,
+      "fd": 0,
+      "length": 2,
+      "op": "exit",
+      "outcomes": [
+        "success"
+      ],
+      "pointer": 32832,
+      "scenario_id": "train-0043",
+      "seed": 10043,
+      "split": "train"
+    },
+    {
+      "exit_code": 0,
+      "fd": 1,
+      "length": 8,
+      "op": "read",
+      "outcomes": [
+        "error"
+      ],
+      "pointer": 33024,
+      "scenario_id": "train-0044",
+      "seed": 10044,
+      "split": "train"
+    },
+    {
+      "exit_code": 0,
+      "fd": 3,
+      "length": 1,
+      "op": "write",
+      "outcomes": [
+        "success"
+      ],
+      "pointer": 32768,
+      "scenario_id": "train-0045",
+      "seed": 10045,
+      "split": "train"
+    },
+    {
+      "exit_code": 1,
+      "fd": 3,
+      "length": 4,
+      "op": "close",
+      "outcomes": [
+        "success"
+      ],
+      "pointer": 32832,
+      "scenario_id": "train-0046",
+      "seed": 10046,
+      "split": "train"
+    },
+    {
+      "exit_code": 0,
+      "fd": 1,
+      "length": 2,
+      "op": "exit",
+      "outcomes": [
+        "success"
+      ],
+      "pointer": 33024,
+      "scenario_id": "train-0047",
+      "seed": 10047,
+      "split": "train"
+    },
+    {
+      "exit_code": 7,
+      "fd": 3,
+      "length": 1,
+      "op": "read",
+      "outcomes": [
+        "error"
+      ],
+      "pointer": 32832,
+      "scenario_id": "train-0048",
+      "seed": 10048,
+      "split": "train"
+    },
+    {
+      "exit_code": 0,
+      "fd": 1,
+      "length": 1,
+      "op": "write",
+      "outcomes": [
+        "eintr",
+        "success"
+      ],
+      "pointer": 33024,
+      "scenario_id": "train-0049",
+      "seed": 10049,
+      "split": "train"
+    },
+    {
+      "exit_code": 1,
+      "fd": 99,
+      "length": 8,
+      "op": "close",
+      "outcomes": [
+        "error"
+      ],
+      "pointer": 32832,
+      "scenario_id": "train-0050",
+      "seed": 10050,
+      "split": "train"
+    },
+    {
+      "exit_code": 1,
+      "fd": 99,
+      "length": 16,
+      "op": "exit",
+      "outcomes": [
+        "success"
+      ],
+      "pointer": 33024,
+      "scenario_id": "train-0051",
+      "seed": 10051,
+      "split": "train"
+    },
+    {
+      "exit_code": 1,
+      "fd": 0,
+      "length": 2,
+      "op": "read",
+      "outcomes": [
+        "success"
+      ],
+      "pointer": 32768,
+      "scenario_id": "train-0052",
+      "seed": 10052,
+      "split": "train"
+    },
+    {
+      "exit_code": 0,
+      "fd": 1,
+      "length": 2,
+      "op": "write",
+      "outcomes": [
+        "partial",
+        "success"
+      ],
+      "pointer": 33024,
+      "scenario_id": "train-0053",
+      "seed": 10053,
+      "split": "train"
+    },
+    {
+      "exit_code": 1,
+      "fd": 1,
+      "length": 1,
+      "op": "close",
+      "outcomes": [
+        "success"
+      ],
+      "pointer": 32832,
+      "scenario_id": "train-0054",
+      "seed": 10054,
+      "split": "train"
+    },
+    {
+      "exit_code": 1,
+      "fd": 1,
+      "length": 8,
+      "op": "exit",
+      "outcomes": [
+        "success"
+      ],
+      "pointer": 32768,
+      "scenario_id": "train-0055",
+      "seed": 10055,
+      "split": "train"
+    },
+    {
+      "exit_code": 7,
+      "fd": 1,
+      "length": 8,
+      "op": "read",
+      "outcomes": [
+        "success"
+      ],
+      "pointer": 32832,
+      "scenario_id": "train-0056",
+      "seed": 10056,
+      "split": "train"
+    },
+    {
+      "exit_code": 7,
+      "fd": 99,
+      "length": 4,
+      "op": "write",
+      "outcomes": [
+        "error"
+      ],
+      "pointer": 33024,
+      "scenario_id": "train-0057",
+      "seed": 10057,
+      "split": "train"
+    },
+    {
+      "exit_code": 1,
+      "fd": 99,
+      "length": 8,
+      "op": "close",
+      "outcomes": [
+        "error"
+      ],
+      "pointer": 33024,
+      "scenario_id": "train-0058",
+      "seed": 10058,
+      "split": "train"
+    },
+    {
+      "exit_code": 7,
+      "fd": 0,
+      "length": 4,
+      "op": "exit",
+      "outcomes": [
+        "success"
+      ],
+      "pointer": 33024,
+      "scenario_id": "train-0059",
+      "seed": 10059,
+      "split": "train"
+    },
+    {
+      "exit_code": 1,
+      "fd": 0,
+      "length": 16,
+      "op": "read",
+      "outcomes": [
+        "eintr",
+        "success"
+      ],
+      "pointer": 33024,
+      "scenario_id": "train-0060",
+      "seed": 10060,
+      "split": "train"
+    },
+    {
+      "exit_code": 7,
+      "fd": 99,
+      "length": 16,
+      "op": "write",
+      "outcomes": [
+        "error"
+      ],
+      "pointer": 32832,
+      "scenario_id": "train-0061",
+      "seed": 10061,
+      "split": "train"
+    },
+    {
+      "exit_code": 1,
+      "fd": 1,
+      "length": 2,
+      "op": "close",
+      "outcomes": [
+        "success"
+      ],
+      "pointer": 32768,
+      "scenario_id": "train-0062",
+      "seed": 10062,
+      "split": "train"
+    },
+    {
+      "exit_code": 0,
+      "fd": 0,
+      "length": 1,
+      "op": "exit",
+      "outcomes": [
+        "success"
+      ],
+      "pointer": 33024,
+      "scenario_id": "train-0063",
+      "seed": 10063,
+      "split": "train"
+    },
+    {
+      "exit_code": 1,
+      "fd": 0,
+      "length": 1,
+      "op": "read",
+      "outcomes": [
+        "error"
+      ],
+      "pointer": 33024,
+      "scenario_id": "train-0064",
+      "seed": 10064,
+      "split": "train"
+    },
+    {
+      "exit_code": 7,
+      "fd": 0,
+      "length": 1,
+      "op": "write",
+      "outcomes": [
+        "eintr",
+        "success"
+      ],
+      "pointer": 32832,
+      "scenario_id": "train-0065",
+      "seed": 10065,
+      "split": "train"
+    },
+    {
+      "exit_code": 7,
+      "fd": 3,
+      "length": 8,
+      "op": "close",
+      "outcomes": [
+        "error"
+      ],
+      "pointer": 33024,
+      "scenario_id": "train-0066",
+      "seed": 10066,
+      "split": "train"
+    },
+    {
+      "exit_code": 1,
+      "fd": 99,
+      "length": 8,
+      "op": "exit",
+      "outcomes": [
+        "success"
+      ],
+      "pointer": 32832,
+      "scenario_id": "train-0067",
+      "seed": 10067,
+      "split": "train"
+    },
+    {
+      "exit_code": 1,
+      "fd": 3,
+      "length": 8,
+      "op": "read",
+      "outcomes": [
+        "eintr",
+        "success"
+      ],
+      "pointer": 32768,
+      "scenario_id": "train-0068",
+      "seed": 10068,
+      "split": "train"
+    },
+    {
+      "exit_code": 1,
+      "fd": 3,
+      "length": 1,
+      "op": "write",
+      "outcomes": [
+        "eintr",
+        "success"
+      ],
+      "pointer": 33024,
+      "scenario_id": "train-0069",
+      "seed": 10069,
+      "split": "train"
+    },
+    {
+      "exit_code": 1,
+      "fd": 1,
+      "length": 4,
+      "op": "close",
+      "outcomes": [
+        "eintr"
+      ],
+      "pointer": 32832,
+      "scenario_id": "train-0070",
+      "seed": 10070,
+      "split": "train"
+    },
+    {
+      "exit_code": 1,
+      "fd": 1,
+      "length": 1,
+      "op": "exit",
+      "outcomes": [
+        "success"
+      ],
+      "pointer": 33024,
+      "scenario_id": "train-0071",
+      "seed": 10071,
+      "split": "train"
+    },
+    {
+      "exit_code": 7,
+      "fd": 99,
+      "length": 16,
+      "op": "read",
+      "outcomes": [
+        "error"
+      ],
+      "pointer": 33024,
+      "scenario_id": "train-0072",
+      "seed": 10072,
+      "split": "train"
+    },
+    {
+      "exit_code": 0,
+      "fd": 0,
+      "length": 2,
+      "op": "write",
+      "outcomes": [
+        "partial",
+        "success"
+      ],
+      "pointer": 32768,
+      "scenario_id": "train-0073",
+      "seed": 10073,
+      "split": "train"
+    },
+    {
+      "exit_code": 7,
+      "fd": 3,
+      "length": 8,
+      "op": "close",
+      "outcomes": [
+        "eintr"
+      ],
+      "pointer": 33024,
+      "scenario_id": "train-0074",
+      "seed": 10074,
+      "split": "train"
+    },
+    {
+      "exit_code": 7,
+      "fd": 3,
+      "length": 16,
+      "op": "exit",
+      "outcomes": [
+        "success"
+      ],
+      "pointer": 32768,
+      "scenario_id": "train-0075",
+      "seed": 10075,
+      "split": "train"
+    },
+    {
+      "exit_code": 1,
+      "fd": 1,
+      "length": 1,
+      "op": "read",
+      "outcomes": [
+        "eintr",
+        "success"
+      ],
+      "pointer": 32768,
+      "scenario_id": "train-0076",
+      "seed": 10076,
+      "split": "train"
+    },
+    {
+      "exit_code": 7,
+      "fd": 99,
+      "length": 1,
+      "op": "write",
+      "outcomes": [
+        "error"
+      ],
+      "pointer": 32768,
+      "scenario_id": "train-0077",
+      "seed": 10077,
+      "split": "train"
+    },
+    {
+      "exit_code": 1,
+      "fd": 0,
+      "length": 16,
+      "op": "close",
+      "outcomes": [
+        "error"
+      ],
+      "pointer": 32832,
+      "scenario_id": "train-0078",
+      "seed": 10078,
+      "split": "train"
+    },
+    {
+      "exit_code": 0,
+      "fd": 3,
+      "length": 8,
+      "op": "exit",
+      "outcomes": [
+        "success"
+      ],
+      "pointer": 32832,
+      "scenario_id": "train-0079",
+      "seed": 10079,
+      "split": "train"
+    },
+    {
+      "exit_code": 7,
+      "fd": 99,
+      "length": 1,
+      "op": "read",
+      "outcomes": [
+        "error"
+      ],
+      "pointer": 32832,
+      "scenario_id": "train-0080",
+      "seed": 10080,
+      "split": "train"
+    },
+    {
+      "exit_code": 0,
+      "fd": 3,
+      "length": 8,
+      "op": "write",
+      "outcomes": [
+        "success"
+      ],
+      "pointer": 32768,
+      "scenario_id": "train-0081",
+      "seed": 10081,
+      "split": "train"
+    },
+    {
+      "exit_code": 7,
+      "fd": 1,
+      "length": 2,
+      "op": "close",
+      "outcomes": [
+        "success"
+      ],
+      "pointer": 33024,
+      "scenario_id": "train-0082",
+      "seed": 10082,
+      "split": "train"
+    },
+    {
+      "exit_code": 1,
+      "fd": 0,
+      "length": 2,
+      "op": "exit",
+      "outcomes": [
+        "success"
+      ],
+      "pointer": 33024,
+      "scenario_id": "train-0083",
+      "seed": 10083,
+      "split": "train"
+    },
+    {
+      "exit_code": 0,
+      "fd": 3,
+      "length": 1,
+      "op": "read",
+      "outcomes": [
+        "error"
+      ],
+      "pointer": 32768,
+      "scenario_id": "train-0084",
+      "seed": 10084,
+      "split": "train"
+    },
+    {
+      "exit_code": 0,
+      "fd": 0,
+      "length": 16,
+      "op": "write",
+      "outcomes": [
+        "partial",
+        "success"
+      ],
+      "pointer": 32832,
+      "scenario_id": "train-0085",
+      "seed": 10085,
+      "split": "train"
+    },
+    {
+      "exit_code": 0,
+      "fd": 0,
+      "length": 2,
+      "op": "close",
+      "outcomes": [
+        "error"
+      ],
+      "pointer": 32768,
+      "scenario_id": "train-0086",
+      "seed": 10086,
+      "split": "train"
+    },
+    {
+      "exit_code": 0,
+      "fd": 1,
+      "length": 1,
+      "op": "exit",
+      "outcomes": [
+        "success"
+      ],
+      "pointer": 32832,
+      "scenario_id": "train-0087",
+      "seed": 10087,
+      "split": "train"
+    },
+    {
+      "exit_code": 7,
+      "fd": 0,
+      "length": 2,
+      "op": "read",
+      "outcomes": [
+        "partial"
+      ],
+      "pointer": 32832,
+      "scenario_id": "train-0088",
+      "seed": 10088,
+      "split": "train"
+    },
+    {
+      "exit_code": 0,
+      "fd": 0,
+      "length": 2,
+      "op": "write",
+      "outcomes": [
+        "eintr",
+        "success"
+      ],
+      "pointer": 32768,
+      "scenario_id": "train-0089",
+      "seed": 10089,
+      "split": "train"
+    },
+    {
+      "exit_code": 1,
+      "fd": 99,
+      "length": 4,
+      "op": "close",
+      "outcomes": [
+        "error"
+      ],
+      "pointer": 32832,
+      "scenario_id": "train-0090",
+      "seed": 10090,
+      "split": "train"
+    },
+    {
+      "exit_code": 7,
+      "fd": 3,
+      "length": 2,
+      "op": "exit",
+      "outcomes": [
+        "success"
+      ],
+      "pointer": 32768,
+      "scenario_id": "train-0091",
+      "seed": 10091,
+      "split": "train"
+    },
+    {
+      "exit_code": 1,
+      "fd": 1,
+      "length": 2,
+      "op": "read",
+      "outcomes": [
+        "partial"
+      ],
+      "pointer": 32832,
+      "scenario_id": "train-0092",
+      "seed": 10092,
+      "split": "train"
+    },
+    {
+      "exit_code": 1,
+      "fd": 1,
+      "length": 8,
+      "op": "write",
+      "outcomes": [
+        "partial",
+        "success"
+      ],
+      "pointer": 32832,
+      "scenario_id": "train-0093",
+      "seed": 10093,
+      "split": "train"
+    },
+    {
+      "exit_code": 7,
+      "fd": 1,
+      "length": 1,
+      "op": "close",
+      "outcomes": [
+        "error"
+      ],
+      "pointer": 32832,
+      "scenario_id": "train-0094",
+      "seed": 10094,
+      "split": "train"
+    },
+    {
+      "exit_code": 1,
+      "fd": 0,
+      "length": 16,
+      "op": "exit",
+      "outcomes": [
+        "success"
+      ],
+      "pointer": 32832,
+      "scenario_id": "train-0095",
+      "seed": 10095,
+      "split": "train"
+    },
+    {
+      "exit_code": 0,
+      "fd": 99,
+      "length": 8,
+      "op": "read",
+      "outcomes": [
+        "error"
+      ],
+      "pointer": 33024,
+      "scenario_id": "train-0096",
+      "seed": 10096,
+      "split": "train"
+    },
+    {
+      "exit_code": 7,
+      "fd": 99,
+      "length": 16,
+      "op": "write",
+      "outcomes": [
+        "error"
+      ],
+      "pointer": 33024,
+      "scenario_id": "train-0097",
+      "seed": 10097,
+      "split": "train"
+    },
+    {
+      "exit_code": 1,
+      "fd": 3,
+      "length": 2,
+      "op": "close",
+      "outcomes": [
+        "success"
+      ],
+      "pointer": 32832,
+      "scenario_id": "train-0098",
+      "seed": 10098,
+      "split": "train"
+    },
+    {
+      "exit_code": 7,
+      "fd": 3,
+      "length": 16,
+      "op": "exit",
+      "outcomes": [
+        "success"
+      ],
+      "pointer": 32768,
+      "scenario_id": "train-0099",
+      "seed": 10099,
+      "split": "train"
+    },
+    {
+      "exit_code": 7,
+      "fd": 1,
+      "length": 4,
+      "op": "read",
+      "outcomes": [
+        "success"
+      ],
+      "pointer": 33024,
+      "scenario_id": "train-0100",
+      "seed": 10100,
+      "split": "train"
+    },
+    {
+      "exit_code": 0,
+      "fd": 1,
+      "length": 1,
+      "op": "write",
+      "outcomes": [
+        "error"
+      ],
+      "pointer": 32832,
+      "scenario_id": "train-0101",
+      "seed": 10101,
+      "split": "train"
+    },
+    {
+      "exit_code": 7,
+      "fd": 1,
+      "length": 8,
+      "op": "close",
+      "outcomes": [
+        "success"
+      ],
+      "pointer": 32768,
+      "scenario_id": "train-0102",
+      "seed": 10102,
+      "split": "train"
+    },
+    {
+      "exit_code": 1,
+      "fd": 99,
+      "length": 2,
+      "op": "exit",
+      "outcomes": [
+        "success"
+      ],
+      "pointer": 33024,
+      "scenario_id": "train-0103",
+      "seed": 10103,
+      "split": "train"
+    },
+    {
+      "exit_code": 1,
+      "fd": 0,
+      "length": 4,
+      "op": "read",
+      "outcomes": [
+        "error"
+      ],
+      "pointer": 32832,
+      "scenario_id": "train-0104",
+      "seed": 10104,
+      "split": "train"
+    },
+    {
+      "exit_code": 7,
+      "fd": 99,
+      "length": 4,
+      "op": "write",
+      "outcomes": [
+        "error"
+      ],
+      "pointer": 32768,
+      "scenario_id": "train-0105",
+      "seed": 10105,
+      "split": "train"
+    },
+    {
+      "exit_code": 7,
+      "fd": 99,
+      "length": 8,
+      "op": "close",
+      "outcomes": [
+        "error"
+      ],
+      "pointer": 32768,
+      "scenario_id": "train-0106",
+      "seed": 10106,
+      "split": "train"
+    },
+    {
+      "exit_code": 7,
+      "fd": 0,
+      "length": 8,
+      "op": "exit",
+      "outcomes": [
+        "success"
+      ],
+      "pointer": 32768,
+      "scenario_id": "train-0107",
+      "seed": 10107,
+      "split": "train"
+    },
+    {
+      "exit_code": 0,
+      "fd": 0,
+      "length": 2,
+      "op": "read",
+      "outcomes": [
+        "success"
+      ],
+      "pointer": 32832,
+      "scenario_id": "train-0108",
+      "seed": 10108,
+      "split": "train"
+    },
+    {
+      "exit_code": 7,
+      "fd": 3,
+      "length": 16,
+      "op": "write",
+      "outcomes": [
+        "eintr",
+        "success"
+      ],
+      "pointer": 32832,
+      "scenario_id": "train-0109",
+      "seed": 10109,
+      "split": "train"
+    },
+    {
+      "exit_code": 7,
+      "fd": 0,
+      "length": 2,
+      "op": "close",
+      "outcomes": [
+        "eintr"
+      ],
+      "pointer": 32768,
+      "scenario_id": "train-0110",
+      "seed": 10110,
+      "split": "train"
+    },
+    {
+      "exit_code": 0,
+      "fd": 0,
+      "length": 4,
+      "op": "exit",
+      "outcomes": [
+        "success"
+      ],
+      "pointer": 32768,
+      "scenario_id": "train-0111",
+      "seed": 10111,
+      "split": "train"
+    },
+    {
+      "exit_code": 1,
+      "fd": 0,
+      "length": 8,
+      "op": "read",
+      "outcomes": [
+        "error"
+      ],
+      "pointer": 33024,
+      "scenario_id": "train-0112",
+      "seed": 10112,
+      "split": "train"
+    },
+    {
+      "exit_code": 7,
+      "fd": 99,
+      "length": 1,
+      "op": "write",
+      "outcomes": [
+        "error"
+      ],
+      "pointer": 33024,
+      "scenario_id": "train-0113",
+      "seed": 10113,
+      "split": "train"
+    },
+    {
+      "exit_code": 7,
+      "fd": 3,
+      "length": 4,
+      "op": "close",
+      "outcomes": [
+        "eintr"
+      ],
+      "pointer": 32832,
+      "scenario_id": "train-0114",
+      "seed": 10114,
+      "split": "train"
+    },
+    {
+      "exit_code": 7,
+      "fd": 1,
+      "length": 1,
+      "op": "exit",
+      "outcomes": [
+        "success"
+      ],
+      "pointer": 32832,
+      "scenario_id": "train-0115",
+      "seed": 10115,
+      "split": "train"
+    },
+    {
+      "exit_code": 1,
+      "fd": 0,
+      "length": 4,
+      "op": "read",
+      "outcomes": [
+        "error"
+      ],
+      "pointer": 32768,
+      "scenario_id": "train-0116",
+      "seed": 10116,
+      "split": "train"
+    },
+    {
+      "exit_code": 7,
+      "fd": 99,
+      "length": 4,
+      "op": "write",
+      "outcomes": [
+        "error"
+      ],
+      "pointer": 33024,
+      "scenario_id": "train-0117",
+      "seed": 10117,
+      "split": "train"
+    },
+    {
+      "exit_code": 1,
+      "fd": 0,
+      "length": 16,
+      "op": "close",
+      "outcomes": [
+        "eintr"
+      ],
+      "pointer": 33024,
+      "scenario_id": "train-0118",
+      "seed": 10118,
+      "split": "train"
+    },
+    {
+      "exit_code": 1,
+      "fd": 1,
+      "length": 2,
+      "op": "exit",
+      "outcomes": [
+        "success"
+      ],
+      "pointer": 32768,
+      "scenario_id": "train-0119",
+      "seed": 10119,
+      "split": "train"
+    },
+    {
+      "exit_code": 7,
+      "fd": 0,
+      "length": 1,
+      "op": "read",
+      "outcomes": [
+        "error"
+      ],
+      "pointer": 33024,
+      "scenario_id": "train-0120",
+      "seed": 10120,
+      "split": "train"
+    },
+    {
+      "exit_code": 7,
+      "fd": 3,
+      "length": 2,
+      "op": "write",
+      "outcomes": [
+        "partial",
+        "success"
+      ],
+      "pointer": 32768,
+      "scenario_id": "train-0121",
+      "seed": 10121,
+      "split": "train"
+    },
+    {
+      "exit_code": 1,
+      "fd": 99,
+      "length": 16,
+      "op": "close",
+      "outcomes": [
+        "error"
+      ],
+      "pointer": 33024,
+      "scenario_id": "train-0122",
+      "seed": 10122,
+      "split": "train"
+    },
+    {
+      "exit_code": 1,
+      "fd": 1,
+      "length": 4,
+      "op": "exit",
+      "outcomes": [
+        "success"
+      ],
+      "pointer": 33024,
+      "scenario_id": "train-0123",
+      "seed": 10123,
+      "split": "train"
+    },
+    {
+      "exit_code": 0,
+      "fd": 0,
+      "length": 16,
+      "op": "read",
+      "outcomes": [
+        "partial"
+      ],
+      "pointer": 32832,
+      "scenario_id": "train-0124",
+      "seed": 10124,
+      "split": "train"
+    },
+    {
+      "exit_code": 7,
+      "fd": 0,
+      "length": 8,
+      "op": "write",
+      "outcomes": [
+        "partial",
+        "success"
+      ],
+      "pointer": 33024,
+      "scenario_id": "train-0125",
+      "seed": 10125,
+      "split": "train"
+    },
+    {
+      "exit_code": 0,
+      "fd": 1,
+      "length": 8,
+      "op": "close",
+      "outcomes": [
+        "success"
+      ],
+      "pointer": 32832,
+      "scenario_id": "train-0126",
+      "seed": 10126,
+      "split": "train"
+    },
+    {
+      "exit_code": 0,
+      "fd": 0,
+      "length": 16,
+      "op": "exit",
+      "outcomes": [
+        "success"
+      ],
+      "pointer": 32832,
+      "scenario_id": "train-0127",
+      "seed": 10127,
+      "split": "train"
+    },
+    {
+      "exit_code": 1,
+      "fd": 3,
+      "length": 2,
+      "op": "read",
+      "outcomes": [
+        "partial"
+      ],
+      "pointer": 33024,
+      "scenario_id": "train-0128",
+      "seed": 10128,
+      "split": "train"
+    },
+    {
+      "exit_code": 7,
+      "fd": 0,
+      "length": 8,
+      "op": "write",
+      "outcomes": [
+        "success"
+      ],
+      "pointer": 32832,
+      "scenario_id": "train-0129",
+      "seed": 10129,
+      "split": "train"
+    },
+    {
+      "exit_code": 7,
+      "fd": 1,
+      "length": 4,
+      "op": "close",
+      "outcomes": [
+        "error"
+      ],
+      "pointer": 32832,
+      "scenario_id": "train-0130",
+      "seed": 10130,
+      "split": "train"
+    },
+    {
+      "exit_code": 1,
+      "fd": 1,
+      "length": 1,
+      "op": "exit",
+      "outcomes": [
+        "success"
+      ],
+      "pointer": 33024,
+      "scenario_id": "train-0131",
+      "seed": 10131,
+      "split": "train"
+    },
+    {
+      "exit_code": 1,
+      "fd": 99,
+      "length": 2,
+      "op": "read",
+      "outcomes": [
+        "error"
+      ],
+      "pointer": 32768,
+      "scenario_id": "train-0132",
+      "seed": 10132,
+      "split": "train"
+    },
+    {
+      "exit_code": 1,
+      "fd": 1,
+      "length": 2,
+      "op": "write",
+      "outcomes": [
+        "partial",
+        "success"
+      ],
+      "pointer": 32768,
+      "scenario_id": "train-0133",
+      "seed": 10133,
+      "split": "train"
+    },
+    {
+      "exit_code": 1,
+      "fd": 99,
+      "length": 4,
+      "op": "close",
+      "outcomes": [
+        "error"
+      ],
+      "pointer": 32832,
+      "scenario_id": "train-0134",
+      "seed": 10134,
+      "split": "train"
+    },
+    {
+      "exit_code": 7,
+      "fd": 0,
+      "length": 4,
+      "op": "exit",
+      "outcomes": [
+        "success"
+      ],
+      "pointer": 33024,
+      "scenario_id": "train-0135",
+      "seed": 10135,
+      "split": "train"
+    },
+    {
+      "exit_code": 0,
+      "fd": 0,
+      "length": 2,
+      "op": "read",
+      "outcomes": [
+        "eintr",
+        "success"
+      ],
+      "pointer": 32768,
+      "scenario_id": "train-0136",
+      "seed": 10136,
+      "split": "train"
+    },
+    {
+      "exit_code": 0,
+      "fd": 3,
+      "length": 4,
+      "op": "write",
+      "outcomes": [
+        "success"
+      ],
+      "pointer": 32768,
+      "scenario_id": "train-0137",
+      "seed": 10137,
+      "split": "train"
+    },
+    {
+      "exit_code": 7,
+      "fd": 3,
+      "length": 16,
+      "op": "close",
+      "outcomes": [
+        "eintr"
+      ],
+      "pointer": 33024,
+      "scenario_id": "train-0138",
+      "seed": 10138,
+      "split": "train"
+    },
+    {
+      "exit_code": 0,
+      "fd": 0,
+      "length": 8,
+      "op": "exit",
+      "outcomes": [
+        "success"
+      ],
+      "pointer": 32768,
+      "scenario_id": "train-0139",
+      "seed": 10139,
+      "split": "train"
+    },
+    {
+      "exit_code": 1,
+      "fd": 99,
+      "length": 2,
+      "op": "read",
+      "outcomes": [
+        "error"
+      ],
+      "pointer": 32768,
+      "scenario_id": "train-0140",
+      "seed": 10140,
+      "split": "train"
+    },
+    {
+      "exit_code": 1,
+      "fd": 99,
+      "length": 1,
+      "op": "write",
+      "outcomes": [
+        "error"
+      ],
+      "pointer": 33024,
+      "scenario_id": "train-0141",
+      "seed": 10141,
+      "split": "train"
+    },
+    {
+      "exit_code": 1,
+      "fd": 99,
+      "length": 16,
+      "op": "close",
+      "outcomes": [
+        "error"
+      ],
+      "pointer": 33024,
+      "scenario_id": "train-0142",
+      "seed": 10142,
+      "split": "train"
+    },
+    {
+      "exit_code": 7,
+      "fd": 1,
+      "length": 8,
+      "op": "exit",
+      "outcomes": [
+        "success"
+      ],
+      "pointer": 32768,
+      "scenario_id": "train-0143",
+      "seed": 10143,
+      "split": "train"
+    },
+    {
+      "exit_code": 7,
+      "fd": 0,
+      "length": 2,
+      "op": "read",
+      "outcomes": [
+        "error"
+      ],
+      "pointer": 32768,
+      "scenario_id": "train-0144",
+      "seed": 10144,
+      "split": "train"
+    },
+    {
+      "exit_code": 7,
+      "fd": 1,
+      "length": 1,
+      "op": "write",
+      "outcomes": [
+        "success"
+      ],
+      "pointer": 32832,
+      "scenario_id": "train-0145",
+      "seed": 10145,
+      "split": "train"
+    },
+    {
+      "exit_code": 7,
+      "fd": 0,
+      "length": 4,
+      "op": "close",
+      "outcomes": [
+        "eintr"
+      ],
+      "pointer": 32832,
+      "scenario_id": "train-0146",
+      "seed": 10146,
+      "split": "train"
+    },
+    {
+      "exit_code": 1,
+      "fd": 1,
+      "length": 8,
+      "op": "exit",
+      "outcomes": [
+        "success"
+      ],
+      "pointer": 33024,
+      "scenario_id": "train-0147",
+      "seed": 10147,
+      "split": "train"
+    },
+    {
+      "exit_code": 1,
+      "fd": 1,
+      "length": 16,
+      "op": "read",
+      "outcomes": [
+        "error"
+      ],
+      "pointer": 33024,
+      "scenario_id": "train-0148",
+      "seed": 10148,
+      "split": "train"
+    },
+    {
+      "exit_code": 0,
+      "fd": 3,
+      "length": 16,
+      "op": "write",
+      "outcomes": [
+        "partial",
+        "success"
+      ],
+      "pointer": 33024,
+      "scenario_id": "train-0149",
+      "seed": 10149,
+      "split": "train"
+    },
+    {
+      "exit_code": 7,
+      "fd": 3,
+      "length": 4,
+      "op": "close",
+      "outcomes": [
+        "success"
+      ],
+      "pointer": 32832,
+      "scenario_id": "train-0150",
+      "seed": 10150,
+      "split": "train"
+    },
+    {
+      "exit_code": 1,
+      "fd": 99,
+      "length": 2,
+      "op": "exit",
+      "outcomes": [
+        "success"
+      ],
+      "pointer": 32768,
+      "scenario_id": "train-0151",
+      "seed": 10151,
+      "split": "train"
+    },
+    {
+      "exit_code": 1,
+      "fd": 0,
+      "length": 16,
+      "op": "read",
+      "outcomes": [
+        "error"
+      ],
+      "pointer": 32832,
+      "scenario_id": "train-0152",
+      "seed": 10152,
+      "split": "train"
+    },
+    {
+      "exit_code": 7,
+      "fd": 1,
+      "length": 16,
+      "op": "write",
+      "outcomes": [
+        "eintr",
+        "success"
+      ],
+      "pointer": 32832,
+      "scenario_id": "train-0153",
+      "seed": 10153,
+      "split": "train"
+    },
+    {
+      "exit_code": 1,
+      "fd": 0,
+      "length": 4,
+      "op": "close",
+      "outcomes": [
+        "success"
+      ],
+      "pointer": 32832,
+      "scenario_id": "train-0154",
+      "seed": 10154,
+      "split": "train"
+    },
+    {
+      "exit_code": 7,
+      "fd": 99,
+      "length": 16,
+      "op": "exit",
+      "outcomes": [
+        "success"
+      ],
+      "pointer": 33024,
+      "scenario_id": "train-0155",
+      "seed": 10155,
+      "split": "train"
+    },
+    {
+      "exit_code": 7,
+      "fd": 0,
+      "length": 16,
+      "op": "read",
+      "outcomes": [
+        "partial"
+      ],
+      "pointer": 32832,
+      "scenario_id": "train-0156",
+      "seed": 10156,
+      "split": "train"
+    },
+    {
+      "exit_code": 7,
+      "fd": 0,
+      "length": 1,
+      "op": "write",
+      "outcomes": [
+        "eintr",
+        "success"
+      ],
+      "pointer": 32768,
+      "scenario_id": "train-0157",
+      "seed": 10157,
+      "split": "train"
+    },
+    {
+      "exit_code": 1,
+      "fd": 0,
+      "length": 2,
+      "op": "close",
+      "outcomes": [
+        "success"
+      ],
+      "pointer": 32768,
+      "scenario_id": "train-0158",
+      "seed": 10158,
+      "split": "train"
+    },
+    {
+      "exit_code": 7,
+      "fd": 3,
+      "length": 4,
+      "op": "exit",
+      "outcomes": [
+        "success"
+      ],
+      "pointer": 32832,
+      "scenario_id": "train-0159",
+      "seed": 10159,
+      "split": "train"
+    },
+    {
+      "exit_code": 1,
+      "fd": 0,
+      "length": 16,
+      "op": "read",
+      "outcomes": [
+        "partial"
+      ],
+      "pointer": 32768,
+      "scenario_id": "train-0160",
+      "seed": 10160,
+      "split": "train"
+    },
+    {
+      "exit_code": 1,
+      "fd": 1,
+      "length": 1,
+      "op": "write",
+      "outcomes": [
+        "eintr",
+        "success"
+      ],
+      "pointer": 32768,
+      "scenario_id": "train-0161",
+      "seed": 10161,
+      "split": "train"
+    },
+    {
+      "exit_code": 7,
+      "fd": 99,
+      "length": 4,
+      "op": "close",
+      "outcomes": [
+        "error"
+      ],
+      "pointer": 32768,
+      "scenario_id": "train-0162",
+      "seed": 10162,
+      "split": "train"
+    },
+    {
+      "exit_code": 1,
+      "fd": 3,
+      "length": 2,
+      "op": "exit",
+      "outcomes": [
+        "success"
+      ],
+      "pointer": 33024,
+      "scenario_id": "train-0163",
+      "seed": 10163,
+      "split": "train"
+    },
+    {
+      "exit_code": 0,
+      "fd": 0,
+      "length": 16,
+      "op": "read",
+      "outcomes": [
+        "success"
+      ],
+      "pointer": 32768,
+      "scenario_id": "train-0164",
+      "seed": 10164,
+      "split": "train"
+    },
+    {
+      "exit_code": 0,
+      "fd": 99,
+      "length": 1,
+      "op": "write",
+      "outcomes": [
+        "error"
+      ],
+      "pointer": 32832,
+      "scenario_id": "train-0165",
+      "seed": 10165,
+      "split": "train"
+    },
+    {
+      "exit_code": 1,
+      "fd": 3,
+      "length": 2,
+      "op": "close",
+      "outcomes": [
+        "eintr"
+      ],
+      "pointer": 33024,
+      "scenario_id": "train-0166",
+      "seed": 10166,
+      "split": "train"
+    },
+    {
+      "exit_code": 1,
+      "fd": 99,
+      "length": 2,
+      "op": "exit",
+      "outcomes": [
+        "success"
+      ],
+      "pointer": 32768,
+      "scenario_id": "train-0167",
+      "seed": 10167,
+      "split": "train"
+    },
+    {
+      "exit_code": 0,
+      "fd": 99,
+      "length": 2,
+      "op": "read",
+      "outcomes": [
+        "error"
+      ],
+      "pointer": 32832,
+      "scenario_id": "train-0168",
+      "seed": 10168,
+      "split": "train"
+    },
+    {
+      "exit_code": 0,
+      "fd": 1,
+      "length": 4,
+      "op": "write",
+      "outcomes": [
+        "error"
+      ],
+      "pointer": 32768,
+      "scenario_id": "train-0169",
+      "seed": 10169,
+      "split": "train"
+    },
+    {
+      "exit_code": 0,
+      "fd": 3,
+      "length": 8,
+      "op": "close",
+      "outcomes": [
+        "error"
+      ],
+      "pointer": 33024,
+      "scenario_id": "train-0170",
+      "seed": 10170,
+      "split": "train"
+    },
+    {
+      "exit_code": 7,
+      "fd": 1,
+      "length": 2,
+      "op": "exit",
+      "outcomes": [
+        "success"
+      ],
+      "pointer": 33024,
+      "scenario_id": "train-0171",
+      "seed": 10171,
+      "split": "train"
+    },
+    {
+      "exit_code": 0,
+      "fd": 99,
+      "length": 16,
+      "op": "read",
+      "outcomes": [
+        "error"
+      ],
+      "pointer": 33024,
+      "scenario_id": "train-0172",
+      "seed": 10172,
+      "split": "train"
+    },
+    {
+      "exit_code": 7,
+      "fd": 0,
+      "length": 4,
+      "op": "write",
+      "outcomes": [
+        "eintr",
+        "success"
+      ],
+      "pointer": 32832,
+      "scenario_id": "train-0173",
+      "seed": 10173,
+      "split": "train"
+    },
+    {
+      "exit_code": 1,
+      "fd": 0,
+      "length": 16,
+      "op": "close",
+      "outcomes": [
+        "success"
+      ],
+      "pointer": 32768,
+      "scenario_id": "train-0174",
+      "seed": 10174,
+      "split": "train"
+    },
+    {
+      "exit_code": 1,
+      "fd": 99,
+      "length": 1,
+      "op": "exit",
+      "outcomes": [
+        "success"
+      ],
+      "pointer": 32768,
+      "scenario_id": "train-0175",
+      "seed": 10175,
+      "split": "train"
+    },
+    {
+      "exit_code": 1,
+      "fd": 3,
+      "length": 1,
+      "op": "read",
+      "outcomes": [
+        "error"
+      ],
+      "pointer": 32832,
+      "scenario_id": "train-0176",
+      "seed": 10176,
+      "split": "train"
+    },
+    {
+      "exit_code": 1,
+      "fd": 3,
+      "length": 8,
+      "op": "write",
+      "outcomes": [
+        "eintr",
+        "success"
+      ],
+      "pointer": 32832,
+      "scenario_id": "train-0177",
+      "seed": 10177,
+      "split": "train"
+    },
+    {
+      "exit_code": 7,
+      "fd": 1,
+      "length": 2,
+      "op": "close",
+      "outcomes": [
+        "success"
+      ],
+      "pointer": 33024,
+      "scenario_id": "train-0178",
+      "seed": 10178,
+      "split": "train"
+    },
+    {
+      "exit_code": 0,
+      "fd": 99,
+      "length": 16,
+      "op": "exit",
+      "outcomes": [
+        "success"
+      ],
+      "pointer": 33024,
+      "scenario_id": "train-0179",
+      "seed": 10179,
+      "split": "train"
+    },
+    {
+      "exit_code": 1,
+      "fd": 99,
+      "length": 2,
+      "op": "read",
+      "outcomes": [
+        "error"
+      ],
+      "pointer": 33024,
+      "scenario_id": "train-0180",
+      "seed": 10180,
+      "split": "train"
+    },
+    {
+      "exit_code": 1,
+      "fd": 3,
+      "length": 2,
+      "op": "write",
+      "outcomes": [
+        "success"
+      ],
+      "pointer": 33024,
+      "scenario_id": "train-0181",
+      "seed": 10181,
+      "split": "train"
+    },
+    {
+      "exit_code": 7,
+      "fd": 99,
+      "length": 8,
+      "op": "close",
+      "outcomes": [
+        "error"
+      ],
+      "pointer": 32768,
+      "scenario_id": "train-0182",
+      "seed": 10182,
+      "split": "train"
+    },
+    {
+      "exit_code": 7,
+      "fd": 99,
+      "length": 16,
+      "op": "exit",
+      "outcomes": [
+        "success"
+      ],
+      "pointer": 32768,
+      "scenario_id": "train-0183",
+      "seed": 10183,
+      "split": "train"
+    },
+    {
+      "exit_code": 7,
+      "fd": 0,
+      "length": 1,
+      "op": "read",
+      "outcomes": [
+        "eintr",
+        "success"
+      ],
+      "pointer": 33024,
+      "scenario_id": "train-0184",
+      "seed": 10184,
+      "split": "train"
+    },
+    {
+      "exit_code": 1,
+      "fd": 1,
+      "length": 8,
+      "op": "write",
+      "outcomes": [
+        "success"
+      ],
+      "pointer": 32768,
+      "scenario_id": "train-0185",
+      "seed": 10185,
+      "split": "train"
+    },
+    {
+      "exit_code": 0,
+      "fd": 3,
+      "length": 1,
+      "op": "close",
+      "outcomes": [
+        "eintr"
+      ],
+      "pointer": 32832,
+      "scenario_id": "train-0186",
+      "seed": 10186,
+      "split": "train"
+    },
+    {
+      "exit_code": 1,
+      "fd": 99,
+      "length": 1,
+      "op": "exit",
+      "outcomes": [
+        "success"
+      ],
+      "pointer": 33024,
+      "scenario_id": "train-0187",
+      "seed": 10187,
+      "split": "train"
+    },
+    {
+      "exit_code": 7,
+      "fd": 3,
+      "length": 8,
+      "op": "read",
+      "outcomes": [
+        "success"
+      ],
+      "pointer": 32832,
+      "scenario_id": "train-0188",
+      "seed": 10188,
+      "split": "train"
+    },
+    {
+      "exit_code": 7,
+      "fd": 99,
+      "length": 1,
+      "op": "write",
+      "outcomes": [
+        "error"
+      ],
+      "pointer": 33024,
+      "scenario_id": "train-0189",
+      "seed": 10189,
+      "split": "train"
+    },
+    {
+      "exit_code": 0,
+      "fd": 0,
+      "length": 4,
+      "op": "close",
+      "outcomes": [
+        "eintr"
+      ],
+      "pointer": 33024,
+      "scenario_id": "train-0190",
+      "seed": 10190,
+      "split": "train"
+    },
+    {
+      "exit_code": 7,
+      "fd": 1,
+      "length": 8,
+      "op": "exit",
+      "outcomes": [
+        "success"
+      ],
+      "pointer": 33024,
+      "scenario_id": "train-0191",
+      "seed": 10191,
+      "split": "train"
+    },
+    {
+      "exit_code": 0,
+      "fd": 1,
+      "length": 16,
+      "op": "read",
+      "outcomes": [
+        "eintr",
+        "success"
+      ],
+      "pointer": 32832,
+      "scenario_id": "train-0192",
+      "seed": 10192,
+      "split": "train"
+    },
+    {
+      "exit_code": 0,
+      "fd": 3,
+      "length": 16,
+      "op": "write",
+      "outcomes": [
+        "eintr",
+        "success"
+      ],
+      "pointer": 33024,
+      "scenario_id": "train-0193",
+      "seed": 10193,
+      "split": "train"
+    },
+    {
+      "exit_code": 1,
+      "fd": 1,
+      "length": 16,
+      "op": "close",
+      "outcomes": [
+        "eintr"
+      ],
+      "pointer": 33024,
+      "scenario_id": "train-0194",
+      "seed": 10194,
+      "split": "train"
+    },
+    {
+      "exit_code": 0,
+      "fd": 1,
+      "length": 1,
+      "op": "exit",
+      "outcomes": [
+        "success"
+      ],
+      "pointer": 32832,
+      "scenario_id": "train-0195",
+      "seed": 10195,
+      "split": "train"
+    },
+    {
+      "exit_code": 0,
+      "fd": 3,
+      "length": 1,
+      "op": "read",
+      "outcomes": [
+        "success"
+      ],
+      "pointer": 32832,
+      "scenario_id": "train-0196",
+      "seed": 10196,
+      "split": "train"
+    },
+    {
+      "exit_code": 7,
+      "fd": 0,
+      "length": 8,
+      "op": "write",
+      "outcomes": [
+        "success"
+      ],
+      "pointer": 32768,
+      "scenario_id": "train-0197",
+      "seed": 10197,
+      "split": "train"
+    },
+    {
+      "exit_code": 1,
+      "fd": 1,
+      "length": 8,
+      "op": "close",
+      "outcomes": [
+        "error"
+      ],
+      "pointer": 33024,
+      "scenario_id": "train-0198",
+      "seed": 10198,
+      "split": "train"
+    },
+    {
+      "exit_code": 7,
+      "fd": 3,
+      "length": 16,
+      "op": "exit",
+      "outcomes": [
+        "success"
+      ],
+      "pointer": 32832,
+      "scenario_id": "train-0199",
+      "seed": 10199,
+      "split": "train"
+    },
+    {
+      "exit_code": 1,
+      "fd": 1,
+      "length": 16,
+      "op": "read",
+      "outcomes": [
+        "eintr",
+        "success"
+      ],
+      "pointer": 33024,
+      "scenario_id": "train-0200",
+      "seed": 10200,
+      "split": "train"
+    },
+    {
+      "exit_code": 1,
+      "fd": 99,
+      "length": 16,
+      "op": "write",
+      "outcomes": [
+        "error"
+      ],
+      "pointer": 32832,
+      "scenario_id": "train-0201",
+      "seed": 10201,
+      "split": "train"
+    },
+    {
+      "exit_code": 1,
+      "fd": 3,
+      "length": 1,
+      "op": "close",
+      "outcomes": [
+        "eintr"
+      ],
+      "pointer": 33024,
+      "scenario_id": "train-0202",
+      "seed": 10202,
+      "split": "train"
+    },
+    {
+      "exit_code": 7,
+      "fd": 99,
+      "length": 1,
+      "op": "exit",
+      "outcomes": [
+        "success"
+      ],
+      "pointer": 32832,
+      "scenario_id": "train-0203",
+      "seed": 10203,
+      "split": "train"
+    },
+    {
+      "exit_code": 7,
+      "fd": 0,
+      "length": 1,
+      "op": "read",
+      "outcomes": [
+        "error"
+      ],
+      "pointer": 33024,
+      "scenario_id": "train-0204",
+      "seed": 10204,
+      "split": "train"
+    },
+    {
+      "exit_code": 7,
+      "fd": 3,
+      "length": 4,
+      "op": "write",
+      "outcomes": [
+        "success"
+      ],
+      "pointer": 32768,
+      "scenario_id": "train-0205",
+      "seed": 10205,
+      "split": "train"
+    },
+    {
+      "exit_code": 1,
+      "fd": 99,
+      "length": 8,
+      "op": "close",
+      "outcomes": [
+        "error"
+      ],
+      "pointer": 33024,
+      "scenario_id": "train-0206",
+      "seed": 10206,
+      "split": "train"
+    },
+    {
+      "exit_code": 7,
+      "fd": 99,
+      "length": 2,
+      "op": "exit",
+      "outcomes": [
+        "success"
+      ],
+      "pointer": 32832,
+      "scenario_id": "train-0207",
+      "seed": 10207,
+      "split": "train"
+    },
+    {
+      "exit_code": 7,
+      "fd": 99,
+      "length": 4,
+      "op": "read",
+      "outcomes": [
+        "error"
+      ],
+      "pointer": 33024,
+      "scenario_id": "train-0208",
+      "seed": 10208,
+      "split": "train"
+    },
+    {
+      "exit_code": 0,
+      "fd": 99,
+      "length": 16,
+      "op": "write",
+      "outcomes": [
+        "error"
+      ],
+      "pointer": 32832,
+      "scenario_id": "train-0209",
+      "seed": 10209,
+      "split": "train"
+    },
+    {
+      "exit_code": 1,
+      "fd": 1,
+      "length": 1,
+      "op": "close",
+      "outcomes": [
+        "eintr"
+      ],
+      "pointer": 32832,
+      "scenario_id": "train-0210",
+      "seed": 10210,
+      "split": "train"
+    },
+    {
+      "exit_code": 1,
+      "fd": 0,
+      "length": 1,
+      "op": "exit",
+      "outcomes": [
+        "success"
+      ],
+      "pointer": 32768,
+      "scenario_id": "train-0211",
+      "seed": 10211,
+      "split": "train"
+    },
+    {
+      "exit_code": 1,
+      "fd": 1,
+      "length": 4,
+      "op": "read",
+      "outcomes": [
+        "eintr",
+        "success"
+      ],
+      "pointer": 32832,
+      "scenario_id": "train-0212",
+      "seed": 10212,
+      "split": "train"
+    },
+    {
+      "exit_code": 7,
+      "fd": 99,
+      "length": 1,
+      "op": "write",
+      "outcomes": [
+        "error"
+      ],
+      "pointer": 32832,
+      "scenario_id": "train-0213",
+      "seed": 10213,
+      "split": "train"
+    },
+    {
+      "exit_code": 7,
+      "fd": 1,
+      "length": 16,
+      "op": "close",
+      "outcomes": [
+        "eintr"
+      ],
+      "pointer": 32768,
+      "scenario_id": "train-0214",
+      "seed": 10214,
+      "split": "train"
+    },
+    {
+      "exit_code": 1,
+      "fd": 99,
+      "length": 4,
+      "op": "exit",
+      "outcomes": [
+        "success"
+      ],
+      "pointer": 32768,
+      "scenario_id": "train-0215",
+      "seed": 10215,
+      "split": "train"
+    },
+    {
+      "exit_code": 0,
+      "fd": 99,
+      "length": 8,
+      "op": "read",
+      "outcomes": [
+        "error"
+      ],
+      "pointer": 32832,
+      "scenario_id": "train-0216",
+      "seed": 10216,
+      "split": "train"
+    },
+    {
+      "exit_code": 0,
+      "fd": 99,
+      "length": 8,
+      "op": "write",
+      "outcomes": [
+        "error"
+      ],
+      "pointer": 32832,
+      "scenario_id": "train-0217",
+      "seed": 10217,
+      "split": "train"
+    },
+    {
+      "exit_code": 7,
+      "fd": 0,
+      "length": 2,
+      "op": "close",
+      "outcomes": [
+        "eintr"
+      ],
+      "pointer": 32768,
+      "scenario_id": "train-0218",
+      "seed": 10218,
+      "split": "train"
+    },
+    {
+      "exit_code": 1,
+      "fd": 99,
+      "length": 4,
+      "op": "exit",
+      "outcomes": [
+        "success"
+      ],
+      "pointer": 33024,
+      "scenario_id": "train-0219",
+      "seed": 10219,
+      "split": "train"
+    },
+    {
+      "exit_code": 1,
+      "fd": 1,
+      "length": 4,
+      "op": "read",
+      "outcomes": [
+        "success"
+      ],
+      "pointer": 32832,
+      "scenario_id": "train-0220",
+      "seed": 10220,
+      "split": "train"
+    },
+    {
+      "exit_code": 7,
+      "fd": 99,
+      "length": 4,
+      "op": "write",
+      "outcomes": [
+        "error"
+      ],
+      "pointer": 32832,
+      "scenario_id": "train-0221",
+      "seed": 10221,
+      "split": "train"
+    },
+    {
+      "exit_code": 0,
+      "fd": 1,
+      "length": 1,
+      "op": "close",
+      "outcomes": [
+        "error"
+      ],
+      "pointer": 32768,
+      "scenario_id": "train-0222",
+      "seed": 10222,
+      "split": "train"
+    },
+    {
+      "exit_code": 0,
+      "fd": 1,
+      "length": 2,
+      "op": "exit",
+      "outcomes": [
+        "success"
+      ],
+      "pointer": 32768,
+      "scenario_id": "train-0223",
+      "seed": 10223,
+      "split": "train"
+    },
+    {
+      "exit_code": 1,
+      "fd": 3,
+      "length": 1,
+      "op": "read",
+      "outcomes": [
+        "error"
+      ],
+      "pointer": 32768,
+      "scenario_id": "train-0224",
+      "seed": 10224,
+      "split": "train"
+    },
+    {
+      "exit_code": 1,
+      "fd": 99,
+      "length": 2,
+      "op": "write",
+      "outcomes": [
+        "error"
+      ],
+      "pointer": 32768,
+      "scenario_id": "train-0225",
+      "seed": 10225,
+      "split": "train"
+    },
+    {
+      "exit_code": 1,
+      "fd": 1,
+      "length": 16,
+      "op": "close",
+      "outcomes": [
+        "success"
+      ],
+      "pointer": 33024,
+      "scenario_id": "train-0226",
+      "seed": 10226,
+      "split": "train"
+    },
+    {
+      "exit_code": 1,
+      "fd": 99,
+      "length": 2,
+      "op": "exit",
+      "outcomes": [
+        "success"
+      ],
+      "pointer": 32832,
+      "scenario_id": "train-0227",
+      "seed": 10227,
+      "split": "train"
+    },
+    {
+      "exit_code": 7,
+      "fd": 99,
+      "length": 16,
+      "op": "read",
+      "outcomes": [
+        "error"
+      ],
+      "pointer": 32832,
+      "scenario_id": "train-0228",
+      "seed": 10228,
+      "split": "train"
+    },
+    {
+      "exit_code": 0,
+      "fd": 99,
+      "length": 1,
+      "op": "write",
+      "outcomes": [
+        "error"
+      ],
+      "pointer": 32768,
+      "scenario_id": "train-0229",
+      "seed": 10229,
+      "split": "train"
+    },
+    {
+      "exit_code": 1,
+      "fd": 3,
+      "length": 16,
+      "op": "close",
+      "outcomes": [
+        "error"
+      ],
+      "pointer": 32832,
+      "scenario_id": "train-0230",
+      "seed": 10230,
+      "split": "train"
+    },
+    {
+      "exit_code": 0,
+      "fd": 3,
+      "length": 2,
+      "op": "exit",
+      "outcomes": [
+        "success"
+      ],
+      "pointer": 32832,
+      "scenario_id": "train-0231",
+      "seed": 10231,
+      "split": "train"
+    },
+    {
+      "exit_code": 0,
+      "fd": 1,
+      "length": 4,
+      "op": "read",
+      "outcomes": [
+        "success"
+      ],
+      "pointer": 32832,
+      "scenario_id": "train-0232",
+      "seed": 10232,
+      "split": "train"
+    },
+    {
+      "exit_code": 1,
+      "fd": 1,
+      "length": 16,
+      "op": "write",
+      "outcomes": [
+        "partial",
+        "success"
+      ],
+      "pointer": 32832,
+      "scenario_id": "train-0233",
+      "seed": 10233,
+      "split": "train"
+    },
+    {
+      "exit_code": 0,
+      "fd": 99,
+      "length": 8,
+      "op": "close",
+      "outcomes": [
+        "error"
+      ],
+      "pointer": 32832,
+      "scenario_id": "train-0234",
+      "seed": 10234,
+      "split": "train"
+    },
+    {
+      "exit_code": 1,
+      "fd": 99,
+      "length": 2,
+      "op": "exit",
+      "outcomes": [
+        "success"
+      ],
+      "pointer": 32832,
+      "scenario_id": "train-0235",
+      "seed": 10235,
+      "split": "train"
+    },
+    {
+      "exit_code": 1,
+      "fd": 0,
+      "length": 2,
+      "op": "read",
+      "outcomes": [
+        "success"
+      ],
+      "pointer": 32768,
+      "scenario_id": "train-0236",
+      "seed": 10236,
+      "split": "train"
+    },
+    {
+      "exit_code": 0,
+      "fd": 1,
+      "length": 4,
+      "op": "write",
+      "outcomes": [
+        "success"
+      ],
+      "pointer": 33024,
+      "scenario_id": "train-0237",
+      "seed": 10237,
+      "split": "train"
+    },
+    {
+      "exit_code": 7,
+      "fd": 99,
+      "length": 8,
+      "op": "close",
+      "outcomes": [
+        "error"
+      ],
+      "pointer": 32832,
+      "scenario_id": "train-0238",
+      "seed": 10238,
+      "split": "train"
+    },
+    {
+      "exit_code": 7,
+      "fd": 99,
+      "length": 2,
+      "op": "exit",
+      "outcomes": [
+        "success"
+      ],
+      "pointer": 32768,
+      "scenario_id": "train-0239",
+      "seed": 10239,
+      "split": "train"
+    },
+    {
+      "exit_code": 0,
+      "fd": 1,
+      "length": 4,
+      "op": "read",
+      "outcomes": [
+        "error"
+      ],
+      "pointer": 32832,
+      "scenario_id": "train-0240",
+      "seed": 10240,
+      "split": "train"
+    },
+    {
+      "exit_code": 1,
+      "fd": 99,
+      "length": 1,
+      "op": "write",
+      "outcomes": [
+        "error"
+      ],
+      "pointer": 32832,
+      "scenario_id": "train-0241",
+      "seed": 10241,
+      "split": "train"
+    },
+    {
+      "exit_code": 1,
+      "fd": 0,
+      "length": 16,
+      "op": "close",
+      "outcomes": [
+        "eintr"
+      ],
+      "pointer": 33024,
+      "scenario_id": "train-0242",
+      "seed": 10242,
+      "split": "train"
+    },
+    {
+      "exit_code": 0,
+      "fd": 3,
+      "length": 16,
+      "op": "exit",
+      "outcomes": [
+        "success"
+      ],
+      "pointer": 32768,
+      "scenario_id": "train-0243",
+      "seed": 10243,
+      "split": "train"
+    },
+    {
+      "exit_code": 0,
+      "fd": 1,
+      "length": 1,
+      "op": "read",
+      "outcomes": [
+        "partial"
+      ],
+      "pointer": 32768,
+      "scenario_id": "train-0244",
+      "seed": 10244,
+      "split": "train"
+    },
+    {
+      "exit_code": 0,
+      "fd": 3,
+      "length": 8,
+      "op": "write",
+      "outcomes": [
+        "eintr",
+        "success"
+      ],
+      "pointer": 32832,
+      "scenario_id": "train-0245",
+      "seed": 10245,
+      "split": "train"
+    },
+    {
+      "exit_code": 0,
+      "fd": 1,
+      "length": 1,
+      "op": "close",
+      "outcomes": [
+        "error"
+      ],
+      "pointer": 33024,
+      "scenario_id": "train-0246",
+      "seed": 10246,
+      "split": "train"
+    },
+    {
+      "exit_code": 7,
+      "fd": 1,
+      "length": 4,
+      "op": "exit",
+      "outcomes": [
+        "success"
+      ],
+      "pointer": 33024,
+      "scenario_id": "train-0247",
+      "seed": 10247,
+      "split": "train"
+    },
+    {
+      "exit_code": 7,
+      "fd": 0,
+      "length": 1,
+      "op": "read",
+      "outcomes": [
+        "success"
+      ],
+      "pointer": 33024,
+      "scenario_id": "train-0248",
+      "seed": 10248,
+      "split": "train"
+    },
+    {
+      "exit_code": 0,
+      "fd": 99,
+      "length": 2,
+      "op": "write",
+      "outcomes": [
+        "error"
+      ],
+      "pointer": 32768,
+      "scenario_id": "train-0249",
+      "seed": 10249,
+      "split": "train"
+    },
+    {
+      "exit_code": 1,
+      "fd": 0,
+      "length": 2,
+      "op": "close",
+      "outcomes": [
+        "error"
+      ],
+      "pointer": 32832,
+      "scenario_id": "train-0250",
+      "seed": 10250,
+      "split": "train"
+    },
+    {
+      "exit_code": 7,
+      "fd": 1,
+      "length": 1,
+      "op": "exit",
+      "outcomes": [
+        "success"
+      ],
+      "pointer": 32832,
+      "scenario_id": "train-0251",
+      "seed": 10251,
+      "split": "train"
+    },
+    {
+      "exit_code": 7,
+      "fd": 0,
+      "length": 16,
+      "op": "read",
+      "outcomes": [
+        "error"
+      ],
+      "pointer": 32768,
+      "scenario_id": "train-0252",
+      "seed": 10252,
+      "split": "train"
+    },
+    {
+      "exit_code": 1,
+      "fd": 1,
+      "length": 1,
+      "op": "write",
+      "outcomes": [
+        "success"
+      ],
+      "pointer": 33024,
+      "scenario_id": "train-0253",
+      "seed": 10253,
+      "split": "train"
+    },
+    {
+      "exit_code": 0,
+      "fd": 99,
+      "length": 2,
+      "op": "close",
+      "outcomes": [
+        "error"
+      ],
+      "pointer": 32768,
+      "scenario_id": "train-0254",
+      "seed": 10254,
+      "split": "train"
+    },
+    {
+      "exit_code": 1,
+      "fd": 1,
+      "length": 8,
+      "op": "exit",
+      "outcomes": [
+        "success"
+      ],
+      "pointer": 32768,
+      "scenario_id": "train-0255",
+      "seed": 10255,
+      "split": "train"
+    },
+    {
+      "exit_code": 0,
+      "fd": 1,
+      "length": 2,
+      "op": "read",
+      "outcomes": [
+        "success"
+      ],
+      "pointer": 33024,
+      "scenario_id": "train-0256",
+      "seed": 10256,
+      "split": "train"
+    },
+    {
+      "exit_code": 0,
+      "fd": 99,
+      "length": 16,
+      "op": "write",
+      "outcomes": [
+        "error"
+      ],
+      "pointer": 33024,
+      "scenario_id": "train-0257",
+      "seed": 10257,
+      "split": "train"
+    },
+    {
+      "exit_code": 7,
+      "fd": 0,
+      "length": 8,
+      "op": "close",
+      "outcomes": [
+        "error"
+      ],
+      "pointer": 33024,
+      "scenario_id": "train-0258",
+      "seed": 10258,
+      "split": "train"
+    },
+    {
+      "exit_code": 1,
+      "fd": 99,
+      "length": 1,
+      "op": "exit",
+      "outcomes": [
+        "success"
+      ],
+      "pointer": 32768,
+      "scenario_id": "train-0259",
+      "seed": 10259,
+      "split": "train"
+    },
+    {
+      "exit_code": 0,
+      "fd": 0,
+      "length": 4,
+      "op": "read",
+      "outcomes": [
+        "partial"
+      ],
+      "pointer": 32768,
+      "scenario_id": "train-0260",
+      "seed": 10260,
+      "split": "train"
+    },
+    {
+      "exit_code": 1,
+      "fd": 99,
+      "length": 8,
+      "op": "write",
+      "outcomes": [
+        "error"
+      ],
+      "pointer": 33024,
+      "scenario_id": "train-0261",
+      "seed": 10261,
+      "split": "train"
+    },
+    {
+      "exit_code": 1,
+      "fd": 0,
+      "length": 1,
+      "op": "close",
+      "outcomes": [
+        "eintr"
+      ],
+      "pointer": 32768,
+      "scenario_id": "train-0262",
+      "seed": 10262,
+      "split": "train"
+    },
+    {
+      "exit_code": 1,
+      "fd": 99,
+      "length": 4,
+      "op": "exit",
+      "outcomes": [
+        "success"
+      ],
+      "pointer": 33024,
+      "scenario_id": "train-0263",
+      "seed": 10263,
+      "split": "train"
+    },
+    {
+      "exit_code": 0,
+      "fd": 99,
+      "length": 16,
+      "op": "read",
+      "outcomes": [
+        "error"
+      ],
+      "pointer": 33024,
+      "scenario_id": "train-0264",
+      "seed": 10264,
+      "split": "train"
+    },
+    {
+      "exit_code": 7,
+      "fd": 1,
+      "length": 2,
+      "op": "write",
+      "outcomes": [
+        "partial",
+        "success"
+      ],
+      "pointer": 32832,
+      "scenario_id": "train-0265",
+      "seed": 10265,
+      "split": "train"
+    },
+    {
+      "exit_code": 1,
+      "fd": 3,
+      "length": 1,
+      "op": "close",
+      "outcomes": [
+        "error"
+      ],
+      "pointer": 32832,
+      "scenario_id": "train-0266",
+      "seed": 10266,
+      "split": "train"
+    },
+    {
+      "exit_code": 0,
+      "fd": 1,
+      "length": 2,
+      "op": "exit",
+      "outcomes": [
+        "success"
+      ],
+      "pointer": 32768,
+      "scenario_id": "train-0267",
+      "seed": 10267,
+      "split": "train"
+    },
+    {
+      "exit_code": 0,
+      "fd": 0,
+      "length": 8,
+      "op": "read",
+      "outcomes": [
+        "eintr",
+        "success"
+      ],
+      "pointer": 32768,
+      "scenario_id": "train-0268",
+      "seed": 10268,
+      "split": "train"
+    },
+    {
+      "exit_code": 1,
+      "fd": 1,
+      "length": 8,
+      "op": "write",
+      "outcomes": [
+        "eintr",
+        "success"
+      ],
+      "pointer": 33024,
+      "scenario_id": "train-0269",
+      "seed": 10269,
+      "split": "train"
+    },
+    {
+      "exit_code": 7,
+      "fd": 99,
+      "length": 2,
+      "op": "close",
+      "outcomes": [
+        "error"
+      ],
+      "pointer": 32768,
+      "scenario_id": "train-0270",
+      "seed": 10270,
+      "split": "train"
+    },
+    {
+      "exit_code": 1,
+      "fd": 1,
+      "length": 2,
+      "op": "exit",
+      "outcomes": [
+        "success"
+      ],
+      "pointer": 32768,
+      "scenario_id": "train-0271",
+      "seed": 10271,
+      "split": "train"
+    },
+    {
+      "exit_code": 1,
+      "fd": 99,
+      "length": 4,
+      "op": "read",
+      "outcomes": [
+        "error"
+      ],
+      "pointer": 33024,
+      "scenario_id": "train-0272",
+      "seed": 10272,
+      "split": "train"
+    },
+    {
+      "exit_code": 1,
+      "fd": 0,
+      "length": 1,
+      "op": "write",
+      "outcomes": [
+        "success"
+      ],
+      "pointer": 32832,
+      "scenario_id": "train-0273",
+      "seed": 10273,
+      "split": "train"
+    },
+    {
+      "exit_code": 7,
+      "fd": 1,
+      "length": 16,
+      "op": "close",
+      "outcomes": [
+        "success"
+      ],
+      "pointer": 32768,
+      "scenario_id": "train-0274",
+      "seed": 10274,
+      "split": "train"
+    },
+    {
+      "exit_code": 0,
+      "fd": 1,
+      "length": 1,
+      "op": "exit",
+      "outcomes": [
+        "success"
+      ],
+      "pointer": 32832,
+      "scenario_id": "train-0275",
+      "seed": 10275,
+      "split": "train"
+    },
+    {
+      "exit_code": 7,
+      "fd": 99,
+      "length": 1,
+      "op": "read",
+      "outcomes": [
+        "error"
+      ],
+      "pointer": 33024,
+      "scenario_id": "train-0276",
+      "seed": 10276,
+      "split": "train"
+    },
+    {
+      "exit_code": 7,
+      "fd": 99,
+      "length": 4,
+      "op": "write",
+      "outcomes": [
+        "error"
+      ],
+      "pointer": 32832,
+      "scenario_id": "train-0277",
+      "seed": 10277,
+      "split": "train"
+    },
+    {
+      "exit_code": 0,
+      "fd": 0,
+      "length": 16,
+      "op": "close",
+      "outcomes": [
+        "error"
+      ],
+      "pointer": 32768,
+      "scenario_id": "train-0278",
+      "seed": 10278,
+      "split": "train"
+    },
+    {
+      "exit_code": 0,
+      "fd": 3,
+      "length": 16,
+      "op": "exit",
+      "outcomes": [
+        "success"
+      ],
+      "pointer": 32768,
+      "scenario_id": "train-0279",
+      "seed": 10279,
+      "split": "train"
+    },
+    {
+      "exit_code": 0,
+      "fd": 3,
+      "length": 16,
+      "op": "read",
+      "outcomes": [
+        "eintr",
+        "success"
+      ],
+      "pointer": 32768,
+      "scenario_id": "train-0280",
+      "seed": 10280,
+      "split": "train"
+    },
+    {
+      "exit_code": 1,
+      "fd": 0,
+      "length": 1,
+      "op": "write",
+      "outcomes": [
+        "success"
+      ],
+      "pointer": 32832,
+      "scenario_id": "train-0281",
+      "seed": 10281,
+      "split": "train"
+    },
+    {
+      "exit_code": 1,
+      "fd": 99,
+      "length": 16,
+      "op": "close",
+      "outcomes": [
+        "error"
+      ],
+      "pointer": 32768,
+      "scenario_id": "train-0282",
+      "seed": 10282,
+      "split": "train"
+    },
+    {
+      "exit_code": 0,
+      "fd": 3,
+      "length": 16,
+      "op": "exit",
+      "outcomes": [
+        "success"
+      ],
+      "pointer": 32832,
+      "scenario_id": "train-0283",
+      "seed": 10283,
+      "split": "train"
+    },
+    {
+      "exit_code": 0,
+      "fd": 1,
+      "length": 8,
+      "op": "read",
+      "outcomes": [
+        "error"
+      ],
+      "pointer": 32832,
+      "scenario_id": "train-0284",
+      "seed": 10284,
+      "split": "train"
+    },
+    {
+      "exit_code": 0,
+      "fd": 0,
+      "length": 1,
+      "op": "write",
+      "outcomes": [
+        "error"
+      ],
+      "pointer": 32832,
+      "scenario_id": "train-0285",
+      "seed": 10285,
+      "split": "train"
+    },
+    {
+      "exit_code": 7,
+      "fd": 3,
+      "length": 16,
+      "op": "close",
+      "outcomes": [
+        "eintr"
+      ],
+      "pointer": 33024,
+      "scenario_id": "train-0286",
+      "seed": 10286,
+      "split": "train"
+    },
+    {
+      "exit_code": 0,
+      "fd": 0,
+      "length": 2,
+      "op": "exit",
+      "outcomes": [
+        "success"
+      ],
+      "pointer": 33024,
+      "scenario_id": "train-0287",
+      "seed": 10287,
+      "split": "train"
+    },
+    {
+      "exit_code": 7,
+      "fd": 3,
+      "length": 2,
+      "op": "read",
+      "outcomes": [
+        "partial"
+      ],
+      "pointer": 33024,
+      "scenario_id": "train-0288",
+      "seed": 10288,
+      "split": "train"
+    },
+    {
+      "exit_code": 1,
+      "fd": 1,
+      "length": 8,
+      "op": "write",
+      "outcomes": [
+        "eintr",
+        "success"
+      ],
+      "pointer": 32768,
+      "scenario_id": "train-0289",
+      "seed": 10289,
+      "split": "train"
+    },
+    {
+      "exit_code": 7,
+      "fd": 99,
+      "length": 16,
+      "op": "close",
+      "outcomes": [
+        "error"
+      ],
+      "pointer": 32768,
+      "scenario_id": "train-0290",
+      "seed": 10290,
+      "split": "train"
+    },
+    {
+      "exit_code": 1,
+      "fd": 3,
+      "length": 8,
+      "op": "exit",
+      "outcomes": [
+        "success"
+      ],
+      "pointer": 33024,
+      "scenario_id": "train-0291",
+      "seed": 10291,
+      "split": "train"
+    },
+    {
+      "exit_code": 0,
+      "fd": 99,
+      "length": 4,
+      "op": "read",
+      "outcomes": [
+        "error"
+      ],
+      "pointer": 32768,
+      "scenario_id": "train-0292",
+      "seed": 10292,
+      "split": "train"
+    },
+    {
+      "exit_code": 1,
+      "fd": 3,
+      "length": 16,
+      "op": "write",
+      "outcomes": [
+        "eintr",
+        "success"
+      ],
+      "pointer": 33024,
+      "scenario_id": "train-0293",
+      "seed": 10293,
+      "split": "train"
+    },
+    {
+      "exit_code": 0,
+      "fd": 99,
+      "length": 2,
+      "op": "close",
+      "outcomes": [
+        "error"
+      ],
+      "pointer": 32832,
+      "scenario_id": "train-0294",
+      "seed": 10294,
+      "split": "train"
+    },
+    {
+      "exit_code": 1,
+      "fd": 99,
+      "length": 8,
+      "op": "exit",
+      "outcomes": [
+        "success"
+      ],
+      "pointer": 33024,
+      "scenario_id": "train-0295",
+      "seed": 10295,
+      "split": "train"
+    },
+    {
+      "exit_code": 0,
+      "fd": 1,
+      "length": 4,
+      "op": "read",
+      "outcomes": [
+        "error"
+      ],
+      "pointer": 32768,
+      "scenario_id": "train-0296",
+      "seed": 10296,
+      "split": "train"
+    },
+    {
+      "exit_code": 1,
+      "fd": 0,
+      "length": 16,
+      "op": "write",
+      "outcomes": [
+        "error"
+      ],
+      "pointer": 33024,
+      "scenario_id": "train-0297",
+      "seed": 10297,
+      "split": "train"
+    },
+    {
+      "exit_code": 0,
+      "fd": 1,
+      "length": 1,
+      "op": "close",
+      "outcomes": [
+        "success"
+      ],
+      "pointer": 32832,
+      "scenario_id": "train-0298",
+      "seed": 10298,
+      "split": "train"
+    },
+    {
+      "exit_code": 1,
+      "fd": 1,
+      "length": 1,
+      "op": "exit",
+      "outcomes": [
+        "success"
+      ],
+      "pointer": 33024,
+      "scenario_id": "train-0299",
+      "seed": 10299,
+      "split": "train"
+    },
+    {
+      "exit_code": 0,
+      "fd": 0,
+      "length": 1,
+      "op": "read",
+      "outcomes": [
+        "success"
+      ],
+      "pointer": 32832,
+      "scenario_id": "train-0300",
+      "seed": 10300,
+      "split": "train"
+    },
+    {
+      "exit_code": 1,
+      "fd": 99,
+      "length": 2,
+      "op": "write",
+      "outcomes": [
+        "error"
+      ],
+      "pointer": 33024,
+      "scenario_id": "train-0301",
+      "seed": 10301,
+      "split": "train"
+    },
+    {
+      "exit_code": 0,
+      "fd": 99,
+      "length": 4,
+      "op": "close",
+      "outcomes": [
+        "error"
+      ],
+      "pointer": 33024,
+      "scenario_id": "train-0302",
+      "seed": 10302,
+      "split": "train"
+    },
+    {
+      "exit_code": 7,
+      "fd": 1,
+      "length": 16,
+      "op": "exit",
+      "outcomes": [
+        "success"
+      ],
+      "pointer": 32832,
+      "scenario_id": "train-0303",
+      "seed": 10303,
+      "split": "train"
+    },
+    {
+      "exit_code": 1,
+      "fd": 1,
+      "length": 1,
+      "op": "read",
+      "outcomes": [
+        "eintr",
+        "success"
+      ],
+      "pointer": 32832,
+      "scenario_id": "train-0304",
+      "seed": 10304,
+      "split": "train"
+    },
+    {
+      "exit_code": 0,
+      "fd": 3,
+      "length": 2,
+      "op": "write",
+      "outcomes": [
+        "error"
+      ],
+      "pointer": 32832,
+      "scenario_id": "train-0305",
+      "seed": 10305,
+      "split": "train"
+    },
+    {
+      "exit_code": 7,
+      "fd": 99,
+      "length": 2,
+      "op": "close",
+      "outcomes": [
+        "error"
+      ],
+      "pointer": 33024,
+      "scenario_id": "train-0306",
+      "seed": 10306,
+      "split": "train"
+    },
+    {
+      "exit_code": 7,
+      "fd": 0,
+      "length": 2,
+      "op": "exit",
+      "outcomes": [
+        "success"
+      ],
+      "pointer": 32768,
+      "scenario_id": "train-0307",
+      "seed": 10307,
+      "split": "train"
+    },
+    {
+      "exit_code": 7,
+      "fd": 0,
+      "length": 8,
+      "op": "read",
+      "outcomes": [
+        "eintr",
+        "success"
+      ],
+      "pointer": 32832,
+      "scenario_id": "train-0308",
+      "seed": 10308,
+      "split": "train"
+    },
+    {
+      "exit_code": 0,
+      "fd": 1,
+      "length": 4,
+      "op": "write",
+      "outcomes": [
+        "success"
+      ],
+      "pointer": 32832,
+      "scenario_id": "train-0309",
+      "seed": 10309,
+      "split": "train"
+    },
+    {
+      "exit_code": 1,
+      "fd": 0,
+      "length": 16,
+      "op": "close",
+      "outcomes": [
+        "success"
+      ],
+      "pointer": 32832,
+      "scenario_id": "train-0310",
+      "seed": 10310,
+      "split": "train"
+    },
+    {
+      "exit_code": 1,
+      "fd": 1,
+      "length": 1,
+      "op": "exit",
+      "outcomes": [
+        "success"
+      ],
+      "pointer": 32832,
+      "scenario_id": "train-0311",
+      "seed": 10311,
+      "split": "train"
+    },
+    {
+      "exit_code": 7,
+      "fd": 1,
+      "length": 4,
+      "op": "read",
+      "outcomes": [
+        "eintr",
+        "success"
+      ],
+      "pointer": 33024,
+      "scenario_id": "train-0312",
+      "seed": 10312,
+      "split": "train"
+    },
+    {
+      "exit_code": 1,
+      "fd": 99,
+      "length": 1,
+      "op": "write",
+      "outcomes": [
+        "error"
+      ],
+      "pointer": 33024,
+      "scenario_id": "train-0313",
+      "seed": 10313,
+      "split": "train"
+    },
+    {
+      "exit_code": 0,
+      "fd": 1,
+      "length": 8,
+      "op": "close",
+      "outcomes": [
+        "error"
+      ],
+      "pointer": 32768,
+      "scenario_id": "train-0314",
+      "seed": 10314,
+      "split": "train"
+    },
+    {
+      "exit_code": 1,
+      "fd": 1,
+      "length": 4,
+      "op": "exit",
+      "outcomes": [
+        "success"
+      ],
+      "pointer": 33024,
+      "scenario_id": "train-0315",
+      "seed": 10315,
+      "split": "train"
+    },
+    {
+      "exit_code": 7,
+      "fd": 0,
+      "length": 2,
+      "op": "read",
+      "outcomes": [
+        "error"
+      ],
+      "pointer": 33024,
+      "scenario_id": "train-0316",
+      "seed": 10316,
+      "split": "train"
+    },
+    {
+      "exit_code": 0,
+      "fd": 99,
+      "length": 2,
+      "op": "write",
+      "outcomes": [
+        "error"
+      ],
+      "pointer": 33024,
+      "scenario_id": "train-0317",
+      "seed": 10317,
+      "split": "train"
+    },
+    {
+      "exit_code": 7,
+      "fd": 1,
+      "length": 8,
+      "op": "close",
+      "outcomes": [
+        "eintr"
+      ],
+      "pointer": 33024,
+      "scenario_id": "train-0318",
+      "seed": 10318,
+      "split": "train"
+    },
+    {
+      "exit_code": 7,
+      "fd": 3,
+      "length": 8,
+      "op": "exit",
+      "outcomes": [
+        "success"
+      ],
+      "pointer": 32768,
+      "scenario_id": "train-0319",
+      "seed": 10319,
+      "split": "train"
+    }
+  ],
+  "val": [
+    {
+      "exit_code": 7,
+      "fd": 99,
+      "length": 16,
+      "op": "read",
+      "outcomes": [
+        "error"
+      ],
+      "pointer": 33024,
+      "scenario_id": "val-0000",
+      "seed": 20000,
+      "split": "val"
+    },
+    {
+      "exit_code": 7,
+      "fd": 3,
+      "length": 2,
+      "op": "write",
+      "outcomes": [
+        "success"
+      ],
+      "pointer": 32832,
+      "scenario_id": "val-0001",
+      "seed": 20001,
+      "split": "val"
+    },
+    {
+      "exit_code": 1,
+      "fd": 0,
+      "length": 1,
+      "op": "close",
+      "outcomes": [
+        "success"
+      ],
+      "pointer": 32768,
+      "scenario_id": "val-0002",
+      "seed": 20002,
+      "split": "val"
+    },
+    {
+      "exit_code": 1,
+      "fd": 0,
+      "length": 16,
+      "op": "exit",
+      "outcomes": [
+        "success"
+      ],
+      "pointer": 33024,
+      "scenario_id": "val-0003",
+      "seed": 20003,
+      "split": "val"
+    },
+    {
+      "exit_code": 0,
+      "fd": 1,
+      "length": 16,
+      "op": "read",
+      "outcomes": [
+        "error"
+      ],
+      "pointer": 32832,
+      "scenario_id": "val-0004",
+      "seed": 20004,
+      "split": "val"
+    },
+    {
+      "exit_code": 7,
+      "fd": 3,
+      "length": 1,
+      "op": "write",
+      "outcomes": [
+        "success"
+      ],
+      "pointer": 32832,
+      "scenario_id": "val-0005",
+      "seed": 20005,
+      "split": "val"
+    },
+    {
+      "exit_code": 1,
+      "fd": 99,
+      "length": 16,
+      "op": "close",
+      "outcomes": [
+        "error"
+      ],
+      "pointer": 32832,
+      "scenario_id": "val-0006",
+      "seed": 20006,
+      "split": "val"
+    },
+    {
+      "exit_code": 0,
+      "fd": 1,
+      "length": 8,
+      "op": "exit",
+      "outcomes": [
+        "success"
+      ],
+      "pointer": 32832,
+      "scenario_id": "val-0007",
+      "seed": 20007,
+      "split": "val"
+    },
+    {
+      "exit_code": 7,
+      "fd": 0,
+      "length": 1,
+      "op": "read",
+      "outcomes": [
+        "partial"
+      ],
+      "pointer": 32768,
+      "scenario_id": "val-0008",
+      "seed": 20008,
+      "split": "val"
+    },
+    {
+      "exit_code": 0,
+      "fd": 99,
+      "length": 1,
+      "op": "write",
+      "outcomes": [
+        "error"
+      ],
+      "pointer": 33024,
+      "scenario_id": "val-0009",
+      "seed": 20009,
+      "split": "val"
+    },
+    {
+      "exit_code": 0,
+      "fd": 0,
+      "length": 16,
+      "op": "close",
+      "outcomes": [
+        "success"
+      ],
+      "pointer": 32768,
+      "scenario_id": "val-0010",
+      "seed": 20010,
+      "split": "val"
+    },
+    {
+      "exit_code": 0,
+      "fd": 99,
+      "length": 1,
+      "op": "exit",
+      "outcomes": [
+        "success"
+      ],
+      "pointer": 32832,
+      "scenario_id": "val-0011",
+      "seed": 20011,
+      "split": "val"
+    },
+    {
+      "exit_code": 7,
+      "fd": 3,
+      "length": 1,
+      "op": "read",
+      "outcomes": [
+        "eintr",
+        "success"
+      ],
+      "pointer": 32832,
+      "scenario_id": "val-0012",
+      "seed": 20012,
+      "split": "val"
+    },
+    {
+      "exit_code": 0,
+      "fd": 0,
+      "length": 4,
+      "op": "write",
+      "outcomes": [
+        "error"
+      ],
+      "pointer": 32768,
+      "scenario_id": "val-0013",
+      "seed": 20013,
+      "split": "val"
+    },
+    {
+      "exit_code": 1,
+      "fd": 1,
+      "length": 16,
+      "op": "close",
+      "outcomes": [
+        "eintr"
+      ],
+      "pointer": 32832,
+      "scenario_id": "val-0014",
+      "seed": 20014,
+      "split": "val"
+    },
+    {
+      "exit_code": 0,
+      "fd": 0,
+      "length": 1,
+      "op": "exit",
+      "outcomes": [
+        "success"
+      ],
+      "pointer": 32768,
+      "scenario_id": "val-0015",
+      "seed": 20015,
+      "split": "val"
+    },
+    {
+      "exit_code": 7,
+      "fd": 1,
+      "length": 2,
+      "op": "read",
+      "outcomes": [
+        "success"
+      ],
+      "pointer": 32832,
+      "scenario_id": "val-0016",
+      "seed": 20016,
+      "split": "val"
+    },
+    {
+      "exit_code": 7,
+      "fd": 3,
+      "length": 1,
+      "op": "write",
+      "outcomes": [
+        "success"
+      ],
+      "pointer": 33024,
+      "scenario_id": "val-0017",
+      "seed": 20017,
+      "split": "val"
+    },
+    {
+      "exit_code": 7,
+      "fd": 0,
+      "length": 2,
+      "op": "close",
+      "outcomes": [
+        "error"
+      ],
+      "pointer": 32832,
+      "scenario_id": "val-0018",
+      "seed": 20018,
+      "split": "val"
+    },
+    {
+      "exit_code": 7,
+      "fd": 0,
+      "length": 2,
+      "op": "exit",
+      "outcomes": [
+        "success"
+      ],
+      "pointer": 32768,
+      "scenario_id": "val-0019",
+      "seed": 20019,
+      "split": "val"
+    },
+    {
+      "exit_code": 0,
+      "fd": 0,
+      "length": 1,
+      "op": "read",
+      "outcomes": [
+        "success"
+      ],
+      "pointer": 33024,
+      "scenario_id": "val-0020",
+      "seed": 20020,
+      "split": "val"
+    },
+    {
+      "exit_code": 0,
+      "fd": 1,
+      "length": 16,
+      "op": "write",
+      "outcomes": [
+        "eintr",
+        "success"
+      ],
+      "pointer": 33024,
+      "scenario_id": "val-0021",
+      "seed": 20021,
+      "split": "val"
+    },
+    {
+      "exit_code": 1,
+      "fd": 1,
+      "length": 4,
+      "op": "close",
+      "outcomes": [
+        "success"
+      ],
+      "pointer": 32832,
+      "scenario_id": "val-0022",
+      "seed": 20022,
+      "split": "val"
+    },
+    {
+      "exit_code": 7,
+      "fd": 0,
+      "length": 8,
+      "op": "exit",
+      "outcomes": [
+        "success"
+      ],
+      "pointer": 32768,
+      "scenario_id": "val-0023",
+      "seed": 20023,
+      "split": "val"
+    },
+    {
+      "exit_code": 1,
+      "fd": 1,
+      "length": 16,
+      "op": "read",
+      "outcomes": [
+        "partial"
+      ],
+      "pointer": 33024,
+      "scenario_id": "val-0024",
+      "seed": 20024,
+      "split": "val"
+    },
+    {
+      "exit_code": 7,
+      "fd": 3,
+      "length": 4,
+      "op": "write",
+      "outcomes": [
+        "partial",
+        "success"
+      ],
+      "pointer": 32832,
+      "scenario_id": "val-0025",
+      "seed": 20025,
+      "split": "val"
+    },
+    {
+      "exit_code": 0,
+      "fd": 1,
+      "length": 8,
+      "op": "close",
+      "outcomes": [
+        "error"
+      ],
+      "pointer": 33024,
+      "scenario_id": "val-0026",
+      "seed": 20026,
+      "split": "val"
+    },
+    {
+      "exit_code": 0,
+      "fd": 0,
+      "length": 8,
+      "op": "exit",
+      "outcomes": [
+        "success"
+      ],
+      "pointer": 33024,
+      "scenario_id": "val-0027",
+      "seed": 20027,
+      "split": "val"
+    },
+    {
+      "exit_code": 1,
+      "fd": 1,
+      "length": 2,
+      "op": "read",
+      "outcomes": [
+        "eintr",
+        "success"
+      ],
+      "pointer": 32768,
+      "scenario_id": "val-0028",
+      "seed": 20028,
+      "split": "val"
+    },
+    {
+      "exit_code": 1,
+      "fd": 3,
+      "length": 16,
+      "op": "write",
+      "outcomes": [
+        "error"
+      ],
+      "pointer": 32832,
+      "scenario_id": "val-0029",
+      "seed": 20029,
+      "split": "val"
+    },
+    {
+      "exit_code": 7,
+      "fd": 1,
+      "length": 16,
+      "op": "close",
+      "outcomes": [
+        "error"
+      ],
+      "pointer": 32832,
+      "scenario_id": "val-0030",
+      "seed": 20030,
+      "split": "val"
+    },
+    {
+      "exit_code": 7,
+      "fd": 99,
+      "length": 1,
+      "op": "exit",
+      "outcomes": [
+        "success"
+      ],
+      "pointer": 32768,
+      "scenario_id": "val-0031",
+      "seed": 20031,
+      "split": "val"
+    },
+    {
+      "exit_code": 7,
+      "fd": 1,
+      "length": 4,
+      "op": "read",
+      "outcomes": [
+        "partial"
+      ],
+      "pointer": 32768,
+      "scenario_id": "val-0032",
+      "seed": 20032,
+      "split": "val"
+    },
+    {
+      "exit_code": 0,
+      "fd": 3,
+      "length": 2,
+      "op": "write",
+      "outcomes": [
+        "eintr",
+        "success"
+      ],
+      "pointer": 32768,
+      "scenario_id": "val-0033",
+      "seed": 20033,
+      "split": "val"
+    },
+    {
+      "exit_code": 1,
+      "fd": 3,
+      "length": 2,
+      "op": "close",
+      "outcomes": [
+        "eintr"
+      ],
+      "pointer": 33024,
+      "scenario_id": "val-0034",
+      "seed": 20034,
+      "split": "val"
+    },
+    {
+      "exit_code": 1,
+      "fd": 0,
+      "length": 4,
+      "op": "exit",
+      "outcomes": [
+        "success"
+      ],
+      "pointer": 32768,
+      "scenario_id": "val-0035",
+      "seed": 20035,
+      "split": "val"
+    },
+    {
+      "exit_code": 1,
+      "fd": 3,
+      "length": 8,
+      "op": "read",
+      "outcomes": [
+        "eintr",
+        "success"
+      ],
+      "pointer": 32832,
+      "scenario_id": "val-0036",
+      "seed": 20036,
+      "split": "val"
+    },
+    {
+      "exit_code": 1,
+      "fd": 3,
+      "length": 4,
+      "op": "write",
+      "outcomes": [
+        "error"
+      ],
+      "pointer": 33024,
+      "scenario_id": "val-0037",
+      "seed": 20037,
+      "split": "val"
+    },
+    {
+      "exit_code": 0,
+      "fd": 99,
+      "length": 16,
+      "op": "close",
+      "outcomes": [
+        "error"
+      ],
+      "pointer": 33024,
+      "scenario_id": "val-0038",
+      "seed": 20038,
+      "split": "val"
+    },
+    {
+      "exit_code": 7,
+      "fd": 3,
+      "length": 2,
+      "op": "exit",
+      "outcomes": [
+        "success"
+      ],
+      "pointer": 33024,
+      "scenario_id": "val-0039",
+      "seed": 20039,
+      "split": "val"
+    },
+    {
+      "exit_code": 0,
+      "fd": 3,
+      "length": 1,
+      "op": "read",
+      "outcomes": [
+        "error"
+      ],
+      "pointer": 32832,
+      "scenario_id": "val-0040",
+      "seed": 20040,
+      "split": "val"
+    },
+    {
+      "exit_code": 1,
+      "fd": 1,
+      "length": 8,
+      "op": "write",
+      "outcomes": [
+        "success"
+      ],
+      "pointer": 32832,
+      "scenario_id": "val-0041",
+      "seed": 20041,
+      "split": "val"
+    },
+    {
+      "exit_code": 1,
+      "fd": 1,
+      "length": 8,
+      "op": "close",
+      "outcomes": [
+        "success"
+      ],
+      "pointer": 32768,
+      "scenario_id": "val-0042",
+      "seed": 20042,
+      "split": "val"
+    },
+    {
+      "exit_code": 1,
+      "fd": 0,
+      "length": 2,
+      "op": "exit",
+      "outcomes": [
+        "success"
+      ],
+      "pointer": 33024,
+      "scenario_id": "val-0043",
+      "seed": 20043,
+      "split": "val"
+    },
+    {
+      "exit_code": 7,
+      "fd": 99,
+      "length": 8,
+      "op": "read",
+      "outcomes": [
+        "error"
+      ],
+      "pointer": 32768,
+      "scenario_id": "val-0044",
+      "seed": 20044,
+      "split": "val"
+    },
+    {
+      "exit_code": 0,
+      "fd": 99,
+      "length": 16,
+      "op": "write",
+      "outcomes": [
+        "error"
+      ],
+      "pointer": 33024,
+      "scenario_id": "val-0045",
+      "seed": 20045,
+      "split": "val"
+    },
+    {
+      "exit_code": 1,
+      "fd": 1,
+      "length": 1,
+      "op": "close",
+      "outcomes": [
+        "error"
+      ],
+      "pointer": 32768,
+      "scenario_id": "val-0046",
+      "seed": 20046,
+      "split": "val"
+    },
+    {
+      "exit_code": 7,
+      "fd": 0,
+      "length": 4,
+      "op": "exit",
+      "outcomes": [
+        "success"
+      ],
+      "pointer": 32768,
+      "scenario_id": "val-0047",
+      "seed": 20047,
+      "split": "val"
+    },
+    {
+      "exit_code": 1,
+      "fd": 1,
+      "length": 4,
+      "op": "read",
+      "outcomes": [
+        "error"
+      ],
+      "pointer": 33024,
+      "scenario_id": "val-0048",
+      "seed": 20048,
+      "split": "val"
+    },
+    {
+      "exit_code": 7,
+      "fd": 1,
+      "length": 1,
+      "op": "write",
+      "outcomes": [
+        "success"
+      ],
+      "pointer": 33024,
+      "scenario_id": "val-0049",
+      "seed": 20049,
+      "split": "val"
+    },
+    {
+      "exit_code": 0,
+      "fd": 99,
+      "length": 16,
+      "op": "close",
+      "outcomes": [
+        "error"
+      ],
+      "pointer": 33024,
+      "scenario_id": "val-0050",
+      "seed": 20050,
+      "split": "val"
+    },
+    {
+      "exit_code": 0,
+      "fd": 1,
+      "length": 16,
+      "op": "exit",
+      "outcomes": [
+        "success"
+      ],
+      "pointer": 32768,
+      "scenario_id": "val-0051",
+      "seed": 20051,
+      "split": "val"
+    },
+    {
+      "exit_code": 7,
+      "fd": 3,
+      "length": 16,
+      "op": "read",
+      "outcomes": [
+        "success"
+      ],
+      "pointer": 33024,
+      "scenario_id": "val-0052",
+      "seed": 20052,
+      "split": "val"
+    },
+    {
+      "exit_code": 1,
+      "fd": 99,
+      "length": 1,
+      "op": "write",
+      "outcomes": [
+        "error"
+      ],
+      "pointer": 32832,
+      "scenario_id": "val-0053",
+      "seed": 20053,
+      "split": "val"
+    },
+    {
+      "exit_code": 1,
+      "fd": 99,
+      "length": 4,
+      "op": "close",
+      "outcomes": [
+        "error"
+      ],
+      "pointer": 32768,
+      "scenario_id": "val-0054",
+      "seed": 20054,
+      "split": "val"
+    },
+    {
+      "exit_code": 7,
+      "fd": 3,
+      "length": 1,
+      "op": "exit",
+      "outcomes": [
+        "success"
+      ],
+      "pointer": 33024,
+      "scenario_id": "val-0055",
+      "seed": 20055,
+      "split": "val"
+    },
+    {
+      "exit_code": 1,
+      "fd": 3,
+      "length": 16,
+      "op": "read",
+      "outcomes": [
+        "eintr",
+        "success"
+      ],
+      "pointer": 32768,
+      "scenario_id": "val-0056",
+      "seed": 20056,
+      "split": "val"
+    },
+    {
+      "exit_code": 0,
+      "fd": 3,
+      "length": 1,
+      "op": "write",
+      "outcomes": [
+        "error"
+      ],
+      "pointer": 32768,
+      "scenario_id": "val-0057",
+      "seed": 20057,
+      "split": "val"
+    },
+    {
+      "exit_code": 0,
+      "fd": 1,
+      "length": 1,
+      "op": "close",
+      "outcomes": [
+        "error"
+      ],
+      "pointer": 32768,
+      "scenario_id": "val-0058",
+      "seed": 20058,
+      "split": "val"
+    },
+    {
+      "exit_code": 7,
+      "fd": 1,
+      "length": 2,
+      "op": "exit",
+      "outcomes": [
+        "success"
+      ],
+      "pointer": 32832,
+      "scenario_id": "val-0059",
+      "seed": 20059,
+      "split": "val"
+    },
+    {
+      "exit_code": 1,
+      "fd": 1,
+      "length": 4,
+      "op": "read",
+      "outcomes": [
+        "success"
+      ],
+      "pointer": 33024,
+      "scenario_id": "val-0060",
+      "seed": 20060,
+      "split": "val"
+    },
+    {
+      "exit_code": 0,
+      "fd": 3,
+      "length": 16,
+      "op": "write",
+      "outcomes": [
+        "error"
+      ],
+      "pointer": 32768,
+      "scenario_id": "val-0061",
+      "seed": 20061,
+      "split": "val"
+    },
+    {
+      "exit_code": 0,
+      "fd": 99,
+      "length": 2,
+      "op": "close",
+      "outcomes": [
+        "error"
+      ],
+      "pointer": 32768,
+      "scenario_id": "val-0062",
+      "seed": 20062,
+      "split": "val"
+    },
+    {
+      "exit_code": 7,
+      "fd": 3,
+      "length": 8,
+      "op": "exit",
+      "outcomes": [
+        "success"
+      ],
+      "pointer": 32832,
+      "scenario_id": "val-0063",
+      "seed": 20063,
+      "split": "val"
+    },
+    {
+      "exit_code": 0,
+      "fd": 1,
+      "length": 16,
+      "op": "read",
+      "outcomes": [
+        "success"
+      ],
+      "pointer": 33024,
+      "scenario_id": "val-0064",
+      "seed": 20064,
+      "split": "val"
+    },
+    {
+      "exit_code": 7,
+      "fd": 1,
+      "length": 8,
+      "op": "write",
+      "outcomes": [
+        "success"
+      ],
+      "pointer": 32768,
+      "scenario_id": "val-0065",
+      "seed": 20065,
+      "split": "val"
+    },
+    {
+      "exit_code": 0,
+      "fd": 0,
+      "length": 1,
+      "op": "close",
+      "outcomes": [
+        "eintr"
+      ],
+      "pointer": 32832,
+      "scenario_id": "val-0066",
+      "seed": 20066,
+      "split": "val"
+    },
+    {
+      "exit_code": 0,
+      "fd": 99,
+      "length": 8,
+      "op": "exit",
+      "outcomes": [
+        "success"
+      ],
+      "pointer": 33024,
+      "scenario_id": "val-0067",
+      "seed": 20067,
+      "split": "val"
+    },
+    {
+      "exit_code": 0,
+      "fd": 0,
+      "length": 8,
+      "op": "read",
+      "outcomes": [
+        "partial"
+      ],
+      "pointer": 32832,
+      "scenario_id": "val-0068",
+      "seed": 20068,
+      "split": "val"
+    },
+    {
+      "exit_code": 0,
+      "fd": 99,
+      "length": 1,
+      "op": "write",
+      "outcomes": [
+        "error"
+      ],
+      "pointer": 32768,
+      "scenario_id": "val-0069",
+      "seed": 20069,
+      "split": "val"
+    },
+    {
+      "exit_code": 1,
+      "fd": 1,
+      "length": 8,
+      "op": "close",
+      "outcomes": [
+        "error"
+      ],
+      "pointer": 32832,
+      "scenario_id": "val-0070",
+      "seed": 20070,
+      "split": "val"
+    },
+    {
+      "exit_code": 0,
+      "fd": 99,
+      "length": 2,
+      "op": "exit",
+      "outcomes": [
+        "success"
+      ],
+      "pointer": 32832,
+      "scenario_id": "val-0071",
+      "seed": 20071,
+      "split": "val"
+    },
+    {
+      "exit_code": 7,
+      "fd": 3,
+      "length": 4,
+      "op": "read",
+      "outcomes": [
+        "partial"
+      ],
+      "pointer": 32832,
+      "scenario_id": "val-0072",
+      "seed": 20072,
+      "split": "val"
+    },
+    {
+      "exit_code": 7,
+      "fd": 0,
+      "length": 1,
+      "op": "write",
+      "outcomes": [
+        "error"
+      ],
+      "pointer": 32768,
+      "scenario_id": "val-0073",
+      "seed": 20073,
+      "split": "val"
+    },
+    {
+      "exit_code": 1,
+      "fd": 99,
+      "length": 1,
+      "op": "close",
+      "outcomes": [
+        "error"
+      ],
+      "pointer": 32832,
+      "scenario_id": "val-0074",
+      "seed": 20074,
+      "split": "val"
+    },
+    {
+      "exit_code": 7,
+      "fd": 3,
+      "length": 4,
+      "op": "exit",
+      "outcomes": [
+        "success"
+      ],
+      "pointer": 32832,
+      "scenario_id": "val-0075",
+      "seed": 20075,
+      "split": "val"
+    },
+    {
+      "exit_code": 7,
+      "fd": 1,
+      "length": 8,
+      "op": "read",
+      "outcomes": [
+        "eintr",
+        "success"
+      ],
+      "pointer": 32832,
+      "scenario_id": "val-0076",
+      "seed": 20076,
+      "split": "val"
+    },
+    {
+      "exit_code": 0,
+      "fd": 0,
+      "length": 4,
+      "op": "write",
+      "outcomes": [
+        "success"
+      ],
+      "pointer": 32832,
+      "scenario_id": "val-0077",
+      "seed": 20077,
+      "split": "val"
+    },
+    {
+      "exit_code": 0,
+      "fd": 99,
+      "length": 4,
+      "op": "close",
+      "outcomes": [
+        "error"
+      ],
+      "pointer": 33024,
+      "scenario_id": "val-0078",
+      "seed": 20078,
+      "split": "val"
+    },
+    {
+      "exit_code": 7,
+      "fd": 99,
+      "length": 8,
+      "op": "exit",
+      "outcomes": [
+        "success"
+      ],
+      "pointer": 32768,
+      "scenario_id": "val-0079",
+      "seed": 20079,
+      "split": "val"
+    },
+    {
+      "exit_code": 7,
+      "fd": 1,
+      "length": 16,
+      "op": "read",
+      "outcomes": [
+        "partial"
+      ],
+      "pointer": 32832,
+      "scenario_id": "val-0080",
+      "seed": 20080,
+      "split": "val"
+    },
+    {
+      "exit_code": 1,
+      "fd": 3,
+      "length": 8,
+      "op": "write",
+      "outcomes": [
+        "error"
+      ],
+      "pointer": 32832,
+      "scenario_id": "val-0081",
+      "seed": 20081,
+      "split": "val"
+    },
+    {
+      "exit_code": 7,
+      "fd": 99,
+      "length": 4,
+      "op": "close",
+      "outcomes": [
+        "error"
+      ],
+      "pointer": 32768,
+      "scenario_id": "val-0082",
+      "seed": 20082,
+      "split": "val"
+    },
+    {
+      "exit_code": 7,
+      "fd": 1,
+      "length": 2,
+      "op": "exit",
+      "outcomes": [
+        "success"
+      ],
+      "pointer": 32832,
+      "scenario_id": "val-0083",
+      "seed": 20083,
+      "split": "val"
+    },
+    {
+      "exit_code": 1,
+      "fd": 1,
+      "length": 16,
+      "op": "read",
+      "outcomes": [
+        "eintr",
+        "success"
+      ],
+      "pointer": 32768,
+      "scenario_id": "val-0084",
+      "seed": 20084,
+      "split": "val"
+    },
+    {
+      "exit_code": 7,
+      "fd": 99,
+      "length": 16,
+      "op": "write",
+      "outcomes": [
+        "error"
+      ],
+      "pointer": 33024,
+      "scenario_id": "val-0085",
+      "seed": 20085,
+      "split": "val"
+    },
+    {
+      "exit_code": 1,
+      "fd": 99,
+      "length": 16,
+      "op": "close",
+      "outcomes": [
+        "error"
+      ],
+      "pointer": 32832,
+      "scenario_id": "val-0086",
+      "seed": 20086,
+      "split": "val"
+    },
+    {
+      "exit_code": 0,
+      "fd": 3,
+      "length": 1,
+      "op": "exit",
+      "outcomes": [
+        "success"
+      ],
+      "pointer": 32832,
+      "scenario_id": "val-0087",
+      "seed": 20087,
+      "split": "val"
+    },
+    {
+      "exit_code": 0,
+      "fd": 0,
+      "length": 4,
+      "op": "read",
+      "outcomes": [
+        "partial"
+      ],
+      "pointer": 33024,
+      "scenario_id": "val-0088",
+      "seed": 20088,
+      "split": "val"
+    },
+    {
+      "exit_code": 1,
+      "fd": 3,
+      "length": 2,
+      "op": "write",
+      "outcomes": [
+        "eintr",
+        "success"
+      ],
+      "pointer": 32768,
+      "scenario_id": "val-0089",
+      "seed": 20089,
+      "split": "val"
+    },
+    {
+      "exit_code": 1,
+      "fd": 3,
+      "length": 2,
+      "op": "close",
+      "outcomes": [
+        "eintr"
+      ],
+      "pointer": 32768,
+      "scenario_id": "val-0090",
+      "seed": 20090,
+      "split": "val"
+    },
+    {
+      "exit_code": 1,
+      "fd": 3,
+      "length": 2,
+      "op": "exit",
+      "outcomes": [
+        "success"
+      ],
+      "pointer": 32832,
+      "scenario_id": "val-0091",
+      "seed": 20091,
+      "split": "val"
+    },
+    {
+      "exit_code": 7,
+      "fd": 99,
+      "length": 1,
+      "op": "read",
+      "outcomes": [
+        "error"
+      ],
+      "pointer": 32768,
+      "scenario_id": "val-0092",
+      "seed": 20092,
+      "split": "val"
+    },
+    {
+      "exit_code": 0,
+      "fd": 3,
+      "length": 1,
+      "op": "write",
+      "outcomes": [
+        "eintr",
+        "success"
+      ],
+      "pointer": 32768,
+      "scenario_id": "val-0093",
+      "seed": 20093,
+      "split": "val"
+    },
+    {
+      "exit_code": 7,
+      "fd": 0,
+      "length": 16,
+      "op": "close",
+      "outcomes": [
+        "eintr"
+      ],
+      "pointer": 32832,
+      "scenario_id": "val-0094",
+      "seed": 20094,
+      "split": "val"
+    },
+    {
+      "exit_code": 0,
+      "fd": 3,
+      "length": 1,
+      "op": "exit",
+      "outcomes": [
+        "success"
+      ],
+      "pointer": 32768,
+      "scenario_id": "val-0095",
+      "seed": 20095,
+      "split": "val"
+    }
+  ]
+}

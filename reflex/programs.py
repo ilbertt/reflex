@@ -48,6 +48,29 @@ def load_tasks(programs_dir: Path | str | None = None
     return tasks
 
 
+def check(cpu: Rv32i, kind: str, expected) -> tuple[bool, str]:
+    """Score a finished run against an eval expectation.
+
+    ``kind``: 'mem' (word at DATA_BASE), 'seq' (words from DATA_BASE),
+    'dst' (words from the memcpy destination) or 'disp' (display string).
+    """
+    if kind == 'mem':
+        got = cpu.mem_word(DATA_BASE)
+        return got == expected, f'mem={got}'
+    if kind == 'seq':
+        got = [cpu.mem_word(DATA_BASE + 4*i) for i in range(len(expected))]
+        return got == expected, f'seq={got}'
+    if kind == 'dst':
+        got = [cpu.mem_word(DATA_BASE + DST_OFFSET + 4*i) for i in range(len(expected))]
+        return got == expected, f'dst={got}'
+    if kind == 'disp':
+        got = [cpu.mem_word(DISPLAY_BASE + 4*i) for i in range(len(expected))]
+        expected_bytes = [ord(c) for c in expected]
+        disp = ''.join(chr(b) if 32<=b<127 else '·' for b in got)
+        return got == expected_bytes, f'display={disp!r}'
+    return False, '?'
+
+
 def verify_program(program: bytes, expected: dict, max_cycles: int = 5000,
                    seed: dict | None = None) -> tuple[bool, str]:
     """Run program in unicorn, halt on self-jump (jal x0, 0).

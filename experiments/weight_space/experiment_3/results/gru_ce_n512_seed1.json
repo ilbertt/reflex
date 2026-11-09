@@ -1,0 +1,109 @@
+{
+  "mode": "gru",
+  "parameters": 67701,
+  "trainable_parameters": 33717,
+  "retention": {
+    "test": {
+      "closed_loop": {
+        "scenarios": 64,
+        "task_success": 0.0,
+        "completion": 0.0,
+        "mean_steps": 48.0,
+        "mean_steps_success": null,
+        "instruction_accuracy": 0.012369791666666666,
+        "recovery_success": 0.0,
+        "acquisition_success": null,
+        "acquisition_scenarios": 0,
+        "copy_success": null,
+        "branch_write_success": null,
+        "long_horizon_success": null,
+        "execution_fault_rate": 0.0
+      },
+      "teacher_forced_word_accuracy": 0.04585679806918745
+    },
+    "ood": {
+      "closed_loop": {
+        "scenarios": 64,
+        "task_success": 0.0,
+        "completion": 0.0,
+        "mean_steps": 48.0,
+        "mean_steps_success": null,
+        "instruction_accuracy": 0.0107421875,
+        "recovery_success": 0.0,
+        "acquisition_success": null,
+        "acquisition_scenarios": 0,
+        "copy_success": null,
+        "branch_write_success": null,
+        "long_horizon_success": null,
+        "execution_fault_rate": 0.0
+      },
+      "teacher_forced_word_accuracy": 0.046368485843249894
+    }
+  },
+  "new": {
+    "val": {
+      "closed_loop": {
+        "scenarios": 64,
+        "task_success": 0.0,
+        "completion": 0.0,
+        "mean_steps": 96.0,
+        "mean_steps_success": null,
+        "instruction_accuracy": 0.009602864583333334,
+        "recovery_success": 0.0,
+        "acquisition_success": 0.0,
+        "acquisition_scenarios": 59,
+        "copy_success": 0.0,
+        "branch_write_success": 0.0,
+        "long_horizon_success": null,
+        "execution_fault_rate": 0.0
+      },
+      "teacher_forced_word_accuracy": 0.05286151157710791
+    },
+    "test": {
+      "closed_loop": {
+        "scenarios": 64,
+        "task_success": 0.0,
+        "completion": 0.0,
+        "mean_steps": 96.0,
+        "mean_steps_success": null,
+        "instruction_accuracy": 0.009765625,
+        "recovery_success": 0.0,
+        "acquisition_success": 0.0,
+        "acquisition_scenarios": 60,
+        "copy_success": 0.0,
+        "branch_write_success": 0.0,
+        "long_horizon_success": null,
+        "execution_fault_rate": 0.0
+      },
+      "teacher_forced_word_accuracy": 0.053560742070616396
+    },
+    "ood": {
+      "closed_loop": {
+        "scenarios": 64,
+        "task_success": 0.0,
+        "completion": 0.0,
+        "mean_steps": 96.0,
+        "mean_steps_success": null,
+        "instruction_accuracy": 0.01806640625,
+        "recovery_success": 0.0,
+        "acquisition_success": 0.0,
+        "acquisition_scenarios": 60,
+        "copy_success": 0.0,
+        "branch_write_success": 0.0,
+        "long_horizon_success": 0.0,
+        "execution_fault_rate": 0.0
+      },
+      "teacher_forced_word_accuracy": 0.05607675906183369
+    }
+  },
+  "inference": {
+    "step_us": 47.334170012618415
+  },
+  "metadata": {
+    "mode": "gru",
+    "objective": "ce",
+    "seed": 1,
+    "new_limit": 0,
+    "epochs": 50
+  }
+}

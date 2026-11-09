@@ -1,0 +1,102 @@
+{
+  "parameters": 0,
+  "training_examples": 0,
+  "splits": {
+    "val": {
+      "closed_loop": {
+        "scenarios": 96,
+        "task_success": 1.0,
+        "completion": 1.0,
+        "protocol_correctness": 1.0,
+        "recovery_success": 1.0,
+        "recovery_scenarios": 11,
+        "illegal_instruction_rate": 0.0,
+        "mean_steps": 6.625,
+        "by_operation": {
+          "read": {
+            "scenarios": 24,
+            "task_success": 1.0
+          },
+          "write": {
+            "scenarios": 24,
+            "task_success": 1.0
+          },
+          "close": {
+            "scenarios": 24,
+            "task_success": 1.0
+          },
+          "exit": {
+            "scenarios": 24,
+            "task_success": 1.0
+          }
+        },
+        "runtime_seconds": 0.04031091600018044,
+        "us_per_scenario": 419.9053750018796
+      }
+    },
+    "test": {
+      "closed_loop": {
+        "scenarios": 128,
+        "task_success": 1.0,
+        "completion": 1.0,
+        "protocol_correctness": 1.0,
+        "recovery_success": 1.0,
+        "recovery_scenarios": 13,
+        "illegal_instruction_rate": 0.0,
+        "mean_steps": 6.6484375,
+        "by_operation": {
+          "read": {
+            "scenarios": 32,
+            "task_success": 1.0
+          },
+          "write": {
+            "scenarios": 32,
+            "task_success": 1.0
+          },
+          "close": {
+            "scenarios": 32,
+            "task_success": 1.0
+          },
+          "exit": {
+            "scenarios": 32,
+            "task_success": 1.0
+          }
+        },
+        "runtime_seconds": 0.04524174999960451,
+        "us_per_scenario": 353.4511718719102
+      }
+    },
+    "ood": {
+      "closed_loop": {
+        "scenarios": 128,
+        "task_success": 1.0,
+        "completion": 1.0,
+        "protocol_correctness": 1.0,
+        "recovery_success": 1.0,
+        "recovery_scenarios": 19,
+        "illegal_instruction_rate": 0.0,
+        "mean_steps": 6.8125,
+        "by_operation": {
+          "read": {
+            "scenarios": 32,
+            "task_success": 1.0
+          },
+          "write": {
+            "scenarios": 32,
+            "task_success": 1.0
+          },
+          "close": {
+            "scenarios": 32,
+            "task_success": 1.0
+          },
+          "exit": {
+            "scenarios": 32,
+            "task_success": 1.0
+          }
+        },
+        "runtime_seconds": 0.043678375000126834,
+        "us_per_scenario": 341.2373046884909
+      }
+    }
+  }
+}

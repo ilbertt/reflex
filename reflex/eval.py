@@ -18,7 +18,7 @@ import torch
 
 from reflex.demo import load, run_grounded
 from reflex.model import MAX_INSTR_TOKENS
-from reflex.programs import DISPLAY_BASE, DST_OFFSET
+from reflex.programs import check
 from reflex.riscv import DATA_BASE
 
 
@@ -64,24 +64,6 @@ NOVEL = [
     ('say 42',       'say the number 42',                                'disp', '42'),
     ('count up 1..5','count up from 1 to 5 and store each value',        'seq', [1,2,3,4,5]),
 ]
-
-
-def check(cpu, kind, expected):
-    if kind == 'mem':
-        got = cpu.mem_word(DATA_BASE)
-        return got == expected, f'mem={got}'
-    if kind == 'seq':
-        got = [cpu.mem_word(DATA_BASE + 4*i) for i in range(len(expected))]
-        return got == expected, f'seq={got}'
-    if kind == 'dst':
-        got = [cpu.mem_word(DATA_BASE + DST_OFFSET + 4*i) for i in range(len(expected))]
-        return got == expected, f'dst={got}'
-    if kind == 'disp':
-        got = [cpu.mem_word(DISPLAY_BASE + 4*i) for i in range(len(expected))]
-        expected_bytes = [ord(c) for c in expected]
-        disp = ''.join(chr(b) if 32<=b<127 else '·' for b in got)
-        return got == expected_bytes, f'display={disp!r}'
-    return False, '?'
 
 
 def run_one(model, tok, prompt, max_tok, kind):

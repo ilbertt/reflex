@@ -1,0 +1,86 @@
+{
+  "train_limit": 72,
+  "epochs": 2,
+  "runs": [
+    {
+      "device": "cpu",
+      "training": {
+        "kind": "ncm_attention",
+        "seed": 0,
+        "epochs": 2,
+        "batch_size": 16,
+        "lr": 0.001,
+        "train_limit": 72,
+        "device": "cpu",
+        "hidden": 96,
+        "recurrent": 128,
+        "parameters": 230658,
+        "updates": 10,
+        "examples_consumed": 3970,
+        "runtime_seconds": 1.5917649580005673,
+        "peak_rss_mb": 406.671875,
+        "final_validation": {
+          "epoch": 2,
+          "action_accuracy": 0.010665169800729722,
+          "operation_accuracy": 0.3022733651417345,
+          "steps": 3563,
+          "field_accuracy": {
+            "dst": 0.20276696930393429,
+            "src1": 0.26918032786885243,
+            "src2": 0.19911259012756516,
+            "const": 0.2675324675324675,
+            "branch": 0.09563602599814298
+          },
+          "updates": 10,
+          "examples_consumed": 3970,
+          "learning_rate": 5e-05
+        }
+      },
+      "inference": {
+        "device": "cpu",
+        "single_step_us": 256.42666998464847,
+        "steps_per_second": 3899.750365513334
+      }
+    },
+    {
+      "device": "mps",
+      "training": {
+        "kind": "ncm_attention",
+        "seed": 0,
+        "epochs": 2,
+        "batch_size": 16,
+        "lr": 0.001,
+        "train_limit": 72,
+        "device": "mps",
+        "hidden": 96,
+        "recurrent": 128,
+        "parameters": 230658,
+        "updates": 10,
+        "examples_consumed": 3970,
+        "runtime_seconds": 9.080135250002058,
+        "peak_rss_mb": 1021.359375,
+        "final_validation": {
+          "epoch": 2,
+          "action_accuracy": 0.008981195621667135,
+          "operation_accuracy": 0.3022733651417345,
+          "steps": 3563,
+          "field_accuracy": {
+            "dst": 0.20276696930393429,
+            "src1": 0.26918032786885243,
+            "src2": 0.19911259012756516,
+            "const": 0.2701298701298701,
+            "branch": 0.08170844939647168
+          },
+          "updates": 10,
+          "examples_consumed": 3970,
+          "learning_rate": 5e-05
+        }
+      },
+      "inference": {
+        "device": "mps",
+        "single_step_us": 3712.998750015686,
+        "steps_per_second": 269.3240874362738
+      }
+    }
+  ]
+}

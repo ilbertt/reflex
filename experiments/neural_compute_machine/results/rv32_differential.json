@@ -1,0 +1,21 @@
+{
+  "random_programs": 128,
+  "matched": 128,
+  "mismatch_indices": [],
+  "eq_actions": 304,
+  "generated_programs": 64,
+  "generated_matched": 64,
+  "generated_mismatches": [],
+  "allocation": "random bijection, virtual 0..15 -> nonzero physical registers",
+  "semantics": [
+    "uint32 overflow",
+    "signed LT",
+    "logical SHR",
+    "masked shifts",
+    "EQ lowering",
+    "aligned LOAD/STORE",
+    "taken/loop branches",
+    "HALT"
+  ],
+  "success": true
+}

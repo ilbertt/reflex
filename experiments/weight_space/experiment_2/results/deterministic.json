@@ -1,0 +1,59 @@
+{
+  "parameters": 0,
+  "splits": {
+    "val": {
+      "closed_loop": {
+        "scenarios": 128,
+        "task_success": 1.0,
+        "completion": 1.0,
+        "protocol_correctness": 1.0,
+        "recovery_success": 1.0,
+        "recovery_scenarios": 26,
+        "heldout_pair_success": 1.0,
+        "execution_fault_rate": 0.0,
+        "mean_steps": 12.734375,
+        "mean_steps_success": 12.734375,
+        "mean_steps_failure": null,
+        "mean_correct_steps": 12.734375,
+        "runtime_seconds": 0.044658459000856965,
+        "us_per_scenario": 348.89421094419504
+      }
+    },
+    "test": {
+      "closed_loop": {
+        "scenarios": 192,
+        "task_success": 1.0,
+        "completion": 1.0,
+        "protocol_correctness": 1.0,
+        "recovery_success": 1.0,
+        "recovery_scenarios": 51,
+        "heldout_pair_success": 1.0,
+        "execution_fault_rate": 0.0,
+        "mean_steps": 12.947916666666666,
+        "mean_steps_success": 12.947916666666666,
+        "mean_steps_failure": null,
+        "mean_correct_steps": 12.947916666666666,
+        "runtime_seconds": 0.06603612499930023,
+        "us_per_scenario": 343.938151038022
+      }
+    },
+    "ood": {
+      "closed_loop": {
+        "scenarios": 192,
+        "task_success": 1.0,
+        "completion": 1.0,
+        "protocol_correctness": 1.0,
+        "recovery_success": 1.0,
+        "recovery_scenarios": 49,
+        "heldout_pair_success": 1.0,
+        "execution_fault_rate": 0.0,
+        "mean_steps": 12.692708333333334,
+        "mean_steps_success": 12.692708333333334,
+        "mean_steps_failure": null,
+        "mean_correct_steps": 12.692708333333334,
+        "runtime_seconds": 0.06539583399899129,
+        "us_per_scenario": 340.60330207807965
+      }
+    }
+  }
+}

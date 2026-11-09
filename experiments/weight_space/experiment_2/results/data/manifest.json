@@ -1,0 +1,26 @@
+{
+  "format": 2,
+  "observation": "raw",
+  "splits": {
+    "train": {
+      "scenarios": 512,
+      "steps": 6491,
+      "sha256": "65bfdb445b94190b8403ad69ec51de268df7609cba830d0625d2bb40a76eed31"
+    },
+    "val": {
+      "scenarios": 128,
+      "steps": 1630,
+      "sha256": "ec928361619ead47eeaf592149a5b6d4fce8c5ffd5f8e14f02c5ae5b58facb0d"
+    },
+    "test": {
+      "scenarios": 192,
+      "steps": 2486,
+      "sha256": "8511fbf65a10e3ccbd0fbbbe5940debdd6ad1b975c4a0071c56d97324487cf50"
+    },
+    "ood": {
+      "scenarios": 192,
+      "steps": 2437,
+      "sha256": "dc2ecdcdecdaaa1e69c483e594080666d4f8f15e705e963ac7c6778ecb032976"
+    }
+  }
+}

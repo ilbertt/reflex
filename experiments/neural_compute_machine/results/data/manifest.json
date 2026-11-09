@@ -1,0 +1,138 @@
+{
+  "format": 1,
+  "splits": {
+    "train": {
+      "scenarios": 1024,
+      "reference_steps": 28724,
+      "sha256_uncompressed": "71b51e38609b97f777a567c19f7e86875219eaf3c2bf6aadad3830a2305f7b8c",
+      "max_steps": 95,
+      "ood_groups": {
+        "registers": 0,
+        "values": 0,
+        "long": 0,
+        "memory": 0,
+        "composition": 0
+      }
+    },
+    "val": {
+      "scenarios": 128,
+      "reference_steps": 3563,
+      "sha256_uncompressed": "9aa1271e15a4040427de9ea689cbb973a577f6cbecf4593a43f675dc82aa33fc",
+      "max_steps": 94,
+      "ood_groups": {
+        "registers": 0,
+        "values": 0,
+        "long": 0,
+        "memory": 0,
+        "composition": 0
+      }
+    },
+    "test": {
+      "scenarios": 192,
+      "reference_steps": 5303,
+      "sha256_uncompressed": "6d8e112ffed2af8e4e932ba532d582c3c436ee175ca817d915e37287f3b2c06c",
+      "max_steps": 94,
+      "ood_groups": {
+        "registers": 0,
+        "values": 0,
+        "long": 0,
+        "memory": 0,
+        "composition": 0
+      }
+    },
+    "ood": {
+      "scenarios": 320,
+      "reference_steps": 9935,
+      "sha256_uncompressed": "b3ccb0bda9feaf6967e3ce1c4b86220c52e96922ad6a95c8604a0e0e8641efe6",
+      "max_steps": 167,
+      "ood_groups": {
+        "registers": 64,
+        "values": 64,
+        "long": 64,
+        "memory": 64,
+        "composition": 64
+      }
+    }
+  },
+  "components": [
+    "add3",
+    "bitmix",
+    "const_shift",
+    "conditional",
+    "sum_range",
+    "repeated_add",
+    "popcount",
+    "shift_mul",
+    "array_sum",
+    "copy",
+    "count_lt",
+    "find"
+  ],
+  "train_compositions": [
+    [
+      "add3",
+      "bitmix"
+    ],
+    [
+      "sum_range",
+      "repeated_add"
+    ],
+    [
+      "array_sum",
+      "copy"
+    ],
+    [
+      "conditional",
+      "popcount"
+    ],
+    [
+      "count_lt",
+      "array_sum"
+    ],
+    [
+      "shift_mul",
+      "const_shift"
+    ]
+  ],
+  "heldout_compositions": [
+    [
+      "add3",
+      "conditional"
+    ],
+    [
+      "bitmix",
+      "popcount"
+    ],
+    [
+      "repeated_add",
+      "shift_mul"
+    ],
+    [
+      "copy",
+      "count_lt"
+    ],
+    [
+      "find",
+      "array_sum"
+    ],
+    [
+      "sum_range",
+      "const_shift"
+    ],
+    [
+      "add3",
+      "bitmix",
+      "conditional"
+    ],
+    [
+      "sum_range",
+      "popcount",
+      "const_shift"
+    ],
+    [
+      "repeated_add",
+      "add3",
+      "shift_mul"
+    ]
+  ]
+}

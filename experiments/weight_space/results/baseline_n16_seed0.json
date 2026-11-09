@@ -1,0 +1,127 @@
+{
+  "parameters": 7597,
+  "splits": {
+    "val": {
+      "teacher_forced": {
+        "accuracy": 0.8176100850105286,
+        "loss": 0.7968428509790193,
+        "steps": 636
+      },
+      "closed_loop": {
+        "scenarios": 96,
+        "task_success": 0.4166666666666667,
+        "completion": 0.96875,
+        "protocol_correctness": 0.53125,
+        "recovery_success": 0.2727272727272727,
+        "recovery_scenarios": 11,
+        "illegal_instruction_rate": 0.0,
+        "mean_steps": 7.885416666666667,
+        "by_operation": {
+          "read": {
+            "scenarios": 24,
+            "task_success": 0.5416666666666666
+          },
+          "write": {
+            "scenarios": 24,
+            "task_success": 0.625
+          },
+          "close": {
+            "scenarios": 24,
+            "task_success": 0.4166666666666667
+          },
+          "exit": {
+            "scenarios": 24,
+            "task_success": 0.08333333333333333
+          }
+        }
+      }
+    },
+    "test": {
+      "teacher_forced": {
+        "accuracy": 0.8131610155105591,
+        "loss": 0.86286375805578,
+        "steps": 851
+      },
+      "closed_loop": {
+        "scenarios": 128,
+        "task_success": 0.484375,
+        "completion": 0.96875,
+        "protocol_correctness": 0.5625,
+        "recovery_success": 0.38461538461538464,
+        "recovery_scenarios": 13,
+        "illegal_instruction_rate": 0.0,
+        "mean_steps": 8.109375,
+        "by_operation": {
+          "read": {
+            "scenarios": 32,
+            "task_success": 0.65625
+          },
+          "write": {
+            "scenarios": 32,
+            "task_success": 0.65625
+          },
+          "close": {
+            "scenarios": 32,
+            "task_success": 0.5625
+          },
+          "exit": {
+            "scenarios": 32,
+            "task_success": 0.0625
+          }
+        }
+      }
+    },
+    "ood": {
+      "teacher_forced": {
+        "accuracy": 0.8199541568756104,
+        "loss": 0.880802119543793,
+        "steps": 872
+      },
+      "closed_loop": {
+        "scenarios": 128,
+        "task_success": 0.421875,
+        "completion": 0.9921875,
+        "protocol_correctness": 0.6640625,
+        "recovery_success": 0.5263157894736842,
+        "recovery_scenarios": 19,
+        "illegal_instruction_rate": 0.0,
+        "mean_steps": 7.703125,
+        "by_operation": {
+          "read": {
+            "scenarios": 32,
+            "task_success": 0.4375
+          },
+          "write": {
+            "scenarios": 32,
+            "task_success": 0.625
+          },
+          "close": {
+            "scenarios": 32,
+            "task_success": 0.53125
+          },
+          "exit": {
+            "scenarios": 32,
+            "task_success": 0.09375
+          }
+        }
+      }
+    }
+  },
+  "inference": {
+    "batch_1_us_per_example": 77.62290999835386,
+    "batch_1_examples_per_second": 12882.794525755435,
+    "batch_256_us_per_example": 0.3372379687505145,
+    "batch_256_examples_per_second": 2965265.1618827377
+  },
+  "checkpoint": "experiments/weight_space/checkpoints/baseline_n16_seed0.pt",
+  "checkpoint_metadata": {
+    "condition": "baseline",
+    "seed": 0,
+    "epochs": 30,
+    "batch": 64,
+    "lr": 0.003,
+    "train_steps": 109,
+    "exclude_partial": false,
+    "train_limit": 16
+  }
+}

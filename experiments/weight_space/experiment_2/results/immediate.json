@@ -1,0 +1,1281 @@
+{
+  "runs": [
+    {
+      "kind": "bitwise",
+      "seed": 0,
+      "history": [
+        {
+          "epoch": 0,
+          "val_word_accuracy": 0.0
+        },
+        {
+          "epoch": 5,
+          "val_word_accuracy": 0.09375
+        },
+        {
+          "epoch": 10,
+          "val_word_accuracy": 0.3046875
+        },
+        {
+          "epoch": 15,
+          "val_word_accuracy": 0.4765625
+        },
+        {
+          "epoch": 20,
+          "val_word_accuracy": 0.5859375
+        },
+        {
+          "epoch": 25,
+          "val_word_accuracy": 0.640625
+        },
+        {
+          "epoch": 30,
+          "val_word_accuracy": 0.7109375
+        },
+        {
+          "epoch": 35,
+          "val_word_accuracy": 0.75
+        },
+        {
+          "epoch": 40,
+          "val_word_accuracy": 0.78125
+        },
+        {
+          "epoch": 45,
+          "val_word_accuracy": 0.8203125
+        },
+        {
+          "epoch": 50,
+          "val_word_accuracy": 0.84375
+        },
+        {
+          "epoch": 55,
+          "val_word_accuracy": 0.875
+        },
+        {
+          "epoch": 60,
+          "val_word_accuracy": 0.8828125
+        },
+        {
+          "epoch": 65,
+          "val_word_accuracy": 0.8828125
+        },
+        {
+          "epoch": 70,
+          "val_word_accuracy": 0.8984375
+        },
+        {
+          "epoch": 75,
+          "val_word_accuracy": 0.8984375
+        },
+        {
+          "epoch": 80,
+          "val_word_accuracy": 0.8984375
+        },
+        {
+          "epoch": 85,
+          "val_word_accuracy": 0.8984375
+        },
+        {
+          "epoch": 90,
+          "val_word_accuracy": 0.8984375
+        },
+        {
+          "epoch": 95,
+          "val_word_accuracy": 0.8984375
+        },
+        {
+          "epoch": 100,
+          "val_word_accuracy": 0.90625
+        }
+      ],
+      "train_seen": {
+        "examples": 512,
+        "word_accuracy": 1.0,
+        "execution_success": 1.0,
+        "illegal_or_fault_rate": 0.0,
+        "parameters": 36220,
+        "by_operation": {
+          "addi": 1.0,
+          "add": 1.0,
+          "sub": 1.0,
+          "lui": 1.0,
+          "lw": 1.0,
+          "sw": 1.0,
+          "beq": 1.0,
+          "bne": 1.0
+        }
+      },
+      "val": {
+        "examples": 128,
+        "word_accuracy": 0.90625,
+        "execution_success": 0.90625,
+        "illegal_or_fault_rate": 0.0,
+        "parameters": 36220,
+        "by_operation": {
+          "addi": 1.0,
+          "add": 0.9375,
+          "sub": 1.0,
+          "lui": 0.5625,
+          "lw": 0.9375,
+          "sw": 1.0,
+          "beq": 1.0,
+          "bne": 0.8125
+        }
+      },
+      "ood": {
+        "examples": 256,
+        "word_accuracy": 0.3515625,
+        "execution_success": 0.50390625,
+        "illegal_or_fault_rate": 0.0,
+        "parameters": 36220,
+        "by_operation": {
+          "addi": 0.09375,
+          "add": 0.96875,
+          "sub": 0.96875,
+          "lui": 0.0,
+          "lw": 0.25,
+          "sw": 0.28125,
+          "beq": 0.125,
+          "bne": 0.125
+        }
+      }
+    },
+    {
+      "kind": "bitwise",
+      "seed": 1,
+      "history": [
+        {
+          "epoch": 0,
+          "val_word_accuracy": 0.0
+        },
+        {
+          "epoch": 5,
+          "val_word_accuracy": 0.0703125
+        },
+        {
+          "epoch": 10,
+          "val_word_accuracy": 0.328125
+        },
+        {
+          "epoch": 15,
+          "val_word_accuracy": 0.4921875
+        },
+        {
+          "epoch": 20,
+          "val_word_accuracy": 0.5703125
+        },
+        {
+          "epoch": 25,
+          "val_word_accuracy": 0.6484375
+        },
+        {
+          "epoch": 30,
+          "val_word_accuracy": 0.7109375
+        },
+        {
+          "epoch": 35,
+          "val_word_accuracy": 0.75
+        },
+        {
+          "epoch": 40,
+          "val_word_accuracy": 0.7578125
+        },
+        {
+          "epoch": 45,
+          "val_word_accuracy": 0.796875
+        },
+        {
+          "epoch": 50,
+          "val_word_accuracy": 0.8046875
+        },
+        {
+          "epoch": 55,
+          "val_word_accuracy": 0.84375
+        },
+        {
+          "epoch": 60,
+          "val_word_accuracy": 0.859375
+        },
+        {
+          "epoch": 65,
+          "val_word_accuracy": 0.859375
+        },
+        {
+          "epoch": 70,
+          "val_word_accuracy": 0.859375
+        },
+        {
+          "epoch": 75,
+          "val_word_accuracy": 0.8671875
+        },
+        {
+          "epoch": 80,
+          "val_word_accuracy": 0.875
+        },
+        {
+          "epoch": 85,
+          "val_word_accuracy": 0.8828125
+        },
+        {
+          "epoch": 90,
+          "val_word_accuracy": 0.890625
+        },
+        {
+          "epoch": 95,
+          "val_word_accuracy": 0.8984375
+        },
+        {
+          "epoch": 100,
+          "val_word_accuracy": 0.9140625
+        }
+      ],
+      "train_seen": {
+        "examples": 512,
+        "word_accuracy": 1.0,
+        "execution_success": 1.0,
+        "illegal_or_fault_rate": 0.0,
+        "parameters": 36220,
+        "by_operation": {
+          "addi": 1.0,
+          "add": 1.0,
+          "sub": 1.0,
+          "lui": 1.0,
+          "lw": 1.0,
+          "sw": 1.0,
+          "beq": 1.0,
+          "bne": 1.0
+        }
+      },
+      "val": {
+        "examples": 128,
+        "word_accuracy": 0.9140625,
+        "execution_success": 0.9140625,
+        "illegal_or_fault_rate": 0.0,
+        "parameters": 36220,
+        "by_operation": {
+          "addi": 1.0,
+          "add": 1.0,
+          "sub": 1.0,
+          "lui": 0.5,
+          "lw": 0.9375,
+          "sw": 0.9375,
+          "beq": 1.0,
+          "bne": 0.9375
+        }
+      },
+      "ood": {
+        "examples": 256,
+        "word_accuracy": 0.34375,
+        "execution_success": 0.50390625,
+        "illegal_or_fault_rate": 0.00390625,
+        "parameters": 36220,
+        "by_operation": {
+          "addi": 0.125,
+          "add": 1.0,
+          "sub": 0.96875,
+          "lui": 0.0,
+          "lw": 0.1875,
+          "sw": 0.21875,
+          "beq": 0.09375,
+          "bne": 0.15625
+        }
+      }
+    },
+    {
+      "kind": "bitwise",
+      "seed": 2,
+      "history": [
+        {
+          "epoch": 0,
+          "val_word_accuracy": 0.0
+        },
+        {
+          "epoch": 5,
+          "val_word_accuracy": 0.015625
+        },
+        {
+          "epoch": 10,
+          "val_word_accuracy": 0.34375
+        },
+        {
+          "epoch": 15,
+          "val_word_accuracy": 0.5
+        },
+        {
+          "epoch": 20,
+          "val_word_accuracy": 0.6015625
+        },
+        {
+          "epoch": 25,
+          "val_word_accuracy": 0.6640625
+        },
+        {
+          "epoch": 30,
+          "val_word_accuracy": 0.7109375
+        },
+        {
+          "epoch": 35,
+          "val_word_accuracy": 0.7734375
+        },
+        {
+          "epoch": 40,
+          "val_word_accuracy": 0.8046875
+        },
+        {
+          "epoch": 45,
+          "val_word_accuracy": 0.8515625
+        },
+        {
+          "epoch": 50,
+          "val_word_accuracy": 0.8828125
+        },
+        {
+          "epoch": 55,
+          "val_word_accuracy": 0.890625
+        },
+        {
+          "epoch": 60,
+          "val_word_accuracy": 0.90625
+        },
+        {
+          "epoch": 65,
+          "val_word_accuracy": 0.9140625
+        },
+        {
+          "epoch": 70,
+          "val_word_accuracy": 0.9140625
+        },
+        {
+          "epoch": 75,
+          "val_word_accuracy": 0.9140625
+        },
+        {
+          "epoch": 80,
+          "val_word_accuracy": 0.9140625
+        },
+        {
+          "epoch": 85,
+          "val_word_accuracy": 0.9140625
+        },
+        {
+          "epoch": 90,
+          "val_word_accuracy": 0.9140625
+        },
+        {
+          "epoch": 95,
+          "val_word_accuracy": 0.921875
+        },
+        {
+          "epoch": 100,
+          "val_word_accuracy": 0.921875
+        }
+      ],
+      "train_seen": {
+        "examples": 512,
+        "word_accuracy": 1.0,
+        "execution_success": 1.0,
+        "illegal_or_fault_rate": 0.0,
+        "parameters": 36220,
+        "by_operation": {
+          "addi": 1.0,
+          "add": 1.0,
+          "sub": 1.0,
+          "lui": 1.0,
+          "lw": 1.0,
+          "sw": 1.0,
+          "beq": 1.0,
+          "bne": 1.0
+        }
+      },
+      "val": {
+        "examples": 128,
+        "word_accuracy": 0.921875,
+        "execution_success": 0.921875,
+        "illegal_or_fault_rate": 0.0,
+        "parameters": 36220,
+        "by_operation": {
+          "addi": 1.0,
+          "add": 1.0,
+          "sub": 1.0,
+          "lui": 0.5,
+          "lw": 1.0,
+          "sw": 1.0,
+          "beq": 1.0,
+          "bne": 0.875
+        }
+      },
+      "ood": {
+        "examples": 256,
+        "word_accuracy": 0.33203125,
+        "execution_success": 0.49609375,
+        "illegal_or_fault_rate": 0.0078125,
+        "parameters": 36220,
+        "by_operation": {
+          "addi": 0.125,
+          "add": 0.96875,
+          "sub": 0.96875,
+          "lui": 0.0,
+          "lw": 0.1875,
+          "sw": 0.21875,
+          "beq": 0.09375,
+          "bne": 0.09375
+        }
+      }
+    },
+    {
+      "kind": "hierarchical",
+      "seed": 0,
+      "history": [
+        {
+          "epoch": 0,
+          "val_word_accuracy": 0.0
+        },
+        {
+          "epoch": 5,
+          "val_word_accuracy": 0.0390625
+        },
+        {
+          "epoch": 10,
+          "val_word_accuracy": 0.2578125
+        },
+        {
+          "epoch": 15,
+          "val_word_accuracy": 0.390625
+        },
+        {
+          "epoch": 20,
+          "val_word_accuracy": 0.375
+        },
+        {
+          "epoch": 25,
+          "val_word_accuracy": 0.390625
+        },
+        {
+          "epoch": 30,
+          "val_word_accuracy": 0.421875
+        },
+        {
+          "epoch": 35,
+          "val_word_accuracy": 0.4296875
+        },
+        {
+          "epoch": 40,
+          "val_word_accuracy": 0.40625
+        },
+        {
+          "epoch": 45,
+          "val_word_accuracy": 0.40625
+        },
+        {
+          "epoch": 50,
+          "val_word_accuracy": 0.421875
+        },
+        {
+          "epoch": 55,
+          "val_word_accuracy": 0.421875
+        },
+        {
+          "epoch": 60,
+          "val_word_accuracy": 0.421875
+        },
+        {
+          "epoch": 65,
+          "val_word_accuracy": 0.40625
+        },
+        {
+          "epoch": 70,
+          "val_word_accuracy": 0.40625
+        },
+        {
+          "epoch": 75,
+          "val_word_accuracy": 0.40625
+        },
+        {
+          "epoch": 80,
+          "val_word_accuracy": 0.40625
+        },
+        {
+          "epoch": 85,
+          "val_word_accuracy": 0.3984375
+        },
+        {
+          "epoch": 90,
+          "val_word_accuracy": 0.3984375
+        },
+        {
+          "epoch": 95,
+          "val_word_accuracy": 0.3984375
+        },
+        {
+          "epoch": 100,
+          "val_word_accuracy": 0.3984375
+        }
+      ],
+      "train_seen": {
+        "examples": 512,
+        "word_accuracy": 0.6640625,
+        "execution_success": 0.734375,
+        "illegal_or_fault_rate": 0.0,
+        "parameters": 36478,
+        "by_operation": {
+          "addi": 0.515625,
+          "add": 1.0,
+          "sub": 1.0,
+          "lui": 0.578125,
+          "lw": 0.53125,
+          "sw": 0.46875,
+          "beq": 0.640625,
+          "bne": 0.578125
+        }
+      },
+      "val": {
+        "examples": 128,
+        "word_accuracy": 0.3984375,
+        "execution_success": 0.5546875,
+        "illegal_or_fault_rate": 0.0,
+        "parameters": 36478,
+        "by_operation": {
+          "addi": 0.375,
+          "add": 0.9375,
+          "sub": 1.0,
+          "lui": 0.0,
+          "lw": 0.1875,
+          "sw": 0.125,
+          "beq": 0.25,
+          "bne": 0.3125
+        }
+      },
+      "ood": {
+        "examples": 256,
+        "word_accuracy": 0.24609375,
+        "execution_success": 0.42578125,
+        "illegal_or_fault_rate": 0.0,
+        "parameters": 36478,
+        "by_operation": {
+          "addi": 0.0,
+          "add": 0.96875,
+          "sub": 1.0,
+          "lui": 0.0,
+          "lw": 0.0,
+          "sw": 0.0,
+          "beq": 0.0,
+          "bne": 0.0
+        }
+      }
+    },
+    {
+      "kind": "hierarchical",
+      "seed": 1,
+      "history": [
+        {
+          "epoch": 0,
+          "val_word_accuracy": 0.0
+        },
+        {
+          "epoch": 5,
+          "val_word_accuracy": 0.0625
+        },
+        {
+          "epoch": 10,
+          "val_word_accuracy": 0.234375
+        },
+        {
+          "epoch": 15,
+          "val_word_accuracy": 0.3046875
+        },
+        {
+          "epoch": 20,
+          "val_word_accuracy": 0.328125
+        },
+        {
+          "epoch": 25,
+          "val_word_accuracy": 0.3359375
+        },
+        {
+          "epoch": 30,
+          "val_word_accuracy": 0.3515625
+        },
+        {
+          "epoch": 35,
+          "val_word_accuracy": 0.3828125
+        },
+        {
+          "epoch": 40,
+          "val_word_accuracy": 0.3828125
+        },
+        {
+          "epoch": 45,
+          "val_word_accuracy": 0.390625
+        },
+        {
+          "epoch": 50,
+          "val_word_accuracy": 0.390625
+        },
+        {
+          "epoch": 55,
+          "val_word_accuracy": 0.3984375
+        },
+        {
+          "epoch": 60,
+          "val_word_accuracy": 0.3984375
+        },
+        {
+          "epoch": 65,
+          "val_word_accuracy": 0.4140625
+        },
+        {
+          "epoch": 70,
+          "val_word_accuracy": 0.4140625
+        },
+        {
+          "epoch": 75,
+          "val_word_accuracy": 0.4140625
+        },
+        {
+          "epoch": 80,
+          "val_word_accuracy": 0.4296875
+        },
+        {
+          "epoch": 85,
+          "val_word_accuracy": 0.4140625
+        },
+        {
+          "epoch": 90,
+          "val_word_accuracy": 0.421875
+        },
+        {
+          "epoch": 95,
+          "val_word_accuracy": 0.4375
+        },
+        {
+          "epoch": 100,
+          "val_word_accuracy": 0.4453125
+        }
+      ],
+      "train_seen": {
+        "examples": 512,
+        "word_accuracy": 0.6796875,
+        "execution_success": 0.7578125,
+        "illegal_or_fault_rate": 0.0,
+        "parameters": 36478,
+        "by_operation": {
+          "addi": 0.578125,
+          "add": 1.0,
+          "sub": 1.0,
+          "lui": 0.59375,
+          "lw": 0.5625,
+          "sw": 0.5,
+          "beq": 0.578125,
+          "bne": 0.625
+        }
+      },
+      "val": {
+        "examples": 128,
+        "word_accuracy": 0.4453125,
+        "execution_success": 0.5859375,
+        "illegal_or_fault_rate": 0.0,
+        "parameters": 36478,
+        "by_operation": {
+          "addi": 0.375,
+          "add": 1.0,
+          "sub": 1.0,
+          "lui": 0.0625,
+          "lw": 0.125,
+          "sw": 0.25,
+          "beq": 0.375,
+          "bne": 0.375
+        }
+      },
+      "ood": {
+        "examples": 256,
+        "word_accuracy": 0.25390625,
+        "execution_success": 0.4375,
+        "illegal_or_fault_rate": 0.0,
+        "parameters": 36478,
+        "by_operation": {
+          "addi": 0.0,
+          "add": 1.0,
+          "sub": 1.0,
+          "lui": 0.0,
+          "lw": 0.0,
+          "sw": 0.0,
+          "beq": 0.0,
+          "bne": 0.03125
+        }
+      }
+    },
+    {
+      "kind": "hierarchical",
+      "seed": 2,
+      "history": [
+        {
+          "epoch": 0,
+          "val_word_accuracy": 0.0
+        },
+        {
+          "epoch": 5,
+          "val_word_accuracy": 0.046875
+        },
+        {
+          "epoch": 10,
+          "val_word_accuracy": 0.2109375
+        },
+        {
+          "epoch": 15,
+          "val_word_accuracy": 0.3046875
+        },
+        {
+          "epoch": 20,
+          "val_word_accuracy": 0.328125
+        },
+        {
+          "epoch": 25,
+          "val_word_accuracy": 0.359375
+        },
+        {
+          "epoch": 30,
+          "val_word_accuracy": 0.390625
+        },
+        {
+          "epoch": 35,
+          "val_word_accuracy": 0.4140625
+        },
+        {
+          "epoch": 40,
+          "val_word_accuracy": 0.421875
+        },
+        {
+          "epoch": 45,
+          "val_word_accuracy": 0.40625
+        },
+        {
+          "epoch": 50,
+          "val_word_accuracy": 0.40625
+        },
+        {
+          "epoch": 55,
+          "val_word_accuracy": 0.40625
+        },
+        {
+          "epoch": 60,
+          "val_word_accuracy": 0.4140625
+        },
+        {
+          "epoch": 65,
+          "val_word_accuracy": 0.40625
+        },
+        {
+          "epoch": 70,
+          "val_word_accuracy": 0.4296875
+        },
+        {
+          "epoch": 75,
+          "val_word_accuracy": 0.4375
+        },
+        {
+          "epoch": 80,
+          "val_word_accuracy": 0.421875
+        },
+        {
+          "epoch": 85,
+          "val_word_accuracy": 0.4140625
+        },
+        {
+          "epoch": 90,
+          "val_word_accuracy": 0.4140625
+        },
+        {
+          "epoch": 95,
+          "val_word_accuracy": 0.40625
+        },
+        {
+          "epoch": 100,
+          "val_word_accuracy": 0.40625
+        }
+      ],
+      "train_seen": {
+        "examples": 512,
+        "word_accuracy": 0.671875,
+        "execution_success": 0.751953125,
+        "illegal_or_fault_rate": 0.0,
+        "parameters": 36478,
+        "by_operation": {
+          "addi": 0.578125,
+          "add": 1.0,
+          "sub": 1.0,
+          "lui": 0.625,
+          "lw": 0.546875,
+          "sw": 0.5,
+          "beq": 0.5625,
+          "bne": 0.5625
+        }
+      },
+      "val": {
+        "examples": 128,
+        "word_accuracy": 0.40625,
+        "execution_success": 0.5703125,
+        "illegal_or_fault_rate": 0.0,
+        "parameters": 36478,
+        "by_operation": {
+          "addi": 0.3125,
+          "add": 1.0,
+          "sub": 1.0,
+          "lui": 0.0,
+          "lw": 0.0625,
+          "sw": 0.375,
+          "beq": 0.25,
+          "bne": 0.25
+        }
+      },
+      "ood": {
+        "examples": 256,
+        "word_accuracy": 0.23828125,
+        "execution_success": 0.41796875,
+        "illegal_or_fault_rate": 0.0,
+        "parameters": 36478,
+        "by_operation": {
+          "addi": 0.0,
+          "add": 0.9375,
+          "sub": 0.96875,
+          "lui": 0.0,
+          "lw": 0.0,
+          "sw": 0.0,
+          "beq": 0.0,
+          "bne": 0.0
+        }
+      }
+    },
+    {
+      "kind": "field",
+      "seed": 0,
+      "history": [
+        {
+          "epoch": 0,
+          "val_word_accuracy": 0.0
+        },
+        {
+          "epoch": 5,
+          "val_word_accuracy": 0.0390625
+        },
+        {
+          "epoch": 10,
+          "val_word_accuracy": 0.375
+        },
+        {
+          "epoch": 15,
+          "val_word_accuracy": 0.5546875
+        },
+        {
+          "epoch": 20,
+          "val_word_accuracy": 0.6484375
+        },
+        {
+          "epoch": 25,
+          "val_word_accuracy": 0.65625
+        },
+        {
+          "epoch": 30,
+          "val_word_accuracy": 0.6640625
+        },
+        {
+          "epoch": 35,
+          "val_word_accuracy": 0.6640625
+        },
+        {
+          "epoch": 40,
+          "val_word_accuracy": 0.6796875
+        },
+        {
+          "epoch": 45,
+          "val_word_accuracy": 0.6796875
+        },
+        {
+          "epoch": 50,
+          "val_word_accuracy": 0.6796875
+        },
+        {
+          "epoch": 55,
+          "val_word_accuracy": 0.6875
+        },
+        {
+          "epoch": 60,
+          "val_word_accuracy": 0.6875
+        },
+        {
+          "epoch": 65,
+          "val_word_accuracy": 0.6875
+        },
+        {
+          "epoch": 70,
+          "val_word_accuracy": 0.6953125
+        },
+        {
+          "epoch": 75,
+          "val_word_accuracy": 0.6953125
+        },
+        {
+          "epoch": 80,
+          "val_word_accuracy": 0.703125
+        },
+        {
+          "epoch": 85,
+          "val_word_accuracy": 0.703125
+        },
+        {
+          "epoch": 90,
+          "val_word_accuracy": 0.703125
+        },
+        {
+          "epoch": 95,
+          "val_word_accuracy": 0.7109375
+        },
+        {
+          "epoch": 100,
+          "val_word_accuracy": 0.7109375
+        }
+      ],
+      "train_seen": {
+        "examples": 512,
+        "word_accuracy": 1.0,
+        "execution_success": 1.0,
+        "illegal_or_fault_rate": 0.0,
+        "parameters": 41251,
+        "by_operation": {
+          "addi": 1.0,
+          "add": 1.0,
+          "sub": 1.0,
+          "lui": 1.0,
+          "lw": 1.0,
+          "sw": 1.0,
+          "beq": 1.0,
+          "bne": 1.0
+        }
+      },
+      "val": {
+        "examples": 128,
+        "word_accuracy": 0.7109375,
+        "execution_success": 0.765625,
+        "illegal_or_fault_rate": 0.0,
+        "parameters": 41251,
+        "by_operation": {
+          "addi": 0.75,
+          "add": 0.9375,
+          "sub": 1.0,
+          "lui": 0.1875,
+          "lw": 0.5,
+          "sw": 0.6875,
+          "beq": 1.0,
+          "bne": 0.625
+        }
+      },
+      "ood": {
+        "examples": 256,
+        "word_accuracy": 0.24609375,
+        "execution_success": 0.41015625,
+        "illegal_or_fault_rate": 0.00390625,
+        "parameters": 41251,
+        "by_operation": {
+          "addi": 0.0,
+          "add": 0.96875,
+          "sub": 1.0,
+          "lui": 0.0,
+          "lw": 0.0,
+          "sw": 0.0,
+          "beq": 0.0,
+          "bne": 0.0
+        }
+      }
+    },
+    {
+      "kind": "field",
+      "seed": 1,
+      "history": [
+        {
+          "epoch": 0,
+          "val_word_accuracy": 0.0
+        },
+        {
+          "epoch": 5,
+          "val_word_accuracy": 0.0234375
+        },
+        {
+          "epoch": 10,
+          "val_word_accuracy": 0.3828125
+        },
+        {
+          "epoch": 15,
+          "val_word_accuracy": 0.609375
+        },
+        {
+          "epoch": 20,
+          "val_word_accuracy": 0.671875
+        },
+        {
+          "epoch": 25,
+          "val_word_accuracy": 0.6953125
+        },
+        {
+          "epoch": 30,
+          "val_word_accuracy": 0.703125
+        },
+        {
+          "epoch": 35,
+          "val_word_accuracy": 0.703125
+        },
+        {
+          "epoch": 40,
+          "val_word_accuracy": 0.7109375
+        },
+        {
+          "epoch": 45,
+          "val_word_accuracy": 0.7109375
+        },
+        {
+          "epoch": 50,
+          "val_word_accuracy": 0.71875
+        },
+        {
+          "epoch": 55,
+          "val_word_accuracy": 0.71875
+        },
+        {
+          "epoch": 60,
+          "val_word_accuracy": 0.71875
+        },
+        {
+          "epoch": 65,
+          "val_word_accuracy": 0.71875
+        },
+        {
+          "epoch": 70,
+          "val_word_accuracy": 0.71875
+        },
+        {
+          "epoch": 75,
+          "val_word_accuracy": 0.71875
+        },
+        {
+          "epoch": 80,
+          "val_word_accuracy": 0.71875
+        },
+        {
+          "epoch": 85,
+          "val_word_accuracy": 0.7265625
+        },
+        {
+          "epoch": 90,
+          "val_word_accuracy": 0.7265625
+        },
+        {
+          "epoch": 95,
+          "val_word_accuracy": 0.7265625
+        },
+        {
+          "epoch": 100,
+          "val_word_accuracy": 0.7265625
+        }
+      ],
+      "train_seen": {
+        "examples": 512,
+        "word_accuracy": 1.0,
+        "execution_success": 1.0,
+        "illegal_or_fault_rate": 0.0,
+        "parameters": 41251,
+        "by_operation": {
+          "addi": 1.0,
+          "add": 1.0,
+          "sub": 1.0,
+          "lui": 1.0,
+          "lw": 1.0,
+          "sw": 1.0,
+          "beq": 1.0,
+          "bne": 1.0
+        }
+      },
+      "val": {
+        "examples": 128,
+        "word_accuracy": 0.7265625,
+        "execution_success": 0.78125,
+        "illegal_or_fault_rate": 0.0,
+        "parameters": 41251,
+        "by_operation": {
+          "addi": 0.75,
+          "add": 1.0,
+          "sub": 1.0,
+          "lui": 0.375,
+          "lw": 0.625,
+          "sw": 0.5625,
+          "beq": 0.8125,
+          "bne": 0.6875
+        }
+      },
+      "ood": {
+        "examples": 256,
+        "word_accuracy": 0.25,
+        "execution_success": 0.4140625,
+        "illegal_or_fault_rate": 0.0,
+        "parameters": 41251,
+        "by_operation": {
+          "addi": 0.0,
+          "add": 1.0,
+          "sub": 0.96875,
+          "lui": 0.0,
+          "lw": 0.0,
+          "sw": 0.0,
+          "beq": 0.03125,
+          "bne": 0.0
+        }
+      }
+    },
+    {
+      "kind": "field",
+      "seed": 2,
+      "history": [
+        {
+          "epoch": 0,
+          "val_word_accuracy": 0.0
+        },
+        {
+          "epoch": 5,
+          "val_word_accuracy": 0.0234375
+        },
+        {
+          "epoch": 10,
+          "val_word_accuracy": 0.296875
+        },
+        {
+          "epoch": 15,
+          "val_word_accuracy": 0.5703125
+        },
+        {
+          "epoch": 20,
+          "val_word_accuracy": 0.609375
+        },
+        {
+          "epoch": 25,
+          "val_word_accuracy": 0.65625
+        },
+        {
+          "epoch": 30,
+          "val_word_accuracy": 0.6640625
+        },
+        {
+          "epoch": 35,
+          "val_word_accuracy": 0.6640625
+        },
+        {
+          "epoch": 40,
+          "val_word_accuracy": 0.6796875
+        },
+        {
+          "epoch": 45,
+          "val_word_accuracy": 0.6875
+        },
+        {
+          "epoch": 50,
+          "val_word_accuracy": 0.6953125
+        },
+        {
+          "epoch": 55,
+          "val_word_accuracy": 0.6953125
+        },
+        {
+          "epoch": 60,
+          "val_word_accuracy": 0.6953125
+        },
+        {
+          "epoch": 65,
+          "val_word_accuracy": 0.6953125
+        },
+        {
+          "epoch": 70,
+          "val_word_accuracy": 0.6953125
+        },
+        {
+          "epoch": 75,
+          "val_word_accuracy": 0.6953125
+        },
+        {
+          "epoch": 80,
+          "val_word_accuracy": 0.6953125
+        },
+        {
+          "epoch": 85,
+          "val_word_accuracy": 0.6953125
+        },
+        {
+          "epoch": 90,
+          "val_word_accuracy": 0.6953125
+        },
+        {
+          "epoch": 95,
+          "val_word_accuracy": 0.6953125
+        },
+        {
+          "epoch": 100,
+          "val_word_accuracy": 0.6953125
+        }
+      ],
+      "train_seen": {
+        "examples": 512,
+        "word_accuracy": 1.0,
+        "execution_success": 1.0,
+        "illegal_or_fault_rate": 0.0,
+        "parameters": 41251,
+        "by_operation": {
+          "addi": 1.0,
+          "add": 1.0,
+          "sub": 1.0,
+          "lui": 1.0,
+          "lw": 1.0,
+          "sw": 1.0,
+          "beq": 1.0,
+          "bne": 1.0
+        }
+      },
+      "val": {
+        "examples": 128,
+        "word_accuracy": 0.6953125,
+        "execution_success": 0.765625,
+        "illegal_or_fault_rate": 0.0078125,
+        "parameters": 41251,
+        "by_operation": {
+          "addi": 0.6875,
+          "add": 1.0,
+          "sub": 1.0,
+          "lui": 0.25,
+          "lw": 0.5,
+          "sw": 0.5625,
+          "beq": 0.8125,
+          "bne": 0.75
+        }
+      },
+      "ood": {
+        "examples": 256,
+        "word_accuracy": 0.2421875,
+        "execution_success": 0.40234375,
+        "illegal_or_fault_rate": 0.00390625,
+        "parameters": 41251,
+        "by_operation": {
+          "addi": 0.0,
+          "add": 0.9375,
+          "sub": 0.96875,
+          "lui": 0.0,
+          "lw": 0.0,
+          "sw": 0.0,
+          "beq": 0.03125,
+          "bne": 0.0
+        }
+      }
+    }
+  ],
+  "decoders": [
+    "bitwise",
+    "hierarchical",
+    "field"
+  ],
+  "whole_word_codebook": false,
+  "runtime_seconds": 51.67743524999969,
+  "peak_rss_mb": 358.171875
+}

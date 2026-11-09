@@ -1,0 +1,708 @@
+[
+  {
+    "epoch": 0,
+    "examples_consumed": 0,
+    "updates": 0,
+    "val_word_accuracy": 1.0
+  },
+  {
+    "epoch": 1,
+    "examples_consumed": 6491,
+    "updates": 16,
+    "train_loss": 2.0956314619859566,
+    "val_word_accuracy": 0.2098159509202454
+  },
+  {
+    "epoch": 2,
+    "examples_consumed": 12982,
+    "updates": 32,
+    "train_loss": 1.8230578986251507,
+    "val_word_accuracy": 0.3024539877300613
+  },
+  {
+    "epoch": 3,
+    "examples_consumed": 19473,
+    "updates": 48,
+    "train_loss": 1.3634739392271322,
+    "val_word_accuracy": 0.30736196319018405
+  },
+  {
+    "epoch": 4,
+    "examples_consumed": 25964,
+    "updates": 64,
+    "train_loss": 0.8887486418522923,
+    "val_word_accuracy": 0.35276073619631904
+  },
+  {
+    "epoch": 5,
+    "examples_consumed": 32455,
+    "updates": 80,
+    "train_loss": 0.7832281175370099,
+    "val_word_accuracy": 0.35276073619631904
+  },
+  {
+    "epoch": 6,
+    "examples_consumed": 38946,
+    "updates": 96,
+    "train_loss": 0.7141318014710843,
+    "val_word_accuracy": 0.35276073619631904
+  },
+  {
+    "epoch": 7,
+    "examples_consumed": 45437,
+    "updates": 112,
+    "train_loss": 0.6712148199553777,
+    "val_word_accuracy": 0.4030674846625767
+  },
+  {
+    "epoch": 8,
+    "examples_consumed": 51928,
+    "updates": 128,
+    "train_loss": 0.648638182608524,
+    "val_word_accuracy": 0.4030674846625767
+  },
+  {
+    "epoch": 9,
+    "examples_consumed": 58419,
+    "updates": 144,
+    "train_loss": 0.6319802403541839,
+    "val_word_accuracy": 0.4030674846625767
+  },
+  {
+    "epoch": 10,
+    "examples_consumed": 64910,
+    "updates": 160,
+    "train_loss": 0.6161828078495999,
+    "val_word_accuracy": 0.4030674846625767
+  },
+  {
+    "epoch": 11,
+    "examples_consumed": 71401,
+    "updates": 176,
+    "train_loss": 0.6013014114264843,
+    "val_word_accuracy": 0.4030674846625767
+  },
+  {
+    "epoch": 12,
+    "examples_consumed": 77892,
+    "updates": 192,
+    "train_loss": 0.5872487205603956,
+    "val_word_accuracy": 0.4030674846625767
+  },
+  {
+    "epoch": 13,
+    "examples_consumed": 84383,
+    "updates": 208,
+    "train_loss": 0.5739142134053336,
+    "val_word_accuracy": 0.4030674846625767
+  },
+  {
+    "epoch": 14,
+    "examples_consumed": 90874,
+    "updates": 224,
+    "train_loss": 0.5620151863381337,
+    "val_word_accuracy": 0.4030674846625767
+  },
+  {
+    "epoch": 15,
+    "examples_consumed": 97365,
+    "updates": 240,
+    "train_loss": 0.5501734382280526,
+    "val_word_accuracy": 0.4030674846625767
+  },
+  {
+    "epoch": 16,
+    "examples_consumed": 103856,
+    "updates": 256,
+    "train_loss": 0.5392325772763107,
+    "val_word_accuracy": 0.4030674846625767
+  },
+  {
+    "epoch": 17,
+    "examples_consumed": 110347,
+    "updates": 272,
+    "train_loss": 0.5285985197276772,
+    "val_word_accuracy": 0.4030674846625767
+  },
+  {
+    "epoch": 18,
+    "examples_consumed": 116838,
+    "updates": 288,
+    "train_loss": 0.5191426629269734,
+    "val_word_accuracy": 0.4030674846625767
+  },
+  {
+    "epoch": 19,
+    "examples_consumed": 123329,
+    "updates": 304,
+    "train_loss": 0.5097873194653675,
+    "val_word_accuracy": 0.4030674846625767
+  },
+  {
+    "epoch": 20,
+    "examples_consumed": 129820,
+    "updates": 320,
+    "train_loss": 0.5009630202163516,
+    "val_word_accuracy": 0.4030674846625767
+  },
+  {
+    "epoch": 21,
+    "examples_consumed": 136311,
+    "updates": 336,
+    "train_loss": 0.49266796479091457,
+    "val_word_accuracy": 0.4030674846625767
+  },
+  {
+    "epoch": 22,
+    "examples_consumed": 142802,
+    "updates": 352,
+    "train_loss": 0.48542865226511556,
+    "val_word_accuracy": 0.4030674846625767
+  },
+  {
+    "epoch": 23,
+    "examples_consumed": 149293,
+    "updates": 368,
+    "train_loss": 0.47786528856925836,
+    "val_word_accuracy": 0.4030674846625767
+  },
+  {
+    "epoch": 24,
+    "examples_consumed": 155784,
+    "updates": 384,
+    "train_loss": 0.47128237103244186,
+    "val_word_accuracy": 0.38650306748466257
+  },
+  {
+    "epoch": 25,
+    "examples_consumed": 162275,
+    "updates": 400,
+    "train_loss": 0.4654547163277998,
+    "val_word_accuracy": 0.4030674846625767
+  },
+  {
+    "epoch": 26,
+    "examples_consumed": 168766,
+    "updates": 416,
+    "train_loss": 0.4596390708938914,
+    "val_word_accuracy": 0.38650306748466257
+  },
+  {
+    "epoch": 27,
+    "examples_consumed": 175257,
+    "updates": 432,
+    "train_loss": 0.4541901606676704,
+    "val_word_accuracy": 0.4030674846625767
+  },
+  {
+    "epoch": 28,
+    "examples_consumed": 181748,
+    "updates": 448,
+    "train_loss": 0.4493863531922802,
+    "val_word_accuracy": 0.4030674846625767
+  },
+  {
+    "epoch": 29,
+    "examples_consumed": 188239,
+    "updates": 464,
+    "train_loss": 0.44509320081593423,
+    "val_word_accuracy": 0.4030674846625767
+  },
+  {
+    "epoch": 30,
+    "examples_consumed": 194730,
+    "updates": 480,
+    "train_loss": 0.44093570439625623,
+    "val_word_accuracy": 0.4030674846625767
+  },
+  {
+    "epoch": 31,
+    "examples_consumed": 201221,
+    "updates": 496,
+    "train_loss": 0.4376196037169286,
+    "val_word_accuracy": 0.4030674846625767
+  },
+  {
+    "epoch": 32,
+    "examples_consumed": 207712,
+    "updates": 512,
+    "train_loss": 0.4338029367019061,
+    "val_word_accuracy": 0.38650306748466257
+  },
+  {
+    "epoch": 33,
+    "examples_consumed": 214203,
+    "updates": 528,
+    "train_loss": 0.4308163188001882,
+    "val_word_accuracy": 0.4030674846625767
+  },
+  {
+    "epoch": 34,
+    "examples_consumed": 220694,
+    "updates": 544,
+    "train_loss": 0.42726250818138994,
+    "val_word_accuracy": 0.4030674846625767
+  },
+  {
+    "epoch": 35,
+    "examples_consumed": 227185,
+    "updates": 560,
+    "train_loss": 0.4245290139564067,
+    "val_word_accuracy": 0.4092024539877301
+  },
+  {
+    "epoch": 36,
+    "examples_consumed": 233676,
+    "updates": 576,
+    "train_loss": 0.4217697915439888,
+    "val_word_accuracy": 0.4092024539877301
+  },
+  {
+    "epoch": 37,
+    "examples_consumed": 240167,
+    "updates": 592,
+    "train_loss": 0.41915390493230303,
+    "val_word_accuracy": 0.4092024539877301
+  },
+  {
+    "epoch": 38,
+    "examples_consumed": 246658,
+    "updates": 608,
+    "train_loss": 0.4168673404843244,
+    "val_word_accuracy": 0.4092024539877301
+  },
+  {
+    "epoch": 39,
+    "examples_consumed": 253149,
+    "updates": 624,
+    "train_loss": 0.4147292309357598,
+    "val_word_accuracy": 0.39263803680981596
+  },
+  {
+    "epoch": 40,
+    "examples_consumed": 259640,
+    "updates": 640,
+    "train_loss": 0.4125980574909114,
+    "val_word_accuracy": 0.4092024539877301
+  },
+  {
+    "epoch": 41,
+    "examples_consumed": 266131,
+    "updates": 656,
+    "train_loss": 0.4105119964105288,
+    "val_word_accuracy": 0.39263803680981596
+  },
+  {
+    "epoch": 42,
+    "examples_consumed": 272622,
+    "updates": 672,
+    "train_loss": 0.40799325319362006,
+    "val_word_accuracy": 0.4092024539877301
+  },
+  {
+    "epoch": 43,
+    "examples_consumed": 279113,
+    "updates": 688,
+    "train_loss": 0.4056542472366632,
+    "val_word_accuracy": 0.401840490797546
+  },
+  {
+    "epoch": 44,
+    "examples_consumed": 285604,
+    "updates": 704,
+    "train_loss": 0.4031279521039153,
+    "val_word_accuracy": 0.43558282208588955
+  },
+  {
+    "epoch": 45,
+    "examples_consumed": 292095,
+    "updates": 720,
+    "train_loss": 0.40013728132051046,
+    "val_word_accuracy": 0.43558282208588955
+  },
+  {
+    "epoch": 46,
+    "examples_consumed": 298586,
+    "updates": 736,
+    "train_loss": 0.3966540186986628,
+    "val_word_accuracy": 0.43558282208588955
+  },
+  {
+    "epoch": 47,
+    "examples_consumed": 305077,
+    "updates": 752,
+    "train_loss": 0.39263480360400344,
+    "val_word_accuracy": 0.43558282208588955
+  },
+  {
+    "epoch": 48,
+    "examples_consumed": 311568,
+    "updates": 768,
+    "train_loss": 0.3880465566432452,
+    "val_word_accuracy": 0.43558282208588955
+  },
+  {
+    "epoch": 49,
+    "examples_consumed": 318059,
+    "updates": 784,
+    "train_loss": 0.3843244294083701,
+    "val_word_accuracy": 0.43558282208588955
+  },
+  {
+    "epoch": 50,
+    "examples_consumed": 324550,
+    "updates": 800,
+    "train_loss": 0.381321814785274,
+    "val_word_accuracy": 0.43558282208588955
+  },
+  {
+    "epoch": 51,
+    "examples_consumed": 331041,
+    "updates": 816,
+    "train_loss": 0.3781696357587107,
+    "val_word_accuracy": 0.4570552147239264
+  },
+  {
+    "epoch": 52,
+    "examples_consumed": 337532,
+    "updates": 832,
+    "train_loss": 0.3759496706950979,
+    "val_word_accuracy": 0.4570552147239264
+  },
+  {
+    "epoch": 53,
+    "examples_consumed": 344023,
+    "updates": 848,
+    "train_loss": 0.37371516495855833,
+    "val_word_accuracy": 0.4570552147239264
+  },
+  {
+    "epoch": 54,
+    "examples_consumed": 350514,
+    "updates": 864,
+    "train_loss": 0.37157089351469075,
+    "val_word_accuracy": 0.48098159509202454
+  },
+  {
+    "epoch": 55,
+    "examples_consumed": 357005,
+    "updates": 880,
+    "train_loss": 0.3693594367730748,
+    "val_word_accuracy": 0.4570552147239264
+  },
+  {
+    "epoch": 56,
+    "examples_consumed": 363496,
+    "updates": 896,
+    "train_loss": 0.3676593868000778,
+    "val_word_accuracy": 0.48098159509202454
+  },
+  {
+    "epoch": 57,
+    "examples_consumed": 369987,
+    "updates": 912,
+    "train_loss": 0.3661507577590152,
+    "val_word_accuracy": 0.48098159509202454
+  },
+  {
+    "epoch": 58,
+    "examples_consumed": 376478,
+    "updates": 928,
+    "train_loss": 0.36510441599302124,
+    "val_word_accuracy": 0.447239263803681
+  },
+  {
+    "epoch": 59,
+    "examples_consumed": 382969,
+    "updates": 944,
+    "train_loss": 0.3637110545618327,
+    "val_word_accuracy": 0.49877300613496933
+  },
+  {
+    "epoch": 60,
+    "examples_consumed": 389460,
+    "updates": 960,
+    "train_loss": 0.3617009123793884,
+    "val_word_accuracy": 0.4588957055214724
+  },
+  {
+    "epoch": 61,
+    "examples_consumed": 395951,
+    "updates": 976,
+    "train_loss": 0.3606238213659453,
+    "val_word_accuracy": 0.46503067484662575
+  },
+  {
+    "epoch": 62,
+    "examples_consumed": 402442,
+    "updates": 992,
+    "train_loss": 0.3595697264553053,
+    "val_word_accuracy": 0.49877300613496933
+  },
+  {
+    "epoch": 63,
+    "examples_consumed": 408933,
+    "updates": 1008,
+    "train_loss": 0.35787672216270394,
+    "val_word_accuracy": 0.4766871165644172
+  },
+  {
+    "epoch": 64,
+    "examples_consumed": 415424,
+    "updates": 1024,
+    "train_loss": 0.3568474032849124,
+    "val_word_accuracy": 0.5104294478527608
+  },
+  {
+    "epoch": 65,
+    "examples_consumed": 421915,
+    "updates": 1040,
+    "train_loss": 0.3558360014568215,
+    "val_word_accuracy": 0.4883435582822086
+  },
+  {
+    "epoch": 66,
+    "examples_consumed": 428406,
+    "updates": 1056,
+    "train_loss": 0.35467348053668024,
+    "val_word_accuracy": 0.4883435582822086
+  },
+  {
+    "epoch": 67,
+    "examples_consumed": 434897,
+    "updates": 1072,
+    "train_loss": 0.3534252071000453,
+    "val_word_accuracy": 0.5269938650306748
+  },
+  {
+    "epoch": 68,
+    "examples_consumed": 441388,
+    "updates": 1088,
+    "train_loss": 0.35228163146711866,
+    "val_word_accuracy": 0.5269938650306748
+  },
+  {
+    "epoch": 69,
+    "examples_consumed": 447879,
+    "updates": 1104,
+    "train_loss": 0.3509359563228952,
+    "val_word_accuracy": 0.5300613496932516
+  },
+  {
+    "epoch": 70,
+    "examples_consumed": 454370,
+    "updates": 1120,
+    "train_loss": 0.3508545512540409,
+    "val_word_accuracy": 0.496319018404908
+  },
+  {
+    "epoch": 71,
+    "examples_consumed": 460861,
+    "updates": 1136,
+    "train_loss": 0.34994732738551293,
+    "val_word_accuracy": 0.5269938650306748
+  },
+  {
+    "epoch": 72,
+    "examples_consumed": 467352,
+    "updates": 1152,
+    "train_loss": 0.34958593885954786,
+    "val_word_accuracy": 0.496319018404908
+  },
+  {
+    "epoch": 73,
+    "examples_consumed": 473843,
+    "updates": 1168,
+    "train_loss": 0.34695637109484956,
+    "val_word_accuracy": 0.5147239263803681
+  },
+  {
+    "epoch": 74,
+    "examples_consumed": 480334,
+    "updates": 1184,
+    "train_loss": 0.3465942187736075,
+    "val_word_accuracy": 0.48098159509202454
+  },
+  {
+    "epoch": 75,
+    "examples_consumed": 486825,
+    "updates": 1200,
+    "train_loss": 0.34585985666227864,
+    "val_word_accuracy": 0.5147239263803681
+  },
+  {
+    "epoch": 76,
+    "examples_consumed": 493316,
+    "updates": 1216,
+    "train_loss": 0.34513943180834417,
+    "val_word_accuracy": 0.496319018404908
+  },
+  {
+    "epoch": 77,
+    "examples_consumed": 499807,
+    "updates": 1232,
+    "train_loss": 0.3438765687781625,
+    "val_word_accuracy": 0.5147239263803681
+  },
+  {
+    "epoch": 78,
+    "examples_consumed": 506298,
+    "updates": 1248,
+    "train_loss": 0.3433927293781359,
+    "val_word_accuracy": 0.5300613496932516
+  },
+  {
+    "epoch": 79,
+    "examples_consumed": 512789,
+    "updates": 1264,
+    "train_loss": 0.3424742861771837,
+    "val_word_accuracy": 0.5147239263803681
+  },
+  {
+    "epoch": 80,
+    "examples_consumed": 519280,
+    "updates": 1280,
+    "train_loss": 0.34139427938229533,
+    "val_word_accuracy": 0.48098159509202454
+  },
+  {
+    "epoch": 81,
+    "examples_consumed": 525771,
+    "updates": 1296,
+    "train_loss": 0.3410063326092498,
+    "val_word_accuracy": 0.5147239263803681
+  },
+  {
+    "epoch": 82,
+    "examples_consumed": 532262,
+    "updates": 1312,
+    "train_loss": 0.34033114003154424,
+    "val_word_accuracy": 0.48098159509202454
+  },
+  {
+    "epoch": 83,
+    "examples_consumed": 538753,
+    "updates": 1328,
+    "train_loss": 0.33994369310051537,
+    "val_word_accuracy": 0.48098159509202454
+  },
+  {
+    "epoch": 84,
+    "examples_consumed": 545244,
+    "updates": 1344,
+    "train_loss": 0.3389364246217592,
+    "val_word_accuracy": 0.48098159509202454
+  },
+  {
+    "epoch": 85,
+    "examples_consumed": 551735,
+    "updates": 1360,
+    "train_loss": 0.3380339398550851,
+    "val_word_accuracy": 0.496319018404908
+  },
+  {
+    "epoch": 86,
+    "examples_consumed": 558226,
+    "updates": 1376,
+    "train_loss": 0.33748037291498734,
+    "val_word_accuracy": 0.5312883435582823
+  },
+  {
+    "epoch": 87,
+    "examples_consumed": 564717,
+    "updates": 1392,
+    "train_loss": 0.3377730924182158,
+    "val_word_accuracy": 0.5147239263803681
+  },
+  {
+    "epoch": 88,
+    "examples_consumed": 571208,
+    "updates": 1408,
+    "train_loss": 0.33676088168044027,
+    "val_word_accuracy": 0.48098159509202454
+  },
+  {
+    "epoch": 89,
+    "examples_consumed": 577699,
+    "updates": 1424,
+    "train_loss": 0.3360547447559041,
+    "val_word_accuracy": 0.5147239263803681
+  },
+  {
+    "epoch": 90,
+    "examples_consumed": 584190,
+    "updates": 1440,
+    "train_loss": 0.3354887850771992,
+    "val_word_accuracy": 0.5147239263803681
+  },
+  {
+    "epoch": 91,
+    "examples_consumed": 590681,
+    "updates": 1456,
+    "train_loss": 0.33560117146456814,
+    "val_word_accuracy": 0.5147239263803681
+  },
+  {
+    "epoch": 92,
+    "examples_consumed": 597172,
+    "updates": 1472,
+    "train_loss": 0.3356532669181248,
+    "val_word_accuracy": 0.48098159509202454
+  },
+  {
+    "epoch": 93,
+    "examples_consumed": 603663,
+    "updates": 1488,
+    "train_loss": 0.3340712300072905,
+    "val_word_accuracy": 0.5312883435582823
+  },
+  {
+    "epoch": 94,
+    "examples_consumed": 610154,
+    "updates": 1504,
+    "train_loss": 0.33391518037559037,
+    "val_word_accuracy": 0.48098159509202454
+  },
+  {
+    "epoch": 95,
+    "examples_consumed": 616645,
+    "updates": 1520,
+    "train_loss": 0.3333203251713359,
+    "val_word_accuracy": 0.5312883435582823
+  },
+  {
+    "epoch": 96,
+    "examples_consumed": 623136,
+    "updates": 1536,
+    "train_loss": 0.33387456022798695,
+    "val_word_accuracy": 0.5147239263803681
+  },
+  {
+    "epoch": 97,
+    "examples_consumed": 629627,
+    "updates": 1552,
+    "train_loss": 0.332351433314375,
+    "val_word_accuracy": 0.5147239263803681
+  },
+  {
+    "epoch": 98,
+    "examples_consumed": 636118,
+    "updates": 1568,
+    "train_loss": 0.3320137657198732,
+    "val_word_accuracy": 0.5147239263803681
+  },
+  {
+    "epoch": 99,
+    "examples_consumed": 642609,
+    "updates": 1584,
+    "train_loss": 0.3317835123710503,
+    "val_word_accuracy": 0.5147239263803681
+  },
+  {
+    "epoch": 100,
+    "examples_consumed": 649100,
+    "updates": 1600,
+    "train_loss": 0.3310896492375374,
+    "val_word_accuracy": 0.48098159509202454
+  }
+]

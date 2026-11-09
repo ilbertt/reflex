@@ -14,10 +14,17 @@ dependencies = [
     "unicorn>=2.1",
 ]
 
+[project.optional-dependencies]
+jev = [
+    "system-one-adapter[openai]>=0.2.1",
+    "typesafe-sdk>=0.7",
+]
+
 [project.scripts]
 train = "reflex.train:main"
 demo = "reflex.demo_tui:main"
 eval = "reflex.eval:main"
+jev = "reflex.jev_inference:main"
 
 [build-system]
 requires = ["setuptools>=68"]

@@ -1,0 +1,475 @@
+{
+  "checkpoint": "experiments/neural_compute_machine/checkpoints/ncm_attention_n1024_seed0.pt",
+  "split": "ood",
+  "ood_group": "composition",
+  "scenarios": 32,
+  "model_only_success": 0.0,
+  "search_success": 0.0,
+  "additional_successes": 0,
+  "mean_model_only_forwards": 13.4375,
+  "mean_search_forwards": 489.96875,
+  "mean_search_executions": 3076.1875,
+  "beam_width": 4,
+  "max_steps": 128,
+  "max_forwards": 512,
+  "verification": "task-specific final-state test only at HALT; no reference actions/intermediate score",
+  "rows": [
+    {
+      "scenario_id": "ood:composition:add3+conditional:0",
+      "components": [
+        "add3",
+        "conditional"
+      ],
+      "ood_group": "composition",
+      "model_only_success": false,
+      "search_success": false,
+      "model_only_forwards": 3,
+      "search_forwards": 509,
+      "search_executions": 2965,
+      "search_steps": 128
+    },
+    {
+      "scenario_id": "ood:composition:bitmix+popcount:1",
+      "components": [
+        "bitmix",
+        "popcount"
+      ],
+      "ood_group": "composition",
+      "model_only_success": false,
+      "search_success": false,
+      "model_only_forwards": 4,
+      "search_forwards": 509,
+      "search_executions": 3205,
+      "search_steps": 128
+    },
+    {
+      "scenario_id": "ood:composition:repeated_add+shift_mul:2",
+      "components": [
+        "repeated_add",
+        "shift_mul"
+      ],
+      "ood_group": "composition",
+      "model_only_success": false,
+      "search_success": false,
+      "model_only_forwards": 6,
+      "search_forwards": 509,
+      "search_executions": 2975,
+      "search_steps": 128
+    },
+    {
+      "scenario_id": "ood:composition:copy+count_lt:3",
+      "components": [
+        "copy",
+        "count_lt"
+      ],
+      "ood_group": "composition",
+      "model_only_success": false,
+      "search_success": false,
+      "model_only_forwards": 26,
+      "search_forwards": 509,
+      "search_executions": 3393,
+      "search_steps": 128
+    },
+    {
+      "scenario_id": "ood:composition:find+array_sum:4",
+      "components": [
+        "find",
+        "array_sum"
+      ],
+      "ood_group": "composition",
+      "model_only_success": false,
+      "search_success": false,
+      "model_only_forwards": 10,
+      "search_forwards": 509,
+      "search_executions": 3400,
+      "search_steps": 128
+    },
+    {
+      "scenario_id": "ood:composition:sum_range+const_shift:5",
+      "components": [
+        "sum_range",
+        "const_shift"
+      ],
+      "ood_group": "composition",
+      "model_only_success": false,
+      "search_success": false,
+      "model_only_forwards": 35,
+      "search_forwards": 473,
+      "search_executions": 3146,
+      "search_steps": 128
+    },
+    {
+      "scenario_id": "ood:composition:add3+bitmix+conditional:6",
+      "components": [
+        "add3",
+        "bitmix",
+        "conditional"
+      ],
+      "ood_group": "composition",
+      "model_only_success": false,
+      "search_success": false,
+      "model_only_forwards": 6,
+      "search_forwards": 509,
+      "search_executions": 2808,
+      "search_steps": 128
+    },
+    {
+      "scenario_id": "ood:composition:sum_range+popcount+const_shift:7",
+      "components": [
+        "sum_range",
+        "popcount",
+        "const_shift"
+      ],
+      "ood_group": "composition",
+      "model_only_success": false,
+      "search_success": false,
+      "model_only_forwards": 29,
+      "search_forwards": 509,
+      "search_executions": 3418,
+      "search_steps": 128
+    },
+    {
+      "scenario_id": "ood:composition:repeated_add+add3+shift_mul:8",
+      "components": [
+        "repeated_add",
+        "add3",
+        "shift_mul"
+      ],
+      "ood_group": "composition",
+      "model_only_success": false,
+      "search_success": false,
+      "model_only_forwards": 14,
+      "search_forwards": 508,
+      "search_executions": 3278,
+      "search_steps": 128
+    },
+    {
+      "scenario_id": "ood:composition:add3+conditional:9",
+      "components": [
+        "add3",
+        "conditional"
+      ],
+      "ood_group": "composition",
+      "model_only_success": false,
+      "search_success": false,
+      "model_only_forwards": 5,
+      "search_forwards": 469,
+      "search_executions": 2521,
+      "search_steps": 128
+    },
+    {
+      "scenario_id": "ood:composition:bitmix+popcount:10",
+      "components": [
+        "bitmix",
+        "popcount"
+      ],
+      "ood_group": "composition",
+      "model_only_success": false,
+      "search_success": false,
+      "model_only_forwards": 4,
+      "search_forwards": 509,
+      "search_executions": 2904,
+      "search_steps": 128
+    },
+    {
+      "scenario_id": "ood:composition:repeated_add+shift_mul:11",
+      "components": [
+        "repeated_add",
+        "shift_mul"
+      ],
+      "ood_group": "composition",
+      "model_only_success": false,
+      "search_success": false,
+      "model_only_forwards": 19,
+      "search_forwards": 509,
+      "search_executions": 3364,
+      "search_steps": 128
+    },
+    {
+      "scenario_id": "ood:composition:copy+count_lt:12",
+      "components": [
+        "copy",
+        "count_lt"
+      ],
+      "ood_group": "composition",
+      "model_only_success": false,
+      "search_success": false,
+      "model_only_forwards": 35,
+      "search_forwards": 509,
+      "search_executions": 3363,
+      "search_steps": 128
+    },
+    {
+      "scenario_id": "ood:composition:find+array_sum:13",
+      "components": [
+        "find",
+        "array_sum"
+      ],
+      "ood_group": "composition",
+      "model_only_success": false,
+      "search_success": false,
+      "model_only_forwards": 9,
+      "search_forwards": 509,
+      "search_executions": 3418,
+      "search_steps": 128
+    },
+    {
+      "scenario_id": "ood:composition:sum_range+const_shift:14",
+      "components": [
+        "sum_range",
+        "const_shift"
+      ],
+      "ood_group": "composition",
+      "model_only_success": false,
+      "search_success": false,
+      "model_only_forwards": 18,
+      "search_forwards": 509,
+      "search_executions": 3239,
+      "search_steps": 128
+    },
+    {
+      "scenario_id": "ood:composition:add3+bitmix+conditional:15",
+      "components": [
+        "add3",
+        "bitmix",
+        "conditional"
+      ],
+      "ood_group": "composition",
+      "model_only_success": false,
+      "search_success": false,
+      "model_only_forwards": 6,
+      "search_forwards": 509,
+      "search_executions": 2881,
+      "search_steps": 128
+    },
+    {
+      "scenario_id": "ood:composition:sum_range+popcount+const_shift:16",
+      "components": [
+        "sum_range",
+        "popcount",
+        "const_shift"
+      ],
+      "ood_group": "composition",
+      "model_only_success": false,
+      "search_success": false,
+      "model_only_forwards": 39,
+      "search_forwards": 509,
+      "search_executions": 3244,
+      "search_steps": 128
+    },
+    {
+      "scenario_id": "ood:composition:repeated_add+add3+shift_mul:17",
+      "components": [
+        "repeated_add",
+        "add3",
+        "shift_mul"
+      ],
+      "ood_group": "composition",
+      "model_only_success": false,
+      "search_success": false,
+      "model_only_forwards": 11,
+      "search_forwards": 509,
+      "search_executions": 3247,
+      "search_steps": 128
+    },
+    {
+      "scenario_id": "ood:composition:add3+conditional:18",
+      "components": [
+        "add3",
+        "conditional"
+      ],
+      "ood_group": "composition",
+      "model_only_success": false,
+      "search_success": false,
+      "model_only_forwards": 3,
+      "search_forwards": 509,
+      "search_executions": 2805,
+      "search_steps": 128
+    },
+    {
+      "scenario_id": "ood:composition:bitmix+popcount:19",
+      "components": [
+        "bitmix",
+        "popcount"
+      ],
+      "ood_group": "composition",
+      "model_only_success": false,
+      "search_success": false,
+      "model_only_forwards": 5,
+      "search_forwards": 509,
+      "search_executions": 3323,
+      "search_steps": 128
+    },
+    {
+      "scenario_id": "ood:composition:repeated_add+shift_mul:20",
+      "components": [
+        "repeated_add",
+        "shift_mul"
+      ],
+      "ood_group": "composition",
+      "model_only_success": false,
+      "search_success": false,
+      "model_only_forwards": 10,
+      "search_forwards": 277,
+      "search_executions": 1783,
+      "search_steps": 128
+    },
+    {
+      "scenario_id": "ood:composition:copy+count_lt:21",
+      "components": [
+        "copy",
+        "count_lt"
+      ],
+      "ood_group": "composition",
+      "model_only_success": false,
+      "search_success": false,
+      "model_only_forwards": 10,
+      "search_forwards": 509,
+      "search_executions": 3209,
+      "search_steps": 128
+    },
+    {
+      "scenario_id": "ood:composition:find+array_sum:22",
+      "components": [
+        "find",
+        "array_sum"
+      ],
+      "ood_group": "composition",
+      "model_only_success": false,
+      "search_success": false,
+      "model_only_forwards": 18,
+      "search_forwards": 509,
+      "search_executions": 3475,
+      "search_steps": 128
+    },
+    {
+      "scenario_id": "ood:composition:sum_range+const_shift:23",
+      "components": [
+        "sum_range",
+        "const_shift"
+      ],
+      "ood_group": "composition",
+      "model_only_success": false,
+      "search_success": false,
+      "model_only_forwards": 21,
+      "search_forwards": 509,
+      "search_executions": 3424,
+      "search_steps": 128
+    },
+    {
+      "scenario_id": "ood:composition:add3+bitmix+conditional:24",
+      "components": [
+        "add3",
+        "bitmix",
+        "conditional"
+      ],
+      "ood_group": "composition",
+      "model_only_success": false,
+      "search_success": false,
+      "model_only_forwards": 6,
+      "search_forwards": 509,
+      "search_executions": 2572,
+      "search_steps": 128
+    },
+    {
+      "scenario_id": "ood:composition:sum_range+popcount+const_shift:25",
+      "components": [
+        "sum_range",
+        "popcount",
+        "const_shift"
+      ],
+      "ood_group": "composition",
+      "model_only_success": false,
+      "search_success": false,
+      "model_only_forwards": 7,
+      "search_forwards": 509,
+      "search_executions": 3509,
+      "search_steps": 128
+    },
+    {
+      "scenario_id": "ood:composition:repeated_add+add3+shift_mul:26",
+      "components": [
+        "repeated_add",
+        "add3",
+        "shift_mul"
+      ],
+      "ood_group": "composition",
+      "model_only_success": false,
+      "search_success": false,
+      "model_only_forwards": 10,
+      "search_forwards": 509,
+      "search_executions": 3371,
+      "search_steps": 128
+    },
+    {
+      "scenario_id": "ood:composition:add3+conditional:27",
+      "components": [
+        "add3",
+        "conditional"
+      ],
+      "ood_group": "composition",
+      "model_only_success": false,
+      "search_success": false,
+      "model_only_forwards": 5,
+      "search_forwards": 353,
+      "search_executions": 1983,
+      "search_steps": 128
+    },
+    {
+      "scenario_id": "ood:composition:bitmix+popcount:28",
+      "components": [
+        "bitmix",
+        "popcount"
+      ],
+      "ood_group": "composition",
+      "model_only_success": false,
+      "search_success": false,
+      "model_only_forwards": 5,
+      "search_forwards": 509,
+      "search_executions": 3319,
+      "search_steps": 128
+    },
+    {
+      "scenario_id": "ood:composition:repeated_add+shift_mul:29",
+      "components": [
+        "repeated_add",
+        "shift_mul"
+      ],
+      "ood_group": "composition",
+      "model_only_success": false,
+      "search_success": false,
+      "model_only_forwards": 23,
+      "search_forwards": 509,
+      "search_executions": 3203,
+      "search_steps": 128
+    },
+    {
+      "scenario_id": "ood:composition:copy+count_lt:30",
+      "components": [
+        "copy",
+        "count_lt"
+      ],
+      "ood_group": "composition",
+      "model_only_success": false,
+      "search_success": false,
+      "model_only_forwards": 10,
+      "search_forwards": 365,
+      "search_executions": 2246,
+      "search_steps": 128
+    },
+    {
+      "scenario_id": "ood:composition:find+array_sum:31",
+      "components": [
+        "find",
+        "array_sum"
+      ],
+      "ood_group": "composition",
+      "model_only_success": false,
+      "search_success": false,
+      "model_only_forwards": 18,
+      "search_forwards": 509,
+      "search_executions": 3447,
+      "search_steps": 128
+    }
+  ]
+}
