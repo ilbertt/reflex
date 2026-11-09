@@ -437,9 +437,9 @@ contention. Peak memory is measured process RSS (`resource.getrusage`).
 | D latent | 221.9 s | 313 μs | 992 MiB |
 | E plan distill | 267.9 s | 323 μs | 973 MiB |
 
-Frozen activation extraction for all 1,728 prompts took 60.05 s on MPS (2.20 GiB
+Frozen activation extraction for all 1,728 prompts took 60.05 s on MPS (2,200 MiB
 peak RSS). A separate eight-prompt benchmark measured 28.59 ms/prompt on MPS
-versus 89.09 ms/prompt on CPU, with 2.81 GiB peak RSS. The two-epoch,
+versus 89.09 ms/prompt on CPU, with 2,808 MiB peak RSS. The two-epoch,
 72-scenario controller benchmark showed the opposite device preference:
 
 | Controller | CPU train / step | MPS train / step | CPU advantage |
@@ -448,7 +448,7 @@ versus 89.09 ms/prompt on CPU, with 2.81 GiB peak RSS. The two-epoch,
 | Token | 9.05 s / 328 μs | 109.00 s / 4,241 μs | 12.1× train; 12.9× step |
 
 Scratch benchmark RSS was 330 MiB on CPU and 993 MiB on MPS; maximum token
-benchmark RSS was 1.48 GiB. These measurements justify CPU controllers and MPS
+benchmark RSS was 1,480 MiB. These measurements justify CPU controllers and MPS
 bulk backbone extraction. Full data are in `device_benchmark.json`.
 
 The reused RV32I lowering suite matched **128/128 randomized programs and 64/64
