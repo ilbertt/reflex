@@ -1,0 +1,214 @@
+{
+  "scratch": {
+    "cpu": {
+      "training": {
+        "condition": "scratch",
+        "seed": 0,
+        "epochs": 2,
+        "batch_size": 16,
+        "lr": 0.001,
+        "train_limit": 72,
+        "device": "cpu",
+        "hidden": 96,
+        "recurrent": 128,
+        "plans": 8,
+        "distill_weight": 0.1,
+        "curriculum": true,
+        "representation_cache": "experiments/cross_representation_distillation/results/representations",
+        "parameters": 230658,
+        "inference_parameters": 230658,
+        "updates": 6,
+        "examples_consumed": 664,
+        "runtime_seconds": 3.673854874999961,
+        "peak_rss_mb": 329.875,
+        "final_validation": {
+          "epoch": 2,
+          "action_accuracy": 0.012068481616615213,
+          "operation_accuracy": 0.3056413134998597,
+          "steps": 3563,
+          "field_accuracy": {
+            "dst": 0.20276696930393429,
+            "src1": 0.26918032786885243,
+            "src2": 0.2201885745978924,
+            "const": 0.046753246753246755,
+            "branch": 0.0947075208913649
+          },
+          "execution_32": {
+            "scenarios": 32,
+            "task_success": 0.0,
+            "completion": 0.0
+          },
+          "updates": 6,
+          "examples_consumed": 664,
+          "distillation": {},
+          "learning_rate": 0.0003782169276719001
+        }
+      },
+      "inference": {
+        "device": "cpu",
+        "single_step_us": 254.63041500188407,
+        "steps_per_second": 3927.260614143839,
+        "backbone_forwards": 0,
+        "task_representation_source": "structured ABI only"
+      }
+    },
+    "mps": {
+      "training": {
+        "condition": "scratch",
+        "seed": 0,
+        "epochs": 2,
+        "batch_size": 16,
+        "lr": 0.001,
+        "train_limit": 72,
+        "device": "mps",
+        "hidden": 96,
+        "recurrent": 128,
+        "plans": 8,
+        "distill_weight": 0.1,
+        "curriculum": true,
+        "representation_cache": "experiments/cross_representation_distillation/results/representations",
+        "parameters": 230658,
+        "inference_parameters": 230658,
+        "updates": 6,
+        "examples_consumed": 664,
+        "runtime_seconds": 62.94916625000769,
+        "peak_rss_mb": 992.90625,
+        "final_validation": {
+          "epoch": 2,
+          "action_accuracy": 0.012068481616615213,
+          "operation_accuracy": 0.30479932641032836,
+          "steps": 3563,
+          "field_accuracy": {
+            "dst": 0.20276696930393429,
+            "src1": 0.26918032786885243,
+            "src2": 0.21963394342762063,
+            "const": 0.046753246753246755,
+            "branch": 0.09192200557103064
+          },
+          "execution_32": {
+            "scenarios": 32,
+            "task_success": 0.0,
+            "completion": 0.0
+          },
+          "updates": 6,
+          "examples_consumed": 664,
+          "distillation": {},
+          "learning_rate": 0.0003782169276719001
+        }
+      },
+      "inference": {
+        "device": "mps",
+        "single_step_us": 3708.461459900718,
+        "steps_per_second": 269.65360455081327,
+        "backbone_forwards": 0,
+        "task_representation_source": "structured ABI only"
+      }
+    }
+  },
+  "token": {
+    "cpu": {
+      "training": {
+        "condition": "token",
+        "seed": 0,
+        "epochs": 2,
+        "batch_size": 16,
+        "lr": 0.001,
+        "train_limit": 72,
+        "device": "cpu",
+        "hidden": 96,
+        "recurrent": 128,
+        "plans": 8,
+        "distill_weight": 0.1,
+        "curriculum": true,
+        "representation_cache": "experiments/cross_representation_distillation/results/representations",
+        "parameters": 354210,
+        "inference_parameters": 354210,
+        "updates": 6,
+        "examples_consumed": 664,
+        "runtime_seconds": 9.046678042010171,
+        "peak_rss_mb": 1480.1875,
+        "final_validation": {
+          "epoch": 2,
+          "action_accuracy": 0.013471793432500701,
+          "operation_accuracy": 0.31125456076340163,
+          "steps": 3563,
+          "field_accuracy": {
+            "dst": 0.20276696930393429,
+            "src1": 0.26918032786885243,
+            "src2": 0.21797004991680533,
+            "const": 0.2805194805194805,
+            "branch": 0.09749303621169916
+          },
+          "execution_32": {
+            "scenarios": 32,
+            "task_success": 0.0,
+            "completion": 0.0
+          },
+          "updates": 6,
+          "examples_consumed": 664,
+          "distillation": {},
+          "learning_rate": 0.0003782169276719001
+        }
+      },
+      "inference": {
+        "device": "cpu",
+        "single_step_us": 327.70187506685033,
+        "steps_per_second": 3051.554098663618,
+        "backbone_forwards": 0,
+        "task_representation_source": "cache"
+      }
+    },
+    "mps": {
+      "training": {
+        "condition": "token",
+        "seed": 0,
+        "epochs": 2,
+        "batch_size": 16,
+        "lr": 0.001,
+        "train_limit": 72,
+        "device": "mps",
+        "hidden": 96,
+        "recurrent": 128,
+        "plans": 8,
+        "distill_weight": 0.1,
+        "curriculum": true,
+        "representation_cache": "experiments/cross_representation_distillation/results/representations",
+        "parameters": 354210,
+        "inference_parameters": 354210,
+        "updates": 6,
+        "examples_consumed": 664,
+        "runtime_seconds": 108.99842558297678,
+        "peak_rss_mb": 1480.1875,
+        "final_validation": {
+          "epoch": 2,
+          "action_accuracy": 0.012910468706146505,
+          "operation_accuracy": 0.31125456076340163,
+          "steps": 3563,
+          "field_accuracy": {
+            "dst": 0.20276696930393429,
+            "src1": 0.26918032786885243,
+            "src2": 0.21575152523571825,
+            "const": 0.2779220779220779,
+            "branch": 0.09377901578458682
+          },
+          "execution_32": {
+            "scenarios": 32,
+            "task_success": 0.0,
+            "completion": 0.0
+          },
+          "updates": 6,
+          "examples_consumed": 664,
+          "distillation": {},
+          "learning_rate": 0.0003782169276719001
+        }
+      },
+      "inference": {
+        "device": "mps",
+        "single_step_us": 4241.289374913322,
+        "steps_per_second": 235.7773572147354,
+        "backbone_forwards": 0,
+        "task_representation_source": "cache"
+      }
+    }
+  }
+}

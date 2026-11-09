@@ -1,0 +1,434 @@
+{
+  "checkpoint": "experiments/neural_compute_machine/checkpoints/ncm_attention_n1024_seed0.pt",
+  "split": "ood",
+  "ood_group": "registers",
+  "scenarios": 32,
+  "model_only_success": 0.09375,
+  "search_success": 0.1875,
+  "additional_successes": 3,
+  "mean_model_only_forwards": 21.375,
+  "mean_search_forwards": 406.53125,
+  "mean_search_executions": 2517.3125,
+  "beam_width": 4,
+  "max_steps": 128,
+  "max_forwards": 512,
+  "verification": "task-specific final-state test only at HALT; no reference actions/intermediate score",
+  "rows": [
+    {
+      "scenario_id": "ood:registers:add3:0",
+      "components": [
+        "add3"
+      ],
+      "ood_group": "registers",
+      "model_only_success": false,
+      "search_success": false,
+      "model_only_forwards": 3,
+      "search_forwards": 509,
+      "search_executions": 2897,
+      "search_steps": 128
+    },
+    {
+      "scenario_id": "ood:registers:bitmix:1",
+      "components": [
+        "bitmix"
+      ],
+      "ood_group": "registers",
+      "model_only_success": false,
+      "search_success": true,
+      "model_only_forwards": 4,
+      "search_forwards": 158,
+      "search_executions": 933,
+      "search_steps": 41
+    },
+    {
+      "scenario_id": "ood:registers:const_shift:2",
+      "components": [
+        "const_shift"
+      ],
+      "ood_group": "registers",
+      "model_only_success": false,
+      "search_success": false,
+      "model_only_forwards": 5,
+      "search_forwards": 509,
+      "search_executions": 2788,
+      "search_steps": 128
+    },
+    {
+      "scenario_id": "ood:registers:conditional:3",
+      "components": [
+        "conditional"
+      ],
+      "ood_group": "registers",
+      "model_only_success": false,
+      "search_success": false,
+      "model_only_forwards": 6,
+      "search_forwards": 509,
+      "search_executions": 3102,
+      "search_steps": 128
+    },
+    {
+      "scenario_id": "ood:registers:sum_range:4",
+      "components": [
+        "sum_range"
+      ],
+      "ood_group": "registers",
+      "model_only_success": false,
+      "search_success": true,
+      "model_only_forwards": 128,
+      "search_forwards": 246,
+      "search_executions": 1618,
+      "search_steps": 63
+    },
+    {
+      "scenario_id": "ood:registers:repeated_add:5",
+      "components": [
+        "repeated_add"
+      ],
+      "ood_group": "registers",
+      "model_only_success": false,
+      "search_success": false,
+      "model_only_forwards": 19,
+      "search_forwards": 509,
+      "search_executions": 3336,
+      "search_steps": 128
+    },
+    {
+      "scenario_id": "ood:registers:popcount:6",
+      "components": [
+        "popcount"
+      ],
+      "ood_group": "registers",
+      "model_only_success": false,
+      "search_success": true,
+      "model_only_forwards": 57,
+      "search_forwards": 187,
+      "search_executions": 1263,
+      "search_steps": 48
+    },
+    {
+      "scenario_id": "ood:registers:shift_mul:7",
+      "components": [
+        "shift_mul"
+      ],
+      "ood_group": "registers",
+      "model_only_success": false,
+      "search_success": false,
+      "model_only_forwards": 16,
+      "search_forwards": 509,
+      "search_executions": 3252,
+      "search_steps": 128
+    },
+    {
+      "scenario_id": "ood:registers:array_sum:8",
+      "components": [
+        "array_sum"
+      ],
+      "ood_group": "registers",
+      "model_only_success": false,
+      "search_success": false,
+      "model_only_forwards": 17,
+      "search_forwards": 509,
+      "search_executions": 3320,
+      "search_steps": 128
+    },
+    {
+      "scenario_id": "ood:registers:copy:9",
+      "components": [
+        "copy"
+      ],
+      "ood_group": "registers",
+      "model_only_success": false,
+      "search_success": false,
+      "model_only_forwards": 26,
+      "search_forwards": 389,
+      "search_executions": 2484,
+      "search_steps": 128
+    },
+    {
+      "scenario_id": "ood:registers:count_lt:10",
+      "components": [
+        "count_lt"
+      ],
+      "ood_group": "registers",
+      "model_only_success": false,
+      "search_success": false,
+      "model_only_forwards": 18,
+      "search_forwards": 509,
+      "search_executions": 3459,
+      "search_steps": 128
+    },
+    {
+      "scenario_id": "ood:registers:find:11",
+      "components": [
+        "find"
+      ],
+      "ood_group": "registers",
+      "model_only_success": false,
+      "search_success": false,
+      "model_only_forwards": 19,
+      "search_forwards": 509,
+      "search_executions": 3405,
+      "search_steps": 128
+    },
+    {
+      "scenario_id": "ood:registers:add3:12",
+      "components": [
+        "add3"
+      ],
+      "ood_group": "registers",
+      "model_only_success": false,
+      "search_success": false,
+      "model_only_forwards": 3,
+      "search_forwards": 261,
+      "search_executions": 1222,
+      "search_steps": 128
+    },
+    {
+      "scenario_id": "ood:registers:bitmix:13",
+      "components": [
+        "bitmix"
+      ],
+      "ood_group": "registers",
+      "model_only_success": false,
+      "search_success": false,
+      "model_only_forwards": 4,
+      "search_forwards": 509,
+      "search_executions": 2572,
+      "search_steps": 128
+    },
+    {
+      "scenario_id": "ood:registers:const_shift:14",
+      "components": [
+        "const_shift"
+      ],
+      "ood_group": "registers",
+      "model_only_success": false,
+      "search_success": false,
+      "model_only_forwards": 5,
+      "search_forwards": 141,
+      "search_executions": 823,
+      "search_steps": 128
+    },
+    {
+      "scenario_id": "ood:registers:conditional:15",
+      "components": [
+        "conditional"
+      ],
+      "ood_group": "registers",
+      "model_only_success": false,
+      "search_success": false,
+      "model_only_forwards": 6,
+      "search_forwards": 509,
+      "search_executions": 3102,
+      "search_steps": 128
+    },
+    {
+      "scenario_id": "ood:registers:sum_range:16",
+      "components": [
+        "sum_range"
+      ],
+      "ood_group": "registers",
+      "model_only_success": false,
+      "search_success": false,
+      "model_only_forwards": 27,
+      "search_forwards": 509,
+      "search_executions": 3116,
+      "search_steps": 128
+    },
+    {
+      "scenario_id": "ood:registers:repeated_add:17",
+      "components": [
+        "repeated_add"
+      ],
+      "ood_group": "registers",
+      "model_only_success": false,
+      "search_success": false,
+      "model_only_forwards": 27,
+      "search_forwards": 509,
+      "search_executions": 3129,
+      "search_steps": 128
+    },
+    {
+      "scenario_id": "ood:registers:popcount:18",
+      "components": [
+        "popcount"
+      ],
+      "ood_group": "registers",
+      "model_only_success": false,
+      "search_success": false,
+      "model_only_forwards": 22,
+      "search_forwards": 509,
+      "search_executions": 3232,
+      "search_steps": 128
+    },
+    {
+      "scenario_id": "ood:registers:shift_mul:19",
+      "components": [
+        "shift_mul"
+      ],
+      "ood_group": "registers",
+      "model_only_success": false,
+      "search_success": false,
+      "model_only_forwards": 30,
+      "search_forwards": 509,
+      "search_executions": 3533,
+      "search_steps": 128
+    },
+    {
+      "scenario_id": "ood:registers:array_sum:20",
+      "components": [
+        "array_sum"
+      ],
+      "ood_group": "registers",
+      "model_only_success": false,
+      "search_success": false,
+      "model_only_forwards": 16,
+      "search_forwards": 509,
+      "search_executions": 3441,
+      "search_steps": 128
+    },
+    {
+      "scenario_id": "ood:registers:copy:21",
+      "components": [
+        "copy"
+      ],
+      "ood_group": "registers",
+      "model_only_success": false,
+      "search_success": false,
+      "model_only_forwards": 19,
+      "search_forwards": 261,
+      "search_executions": 1692,
+      "search_steps": 128
+    },
+    {
+      "scenario_id": "ood:registers:count_lt:22",
+      "components": [
+        "count_lt"
+      ],
+      "ood_group": "registers",
+      "model_only_success": false,
+      "search_success": false,
+      "model_only_forwards": 9,
+      "search_forwards": 509,
+      "search_executions": 3393,
+      "search_steps": 128
+    },
+    {
+      "scenario_id": "ood:registers:find:23",
+      "components": [
+        "find"
+      ],
+      "ood_group": "registers",
+      "model_only_success": true,
+      "search_success": true,
+      "model_only_forwards": 51,
+      "search_forwards": 46,
+      "search_executions": 323,
+      "search_steps": 13
+    },
+    {
+      "scenario_id": "ood:registers:add3:24",
+      "components": [
+        "add3"
+      ],
+      "ood_group": "registers",
+      "model_only_success": false,
+      "search_success": false,
+      "model_only_forwards": 3,
+      "search_forwards": 509,
+      "search_executions": 2792,
+      "search_steps": 128
+    },
+    {
+      "scenario_id": "ood:registers:bitmix:25",
+      "components": [
+        "bitmix"
+      ],
+      "ood_group": "registers",
+      "model_only_success": false,
+      "search_success": false,
+      "model_only_forwards": 4,
+      "search_forwards": 509,
+      "search_executions": 3068,
+      "search_steps": 128
+    },
+    {
+      "scenario_id": "ood:registers:const_shift:26",
+      "components": [
+        "const_shift"
+      ],
+      "ood_group": "registers",
+      "model_only_success": false,
+      "search_success": false,
+      "model_only_forwards": 5,
+      "search_forwards": 509,
+      "search_executions": 2730,
+      "search_steps": 128
+    },
+    {
+      "scenario_id": "ood:registers:conditional:27",
+      "components": [
+        "conditional"
+      ],
+      "ood_group": "registers",
+      "model_only_success": true,
+      "search_success": true,
+      "model_only_forwards": 5,
+      "search_forwards": 14,
+      "search_executions": 99,
+      "search_steps": 5
+    },
+    {
+      "scenario_id": "ood:registers:sum_range:28",
+      "components": [
+        "sum_range"
+      ],
+      "ood_group": "registers",
+      "model_only_success": false,
+      "search_success": false,
+      "model_only_forwards": 19,
+      "search_forwards": 509,
+      "search_executions": 3378,
+      "search_steps": 128
+    },
+    {
+      "scenario_id": "ood:registers:repeated_add:29",
+      "components": [
+        "repeated_add"
+      ],
+      "ood_group": "registers",
+      "model_only_success": false,
+      "search_success": false,
+      "model_only_forwards": 7,
+      "search_forwards": 509,
+      "search_executions": 3212,
+      "search_steps": 128
+    },
+    {
+      "scenario_id": "ood:registers:popcount:30",
+      "components": [
+        "popcount"
+      ],
+      "ood_group": "registers",
+      "model_only_success": true,
+      "search_success": true,
+      "model_only_forwards": 42,
+      "search_forwards": 108,
+      "search_executions": 745,
+      "search_steps": 28
+    },
+    {
+      "scenario_id": "ood:registers:shift_mul:31",
+      "components": [
+        "shift_mul"
+      ],
+      "ood_group": "registers",
+      "model_only_success": false,
+      "search_success": false,
+      "model_only_forwards": 62,
+      "search_forwards": 509,
+      "search_executions": 3095,
+      "search_steps": 128
+    }
+  ]
+}

@@ -1,0 +1,170 @@
+{
+  "format": 2,
+  "splits": {
+    "train": {
+      "scenarios": 1024,
+      "reference_steps": 28724,
+      "sha256_uncompressed": "71b51e38609b97f777a567c19f7e86875219eaf3c2bf6aadad3830a2305f7b8c",
+      "max_steps": 95,
+      "ood_groups": {
+        "registers": 0,
+        "values": 0,
+        "long": 0,
+        "memory": 0,
+        "composition": 0
+      }
+    },
+    "val": {
+      "scenarios": 128,
+      "reference_steps": 3563,
+      "sha256_uncompressed": "9aa1271e15a4040427de9ea689cbb973a577f6cbecf4593a43f675dc82aa33fc",
+      "max_steps": 94,
+      "ood_groups": {
+        "registers": 0,
+        "values": 0,
+        "long": 0,
+        "memory": 0,
+        "composition": 0
+      }
+    },
+    "test": {
+      "scenarios": 192,
+      "reference_steps": 5303,
+      "sha256_uncompressed": "6d8e112ffed2af8e4e932ba532d582c3c436ee175ca817d915e37287f3b2c06c",
+      "max_steps": 94,
+      "ood_groups": {
+        "registers": 0,
+        "values": 0,
+        "long": 0,
+        "memory": 0,
+        "composition": 0
+      }
+    },
+    "ood": {
+      "scenarios": 384,
+      "reference_steps": 11179,
+      "sha256_uncompressed": "fc4d9f7cfd2b267f0616328c2e891f98278ebcc9d523838e7d16fb4d17737127",
+      "max_steps": 167,
+      "ood_groups": {
+        "registers": 64,
+        "values": 64,
+        "long": 64,
+        "memory": 64,
+        "composition": 64,
+        "paraphrase": 64
+      }
+    }
+  },
+  "components": [
+    "add3",
+    "bitmix",
+    "const_shift",
+    "conditional",
+    "sum_range",
+    "repeated_add",
+    "popcount",
+    "shift_mul",
+    "array_sum",
+    "copy",
+    "count_lt",
+    "find"
+  ],
+  "train_compositions": [
+    [
+      "add3",
+      "bitmix"
+    ],
+    [
+      "sum_range",
+      "repeated_add"
+    ],
+    [
+      "array_sum",
+      "copy"
+    ],
+    [
+      "conditional",
+      "popcount"
+    ],
+    [
+      "count_lt",
+      "array_sum"
+    ],
+    [
+      "shift_mul",
+      "const_shift"
+    ]
+  ],
+  "heldout_compositions": [
+    [
+      "add3",
+      "conditional"
+    ],
+    [
+      "bitmix",
+      "popcount"
+    ],
+    [
+      "repeated_add",
+      "shift_mul"
+    ],
+    [
+      "copy",
+      "count_lt"
+    ],
+    [
+      "find",
+      "array_sum"
+    ],
+    [
+      "sum_range",
+      "const_shift"
+    ],
+    [
+      "add3",
+      "bitmix",
+      "conditional"
+    ],
+    [
+      "sum_range",
+      "popcount",
+      "const_shift"
+    ],
+    [
+      "repeated_add",
+      "add3",
+      "shift_mul"
+    ]
+  ],
+  "base": "ncm.programs deterministic scenarios, unchanged VM semantics",
+  "prompt_template_sha256": {
+    "canonical": "a5704aa868371a6911265d06c5964c774f3ef89b9b532be0942d5b011ec9ede6",
+    "paraphrase": "7c34b56bb757ef768ed0b389d3e08fcfad3f59576e4f0100b71160eb942a8232"
+  },
+  "leakage_audit": {
+    "reference_program_in_task_prompt": false,
+    "exact_trace_collision_check": "inherited ncm.programs.generate_scenarios assertion",
+    "heldout_compositions_check": "inherited ncm.programs.generate_scenarios assertion",
+    "paraphrase_templates_in_training": false,
+    "teacher_states_used_as_model_inputs": "only live VM state; teacher states are teacher-forced supervision"
+  },
+  "teacher_verification": {
+    "randomized_and_edge_cases_per_family": {
+      "add3": 202,
+      "bitmix": 194,
+      "const_shift": 192,
+      "conditional": 194,
+      "sum_range": 188,
+      "repeated_add": 188,
+      "popcount": 188,
+      "shift_mul": 187,
+      "array_sum": 254,
+      "copy": 181,
+      "count_lt": 180,
+      "find": 107
+    },
+    "single_example_verification_only": false,
+    "note": "Every scenario is checked against independent semantics; aggregate counts include train/eval generated cases."
+  },
+  "teacher_trajectories_sha256": "86a65d4070a45734b6f5d483b019280ee3e5513c5108736478eea406ad43491e"
+}

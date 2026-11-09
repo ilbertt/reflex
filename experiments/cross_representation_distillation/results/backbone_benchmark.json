@@ -1,0 +1,18 @@
+{
+  "cpu": {
+    "batch": 8,
+    "tokens_per_sequence": 133,
+    "wall_seconds": 0.7127449580002576,
+    "milliseconds_per_prompt": 89.0931197500322,
+    "dtype": "torch.float32",
+    "peak_rss_mb": 2651.078125
+  },
+  "mps": {
+    "batch": 8,
+    "tokens_per_sequence": 133,
+    "wall_seconds": 0.2287075419735629,
+    "milliseconds_per_prompt": 28.588442746695364,
+    "dtype": "torch.float16",
+    "peak_rss_mb": 2808.0
+  }
+}

@@ -1,0 +1,421 @@
+{
+  "kind": "ncm_attention",
+  "parameters": 230658,
+  "splits": {
+    "val": {
+      "teacher_forced": {
+        "action_accuracy": 0.49901768172888017,
+        "operation_accuracy": 0.9143979792309851,
+        "steps": 3563,
+        "field_accuracy": {
+          "dst": 0.5754431474275832,
+          "src1": 0.6570491803278689,
+          "src2": 0.6638935108153078,
+          "const": 0.8883116883116883,
+          "branch": 0.8895078922934077
+        }
+      },
+      "closed_loop": {
+        "scenarios": 128,
+        "task_success": 0.0,
+        "completion": 0.515625,
+        "composition_success": 0.0,
+        "invalid_action_rate": 0.007838408200180886,
+        "mean_steps": 51.421875,
+        "mean_actions_success": null,
+        "mean_forwards_completed": 15.06060606060606,
+        "mean_rollout_ms": 14.757330734340712,
+        "total_steps": 6582,
+        "ood_groups": {},
+        "families": {
+          "add3": {
+            "scenarios": 8,
+            "task_success": 0.0,
+            "mean_steps": 3.625
+          },
+          "add3+bitmix": {
+            "scenarios": 7,
+            "task_success": 0.0,
+            "mean_steps": 7.0
+          },
+          "array_sum": {
+            "scenarios": 7,
+            "task_success": 0.0,
+            "mean_steps": 31.0
+          },
+          "array_sum+copy": {
+            "scenarios": 7,
+            "task_success": 0.0,
+            "mean_steps": 57.57142857142857
+          },
+          "bitmix": {
+            "scenarios": 8,
+            "task_success": 0.0,
+            "mean_steps": 3.5
+          },
+          "conditional": {
+            "scenarios": 7,
+            "task_success": 0.0,
+            "mean_steps": 6.142857142857143
+          },
+          "conditional+popcount": {
+            "scenarios": 7,
+            "task_success": 0.0,
+            "mean_steps": 187.57142857142858
+          },
+          "const_shift": {
+            "scenarios": 7,
+            "task_success": 0.0,
+            "mean_steps": 5.0
+          },
+          "copy": {
+            "scenarios": 7,
+            "task_success": 0.0,
+            "mean_steps": 44.0
+          },
+          "count_lt": {
+            "scenarios": 7,
+            "task_success": 0.0,
+            "mean_steps": 39.857142857142854
+          },
+          "count_lt+array_sum": {
+            "scenarios": 7,
+            "task_success": 0.0,
+            "mean_steps": 31.285714285714285
+          },
+          "find": {
+            "scenarios": 7,
+            "task_success": 0.0,
+            "mean_steps": 28.285714285714285
+          },
+          "popcount": {
+            "scenarios": 7,
+            "task_success": 0.0,
+            "mean_steps": 71.28571428571429
+          },
+          "repeated_add": {
+            "scenarios": 7,
+            "task_success": 0.0,
+            "mean_steps": 51.142857142857146
+          },
+          "shift_mul": {
+            "scenarios": 7,
+            "task_success": 0.0,
+            "mean_steps": 32.0
+          },
+          "shift_mul+const_shift": {
+            "scenarios": 7,
+            "task_success": 0.0,
+            "mean_steps": 99.71428571428571
+          },
+          "sum_range": {
+            "scenarios": 7,
+            "task_success": 0.0,
+            "mean_steps": 92.85714285714286
+          },
+          "sum_range+repeated_add": {
+            "scenarios": 7,
+            "task_success": 0.0,
+            "mean_steps": 147.42857142857142
+          }
+        }
+      }
+    },
+    "test": {
+      "teacher_forced": {
+        "action_accuracy": 0.5176315293230247,
+        "operation_accuracy": 0.9164623797850273,
+        "steps": 5303,
+        "field_accuracy": {
+          "dst": 0.6111272095044914,
+          "src1": 0.6838738142510479,
+          "src2": 0.7008578888474449,
+          "const": 0.8979238754325259,
+          "branch": 0.8877805486284289
+        }
+      },
+      "closed_loop": {
+        "scenarios": 192,
+        "task_success": 0.005208333333333333,
+        "completion": 0.4947916666666667,
+        "composition_success": 0.0,
+        "invalid_action_rate": 0.008730484798685292,
+        "mean_steps": 50.265625,
+        "mean_actions_success": 18.0,
+        "mean_forwards_completed": 16.16842105263158,
+        "mean_rollout_ms": 14.465055104210478,
+        "total_steps": 9651,
+        "ood_groups": {},
+        "families": {
+          "add3": {
+            "scenarios": 11,
+            "task_success": 0.0,
+            "mean_steps": 3.6363636363636362
+          },
+          "add3+bitmix": {
+            "scenarios": 10,
+            "task_success": 0.0,
+            "mean_steps": 5.1
+          },
+          "array_sum": {
+            "scenarios": 11,
+            "task_success": 0.0,
+            "mean_steps": 30.272727272727273
+          },
+          "array_sum+copy": {
+            "scenarios": 10,
+            "task_success": 0.0,
+            "mean_steps": 16.4
+          },
+          "bitmix": {
+            "scenarios": 11,
+            "task_success": 0.0,
+            "mean_steps": 3.8181818181818183
+          },
+          "conditional": {
+            "scenarios": 11,
+            "task_success": 0.0,
+            "mean_steps": 5.909090909090909
+          },
+          "conditional+popcount": {
+            "scenarios": 10,
+            "task_success": 0.0,
+            "mean_steps": 127.0
+          },
+          "const_shift": {
+            "scenarios": 11,
+            "task_success": 0.0,
+            "mean_steps": 5.818181818181818
+          },
+          "copy": {
+            "scenarios": 11,
+            "task_success": 0.0,
+            "mean_steps": 38.09090909090909
+          },
+          "count_lt": {
+            "scenarios": 11,
+            "task_success": 0.09090909090909091,
+            "mean_steps": 67.81818181818181
+          },
+          "count_lt+array_sum": {
+            "scenarios": 10,
+            "task_success": 0.0,
+            "mean_steps": 45.6
+          },
+          "find": {
+            "scenarios": 11,
+            "task_success": 0.0,
+            "mean_steps": 45.45454545454545
+          },
+          "popcount": {
+            "scenarios": 11,
+            "task_success": 0.0,
+            "mean_steps": 82.9090909090909
+          },
+          "repeated_add": {
+            "scenarios": 11,
+            "task_success": 0.0,
+            "mean_steps": 60.45454545454545
+          },
+          "shift_mul": {
+            "scenarios": 11,
+            "task_success": 0.0,
+            "mean_steps": 43.81818181818182
+          },
+          "shift_mul+const_shift": {
+            "scenarios": 10,
+            "task_success": 0.0,
+            "mean_steps": 73.7
+          },
+          "sum_range": {
+            "scenarios": 11,
+            "task_success": 0.0,
+            "mean_steps": 92.45454545454545
+          },
+          "sum_range+repeated_add": {
+            "scenarios": 10,
+            "task_success": 0.0,
+            "mean_steps": 168.8
+          }
+        }
+      }
+    },
+    "ood": {
+      "teacher_forced": {
+        "action_accuracy": 0.4880724710619024,
+        "operation_accuracy": 0.8742828384499245,
+        "steps": 9935,
+        "field_accuracy": {
+          "dst": 0.556205533596838,
+          "src1": 0.6371308016877637,
+          "src2": 0.6674468500097523,
+          "const": 0.8262411347517731,
+          "branch": 0.8548994974874372
+        }
+      },
+      "closed_loop": {
+        "scenarios": 320,
+        "task_success": 0.009375,
+        "completion": 0.553125,
+        "composition_success": 0.0,
+        "invalid_action_rate": 0.009608732416019679,
+        "mean_steps": 40.2625,
+        "mean_actions_success": 14.333333333333334,
+        "mean_forwards_completed": 14.01129943502825,
+        "mean_rollout_ms": 11.54873564994432,
+        "total_steps": 12884,
+        "ood_groups": {
+          "composition": {
+            "scenarios": 64,
+            "task_success": 0.0,
+            "mean_steps": 45.78125
+          },
+          "long": {
+            "scenarios": 64,
+            "task_success": 0.0,
+            "mean_steps": 37.984375
+          },
+          "memory": {
+            "scenarios": 64,
+            "task_success": 0.015625,
+            "mean_steps": 45.40625
+          },
+          "registers": {
+            "scenarios": 64,
+            "task_success": 0.015625,
+            "mean_steps": 28.5625
+          },
+          "values": {
+            "scenarios": 64,
+            "task_success": 0.015625,
+            "mean_steps": 43.578125
+          }
+        },
+        "families": {
+          "add3": {
+            "scenarios": 24,
+            "task_success": 0.0,
+            "mean_steps": 4.041666666666667
+          },
+          "add3+bitmix+conditional": {
+            "scenarios": 7,
+            "task_success": 0.0,
+            "mean_steps": 4.714285714285714
+          },
+          "add3+conditional": {
+            "scenarios": 8,
+            "task_success": 0.0,
+            "mean_steps": 4.625
+          },
+          "array_sum": {
+            "scenarios": 20,
+            "task_success": 0.0,
+            "mean_steps": 34.1
+          },
+          "bitmix": {
+            "scenarios": 24,
+            "task_success": 0.0,
+            "mean_steps": 2.9583333333333335
+          },
+          "bitmix+popcount": {
+            "scenarios": 7,
+            "task_success": 0.0,
+            "mean_steps": 9.571428571428571
+          },
+          "conditional": {
+            "scenarios": 24,
+            "task_success": 0.041666666666666664,
+            "mean_steps": 7.583333333333333
+          },
+          "const_shift": {
+            "scenarios": 24,
+            "task_success": 0.0,
+            "mean_steps": 6.125
+          },
+          "copy": {
+            "scenarios": 20,
+            "task_success": 0.0,
+            "mean_steps": 20.45
+          },
+          "copy+count_lt": {
+            "scenarios": 7,
+            "task_success": 0.0,
+            "mean_steps": 10.428571428571429
+          },
+          "count_lt": {
+            "scenarios": 20,
+            "task_success": 0.05,
+            "mean_steps": 35.5
+          },
+          "find": {
+            "scenarios": 20,
+            "task_success": 0.05,
+            "mean_steps": 46.85
+          },
+          "find+array_sum": {
+            "scenarios": 7,
+            "task_success": 0.0,
+            "mean_steps": 91.71428571428571
+          },
+          "popcount": {
+            "scenarios": 20,
+            "task_success": 0.0,
+            "mean_steps": 100.35
+          },
+          "repeated_add": {
+            "scenarios": 20,
+            "task_success": 0.0,
+            "mean_steps": 69.3
+          },
+          "repeated_add+add3+shift_mul": {
+            "scenarios": 7,
+            "task_success": 0.0,
+            "mean_steps": 46.57142857142857
+          },
+          "repeated_add+shift_mul": {
+            "scenarios": 7,
+            "task_success": 0.0,
+            "mean_steps": 14.0
+          },
+          "shift_mul": {
+            "scenarios": 20,
+            "task_success": 0.0,
+            "mean_steps": 63.35
+          },
+          "sum_range": {
+            "scenarios": 20,
+            "task_success": 0.0,
+            "mean_steps": 102.95
+          },
+          "sum_range+const_shift": {
+            "scenarios": 7,
+            "task_success": 0.0,
+            "mean_steps": 70.28571428571429
+          },
+          "sum_range+popcount+const_shift": {
+            "scenarios": 7,
+            "task_success": 0.0,
+            "mean_steps": 166.0
+          }
+        }
+      }
+    }
+  },
+  "inference": {
+    "device": "cpu",
+    "single_step_us": 265.23520500632003,
+    "steps_per_second": 3770.2385698616895
+  },
+  "peak_rss_mb": 218.625,
+  "checkpoint_metadata": {
+    "kind": "ncm_attention",
+    "seed": 0,
+    "epochs": 50,
+    "batch_size": 16,
+    "lr": 0.001,
+    "train_limit": 256,
+    "device": "cpu",
+    "hidden": 96,
+    "recurrent": 128
+  }
+}

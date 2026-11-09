@@ -1,0 +1,14 @@
+.venv/
+checkpoints/
+results/representations/
+results/data/*.json.gz
+__pycache__/
+results/smoke*
+results/text_smoke*
+results/download.log
+results/*.failures.json
+!results/scratch_seed0.failures.json
+!results/static_seed0.failures.json
+!results/token_seed0.failures.json
+!results/latent_seed0.failures.json
+!results/latent_distill_seed0.failures.json

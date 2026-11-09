@@ -1,0 +1,2516 @@
+{
+  "model_id": "Qwen/Qwen2.5-Coder-0.5B-Instruct",
+  "device": "mps",
+  "max_new_tokens": 384,
+  "decoding": "greedy",
+  "cohort_size": 90,
+  "summary": {
+    "scenarios": 90,
+    "task_success": 0.03333333333333333,
+    "compile_rate": 0.08888888888888889,
+    "premature_termination_rate": 0.022222222222222223,
+    "execution_faults": 3,
+    "compile_errors": {
+      "program must end in HALT": 51,
+      "CONST takes a signed integer in [-2048,2047]. LOAD v1,v2 loads from the byte": 8,
+      "invalid register 'v16'": 9,
+      "unrecognized assembly line: MOV v2, [v12 + 0x00]": 1,
+      "unrecognized assembly line: MOV v12, v14": 1,
+      "invalid register '1'": 2,
+      "unrecognized assembly line: MOV v13, 0": 1,
+      "ADD v12, [v14 + 1]": 1,
+      "LOAD v13": 1,
+      "ADD v11, v": 1,
+      "unrecognized assembly line: MOV v10, v1": 1,
+      "unrecognized assembly line: MOV v3, [v6]": 1,
+      "ADD": 2,
+      "unrecognized assembly line: MOV v7, [v6 + 1]": 1,
+      "ADD v3, v1": 1
+    },
+    "mean_generation_seconds": 28.026884797734155,
+    "mean_generated_tokens": 328.14444444444445,
+    "mean_backbone_forward_passes": 328.14444444444445,
+    "mean_actions_success": 3.0,
+    "groups": {
+      "composition": {
+        "scenarios": 9,
+        "success": 0.0,
+        "compile_rate": 0.2222222222222222
+      },
+      "long": {
+        "scenarios": 9,
+        "success": 0.1111111111111111,
+        "compile_rate": 0.1111111111111111
+      },
+      "memory": {
+        "scenarios": 9,
+        "success": 0.0,
+        "compile_rate": 0.1111111111111111
+      },
+      "paraphrase": {
+        "scenarios": 9,
+        "success": 0.0,
+        "compile_rate": 0.0
+      },
+      "registers": {
+        "scenarios": 9,
+        "success": 0.0,
+        "compile_rate": 0.0
+      },
+      "test": {
+        "scenarios": 36,
+        "success": 0.027777777777777776,
+        "compile_rate": 0.08333333333333333
+      },
+      "values": {
+        "scenarios": 9,
+        "success": 0.1111111111111111,
+        "compile_rate": 0.1111111111111111
+      }
+    },
+    "families": {
+      "add3": {
+        "scenarios": 7,
+        "success": 0.42857142857142855,
+        "compile_rate": 0.5714285714285714
+      },
+      "add3+bitmix": {
+        "scenarios": 2,
+        "success": 0.0,
+        "compile_rate": 0.0
+      },
+      "add3+bitmix+conditional": {
+        "scenarios": 1,
+        "success": 0.0,
+        "compile_rate": 0.0
+      },
+      "add3+conditional": {
+        "scenarios": 1,
+        "success": 0.0,
+        "compile_rate": 0.0
+      },
+      "array_sum": {
+        "scenarios": 7,
+        "success": 0.0,
+        "compile_rate": 0.0
+      },
+      "array_sum+copy": {
+        "scenarios": 2,
+        "success": 0.0,
+        "compile_rate": 0.0
+      },
+      "bitmix": {
+        "scenarios": 7,
+        "success": 0.0,
+        "compile_rate": 0.0
+      },
+      "bitmix+popcount": {
+        "scenarios": 1,
+        "success": 0.0,
+        "compile_rate": 0.0
+      },
+      "conditional": {
+        "scenarios": 7,
+        "success": 0.0,
+        "compile_rate": 0.0
+      },
+      "conditional+popcount": {
+        "scenarios": 2,
+        "success": 0.0,
+        "compile_rate": 0.0
+      },
+      "const_shift": {
+        "scenarios": 7,
+        "success": 0.0,
+        "compile_rate": 0.0
+      },
+      "copy": {
+        "scenarios": 2,
+        "success": 0.0,
+        "compile_rate": 0.0
+      },
+      "copy+count_lt": {
+        "scenarios": 1,
+        "success": 0.0,
+        "compile_rate": 0.0
+      },
+      "count_lt": {
+        "scenarios": 2,
+        "success": 0.0,
+        "compile_rate": 0.0
+      },
+      "count_lt+array_sum": {
+        "scenarios": 2,
+        "success": 0.0,
+        "compile_rate": 0.0
+      },
+      "find": {
+        "scenarios": 2,
+        "success": 0.0,
+        "compile_rate": 0.0
+      },
+      "find+array_sum": {
+        "scenarios": 1,
+        "success": 0.0,
+        "compile_rate": 0.0
+      },
+      "popcount": {
+        "scenarios": 7,
+        "success": 0.0,
+        "compile_rate": 0.0
+      },
+      "repeated_add": {
+        "scenarios": 7,
+        "success": 0.0,
+        "compile_rate": 0.0
+      },
+      "repeated_add+add3+shift_mul": {
+        "scenarios": 1,
+        "success": 0.0,
+        "compile_rate": 0.0
+      },
+      "repeated_add+shift_mul": {
+        "scenarios": 1,
+        "success": 0.0,
+        "compile_rate": 1.0
+      },
+      "shift_mul": {
+        "scenarios": 7,
+        "success": 0.0,
+        "compile_rate": 0.0
+      },
+      "shift_mul+const_shift": {
+        "scenarios": 2,
+        "success": 0.0,
+        "compile_rate": 0.0
+      },
+      "sum_range": {
+        "scenarios": 7,
+        "success": 0.0,
+        "compile_rate": 0.2857142857142857
+      },
+      "sum_range+const_shift": {
+        "scenarios": 1,
+        "success": 0.0,
+        "compile_rate": 1.0
+      },
+      "sum_range+popcount+const_shift": {
+        "scenarios": 1,
+        "success": 0.0,
+        "compile_rate": 0.0
+      },
+      "sum_range+repeated_add": {
+        "scenarios": 2,
+        "success": 0.0,
+        "compile_rate": 0.0
+      }
+    }
+  },
+  "peak_rss_mb": 2872.453125,
+  "rows": [
+    {
+      "scenario_id": "test::add3:0",
+      "split": "test",
+      "ood_group": "",
+      "components": [
+        "add3"
+      ],
+      "reference_steps": 3,
+      "prompt_tokens": 528,
+      "generated_tokens": 46,
+      "generation_seconds": 3.932086207991233,
+      "prefill_forward_passes": 1,
+      "cached_token_forward_passes": 45,
+      "raw_output": "```assembly\nADD v14, v6, v12\nADD v14, v10, v14\nADD v14, v14, v14\nHALT\n```",
+      "compiled": true,
+      "program": [
+        {
+          "op": "ADD",
+          "dst": 14,
+          "src1": 6,
+          "src2": 12,
+          "imm": 0
+        },
+        {
+          "op": "ADD",
+          "dst": 14,
+          "src1": 10,
+          "src2": 14,
+          "imm": 0
+        },
+        {
+          "op": "ADD",
+          "dst": 14,
+          "src1": 14,
+          "src2": 14,
+          "imm": 0
+        },
+        {
+          "op": "HALT",
+          "dst": 0,
+          "src1": 0,
+          "src2": 0,
+          "imm": 0
+        }
+      ],
+      "halted": true,
+      "steps": 4,
+      "success": false
+    },
+    {
+      "scenario_id": "test::bitmix:1",
+      "split": "test",
+      "ood_group": "",
+      "components": [
+        "bitmix"
+      ],
+      "reference_steps": 4,
+      "prompt_tokens": 528,
+      "generated_tokens": 384,
+      "generation_seconds": 43.829494542005705,
+      "prefill_forward_passes": 1,
+      "cached_token_forward_passes": 383,
+      "raw_output": "```assembly\nMOV v2, [v1 + 0x00]\nMOV v3, [v1 + 0x04]\nMOV v4, [v1 + 0x08]\nMOV v5, [v1 + 0x0C]\nMOV v6, [v1 + 0x10]\nMOV v7, [v1 + 0x14]\nMOV v8, [v1 + 0x18]\nMOV v9, [v1 + 0x1C]\nMOV v10, [v1 + 0x20]\nMOV v11, [v1 + 0x24]\nMOV v12, [v1 + 0x28]\nMOV v13, [v1 + 0x2C]\nMOV v14, [v1 + 0x30]\nMOV v15, [v1 + 0x34]\n\nMOV v1, [v8 + 0x00]\nMOV v2, [v8 + 0x04]\nMOV v3, [v8 + 0x08]\nMOV v4, [v8 + 0x0C]\nMOV v5, [v8 + 0x10]\nMOV v6, [v8 + 0x14]\nMOV v7, [v8 + 0x18]\nMOV v8, [v8 + 0x1C]\nMOV v9, [v8 + 0x20]\nMOV v10, [v8 + 0x24]\nMOV v11, [v8 + 0x28]\nMOV v12, [v8 + 0x30]\nMOV v13, [v8",
+      "compiled": false,
+      "success": false,
+      "halted": false,
+      "steps": 0,
+      "compile_error": "ValueError: program must end in HALT"
+    },
+    {
+      "scenario_id": "test::const_shift:2",
+      "split": "test",
+      "ood_group": "",
+      "components": [
+        "const_shift"
+      ],
+      "reference_steps": 5,
+      "prompt_tokens": 516,
+      "generated_tokens": 384,
+      "generation_seconds": 21.69734650000464,
+      "prefill_forward_passes": 1,
+      "cached_token_forward_passes": 383,
+      "raw_output": "```assembly\nCONST v0, 5\nADD v1, v2, v3\nSUB v1, v2, v3\nAND v1, v2, v3\nOR v1, v2, v3\nXOR v1, v2, v3\nSHL v1, v2, v3\nSHR v1, v2, v3\nEQ v1, v2, v3\nLT v1, v2, v3\nLOAD v1, v2\nSTORE v1, v2\nLABEL loop\nBRANCH v3, loop\nHALT\nCONST takes a signed integer in [-2048,2047]. LOAD v1,v2 loads from the byte\naddress in v2. STORE v1,v2 stores the value in v2 at the address in v1.\nBRANCH jumps to its label when its condition register is nonzero. Labels are\nwritten LABEL name before use and referenced by name. Use only v0 through v15.\nMemory is aligned uint32 at 0x5000..0x50fc. SHR is logical, LT is signed, and\narithmetic wraps to uint32. Every program must end with HALT. Do not invent\nhigh-level instructions or use any syntax not shown here.\n\nCONST v0, 5\nADD v1, v2, v3\nSUB v1, v2, v3\nAND v1, v2, v3\nOR v1, v2, v3\nXOR v1, v2, v3\nSHL v1, v2, v3\nSHR v1, v2, v3\nEQ v1, v2, v3\nLT v1, v2, v3\nLOAD v1, v2\n",
+      "compiled": false,
+      "success": false,
+      "halted": false,
+      "steps": 0,
+      "compile_error": "ValueError: CONST takes a signed integer in [-2048,2047]. LOAD v1,v2 loads from the byte"
+    },
+    {
+      "scenario_id": "test::conditional:3",
+      "split": "test",
+      "ood_group": "",
+      "components": [
+        "conditional"
+      ],
+      "reference_steps": 5,
+      "prompt_tokens": 534,
+      "generated_tokens": 384,
+      "generation_seconds": 21.640121834003367,
+      "prefill_forward_passes": 1,
+      "cached_token_forward_passes": 383,
+      "raw_output": "```assembly\nMOV v7, v11\nCMP v11, v8\nJGT v7, add\nMOV v7, v8\nCMP v8, v11\nJGT v7, add\nMOV v7, v11\nCMP v11, v8\nJGT v7, add\nMOV v7, v8\nCMP v8, v11\nJGT v7, add\nMOV v7, v8\nCMP v8, v11\nJGT v7, add\nMOV v7, v8\nCMP v8, v11\nJGT v7, add\nMOV v7, v8\nCMP v8, v11\nJGT v7, add\nMOV v7, v8\nCMP v8, v11\nJGT v7, add\nMOV v7, v8\nCMP v8, v11\nJGT v7, add\nMOV v7, v8\nCMP v8, v11\nJGT v7, add\nMOV v7, v8\nCMP v8, v11\nJGT v7, add\nMOV v7, v8\nCMP v8, v11\nJGT v7, add\nMOV v7, v8\nCMP v8, v11\nJGT v7, add\nMOV v7, v8\nCMP v8, v11\nJGT v7, add\nMOV v7, v8\nCMP v8, v11\nJGT v7, add\nMOV v7, v8\nCMP v8, v11\nJGT v7, add\nMOV v7, v8\nCMP v8, v11\nJGT v7, add\nMOV v7, v",
+      "compiled": false,
+      "success": false,
+      "halted": false,
+      "steps": 0,
+      "compile_error": "ValueError: program must end in HALT"
+    },
+    {
+      "scenario_id": "test::sum_range:4",
+      "split": "test",
+      "ood_group": "",
+      "components": [
+        "sum_range"
+      ],
+      "reference_steps": 23,
+      "prompt_tokens": 527,
+      "generated_tokens": 136,
+      "generation_seconds": 8.31212062499253,
+      "prefill_forward_passes": 1,
+      "cached_token_forward_passes": 135,
+      "raw_output": "```assembly\nLOAD v14, v7\nLOAD v13, v14\nLOAD v12, v13\nLOAD v11, v12\nLOAD v10, v11\nLOAD v9, v10\nLOAD v8, v9\nLOAD v7, v8\nLOAD v6, v7\nLOAD v5, v6\nLOAD v4, v5\nLOAD v3, v4\nLOAD v2, v3\nLOAD v1, v2\nLOAD v0, v1\nADD v12, v14, v13\nHALT\n```",
+      "compiled": true,
+      "program": [
+        {
+          "op": "LOAD",
+          "dst": 14,
+          "src1": 7,
+          "src2": 0,
+          "imm": 0
+        },
+        {
+          "op": "LOAD",
+          "dst": 13,
+          "src1": 14,
+          "src2": 0,
+          "imm": 0
+        },
+        {
+          "op": "LOAD",
+          "dst": 12,
+          "src1": 13,
+          "src2": 0,
+          "imm": 0
+        },
+        {
+          "op": "LOAD",
+          "dst": 11,
+          "src1": 12,
+          "src2": 0,
+          "imm": 0
+        },
+        {
+          "op": "LOAD",
+          "dst": 10,
+          "src1": 11,
+          "src2": 0,
+          "imm": 0
+        },
+        {
+          "op": "LOAD",
+          "dst": 9,
+          "src1": 10,
+          "src2": 0,
+          "imm": 0
+        },
+        {
+          "op": "LOAD",
+          "dst": 8,
+          "src1": 9,
+          "src2": 0,
+          "imm": 0
+        },
+        {
+          "op": "LOAD",
+          "dst": 7,
+          "src1": 8,
+          "src2": 0,
+          "imm": 0
+        },
+        {
+          "op": "LOAD",
+          "dst": 6,
+          "src1": 7,
+          "src2": 0,
+          "imm": 0
+        },
+        {
+          "op": "LOAD",
+          "dst": 5,
+          "src1": 6,
+          "src2": 0,
+          "imm": 0
+        },
+        {
+          "op": "LOAD",
+          "dst": 4,
+          "src1": 5,
+          "src2": 0,
+          "imm": 0
+        },
+        {
+          "op": "LOAD",
+          "dst": 3,
+          "src1": 4,
+          "src2": 0,
+          "imm": 0
+        },
+        {
+          "op": "LOAD",
+          "dst": 2,
+          "src1": 3,
+          "src2": 0,
+          "imm": 0
+        },
+        {
+          "op": "LOAD",
+          "dst": 1,
+          "src1": 2,
+          "src2": 0,
+          "imm": 0
+        },
+        {
+          "op": "LOAD",
+          "dst": 0,
+          "src1": 1,
+          "src2": 0,
+          "imm": 0
+        },
+        {
+          "op": "ADD",
+          "dst": 12,
+          "src1": 14,
+          "src2": 13,
+          "imm": 0
+        },
+        {
+          "op": "HALT",
+          "dst": 0,
+          "src1": 0,
+          "src2": 0,
+          "imm": 0
+        }
+      ],
+      "execution_error": "unaligned or out-of-sandbox address: 0x4",
+      "halted": false,
+      "steps": 0,
+      "success": false
+    },
+    {
+      "scenario_id": "test::repeated_add:5",
+      "split": "test",
+      "ood_group": "",
+      "components": [
+        "repeated_add"
+      ],
+      "reference_steps": 11,
+      "prompt_tokens": 525,
+      "generated_tokens": 384,
+      "generation_seconds": 26.45211491698865,
+      "prefill_forward_passes": 1,
+      "cached_token_forward_passes": 383,
+      "raw_output": "```assembly\nCONST v0, 5\nCONST v1, 11\nCONST v2, 2\nCONST v3, 3\nCONST v4, 4\nCONST v5, 5\nCONST v6, 6\nCONST v7, 7\nCONST v8, 8\nCONST v9, 9\nCONST v10, 10\nCONST v11, 11\nCONST v12, 12\nCONST v13, 13\nCONST v14, 14\nCONST v15, 15\n\nLOAD v1, v2\nLOAD v2, v3\nLOAD v3, v4\nLOAD v4, v5\nLOAD v5, v6\nLOAD v6, v7\nLOAD v7, v8\nLOAD v8, v9\nLOAD v9, v10\nLOAD v10, v11\nLOAD v11, v12\nLOAD v12, v13\nLOAD v13, v14\nLOAD v14, v15\n\nCONST v16, 16\nCONST v17, 17\nCONST v18, 18\nCONST v19, 19\nCONST v20, 20\nCONST v21, 21\nCONST v22, 22\nCONST v23, 23\nCONST v24, 24\nCONST v25, 25\nCONST v26, 26\nCONST v27, 27\nCONST v28, 28\nCONST v29, 29\nCONST v30, 30\nCONST v31, 31\nCONST v3",
+      "compiled": false,
+      "success": false,
+      "halted": false,
+      "steps": 0,
+      "compile_error": "ValueError: invalid register 'v16'"
+    },
+    {
+      "scenario_id": "test::popcount:6",
+      "split": "test",
+      "ood_group": "",
+      "components": [
+        "popcount"
+      ],
+      "reference_steps": 42,
+      "prompt_tokens": 525,
+      "generated_tokens": 384,
+      "generation_seconds": 32.31874429198797,
+      "prefill_forward_passes": 1,
+      "cached_token_forward_passes": 383,
+      "raw_output": "```assembly\nMOV v6, 0\nMOV v10, 0x5000\nMOV v11, 0x5001\nMOV v12, 0x5002\nMOV v13, 0x5003\nMOV v14, 0x5004\nMOV v15, 0x5005\n\nMOV v1, v10\nMOV v2, v11\nMOV v3, v12\nMOV v4, v13\nMOV v5, v14\nMOV v6, v15\n\nMOV v7, 0\nMOV v8, 0x5006\nMOV v9, 0x5007\nMOV v10, 0x5008\nMOV v11, 0x5009\nMOV v12, 0x5010\nMOV v13, 0x5011\nMOV v14, 0x5012\nMOV v15, 0x5013\n\nMOV v1, v10\nMOV v2, v11\nMOV v3, v12\nMOV v4, v13\nMOV v5, v14\nMOV v6, v15\n\nMOV v7, 0\nMOV v8, 0x5014\nMOV v9, 0x5015\nMOV v10, 0x5016\nMOV v11, 0x5017\nMOV v12, 0x5018\nMOV v13, 0x5019\nMOV v14, 0x",
+      "compiled": false,
+      "success": false,
+      "halted": false,
+      "steps": 0,
+      "compile_error": "ValueError: program must end in HALT"
+    },
+    {
+      "scenario_id": "test::shift_mul:7",
+      "split": "test",
+      "ood_group": "",
+      "components": [
+        "shift_mul"
+      ],
+      "reference_steps": 23,
+      "prompt_tokens": 526,
+      "generated_tokens": 384,
+      "generation_seconds": 25.512722249986837,
+      "prefill_forward_passes": 1,
+      "cached_token_forward_passes": 383,
+      "raw_output": "```assembly\nMOV v9, v11 * v12\nMOV v12, v9\nMOV v11, v12\nMOV v12, v11\nMOV v11, v12\nMOV v11, v12\nMOV v11, v12\nMOV v11, v12\nMOV v11, v12\nMOV v11, v12\nMOV v11, v12\nMOV v11, v12\nMOV v11, v12\nMOV v11, v12\nMOV v11, v12\nMOV v11, v12\nMOV v11, v12\nMOV v11, v12\nMOV v11, v12\nMOV v11, v12\nMOV v11, v12\nMOV v11, v12\nMOV v11, v12\nMOV v11, v12\nMOV v11, v12\nMOV v11, v12\nMOV v11, v12\nMOV v11, v12\nMOV v11, v12\nMOV v11, v12\nMOV v11, v12\nMOV v11, v12\nMOV v11, v12\nMOV v11, v12\nMOV v11, v12\nMOV v11, v12\nMOV v11, v12\nMOV v11, v12\nMOV v11, v12\nMOV v11, v12\nMOV v11, v12\nMOV v11, v12\nMOV",
+      "compiled": false,
+      "success": false,
+      "halted": false,
+      "steps": 0,
+      "compile_error": "ValueError: program must end in HALT"
+    },
+    {
+      "scenario_id": "test::array_sum:8",
+      "split": "test",
+      "ood_group": "",
+      "components": [
+        "array_sum"
+      ],
+      "reference_steps": 38,
+      "prompt_tokens": 531,
+      "generated_tokens": 189,
+      "generation_seconds": 12.713393791025737,
+      "prefill_forward_passes": 1,
+      "cached_token_forward_passes": 188,
+      "raw_output": "```assembly\nMOV v2, [v12 + 0x00]\nMOV v3, [v12 + 0x04]\nMOV v4, [v12 + 0x08]\nMOV v5, [v12 + 0x0C]\nMOV v6, [v12 + 0x10]\nMOV v7, [v12 + 0x14]\nMOV v8, [v12 + 0x18]\nMOV v9, [v12 + 0x1C]\nMOV v10, [v12 + 0x20]\nMOV v11, [v12 + 0x24]\nMOV v12, [v12 + 0x28]\n\nADD v12, v14, v13\n\nHALT\n```",
+      "compiled": false,
+      "success": false,
+      "halted": false,
+      "steps": 0,
+      "compile_error": "ValueError: unrecognized assembly line: MOV v2, [v12 + 0x00]"
+    },
+    {
+      "scenario_id": "test::copy:9",
+      "split": "test",
+      "ood_group": "",
+      "components": [
+        "copy"
+      ],
+      "reference_steps": 35,
+      "prompt_tokens": 536,
+      "generated_tokens": 384,
+      "generation_seconds": 26.17941041701124,
+      "prefill_forward_passes": 1,
+      "cached_token_forward_passes": 383,
+      "raw_output": "```assembly\nMOV v6, v15\nMOV v14, v14\nMOV v13, v13\nMOV v12, v12\nMOV v11, v11\nMOV v10, v10\nMOV v9, v9\nMOV v8, v8\nMOV v7, v7\nMOV v6, v6\nMOV v5, v5\nMOV v4, v4\nMOV v3, v3\nMOV v2, v2\nMOV v1, v1\nMOV v0, v0\nMOV v11, v11\nMOV v10, v10\nMOV v9, v9\nMOV v8, v8\nMOV v7, v7\nMOV v6, v6\nMOV v5, v5\nMOV v4, v4\nMOV v3, v3\nMOV v2, v2\nMOV v1, v1\nMOV v0, v0\nMOV v11, v11\nMOV v10, v10\nMOV v9, v9\nMOV v8, v8\nMOV v7, v7\nMOV v6, v6\nMOV v5, v5\nMOV v4, v4\nMOV v3, v3\nMOV v2, v2\nMOV v1, v1\nMOV v0, v0\nMOV v11, v11\nMOV v10, v10\nMOV v9, v9\nMOV v8, v8\nMOV v7, v7\nMOV v6, v6\nMOV v5, v5\nMOV v4, v4\nMOV v3, v3\nMOV v2, v2\nMOV v1, v1\nMOV",
+      "compiled": false,
+      "success": false,
+      "halted": false,
+      "steps": 0,
+      "compile_error": "ValueError: program must end in HALT"
+    },
+    {
+      "scenario_id": "test::count_lt:10",
+      "split": "test",
+      "ood_group": "",
+      "components": [
+        "count_lt"
+      ],
+      "reference_steps": 50,
+      "prompt_tokens": 533,
+      "generated_tokens": 384,
+      "generation_seconds": 25.464506207994418,
+      "prefill_forward_passes": 1,
+      "cached_token_forward_passes": 383,
+      "raw_output": "```assembly\nMOV v3, v8\nMOV v4, v13\nMOV v5, v2\n\nCMP v4, v3\nJNZ v6\n\nMOV v6, v4\nMOV v7, v5\nMOV v8, v3\n\nCMP v7, v6\nJNZ v9\n\nMOV v9, v7\nMOV v10, v8\nMOV v11, v3\n\nCMP v10, v9\nJNZ v12\n\nMOV v12, v10\nMOV v13, v11\nMOV v14, v3\n\nCMP v13, v12\nJNZ v15\n\nMOV v15, v13\nMOV v16, v14\nMOV v17, v3\n\nCMP v17, v16\nJNZ v18\n\nMOV v18, v17\nMOV v19, v8\nMOV v20, v3\n\nCMP v20, v19\nJNZ v21\n\nMOV v21, v20\nMOV v22, v11\nMOV v23, v3\n\nCMP v23, v22\nJNZ v24\n\nMOV v24, v23\nMOV v25, v8\nMOV v26, v3\n\nCMP v26, v25\nJNZ v27\n\nMOV v27, v26\nMOV v28, v10\nMOV v29, v3\n\nCMP v29, v28\nJNZ v30\n\nMOV v30, v29\nMOV v31, v11\nMOV v32, v3\n\nCMP v32, v3",
+      "compiled": false,
+      "success": false,
+      "halted": false,
+      "steps": 0,
+      "compile_error": "ValueError: program must end in HALT"
+    },
+    {
+      "scenario_id": "test::find:11",
+      "split": "test",
+      "ood_group": "",
+      "components": [
+        "find"
+      ],
+      "reference_steps": 51,
+      "prompt_tokens": 533,
+      "generated_tokens": 384,
+      "generation_seconds": 25.119992916996125,
+      "prefill_forward_passes": 1,
+      "cached_token_forward_passes": 383,
+      "raw_output": "```assembly\nMOV v0, 0xffffffff\nMOV v1, 0xffffffff\nMOV v2, 0xffffffff\nMOV v3, 0xffffffff\nMOV v4, 0xffffffff\nMOV v5, 0xffffffff\nMOV v6, 0xffffffff\nMOV v7, 0xffffffff\nMOV v8, 0xffffffff\nMOV v9, 0xffffffff\nMOV v10, 0xffffffff\nMOV v11, 0xffffffff\nMOV v12, 0xffffffff\nMOV v13, 0xffffffff\nMOV v14, 0xffffffff\nMOV v15, 0xffffffff\nMOV v16, 0xffffffff\nMOV v17, 0xffffffff\nMOV v18, 0xffffffff\nMOV v19, 0xffffffff\nMOV v20, 0xffffffff\nMOV v21, 0xffffffff\nMOV v22, 0xffffffff\nMOV v23, 0xffffffff\nMOV v24, 0xffffffff\nMOV v25, 0xffffffff\nMOV v26, 0xffffffff\nMOV v27, 0xffffffff\nMOV v28, 0xffffffff\nMOV v29, 0xffffffff\nMOV v30, 0xffffffff\nMOV v31, 0xffffffff\nMOV v32, 0xffffffff\nMOV v33, 0xffffffff\nMOV v34, 0xffffffff\nMOV v35, 0xffffffff\nMOV v36, 0xffffffff\nMOV v37, 0xffffffff\nMOV v38, 0xffffffff\nMOV v39, 0xffffffff\nMOV v40, 0xffffffff\nMOV v41, 0xffffffff\nMOV v42, 0xffffffff\nMOV v43",
+      "compiled": false,
+      "success": false,
+      "halted": false,
+      "steps": 0,
+      "compile_error": "ValueError: program must end in HALT"
+    },
+    {
+      "scenario_id": "test::add3+bitmix:12",
+      "split": "test",
+      "ood_group": "",
+      "components": [
+        "add3",
+        "bitmix"
+      ],
+      "reference_steps": 6,
+      "prompt_tokens": 562,
+      "generated_tokens": 37,
+      "generation_seconds": 3.256749749998562,
+      "prefill_forward_passes": 1,
+      "cached_token_forward_passes": 36,
+      "raw_output": "```assembly\nADD v10, v1, v12\nADD v0, v0, v7\nAND v0, v0, v2\n```",
+      "compiled": false,
+      "success": false,
+      "halted": false,
+      "steps": 0,
+      "compile_error": "ValueError: program must end in HALT"
+    },
+    {
+      "scenario_id": "test::sum_range+repeated_add:13",
+      "split": "test",
+      "ood_group": "",
+      "components": [
+        "sum_range",
+        "repeated_add"
+      ],
+      "reference_steps": 45,
+      "prompt_tokens": 559,
+      "generated_tokens": 384,
+      "generation_seconds": 30.65521504098433,
+      "prefill_forward_passes": 1,
+      "cached_token_forward_passes": 383,
+      "raw_output": "```assembly\nLOAD v1, v2\nLOAD v2, v3\nLOAD v3, v4\nLOAD v4, v5\nLOAD v5, v6\nLOAD v6, v7\nLOAD v7, v8\nLOAD v8, v9\nLOAD v9, v10\nLOAD v10, v11\nLOAD v11, v12\nLOAD v12, v13\nLOAD v13, v14\nLOAD v14, v15\nLOAD v15, v16\nLOAD v16, v17\nLOAD v17, v18\nLOAD v18, v19\nLOAD v19, v20\nLOAD v20, v21\nLOAD v21, v22\nLOAD v22, v23\nLOAD v23, v24\nLOAD v24, v25\nLOAD v25, v26\nLOAD v26, v27\nLOAD v27, v28\nLOAD v28, v29\nLOAD v29, v30\nLOAD v30, v31\nLOAD v31, v32\nLOAD v32, v33\nLOAD v33, v34\nLOAD v34, v35\nLOAD v35, v36\nLOAD v36, v37\nLOAD v37, v38\nLOAD v38, v39\nLOAD v39, v40\nLOAD v40, v41\nLOAD v41, v42\nLOAD v42, v43\nLOAD v43, v44\nLOAD v44, v45\nLOAD v",
+      "compiled": false,
+      "success": false,
+      "halted": false,
+      "steps": 0,
+      "compile_error": "ValueError: invalid register 'v16'"
+    },
+    {
+      "scenario_id": "test::array_sum+copy:14",
+      "split": "test",
+      "ood_group": "",
+      "components": [
+        "array_sum",
+        "copy"
+      ],
+      "reference_steps": 63,
+      "prompt_tokens": 575,
+      "generated_tokens": 384,
+      "generation_seconds": 27.855822333018295,
+      "prefill_forward_passes": 1,
+      "cached_token_forward_passes": 383,
+      "raw_output": "```assembly\nMOV v14, [v1]\nMOV v10, [v2]\nMOV v13, [v3]\nMOV v8, [v4]\n\nMOV v1, v14\nMOV v2, v10\nMOV v3, v13\n\nMOV v1, v14\nMOV v2, v10\nMOV v3, v13\n\nMOV v1, v14\nMOV v2, v10\nMOV v3, v13\n\nMOV v1, v14\nMOV v2, v10\nMOV v3, v13\n\nMOV v1, v14\nMOV v2, v10\nMOV v3, v13\n\nMOV v1, v14\nMOV v2, v10\nMOV v3, v13\n\nMOV v1, v14\nMOV v2, v10\nMOV v3, v13\n\nMOV v1, v14\nMOV v2, v10\nMOV v3, v13\n\nMOV v1, v14\nMOV v2, v10\nMOV v3, v13\n\nMOV v1, v14\nMOV v2, v10\nMOV v3, v13\n\nMOV v1, v14\nMOV v2, v10\nMOV v3, v13\n\nMOV v1, v14\nMOV v2, v10\nMOV v3, v13\n\nMOV v1, v14\nMOV v2, v10\nMOV v3, v13\n\nMOV v1, v14\nMOV v2, v10\nMOV v3, v13\n\nMOV v1, v14\nMOV v",
+      "compiled": false,
+      "success": false,
+      "halted": false,
+      "steps": 0,
+      "compile_error": "ValueError: program must end in HALT"
+    },
+    {
+      "scenario_id": "test::conditional+popcount:15",
+      "split": "test",
+      "ood_group": "",
+      "components": [
+        "conditional",
+        "popcount"
+      ],
+      "reference_steps": 51,
+      "prompt_tokens": 566,
+      "generated_tokens": 384,
+      "generation_seconds": 25.985349708993454,
+      "prefill_forward_passes": 1,
+      "cached_token_forward_passes": 383,
+      "raw_output": "```assembly\nMOV v1, v7\nCMP v1, v0\nJGT v3, stage1\nMOV v5, 0\nMOV v1, v13\nMOV v5, v5 << 32\nMOV v5, v5 & 0xFFFFFFFF\nMOV v5, v5 >> 32\nMOV v5, v5 & 0xFFFFFFFF\nMOV v5, v5 >> 32\nMOV v5, v5 & 0xFFFFFFFF\nMOV v5, v5 >> 32\nMOV v5, v5 & 0xFFFFFFFF\nMOV v5, v5 >> 32\nMOV v5, v5 & 0xFFFFFFFF\nMOV v5, v5 >> 32\nMOV v5, v5 & 0xFFFFFFFF\nMOV v5, v5 >> 32\nMOV v5, v5 & 0xFFFFFFFF\nMOV v5, v5 >> 32\nMOV v5, v5 & 0xFFFFFFFF\nMOV v5, v5 >> 32\nMOV v5, v5 & 0xFFFFFFFF\nMOV v5, v5 >> 32\nMOV v5, v5 & 0xFFFFFFFF\nMOV v5, v5 >> 32\nMOV v5, v5 & 0xFFFFFFFF\nMOV v5, v5 >> 32\nMOV v5, v5 & 0xFFFFFFFF\nMOV v5, v5 >> 32\nMOV v5, v5 & 0xFFFFFFFF\nMOV v5, v5 >> 32\nMOV v5, v5 & 0xFFFFFFFF\nMOV v5, v5 >> 32\nMOV v5, v5 & 0xFFFFFFFF\nMOV v5, v5 >> 32\nMOV v5",
+      "compiled": false,
+      "success": false,
+      "halted": false,
+      "steps": 0,
+      "compile_error": "ValueError: program must end in HALT"
+    },
+    {
+      "scenario_id": "test::count_lt+array_sum:16",
+      "split": "test",
+      "ood_group": "",
+      "components": [
+        "count_lt",
+        "array_sum"
+      ],
+      "reference_steps": 63,
+      "prompt_tokens": 574,
+      "generated_tokens": 384,
+      "generation_seconds": 26.12334216601448,
+      "prefill_forward_passes": 1,
+      "cached_token_forward_passes": 383,
+      "raw_output": "```assembly\nMOV v2, [v10]\nMOV v3, [v8]\nMOV v4, [v11]\n\nMOV v5, [v15]\nMOV v6, [v0]\n\nMOV v7, [v14]\nMOV v8, [v13]\n\nMOV v9, [v12]\n\nMOV v10, [v1]\nMOV v11, [v2]\nMOV v12, [v3]\nMOV v13, [v4]\nMOV v14, [v5]\nMOV v15, [v6]\nMOV v16, [v7]\nMOV v17, [v8]\nMOV v18, [v9]\nMOV v19, [v10]\nMOV v20, [v11]\nMOV v21, [v12]\nMOV v22, [v13]\nMOV v23, [v14]\nMOV v24, [v15]\nMOV v25, [v16]\nMOV v26, [v17]\nMOV v27, [v18]\nMOV v28, [v19]\nMOV v29, [v20]\nMOV v30, [v21]\nMOV v31, [v22]\nMOV v32, [v23]\nMOV v33, [v24]\nMOV v34, [v25]\nMOV v35, [v26]\nMOV v36, [v27]\nMOV v37, [v28]\nMOV v38, [v29]\nMOV v39, [v30]\nMOV v40, [v31]\nMOV v41, [v32]\n",
+      "compiled": false,
+      "success": false,
+      "halted": false,
+      "steps": 0,
+      "compile_error": "ValueError: program must end in HALT"
+    },
+    {
+      "scenario_id": "test::shift_mul+const_shift:17",
+      "split": "test",
+      "ood_group": "",
+      "components": [
+        "shift_mul",
+        "const_shift"
+      ],
+      "reference_steps": 34,
+      "prompt_tokens": 551,
+      "generated_tokens": 384,
+      "generation_seconds": 29.203743958001724,
+      "prefill_forward_passes": 1,
+      "cached_token_forward_passes": 383,
+      "raw_output": "```assembly\nMOV v10, v7\nMOV v13, 1 << 6\nMOV v12, v13 + 6\nMOV v11, v12\nMOV v10, v11\nMOV v11, v10\nMOV v10, v11\nMOV v11, v10\nMOV v10, v11\nMOV v11, v10\nMOV v11, v10\nMOV v11, v10\nMOV v11, v10\nMOV v11, v10\nMOV v11, v10\nMOV v11, v10\nMOV v11, v10\nMOV v11, v10\nMOV v11, v10\nMOV v11, v10\nMOV v11, v10\nMOV v11, v10\nMOV v11, v10\nMOV v11, v10\nMOV v11, v10\nMOV v11, v10\nMOV v11, v10\nMOV v11, v10\nMOV v11, v10\nMOV v11, v10\nMOV v11, v10\nMOV v11, v10\nMOV v11, v10\nMOV v11, v10\nMOV v11, v10\nMOV v11, v10\nMOV v11, v10\nMOV v11, v10\nMOV v11, v10\nMOV v11, v10\nMOV v11, v10\nMOV v11, v10",
+      "compiled": false,
+      "success": false,
+      "halted": false,
+      "steps": 0,
+      "compile_error": "ValueError: program must end in HALT"
+    },
+    {
+      "scenario_id": "test::add3:18",
+      "split": "test",
+      "ood_group": "",
+      "components": [
+        "add3"
+      ],
+      "reference_steps": 3,
+      "prompt_tokens": 527,
+      "generated_tokens": 32,
+      "generation_seconds": 3.0946562080061994,
+      "prefill_forward_passes": 1,
+      "cached_token_forward_passes": 31,
+      "raw_output": "```assembly\nADD v13, v9, v5\nADD v13, v13, v15\nHALT\n```",
+      "compiled": true,
+      "program": [
+        {
+          "op": "ADD",
+          "dst": 13,
+          "src1": 9,
+          "src2": 5,
+          "imm": 0
+        },
+        {
+          "op": "ADD",
+          "dst": 13,
+          "src1": 13,
+          "src2": 15,
+          "imm": 0
+        },
+        {
+          "op": "HALT",
+          "dst": 0,
+          "src1": 0,
+          "src2": 0,
+          "imm": 0
+        }
+      ],
+      "halted": true,
+      "steps": 3,
+      "success": true
+    },
+    {
+      "scenario_id": "test::bitmix:19",
+      "split": "test",
+      "ood_group": "",
+      "components": [
+        "bitmix"
+      ],
+      "reference_steps": 4,
+      "prompt_tokens": 527,
+      "generated_tokens": 384,
+      "generation_seconds": 29.366273833991727,
+      "prefill_forward_passes": 1,
+      "cached_token_forward_passes": 383,
+      "raw_output": "```assembly\nMOV v1, v0\nMOV v2, v4\nMOV v3, v7\nMOV v4, v1\nMOV v5, v2\nMOV v6, v3\nMOV v7, v4\nMOV v8, v5\nMOV v9, v6\nMOV v10, v7\nMOV v11, v8\nMOV v12, v9\nMOV v13, v10\nMOV v14, v11\nMOV v15, v12\nMOV v16, v13\nMOV v17, v14\nMOV v18, v15\nMOV v19, v16\nMOV v20, v17\nMOV v21, v18\nMOV v22, v19\nMOV v23, v20\nMOV v24, v21\nMOV v25, v22\nMOV v26, v23\nMOV v27, v24\nMOV v28, v25\nMOV v29, v26\nMOV v30, v27\nMOV v31, v28\nMOV v32, v29\nMOV v33, v30\nMOV v34, v31\nMOV v35, v32\nMOV v36, v33\nMOV v37, v34\nMOV v38, v35\nMOV v39, v36\nMOV v40, v37\nMOV v41, v38\nMOV v42, v39\nMOV v43, v40\nMOV v44, v41\nMOV v45, v",
+      "compiled": false,
+      "success": false,
+      "halted": false,
+      "steps": 0,
+      "compile_error": "ValueError: program must end in HALT"
+    },
+    {
+      "scenario_id": "test::const_shift:20",
+      "split": "test",
+      "ood_group": "",
+      "components": [
+        "const_shift"
+      ],
+      "reference_steps": 5,
+      "prompt_tokens": 516,
+      "generated_tokens": 384,
+      "generation_seconds": 32.39094395900611,
+      "prefill_forward_passes": 1,
+      "cached_token_forward_passes": 383,
+      "raw_output": "```assembly\nCONST v0, 5\nADD v1, v2, v3\nSUB v1, v2, v3\nAND v1, v2, v3\nOR v1, v2, v3\nXOR v1, v2, v3\nSHL v1, v2, v3\nSHR v1, v2, v3\nEQ v1, v2, v3\nLT v1, v2, v3\nLOAD v1, v2\nSTORE v1, v2\nLABEL loop\nBRANCH v3, loop\nHALT\nCONST takes a signed integer in [-2048,2047]. LOAD v1,v2 loads from the byte\naddress in v2. STORE v1,v2 stores the value in v2 at the address in v1.\nBRANCH jumps to its label when its condition register is nonzero. Labels are\nwritten LABEL name before use and referenced by name. Use only v0 through v15.\nMemory is aligned uint32 at 0x5000..0x50fc. SHR is logical, LT is signed, and\narithmetic wraps to uint32. Every program must end with HALT. Do not invent\nhigh-level instructions or use any syntax not shown here.\n\nCONST v0, 5\nADD v1, v2, v3\nSUB v1, v2, v3\nAND v1, v2, v3\nOR v1, v2, v3\nXOR v1, v2, v3\nSHL v1, v2, v3\nSHR v1, v2, v3\nEQ v1, v2, v3\nLT v1, v2, v3\nLOAD v1, v2\n",
+      "compiled": false,
+      "success": false,
+      "halted": false,
+      "steps": 0,
+      "compile_error": "ValueError: CONST takes a signed integer in [-2048,2047]. LOAD v1,v2 loads from the byte"
+    },
+    {
+      "scenario_id": "test::conditional:21",
+      "split": "test",
+      "ood_group": "",
+      "components": [
+        "conditional"
+      ],
+      "reference_steps": 6,
+      "prompt_tokens": 533,
+      "generated_tokens": 384,
+      "generation_seconds": 38.6219946659985,
+      "prefill_forward_passes": 1,
+      "cached_token_forward_passes": 383,
+      "raw_output": "```assembly\nMOV v3, v8\nCMP v8, v1\nJGT v3, add\nMOV v3, v1\nCMP v1, v8\nJGT v3, add\nMOV v3, v1\nCMP v1, v8\nJGT v3, add\nMOV v3, v1\nCMP v1, v8\nJGT v3, add\nMOV v3, v1\nCMP v1, v8\nJGT v3, add\nMOV v3, v1\nCMP v1, v8\nJGT v3, add\nMOV v3, v1\nCMP v1, v8\nJGT v3, add\nMOV v3, v1\nCMP v1, v8\nJGT v3, add\nMOV v3, v1\nCMP v1, v8\nJGT v3, add\nMOV v3, v1\nCMP v1, v8\nJGT v3, add\nMOV v3, v1\nCMP v1, v8\nJGT v3, add\nMOV v3, v1\nCMP v1, v8\nJGT v3, add\nMOV v3, v1\nCMP v1, v8\nJGT v3, add\nMOV v3, v1\nCMP v1, v8\nJGT v3, add\nMOV v3, v1\nCMP v1, v8\nJGT v3, add\nMOV v3, v1\nCMP v1, v8\nJGT v3, add\nMOV v3, v1\nCMP v1, v8\nJGT v3, add\nMOV v3, v1\nCMP v1, v8\nJGT v3, add\nMOV v3",
+      "compiled": false,
+      "success": false,
+      "halted": false,
+      "steps": 0,
+      "compile_error": "ValueError: program must end in HALT"
+    },
+    {
+      "scenario_id": "test::sum_range:22",
+      "split": "test",
+      "ood_group": "",
+      "components": [
+        "sum_range"
+      ],
+      "reference_steps": 15,
+      "prompt_tokens": 526,
+      "generated_tokens": 384,
+      "generation_seconds": 35.43458400000236,
+      "prefill_forward_passes": 1,
+      "cached_token_forward_passes": 383,
+      "raw_output": "```assembly\nLOAD v1, v2\nLOAD v2, v3\nLOAD v3, v4\nLOAD v4, v5\nLOAD v5, v6\nLOAD v6, v7\nLOAD v7, v8\nLOAD v8, v9\nLOAD v9, v10\nLOAD v10, v11\nLOAD v11, v12\nLOAD v12, v13\nLOAD v13, v14\nLOAD v14, v15\nLOAD v15, v16\nLOAD v16, v17\nLOAD v17, v18\nLOAD v18, v19\nLOAD v19, v20\nLOAD v20, v21\nLOAD v21, v22\nLOAD v22, v23\nLOAD v23, v24\nLOAD v24, v25\nLOAD v25, v26\nLOAD v26, v27\nLOAD v27, v28\nLOAD v28, v29\nLOAD v29, v30\nLOAD v30, v31\nLOAD v31, v32\nLOAD v32, v33\nLOAD v33, v34\nLOAD v34, v35\nLOAD v35, v36\nLOAD v36, v37\nLOAD v37, v38\nLOAD v38, v39\nLOAD v39, v40\nLOAD v40, v41\nLOAD v41, v42\nLOAD v42, v43\nLOAD v43, v44\nLOAD v44, v45\nLOAD v",
+      "compiled": false,
+      "success": false,
+      "halted": false,
+      "steps": 0,
+      "compile_error": "ValueError: invalid register 'v16'"
+    },
+    {
+      "scenario_id": "test::repeated_add:23",
+      "split": "test",
+      "ood_group": "",
+      "components": [
+        "repeated_add"
+      ],
+      "reference_steps": 19,
+      "prompt_tokens": 525,
+      "generated_tokens": 384,
+      "generation_seconds": 35.46778637502575,
+      "prefill_forward_passes": 1,
+      "cached_token_forward_passes": 383,
+      "raw_output": "```assembly\nCONST v0, 5\nCONST v1, 10\nCONST v2, 15\nCONST v3, 20\nCONST v4, 25\nCONST v5, 30\nCONST v6, 35\nCONST v7, 40\nCONST v8, 45\nCONST v9, 50\nCONST v10, 55\nCONST v11, 60\nCONST v12, 65\nCONST v13, 70\nCONST v14, 75\nCONST v15, 80\n\nCONST v16, 85\nCONST v17, 90\nCONST v18, 95\nCONST v19, 100\nCONST v20, 105\nCONST v21, 110\nCONST v22, 115\nCONST v23, 120\nCONST v24, 125\nCONST v25, 130\nCONST v26, 135\nCONST v27, 140\nCONST v28, 145\nCONST v29, 150\nCONST v30, 155\nCONST v31, 160\nCONST v32, 165\nCONST v33, 170\nCONST v34, 175\nCONST v35, 180\nCONST v36, 185\nCONST v37, 190\nCONST v38, 195\nCONST v39, 200\nCONST v40, 205\nCONST",
+      "compiled": false,
+      "success": false,
+      "halted": false,
+      "steps": 0,
+      "compile_error": "ValueError: invalid register 'v16'"
+    },
+    {
+      "scenario_id": "test::popcount:24",
+      "split": "test",
+      "ood_group": "",
+      "components": [
+        "popcount"
+      ],
+      "reference_steps": 42,
+      "prompt_tokens": 524,
+      "generated_tokens": 384,
+      "generation_seconds": 32.06407166700228,
+      "prefill_forward_passes": 1,
+      "cached_token_forward_passes": 383,
+      "raw_output": "```assembly\nMOV v8, v2\nMOV v9, v2\nMOV v10, v2\nMOV v11, v2\nMOV v12, v2\nMOV v13, v2\nMOV v14, v2\nMOV v15, v2\nMOV v16, v2\nMOV v17, v2\nMOV v18, v2\nMOV v19, v2\nMOV v20, v2\nMOV v21, v2\nMOV v22, v2\nMOV v23, v2\nMOV v24, v2\nMOV v25, v2\nMOV v26, v2\nMOV v27, v2\nMOV v28, v2\nMOV v29, v2\nMOV v30, v2\nMOV v31, v2\nMOV v32, v2\nMOV v33, v2\nMOV v34, v2\nMOV v35, v2\nMOV v36, v2\nMOV v37, v2\nMOV v38, v2\nMOV v39, v2\nMOV v40, v2\nMOV v41, v2\nMOV v42, v2\nMOV v43, v2\nMOV v44, v2\nMOV v45, v2\nMOV v46, v2\nMOV v47, v2\nMOV v48, v2\nMOV v49, v2\nMOV v50, v2\nMOV v51, v2\nMOV v52, v2\nMOV v53, v2\nMOV v54, v2\nMOV v55, v2",
+      "compiled": false,
+      "success": false,
+      "halted": false,
+      "steps": 0,
+      "compile_error": "ValueError: program must end in HALT"
+    },
+    {
+      "scenario_id": "test::shift_mul:25",
+      "split": "test",
+      "ood_group": "",
+      "components": [
+        "shift_mul"
+      ],
+      "reference_steps": 30,
+      "prompt_tokens": 525,
+      "generated_tokens": 384,
+      "generation_seconds": 40.33437425000011,
+      "prefill_forward_passes": 1,
+      "cached_token_forward_passes": 383,
+      "raw_output": "```assembly\nMOV v2, v5\nMOV v3, v15\nMOV v4, v2\nMOV v5, v3\nMOV v6, v4\nMOV v7, v5\nMOV v8, v6\nMOV v9, v7\nMOV v10, v8\nMOV v11, v9\nMOV v12, v10\nMOV v13, v11\nMOV v14, v12\nMOV v15, v13\nMOV v16, v14\nMOV v17, v15\nMOV v18, v16\nMOV v19, v17\nMOV v20, v18\nMOV v21, v19\nMOV v22, v20\nMOV v23, v21\nMOV v24, v22\nMOV v25, v23\nMOV v26, v24\nMOV v27, v25\nMOV v28, v26\nMOV v29, v27\nMOV v30, v28\nMOV v31, v29\nMOV v32, v30\nMOV v33, v31\nMOV v34, v32\nMOV v35, v33\nMOV v36, v34\nMOV v37, v35\nMOV v38, v36\nMOV v39, v37\nMOV v40, v38\nMOV v41, v39\nMOV v42, v40\nMOV v43, v41\nMOV v44, v42\nMOV v45, v43\nMOV v",
+      "compiled": false,
+      "success": false,
+      "halted": false,
+      "steps": 0,
+      "compile_error": "ValueError: program must end in HALT"
+    },
+    {
+      "scenario_id": "test::array_sum:26",
+      "split": "test",
+      "ood_group": "",
+      "components": [
+        "array_sum"
+      ],
+      "reference_steps": 38,
+      "prompt_tokens": 532,
+      "generated_tokens": 384,
+      "generation_seconds": 41.883801500021946,
+      "prefill_forward_passes": 1,
+      "cached_token_forward_passes": 383,
+      "raw_output": "```assembly\nMOV v11, [v12 + 5]\nMOV v12, [v12 + 10]\nMOV v13, [v12 + 15]\nMOV v14, [v12 + 20]\nMOV v15, [v12 + 25]\nADD v11, v14, v13\nADD v11, v15, v14\nADD v11, v16, v15\nADD v11, v17, v15\nADD v11, v18, v15\nADD v11, v19, v15\nADD v11, v20, v15\nADD v11, v21, v15\nADD v11, v22, v15\nADD v11, v23, v15\nADD v11, v24, v15\nADD v11, v25, v15\nADD v11, v26, v15\nADD v11, v27, v15\nADD v11, v28, v15\nADD v11, v29, v15\nADD v11, v30, v15\nADD v11, v31, v15\nADD v11, v32, v15\nADD v11, v33, v15\nADD v11, v34, v15\nADD v11, v35, v15\nADD v11, v36, v15\nADD v11, v37, v15\n",
+      "compiled": false,
+      "success": false,
+      "halted": false,
+      "steps": 0,
+      "compile_error": "ValueError: invalid register 'v16'"
+    },
+    {
+      "scenario_id": "test::copy:27",
+      "split": "test",
+      "ood_group": "",
+      "components": [
+        "copy"
+      ],
+      "reference_steps": 19,
+      "prompt_tokens": 534,
+      "generated_tokens": 384,
+      "generation_seconds": 25.94485029100906,
+      "prefill_forward_passes": 1,
+      "cached_token_forward_passes": 383,
+      "raw_output": "```assembly\nMOV v7, v10\nMOV v6, v5\nMOV v5, v6\nMOV v4, v5\nMOV v3, v4\nMOV v2, v3\nMOV v1, v2\nMOV v0, v1\nMOV v1, v0\nMOV v2, v1\nMOV v3, v2\nMOV v4, v3\nMOV v5, v4\nMOV v6, v5\nMOV v7, v6\nMOV v8, v7\nMOV v9, v8\nMOV v10, v9\nMOV v11, v10\nMOV v12, v11\nMOV v13, v12\nMOV v14, v13\nMOV v15, v14\nMOV v16, v15\nMOV v17, v16\nMOV v18, v17\nMOV v19, v18\nMOV v20, v19\nMOV v21, v20\nMOV v22, v21\nMOV v23, v22\nMOV v24, v23\nMOV v25, v24\nMOV v26, v25\nMOV v27, v26\nMOV v28, v27\nMOV v29, v28\nMOV v30, v29\nMOV v31, v30\nMOV v32, v31\nMOV v33, v32\nMOV v34, v33\nMOV v35, v34\nMOV v36, v35\nMOV v37, v36\nMOV v38, v37\nMOV",
+      "compiled": false,
+      "success": false,
+      "halted": false,
+      "steps": 0,
+      "compile_error": "ValueError: program must end in HALT"
+    },
+    {
+      "scenario_id": "test::count_lt:28",
+      "split": "test",
+      "ood_group": "",
+      "components": [
+        "count_lt"
+      ],
+      "reference_steps": 26,
+      "prompt_tokens": 534,
+      "generated_tokens": 384,
+      "generation_seconds": 26.148906666989205,
+      "prefill_forward_passes": 1,
+      "cached_token_forward_passes": 383,
+      "raw_output": "```assembly\nMOV v10, v11\nMOV v11, v5\nMOV v5, v2\nMOV v2, v14\nMOV v14, v13\nMOV v13, v12\nMOV v12, v11\nMOV v11, v10\nMOV v10, v9\nMOV v9, v8\nMOV v8, v7\nMOV v7, v6\nMOV v6, v5\nMOV v5, v4\nMOV v4, v3\nMOV v3, v2\nMOV v2, v1\nMOV v1, v0\nMOV v0, 5\nMOV v1, 0\nMOV v2, 0\nMOV v3, 0\nMOV v4, 0\nMOV v5, 0\nMOV v6, 0\nMOV v7, 0\nMOV v8, 0\nMOV v9, 0\nMOV v10, 0\nMOV v11, 0\nMOV v12, 0\nMOV v13, 0\nMOV v14, 0\nMOV v15, 0\nMOV v16, 0\nMOV v17, 0\nMOV v18, 0\nMOV v19, 0\nMOV v20, 0\nMOV v21, 0\nMOV v22, 0\nMOV v23, 0\nMOV v24, 0\nMOV v25, 0\nMOV v26, 0\nMOV v27, 0\nMOV v28, 0\nMOV v29, 0\nMOV v30, 0\nMOV v31",
+      "compiled": false,
+      "success": false,
+      "halted": false,
+      "steps": 0,
+      "compile_error": "ValueError: program must end in HALT"
+    },
+    {
+      "scenario_id": "test::find:29",
+      "split": "test",
+      "ood_group": "",
+      "components": [
+        "find"
+      ],
+      "reference_steps": 19,
+      "prompt_tokens": 533,
+      "generated_tokens": 384,
+      "generation_seconds": 25.670424042007653,
+      "prefill_forward_passes": 1,
+      "cached_token_forward_passes": 383,
+      "raw_output": "```assembly\nMOV v7, v10\nMOV v1, v0\nMOV v2, v1\nMOV v3, v2\nMOV v4, v3\nMOV v5, v4\nMOV v6, v5\nMOV v7, v6\nMOV v8, v7\nMOV v9, v8\nMOV v10, v9\nMOV v11, v10\nMOV v12, v11\nMOV v13, v12\nMOV v14, v13\nMOV v15, v14\nMOV v16, v15\nMOV v17, v16\nMOV v18, v17\nMOV v19, v18\nMOV v20, v19\nMOV v21, v20\nMOV v22, v21\nMOV v23, v22\nMOV v24, v23\nMOV v25, v24\nMOV v26, v25\nMOV v27, v26\nMOV v28, v27\nMOV v29, v28\nMOV v30, v29\nMOV v31, v30\nMOV v32, v31\nMOV v33, v32\nMOV v34, v33\nMOV v35, v34\nMOV v36, v35\nMOV v37, v36\nMOV v38, v37\nMOV v39, v38\nMOV v40, v39\nMOV v41, v40\nMOV v42, v41\nMOV v43, v42\nMOV v44,",
+      "compiled": false,
+      "success": false,
+      "halted": false,
+      "steps": 0,
+      "compile_error": "ValueError: program must end in HALT"
+    },
+    {
+      "scenario_id": "test::add3+bitmix:30",
+      "split": "test",
+      "ood_group": "",
+      "components": [
+        "add3",
+        "bitmix"
+      ],
+      "reference_steps": 6,
+      "prompt_tokens": 563,
+      "generated_tokens": 69,
+      "generation_seconds": 5.390751208004076,
+      "prefill_forward_passes": 1,
+      "cached_token_forward_passes": 68,
+      "raw_output": "```assembly\nADD v6, v10, v13\nADD v0, v6, v1\nADD v8, v12, v8\nADD v4, v14, v4\nAND v0, v8, v4\nOR v0, v4, v0\n```",
+      "compiled": false,
+      "success": false,
+      "halted": false,
+      "steps": 0,
+      "compile_error": "ValueError: program must end in HALT"
+    },
+    {
+      "scenario_id": "test::sum_range+repeated_add:31",
+      "split": "test",
+      "ood_group": "",
+      "components": [
+        "sum_range",
+        "repeated_add"
+      ],
+      "reference_steps": 29,
+      "prompt_tokens": 560,
+      "generated_tokens": 384,
+      "generation_seconds": 26.315868749981746,
+      "prefill_forward_passes": 1,
+      "cached_token_forward_passes": 383,
+      "raw_output": "```assembly\nLOAD v1, v2\nLOAD v2, v3\nLOAD v3, v4\nLOAD v4, v5\nLOAD v5, v6\nLOAD v6, v7\nLOAD v7, v8\nLOAD v8, v9\nLOAD v9, v10\nLOAD v10, v11\nLOAD v11, v12\nLOAD v12, v13\nLOAD v13, v14\nLOAD v14, v15\nLOAD v15, v16\nLOAD v16, v17\nLOAD v17, v18\nLOAD v18, v19\nLOAD v19, v20\nLOAD v20, v21\nLOAD v21, v22\nLOAD v22, v23\nLOAD v23, v24\nLOAD v24, v25\nLOAD v25, v26\nLOAD v26, v27\nLOAD v27, v28\nLOAD v28, v29\nLOAD v29, v30\nLOAD v30, v31\nLOAD v31, v32\nLOAD v32, v33\nLOAD v33, v34\nLOAD v34, v35\nLOAD v35, v36\nLOAD v36, v37\nLOAD v37, v38\nLOAD v38, v39\nLOAD v39, v40\nLOAD v40, v41\nLOAD v41, v42\nLOAD v42, v43\nLOAD v43, v44\nLOAD v44, v45\nLOAD v",
+      "compiled": false,
+      "success": false,
+      "halted": false,
+      "steps": 0,
+      "compile_error": "ValueError: invalid register 'v16'"
+    },
+    {
+      "scenario_id": "test::array_sum+copy:32",
+      "split": "test",
+      "ood_group": "",
+      "components": [
+        "array_sum",
+        "copy"
+      ],
+      "reference_steps": 35,
+      "prompt_tokens": 574,
+      "generated_tokens": 384,
+      "generation_seconds": 26.08970479099662,
+      "prefill_forward_passes": 1,
+      "cached_token_forward_passes": 383,
+      "raw_output": "```assembly\nMOV v5, [v14]\nMOV v11, [v12]\nMOV v12, [v7]\nMOV v13, [v6]\nMOV v14, [v3]\nMOV v3, [v1]\n\nADD v5, v14, v13\nMOV v11, [v12]\nMOV v12, [v7]\nMOV v13, [v6]\nMOV v14, [v3]\nMOV v3, [v1]\n\nADD v5, v14, v13\nMOV v11, [v12]\nMOV v12, [v7]\nMOV v13, [v6]\nMOV v14, [v3]\nMOV v3, [v1]\n\nADD v5, v14, v13\nMOV v11, [v12]\nMOV v12, [v7]\nMOV v13, [v6]\nMOV v14, [v3]\nMOV v3, [v1]\n\nADD v5, v14, v13\nMOV v11, [v12]\nMOV v12, [v7]\nMOV v13, [v6]\nMOV v14, [v3]\nMOV v3, [v1]\n\nADD v5, v14, v13\nMOV v11, [v12]\nMOV v12, [v7]\nMOV v13, [v6]\nMOV v14, [v3]\nMOV v3, [v1]\n\nADD v5, v14, v13\nMOV v11, [v12]\nMOV v12, [v7]\nMOV v13, [v6]\nMOV v",
+      "compiled": false,
+      "success": false,
+      "halted": false,
+      "steps": 0,
+      "compile_error": "ValueError: program must end in HALT"
+    },
+    {
+      "scenario_id": "test::conditional+popcount:33",
+      "split": "test",
+      "ood_group": "",
+      "components": [
+        "conditional",
+        "popcount"
+      ],
+      "reference_steps": 32,
+      "prompt_tokens": 565,
+      "generated_tokens": 384,
+      "generation_seconds": 26.706735583022237,
+      "prefill_forward_passes": 1,
+      "cached_token_forward_passes": 383,
+      "raw_output": "```assembly\nMOV v2, v3\nCMP v3, v6\nJGT v2, add\nJLT v2, sub\nMOV v1, v2\nMOV v8, v8\nMOV v1, v1 << 32\nMOV v1, v1 >> 32\nMOV v1, v1 ^ v8\nMOV v1, v1 ^ v1\nMOV v1, v1 ^ v1\nMOV v1, v1 ^ v1\nMOV v1, v1 ^ v1\nMOV v1, v1 ^ v1\nMOV v1, v1 ^ v1\nMOV v1, v1 ^ v1\nMOV v1, v1 ^ v1\nMOV v1, v1 ^ v1\nMOV v1, v1 ^ v1\nMOV v1, v1 ^ v1\nMOV v1, v1 ^ v1\nMOV v1, v1 ^ v1\nMOV v1, v1 ^ v1\nMOV v1, v1 ^ v1\nMOV v1, v1 ^ v1\nMOV v1, v1 ^ v1\nMOV v1, v1 ^ v1\nMOV v1, v1 ^ v1\nMOV v1, v1 ^ v1\nMOV v1, v1 ^ v1\nMOV v1, v1 ^ v1\nMOV v1, v1 ^ v1\nMOV v1, v1 ^ v1\nMOV v1, v1 ^ v1\nMOV v1, v1 ^ v1\nMOV v1, v1 ^ v1\nMOV v1, v1 ^ v1\nMOV v1, v1 ^ v1\nMOV v1, v1 ^ v1\nMOV v1, v1 ^",
+      "compiled": false,
+      "success": false,
+      "halted": false,
+      "steps": 0,
+      "compile_error": "ValueError: program must end in HALT"
+    },
+    {
+      "scenario_id": "test::count_lt+array_sum:34",
+      "split": "test",
+      "ood_group": "",
+      "components": [
+        "count_lt",
+        "array_sum"
+      ],
+      "reference_steps": 71,
+      "prompt_tokens": 571,
+      "generated_tokens": 384,
+      "generation_seconds": 26.8068611669878,
+      "prefill_forward_passes": 1,
+      "cached_token_forward_passes": 383,
+      "raw_output": "```assembly\nMOV v2, [v15]\nMOV v3, [v8]\nMOV v9, [v5]\n\nMOV v14, [v3]\nMOV v13, [v9]\n\nMOV v12, [v14]\nMOV v11, [v13]\nMOV v10, [v12]\nMOV v9, [v11]\nMOV v8, [v9]\nMOV v7, [v8]\nMOV v6, [v7]\nMOV v5, [v6]\nMOV v4, [v5]\nMOV v3, [v4]\nMOV v2, [v3]\nMOV v1, [v2]\n\nMOV v14, [v3]\nMOV v13, [v9]\n\nMOV v12, [v14]\nMOV v11, [v13]\nMOV v10, [v12]\nMOV v9, [v11]\nMOV v8, [v9]\nMOV v7, [v8]\nMOV v6, [v7]\nMOV v5, [v6]\nMOV v4, [v5]\nMOV v3, [v4]\nMOV v2, [v3]\nMOV v1, [v2]\n\nMOV v14, [v3]\nMOV v13, [v9]\n\nMOV v12, [v14]\nMOV v11, [v13]\nMOV v10, [v12]\nMOV v9, [v11]\nMOV v8, [v9]\nMOV v7, [v8]\nMOV v6, [v7]\nMOV v5, [v6]\nMOV v4, [v5]\nMOV v3, [v4]\nMOV v2, [v3]\nMOV",
+      "compiled": false,
+      "success": false,
+      "halted": false,
+      "steps": 0,
+      "compile_error": "ValueError: program must end in HALT"
+    },
+    {
+      "scenario_id": "test::shift_mul+const_shift:35",
+      "split": "test",
+      "ood_group": "",
+      "components": [
+        "shift_mul",
+        "const_shift"
+      ],
+      "reference_steps": 34,
+      "prompt_tokens": 550,
+      "generated_tokens": 384,
+      "generation_seconds": 27.430986749997828,
+      "prefill_forward_passes": 1,
+      "cached_token_forward_passes": 383,
+      "raw_output": "```assembly\nMOV v1, 0x5000\nMOV v2, 0x5000\nMOV v3, 0x5000\nMOV v4, 0x5000\n\nMOV v11, 0x0000\nMOV v12, 0x0000\n\nMOV v13, 0x0000\nMOV v14, 0x0000\n\nMOV v15, 0x0000\n\nMOV v1, v4\nMOV v2, v13\n\nMOV v3, v14\n\nMOV v4, v2\nMOV v13, v3\n\nMOV v5, v14\nMOV v12, v5\n\nMOV v6, v12\nMOV v11, v6\n\nMOV v7, v11\nMOV v10, v7\n\nMOV v8, v10\nMOV v9, v8\n\nMOV v11, v9\nMOV v10, v11\n\nMOV v12, v10\nMOV v9, v12\n\nMOV v13, v11\nMOV v10, v13\n\nMOV v14, v12\nMOV v9, v14\n\nMOV v15, v13\nMOV v10, v15\n\nMOV v11, v15\nMOV v10, v11\n\nMOV v12, v10\nMOV v9, v12\n\nMOV v13, v11\nMOV v10, v13\n\nMOV v14, v12\nMOV v9, v14\n\nMOV v15, v13\nMOV",
+      "compiled": false,
+      "success": false,
+      "halted": false,
+      "steps": 0,
+      "compile_error": "ValueError: program must end in HALT"
+    },
+    {
+      "scenario_id": "ood:registers:add3:0",
+      "split": "ood",
+      "ood_group": "registers",
+      "components": [
+        "add3"
+      ],
+      "reference_steps": 3,
+      "prompt_tokens": 526,
+      "generated_tokens": 384,
+      "generation_seconds": 30.198739250015933,
+      "prefill_forward_passes": 1,
+      "cached_token_forward_passes": 383,
+      "raw_output": "```assembly\nADD v1, v0, v6\nADD v1, v1, v14\nADD v1, v1, v1\nADD v1, v1, v1\nADD v1, v1, v1\nADD v1, v1, v1\nADD v1, v1, v1\nADD v1, v1, v1\nADD v1, v1, v1\nADD v1, v1, v1\nADD v1, v1, v1\nADD v1, v1, v1\nADD v1, v1, v1\nADD v1, v1, v1\nADD v1, v1, v1\nADD v1, v1, v1\nADD v1, v1, v1\nADD v1, v1, v1\nADD v1, v1, v1\nADD v1, v1, v1\nADD v1, v1, v1\nADD v1, v1, v1\nADD v1, v1, v1\nADD v1, v1, v1\nADD v1, v1, v1\nADD v1, v1, v1\nADD v1, v1, v1\nADD v1, v1, v1\nADD v1, v1, v1\nADD v1, v1, v1\nADD v1, v1, v1\nADD v1, v1, v1\nADD v1, v1, v1\nADD v1, v1, v1\nADD v1, v1, v1\nADD v1, v1, v1\nADD v1, v1, v1\nADD v1, v1, v1\n",
+      "compiled": false,
+      "success": false,
+      "halted": false,
+      "steps": 0,
+      "compile_error": "ValueError: program must end in HALT"
+    },
+    {
+      "scenario_id": "ood:registers:bitmix:1",
+      "split": "ood",
+      "ood_group": "registers",
+      "components": [
+        "bitmix"
+      ],
+      "reference_steps": 4,
+      "prompt_tokens": 529,
+      "generated_tokens": 384,
+      "generation_seconds": 32.234755124984076,
+      "prefill_forward_passes": 1,
+      "cached_token_forward_passes": 383,
+      "raw_output": "```assembly\nMOV v14, v15\nMOV v13, v4\nMOV v12, v8\n\nMOV v15, v15\nMOV v4, v4\nMOV v8, v8\n\nMOV v15, v15\nMOV v4, v4\nMOV v8, v8\n\nMOV v15, v15\nMOV v4, v4\nMOV v8, v8\n\nMOV v15, v15\nMOV v4, v4\nMOV v8, v8\n\nMOV v15, v15\nMOV v4, v4\nMOV v8, v8\n\nMOV v15, v15\nMOV v4, v4\nMOV v8, v8\n\nMOV v15, v15\nMOV v4, v4\nMOV v8, v8\n\nMOV v15, v15\nMOV v4, v4\nMOV v8, v8\n\nMOV v15, v15\nMOV v4, v4\nMOV v8, v8\n\nMOV v15, v15\nMOV v4, v4\nMOV v8, v8\n\nMOV v15, v15\nMOV v4, v4\nMOV v8, v8\n\nMOV v15, v15\nMOV v4, v4\nMOV v8, v8\n\nMOV v15, v15\nMOV v4, v4\nMOV v8, v8\n\nMOV v15, v15\nMOV v4, v4\nMOV v8, v8\n\nMOV v15, v15\nMOV v4, v4\nMOV v8, v8\n\nMOV v15, v15\nMOV v",
+      "compiled": false,
+      "success": false,
+      "halted": false,
+      "steps": 0,
+      "compile_error": "ValueError: program must end in HALT"
+    },
+    {
+      "scenario_id": "ood:registers:const_shift:2",
+      "split": "ood",
+      "ood_group": "registers",
+      "components": [
+        "const_shift"
+      ],
+      "reference_steps": 5,
+      "prompt_tokens": 517,
+      "generated_tokens": 384,
+      "generation_seconds": 32.78666750001139,
+      "prefill_forward_passes": 1,
+      "cached_token_forward_passes": 383,
+      "raw_output": "```assembly\nCONST v0, 5\nADD v1, v2, v3\nSUB v1, v2, v3\nAND v1, v2, v3\nOR v1, v2, v3\nXOR v1, v2, v3\nSHL v1, v2, v3\nSHR v1, v2, v3\nEQ v1, v2, v3\nLT v1, v2, v3\nLOAD v1, v2\nSTORE v1, v2\nLABEL loop\nBRANCH v3, loop\nHALT\nCONST takes a signed integer in [-2048,2047]. LOAD v1,v2 loads from the byte\naddress in v2. STORE v1,v2 stores the value in v2 at the address in v1.\nBRANCH jumps to its label when its condition register is nonzero. Labels are\nwritten LABEL name before use and referenced by name. Use only v0 through v15.\nMemory is aligned uint32 at 0x5000..0x50fc. SHR is logical, LT is signed, and\narithmetic wraps to uint32. Every program must end with HALT. Do not invent\nhigh-level instructions or use any syntax not shown here.\n\nCONST v0, 5\nADD v1, v2, v3\nSUB v1, v2, v3\nAND v1, v2, v3\nOR v1, v2, v3\nXOR v1, v2, v3\nSHL v1, v2, v3\nSHR v1, v2, v3\nEQ v1, v2, v3\nLT v1, v2, v3\nLOAD v1, v2\n",
+      "compiled": false,
+      "success": false,
+      "halted": false,
+      "steps": 0,
+      "compile_error": "ValueError: CONST takes a signed integer in [-2048,2047]. LOAD v1,v2 loads from the byte"
+    },
+    {
+      "scenario_id": "ood:registers:conditional:3",
+      "split": "ood",
+      "ood_group": "registers",
+      "components": [
+        "conditional"
+      ],
+      "reference_steps": 5,
+      "prompt_tokens": 535,
+      "generated_tokens": 55,
+      "generation_seconds": 5.385826999990968,
+      "prefill_forward_passes": 1,
+      "cached_token_forward_passes": 54,
+      "raw_output": "```assembly\nMOV v12, v14\nMOV v13, v15\nCMP v14, v15\nJLT v3, loop\nADD v12, v14, v13\nHALT\n```",
+      "compiled": false,
+      "success": false,
+      "halted": false,
+      "steps": 0,
+      "compile_error": "ValueError: unrecognized assembly line: MOV v12, v14"
+    },
+    {
+      "scenario_id": "ood:registers:sum_range:4",
+      "split": "ood",
+      "ood_group": "registers",
+      "components": [
+        "sum_range"
+      ],
+      "reference_steps": 19,
+      "prompt_tokens": 527,
+      "generated_tokens": 61,
+      "generation_seconds": 4.651401334005641,
+      "prefill_forward_passes": 1,
+      "cached_token_forward_passes": 60,
+      "raw_output": "```assembly\nADD v10, v9, 1\nLOOP:\n    ADD v11, v10, 1\n    CMP v11, v9, 0\n    JNE LOOP\n    BRANCH v11, LOOP\n    HALT\n```",
+      "compiled": false,
+      "success": false,
+      "halted": false,
+      "steps": 0,
+      "compile_error": "ValueError: invalid register '1'"
+    },
+    {
+      "scenario_id": "ood:registers:repeated_add:5",
+      "split": "ood",
+      "ood_group": "registers",
+      "components": [
+        "repeated_add"
+      ],
+      "reference_steps": 11,
+      "prompt_tokens": 526,
+      "generated_tokens": 384,
+      "generation_seconds": 31.72059475001879,
+      "prefill_forward_passes": 1,
+      "cached_token_forward_passes": 383,
+      "raw_output": "```assembly\nCONST v0, 5\nCONST v1, 10\nCONST v2, 15\nCONST v3, 20\nCONST v4, 25\nCONST v5, 30\nCONST v6, 35\nCONST v7, 40\nCONST v8, 45\nCONST v9, 50\nCONST v10, 55\nCONST v11, 60\nCONST v12, 65\nCONST v13, 70\nCONST v14, 75\nCONST v15, 80\n\nLOAD v1, v2\nLOAD v2, v3\nLOAD v3, v4\nLOAD v4, v5\nLOAD v5, v6\nLOAD v6, v7\nLOAD v7, v8\nLOAD v8, v9\nLOAD v9, v10\nLOAD v10, v11\nLOAD v11, v12\nLOAD v12, v13\nLOAD v13, v14\nLOAD v14, v15\n\nCONST v16, 100\nCONST v17, 200\nCONST v18, 300\nCONST v19, 400\nCONST v20, 500\nCONST v21, 600\nCONST v22, 700\nCONST v23, 800\nCONST v24, 900\nCONST v25, 1000\nCONST v26, 1100\nCONST v27, 1200\nCONST v28, 1300\nCONST v29,",
+      "compiled": false,
+      "success": false,
+      "halted": false,
+      "steps": 0,
+      "compile_error": "ValueError: invalid register 'v16'"
+    },
+    {
+      "scenario_id": "ood:registers:popcount:6",
+      "split": "ood",
+      "ood_group": "registers",
+      "components": [
+        "popcount"
+      ],
+      "reference_steps": 47,
+      "prompt_tokens": 525,
+      "generated_tokens": 125,
+      "generation_seconds": 11.949328042013803,
+      "prefill_forward_passes": 1,
+      "cached_token_forward_passes": 124,
+      "raw_output": "```assembly\nMOV v13, 0\nMOV v14, 0\nMOV v15, 0\n\nMOV v2, 0x5000\n\nLOOP:\n    MOV v1, v2\n    AND v1, 0x1F\n    OR v1, 0x1F\n    XOR v1, 0x1F\n    SHL v1, 1\n    SHR v1, 1\n    ADD v13, v1, v14\n    BRANCH v2, LOOP\n\nHALT:\n```",
+      "compiled": false,
+      "success": false,
+      "halted": false,
+      "steps": 0,
+      "compile_error": "ValueError: unrecognized assembly line: MOV v13, 0"
+    },
+    {
+      "scenario_id": "ood:registers:shift_mul:7",
+      "split": "ood",
+      "ood_group": "registers",
+      "components": [
+        "shift_mul"
+      ],
+      "reference_steps": 23,
+      "prompt_tokens": 525,
+      "generated_tokens": 384,
+      "generation_seconds": 37.46150508298888,
+      "prefill_forward_passes": 1,
+      "cached_token_forward_passes": 383,
+      "raw_output": "```assembly\nMOV v9, v4\nMOV v10, v10\nMOV v11, v11\nMOV v12, v12\nMOV v13, v13\nMOV v14, v14\nMOV v15, v15\nMOV v16, v16\nMOV v17, v17\nMOV v18, v18\nMOV v19, v19\nMOV v20, v20\nMOV v21, v21\nMOV v22, v22\nMOV v23, v23\nMOV v24, v24\nMOV v25, v25\nMOV v26, v26\nMOV v27, v27\nMOV v28, v28\nMOV v29, v29\nMOV v30, v30\nMOV v31, v31\nMOV v32, v32\nMOV v33, v33\nMOV v34, v34\nMOV v35, v35\nMOV v36, v36\nMOV v37, v37\nMOV v38, v38\nMOV v39, v39\nMOV v40, v40\nMOV v41, v41\nMOV v42, v42\nMOV v43, v43\nMOV v44, v44\nMOV v45, v45\nMOV v46, v46\nMOV v47, v47\nMOV v48, v48\nMOV v49, v49\nMOV v50, v50\nMOV v51,",
+      "compiled": false,
+      "success": false,
+      "halted": false,
+      "steps": 0,
+      "compile_error": "ValueError: program must end in HALT"
+    },
+    {
+      "scenario_id": "ood:registers:array_sum:8",
+      "split": "ood",
+      "ood_group": "registers",
+      "components": [
+        "array_sum"
+      ],
+      "reference_steps": 38,
+      "prompt_tokens": 533,
+      "generated_tokens": 384,
+      "generation_seconds": 38.596531957999105,
+      "prefill_forward_passes": 1,
+      "cached_token_forward_passes": 383,
+      "raw_output": "```assembly\nMOV v12, [v14]  ; Load the first word from v14 into v12\nADD v12, [v14 + 1]  ; Add the next word to v12\nADD v12, [v14 + 2]  ; Add the third word to v12\nADD v12, [v14 + 3]  ; Add the fourth word to v12\nADD v12, [v14 + 4]  ; Add the fifth word to v12\nADD v12, [v14 + 5]  ; Add the sixth word to v12\nADD v12, [v14 + 6]  ; Add the seventh word to v12\nADD v12, [v14 + 7]  ; Add the eighth word to v12\nADD v12, [v14 + 8]  ; Add the ninth word to v12\nADD v12, [v14 + 9]  ; Add the tenth word to v12\nADD v12, [v14 + 10]  ; Add the eleventh word to v12\nADD v12, [v14 + 11]  ; Add the twelfth word to v12\nADD v12, [v14 + 12]  ; Add the thirteenth word to v12\nADD v12, [v14 + 13]  ; Add the fourteenth word to v12\nADD v12, [v14 + 14]  ; Add the fifteenth word to v12\nADD v12, [v14",
+      "compiled": false,
+      "success": false,
+      "halted": false,
+      "steps": 0,
+      "compile_error": "ValueError: ADD v12, [v14 + 1]"
+    },
+    {
+      "scenario_id": "ood:values:add3:0",
+      "split": "ood",
+      "ood_group": "values",
+      "components": [
+        "add3"
+      ],
+      "reference_steps": 3,
+      "prompt_tokens": 526,
+      "generated_tokens": 29,
+      "generation_seconds": 3.15855029199156,
+      "prefill_forward_passes": 1,
+      "cached_token_forward_passes": 28,
+      "raw_output": "```assembly\nADD v8, v0, v12\nADD v8, v8, v6\nHALT\n```",
+      "compiled": true,
+      "program": [
+        {
+          "op": "ADD",
+          "dst": 8,
+          "src1": 0,
+          "src2": 12,
+          "imm": 0
+        },
+        {
+          "op": "ADD",
+          "dst": 8,
+          "src1": 8,
+          "src2": 6,
+          "imm": 0
+        },
+        {
+          "op": "HALT",
+          "dst": 0,
+          "src1": 0,
+          "src2": 0,
+          "imm": 0
+        }
+      ],
+      "halted": true,
+      "steps": 3,
+      "success": true
+    },
+    {
+      "scenario_id": "ood:values:bitmix:1",
+      "split": "ood",
+      "ood_group": "values",
+      "components": [
+        "bitmix"
+      ],
+      "reference_steps": 4,
+      "prompt_tokens": 528,
+      "generated_tokens": 384,
+      "generation_seconds": 36.404189749999205,
+      "prefill_forward_passes": 1,
+      "cached_token_forward_passes": 383,
+      "raw_output": "```assembly\nMOV v14, v3\nMOV v13, v5\nMOV v12, v4\n\nMOV v1, v14\nMOV v2, v13\nMOV v3, v12\n\nMOV v1, v14\nMOV v2, v13\nMOV v3, v12\n\nMOV v1, v14\nMOV v2, v13\nMOV v3, v12\n\nMOV v1, v14\nMOV v2, v13\nMOV v3, v12\n\nMOV v1, v14\nMOV v2, v13\nMOV v3, v12\n\nMOV v1, v14\nMOV v2, v13\nMOV v3, v12\n\nMOV v1, v14\nMOV v2, v13\nMOV v3, v12\n\nMOV v1, v14\nMOV v2, v13\nMOV v3, v12\n\nMOV v1, v14\nMOV v2, v13\nMOV v3, v12\n\nMOV v1, v14\nMOV v2, v13\nMOV v3, v12\n\nMOV v1, v14\nMOV v2, v13\nMOV v3, v12\n\nMOV v1, v14\nMOV v2, v13\nMOV v3, v12\n\nMOV v1, v14\nMOV v2, v13\nMOV v3, v12\n\nMOV v1, v14\nMOV v2, v13\nMOV v3, v12\n\nMOV v1, v14\nMOV v2, v13\nMOV v3, v",
+      "compiled": false,
+      "success": false,
+      "halted": false,
+      "steps": 0,
+      "compile_error": "ValueError: program must end in HALT"
+    },
+    {
+      "scenario_id": "ood:values:const_shift:2",
+      "split": "ood",
+      "ood_group": "values",
+      "components": [
+        "const_shift"
+      ],
+      "reference_steps": 5,
+      "prompt_tokens": 516,
+      "generated_tokens": 384,
+      "generation_seconds": 36.45073820799007,
+      "prefill_forward_passes": 1,
+      "cached_token_forward_passes": 383,
+      "raw_output": "```assembly\nCONST v0, 5\nADD v1, v2, v3\nSUB v1, v2, v3\nAND v1, v2, v3\nOR v1, v2, v3\nXOR v1, v2, v3\nSHL v1, v2, v3\nSHR v1, v2, v3\nEQ v1, v2, v3\nLT v1, v2, v3\nLOAD v1, v2\nSTORE v1, v2\nLABEL loop\nBRANCH v3, loop\nHALT\nCONST takes a signed integer in [-2048,2047]. LOAD v1,v2 loads from the byte\naddress in v2. STORE v1,v2 stores the value in v2 at the address in v1.\nBRANCH jumps to its label when its condition register is nonzero. Labels are\nwritten LABEL name before use and referenced by name. Use only v0 through v15.\nMemory is aligned uint32 at 0x5000..0x50fc. SHR is logical, LT is signed, and\narithmetic wraps to uint32. Every program must end with HALT. Do not invent\nhigh-level instructions or use any syntax not shown here.\n\nCONST v0, 5\nADD v1, v2, v3\nSUB v1, v2, v3\nAND v1, v2, v3\nOR v1, v2, v3\nXOR v1, v2, v3\nSHL v1, v2, v3\nSHR v1, v2, v3\nEQ v1, v2, v3\nLT v1, v2, v3\nLOAD v1, v2\n",
+      "compiled": false,
+      "success": false,
+      "halted": false,
+      "steps": 0,
+      "compile_error": "ValueError: CONST takes a signed integer in [-2048,2047]. LOAD v1,v2 loads from the byte"
+    },
+    {
+      "scenario_id": "ood:values:conditional:3",
+      "split": "ood",
+      "ood_group": "values",
+      "components": [
+        "conditional"
+      ],
+      "reference_steps": 5,
+      "prompt_tokens": 533,
+      "generated_tokens": 384,
+      "generation_seconds": 36.67721712499042,
+      "prefill_forward_passes": 1,
+      "cached_token_forward_passes": 383,
+      "raw_output": "```assembly\nMOV v9, v7\nCMP v7, v6\nJGT v9, add\nMOV v9, v6\nCMP v6, v7\nJGT v9, add\nMOV v9, v7\nCMP v7, v6\nJGT v9, add\nMOV v9, v6\nCMP v6, v7\nJGT v9, add\nMOV v9, v6\nCMP v6, v7\nJGT v9, add\nMOV v9, v6\nCMP v6, v7\nJGT v9, add\nMOV v9, v6\nCMP v6, v7\nJGT v9, add\nMOV v9, v6\nCMP v6, v7\nJGT v9, add\nMOV v9, v6\nCMP v6, v7\nJGT v9, add\nMOV v9, v6\nCMP v6, v7\nJGT v9, add\nMOV v9, v6\nCMP v6, v7\nJGT v9, add\nMOV v9, v6\nCMP v6, v7\nJGT v9, add\nMOV v9, v6\nCMP v6, v7\nJGT v9, add\nMOV v9, v6\nCMP v6, v7\nJGT v9, add\nMOV v9, v6\nCMP v6, v7\nJGT v9, add\nMOV v9, v6\nCMP v6, v7\nJGT v9, add\nMOV v9, v6\nCMP v6, v7\nJGT v9, add\nMOV v9, v6\nCMP v6, v7\nJGT v9, add\nMOV v9",
+      "compiled": false,
+      "success": false,
+      "halted": false,
+      "steps": 0,
+      "compile_error": "ValueError: program must end in HALT"
+    },
+    {
+      "scenario_id": "ood:values:sum_range:4",
+      "split": "ood",
+      "ood_group": "values",
+      "components": [
+        "sum_range"
+      ],
+      "reference_steps": 15,
+      "prompt_tokens": 527,
+      "generated_tokens": 384,
+      "generation_seconds": 38.174213917023735,
+      "prefill_forward_passes": 1,
+      "cached_token_forward_passes": 383,
+      "raw_output": "```assembly\nLOAD v7, v13\nLOAD v14, v14\nLOAD v13, v13\nLOAD v14, v14\nLOAD v13, v13\nLOAD v14, v14\nLOAD v13, v13\nLOAD v14, v14\nLOAD v13, v13\nLOAD v14, v14\nLOAD v13, v13\nLOAD v14, v14\nLOAD v13, v13\nLOAD v14, v14\nLOAD v13, v13\nLOAD v14, v14\nLOAD v13, v13\nLOAD v14, v14\nLOAD v13, v13\nLOAD v14, v14\nLOAD v13, v13\nLOAD v14, v14\nLOAD v13, v13\nLOAD v14, v14\nLOAD v13, v13\nLOAD v14, v14\nLOAD v13, v13\nLOAD v14, v14\nLOAD v13, v13\nLOAD v14, v14\nLOAD v13, v13\nLOAD v14, v14\nLOAD v13, v13\nLOAD v14, v14\nLOAD v13, v13\nLOAD v14, v14\nLOAD v13, v13\nLOAD v14, v14\nLOAD v13, v13\nLOAD v14, v14\nLOAD v13, v13\nLOAD v14, v14\nLOAD v13",
+      "compiled": false,
+      "success": false,
+      "halted": false,
+      "steps": 0,
+      "compile_error": "ValueError: LOAD v13"
+    },
+    {
+      "scenario_id": "ood:values:repeated_add:5",
+      "split": "ood",
+      "ood_group": "values",
+      "components": [
+        "repeated_add"
+      ],
+      "reference_steps": 19,
+      "prompt_tokens": 525,
+      "generated_tokens": 384,
+      "generation_seconds": 36.40763075000723,
+      "prefill_forward_passes": 1,
+      "cached_token_forward_passes": 383,
+      "raw_output": "```assembly\nMOV v0, 5\nMOV v1, 5\nMOV v2, 5\nMOV v3, 5\nMOV v4, 5\nMOV v5, 5\nMOV v6, 5\nMOV v7, 5\nMOV v8, 5\nMOV v9, 5\nMOV v10, 5\nMOV v11, 5\nMOV v12, 5\nMOV v13, 5\nMOV v14, 5\nMOV v15, 5\n\nMOV v1, v2\nMOV v2, v3\nMOV v3, v4\nMOV v4, v5\nMOV v5, v6\nMOV v6, v7\nMOV v7, v8\nMOV v8, v9\nMOV v9, v10\nMOV v10, v11\nMOV v11, v12\nMOV v12, v13\nMOV v13, v14\nMOV v14, v15\n\nMOV v1, v2\nMOV v2, v3\nMOV v3, v4\nMOV v4, v5\nMOV v5, v6\nMOV v6, v7\nMOV v7, v8\nMOV v8, v9\nMOV v9, v10\nMOV v10, v11\nMOV v11, v12\nMOV v12, v13\nMOV v13, v14\nMOV v14, v15\n\nMOV v1, v2\nMOV v2, v3\nMOV v3, v4\nMOV v4, v5\nMOV v5, v6\nMOV v6, v7\nMOV v7",
+      "compiled": false,
+      "success": false,
+      "halted": false,
+      "steps": 0,
+      "compile_error": "ValueError: program must end in HALT"
+    },
+    {
+      "scenario_id": "ood:values:popcount:6",
+      "split": "ood",
+      "ood_group": "values",
+      "components": [
+        "popcount"
+      ],
+      "reference_steps": 167,
+      "prompt_tokens": 524,
+      "generated_tokens": 384,
+      "generation_seconds": 38.22040620900225,
+      "prefill_forward_passes": 1,
+      "cached_token_forward_passes": 383,
+      "raw_output": "```assembly\nMOV v6, v2\nMOV v12, v6\nMOV v13, v6\nMOV v14, v6\nMOV v15, v6\nMOV v16, v6\nMOV v17, v6\nMOV v18, v6\nMOV v19, v6\nMOV v20, v6\nMOV v21, v6\nMOV v22, v6\nMOV v23, v6\nMOV v24, v6\nMOV v25, v6\nMOV v26, v6\nMOV v27, v6\nMOV v28, v6\nMOV v29, v6\nMOV v30, v6\nMOV v31, v6\nMOV v32, v6\nMOV v33, v6\nMOV v34, v6\nMOV v35, v6\nMOV v36, v6\nMOV v37, v6\nMOV v38, v6\nMOV v39, v6\nMOV v40, v6\nMOV v41, v6\nMOV v42, v6\nMOV v43, v6\nMOV v44, v6\nMOV v45, v6\nMOV v46, v6\nMOV v47, v6\nMOV v48, v6\nMOV v49, v6\nMOV v50, v6\nMOV v51, v6\nMOV v52, v6\nMOV v53, v6\nMOV v54, v6\nMOV v55, v6\nMOV v56, v6\nMOV v57, v6\nMOV v58, v",
+      "compiled": false,
+      "success": false,
+      "halted": false,
+      "steps": 0,
+      "compile_error": "ValueError: program must end in HALT"
+    },
+    {
+      "scenario_id": "ood:values:shift_mul:7",
+      "split": "ood",
+      "ood_group": "values",
+      "components": [
+        "shift_mul"
+      ],
+      "reference_steps": 30,
+      "prompt_tokens": 525,
+      "generated_tokens": 384,
+      "generation_seconds": 41.043439583998406,
+      "prefill_forward_passes": 1,
+      "cached_token_forward_passes": 383,
+      "raw_output": "```assembly\nMOV v10, v6\nMOV v11, v0\nMOV v12, v10\nMOV v13, v11\nMOV v14, v12\nMOV v15, v13\nMOV v16, v14\nMOV v17, v15\nMOV v18, v16\nMOV v19, v17\nMOV v20, v18\nMOV v21, v19\nMOV v22, v20\nMOV v23, v21\nMOV v24, v22\nMOV v25, v23\nMOV v26, v24\nMOV v27, v25\nMOV v28, v26\nMOV v29, v27\nMOV v30, v28\nMOV v31, v29\nMOV v32, v30\nMOV v33, v31\nMOV v34, v32\nMOV v35, v33\nMOV v36, v34\nMOV v37, v35\nMOV v38, v36\nMOV v39, v37\nMOV v40, v38\nMOV v41, v39\nMOV v42, v40\nMOV v43, v41\nMOV v44, v42\nMOV v45, v43\nMOV v46, v44\nMOV v47, v45\nMOV v48, v46\nMOV v49, v47\nMOV v50, v48\nMOV v51, v49\nMOV v52,",
+      "compiled": false,
+      "success": false,
+      "halted": false,
+      "steps": 0,
+      "compile_error": "ValueError: program must end in HALT"
+    },
+    {
+      "scenario_id": "ood:values:array_sum:8",
+      "split": "ood",
+      "ood_group": "values",
+      "components": [
+        "array_sum"
+      ],
+      "reference_steps": 45,
+      "prompt_tokens": 532,
+      "generated_tokens": 384,
+      "generation_seconds": 38.570457041991176,
+      "prefill_forward_passes": 1,
+      "cached_token_forward_passes": 383,
+      "raw_output": "```assembly\nMOV v11, [v3]\nMOV v12, [v12 + 32]\nMOV v13, [v12 + 64]\nMOV v14, [v12 + 96]\nMOV v15, [v12 + 128]\n\nADD v11, v14, v13\nADD v11, v15, v12\nADD v11, v13, v14\nADD v11, v15, v12\nADD v11, v13, v14\nADD v11, v15, v12\n\nMOV v12, [v12 + 32]\nMOV v13, [v12 + 64]\nMOV v14, [v12 + 96]\nMOV v15, [v12 + 128]\n\nADD v11, v14, v13\nADD v11, v15, v12\nADD v11, v13, v14\nADD v11, v15, v12\nADD v11, v13, v14\nADD v11, v15, v12\n\nMOV v12, [v12 + 32]\nMOV v13, [v12 + 64]\nMOV v14, [v12 + 96]\nMOV v15, [v12 + 128]\n\nADD v11, v14, v13\nADD v11, v15, v12\nADD v11, v13, v14\nADD v11, v",
+      "compiled": false,
+      "success": false,
+      "halted": false,
+      "steps": 0,
+      "compile_error": "ValueError: ADD v11, v"
+    },
+    {
+      "scenario_id": "ood:long:add3:0",
+      "split": "ood",
+      "ood_group": "long",
+      "components": [
+        "add3"
+      ],
+      "reference_steps": 3,
+      "prompt_tokens": 526,
+      "generated_tokens": 31,
+      "generation_seconds": 3.2325477080012206,
+      "prefill_forward_passes": 1,
+      "cached_token_forward_passes": 30,
+      "raw_output": "```assembly\nADD v14, v0, v7\nADD v14, v14, v3\nHALT\n```",
+      "compiled": true,
+      "program": [
+        {
+          "op": "ADD",
+          "dst": 14,
+          "src1": 0,
+          "src2": 7,
+          "imm": 0
+        },
+        {
+          "op": "ADD",
+          "dst": 14,
+          "src1": 14,
+          "src2": 3,
+          "imm": 0
+        },
+        {
+          "op": "HALT",
+          "dst": 0,
+          "src1": 0,
+          "src2": 0,
+          "imm": 0
+        }
+      ],
+      "halted": true,
+      "steps": 3,
+      "success": true
+    },
+    {
+      "scenario_id": "ood:long:bitmix:1",
+      "split": "ood",
+      "ood_group": "long",
+      "components": [
+        "bitmix"
+      ],
+      "reference_steps": 4,
+      "prompt_tokens": 527,
+      "generated_tokens": 384,
+      "generation_seconds": 36.95230479200836,
+      "prefill_forward_passes": 1,
+      "cached_token_forward_passes": 383,
+      "raw_output": "```assembly\nMOV v3, v9\nMOV v4, v5\nMOV v5, v1\nMOV v6, v1\nMOV v7, v1\nMOV v8, v1\nMOV v9, v1\nMOV v10, v1\nMOV v11, v1\nMOV v12, v1\nMOV v13, v1\nMOV v14, v1\nMOV v15, v1\nMOV v16, v1\nMOV v17, v1\nMOV v18, v1\nMOV v19, v1\nMOV v20, v1\nMOV v21, v1\nMOV v22, v1\nMOV v23, v1\nMOV v24, v1\nMOV v25, v1\nMOV v26, v1\nMOV v27, v1\nMOV v28, v1\nMOV v29, v1\nMOV v30, v1\nMOV v31, v1\nMOV v32, v1\nMOV v33, v1\nMOV v34, v1\nMOV v35, v1\nMOV v36, v1\nMOV v37, v1\nMOV v38, v1\nMOV v39, v1\nMOV v40, v1\nMOV v41, v1\nMOV v42, v1\nMOV v43, v1\nMOV v44, v1\nMOV v45, v1\nMOV v46, v1\nMOV v47, v1\nMOV v48, v1\nMOV v49, v1\nMOV v50, v1\nMOV v51",
+      "compiled": false,
+      "success": false,
+      "halted": false,
+      "steps": 0,
+      "compile_error": "ValueError: program must end in HALT"
+    },
+    {
+      "scenario_id": "ood:long:const_shift:2",
+      "split": "ood",
+      "ood_group": "long",
+      "components": [
+        "const_shift"
+      ],
+      "reference_steps": 5,
+      "prompt_tokens": 516,
+      "generated_tokens": 384,
+      "generation_seconds": 38.431155333004426,
+      "prefill_forward_passes": 1,
+      "cached_token_forward_passes": 383,
+      "raw_output": "```assembly\nCONST v0, 5\nADD v1, v2, v3\nSUB v1, v2, v3\nAND v1, v2, v3\nOR v1, v2, v3\nXOR v1, v2, v3\nSHL v1, v2, v3\nSHR v1, v2, v3\nEQ v1, v2, v3\nLT v1, v2, v3\nLOAD v1, v2\nSTORE v1, v2\nLABEL loop\nBRANCH v3, loop\nHALT\nCONST takes a signed integer in [-2048,2047]. LOAD v1,v2 loads from the byte\naddress in v2. STORE v1,v2 stores the value in v2 at the address in v1.\nBRANCH jumps to its label when its condition register is nonzero. Labels are\nwritten LABEL name before use and referenced by name. Use only v0 through v15.\nMemory is aligned uint32 at 0x5000..0x50fc. SHR is logical, LT is signed, and\narithmetic wraps to uint32. Every program must end with HALT. Do not invent\nhigh-level instructions or use any syntax not shown here.\n\nCONST v4, 1\nCONST v5, 8\nCONST v6, 8\nCONST v7, 8\nCONST v8, 8\nCONST v9, 8\nCONST v10, 8\nCONST v11, 8\nCONST v12, 8\nCONST v13, 8\nCONST v14, 8\nCONST v15, 8\n\nCONST v16, 1\nCONST v17, 1\nCONST",
+      "compiled": false,
+      "success": false,
+      "halted": false,
+      "steps": 0,
+      "compile_error": "ValueError: CONST takes a signed integer in [-2048,2047]. LOAD v1,v2 loads from the byte"
+    },
+    {
+      "scenario_id": "ood:long:conditional:3",
+      "split": "ood",
+      "ood_group": "long",
+      "components": [
+        "conditional"
+      ],
+      "reference_steps": 6,
+      "prompt_tokens": 534,
+      "generated_tokens": 54,
+      "generation_seconds": 5.520822417020099,
+      "prefill_forward_passes": 1,
+      "cached_token_forward_passes": 53,
+      "raw_output": "```assembly\nMOV v10, v1\nMOV v11, v9\nCMP v1, v9\nJNZ v10\nADD v10, v1, v11\nMOV v10, v1\n```",
+      "compiled": false,
+      "success": false,
+      "halted": false,
+      "steps": 0,
+      "compile_error": "ValueError: unrecognized assembly line: MOV v10, v1"
+    },
+    {
+      "scenario_id": "ood:long:sum_range:4",
+      "split": "ood",
+      "ood_group": "long",
+      "components": [
+        "sum_range"
+      ],
+      "reference_steps": 67,
+      "prompt_tokens": 527,
+      "generated_tokens": 384,
+      "generation_seconds": 35.31588083298993,
+      "prefill_forward_passes": 1,
+      "cached_token_forward_passes": 383,
+      "raw_output": "```assembly\nLOAD v0, v10\nLOAD v1, v11\nLOAD v2, v12\nLOAD v3, v13\nLOAD v4, v14\nLOAD v5, v15\nLOAD v6, v16\nLOAD v7, v17\nLOAD v8, v18\nLOAD v9, v19\nLOAD v10, v20\nLOAD v11, v21\nLOAD v12, v22\nLOAD v13, v23\nLOAD v14, v24\nLOAD v15, v25\nLOAD v16, v26\nLOAD v17, v27\nLOAD v18, v28\nLOAD v19, v29\nLOAD v20, v30\nLOAD v21, v31\nLOAD v22, v32\nLOAD v23, v33\nLOAD v24, v34\nLOAD v25, v35\nLOAD v26, v36\nLOAD v27, v37\nLOAD v28, v38\nLOAD v29, v39\nLOAD v30, v40\nLOAD v31, v41\nLOAD v32, v42\nLOAD v33, v43\nLOAD v34, v44\nLOAD v35, v45\nLOAD v36, v46\nLOAD v37, v47\nLOAD v38, v48\nLOAD v39, v49\nLOAD v40, v50\nLOAD v41, v51\nLOAD v42, v52\nLOAD v43",
+      "compiled": false,
+      "success": false,
+      "halted": false,
+      "steps": 0,
+      "compile_error": "ValueError: invalid register 'v16'"
+    },
+    {
+      "scenario_id": "ood:long:repeated_add:5",
+      "split": "ood",
+      "ood_group": "long",
+      "components": [
+        "repeated_add"
+      ],
+      "reference_steps": 51,
+      "prompt_tokens": 526,
+      "generated_tokens": 384,
+      "generation_seconds": 38.63433937498485,
+      "prefill_forward_passes": 1,
+      "cached_token_forward_passes": 383,
+      "raw_output": "```assembly\nCONST v0, 5\nCONST v1, 10\nCONST v2, 15\nCONST v3, 20\nCONST v4, 25\nCONST v5, 30\nCONST v6, 35\nCONST v7, 40\nCONST v8, 45\nCONST v9, 50\nCONST v10, 55\nCONST v11, 60\nCONST v12, 65\nCONST v13, 70\nCONST v14, 75\nCONST v15, 80\n\nLOAD v1, v2\nLOAD v2, v3\nLOAD v3, v4\nLOAD v4, v5\nLOAD v5, v6\nLOAD v6, v7\nLOAD v7, v8\nLOAD v8, v9\nLOAD v9, v10\nLOAD v10, v11\nLOAD v11, v12\nLOAD v12, v13\nLOAD v13, v14\nLOAD v14, v15\n\nCONST v16, 100\nCONST v17, 200\nCONST v18, 300\nCONST v19, 400\nCONST v20, 500\nCONST v21, 600\nCONST v22, 700\nCONST v23, 800\nCONST v24, 900\nCONST v25, 1000\nCONST v26, 1100\nCONST v27, 1200\nCONST v28, 1300\nCONST v29,",
+      "compiled": false,
+      "success": false,
+      "halted": false,
+      "steps": 0,
+      "compile_error": "ValueError: invalid register 'v16'"
+    },
+    {
+      "scenario_id": "ood:long:popcount:6",
+      "split": "ood",
+      "ood_group": "long",
+      "components": [
+        "popcount"
+      ],
+      "reference_steps": 87,
+      "prompt_tokens": 525,
+      "generated_tokens": 384,
+      "generation_seconds": 38.4704085830017,
+      "prefill_forward_passes": 1,
+      "cached_token_forward_passes": 383,
+      "raw_output": "```assembly\nMOV v3, v11\nMOV v1, v3\nMOV v2, v1\nMOV v1, v2\nMOV v3, v1\nMOV v1, v3\nMOV v2, v1\nMOV v1, v2\nMOV v3, v1\nMOV v1, v3\nMOV v2, v1\nMOV v1, v2\nMOV v3, v1\nMOV v1, v3\nMOV v2, v1\nMOV v1, v2\nMOV v3, v1\nMOV v1, v3\nMOV v2, v1\nMOV v1, v2\nMOV v3, v1\nMOV v1, v3\nMOV v2, v1\nMOV v1, v2\nMOV v3, v1\nMOV v1, v3\nMOV v2, v1\nMOV v1, v2\nMOV v3, v1\nMOV v1, v3\nMOV v2, v1\nMOV v1, v2\nMOV v3, v1\nMOV v1, v3\nMOV v2, v1\nMOV v1, v2\nMOV v3, v1\nMOV v1, v3\nMOV v2, v1\nMOV v1, v2\nMOV v3, v1\nMOV v1, v3\nMOV v2, v1\nMOV v1, v2\nMOV v3, v1\nMOV v1, v3\nMOV v2, v1\nMOV v1, v2\nMOV v3, v1\nMOV v1, v3\nMOV v2, v1\nMOV v1, v2\nMOV v3, v1\nMOV v1, v3\nMOV v",
+      "compiled": false,
+      "success": false,
+      "halted": false,
+      "steps": 0,
+      "compile_error": "ValueError: program must end in HALT"
+    },
+    {
+      "scenario_id": "ood:long:shift_mul:7",
+      "split": "ood",
+      "ood_group": "long",
+      "components": [
+        "shift_mul"
+      ],
+      "reference_steps": 37,
+      "prompt_tokens": 526,
+      "generated_tokens": 384,
+      "generation_seconds": 38.92158724999172,
+      "prefill_forward_passes": 1,
+      "cached_token_forward_passes": 383,
+      "raw_output": "```assembly\nMOV v12, 0x5000\nMOV v4, 0x5004\n\nMOV v14, v12\nMOV v4, v4\n\nMOV v14, v14 + 4\nMOV v4, v4 + 4\n\nMOV v14, v14 + 8\nMOV v4, v4 + 8\n\nMOV v14, v14 + 12\nMOV v4, v4 + 12\n\nMOV v14, v14 + 16\nMOV v4, v4 + 16\n\nMOV v14, v14 + 20\nMOV v4, v4 + 20\n\nMOV v14, v14 + 24\nMOV v4, v4 + 24\n\nMOV v14, v14 + 28\nMOV v4, v4 + 28\n\nMOV v14, v14 + 32\nMOV v4, v4 + 32\n\nMOV v14, v14 + 36\nMOV v4, v4 + 36\n\nMOV v14, v14 + 40\nMOV v4, v4 + 40\n\nMOV v14, v14 + 44\nMOV v4, v4 + 44\n\nMOV v14, v14 + 48\nMOV v4, v4 + 48\n\nMOV v14, v14 + 52\nMOV v4, v4 + 52\n\nMOV v14, v14 + 56\nMOV v4, v4 + 56\n\nMOV v14, v14",
+      "compiled": false,
+      "success": false,
+      "halted": false,
+      "steps": 0,
+      "compile_error": "ValueError: program must end in HALT"
+    },
+    {
+      "scenario_id": "ood:long:array_sum:8",
+      "split": "ood",
+      "ood_group": "long",
+      "components": [
+        "array_sum"
+      ],
+      "reference_steps": 66,
+      "prompt_tokens": 531,
+      "generated_tokens": 151,
+      "generation_seconds": 14.999857082992094,
+      "prefill_forward_passes": 1,
+      "cached_token_forward_passes": 150,
+      "raw_output": "```assembly\nMOV v3, [v6]\nMOV v13, [v13]\nMOV v14, [v6 + 4]\nMOV v15, [v13 + 4]\n\nMOV v12, [v14 + 4]\nMOV v11, [v15 + 4]\nMOV v10, [v16 + 4]\nMOV v9, [v17 + 4]\nMOV v8, [v18 + 4]\nMOV v7, [v19 + 4]\nMOV v6, [v20 + 4]\n\nADD v12, v14, v13\nHALT\n```",
+      "compiled": false,
+      "success": false,
+      "halted": false,
+      "steps": 0,
+      "compile_error": "ValueError: unrecognized assembly line: MOV v3, [v6]"
+    },
+    {
+      "scenario_id": "ood:memory:add3:0",
+      "split": "ood",
+      "ood_group": "memory",
+      "components": [
+        "add3"
+      ],
+      "reference_steps": 3,
+      "prompt_tokens": 525,
+      "generated_tokens": 384,
+      "generation_seconds": 38.554460417013615,
+      "prefill_forward_passes": 1,
+      "cached_token_forward_passes": 383,
+      "raw_output": "```assembly\nADD v2, v4, v1\nADD v2, v2, v3\nADD v2, v2, v1\nADD v2, v2, v3\nADD v2, v2, v1\nADD v2, v2, v3\nADD v2, v2, v1\nADD v2, v2, v3\nADD v2, v2, v1\nADD v2, v2, v3\nADD v2, v2, v1\nADD v2, v2, v3\nADD v2, v2, v1\nADD v2, v2, v3\nADD v2, v2, v1\nADD v2, v2, v3\nADD v2, v2, v1\nADD v2, v2, v3\nADD v2, v2, v1\nADD v2, v2, v3\nADD v2, v2, v1\nADD v2, v2, v3\nADD v2, v2, v1\nADD v2, v2, v3\nADD v2, v2, v1\nADD v2, v2, v3\nADD v2, v2, v1\nADD v2, v2, v3\nADD v2, v2, v1\nADD v2, v2, v3\nADD v2, v2, v1\nADD v2, v2, v3\nADD v2, v2, v1\nADD v2, v2, v3\nADD v2, v2, v1\nADD v2, v2, v3\nADD v2, v2, v1\nADD v2, v2, v3\nADD",
+      "compiled": false,
+      "success": false,
+      "halted": false,
+      "steps": 0,
+      "compile_error": "ValueError: ADD"
+    },
+    {
+      "scenario_id": "ood:memory:bitmix:1",
+      "split": "ood",
+      "ood_group": "memory",
+      "components": [
+        "bitmix"
+      ],
+      "reference_steps": 4,
+      "prompt_tokens": 528,
+      "generated_tokens": 384,
+      "generation_seconds": 38.724442750011804,
+      "prefill_forward_passes": 1,
+      "cached_token_forward_passes": 383,
+      "raw_output": "```assembly\nMOV v4, v14\nMOV v5, v9\nMOV v6, v3\n\nMOV v7, v14\nMOV v8, v9\nMOV v9, v3\n\nMOV v10, v14\nMOV v11, v9\nMOV v12, v3\n\nMOV v13, v14\nMOV v14, v9\nMOV v15, v3\n\nMOV v16, v14\nMOV v17, v9\nMOV v18, v3\n\nMOV v19, v14\nMOV v20, v9\nMOV v21, v3\n\nMOV v22, v14\nMOV v23, v9\nMOV v24, v3\n\nMOV v25, v14\nMOV v26, v9\nMOV v27, v3\n\nMOV v28, v14\nMOV v29, v9\nMOV v30, v3\n\nMOV v31, v14\nMOV v32, v9\nMOV v33, v3\n\nMOV v34, v14\nMOV v35, v9\nMOV v36, v3\n\nMOV v37, v14\nMOV v38, v9\nMOV v39, v3\n\nMOV v40, v14\nMOV v41, v9\nMOV v42, v3\n\nMOV v43, v14\nMOV v44, v9\nMOV v45, v3\n\nMOV v46, v14\nMOV v47, v9\nMOV v48, v3\n\nMOV v49, v14\nMOV v5",
+      "compiled": false,
+      "success": false,
+      "halted": false,
+      "steps": 0,
+      "compile_error": "ValueError: program must end in HALT"
+    },
+    {
+      "scenario_id": "ood:memory:const_shift:2",
+      "split": "ood",
+      "ood_group": "memory",
+      "components": [
+        "const_shift"
+      ],
+      "reference_steps": 5,
+      "prompt_tokens": 517,
+      "generated_tokens": 384,
+      "generation_seconds": 38.637796583992895,
+      "prefill_forward_passes": 1,
+      "cached_token_forward_passes": 383,
+      "raw_output": "```assembly\nCONST v0, 5\nADD v1, v2, v3\nSUB v1, v2, v3\nAND v1, v2, v3\nOR v1, v2, v3\nXOR v1, v2, v3\nSHL v1, v2, v3\nSHR v1, v2, v3\nEQ v1, v2, v3\nLT v1, v2, v3\nLOAD v1, v2\nSTORE v1, v2\nLABEL loop\nBRANCH v3, loop\nHALT\nCONST takes a signed integer in [-2048,2047]. LOAD v1,v2 loads from the byte\naddress in v2. STORE v1,v2 stores the value in v2 at the address in v1.\nBRANCH jumps to its label when its condition register is nonzero. Labels are\nwritten LABEL name before use and referenced by name. Use only v0 through v15.\nMemory is aligned uint32 at 0x5000..0x50fc. SHR is logical, LT is signed, and\narithmetic wraps to uint32. Every program must end with HALT. Do not invent\nhigh-level instructions or use any syntax not shown here.\n\nCONST v0, 5\nADD v1, v2, v3\nSUB v1, v2, v3\nAND v1, v2, v3\nOR v1, v2, v3\nXOR v1, v2, v3\nSHL v1, v2, v3\nSHR v1, v2, v3\nEQ v1, v2, v3\nLT v1, v2, v3\nLOAD v1, v2\n",
+      "compiled": false,
+      "success": false,
+      "halted": false,
+      "steps": 0,
+      "compile_error": "ValueError: CONST takes a signed integer in [-2048,2047]. LOAD v1,v2 loads from the byte"
+    },
+    {
+      "scenario_id": "ood:memory:conditional:3",
+      "split": "ood",
+      "ood_group": "memory",
+      "components": [
+        "conditional"
+      ],
+      "reference_steps": 6,
+      "prompt_tokens": 534,
+      "generated_tokens": 384,
+      "generation_seconds": 40.69560358399758,
+      "prefill_forward_passes": 1,
+      "cached_token_forward_passes": 383,
+      "raw_output": "```assembly\nMOV v14, v7\nCMP v7, v5\nJGT v14, add\nMOV v14, v5\nCMP v5, v7\nJGT v14, add\nMOV v14, v7\nCMP v7, v5\nJGT v14, add\nMOV v14, v7\nCMP v7, v5\nJGT v14, add\nMOV v14, v7\nCMP v7, v5\nJGT v14, add\nMOV v14, v7\nCMP v7, v5\nJGT v14, add\nMOV v14, v7\nCMP v7, v5\nJGT v14, add\nMOV v14, v7\nCMP v7, v5\nJGT v14, add\nMOV v14, v7\nCMP v7, v5\nJGT v14, add\nMOV v14, v7\nCMP v7, v5\nJGT v14, add\nMOV v14, v7\nCMP v7, v5\nJGT v14, add\nMOV v14, v7\nCMP v7, v5\nJGT v14, add\nMOV v14, v7\nCMP v7, v5\nJGT v14, add\nMOV v14, v7\nCMP v7, v5\nJGT v14, add\nMOV v14, v7\nCMP v7, v5\nJGT v14, add\nMOV v14, v7\nCMP v7, v5\nJGT v14, add\nMOV v14, v7\nCMP v7, v",
+      "compiled": false,
+      "success": false,
+      "halted": false,
+      "steps": 0,
+      "compile_error": "ValueError: program must end in HALT"
+    },
+    {
+      "scenario_id": "ood:memory:sum_range:4",
+      "split": "ood",
+      "ood_group": "memory",
+      "components": [
+        "sum_range"
+      ],
+      "reference_steps": 27,
+      "prompt_tokens": 527,
+      "generated_tokens": 127,
+      "generation_seconds": 11.996284416993149,
+      "prefill_forward_passes": 1,
+      "cached_token_forward_passes": 126,
+      "raw_output": "```assembly\nLOAD v14, v9\nLOAD v13, v10\nLOAD v12, v11\nLOAD v11, v10\nLOAD v10, v9\nLOAD v9, v8\nLOAD v8, v7\nLOAD v7, v6\nLOAD v6, v5\nLOAD v5, v4\nLOAD v4, v3\nLOAD v3, v2\nLOAD v2, v1\nLOAD v1, v0\nADD v15, v14, v13\nHALT\n```",
+      "compiled": true,
+      "program": [
+        {
+          "op": "LOAD",
+          "dst": 14,
+          "src1": 9,
+          "src2": 0,
+          "imm": 0
+        },
+        {
+          "op": "LOAD",
+          "dst": 13,
+          "src1": 10,
+          "src2": 0,
+          "imm": 0
+        },
+        {
+          "op": "LOAD",
+          "dst": 12,
+          "src1": 11,
+          "src2": 0,
+          "imm": 0
+        },
+        {
+          "op": "LOAD",
+          "dst": 11,
+          "src1": 10,
+          "src2": 0,
+          "imm": 0
+        },
+        {
+          "op": "LOAD",
+          "dst": 10,
+          "src1": 9,
+          "src2": 0,
+          "imm": 0
+        },
+        {
+          "op": "LOAD",
+          "dst": 9,
+          "src1": 8,
+          "src2": 0,
+          "imm": 0
+        },
+        {
+          "op": "LOAD",
+          "dst": 8,
+          "src1": 7,
+          "src2": 0,
+          "imm": 0
+        },
+        {
+          "op": "LOAD",
+          "dst": 7,
+          "src1": 6,
+          "src2": 0,
+          "imm": 0
+        },
+        {
+          "op": "LOAD",
+          "dst": 6,
+          "src1": 5,
+          "src2": 0,
+          "imm": 0
+        },
+        {
+          "op": "LOAD",
+          "dst": 5,
+          "src1": 4,
+          "src2": 0,
+          "imm": 0
+        },
+        {
+          "op": "LOAD",
+          "dst": 4,
+          "src1": 3,
+          "src2": 0,
+          "imm": 0
+        },
+        {
+          "op": "LOAD",
+          "dst": 3,
+          "src1": 2,
+          "src2": 0,
+          "imm": 0
+        },
+        {
+          "op": "LOAD",
+          "dst": 2,
+          "src1": 1,
+          "src2": 0,
+          "imm": 0
+        },
+        {
+          "op": "LOAD",
+          "dst": 1,
+          "src1": 0,
+          "src2": 0,
+          "imm": 0
+        },
+        {
+          "op": "ADD",
+          "dst": 15,
+          "src1": 14,
+          "src2": 13,
+          "imm": 0
+        },
+        {
+          "op": "HALT",
+          "dst": 0,
+          "src1": 0,
+          "src2": 0,
+          "imm": 0
+        }
+      ],
+      "execution_error": "unaligned or out-of-sandbox address: 0x5",
+      "halted": false,
+      "steps": 0,
+      "success": false
+    },
+    {
+      "scenario_id": "ood:memory:repeated_add:5",
+      "split": "ood",
+      "ood_group": "memory",
+      "components": [
+        "repeated_add"
+      ],
+      "reference_steps": 27,
+      "prompt_tokens": 525,
+      "generated_tokens": 384,
+      "generation_seconds": 39.43198554200353,
+      "prefill_forward_passes": 1,
+      "cached_token_forward_passes": 383,
+      "raw_output": "```assembly\nMOV v6, v15\nMOV v7, v5\nMOV v8, v14\nMOV v9, v13\nMOV v10, v12\nMOV v11, v11\nMOV v12, v10\nMOV v13, v9\nMOV v14, v8\nMOV v15, v7\nMOV v16, v6\nMOV v17, v5\nMOV v18, v4\nMOV v19, v3\nMOV v20, v2\nMOV v21, v1\nMOV v22, v0\nMOV v23, v1\nMOV v24, v0\nMOV v25, v1\nMOV v26, v0\nMOV v27, v1\nMOV v28, v0\nMOV v29, v1\nMOV v30, v0\nMOV v31, v1\nMOV v32, v0\nMOV v33, v1\nMOV v34, v0\nMOV v35, v1\nMOV v36, v0\nMOV v37, v1\nMOV v38, v0\nMOV v39, v1\nMOV v40, v0\nMOV v41, v1\nMOV v42, v0\nMOV v43, v1\nMOV v44, v0\nMOV v45, v1\nMOV v46, v0\nMOV v47, v1\nMOV v48, v0\nMOV v49, v1\nMOV v50, v0\nMOV v51, v1\nMOV v52, v0\nMOV v5",
+      "compiled": false,
+      "success": false,
+      "halted": false,
+      "steps": 0,
+      "compile_error": "ValueError: program must end in HALT"
+    },
+    {
+      "scenario_id": "ood:memory:popcount:6",
+      "split": "ood",
+      "ood_group": "memory",
+      "components": [
+        "popcount"
+      ],
+      "reference_steps": 47,
+      "prompt_tokens": 525,
+      "generated_tokens": 384,
+      "generation_seconds": 37.52694962499663,
+      "prefill_forward_passes": 1,
+      "cached_token_forward_passes": 383,
+      "raw_output": "```assembly\nMOV v11, v7\nMOV v12, v11\nMOV v13, v11\nMOV v14, v11\nMOV v15, v11\nMOV v16, v11\nMOV v17, v11\nMOV v18, v11\nMOV v19, v11\nMOV v20, v11\nMOV v21, v11\nMOV v22, v11\nMOV v23, v11\nMOV v24, v11\nMOV v25, v11\nMOV v26, v11\nMOV v27, v11\nMOV v28, v11\nMOV v29, v11\nMOV v30, v11\nMOV v31, v11\nMOV v32, v11\nMOV v33, v11\nMOV v34, v11\nMOV v35, v11\nMOV v36, v11\nMOV v37, v11\nMOV v38, v11\nMOV v39, v11\nMOV v40, v11\nMOV v41, v11\nMOV v42, v11\nMOV v43, v11\nMOV v44, v11\nMOV v45, v11\nMOV v46, v11\nMOV v47, v11\nMOV v48, v11\nMOV v49, v11\nMOV v50, v11\nMOV v51, v11\nMOV v52, v11\nMOV v53",
+      "compiled": false,
+      "success": false,
+      "halted": false,
+      "steps": 0,
+      "compile_error": "ValueError: program must end in HALT"
+    },
+    {
+      "scenario_id": "ood:memory:shift_mul:7",
+      "split": "ood",
+      "ood_group": "memory",
+      "components": [
+        "shift_mul"
+      ],
+      "reference_steps": 30,
+      "prompt_tokens": 524,
+      "generated_tokens": 384,
+      "generation_seconds": 33.25041491701268,
+      "prefill_forward_passes": 1,
+      "cached_token_forward_passes": 383,
+      "raw_output": "```assembly\nMOV v7, v4\nMOV v1, v1\nMOV v4, v2\nMOV v2, v3\nMOV v3, v4\nMOV v4, v5\nMOV v5, v6\nMOV v6, v7\nMOV v7, v8\nMOV v8, v9\nMOV v9, v10\nMOV v10, v11\nMOV v11, v12\nMOV v12, v13\nMOV v13, v14\nMOV v14, v15\nMOV v15, v16\nMOV v16, v17\nMOV v17, v18\nMOV v18, v19\nMOV v19, v20\nMOV v20, v21\nMOV v21, v22\nMOV v22, v23\nMOV v23, v24\nMOV v24, v25\nMOV v25, v26\nMOV v26, v27\nMOV v27, v28\nMOV v28, v29\nMOV v29, v30\nMOV v30, v31\nMOV v31, v32\nMOV v32, v33\nMOV v33, v34\nMOV v34, v35\nMOV v35, v36\nMOV v36, v37\nMOV v37, v38\nMOV v38, v39\nMOV v39, v40\nMOV v40, v41\nMOV v41, v42\nMOV v42, v43\nMOV v43, v",
+      "compiled": false,
+      "success": false,
+      "halted": false,
+      "steps": 0,
+      "compile_error": "ValueError: program must end in HALT"
+    },
+    {
+      "scenario_id": "ood:memory:array_sum:8",
+      "split": "ood",
+      "ood_group": "memory",
+      "components": [
+        "array_sum"
+      ],
+      "reference_steps": 38,
+      "prompt_tokens": 531,
+      "generated_tokens": 193,
+      "generation_seconds": 17.26810558300349,
+      "prefill_forward_passes": 1,
+      "cached_token_forward_passes": 192,
+      "raw_output": "```assembly\nMOV v7, [v6 + 1]  ; Load the first word of the array sum\nMOV v8, [v6 + 2]  ; Load the second word of the array sum\nMOV v9, [v6 + 3]  ; Load the third word of the array sum\nMOV v10, [v6 + 4]  ; Load the fourth word of the array sum\nMOV v11, [v6 + 5]  ; Load the fifth word of the array sum\n\nADD v7, v8, v9  ; Add the first two words\nADD v7, v9, v10  ; Add the third two words\nADD v7, v10, v11  ; Add the fourth two words\n\nMOV v12, [v7]  ; Store the result in v12\n\nHALT\n```",
+      "compiled": false,
+      "success": false,
+      "halted": false,
+      "steps": 0,
+      "compile_error": "ValueError: unrecognized assembly line: MOV v7, [v6 + 1]"
+    },
+    {
+      "scenario_id": "ood:composition:add3+conditional:0",
+      "split": "ood",
+      "ood_group": "composition",
+      "components": [
+        "add3",
+        "conditional"
+      ],
+      "reference_steps": 8,
+      "prompt_tokens": 569,
+      "generated_tokens": 384,
+      "generation_seconds": 28.082742208003765,
+      "prefill_forward_passes": 1,
+      "cached_token_forward_passes": 383,
+      "raw_output": "```assembly\nADD v8, v14, v13\nCMP v13, v2\nJGT v3\nADD v3, v12, v13\nCMP v13, v2\nJGT v3\nADD v3, v12, v13\nCMP v13, v2\nJGT v3\nADD v3, v12, v13\nCMP v13, v2\nJGT v3\nADD v3, v12, v13\nCMP v13, v2\nJGT v3\nADD v3, v12, v13\nCMP v13, v2\nJGT v3\nADD v3, v12, v13\nCMP v13, v2\nJGT v3\nADD v3, v12, v13\nCMP v13, v2\nJGT v3\nADD v3, v12, v13\nCMP v13, v2\nJGT v3\nADD v3, v12, v13\nCMP v13, v2\nJGT v3\nADD v3, v12, v13\nCMP v13, v2\nJGT v3\nADD v3, v12, v13\nCMP v13, v2\nJGT v3\nADD v3, v12, v13\nCMP v13, v2\nJGT v3\nADD v3, v12, v13\nCMP v13, v2\nJGT v3\nADD v3, v12, v13\nCMP v13, v2\nJGT v3\nADD v3, v1",
+      "compiled": false,
+      "success": false,
+      "halted": false,
+      "steps": 0,
+      "compile_error": "ValueError: ADD v3, v1"
+    },
+    {
+      "scenario_id": "ood:composition:bitmix+popcount:1",
+      "split": "ood",
+      "ood_group": "composition",
+      "components": [
+        "bitmix",
+        "popcount"
+      ],
+      "reference_steps": 50,
+      "prompt_tokens": 561,
+      "generated_tokens": 384,
+      "generation_seconds": 28.13554537500022,
+      "prefill_forward_passes": 1,
+      "cached_token_forward_passes": 383,
+      "raw_output": "```assembly\nMOV v2, [v3]\nMOV v12, [v1]\nMOV v1, [v0]\nMOV v0, [v10]\nMOV v10, [v1]\nMOV v1, [v14]\nMOV v14, [v13]\nMOV v13, [v12]\nMOV v12, [v1]\nMOV v1, [v15]\nMOV v15, [v0]\nMOV v0, [v10]\nMOV v10, [v1]\nMOV v1, [v14]\nMOV v14, [v13]\nMOV v13, [v12]\nMOV v12, [v1]\nMOV v1, [v15]\nMOV v15, [v0]\nMOV v0, [v10]\nMOV v10, [v1]\nMOV v1, [v14]\nMOV v14, [v13]\nMOV v13, [v12]\nMOV v12, [v1]\nMOV v1, [v15]\nMOV v15, [v0]\nMOV v0, [v10]\nMOV v10, [v1]\nMOV v1, [v14]\nMOV v14, [v13]\nMOV v13, [v12]\nMOV v12, [v1]\nMOV v1, [v15]\nMOV v15, [v0]\nMOV v0, [v10]\nMOV v10, [v1]\nMOV v1, [v14]\nMOV v14, [v13]\nMOV v13, [v12]\nMOV v12, [v1]\nMOV v1,",
+      "compiled": false,
+      "success": false,
+      "halted": false,
+      "steps": 0,
+      "compile_error": "ValueError: program must end in HALT"
+    },
+    {
+      "scenario_id": "ood:composition:repeated_add+shift_mul:2",
+      "split": "ood",
+      "ood_group": "composition",
+      "components": [
+        "repeated_add",
+        "shift_mul"
+      ],
+      "reference_steps": 49,
+      "prompt_tokens": 559,
+      "generated_tokens": 49,
+      "generation_seconds": 3.8882697079970967,
+      "prefill_forward_passes": 1,
+      "cached_token_forward_passes": 48,
+      "raw_output": "```assembly\nCONST v0, 5\nCONST v1, 3\nCONST v2, 10\nCONST v3, 13\n\nADD v13, v0, v3\nHALT\n```",
+      "compiled": true,
+      "program": [
+        {
+          "op": "CONST",
+          "dst": 0,
+          "src1": 0,
+          "src2": 0,
+          "imm": 5
+        },
+        {
+          "op": "CONST",
+          "dst": 1,
+          "src1": 0,
+          "src2": 0,
+          "imm": 3
+        },
+        {
+          "op": "CONST",
+          "dst": 2,
+          "src1": 0,
+          "src2": 0,
+          "imm": 10
+        },
+        {
+          "op": "CONST",
+          "dst": 3,
+          "src1": 0,
+          "src2": 0,
+          "imm": 13
+        },
+        {
+          "op": "ADD",
+          "dst": 13,
+          "src1": 0,
+          "src2": 3,
+          "imm": 0
+        },
+        {
+          "op": "HALT",
+          "dst": 0,
+          "src1": 0,
+          "src2": 0,
+          "imm": 0
+        }
+      ],
+      "halted": true,
+      "steps": 6,
+      "success": false
+    },
+    {
+      "scenario_id": "ood:composition:copy+count_lt:3",
+      "split": "ood",
+      "ood_group": "composition",
+      "components": [
+        "copy",
+        "count_lt"
+      ],
+      "reference_steps": 84,
+      "prompt_tokens": 575,
+      "generated_tokens": 384,
+      "generation_seconds": 27.38023537499248,
+      "prefill_forward_passes": 1,
+      "cached_token_forward_passes": 383,
+      "raw_output": "```assembly\nMOV v2, v1\nMOV v6, v13\nMOV v1, v0\nMOV v13, v14\nMOV v14, v15\nMOV v15, v13\nMOV v13, v12\nMOV v12, v11\nMOV v11, v4\nMOV v4, v5\nMOV v5, v6\nMOV v6, v7\nMOV v7, v8\nMOV v8, v9\nMOV v9, v10\nMOV v10, v11\nMOV v11, v12\nMOV v12, v13\nMOV v13, v14\nMOV v14, v15\nMOV v15, v12\nMOV v12, v11\nMOV v11, v10\nMOV v10, v9\nMOV v9, v8\nMOV v8, v7\nMOV v7, v6\nMOV v6, v5\nMOV v5, v4\nMOV v4, v3\nMOV v3, v2\nMOV v2, v1\nMOV v1, v0\nMOV v0, v13\nMOV v13, v14\nMOV v14, v15\nMOV v15, v12\nMOV v12, v11\nMOV v11, v10\nMOV v10, v9\nMOV v9, v8\nMOV v8, v7\nMOV v7, v6\nMOV v6, v5\nMOV v5, v4\nMOV v4, v3\nMOV v3, v2\nMOV v2, v1\nMOV v1",
+      "compiled": false,
+      "success": false,
+      "halted": false,
+      "steps": 0,
+      "compile_error": "ValueError: program must end in HALT"
+    },
+    {
+      "scenario_id": "ood:composition:find+array_sum:4",
+      "split": "ood",
+      "ood_group": "composition",
+      "components": [
+        "find",
+        "array_sum"
+      ],
+      "reference_steps": 59,
+      "prompt_tokens": 571,
+      "generated_tokens": 384,
+      "generation_seconds": 27.739134167000884,
+      "prefill_forward_passes": 1,
+      "cached_token_forward_passes": 383,
+      "raw_output": "```assembly\nMOV v7, v0\nMOV v8, v12\nMOV v14, v4\nMOV v13, v0\nMOV v12, v9\n\nMOV v2, [v8 + 0x00]\nMOV v3, [v8 + 0x04]\nMOV v4, [v8 + 0x08]\nMOV v5, [v8 + 0x0c]\nMOV v6, [v8 + 0x10]\nMOV v7, [v8 + 0x14]\nMOV v8, [v8 + 0x18]\nMOV v9, [v8 + 0x1c]\n\nCMP v7, 0xffffffff\nJNZ v12\n\nMOV v2, [v8 + 0x00]\nMOV v3, [v8 + 0x04]\nMOV v4, [v8 + 0x08]\nMOV v5, [v8 + 0x0c]\nMOV v6, [v8 + 0x10]\nMOV v7, [v8 + 0x14]\nMOV v8, [v8 + 0x18]\nMOV v9, [v8 + 0x1c]\n\nCMP v7, 0xffffffff\nJNZ v12\n\nMOV v2, [v8 + 0x00]\nMOV v3, [v8 + 0x04]\nMOV v4, [v8 + 0x08]\nMOV v5, [v8 + 0x0c]\nMOV v6, [v8 + 0x10]\nMOV v7, [v8 + 0x14]\nMOV v8, [v",
+      "compiled": false,
+      "success": false,
+      "halted": false,
+      "steps": 0,
+      "compile_error": "ValueError: program must end in HALT"
+    },
+    {
+      "scenario_id": "ood:composition:sum_range+const_shift:5",
+      "split": "ood",
+      "ood_group": "composition",
+      "components": [
+        "sum_range",
+        "const_shift"
+      ],
+      "reference_steps": 23,
+      "prompt_tokens": 551,
+      "generated_tokens": 117,
+      "generation_seconds": 8.645692541991593,
+      "prefill_forward_passes": 1,
+      "cached_token_forward_passes": 116,
+      "raw_output": "```assembly\nLOAD v14, v2\nLOAD v13, v3\nLOAD v12, v4\nLOAD v11, v5\nLOAD v10, v6\nLOAD v9, v7\nLOAD v8, v6\nLOAD v7, v5\nLOAD v6, v4\nLOAD v5, v3\nLOAD v4, v2\nLOAD v3, v1\nLOAD v2, v0\nADD v15, v14, v13\nHALT\n```",
+      "compiled": true,
+      "program": [
+        {
+          "op": "LOAD",
+          "dst": 14,
+          "src1": 2,
+          "src2": 0,
+          "imm": 0
+        },
+        {
+          "op": "LOAD",
+          "dst": 13,
+          "src1": 3,
+          "src2": 0,
+          "imm": 0
+        },
+        {
+          "op": "LOAD",
+          "dst": 12,
+          "src1": 4,
+          "src2": 0,
+          "imm": 0
+        },
+        {
+          "op": "LOAD",
+          "dst": 11,
+          "src1": 5,
+          "src2": 0,
+          "imm": 0
+        },
+        {
+          "op": "LOAD",
+          "dst": 10,
+          "src1": 6,
+          "src2": 0,
+          "imm": 0
+        },
+        {
+          "op": "LOAD",
+          "dst": 9,
+          "src1": 7,
+          "src2": 0,
+          "imm": 0
+        },
+        {
+          "op": "LOAD",
+          "dst": 8,
+          "src1": 6,
+          "src2": 0,
+          "imm": 0
+        },
+        {
+          "op": "LOAD",
+          "dst": 7,
+          "src1": 5,
+          "src2": 0,
+          "imm": 0
+        },
+        {
+          "op": "LOAD",
+          "dst": 6,
+          "src1": 4,
+          "src2": 0,
+          "imm": 0
+        },
+        {
+          "op": "LOAD",
+          "dst": 5,
+          "src1": 3,
+          "src2": 0,
+          "imm": 0
+        },
+        {
+          "op": "LOAD",
+          "dst": 4,
+          "src1": 2,
+          "src2": 0,
+          "imm": 0
+        },
+        {
+          "op": "LOAD",
+          "dst": 3,
+          "src1": 1,
+          "src2": 0,
+          "imm": 0
+        },
+        {
+          "op": "LOAD",
+          "dst": 2,
+          "src1": 0,
+          "src2": 0,
+          "imm": 0
+        },
+        {
+          "op": "ADD",
+          "dst": 15,
+          "src1": 14,
+          "src2": 13,
+          "imm": 0
+        },
+        {
+          "op": "HALT",
+          "dst": 0,
+          "src1": 0,
+          "src2": 0,
+          "imm": 0
+        }
+      ],
+      "execution_error": "unaligned or out-of-sandbox address: 0x1c",
+      "halted": false,
+      "steps": 0,
+      "success": false
+    },
+    {
+      "scenario_id": "ood:composition:add3+bitmix+conditional:6",
+      "split": "ood",
+      "ood_group": "composition",
+      "components": [
+        "add3",
+        "bitmix",
+        "conditional"
+      ],
+      "reference_steps": 11,
+      "prompt_tokens": 604,
+      "generated_tokens": 384,
+      "generation_seconds": 35.72133779100841,
+      "prefill_forward_passes": 1,
+      "cached_token_forward_passes": 383,
+      "raw_output": "```assembly\nADD v13, v0, v2\nSHR v13, v2, 1\nAND v13, v15, v3\nSHR v13, v3, 1\nXOR v13, v15, v11\nSHR v13, v11, 1\nCMP v7, v4\nJNZ v3\nADD v11, v7, v4\nSHR v11, v4, 1\nCMP v7, v4\nJNZ v3\nADD v11, v7, v4\nSHR v11, v4, 1\nCMP v7, v4\nJNZ v3\nADD v11, v7, v4\nSHR v11, v4, 1\nCMP v7, v4\nJNZ v3\nADD v11, v7, v4\nSHR v11, v4, 1\nCMP v7, v4\nJNZ v3\nADD v11, v7, v4\nSHR v11, v4, 1\nCMP v7, v4\nJNZ v3\nADD v11, v7, v4\nSHR v11, v4, 1\nCMP v7, v4\nJNZ v3\nADD v11, v7, v4\nSHR v11, v4, 1\nCMP v7, v4\nJNZ v3\nADD v11, v7, v4\nSHR v11, v4, 1\nCMP v7, v4\nJNZ v3\nADD v11, v7, v4\nSHR v1",
+      "compiled": false,
+      "success": false,
+      "halted": false,
+      "steps": 0,
+      "compile_error": "ValueError: invalid register '1'"
+    },
+    {
+      "scenario_id": "ood:composition:sum_range+popcount+const_shift:7",
+      "split": "ood",
+      "ood_group": "composition",
+      "components": [
+        "sum_range",
+        "popcount",
+        "const_shift"
+      ],
+      "reference_steps": 61,
+      "prompt_tokens": 583,
+      "generated_tokens": 384,
+      "generation_seconds": 28.12212891600211,
+      "prefill_forward_passes": 1,
+      "cached_token_forward_passes": 383,
+      "raw_output": "```assembly\nADD v1, v5, v5\nADD v1, v1, v5\nADD v1, v1, v5\nADD v1, v1, v5\nADD v1, v1, v5\nADD v1, v1, v5\nADD v1, v1, v5\nADD v1, v1, v5\nADD v1, v1, v5\nADD v1, v1, v5\nADD v1, v1, v5\nADD v1, v1, v5\nADD v1, v1, v5\nADD v1, v1, v5\nADD v1, v1, v5\nADD v1, v1, v5\nADD v1, v1, v5\nADD v1, v1, v5\nADD v1, v1, v5\nADD v1, v1, v5\nADD v1, v1, v5\nADD v1, v1, v5\nADD v1, v1, v5\nADD v1, v1, v5\nADD v1, v1, v5\nADD v1, v1, v5\nADD v1, v1, v5\nADD v1, v1, v5\nADD v1, v1, v5\nADD v1, v1, v5\nADD v1, v1, v5\nADD v1, v1, v5\nADD v1, v1, v5\nADD v1, v1, v5\nADD v1, v1, v5\nADD v1, v1, v5\nADD v1, v1, v5\nADD v1, v1, v5\nADD",
+      "compiled": false,
+      "success": false,
+      "halted": false,
+      "steps": 0,
+      "compile_error": "ValueError: ADD"
+    },
+    {
+      "scenario_id": "ood:composition:repeated_add+add3+shift_mul:8",
+      "split": "ood",
+      "ood_group": "composition",
+      "components": [
+        "repeated_add",
+        "add3",
+        "shift_mul"
+      ],
+      "reference_steps": 54,
+      "prompt_tokens": 592,
+      "generated_tokens": 384,
+      "generation_seconds": 31.048013917024946,
+      "prefill_forward_passes": 1,
+      "cached_token_forward_passes": 383,
+      "raw_output": "```assembly\nCONST v0, 5\nADD v1, v2, v3\nSUB v1, v2, v3\nAND v1, v2, v3\nOR v1, v2, v3\nXOR v1, v2, v3\nSHL v1, v2, v3\nSHR v1, v2, v3\nEQ v1, v2, v3\nLT v1, v2, v3\nLOAD v1, v2\nSTORE v1, v2\nLABEL loop\nBRANCH v3, loop\nHALT\nCONST takes a signed integer in [-2048,2047]. LOAD v1,v2 loads from the byte\naddress in v2. STORE v1,v2 stores the value in v2 at the address in v1.\nBRANCH jumps to its label when its condition register is nonzero. Labels are\nwritten LABEL name before use and referenced by name. Use only v0 through v15.\nMemory is aligned uint32 at 0x5000..0x50fc. SHR is logical, LT is signed, and\narithmetic wraps to uint32. Every program must end with HALT. Do not invent\nhigh-level instructions or use any syntax not shown here.\n\nStage 1 (repeated_add): Read value and count from v3, v15. Multiply them by repeated addition and write the product to v8.\nStage 2 (add3): Add the three 32-bit words in v14, v7, v10 and write their wrapped sum to v4.\nStage 3 (shift_mul): Read multiplicand and multiplier from v5, v6. Multiply with shift-and-add and write the product to v2.\nAll other registers and memory words must",
+      "compiled": false,
+      "success": false,
+      "halted": false,
+      "steps": 0,
+      "compile_error": "ValueError: CONST takes a signed integer in [-2048,2047]. LOAD v1,v2 loads from the byte"
+    },
+    {
+      "scenario_id": "ood:paraphrase:add3:0",
+      "split": "ood",
+      "ood_group": "paraphrase",
+      "components": [
+        "add3"
+      ],
+      "reference_steps": 3,
+      "prompt_tokens": 529,
+      "generated_tokens": 384,
+      "generation_seconds": 33.10380912502296,
+      "prefill_forward_passes": 1,
+      "cached_token_forward_passes": 383,
+      "raw_output": "```assembly\nMOV v12, v14\nMOV v13, v8\nMOV v14, v10\nMOV v10, v12\nMOV v13, v13\nMOV v12, v13\nMOV v13, v13\nMOV v13, v13\nMOV v13, v13\nMOV v13, v13\nMOV v13, v13\nMOV v13, v13\nMOV v13, v13\nMOV v13, v13\nMOV v13, v13\nMOV v13, v13\nMOV v13, v13\nMOV v13, v13\nMOV v13, v13\nMOV v13, v13\nMOV v13, v13\nMOV v13, v13\nMOV v13, v13\nMOV v13, v13\nMOV v13, v13\nMOV v13, v13\nMOV v13, v13\nMOV v13, v13\nMOV v13, v13\nMOV v13, v13\nMOV v13, v13\nMOV v13, v13\nMOV v13, v13\nMOV v13, v13\nMOV v13, v13\nMOV v13, v13\nMOV v13, v13\nMOV v13, v13\nMOV v13, v13\nMOV v13, v13\nMOV v13, v13\nMOV v13, v13\nMOV v13",
+      "compiled": false,
+      "success": false,
+      "halted": false,
+      "steps": 0,
+      "compile_error": "ValueError: program must end in HALT"
+    },
+    {
+      "scenario_id": "ood:paraphrase:bitmix:1",
+      "split": "ood",
+      "ood_group": "paraphrase",
+      "components": [
+        "bitmix"
+      ],
+      "reference_steps": 4,
+      "prompt_tokens": 537,
+      "generated_tokens": 384,
+      "generation_seconds": 36.07325829198817,
+      "prefill_forward_passes": 1,
+      "cached_token_forward_passes": 383,
+      "raw_output": "```assembly\nMOV v11, v1\nMOV v12, v1\nMOV v13, v1\nMOV v14, v1\nMOV v15, v1\nMOV v9, v9\nMOV v13, v13\nMOV v14, v14\nMOV v15, v15\nMOV v12, v12\nMOV v13, v13\nMOV v14, v14\nMOV v15, v15\nMOV v12, v12\nMOV v13, v13\nMOV v14, v14\nMOV v15, v15\nMOV v12, v12\nMOV v13, v13\nMOV v14, v14\nMOV v15, v15\nMOV v12, v12\nMOV v13, v13\nMOV v14, v14\nMOV v15, v15\nMOV v12, v12\nMOV v13, v13\nMOV v14, v14\nMOV v15, v15\nMOV v12, v12\nMOV v13, v13\nMOV v14, v14\nMOV v15, v15\nMOV v12, v12\nMOV v13, v13\nMOV v14, v14\nMOV v15, v15\nMOV v12, v12\nMOV v13, v13\nMOV v14, v14\nMOV v15, v15\nMOV v12, v12\nMOV v13, v13\nMOV",
+      "compiled": false,
+      "success": false,
+      "halted": false,
+      "steps": 0,
+      "compile_error": "ValueError: program must end in HALT"
+    },
+    {
+      "scenario_id": "ood:paraphrase:const_shift:2",
+      "split": "ood",
+      "ood_group": "paraphrase",
+      "components": [
+        "const_shift"
+      ],
+      "reference_steps": 5,
+      "prompt_tokens": 520,
+      "generated_tokens": 384,
+      "generation_seconds": 32.79873454198241,
+      "prefill_forward_passes": 1,
+      "cached_token_forward_passes": 383,
+      "raw_output": "```assembly\nCONST v0, 5\nADD v1, v2, v3\nSUB v1, v2, v3\nAND v1, v2, v3\nOR v1, v2, v3\nXOR v1, v2, v3\nSHL v1, v2, v3\nSHR v1, v2, v3\nEQ v1, v2, v3\nLT v1, v2, v3\nLOAD v1, v2\nSTORE v1, v2\nLABEL loop\nBRANCH v3, loop\nHALT\nCONST takes a signed integer in [-2048,2047]. LOAD v1,v2 loads from the byte\naddress in v2. STORE v1,v2 stores the value in v2 at the address in v1.\nBRANCH jumps to its label when its condition register is nonzero. Labels are\nwritten LABEL name before use and referenced by name. Use only v0 through v15.\nMemory is aligned uint32 at 0x5000..0x50fc. SHR is logical, LT is signed, and\narithmetic wraps to uint32. Every program must end with HALT. Do not invent\nhigh-level instructions or use any syntax not shown here.\n\nCONST v0, 5\nADD v1, v2, v3\nSUB v1, v2, v3\nAND v1, v2, v3\nOR v1, v2, v3\nXOR v1, v2, v3\nSHL v1, v2, v3\nSHR v1, v2, v3\nEQ v1, v2, v3\nLT v1, v2, v3\nLOAD v1, v2\n",
+      "compiled": false,
+      "success": false,
+      "halted": false,
+      "steps": 0,
+      "compile_error": "ValueError: CONST takes a signed integer in [-2048,2047]. LOAD v1,v2 loads from the byte"
+    },
+    {
+      "scenario_id": "ood:paraphrase:conditional:3",
+      "split": "ood",
+      "ood_group": "paraphrase",
+      "components": [
+        "conditional"
+      ],
+      "reference_steps": 6,
+      "prompt_tokens": 527,
+      "generated_tokens": 384,
+      "generation_seconds": 36.00632045898237,
+      "prefill_forward_passes": 1,
+      "cached_token_forward_passes": 383,
+      "raw_output": "```assembly\nMOV v8, v12\nMOV v9, v14\nMOV v11, v13\nCMP v9, v11\nJNZ v8\nMOV v8, v12\nMOV v9, v14\nMOV v11, v13\nCMP v9, v11\nJNZ v8\nMOV v8, v12\nMOV v9, v14\nMOV v11, v13\nCMP v9, v11\nJNZ v8\nMOV v8, v12\nMOV v9, v14\nMOV v11, v13\nCMP v9, v11\nJNZ v8\nMOV v8, v12\nMOV v9, v14\nMOV v11, v13\nCMP v9, v11\nJNZ v8\nMOV v8, v12\nMOV v9, v14\nMOV v11, v13\nCMP v9, v11\nJNZ v8\nMOV v8, v12\nMOV v9, v14\nMOV v11, v13\nCMP v9, v11\nJNZ v8\nMOV v8, v12\nMOV v9, v14\nMOV v11, v13\nCMP v9, v11\nJNZ v8\nMOV v8, v12\nMOV v9, v14\nMOV v11, v13\nCMP v9, v11\nJNZ v8\nMOV v8, v12\nMOV v9, v14\nMOV v11, v13\nCMP v9, v11\nJNZ v8\nMOV",
+      "compiled": false,
+      "success": false,
+      "halted": false,
+      "steps": 0,
+      "compile_error": "ValueError: program must end in HALT"
+    },
+    {
+      "scenario_id": "ood:paraphrase:sum_range:4",
+      "split": "ood",
+      "ood_group": "paraphrase",
+      "components": [
+        "sum_range"
+      ],
+      "reference_steps": 27,
+      "prompt_tokens": 520,
+      "generated_tokens": 384,
+      "generation_seconds": 34.33423887498793,
+      "prefill_forward_passes": 1,
+      "cached_token_forward_passes": 383,
+      "raw_output": "```assembly\nMOV v1, v7\nMOV v2, 0\nMOV v3, 0\nMOV v4, 0\nMOV v5, 0\nMOV v6, 0\nMOV v7, 0\nMOV v8, 0\nMOV v9, 0\nMOV v10, 0\nMOV v11, 0\nMOV v12, 0\nMOV v13, 0\nMOV v14, 0\nMOV v15, 0\nMOV v16, 0\nMOV v17, 0\nMOV v18, 0\nMOV v19, 0\nMOV v20, 0\nMOV v21, 0\nMOV v22, 0\nMOV v23, 0\nMOV v24, 0\nMOV v25, 0\nMOV v26, 0\nMOV v27, 0\nMOV v28, 0\nMOV v29, 0\nMOV v30, 0\nMOV v31, 0\nMOV v32, 0\nMOV v33, 0\nMOV v34, 0\nMOV v35, 0\nMOV v36, 0\nMOV v37, 0\nMOV v38, 0\nMOV v39, 0\nMOV v40, 0\nMOV v41, 0\nMOV v42, 0\nMOV v43, 0\nMOV v44, 0\nMOV v45, 0\nMOV v46, 0\nMOV v47, 0\nMOV v48, 0\nMOV v49, ",
+      "compiled": false,
+      "success": false,
+      "halted": false,
+      "steps": 0,
+      "compile_error": "ValueError: program must end in HALT"
+    },
+    {
+      "scenario_id": "ood:paraphrase:repeated_add:5",
+      "split": "ood",
+      "ood_group": "paraphrase",
+      "components": [
+        "repeated_add"
+      ],
+      "reference_steps": 11,
+      "prompt_tokens": 528,
+      "generated_tokens": 384,
+      "generation_seconds": 35.94817662501009,
+      "prefill_forward_passes": 1,
+      "cached_token_forward_passes": 383,
+      "raw_output": "```assembly\nMOV v12, 0x0000\nMOV v13, 0x0000\nMOV v14, 0x0000\nMOV v15, 0x0000\n\nMOV v2, [0x5000 + 0x0000]  ; Load multiplicand\nMOV v3, [0x5000 + 0x0004]  ; Load count\n\nMOV v11, v2\nMOV v13, v3\n\nMOV v14, v11\nMOV v15, v13\n\nMOV v12, v14\nMOV v13, v15\n\nMOV v14, v11\nMOV v15, v13\n\nMOV v14, v11\nMOV v15, v13\n\nMOV v14, v11\nMOV v15, v13\n\nMOV v14, v11\nMOV v15, v13\n\nMOV v14, v11\nMOV v15, v13\n\nMOV v14, v11\nMOV v15, v13\n\nMOV v14, v11\nMOV v15, v13\n\nMOV v14, v11\nMOV v15, v13\n\nMOV v14, v11\nMOV v15, v13\n\nMOV v14, v11\nMOV v15, v13\n\nMOV v14, v11\nMOV v15, v13\n\nMOV v14, v11\nMOV v15, v13\n\nMOV v14, v11\nMOV",
+      "compiled": false,
+      "success": false,
+      "halted": false,
+      "steps": 0,
+      "compile_error": "ValueError: program must end in HALT"
+    },
+    {
+      "scenario_id": "ood:paraphrase:popcount:6",
+      "split": "ood",
+      "ood_group": "paraphrase",
+      "components": [
+        "popcount"
+      ],
+      "reference_steps": 42,
+      "prompt_tokens": 519,
+      "generated_tokens": 384,
+      "generation_seconds": 30.710161708993837,
+      "prefill_forward_passes": 1,
+      "cached_token_forward_passes": 383,
+      "raw_output": "```assembly\nMOV v4, 0\nMOV v0, 0\nMOV v1, 0\nMOV v2, 0\nMOV v3, 0\nMOV v4, 0\nMOV v5, 0\nMOV v6, 0\nMOV v7, 0\nMOV v8, 0\nMOV v9, 0\nMOV v10, 0\nMOV v11, 0\nMOV v12, 0\nMOV v13, 0\nMOV v14, 0\nMOV v15, 0\nMOV v16, 0\nMOV v17, 0\nMOV v18, 0\nMOV v19, 0\nMOV v20, 0\nMOV v21, 0\nMOV v22, 0\nMOV v23, 0\nMOV v24, 0\nMOV v25, 0\nMOV v26, 0\nMOV v27, 0\nMOV v28, 0\nMOV v29, 0\nMOV v30, 0\nMOV v31, 0\nMOV v32, 0\nMOV v33, 0\nMOV v34, 0\nMOV v35, 0\nMOV v36, 0\nMOV v37, 0\nMOV v38, 0\nMOV v39, 0\nMOV v40, 0\nMOV v41, 0\nMOV v42, 0\nMOV v43, 0\nMOV v44, 0\nMOV v45, 0\nMOV v46, 0\nMOV v47, 0\n",
+      "compiled": false,
+      "success": false,
+      "halted": false,
+      "steps": 0,
+      "compile_error": "ValueError: program must end in HALT"
+    },
+    {
+      "scenario_id": "ood:paraphrase:shift_mul:7",
+      "split": "ood",
+      "ood_group": "paraphrase",
+      "components": [
+        "shift_mul"
+      ],
+      "reference_steps": 23,
+      "prompt_tokens": 523,
+      "generated_tokens": 384,
+      "generation_seconds": 30.655811707983958,
+      "prefill_forward_passes": 1,
+      "cached_token_forward_passes": 383,
+      "raw_output": "```assembly\nMOV v8, v15\nMOV v9, v14\nMOV v10, v13\nMOV v11, v12\nMOV v12, v11\nMOV v13, v10\nMOV v14, v9\nMOV v15, v8\nMOV v16, v15\nMOV v17, v14\nMOV v18, v13\nMOV v19, v12\nMOV v20, v11\nMOV v21, v10\nMOV v22, v9\nMOV v23, v8\nMOV v24, v7\nMOV v25, v6\nMOV v26, v5\nMOV v27, v4\nMOV v28, v3\nMOV v29, v2\nMOV v30, v1\nMOV v31, v0\nMOV v32, v1\nMOV v33, v2\nMOV v34, v3\nMOV v35, v4\nMOV v36, v5\nMOV v37, v6\nMOV v38, v7\nMOV v39, v8\nMOV v40, v9\nMOV v41, v10\nMOV v42, v11\nMOV v43, v12\nMOV v44, v13\nMOV v45, v14\nMOV v46, v15\nMOV v47, v16\nMOV v48, v17\nMOV v49, v18\nMOV v50, v19\nMOV v51, v20\nMOV v52, v21",
+      "compiled": false,
+      "success": false,
+      "halted": false,
+      "steps": 0,
+      "compile_error": "ValueError: program must end in HALT"
+    },
+    {
+      "scenario_id": "ood:paraphrase:array_sum:8",
+      "split": "ood",
+      "ood_group": "paraphrase",
+      "components": [
+        "array_sum"
+      ],
+      "reference_steps": 24,
+      "prompt_tokens": 525,
+      "generated_tokens": 384,
+      "generation_seconds": 35.95302758400794,
+      "prefill_forward_passes": 1,
+      "cached_token_forward_passes": 383,
+      "raw_output": "```assembly\nMOV v6, v0\nMOV v12, v2\nMOV v13, v3\nMOV v14, v4\nMOV v15, v5\nMOV v16, v6\nMOV v17, v7\nMOV v18, v8\nMOV v19, v9\nMOV v20, v10\nMOV v21, v11\nMOV v22, v12\nMOV v23, v13\nMOV v24, v14\nMOV v25, v15\nMOV v26, v16\nMOV v27, v17\nMOV v28, v18\nMOV v29, v19\nMOV v30, v20\nMOV v31, v21\nMOV v32, v22\nMOV v33, v23\nMOV v34, v24\nMOV v35, v25\nMOV v36, v26\nMOV v37, v27\nMOV v38, v28\nMOV v39, v29\nMOV v40, v30\nMOV v41, v31\nMOV v42, v32\nMOV v43, v33\nMOV v44, v34\nMOV v45, v35\nMOV v46, v36\nMOV v47, v37\nMOV v48, v38\nMOV v49, v39\nMOV v50, v40\nMOV v51, v41\nMOV v52, v42\nMOV v53, v43\nMOV v54",
+      "compiled": false,
+      "success": false,
+      "halted": false,
+      "steps": 0,
+      "compile_error": "ValueError: program must end in HALT"
+    }
+  ]
+}
