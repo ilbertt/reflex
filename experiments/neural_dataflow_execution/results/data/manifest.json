@@ -1,0 +1,41 @@
+{
+  "format": 1,
+  "source": "experiments/cross_representation_distillation/results/data",
+  "splits": {
+    "train": {
+      "scenarios": 1024,
+      "dynamic_reference_steps": 41681,
+      "static_dataflow_actions": 19142,
+      "sha256_uncompressed": "45b17605df248b0c39eed41040be2b995718c3ed79a1a58a362d621047d82cd5",
+      "phi_sites": 3464
+    },
+    "val": {
+      "scenarios": 128,
+      "dynamic_reference_steps": 5167,
+      "static_dataflow_actions": 2368,
+      "sha256_uncompressed": "36111a95796ee1262f61b0efefbf3b8bc27c4fa73633bc111fa5219fb32d94bf",
+      "phi_sites": 427
+    },
+    "test": {
+      "scenarios": 192,
+      "dynamic_reference_steps": 7693,
+      "static_dataflow_actions": 3544,
+      "sha256_uncompressed": "b7d7ade53c478e5143709272feb38889f5f41e7843d67224426ffb684f936159",
+      "phi_sites": 641
+    },
+    "ood": {
+      "scenarios": 384,
+      "dynamic_reference_steps": 16173,
+      "static_dataflow_actions": 6253,
+      "sha256_uncompressed": "2d2fc83d6f7aaf2b228bf9fc2b100d7f42df00343687654ccf2cdb9059f2d696",
+      "phi_sites": 1103
+    },
+    "critical": {
+      "scenarios": 64,
+      "dynamic_reference_steps": 6693,
+      "static_dataflow_actions": 2176,
+      "sha256_uncompressed": "83333755e84f7897a6a19d63b604d7a30ed00b910d12594e3d4f2d30e7601e60",
+      "phi_sites": 512
+    }
+  }
+}
