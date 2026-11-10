@@ -1,0 +1,25 @@
+{
+  "programs": 193,
+  "matched": 193,
+  "mismatches": [],
+  "heldout_compositions": 64,
+  "critical_filter_accumulate_store": 64,
+  "semantics": [
+    "SSA inputs and definitions",
+    "all-spilled physical allocation",
+    "parallel PHI edge copies",
+    "loop-carried state",
+    "uint32 arithmetic",
+    "signed LT",
+    "logical SHR",
+    "EQ expansion",
+    "SELECT",
+    "LOAD/STORE",
+    "RETURN/HALT",
+    "randomized physical temporaries"
+  ],
+  "invalid_memory_error_behavior_matched": 1,
+  "internal_spill_base": "0x6000",
+  "result_base": "0x7000",
+  "success": true
+}

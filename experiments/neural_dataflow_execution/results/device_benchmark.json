@@ -1,0 +1,117 @@
+{
+  "environment": {
+    "platform": "macOS-27.2-arm64-arm-64bit",
+    "python": "3.12.13",
+    "torch": "2.4.1",
+    "mps_available": true,
+    "git": "a7579b63909b506fccbf7a150d15b801ff63c953"
+  },
+  "deterministic": {
+    "scenarios": 768,
+    "task_success": 1.0,
+    "mean_actions": 46.518229166666664,
+    "mean_complete_task_us": 110.6422226939685
+  },
+  "training": [
+    {
+      "kind": "df_pointer",
+      "seed": 770,
+      "epochs": 2,
+      "batch_size": 16,
+      "lr": 0.001,
+      "train_limit": 72,
+      "device": "cpu",
+      "hidden": 96,
+      "recurrent": 128,
+      "provenance": true,
+      "immediate": "compositional",
+      "persistent": true,
+      "curriculum": true,
+      "decoder": "autoregressive",
+      "chunk_size": 8,
+      "data": "experiments/neural_dataflow_execution/results/data",
+      "parameters": 285641,
+      "updates": 4,
+      "examples_consumed": 674,
+      "runtime_seconds": 14.328352249984164,
+      "peak_rss_mb": 535.40625,
+      "final_validation": {
+        "epoch": 2,
+        "action_accuracy": 0.0340623185600929,
+        "operation_accuracy": 0.2742403715889297,
+        "steps": 5167,
+        "field_accuracy": {
+          "src1": 0.07434464976364417,
+          "src2": 0.08541320022185246,
+          "src3": null,
+          "const": 0.03116883116883117,
+          "branch": 0.0
+        },
+        "execution_32": {
+          "scenarios": 32,
+          "task_success": 0.0,
+          "completion": 0.0
+        },
+        "updates": 4,
+        "examples_consumed": 674,
+        "learning_rate": 0.0006717830723281001
+      }
+    },
+    {
+      "kind": "df_pointer",
+      "seed": 770,
+      "epochs": 2,
+      "batch_size": 16,
+      "lr": 0.001,
+      "train_limit": 72,
+      "device": "mps",
+      "hidden": 96,
+      "recurrent": 128,
+      "provenance": true,
+      "immediate": "compositional",
+      "persistent": true,
+      "curriculum": true,
+      "decoder": "autoregressive",
+      "chunk_size": 8,
+      "data": "experiments/neural_dataflow_execution/results/data",
+      "parameters": 285641,
+      "updates": 4,
+      "examples_consumed": 674,
+      "runtime_seconds": 371.76381345800473,
+      "peak_rss_mb": 2726.390625,
+      "final_validation": {
+        "epoch": 2,
+        "action_accuracy": 0.0340623185600929,
+        "operation_accuracy": 0.2742403715889297,
+        "steps": 5167,
+        "field_accuracy": {
+          "src1": 0.07455951869359691,
+          "src2": 0.08264004437049362,
+          "src3": null,
+          "const": 0.03636363636363636,
+          "branch": 0.0
+        },
+        "execution_32": {
+          "scenarios": 32,
+          "task_success": 0.0,
+          "completion": 0.0
+        },
+        "updates": 4,
+        "examples_consumed": 674,
+        "learning_rate": 0.0006717830723281001
+      }
+    }
+  ],
+  "inference": [
+    {
+      "device": "cpu",
+      "single_step_us": 669.5408400264569,
+      "steps_per_second": 1493.560870701308
+    },
+    {
+      "device": "mps",
+      "single_step_us": 14800.520830031019,
+      "steps_per_second": 67.56518986622069
+    }
+  ]
+}

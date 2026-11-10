@@ -1,0 +1,2051 @@
+{
+  "method": "Dense random bijection of every actual value handle before every action; contents, definitions, dependencies, memory, and allocation order are preserved.",
+  "runs": [
+    {
+      "kind": "df_pointer",
+      "seed": 0,
+      "splits": {
+        "test": {
+          "scenarios": 192,
+          "task_success": 0.17708333333333334,
+          "successes": 34,
+          "completion": 0.9583333333333334,
+          "composition_success": 0.05,
+          "invalid_action_rate": 0.0011013215859030838,
+          "premature_termination_rate": 0.78125,
+          "mean_steps": 37.791666666666664,
+          "mean_forwards": 37.833333333333336,
+          "mean_rollout_ms": 31.548822265600997,
+          "first_divergence_mean": 0.7916666666666666,
+          "successful_alternative_paths": 34,
+          "first_error_decomposition": {
+            "wrong_value_identity": 32,
+            "wrong_operation": 0,
+            "wrong_constant_value": 8,
+            "wrong_control_flow_target": 0,
+            "wrong_return_value": 0,
+            "premature_termination": 0
+          },
+          "ood_groups": {},
+          "families": {
+            "add3": {
+              "scenarios": 11,
+              "task_success": 0.09090909090909091,
+              "successes": 1
+            },
+            "add3+bitmix": {
+              "scenarios": 10,
+              "task_success": 0.0,
+              "successes": 0
+            },
+            "array_sum": {
+              "scenarios": 11,
+              "task_success": 0.18181818181818182,
+              "successes": 2
+            },
+            "array_sum+copy": {
+              "scenarios": 10,
+              "task_success": 0.1,
+              "successes": 1
+            },
+            "bitmix": {
+              "scenarios": 11,
+              "task_success": 0.09090909090909091,
+              "successes": 1
+            },
+            "conditional": {
+              "scenarios": 11,
+              "task_success": 0.0,
+              "successes": 0
+            },
+            "conditional+popcount": {
+              "scenarios": 10,
+              "task_success": 0.0,
+              "successes": 0
+            },
+            "const_shift": {
+              "scenarios": 11,
+              "task_success": 0.2727272727272727,
+              "successes": 3
+            },
+            "copy": {
+              "scenarios": 11,
+              "task_success": 0.2727272727272727,
+              "successes": 3
+            },
+            "count_lt": {
+              "scenarios": 11,
+              "task_success": 0.2727272727272727,
+              "successes": 3
+            },
+            "count_lt+array_sum": {
+              "scenarios": 10,
+              "task_success": 0.1,
+              "successes": 1
+            },
+            "find": {
+              "scenarios": 11,
+              "task_success": 0.6363636363636364,
+              "successes": 7
+            },
+            "popcount": {
+              "scenarios": 11,
+              "task_success": 0.7272727272727273,
+              "successes": 8
+            },
+            "repeated_add": {
+              "scenarios": 11,
+              "task_success": 0.09090909090909091,
+              "successes": 1
+            },
+            "shift_mul": {
+              "scenarios": 11,
+              "task_success": 0.0,
+              "successes": 0
+            },
+            "shift_mul+const_shift": {
+              "scenarios": 10,
+              "task_success": 0.1,
+              "successes": 1
+            },
+            "sum_range": {
+              "scenarios": 11,
+              "task_success": 0.18181818181818182,
+              "successes": 2
+            },
+            "sum_range+repeated_add": {
+              "scenarios": 10,
+              "task_success": 0.0,
+              "successes": 0
+            }
+          },
+          "success_by_execution_length": {
+            "01-08": {
+              "scenarios": 54,
+              "task_success": 0.09259259259259259,
+              "successes": 5
+            },
+            "09-24": {
+              "scenarios": 12,
+              "task_success": 0.08333333333333333,
+              "successes": 1
+            },
+            "25-48": {
+              "scenarios": 53,
+              "task_success": 0.2641509433962264,
+              "successes": 14
+            },
+            "49-96": {
+              "scenarios": 68,
+              "task_success": 0.19117647058823528,
+              "successes": 13
+            },
+            "97-192": {
+              "scenarios": 5,
+              "task_success": 0.2,
+              "successes": 1
+            }
+          }
+        },
+        "ood": {
+          "scenarios": 384,
+          "task_success": 0.14583333333333334,
+          "successes": 56,
+          "completion": 0.9270833333333334,
+          "composition_success": 0.0,
+          "invalid_action_rate": 0.002969561989606533,
+          "premature_termination_rate": 0.78125,
+          "mean_steps": 24.481770833333332,
+          "mean_forwards": 24.5546875,
+          "mean_rollout_ms": 19.762231877772745,
+          "first_divergence_mean": 0.7135416666666666,
+          "successful_alternative_paths": 56,
+          "first_error_decomposition": {
+            "wrong_value_identity": 80,
+            "wrong_operation": 2,
+            "wrong_constant_value": 28,
+            "wrong_control_flow_target": 0,
+            "wrong_return_value": 0,
+            "premature_termination": 0
+          },
+          "ood_groups": {
+            "composition": {
+              "scenarios": 64,
+              "task_success": 0.0,
+              "successes": 0
+            },
+            "long": {
+              "scenarios": 64,
+              "task_success": 0.0625,
+              "successes": 4
+            },
+            "memory": {
+              "scenarios": 64,
+              "task_success": 0.25,
+              "successes": 16
+            },
+            "paraphrase": {
+              "scenarios": 64,
+              "task_success": 0.234375,
+              "successes": 15
+            },
+            "registers": {
+              "scenarios": 64,
+              "task_success": 0.21875,
+              "successes": 14
+            },
+            "values": {
+              "scenarios": 64,
+              "task_success": 0.109375,
+              "successes": 7
+            }
+          },
+          "families": {
+            "add3": {
+              "scenarios": 30,
+              "task_success": 0.0,
+              "successes": 0
+            },
+            "add3+bitmix+conditional": {
+              "scenarios": 7,
+              "task_success": 0.0,
+              "successes": 0
+            },
+            "add3+conditional": {
+              "scenarios": 8,
+              "task_success": 0.0,
+              "successes": 0
+            },
+            "array_sum": {
+              "scenarios": 25,
+              "task_success": 0.24,
+              "successes": 6
+            },
+            "bitmix": {
+              "scenarios": 30,
+              "task_success": 0.06666666666666667,
+              "successes": 2
+            },
+            "bitmix+popcount": {
+              "scenarios": 7,
+              "task_success": 0.0,
+              "successes": 0
+            },
+            "conditional": {
+              "scenarios": 30,
+              "task_success": 0.06666666666666667,
+              "successes": 2
+            },
+            "const_shift": {
+              "scenarios": 30,
+              "task_success": 0.06666666666666667,
+              "successes": 2
+            },
+            "copy": {
+              "scenarios": 25,
+              "task_success": 0.12,
+              "successes": 3
+            },
+            "copy+count_lt": {
+              "scenarios": 7,
+              "task_success": 0.0,
+              "successes": 0
+            },
+            "count_lt": {
+              "scenarios": 25,
+              "task_success": 0.32,
+              "successes": 8
+            },
+            "find": {
+              "scenarios": 25,
+              "task_success": 0.64,
+              "successes": 16
+            },
+            "find+array_sum": {
+              "scenarios": 7,
+              "task_success": 0.0,
+              "successes": 0
+            },
+            "popcount": {
+              "scenarios": 25,
+              "task_success": 0.4,
+              "successes": 10
+            },
+            "repeated_add": {
+              "scenarios": 25,
+              "task_success": 0.08,
+              "successes": 2
+            },
+            "repeated_add+add3+shift_mul": {
+              "scenarios": 7,
+              "task_success": 0.0,
+              "successes": 0
+            },
+            "repeated_add+shift_mul": {
+              "scenarios": 7,
+              "task_success": 0.0,
+              "successes": 0
+            },
+            "shift_mul": {
+              "scenarios": 25,
+              "task_success": 0.04,
+              "successes": 1
+            },
+            "sum_range": {
+              "scenarios": 25,
+              "task_success": 0.16,
+              "successes": 4
+            },
+            "sum_range+const_shift": {
+              "scenarios": 7,
+              "task_success": 0.0,
+              "successes": 0
+            },
+            "sum_range+popcount+const_shift": {
+              "scenarios": 7,
+              "task_success": 0.0,
+              "successes": 0
+            }
+          },
+          "success_by_execution_length": {
+            "01-08": {
+              "scenarios": 120,
+              "task_success": 0.05,
+              "successes": 6
+            },
+            "09-24": {
+              "scenarios": 33,
+              "task_success": 0.030303030303030304,
+              "successes": 1
+            },
+            "25-48": {
+              "scenarios": 95,
+              "task_success": 0.2736842105263158,
+              "successes": 26
+            },
+            "49-96": {
+              "scenarios": 97,
+              "task_success": 0.20618556701030927,
+              "successes": 20
+            },
+            "97-192": {
+              "scenarios": 36,
+              "task_success": 0.08333333333333333,
+              "successes": 3
+            },
+            "193+": {
+              "scenarios": 3,
+              "task_success": 0.0,
+              "successes": 0
+            }
+          }
+        }
+      }
+    },
+    {
+      "kind": "df_pointer",
+      "seed": 1,
+      "splits": {
+        "test": {
+          "scenarios": 192,
+          "task_success": 0.10416666666666667,
+          "successes": 20,
+          "completion": 0.7604166666666666,
+          "composition_success": 0.03333333333333333,
+          "invalid_action_rate": 0.006980273141122913,
+          "premature_termination_rate": 0.65625,
+          "mean_steps": 34.083333333333336,
+          "mean_forwards": 34.322916666666664,
+          "mean_rollout_ms": 28.45168858281492,
+          "first_divergence_mean": 0.7916666666666666,
+          "successful_alternative_paths": 20,
+          "first_error_decomposition": {
+            "wrong_value_identity": 32,
+            "wrong_operation": 0,
+            "wrong_constant_value": 8,
+            "wrong_control_flow_target": 0,
+            "wrong_return_value": 0,
+            "premature_termination": 0
+          },
+          "ood_groups": {},
+          "families": {
+            "add3": {
+              "scenarios": 11,
+              "task_success": 0.0,
+              "successes": 0
+            },
+            "add3+bitmix": {
+              "scenarios": 10,
+              "task_success": 0.0,
+              "successes": 0
+            },
+            "array_sum": {
+              "scenarios": 11,
+              "task_success": 0.0,
+              "successes": 0
+            },
+            "array_sum+copy": {
+              "scenarios": 10,
+              "task_success": 0.0,
+              "successes": 0
+            },
+            "bitmix": {
+              "scenarios": 11,
+              "task_success": 0.0,
+              "successes": 0
+            },
+            "conditional": {
+              "scenarios": 11,
+              "task_success": 0.0,
+              "successes": 0
+            },
+            "conditional+popcount": {
+              "scenarios": 10,
+              "task_success": 0.0,
+              "successes": 0
+            },
+            "const_shift": {
+              "scenarios": 11,
+              "task_success": 0.2727272727272727,
+              "successes": 3
+            },
+            "copy": {
+              "scenarios": 11,
+              "task_success": 0.0,
+              "successes": 0
+            },
+            "count_lt": {
+              "scenarios": 11,
+              "task_success": 0.0,
+              "successes": 0
+            },
+            "count_lt+array_sum": {
+              "scenarios": 10,
+              "task_success": 0.0,
+              "successes": 0
+            },
+            "find": {
+              "scenarios": 11,
+              "task_success": 0.18181818181818182,
+              "successes": 2
+            },
+            "popcount": {
+              "scenarios": 11,
+              "task_success": 0.7272727272727273,
+              "successes": 8
+            },
+            "repeated_add": {
+              "scenarios": 11,
+              "task_success": 0.0,
+              "successes": 0
+            },
+            "shift_mul": {
+              "scenarios": 11,
+              "task_success": 0.0,
+              "successes": 0
+            },
+            "shift_mul+const_shift": {
+              "scenarios": 10,
+              "task_success": 0.0,
+              "successes": 0
+            },
+            "sum_range": {
+              "scenarios": 11,
+              "task_success": 0.45454545454545453,
+              "successes": 5
+            },
+            "sum_range+repeated_add": {
+              "scenarios": 10,
+              "task_success": 0.2,
+              "successes": 2
+            }
+          },
+          "success_by_execution_length": {
+            "01-08": {
+              "scenarios": 54,
+              "task_success": 0.05555555555555555,
+              "successes": 3
+            },
+            "09-24": {
+              "scenarios": 12,
+              "task_success": 0.4166666666666667,
+              "successes": 5
+            },
+            "25-48": {
+              "scenarios": 53,
+              "task_success": 0.07547169811320754,
+              "successes": 4
+            },
+            "49-96": {
+              "scenarios": 68,
+              "task_success": 0.11764705882352941,
+              "successes": 8
+            },
+            "97-192": {
+              "scenarios": 5,
+              "task_success": 0.0,
+              "successes": 0
+            }
+          }
+        },
+        "ood": {
+          "scenarios": 384,
+          "task_success": 0.08072916666666667,
+          "successes": 31,
+          "completion": 0.7864583333333334,
+          "composition_success": 0.0,
+          "invalid_action_rate": 0.00905677048818202,
+          "premature_termination_rate": 0.7057291666666666,
+          "mean_steps": 23.364583333333332,
+          "mean_forwards": 23.578125,
+          "mean_rollout_ms": 18.89211124398571,
+          "first_divergence_mean": 0.7213541666666666,
+          "successful_alternative_paths": 31,
+          "first_error_decomposition": {
+            "wrong_value_identity": 74,
+            "wrong_operation": 7,
+            "wrong_constant_value": 26,
+            "wrong_control_flow_target": 0,
+            "wrong_return_value": 0,
+            "premature_termination": 0
+          },
+          "ood_groups": {
+            "composition": {
+              "scenarios": 64,
+              "task_success": 0.0,
+              "successes": 0
+            },
+            "long": {
+              "scenarios": 64,
+              "task_success": 0.015625,
+              "successes": 1
+            },
+            "memory": {
+              "scenarios": 64,
+              "task_success": 0.09375,
+              "successes": 6
+            },
+            "paraphrase": {
+              "scenarios": 64,
+              "task_success": 0.171875,
+              "successes": 11
+            },
+            "registers": {
+              "scenarios": 64,
+              "task_success": 0.15625,
+              "successes": 10
+            },
+            "values": {
+              "scenarios": 64,
+              "task_success": 0.046875,
+              "successes": 3
+            }
+          },
+          "families": {
+            "add3": {
+              "scenarios": 30,
+              "task_success": 0.06666666666666667,
+              "successes": 2
+            },
+            "add3+bitmix+conditional": {
+              "scenarios": 7,
+              "task_success": 0.0,
+              "successes": 0
+            },
+            "add3+conditional": {
+              "scenarios": 8,
+              "task_success": 0.0,
+              "successes": 0
+            },
+            "array_sum": {
+              "scenarios": 25,
+              "task_success": 0.0,
+              "successes": 0
+            },
+            "bitmix": {
+              "scenarios": 30,
+              "task_success": 0.06666666666666667,
+              "successes": 2
+            },
+            "bitmix+popcount": {
+              "scenarios": 7,
+              "task_success": 0.0,
+              "successes": 0
+            },
+            "conditional": {
+              "scenarios": 30,
+              "task_success": 0.0,
+              "successes": 0
+            },
+            "const_shift": {
+              "scenarios": 30,
+              "task_success": 0.13333333333333333,
+              "successes": 4
+            },
+            "copy": {
+              "scenarios": 25,
+              "task_success": 0.04,
+              "successes": 1
+            },
+            "copy+count_lt": {
+              "scenarios": 7,
+              "task_success": 0.0,
+              "successes": 0
+            },
+            "count_lt": {
+              "scenarios": 25,
+              "task_success": 0.12,
+              "successes": 3
+            },
+            "find": {
+              "scenarios": 25,
+              "task_success": 0.24,
+              "successes": 6
+            },
+            "find+array_sum": {
+              "scenarios": 7,
+              "task_success": 0.0,
+              "successes": 0
+            },
+            "popcount": {
+              "scenarios": 25,
+              "task_success": 0.36,
+              "successes": 9
+            },
+            "repeated_add": {
+              "scenarios": 25,
+              "task_success": 0.04,
+              "successes": 1
+            },
+            "repeated_add+add3+shift_mul": {
+              "scenarios": 7,
+              "task_success": 0.0,
+              "successes": 0
+            },
+            "repeated_add+shift_mul": {
+              "scenarios": 7,
+              "task_success": 0.0,
+              "successes": 0
+            },
+            "shift_mul": {
+              "scenarios": 25,
+              "task_success": 0.04,
+              "successes": 1
+            },
+            "sum_range": {
+              "scenarios": 25,
+              "task_success": 0.08,
+              "successes": 2
+            },
+            "sum_range+const_shift": {
+              "scenarios": 7,
+              "task_success": 0.0,
+              "successes": 0
+            },
+            "sum_range+popcount+const_shift": {
+              "scenarios": 7,
+              "task_success": 0.0,
+              "successes": 0
+            }
+          },
+          "success_by_execution_length": {
+            "01-08": {
+              "scenarios": 120,
+              "task_success": 0.06666666666666667,
+              "successes": 8
+            },
+            "09-24": {
+              "scenarios": 33,
+              "task_success": 0.09090909090909091,
+              "successes": 3
+            },
+            "25-48": {
+              "scenarios": 95,
+              "task_success": 0.06315789473684211,
+              "successes": 6
+            },
+            "49-96": {
+              "scenarios": 97,
+              "task_success": 0.13402061855670103,
+              "successes": 13
+            },
+            "97-192": {
+              "scenarios": 36,
+              "task_success": 0.027777777777777776,
+              "successes": 1
+            },
+            "193+": {
+              "scenarios": 3,
+              "task_success": 0.0,
+              "successes": 0
+            }
+          }
+        }
+      }
+    },
+    {
+      "kind": "df_pointer",
+      "seed": 2,
+      "splits": {
+        "test": {
+          "scenarios": 192,
+          "task_success": 0.16145833333333334,
+          "successes": 31,
+          "completion": 0.8958333333333334,
+          "composition_success": 0.016666666666666666,
+          "invalid_action_rate": 0.002785515320334262,
+          "premature_termination_rate": 0.734375,
+          "mean_steps": 37.291666666666664,
+          "mean_forwards": 37.395833333333336,
+          "mean_rollout_ms": 30.886562953734636,
+          "first_divergence_mean": 0.796875,
+          "successful_alternative_paths": 31,
+          "first_error_decomposition": {
+            "wrong_value_identity": 32,
+            "wrong_operation": 0,
+            "wrong_constant_value": 7,
+            "wrong_control_flow_target": 0,
+            "wrong_return_value": 0,
+            "premature_termination": 0
+          },
+          "ood_groups": {},
+          "families": {
+            "add3": {
+              "scenarios": 11,
+              "task_success": 0.0,
+              "successes": 0
+            },
+            "add3+bitmix": {
+              "scenarios": 10,
+              "task_success": 0.0,
+              "successes": 0
+            },
+            "array_sum": {
+              "scenarios": 11,
+              "task_success": 0.18181818181818182,
+              "successes": 2
+            },
+            "array_sum+copy": {
+              "scenarios": 10,
+              "task_success": 0.0,
+              "successes": 0
+            },
+            "bitmix": {
+              "scenarios": 11,
+              "task_success": 0.18181818181818182,
+              "successes": 2
+            },
+            "conditional": {
+              "scenarios": 11,
+              "task_success": 0.0,
+              "successes": 0
+            },
+            "conditional+popcount": {
+              "scenarios": 10,
+              "task_success": 0.0,
+              "successes": 0
+            },
+            "const_shift": {
+              "scenarios": 11,
+              "task_success": 0.36363636363636365,
+              "successes": 4
+            },
+            "copy": {
+              "scenarios": 11,
+              "task_success": 0.0,
+              "successes": 0
+            },
+            "count_lt": {
+              "scenarios": 11,
+              "task_success": 0.0,
+              "successes": 0
+            },
+            "count_lt+array_sum": {
+              "scenarios": 10,
+              "task_success": 0.0,
+              "successes": 0
+            },
+            "find": {
+              "scenarios": 11,
+              "task_success": 1.0,
+              "successes": 11
+            },
+            "popcount": {
+              "scenarios": 11,
+              "task_success": 0.6363636363636364,
+              "successes": 7
+            },
+            "repeated_add": {
+              "scenarios": 11,
+              "task_success": 0.09090909090909091,
+              "successes": 1
+            },
+            "shift_mul": {
+              "scenarios": 11,
+              "task_success": 0.0,
+              "successes": 0
+            },
+            "shift_mul+const_shift": {
+              "scenarios": 10,
+              "task_success": 0.0,
+              "successes": 0
+            },
+            "sum_range": {
+              "scenarios": 11,
+              "task_success": 0.2727272727272727,
+              "successes": 3
+            },
+            "sum_range+repeated_add": {
+              "scenarios": 10,
+              "task_success": 0.1,
+              "successes": 1
+            }
+          },
+          "success_by_execution_length": {
+            "01-08": {
+              "scenarios": 54,
+              "task_success": 0.1111111111111111,
+              "successes": 6
+            },
+            "09-24": {
+              "scenarios": 12,
+              "task_success": 0.25,
+              "successes": 3
+            },
+            "25-48": {
+              "scenarios": 53,
+              "task_success": 0.16981132075471697,
+              "successes": 9
+            },
+            "49-96": {
+              "scenarios": 68,
+              "task_success": 0.19117647058823528,
+              "successes": 13
+            },
+            "97-192": {
+              "scenarios": 5,
+              "task_success": 0.0,
+              "successes": 0
+            }
+          }
+        },
+        "ood": {
+          "scenarios": 384,
+          "task_success": 0.11979166666666667,
+          "successes": 46,
+          "completion": 0.8385416666666666,
+          "composition_success": 0.0,
+          "invalid_action_rate": 0.0058790062582969845,
+          "premature_termination_rate": 0.71875,
+          "mean_steps": 27.302083333333332,
+          "mean_forwards": 27.463541666666668,
+          "mean_rollout_ms": 22.262166650762083,
+          "first_divergence_mean": 0.7083333333333334,
+          "successful_alternative_paths": 46,
+          "first_error_decomposition": {
+            "wrong_value_identity": 75,
+            "wrong_operation": 7,
+            "wrong_constant_value": 30,
+            "wrong_control_flow_target": 0,
+            "wrong_return_value": 0,
+            "premature_termination": 0
+          },
+          "ood_groups": {
+            "composition": {
+              "scenarios": 64,
+              "task_success": 0.0,
+              "successes": 0
+            },
+            "long": {
+              "scenarios": 64,
+              "task_success": 0.09375,
+              "successes": 6
+            },
+            "memory": {
+              "scenarios": 64,
+              "task_success": 0.15625,
+              "successes": 10
+            },
+            "paraphrase": {
+              "scenarios": 64,
+              "task_success": 0.203125,
+              "successes": 13
+            },
+            "registers": {
+              "scenarios": 64,
+              "task_success": 0.203125,
+              "successes": 13
+            },
+            "values": {
+              "scenarios": 64,
+              "task_success": 0.0625,
+              "successes": 4
+            }
+          },
+          "families": {
+            "add3": {
+              "scenarios": 30,
+              "task_success": 0.03333333333333333,
+              "successes": 1
+            },
+            "add3+bitmix+conditional": {
+              "scenarios": 7,
+              "task_success": 0.0,
+              "successes": 0
+            },
+            "add3+conditional": {
+              "scenarios": 8,
+              "task_success": 0.0,
+              "successes": 0
+            },
+            "array_sum": {
+              "scenarios": 25,
+              "task_success": 0.04,
+              "successes": 1
+            },
+            "bitmix": {
+              "scenarios": 30,
+              "task_success": 0.1,
+              "successes": 3
+            },
+            "bitmix+popcount": {
+              "scenarios": 7,
+              "task_success": 0.0,
+              "successes": 0
+            },
+            "conditional": {
+              "scenarios": 30,
+              "task_success": 0.0,
+              "successes": 0
+            },
+            "const_shift": {
+              "scenarios": 30,
+              "task_success": 0.06666666666666667,
+              "successes": 2
+            },
+            "copy": {
+              "scenarios": 25,
+              "task_success": 0.04,
+              "successes": 1
+            },
+            "copy+count_lt": {
+              "scenarios": 7,
+              "task_success": 0.0,
+              "successes": 0
+            },
+            "count_lt": {
+              "scenarios": 25,
+              "task_success": 0.12,
+              "successes": 3
+            },
+            "find": {
+              "scenarios": 25,
+              "task_success": 0.64,
+              "successes": 16
+            },
+            "find+array_sum": {
+              "scenarios": 7,
+              "task_success": 0.0,
+              "successes": 0
+            },
+            "popcount": {
+              "scenarios": 25,
+              "task_success": 0.4,
+              "successes": 10
+            },
+            "repeated_add": {
+              "scenarios": 25,
+              "task_success": 0.04,
+              "successes": 1
+            },
+            "repeated_add+add3+shift_mul": {
+              "scenarios": 7,
+              "task_success": 0.0,
+              "successes": 0
+            },
+            "repeated_add+shift_mul": {
+              "scenarios": 7,
+              "task_success": 0.0,
+              "successes": 0
+            },
+            "shift_mul": {
+              "scenarios": 25,
+              "task_success": 0.04,
+              "successes": 1
+            },
+            "sum_range": {
+              "scenarios": 25,
+              "task_success": 0.28,
+              "successes": 7
+            },
+            "sum_range+const_shift": {
+              "scenarios": 7,
+              "task_success": 0.0,
+              "successes": 0
+            },
+            "sum_range+popcount+const_shift": {
+              "scenarios": 7,
+              "task_success": 0.0,
+              "successes": 0
+            }
+          },
+          "success_by_execution_length": {
+            "01-08": {
+              "scenarios": 120,
+              "task_success": 0.05,
+              "successes": 6
+            },
+            "09-24": {
+              "scenarios": 33,
+              "task_success": 0.18181818181818182,
+              "successes": 6
+            },
+            "25-48": {
+              "scenarios": 95,
+              "task_success": 0.11578947368421053,
+              "successes": 11
+            },
+            "49-96": {
+              "scenarios": 97,
+              "task_success": 0.18556701030927836,
+              "successes": 18
+            },
+            "97-192": {
+              "scenarios": 36,
+              "task_success": 0.1388888888888889,
+              "successes": 5
+            },
+            "193+": {
+              "scenarios": 3,
+              "task_success": 0.0,
+              "successes": 0
+            }
+          }
+        }
+      }
+    },
+    {
+      "kind": "df_categorical",
+      "seed": 0,
+      "splits": {
+        "test": {
+          "scenarios": 192,
+          "task_success": 0.0,
+          "successes": 0,
+          "completion": 0.5,
+          "composition_success": 0.0,
+          "invalid_action_rate": 0.008248556502612043,
+          "premature_termination_rate": 0.5,
+          "mean_steps": 56.359375,
+          "mean_forwards": 56.828125,
+          "mean_rollout_ms": 48.56303363006494,
+          "first_divergence_mean": 0.7864583333333334,
+          "successful_alternative_paths": 0,
+          "first_error_decomposition": {
+            "wrong_value_identity": 32,
+            "wrong_operation": 0,
+            "wrong_constant_value": 9,
+            "wrong_control_flow_target": 0,
+            "wrong_return_value": 0,
+            "premature_termination": 0
+          },
+          "ood_groups": {},
+          "families": {
+            "add3": {
+              "scenarios": 11,
+              "task_success": 0.0,
+              "successes": 0
+            },
+            "add3+bitmix": {
+              "scenarios": 10,
+              "task_success": 0.0,
+              "successes": 0
+            },
+            "array_sum": {
+              "scenarios": 11,
+              "task_success": 0.0,
+              "successes": 0
+            },
+            "array_sum+copy": {
+              "scenarios": 10,
+              "task_success": 0.0,
+              "successes": 0
+            },
+            "bitmix": {
+              "scenarios": 11,
+              "task_success": 0.0,
+              "successes": 0
+            },
+            "conditional": {
+              "scenarios": 11,
+              "task_success": 0.0,
+              "successes": 0
+            },
+            "conditional+popcount": {
+              "scenarios": 10,
+              "task_success": 0.0,
+              "successes": 0
+            },
+            "const_shift": {
+              "scenarios": 11,
+              "task_success": 0.0,
+              "successes": 0
+            },
+            "copy": {
+              "scenarios": 11,
+              "task_success": 0.0,
+              "successes": 0
+            },
+            "count_lt": {
+              "scenarios": 11,
+              "task_success": 0.0,
+              "successes": 0
+            },
+            "count_lt+array_sum": {
+              "scenarios": 10,
+              "task_success": 0.0,
+              "successes": 0
+            },
+            "find": {
+              "scenarios": 11,
+              "task_success": 0.0,
+              "successes": 0
+            },
+            "popcount": {
+              "scenarios": 11,
+              "task_success": 0.0,
+              "successes": 0
+            },
+            "repeated_add": {
+              "scenarios": 11,
+              "task_success": 0.0,
+              "successes": 0
+            },
+            "shift_mul": {
+              "scenarios": 11,
+              "task_success": 0.0,
+              "successes": 0
+            },
+            "shift_mul+const_shift": {
+              "scenarios": 10,
+              "task_success": 0.0,
+              "successes": 0
+            },
+            "sum_range": {
+              "scenarios": 11,
+              "task_success": 0.0,
+              "successes": 0
+            },
+            "sum_range+repeated_add": {
+              "scenarios": 10,
+              "task_success": 0.0,
+              "successes": 0
+            }
+          },
+          "success_by_execution_length": {
+            "01-08": {
+              "scenarios": 54,
+              "task_success": 0.0,
+              "successes": 0
+            },
+            "09-24": {
+              "scenarios": 12,
+              "task_success": 0.0,
+              "successes": 0
+            },
+            "25-48": {
+              "scenarios": 53,
+              "task_success": 0.0,
+              "successes": 0
+            },
+            "49-96": {
+              "scenarios": 68,
+              "task_success": 0.0,
+              "successes": 0
+            },
+            "97-192": {
+              "scenarios": 5,
+              "task_success": 0.0,
+              "successes": 0
+            }
+          }
+        },
+        "ood": {
+          "scenarios": 384,
+          "task_success": 0.0026041666666666665,
+          "successes": 1,
+          "completion": 0.4817708333333333,
+          "composition_success": 0.0,
+          "invalid_action_rate": 0.00992490678989655,
+          "premature_termination_rate": 0.4791666666666667,
+          "mean_steps": 49.098958333333336,
+          "mean_forwards": 49.591145833333336,
+          "mean_rollout_ms": 41.529011049306064,
+          "first_divergence_mean": 0.71875,
+          "successful_alternative_paths": 1,
+          "first_error_decomposition": {
+            "wrong_value_identity": 65,
+            "wrong_operation": 17,
+            "wrong_constant_value": 26,
+            "wrong_control_flow_target": 0,
+            "wrong_return_value": 0,
+            "premature_termination": 0
+          },
+          "ood_groups": {
+            "composition": {
+              "scenarios": 64,
+              "task_success": 0.0,
+              "successes": 0
+            },
+            "long": {
+              "scenarios": 64,
+              "task_success": 0.0,
+              "successes": 0
+            },
+            "memory": {
+              "scenarios": 64,
+              "task_success": 0.015625,
+              "successes": 1
+            },
+            "paraphrase": {
+              "scenarios": 64,
+              "task_success": 0.0,
+              "successes": 0
+            },
+            "registers": {
+              "scenarios": 64,
+              "task_success": 0.0,
+              "successes": 0
+            },
+            "values": {
+              "scenarios": 64,
+              "task_success": 0.0,
+              "successes": 0
+            }
+          },
+          "families": {
+            "add3": {
+              "scenarios": 30,
+              "task_success": 0.0,
+              "successes": 0
+            },
+            "add3+bitmix+conditional": {
+              "scenarios": 7,
+              "task_success": 0.0,
+              "successes": 0
+            },
+            "add3+conditional": {
+              "scenarios": 8,
+              "task_success": 0.0,
+              "successes": 0
+            },
+            "array_sum": {
+              "scenarios": 25,
+              "task_success": 0.0,
+              "successes": 0
+            },
+            "bitmix": {
+              "scenarios": 30,
+              "task_success": 0.0,
+              "successes": 0
+            },
+            "bitmix+popcount": {
+              "scenarios": 7,
+              "task_success": 0.0,
+              "successes": 0
+            },
+            "conditional": {
+              "scenarios": 30,
+              "task_success": 0.0,
+              "successes": 0
+            },
+            "const_shift": {
+              "scenarios": 30,
+              "task_success": 0.0,
+              "successes": 0
+            },
+            "copy": {
+              "scenarios": 25,
+              "task_success": 0.0,
+              "successes": 0
+            },
+            "copy+count_lt": {
+              "scenarios": 7,
+              "task_success": 0.0,
+              "successes": 0
+            },
+            "count_lt": {
+              "scenarios": 25,
+              "task_success": 0.0,
+              "successes": 0
+            },
+            "find": {
+              "scenarios": 25,
+              "task_success": 0.0,
+              "successes": 0
+            },
+            "find+array_sum": {
+              "scenarios": 7,
+              "task_success": 0.0,
+              "successes": 0
+            },
+            "popcount": {
+              "scenarios": 25,
+              "task_success": 0.0,
+              "successes": 0
+            },
+            "repeated_add": {
+              "scenarios": 25,
+              "task_success": 0.04,
+              "successes": 1
+            },
+            "repeated_add+add3+shift_mul": {
+              "scenarios": 7,
+              "task_success": 0.0,
+              "successes": 0
+            },
+            "repeated_add+shift_mul": {
+              "scenarios": 7,
+              "task_success": 0.0,
+              "successes": 0
+            },
+            "shift_mul": {
+              "scenarios": 25,
+              "task_success": 0.0,
+              "successes": 0
+            },
+            "sum_range": {
+              "scenarios": 25,
+              "task_success": 0.0,
+              "successes": 0
+            },
+            "sum_range+const_shift": {
+              "scenarios": 7,
+              "task_success": 0.0,
+              "successes": 0
+            },
+            "sum_range+popcount+const_shift": {
+              "scenarios": 7,
+              "task_success": 0.0,
+              "successes": 0
+            }
+          },
+          "success_by_execution_length": {
+            "01-08": {
+              "scenarios": 120,
+              "task_success": 0.0,
+              "successes": 0
+            },
+            "09-24": {
+              "scenarios": 33,
+              "task_success": 0.0,
+              "successes": 0
+            },
+            "25-48": {
+              "scenarios": 95,
+              "task_success": 0.010526315789473684,
+              "successes": 1
+            },
+            "49-96": {
+              "scenarios": 97,
+              "task_success": 0.0,
+              "successes": 0
+            },
+            "97-192": {
+              "scenarios": 36,
+              "task_success": 0.0,
+              "successes": 0
+            },
+            "193+": {
+              "scenarios": 3,
+              "task_success": 0.0,
+              "successes": 0
+            }
+          }
+        }
+      }
+    },
+    {
+      "kind": "df_categorical",
+      "seed": 1,
+      "splits": {
+        "test": {
+          "scenarios": 192,
+          "task_success": 0.005208333333333333,
+          "successes": 1,
+          "completion": 0.59375,
+          "composition_success": 0.0,
+          "invalid_action_rate": 0.009295026557218734,
+          "premature_termination_rate": 0.5885416666666666,
+          "mean_steps": 42.744791666666664,
+          "mean_forwards": 43.145833333333336,
+          "mean_rollout_ms": 35.839565931079655,
+          "first_divergence_mean": 0.796875,
+          "successful_alternative_paths": 1,
+          "first_error_decomposition": {
+            "wrong_value_identity": 32,
+            "wrong_operation": 0,
+            "wrong_constant_value": 7,
+            "wrong_control_flow_target": 0,
+            "wrong_return_value": 0,
+            "premature_termination": 0
+          },
+          "ood_groups": {},
+          "families": {
+            "add3": {
+              "scenarios": 11,
+              "task_success": 0.0,
+              "successes": 0
+            },
+            "add3+bitmix": {
+              "scenarios": 10,
+              "task_success": 0.0,
+              "successes": 0
+            },
+            "array_sum": {
+              "scenarios": 11,
+              "task_success": 0.0,
+              "successes": 0
+            },
+            "array_sum+copy": {
+              "scenarios": 10,
+              "task_success": 0.0,
+              "successes": 0
+            },
+            "bitmix": {
+              "scenarios": 11,
+              "task_success": 0.0,
+              "successes": 0
+            },
+            "conditional": {
+              "scenarios": 11,
+              "task_success": 0.0,
+              "successes": 0
+            },
+            "conditional+popcount": {
+              "scenarios": 10,
+              "task_success": 0.0,
+              "successes": 0
+            },
+            "const_shift": {
+              "scenarios": 11,
+              "task_success": 0.0,
+              "successes": 0
+            },
+            "copy": {
+              "scenarios": 11,
+              "task_success": 0.0,
+              "successes": 0
+            },
+            "count_lt": {
+              "scenarios": 11,
+              "task_success": 0.0,
+              "successes": 0
+            },
+            "count_lt+array_sum": {
+              "scenarios": 10,
+              "task_success": 0.0,
+              "successes": 0
+            },
+            "find": {
+              "scenarios": 11,
+              "task_success": 0.0,
+              "successes": 0
+            },
+            "popcount": {
+              "scenarios": 11,
+              "task_success": 0.0,
+              "successes": 0
+            },
+            "repeated_add": {
+              "scenarios": 11,
+              "task_success": 0.09090909090909091,
+              "successes": 1
+            },
+            "shift_mul": {
+              "scenarios": 11,
+              "task_success": 0.0,
+              "successes": 0
+            },
+            "shift_mul+const_shift": {
+              "scenarios": 10,
+              "task_success": 0.0,
+              "successes": 0
+            },
+            "sum_range": {
+              "scenarios": 11,
+              "task_success": 0.0,
+              "successes": 0
+            },
+            "sum_range+repeated_add": {
+              "scenarios": 10,
+              "task_success": 0.0,
+              "successes": 0
+            }
+          },
+          "success_by_execution_length": {
+            "01-08": {
+              "scenarios": 54,
+              "task_success": 0.0,
+              "successes": 0
+            },
+            "09-24": {
+              "scenarios": 12,
+              "task_success": 0.0,
+              "successes": 0
+            },
+            "25-48": {
+              "scenarios": 53,
+              "task_success": 0.018867924528301886,
+              "successes": 1
+            },
+            "49-96": {
+              "scenarios": 68,
+              "task_success": 0.0,
+              "successes": 0
+            },
+            "97-192": {
+              "scenarios": 5,
+              "task_success": 0.0,
+              "successes": 0
+            }
+          }
+        },
+        "ood": {
+          "scenarios": 384,
+          "task_success": 0.010416666666666666,
+          "successes": 4,
+          "completion": 0.5833333333333334,
+          "composition_success": 0.0,
+          "invalid_action_rate": 0.012056414922656961,
+          "premature_termination_rate": 0.5729166666666666,
+          "mean_steps": 33.9296875,
+          "mean_forwards": 34.34375,
+          "mean_rollout_ms": 27.75617619007183,
+          "first_divergence_mean": 0.7161458333333334,
+          "successful_alternative_paths": 4,
+          "first_error_decomposition": {
+            "wrong_value_identity": 72,
+            "wrong_operation": 11,
+            "wrong_constant_value": 26,
+            "wrong_control_flow_target": 0,
+            "wrong_return_value": 0,
+            "premature_termination": 0
+          },
+          "ood_groups": {
+            "composition": {
+              "scenarios": 64,
+              "task_success": 0.0,
+              "successes": 0
+            },
+            "long": {
+              "scenarios": 64,
+              "task_success": 0.0,
+              "successes": 0
+            },
+            "memory": {
+              "scenarios": 64,
+              "task_success": 0.015625,
+              "successes": 1
+            },
+            "paraphrase": {
+              "scenarios": 64,
+              "task_success": 0.0,
+              "successes": 0
+            },
+            "registers": {
+              "scenarios": 64,
+              "task_success": 0.046875,
+              "successes": 3
+            },
+            "values": {
+              "scenarios": 64,
+              "task_success": 0.0,
+              "successes": 0
+            }
+          },
+          "families": {
+            "add3": {
+              "scenarios": 30,
+              "task_success": 0.0,
+              "successes": 0
+            },
+            "add3+bitmix+conditional": {
+              "scenarios": 7,
+              "task_success": 0.0,
+              "successes": 0
+            },
+            "add3+conditional": {
+              "scenarios": 8,
+              "task_success": 0.0,
+              "successes": 0
+            },
+            "array_sum": {
+              "scenarios": 25,
+              "task_success": 0.0,
+              "successes": 0
+            },
+            "bitmix": {
+              "scenarios": 30,
+              "task_success": 0.0,
+              "successes": 0
+            },
+            "bitmix+popcount": {
+              "scenarios": 7,
+              "task_success": 0.0,
+              "successes": 0
+            },
+            "conditional": {
+              "scenarios": 30,
+              "task_success": 0.0,
+              "successes": 0
+            },
+            "const_shift": {
+              "scenarios": 30,
+              "task_success": 0.03333333333333333,
+              "successes": 1
+            },
+            "copy": {
+              "scenarios": 25,
+              "task_success": 0.0,
+              "successes": 0
+            },
+            "copy+count_lt": {
+              "scenarios": 7,
+              "task_success": 0.0,
+              "successes": 0
+            },
+            "count_lt": {
+              "scenarios": 25,
+              "task_success": 0.0,
+              "successes": 0
+            },
+            "find": {
+              "scenarios": 25,
+              "task_success": 0.0,
+              "successes": 0
+            },
+            "find+array_sum": {
+              "scenarios": 7,
+              "task_success": 0.0,
+              "successes": 0
+            },
+            "popcount": {
+              "scenarios": 25,
+              "task_success": 0.04,
+              "successes": 1
+            },
+            "repeated_add": {
+              "scenarios": 25,
+              "task_success": 0.08,
+              "successes": 2
+            },
+            "repeated_add+add3+shift_mul": {
+              "scenarios": 7,
+              "task_success": 0.0,
+              "successes": 0
+            },
+            "repeated_add+shift_mul": {
+              "scenarios": 7,
+              "task_success": 0.0,
+              "successes": 0
+            },
+            "shift_mul": {
+              "scenarios": 25,
+              "task_success": 0.0,
+              "successes": 0
+            },
+            "sum_range": {
+              "scenarios": 25,
+              "task_success": 0.0,
+              "successes": 0
+            },
+            "sum_range+const_shift": {
+              "scenarios": 7,
+              "task_success": 0.0,
+              "successes": 0
+            },
+            "sum_range+popcount+const_shift": {
+              "scenarios": 7,
+              "task_success": 0.0,
+              "successes": 0
+            }
+          },
+          "success_by_execution_length": {
+            "01-08": {
+              "scenarios": 120,
+              "task_success": 0.008333333333333333,
+              "successes": 1
+            },
+            "09-24": {
+              "scenarios": 33,
+              "task_success": 0.0,
+              "successes": 0
+            },
+            "25-48": {
+              "scenarios": 95,
+              "task_success": 0.021052631578947368,
+              "successes": 2
+            },
+            "49-96": {
+              "scenarios": 97,
+              "task_success": 0.010309278350515464,
+              "successes": 1
+            },
+            "97-192": {
+              "scenarios": 36,
+              "task_success": 0.0,
+              "successes": 0
+            },
+            "193+": {
+              "scenarios": 3,
+              "task_success": 0.0,
+              "successes": 0
+            }
+          }
+        }
+      }
+    },
+    {
+      "kind": "df_categorical",
+      "seed": 2,
+      "splits": {
+        "test": {
+          "scenarios": 192,
+          "task_success": 0.005208333333333333,
+          "successes": 1,
+          "completion": 0.625,
+          "composition_success": 0.0,
+          "invalid_action_rate": 0.005908419497784343,
+          "premature_termination_rate": 0.6197916666666666,
+          "mean_steps": 59.588541666666664,
+          "mean_forwards": 59.942708333333336,
+          "mean_rollout_ms": 49.933199202769174,
+          "first_divergence_mean": 0.7916666666666666,
+          "successful_alternative_paths": 1,
+          "first_error_decomposition": {
+            "wrong_value_identity": 32,
+            "wrong_operation": 0,
+            "wrong_constant_value": 8,
+            "wrong_control_flow_target": 0,
+            "wrong_return_value": 0,
+            "premature_termination": 0
+          },
+          "ood_groups": {},
+          "families": {
+            "add3": {
+              "scenarios": 11,
+              "task_success": 0.0,
+              "successes": 0
+            },
+            "add3+bitmix": {
+              "scenarios": 10,
+              "task_success": 0.0,
+              "successes": 0
+            },
+            "array_sum": {
+              "scenarios": 11,
+              "task_success": 0.0,
+              "successes": 0
+            },
+            "array_sum+copy": {
+              "scenarios": 10,
+              "task_success": 0.0,
+              "successes": 0
+            },
+            "bitmix": {
+              "scenarios": 11,
+              "task_success": 0.0,
+              "successes": 0
+            },
+            "conditional": {
+              "scenarios": 11,
+              "task_success": 0.0,
+              "successes": 0
+            },
+            "conditional+popcount": {
+              "scenarios": 10,
+              "task_success": 0.0,
+              "successes": 0
+            },
+            "const_shift": {
+              "scenarios": 11,
+              "task_success": 0.0,
+              "successes": 0
+            },
+            "copy": {
+              "scenarios": 11,
+              "task_success": 0.0,
+              "successes": 0
+            },
+            "count_lt": {
+              "scenarios": 11,
+              "task_success": 0.0,
+              "successes": 0
+            },
+            "count_lt+array_sum": {
+              "scenarios": 10,
+              "task_success": 0.0,
+              "successes": 0
+            },
+            "find": {
+              "scenarios": 11,
+              "task_success": 0.0,
+              "successes": 0
+            },
+            "popcount": {
+              "scenarios": 11,
+              "task_success": 0.09090909090909091,
+              "successes": 1
+            },
+            "repeated_add": {
+              "scenarios": 11,
+              "task_success": 0.0,
+              "successes": 0
+            },
+            "shift_mul": {
+              "scenarios": 11,
+              "task_success": 0.0,
+              "successes": 0
+            },
+            "shift_mul+const_shift": {
+              "scenarios": 10,
+              "task_success": 0.0,
+              "successes": 0
+            },
+            "sum_range": {
+              "scenarios": 11,
+              "task_success": 0.0,
+              "successes": 0
+            },
+            "sum_range+repeated_add": {
+              "scenarios": 10,
+              "task_success": 0.0,
+              "successes": 0
+            }
+          },
+          "success_by_execution_length": {
+            "01-08": {
+              "scenarios": 54,
+              "task_success": 0.0,
+              "successes": 0
+            },
+            "09-24": {
+              "scenarios": 12,
+              "task_success": 0.0,
+              "successes": 0
+            },
+            "25-48": {
+              "scenarios": 53,
+              "task_success": 0.0,
+              "successes": 0
+            },
+            "49-96": {
+              "scenarios": 68,
+              "task_success": 0.014705882352941176,
+              "successes": 1
+            },
+            "97-192": {
+              "scenarios": 5,
+              "task_success": 0.0,
+              "successes": 0
+            }
+          }
+        },
+        "ood": {
+          "scenarios": 384,
+          "task_success": 0.010416666666666666,
+          "successes": 4,
+          "completion": 0.6380208333333334,
+          "composition_success": 0.0,
+          "invalid_action_rate": 0.006541538771197101,
+          "premature_termination_rate": 0.6276041666666666,
+          "mean_steps": 51.4140625,
+          "mean_forwards": 51.752604166666664,
+          "mean_rollout_ms": 43.97920725690104,
+          "first_divergence_mean": 0.7083333333333334,
+          "successful_alternative_paths": 4,
+          "first_error_decomposition": {
+            "wrong_value_identity": 75,
+            "wrong_operation": 7,
+            "wrong_constant_value": 30,
+            "wrong_control_flow_target": 0,
+            "wrong_return_value": 0,
+            "premature_termination": 0
+          },
+          "ood_groups": {
+            "composition": {
+              "scenarios": 64,
+              "task_success": 0.0,
+              "successes": 0
+            },
+            "long": {
+              "scenarios": 64,
+              "task_success": 0.0,
+              "successes": 0
+            },
+            "memory": {
+              "scenarios": 64,
+              "task_success": 0.0,
+              "successes": 0
+            },
+            "paraphrase": {
+              "scenarios": 64,
+              "task_success": 0.0,
+              "successes": 0
+            },
+            "registers": {
+              "scenarios": 64,
+              "task_success": 0.046875,
+              "successes": 3
+            },
+            "values": {
+              "scenarios": 64,
+              "task_success": 0.015625,
+              "successes": 1
+            }
+          },
+          "families": {
+            "add3": {
+              "scenarios": 30,
+              "task_success": 0.0,
+              "successes": 0
+            },
+            "add3+bitmix+conditional": {
+              "scenarios": 7,
+              "task_success": 0.0,
+              "successes": 0
+            },
+            "add3+conditional": {
+              "scenarios": 8,
+              "task_success": 0.0,
+              "successes": 0
+            },
+            "array_sum": {
+              "scenarios": 25,
+              "task_success": 0.0,
+              "successes": 0
+            },
+            "bitmix": {
+              "scenarios": 30,
+              "task_success": 0.03333333333333333,
+              "successes": 1
+            },
+            "bitmix+popcount": {
+              "scenarios": 7,
+              "task_success": 0.0,
+              "successes": 0
+            },
+            "conditional": {
+              "scenarios": 30,
+              "task_success": 0.03333333333333333,
+              "successes": 1
+            },
+            "const_shift": {
+              "scenarios": 30,
+              "task_success": 0.0,
+              "successes": 0
+            },
+            "copy": {
+              "scenarios": 25,
+              "task_success": 0.0,
+              "successes": 0
+            },
+            "copy+count_lt": {
+              "scenarios": 7,
+              "task_success": 0.0,
+              "successes": 0
+            },
+            "count_lt": {
+              "scenarios": 25,
+              "task_success": 0.0,
+              "successes": 0
+            },
+            "find": {
+              "scenarios": 25,
+              "task_success": 0.0,
+              "successes": 0
+            },
+            "find+array_sum": {
+              "scenarios": 7,
+              "task_success": 0.0,
+              "successes": 0
+            },
+            "popcount": {
+              "scenarios": 25,
+              "task_success": 0.04,
+              "successes": 1
+            },
+            "repeated_add": {
+              "scenarios": 25,
+              "task_success": 0.0,
+              "successes": 0
+            },
+            "repeated_add+add3+shift_mul": {
+              "scenarios": 7,
+              "task_success": 0.0,
+              "successes": 0
+            },
+            "repeated_add+shift_mul": {
+              "scenarios": 7,
+              "task_success": 0.0,
+              "successes": 0
+            },
+            "shift_mul": {
+              "scenarios": 25,
+              "task_success": 0.0,
+              "successes": 0
+            },
+            "sum_range": {
+              "scenarios": 25,
+              "task_success": 0.04,
+              "successes": 1
+            },
+            "sum_range+const_shift": {
+              "scenarios": 7,
+              "task_success": 0.0,
+              "successes": 0
+            },
+            "sum_range+popcount+const_shift": {
+              "scenarios": 7,
+              "task_success": 0.0,
+              "successes": 0
+            }
+          },
+          "success_by_execution_length": {
+            "01-08": {
+              "scenarios": 120,
+              "task_success": 0.016666666666666666,
+              "successes": 2
+            },
+            "09-24": {
+              "scenarios": 33,
+              "task_success": 0.0,
+              "successes": 0
+            },
+            "25-48": {
+              "scenarios": 95,
+              "task_success": 0.010526315789473684,
+              "successes": 1
+            },
+            "49-96": {
+              "scenarios": 97,
+              "task_success": 0.010309278350515464,
+              "successes": 1
+            },
+            "97-192": {
+              "scenarios": 36,
+              "task_success": 0.0,
+              "successes": 0
+            },
+            "193+": {
+              "scenarios": 3,
+              "task_success": 0.0,
+              "successes": 0
+            }
+          }
+        }
+      }
+    }
+  ]
+}

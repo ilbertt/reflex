@@ -1,0 +1,319 @@
+{
+  "checkpoint": "/Users/ilbert/Documents/dev/reflex/experiments/neural_dataflow_execution/checkpoints/df_pointer_seed0.pt",
+  "split": "test",
+  "evaluated_scenarios": 192,
+  "successful_neural_traces": 34,
+  "matched": 34,
+  "scope": "Same-input unrolled neural traces; resolved branches omitted. Static loop programs are tested separately.",
+  "traces": [
+    {
+      "scenario_id": "test::const_shift:2",
+      "neural_steps": 6,
+      "unrolled_static_actions": 6,
+      "rv32_matched": true,
+      "components": [
+        "const_shift"
+      ]
+    },
+    {
+      "scenario_id": "test::popcount:6",
+      "neural_steps": 60,
+      "unrolled_static_actions": 44,
+      "rv32_matched": true,
+      "components": [
+        "popcount"
+      ]
+    },
+    {
+      "scenario_id": "test::copy:9",
+      "neural_steps": 48,
+      "unrolled_static_actions": 40,
+      "rv32_matched": true,
+      "components": [
+        "copy"
+      ]
+    },
+    {
+      "scenario_id": "test::const_shift:20",
+      "neural_steps": 6,
+      "unrolled_static_actions": 6,
+      "rv32_matched": true,
+      "components": [
+        "const_shift"
+      ]
+    },
+    {
+      "scenario_id": "test::popcount:24",
+      "neural_steps": 60,
+      "unrolled_static_actions": 44,
+      "rv32_matched": true,
+      "components": [
+        "popcount"
+      ]
+    },
+    {
+      "scenario_id": "test::count_lt:28",
+      "neural_steps": 37,
+      "unrolled_static_actions": 31,
+      "rv32_matched": true,
+      "components": [
+        "count_lt"
+      ]
+    },
+    {
+      "scenario_id": "test::find:29",
+      "neural_steps": 28,
+      "unrolled_static_actions": 23,
+      "rv32_matched": true,
+      "components": [
+        "find"
+      ]
+    },
+    {
+      "scenario_id": "test::array_sum+copy:32",
+      "neural_steps": 50,
+      "unrolled_static_actions": 42,
+      "rv32_matched": true,
+      "components": [
+        "array_sum",
+        "copy"
+      ]
+    },
+    {
+      "scenario_id": "test::count_lt+array_sum:34",
+      "neural_steps": 102,
+      "unrolled_static_actions": 84,
+      "rv32_matched": true,
+      "components": [
+        "count_lt",
+        "array_sum"
+      ]
+    },
+    {
+      "scenario_id": "test::shift_mul+const_shift:35",
+      "neural_steps": 52,
+      "unrolled_static_actions": 40,
+      "rv32_matched": true,
+      "components": [
+        "shift_mul",
+        "const_shift"
+      ]
+    },
+    {
+      "scenario_id": "test::popcount:42",
+      "neural_steps": 60,
+      "unrolled_static_actions": 44,
+      "rv32_matched": true,
+      "components": [
+        "popcount"
+      ]
+    },
+    {
+      "scenario_id": "test::find:47",
+      "neural_steps": 52,
+      "unrolled_static_actions": 41,
+      "rv32_matched": true,
+      "components": [
+        "find"
+      ]
+    },
+    {
+      "scenario_id": "test::count_lt:64",
+      "neural_steps": 48,
+      "unrolled_static_actions": 40,
+      "rv32_matched": true,
+      "components": [
+        "count_lt"
+      ]
+    },
+    {
+      "scenario_id": "test::find:65",
+      "neural_steps": 39,
+      "unrolled_static_actions": 31,
+      "rv32_matched": true,
+      "components": [
+        "find"
+      ]
+    },
+    {
+      "scenario_id": "test::popcount:78",
+      "neural_steps": 60,
+      "unrolled_static_actions": 44,
+      "rv32_matched": true,
+      "components": [
+        "popcount"
+      ]
+    },
+    {
+      "scenario_id": "test::popcount:96",
+      "neural_steps": 60,
+      "unrolled_static_actions": 44,
+      "rv32_matched": true,
+      "components": [
+        "popcount"
+      ]
+    },
+    {
+      "scenario_id": "test::find:101",
+      "neural_steps": 40,
+      "unrolled_static_actions": 32,
+      "rv32_matched": true,
+      "components": [
+        "find"
+      ]
+    },
+    {
+      "scenario_id": "test::add3:108",
+      "neural_steps": 4,
+      "unrolled_static_actions": 4,
+      "rv32_matched": true,
+      "components": [
+        "add3"
+      ]
+    },
+    {
+      "scenario_id": "test::const_shift:110",
+      "neural_steps": 6,
+      "unrolled_static_actions": 6,
+      "rv32_matched": true,
+      "components": [
+        "const_shift"
+      ]
+    },
+    {
+      "scenario_id": "test::popcount:114",
+      "neural_steps": 67,
+      "unrolled_static_actions": 49,
+      "rv32_matched": true,
+      "components": [
+        "popcount"
+      ]
+    },
+    {
+      "scenario_id": "test::array_sum:116",
+      "neural_steps": 45,
+      "unrolled_static_actions": 37,
+      "rv32_matched": true,
+      "components": [
+        "array_sum"
+      ]
+    },
+    {
+      "scenario_id": "test::bitmix:127",
+      "neural_steps": 5,
+      "unrolled_static_actions": 5,
+      "rv32_matched": true,
+      "components": [
+        "bitmix"
+      ]
+    },
+    {
+      "scenario_id": "test::popcount:132",
+      "neural_steps": 67,
+      "unrolled_static_actions": 49,
+      "rv32_matched": true,
+      "components": [
+        "popcount"
+      ]
+    },
+    {
+      "scenario_id": "test::copy:135",
+      "neural_steps": 70,
+      "unrolled_static_actions": 58,
+      "rv32_matched": true,
+      "components": [
+        "copy"
+      ]
+    },
+    {
+      "scenario_id": "test::find:137",
+      "neural_steps": 39,
+      "unrolled_static_actions": 31,
+      "rv32_matched": true,
+      "components": [
+        "find"
+      ]
+    },
+    {
+      "scenario_id": "test::sum_range:148",
+      "neural_steps": 41,
+      "unrolled_static_actions": 29,
+      "rv32_matched": true,
+      "components": [
+        "sum_range"
+      ]
+    },
+    {
+      "scenario_id": "test::copy:153",
+      "neural_steps": 48,
+      "unrolled_static_actions": 40,
+      "rv32_matched": true,
+      "components": [
+        "copy"
+      ]
+    },
+    {
+      "scenario_id": "test::repeated_add:167",
+      "neural_steps": 17,
+      "unrolled_static_actions": 13,
+      "rv32_matched": true,
+      "components": [
+        "repeated_add"
+      ]
+    },
+    {
+      "scenario_id": "test::popcount:168",
+      "neural_steps": 67,
+      "unrolled_static_actions": 49,
+      "rv32_matched": true,
+      "components": [
+        "popcount"
+      ]
+    },
+    {
+      "scenario_id": "test::count_lt:172",
+      "neural_steps": 70,
+      "unrolled_static_actions": 58,
+      "rv32_matched": true,
+      "components": [
+        "count_lt"
+      ]
+    },
+    {
+      "scenario_id": "test::find:173",
+      "neural_steps": 52,
+      "unrolled_static_actions": 41,
+      "rv32_matched": true,
+      "components": [
+        "find"
+      ]
+    },
+    {
+      "scenario_id": "test::sum_range:184",
+      "neural_steps": 41,
+      "unrolled_static_actions": 29,
+      "rv32_matched": true,
+      "components": [
+        "sum_range"
+      ]
+    },
+    {
+      "scenario_id": "test::array_sum:188",
+      "neural_steps": 45,
+      "unrolled_static_actions": 37,
+      "rv32_matched": true,
+      "components": [
+        "array_sum"
+      ]
+    },
+    {
+      "scenario_id": "test::find:191",
+      "neural_steps": 28,
+      "unrolled_static_actions": 23,
+      "rv32_matched": true,
+      "components": [
+        "find"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,12 @@
+.venv/
+__pycache__/
+*.pyc
+checkpoints/
+results/data/
+results/*.jsonl
+results/*.log
+results/df_*.json
+results/oracle_interventions.json
+results/oracle_interventions_*_traces.json
+results/oracle_smoke.json
+results/oracle_smoke*_traces.json

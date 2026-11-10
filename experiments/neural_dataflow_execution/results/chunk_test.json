@@ -1,0 +1,1429 @@
+{
+  "checkpoint": "/Users/ilbert/Documents/dev/reflex/experiments/neural_dataflow_execution/checkpoints/df_pointer_chunk_seed0.pt",
+  "metadata": {
+    "kind": "df_pointer",
+    "seed": 0,
+    "epochs": 35,
+    "batch_size": 16,
+    "lr": 0.001,
+    "train_limit": 1024,
+    "device": "cpu",
+    "hidden": 96,
+    "recurrent": 128,
+    "provenance": true,
+    "immediate": "compositional",
+    "persistent": true,
+    "curriculum": true,
+    "decoder": "chunk",
+    "chunk_size": 8,
+    "data": "experiments/neural_dataflow_execution/results/data"
+  },
+  "split": "test",
+  "conditions": {
+    "chunk1_commit1": {
+      "summary": {
+        "scenarios": 192,
+        "task_success": 0.18229166666666666,
+        "successes": 35,
+        "completion": 0.9010416666666666,
+        "composition_success": 0.05,
+        "invalid_action_rate": 0.002672668448445632,
+        "premature_termination_rate": 0.71875,
+        "mean_steps": 36.927083333333336,
+        "mean_forwards": 37.026041666666664,
+        "mean_rollout_ms": 30.13330202641858,
+        "first_divergence_mean": null,
+        "successful_alternative_paths": 0,
+        "first_error_decomposition": {
+          "wrong_value_identity": 0,
+          "wrong_operation": 0,
+          "wrong_constant_value": 0,
+          "wrong_control_flow_target": 0,
+          "wrong_return_value": 0,
+          "premature_termination": 0
+        },
+        "ood_groups": {},
+        "families": {
+          "add3": {
+            "scenarios": 11,
+            "task_success": 0.09090909090909091,
+            "successes": 1
+          },
+          "add3+bitmix": {
+            "scenarios": 10,
+            "task_success": 0.0,
+            "successes": 0
+          },
+          "array_sum": {
+            "scenarios": 11,
+            "task_success": 0.09090909090909091,
+            "successes": 1
+          },
+          "array_sum+copy": {
+            "scenarios": 10,
+            "task_success": 0.2,
+            "successes": 2
+          },
+          "bitmix": {
+            "scenarios": 11,
+            "task_success": 0.36363636363636365,
+            "successes": 4
+          },
+          "conditional": {
+            "scenarios": 11,
+            "task_success": 0.0,
+            "successes": 0
+          },
+          "conditional+popcount": {
+            "scenarios": 10,
+            "task_success": 0.0,
+            "successes": 0
+          },
+          "const_shift": {
+            "scenarios": 11,
+            "task_success": 0.36363636363636365,
+            "successes": 4
+          },
+          "copy": {
+            "scenarios": 11,
+            "task_success": 0.18181818181818182,
+            "successes": 2
+          },
+          "count_lt": {
+            "scenarios": 11,
+            "task_success": 0.18181818181818182,
+            "successes": 2
+          },
+          "count_lt+array_sum": {
+            "scenarios": 10,
+            "task_success": 0.1,
+            "successes": 1
+          },
+          "find": {
+            "scenarios": 11,
+            "task_success": 0.9090909090909091,
+            "successes": 10
+          },
+          "popcount": {
+            "scenarios": 11,
+            "task_success": 0.45454545454545453,
+            "successes": 5
+          },
+          "repeated_add": {
+            "scenarios": 11,
+            "task_success": 0.0,
+            "successes": 0
+          },
+          "shift_mul": {
+            "scenarios": 11,
+            "task_success": 0.09090909090909091,
+            "successes": 1
+          },
+          "shift_mul+const_shift": {
+            "scenarios": 10,
+            "task_success": 0.0,
+            "successes": 0
+          },
+          "sum_range": {
+            "scenarios": 11,
+            "task_success": 0.18181818181818182,
+            "successes": 2
+          },
+          "sum_range+repeated_add": {
+            "scenarios": 10,
+            "task_success": 0.0,
+            "successes": 0
+          }
+        },
+        "success_by_execution_length": {
+          "01-08": {
+            "scenarios": 54,
+            "task_success": 0.16666666666666666,
+            "successes": 9
+          },
+          "09-24": {
+            "scenarios": 12,
+            "task_success": 0.08333333333333333,
+            "successes": 1
+          },
+          "25-48": {
+            "scenarios": 53,
+            "task_success": 0.22641509433962265,
+            "successes": 12
+          },
+          "49-96": {
+            "scenarios": 68,
+            "task_success": 0.19117647058823528,
+            "successes": 13
+          },
+          "97-192": {
+            "scenarios": 5,
+            "task_success": 0.0,
+            "successes": 0
+          }
+        },
+        "chunk_validity": 0.9964795556509035,
+        "generated_action_validity": 0.9964795556509035,
+        "mean_generated_chunk_length": 1.0,
+        "chunk_calls": 7109,
+        "action_head_forward_passes": 7109,
+        "mean_chunk_generation_ms": 0.785433327482815,
+        "mean_rollout_without_diagnostic_validation_ms": 29.96773758195559,
+        "early_termination": {
+          "branch": 1528,
+          "store": 45,
+          "halt": 173
+        }
+      }
+    },
+    "chunk2_commit2": {
+      "summary": {
+        "scenarios": 192,
+        "task_success": 0.057291666666666664,
+        "successes": 11,
+        "completion": 0.7552083333333334,
+        "composition_success": 0.0,
+        "invalid_action_rate": 0.008203875021818817,
+        "premature_termination_rate": 0.6979166666666666,
+        "mean_steps": 29.442708333333332,
+        "mean_forwards": 29.838541666666668,
+        "mean_rollout_ms": 24.403263681809523,
+        "first_divergence_mean": null,
+        "successful_alternative_paths": 0,
+        "first_error_decomposition": {
+          "wrong_value_identity": 0,
+          "wrong_operation": 0,
+          "wrong_constant_value": 0,
+          "wrong_control_flow_target": 0,
+          "wrong_return_value": 0,
+          "premature_termination": 0
+        },
+        "ood_groups": {},
+        "families": {
+          "add3": {
+            "scenarios": 11,
+            "task_success": 0.0,
+            "successes": 0
+          },
+          "add3+bitmix": {
+            "scenarios": 10,
+            "task_success": 0.0,
+            "successes": 0
+          },
+          "array_sum": {
+            "scenarios": 11,
+            "task_success": 0.0,
+            "successes": 0
+          },
+          "array_sum+copy": {
+            "scenarios": 10,
+            "task_success": 0.0,
+            "successes": 0
+          },
+          "bitmix": {
+            "scenarios": 11,
+            "task_success": 0.36363636363636365,
+            "successes": 4
+          },
+          "conditional": {
+            "scenarios": 11,
+            "task_success": 0.0,
+            "successes": 0
+          },
+          "conditional+popcount": {
+            "scenarios": 10,
+            "task_success": 0.0,
+            "successes": 0
+          },
+          "const_shift": {
+            "scenarios": 11,
+            "task_success": 0.36363636363636365,
+            "successes": 4
+          },
+          "copy": {
+            "scenarios": 11,
+            "task_success": 0.09090909090909091,
+            "successes": 1
+          },
+          "count_lt": {
+            "scenarios": 11,
+            "task_success": 0.0,
+            "successes": 0
+          },
+          "count_lt+array_sum": {
+            "scenarios": 10,
+            "task_success": 0.0,
+            "successes": 0
+          },
+          "find": {
+            "scenarios": 11,
+            "task_success": 0.09090909090909091,
+            "successes": 1
+          },
+          "popcount": {
+            "scenarios": 11,
+            "task_success": 0.09090909090909091,
+            "successes": 1
+          },
+          "repeated_add": {
+            "scenarios": 11,
+            "task_success": 0.0,
+            "successes": 0
+          },
+          "shift_mul": {
+            "scenarios": 11,
+            "task_success": 0.0,
+            "successes": 0
+          },
+          "shift_mul+const_shift": {
+            "scenarios": 10,
+            "task_success": 0.0,
+            "successes": 0
+          },
+          "sum_range": {
+            "scenarios": 11,
+            "task_success": 0.0,
+            "successes": 0
+          },
+          "sum_range+repeated_add": {
+            "scenarios": 10,
+            "task_success": 0.0,
+            "successes": 0
+          }
+        },
+        "success_by_execution_length": {
+          "01-08": {
+            "scenarios": 54,
+            "task_success": 0.14814814814814814,
+            "successes": 8
+          },
+          "09-24": {
+            "scenarios": 12,
+            "task_success": 0.0,
+            "successes": 0
+          },
+          "25-48": {
+            "scenarios": 53,
+            "task_success": 0.03773584905660377,
+            "successes": 2
+          },
+          "49-96": {
+            "scenarios": 68,
+            "task_success": 0.014705882352941176,
+            "successes": 1
+          },
+          "97-192": {
+            "scenarios": 5,
+            "task_success": 0.0,
+            "successes": 0
+          }
+        },
+        "chunk_validity": 0.9747766959666766,
+        "generated_action_validity": 0.9779889370240774,
+        "mean_generated_chunk_length": 1.8252666220558271,
+        "chunk_calls": 3190,
+        "action_head_forward_passes": 5729,
+        "mean_chunk_generation_ms": 1.4115749352979237,
+        "mean_rollout_without_diagnostic_validation_ms": 24.29501813518679,
+        "early_termination": {
+          "branch": 1118,
+          "store": 38,
+          "halt": 145
+        }
+      }
+    },
+    "chunk2_commit1": {
+      "summary": {
+        "scenarios": 192,
+        "task_success": 0.18229166666666666,
+        "successes": 35,
+        "completion": 0.9010416666666666,
+        "composition_success": 0.05,
+        "invalid_action_rate": 0.0015234124438742783,
+        "premature_termination_rate": 0.71875,
+        "mean_steps": 36.927083333333336,
+        "mean_forwards": 64.95833333333333,
+        "mean_rollout_ms": 57.08594204149146,
+        "first_divergence_mean": null,
+        "successful_alternative_paths": 0,
+        "first_error_decomposition": {
+          "wrong_value_identity": 0,
+          "wrong_operation": 0,
+          "wrong_constant_value": 0,
+          "wrong_control_flow_target": 0,
+          "wrong_return_value": 0,
+          "premature_termination": 0
+        },
+        "ood_groups": {},
+        "families": {
+          "add3": {
+            "scenarios": 11,
+            "task_success": 0.09090909090909091,
+            "successes": 1
+          },
+          "add3+bitmix": {
+            "scenarios": 10,
+            "task_success": 0.0,
+            "successes": 0
+          },
+          "array_sum": {
+            "scenarios": 11,
+            "task_success": 0.09090909090909091,
+            "successes": 1
+          },
+          "array_sum+copy": {
+            "scenarios": 10,
+            "task_success": 0.2,
+            "successes": 2
+          },
+          "bitmix": {
+            "scenarios": 11,
+            "task_success": 0.36363636363636365,
+            "successes": 4
+          },
+          "conditional": {
+            "scenarios": 11,
+            "task_success": 0.0,
+            "successes": 0
+          },
+          "conditional+popcount": {
+            "scenarios": 10,
+            "task_success": 0.0,
+            "successes": 0
+          },
+          "const_shift": {
+            "scenarios": 11,
+            "task_success": 0.36363636363636365,
+            "successes": 4
+          },
+          "copy": {
+            "scenarios": 11,
+            "task_success": 0.18181818181818182,
+            "successes": 2
+          },
+          "count_lt": {
+            "scenarios": 11,
+            "task_success": 0.18181818181818182,
+            "successes": 2
+          },
+          "count_lt+array_sum": {
+            "scenarios": 10,
+            "task_success": 0.1,
+            "successes": 1
+          },
+          "find": {
+            "scenarios": 11,
+            "task_success": 0.9090909090909091,
+            "successes": 10
+          },
+          "popcount": {
+            "scenarios": 11,
+            "task_success": 0.45454545454545453,
+            "successes": 5
+          },
+          "repeated_add": {
+            "scenarios": 11,
+            "task_success": 0.0,
+            "successes": 0
+          },
+          "shift_mul": {
+            "scenarios": 11,
+            "task_success": 0.09090909090909091,
+            "successes": 1
+          },
+          "shift_mul+const_shift": {
+            "scenarios": 10,
+            "task_success": 0.0,
+            "successes": 0
+          },
+          "sum_range": {
+            "scenarios": 11,
+            "task_success": 0.18181818181818182,
+            "successes": 2
+          },
+          "sum_range+repeated_add": {
+            "scenarios": 10,
+            "task_success": 0.0,
+            "successes": 0
+          }
+        },
+        "success_by_execution_length": {
+          "01-08": {
+            "scenarios": 54,
+            "task_success": 0.16666666666666666,
+            "successes": 9
+          },
+          "09-24": {
+            "scenarios": 12,
+            "task_success": 0.08333333333333333,
+            "successes": 1
+          },
+          "25-48": {
+            "scenarios": 53,
+            "task_success": 0.22641509433962265,
+            "successes": 12
+          },
+          "49-96": {
+            "scenarios": 68,
+            "task_success": 0.19117647058823528,
+            "successes": 13
+          },
+          "97-192": {
+            "scenarios": 5,
+            "task_success": 0.0,
+            "successes": 0
+          }
+        },
+        "chunk_validity": 0.9962495580250725,
+        "generated_action_validity": 0.9962433055741956,
+        "mean_generated_chunk_length": 1.7638536848939792,
+        "chunk_calls": 7109,
+        "action_head_forward_passes": 12472,
+        "mean_chunk_generation_ms": 1.5507197385784313,
+        "mean_rollout_without_diagnostic_validation_ms": 56.845801564425834,
+        "early_termination": {
+          "branch": 2910,
+          "store": 94,
+          "halt": 342
+        }
+      }
+    },
+    "chunk4_commit4": {
+      "summary": {
+        "scenarios": 192,
+        "task_success": 0.020833333333333332,
+        "successes": 4,
+        "completion": 0.65625,
+        "composition_success": 0.0,
+        "invalid_action_rate": 0.014069494777232999,
+        "premature_termination_rate": 0.6354166666666666,
+        "mean_steps": 23.671875,
+        "mean_forwards": 24.432291666666668,
+        "mean_rollout_ms": 19.27957831958338,
+        "first_divergence_mean": null,
+        "successful_alternative_paths": 0,
+        "first_error_decomposition": {
+          "wrong_value_identity": 0,
+          "wrong_operation": 0,
+          "wrong_constant_value": 0,
+          "wrong_control_flow_target": 0,
+          "wrong_return_value": 0,
+          "premature_termination": 0
+        },
+        "ood_groups": {},
+        "families": {
+          "add3": {
+            "scenarios": 11,
+            "task_success": 0.0,
+            "successes": 0
+          },
+          "add3+bitmix": {
+            "scenarios": 10,
+            "task_success": 0.0,
+            "successes": 0
+          },
+          "array_sum": {
+            "scenarios": 11,
+            "task_success": 0.0,
+            "successes": 0
+          },
+          "array_sum+copy": {
+            "scenarios": 10,
+            "task_success": 0.0,
+            "successes": 0
+          },
+          "bitmix": {
+            "scenarios": 11,
+            "task_success": 0.09090909090909091,
+            "successes": 1
+          },
+          "conditional": {
+            "scenarios": 11,
+            "task_success": 0.0,
+            "successes": 0
+          },
+          "conditional+popcount": {
+            "scenarios": 10,
+            "task_success": 0.0,
+            "successes": 0
+          },
+          "const_shift": {
+            "scenarios": 11,
+            "task_success": 0.0,
+            "successes": 0
+          },
+          "copy": {
+            "scenarios": 11,
+            "task_success": 0.0,
+            "successes": 0
+          },
+          "count_lt": {
+            "scenarios": 11,
+            "task_success": 0.0,
+            "successes": 0
+          },
+          "count_lt+array_sum": {
+            "scenarios": 10,
+            "task_success": 0.0,
+            "successes": 0
+          },
+          "find": {
+            "scenarios": 11,
+            "task_success": 0.0,
+            "successes": 0
+          },
+          "popcount": {
+            "scenarios": 11,
+            "task_success": 0.2727272727272727,
+            "successes": 3
+          },
+          "repeated_add": {
+            "scenarios": 11,
+            "task_success": 0.0,
+            "successes": 0
+          },
+          "shift_mul": {
+            "scenarios": 11,
+            "task_success": 0.0,
+            "successes": 0
+          },
+          "shift_mul+const_shift": {
+            "scenarios": 10,
+            "task_success": 0.0,
+            "successes": 0
+          },
+          "sum_range": {
+            "scenarios": 11,
+            "task_success": 0.0,
+            "successes": 0
+          },
+          "sum_range+repeated_add": {
+            "scenarios": 10,
+            "task_success": 0.0,
+            "successes": 0
+          }
+        },
+        "success_by_execution_length": {
+          "01-08": {
+            "scenarios": 54,
+            "task_success": 0.018518518518518517,
+            "successes": 1
+          },
+          "09-24": {
+            "scenarios": 12,
+            "task_success": 0.0,
+            "successes": 0
+          },
+          "25-48": {
+            "scenarios": 53,
+            "task_success": 0.0,
+            "successes": 0
+          },
+          "49-96": {
+            "scenarios": 68,
+            "task_success": 0.04411764705882353,
+            "successes": 3
+          },
+          "97-192": {
+            "scenarios": 5,
+            "task_success": 0.0,
+            "successes": 0
+          }
+        },
+        "chunk_validity": 0.9248101462225641,
+        "generated_action_validity": 0.9601977805969272,
+        "mean_generated_chunk_length": 3.3493106313162997,
+        "chunk_calls": 1531,
+        "action_head_forward_passes": 4691,
+        "mean_chunk_generation_ms": 2.526252796467534,
+        "mean_rollout_without_diagnostic_validation_ms": 19.20459028027229,
+        "early_termination": {
+          "branch": 823,
+          "store": 30,
+          "halt": 126
+        }
+      }
+    },
+    "chunk4_commit1": {
+      "summary": {
+        "scenarios": 192,
+        "task_success": 0.18229166666666666,
+        "successes": 35,
+        "completion": 0.9010416666666666,
+        "composition_success": 0.05,
+        "invalid_action_rate": 0.0010207370796174921,
+        "premature_termination_rate": 0.71875,
+        "mean_steps": 36.927083333333336,
+        "mean_forwards": 96.94791666666667,
+        "mean_rollout_ms": 77.73912046332043,
+        "first_divergence_mean": null,
+        "successful_alternative_paths": 0,
+        "first_error_decomposition": {
+          "wrong_value_identity": 0,
+          "wrong_operation": 0,
+          "wrong_constant_value": 0,
+          "wrong_control_flow_target": 0,
+          "wrong_return_value": 0,
+          "premature_termination": 0
+        },
+        "ood_groups": {},
+        "families": {
+          "add3": {
+            "scenarios": 11,
+            "task_success": 0.09090909090909091,
+            "successes": 1
+          },
+          "add3+bitmix": {
+            "scenarios": 10,
+            "task_success": 0.0,
+            "successes": 0
+          },
+          "array_sum": {
+            "scenarios": 11,
+            "task_success": 0.09090909090909091,
+            "successes": 1
+          },
+          "array_sum+copy": {
+            "scenarios": 10,
+            "task_success": 0.2,
+            "successes": 2
+          },
+          "bitmix": {
+            "scenarios": 11,
+            "task_success": 0.36363636363636365,
+            "successes": 4
+          },
+          "conditional": {
+            "scenarios": 11,
+            "task_success": 0.0,
+            "successes": 0
+          },
+          "conditional+popcount": {
+            "scenarios": 10,
+            "task_success": 0.0,
+            "successes": 0
+          },
+          "const_shift": {
+            "scenarios": 11,
+            "task_success": 0.36363636363636365,
+            "successes": 4
+          },
+          "copy": {
+            "scenarios": 11,
+            "task_success": 0.18181818181818182,
+            "successes": 2
+          },
+          "count_lt": {
+            "scenarios": 11,
+            "task_success": 0.18181818181818182,
+            "successes": 2
+          },
+          "count_lt+array_sum": {
+            "scenarios": 10,
+            "task_success": 0.1,
+            "successes": 1
+          },
+          "find": {
+            "scenarios": 11,
+            "task_success": 0.9090909090909091,
+            "successes": 10
+          },
+          "popcount": {
+            "scenarios": 11,
+            "task_success": 0.45454545454545453,
+            "successes": 5
+          },
+          "repeated_add": {
+            "scenarios": 11,
+            "task_success": 0.0,
+            "successes": 0
+          },
+          "shift_mul": {
+            "scenarios": 11,
+            "task_success": 0.09090909090909091,
+            "successes": 1
+          },
+          "shift_mul+const_shift": {
+            "scenarios": 10,
+            "task_success": 0.0,
+            "successes": 0
+          },
+          "sum_range": {
+            "scenarios": 11,
+            "task_success": 0.18181818181818182,
+            "successes": 2
+          },
+          "sum_range+repeated_add": {
+            "scenarios": 10,
+            "task_success": 0.0,
+            "successes": 0
+          }
+        },
+        "success_by_execution_length": {
+          "01-08": {
+            "scenarios": 54,
+            "task_success": 0.16666666666666666,
+            "successes": 9
+          },
+          "09-24": {
+            "scenarios": 12,
+            "task_success": 0.08333333333333333,
+            "successes": 1
+          },
+          "25-48": {
+            "scenarios": 53,
+            "task_success": 0.22641509433962265,
+            "successes": 12
+          },
+          "49-96": {
+            "scenarios": 68,
+            "task_success": 0.19117647058823528,
+            "successes": 13
+          },
+          "97-192": {
+            "scenarios": 5,
+            "task_success": 0.0,
+            "successes": 0
+          }
+        },
+        "chunk_validity": 0.9928754388957451,
+        "generated_action_validity": 0.9950244275338482,
+        "mean_generated_chunk_length": 2.6612143404095843,
+        "chunk_calls": 7109,
+        "action_head_forward_passes": 18614,
+        "mean_chunk_generation_ms": 2.05650111623663,
+        "mean_rollout_without_diagnostic_validation_ms": 77.43454126451373,
+        "early_termination": {
+          "branch": 4895,
+          "store": 94,
+          "halt": 739
+        }
+      }
+    },
+    "chunk4_commit2": {
+      "summary": {
+        "scenarios": 192,
+        "task_success": 0.057291666666666664,
+        "successes": 11,
+        "completion": 0.7552083333333334,
+        "composition_success": 0.0,
+        "invalid_action_rate": 0.0052761562640323304,
+        "premature_termination_rate": 0.6979166666666666,
+        "mean_steps": 29.442708333333332,
+        "mean_forwards": 46.395833333333336,
+        "mean_rollout_ms": 36.905121100517135,
+        "first_divergence_mean": null,
+        "successful_alternative_paths": 0,
+        "first_error_decomposition": {
+          "wrong_value_identity": 0,
+          "wrong_operation": 0,
+          "wrong_constant_value": 0,
+          "wrong_control_flow_target": 0,
+          "wrong_return_value": 0,
+          "premature_termination": 0
+        },
+        "ood_groups": {},
+        "families": {
+          "add3": {
+            "scenarios": 11,
+            "task_success": 0.0,
+            "successes": 0
+          },
+          "add3+bitmix": {
+            "scenarios": 10,
+            "task_success": 0.0,
+            "successes": 0
+          },
+          "array_sum": {
+            "scenarios": 11,
+            "task_success": 0.0,
+            "successes": 0
+          },
+          "array_sum+copy": {
+            "scenarios": 10,
+            "task_success": 0.0,
+            "successes": 0
+          },
+          "bitmix": {
+            "scenarios": 11,
+            "task_success": 0.36363636363636365,
+            "successes": 4
+          },
+          "conditional": {
+            "scenarios": 11,
+            "task_success": 0.0,
+            "successes": 0
+          },
+          "conditional+popcount": {
+            "scenarios": 10,
+            "task_success": 0.0,
+            "successes": 0
+          },
+          "const_shift": {
+            "scenarios": 11,
+            "task_success": 0.36363636363636365,
+            "successes": 4
+          },
+          "copy": {
+            "scenarios": 11,
+            "task_success": 0.09090909090909091,
+            "successes": 1
+          },
+          "count_lt": {
+            "scenarios": 11,
+            "task_success": 0.0,
+            "successes": 0
+          },
+          "count_lt+array_sum": {
+            "scenarios": 10,
+            "task_success": 0.0,
+            "successes": 0
+          },
+          "find": {
+            "scenarios": 11,
+            "task_success": 0.09090909090909091,
+            "successes": 1
+          },
+          "popcount": {
+            "scenarios": 11,
+            "task_success": 0.09090909090909091,
+            "successes": 1
+          },
+          "repeated_add": {
+            "scenarios": 11,
+            "task_success": 0.0,
+            "successes": 0
+          },
+          "shift_mul": {
+            "scenarios": 11,
+            "task_success": 0.0,
+            "successes": 0
+          },
+          "shift_mul+const_shift": {
+            "scenarios": 10,
+            "task_success": 0.0,
+            "successes": 0
+          },
+          "sum_range": {
+            "scenarios": 11,
+            "task_success": 0.0,
+            "successes": 0
+          },
+          "sum_range+repeated_add": {
+            "scenarios": 10,
+            "task_success": 0.0,
+            "successes": 0
+          }
+        },
+        "success_by_execution_length": {
+          "01-08": {
+            "scenarios": 54,
+            "task_success": 0.14814814814814814,
+            "successes": 8
+          },
+          "09-24": {
+            "scenarios": 12,
+            "task_success": 0.0,
+            "successes": 0
+          },
+          "25-48": {
+            "scenarios": 53,
+            "task_success": 0.03773584905660377,
+            "successes": 2
+          },
+          "49-96": {
+            "scenarios": 68,
+            "task_success": 0.014705882352941176,
+            "successes": 1
+          },
+          "97-192": {
+            "scenarios": 5,
+            "task_success": 0.0,
+            "successes": 0
+          }
+        },
+        "chunk_validity": 0.9649322117317883,
+        "generated_action_validity": 0.9769487772518959,
+        "mean_generated_chunk_length": 2.9123608672328616,
+        "chunk_calls": 3190,
+        "action_head_forward_passes": 8908,
+        "mean_chunk_generation_ms": 2.230891559408684,
+        "mean_rollout_without_diagnostic_validation_ms": 36.75726308786883,
+        "early_termination": {
+          "branch": 1992,
+          "store": 38,
+          "halt": 354
+        }
+      }
+    },
+    "chunk8_commit8": {
+      "summary": {
+        "scenarios": 192,
+        "task_success": 0.020833333333333332,
+        "successes": 4,
+        "completion": 0.6354166666666666,
+        "composition_success": 0.0,
+        "invalid_action_rate": 0.01692047377326565,
+        "premature_termination_rate": 0.6145833333333334,
+        "mean_steps": 20.588541666666668,
+        "mean_forwards": 21.546875,
+        "mean_rollout_ms": 17.2273094585762,
+        "first_divergence_mean": null,
+        "successful_alternative_paths": 0,
+        "first_error_decomposition": {
+          "wrong_value_identity": 0,
+          "wrong_operation": 0,
+          "wrong_constant_value": 0,
+          "wrong_control_flow_target": 0,
+          "wrong_return_value": 0,
+          "premature_termination": 0
+        },
+        "ood_groups": {},
+        "families": {
+          "add3": {
+            "scenarios": 11,
+            "task_success": 0.0,
+            "successes": 0
+          },
+          "add3+bitmix": {
+            "scenarios": 10,
+            "task_success": 0.0,
+            "successes": 0
+          },
+          "array_sum": {
+            "scenarios": 11,
+            "task_success": 0.0,
+            "successes": 0
+          },
+          "array_sum+copy": {
+            "scenarios": 10,
+            "task_success": 0.0,
+            "successes": 0
+          },
+          "bitmix": {
+            "scenarios": 11,
+            "task_success": 0.09090909090909091,
+            "successes": 1
+          },
+          "conditional": {
+            "scenarios": 11,
+            "task_success": 0.0,
+            "successes": 0
+          },
+          "conditional+popcount": {
+            "scenarios": 10,
+            "task_success": 0.0,
+            "successes": 0
+          },
+          "const_shift": {
+            "scenarios": 11,
+            "task_success": 0.0,
+            "successes": 0
+          },
+          "copy": {
+            "scenarios": 11,
+            "task_success": 0.0,
+            "successes": 0
+          },
+          "count_lt": {
+            "scenarios": 11,
+            "task_success": 0.0,
+            "successes": 0
+          },
+          "count_lt+array_sum": {
+            "scenarios": 10,
+            "task_success": 0.0,
+            "successes": 0
+          },
+          "find": {
+            "scenarios": 11,
+            "task_success": 0.0,
+            "successes": 0
+          },
+          "popcount": {
+            "scenarios": 11,
+            "task_success": 0.18181818181818182,
+            "successes": 2
+          },
+          "repeated_add": {
+            "scenarios": 11,
+            "task_success": 0.0,
+            "successes": 0
+          },
+          "shift_mul": {
+            "scenarios": 11,
+            "task_success": 0.0,
+            "successes": 0
+          },
+          "shift_mul+const_shift": {
+            "scenarios": 10,
+            "task_success": 0.0,
+            "successes": 0
+          },
+          "sum_range": {
+            "scenarios": 11,
+            "task_success": 0.09090909090909091,
+            "successes": 1
+          },
+          "sum_range+repeated_add": {
+            "scenarios": 10,
+            "task_success": 0.0,
+            "successes": 0
+          }
+        },
+        "success_by_execution_length": {
+          "01-08": {
+            "scenarios": 54,
+            "task_success": 0.018518518518518517,
+            "successes": 1
+          },
+          "09-24": {
+            "scenarios": 12,
+            "task_success": 0.08333333333333333,
+            "successes": 1
+          },
+          "25-48": {
+            "scenarios": 53,
+            "task_success": 0.0,
+            "successes": 0
+          },
+          "49-96": {
+            "scenarios": 68,
+            "task_success": 0.029411764705882353,
+            "successes": 2
+          },
+          "97-192": {
+            "scenarios": 5,
+            "task_success": 0.0,
+            "successes": 0
+          }
+        },
+        "chunk_validity": 0.8727539532227032,
+        "generated_action_validity": 0.9455765303985274,
+        "mean_generated_chunk_length": 5.104136596842914,
+        "chunk_calls": 959,
+        "action_head_forward_passes": 4137,
+        "mean_chunk_generation_ms": 3.882313293923012,
+        "mean_rollout_without_diagnostic_validation_ms": 17.165679764730157,
+        "early_termination": {
+          "branch": 702,
+          "store": 27,
+          "halt": 123
+        }
+      }
+    },
+    "chunk8_commit1": {
+      "summary": {
+        "scenarios": 192,
+        "task_success": 0.18229166666666666,
+        "successes": 35,
+        "completion": 0.9010416666666666,
+        "composition_success": 0.05,
+        "invalid_action_rate": 0.0008672631002373562,
+        "premature_termination_rate": 0.71875,
+        "mean_steps": 36.927083333333336,
+        "mean_forwards": 114.10416666666667,
+        "mean_rollout_ms": 90.7670220928291,
+        "first_divergence_mean": null,
+        "successful_alternative_paths": 0,
+        "first_error_decomposition": {
+          "wrong_value_identity": 0,
+          "wrong_operation": 0,
+          "wrong_constant_value": 0,
+          "wrong_control_flow_target": 0,
+          "wrong_return_value": 0,
+          "premature_termination": 0
+        },
+        "ood_groups": {},
+        "families": {
+          "add3": {
+            "scenarios": 11,
+            "task_success": 0.09090909090909091,
+            "successes": 1
+          },
+          "add3+bitmix": {
+            "scenarios": 10,
+            "task_success": 0.0,
+            "successes": 0
+          },
+          "array_sum": {
+            "scenarios": 11,
+            "task_success": 0.09090909090909091,
+            "successes": 1
+          },
+          "array_sum+copy": {
+            "scenarios": 10,
+            "task_success": 0.2,
+            "successes": 2
+          },
+          "bitmix": {
+            "scenarios": 11,
+            "task_success": 0.36363636363636365,
+            "successes": 4
+          },
+          "conditional": {
+            "scenarios": 11,
+            "task_success": 0.0,
+            "successes": 0
+          },
+          "conditional+popcount": {
+            "scenarios": 10,
+            "task_success": 0.0,
+            "successes": 0
+          },
+          "const_shift": {
+            "scenarios": 11,
+            "task_success": 0.36363636363636365,
+            "successes": 4
+          },
+          "copy": {
+            "scenarios": 11,
+            "task_success": 0.18181818181818182,
+            "successes": 2
+          },
+          "count_lt": {
+            "scenarios": 11,
+            "task_success": 0.18181818181818182,
+            "successes": 2
+          },
+          "count_lt+array_sum": {
+            "scenarios": 10,
+            "task_success": 0.1,
+            "successes": 1
+          },
+          "find": {
+            "scenarios": 11,
+            "task_success": 0.9090909090909091,
+            "successes": 10
+          },
+          "popcount": {
+            "scenarios": 11,
+            "task_success": 0.45454545454545453,
+            "successes": 5
+          },
+          "repeated_add": {
+            "scenarios": 11,
+            "task_success": 0.0,
+            "successes": 0
+          },
+          "shift_mul": {
+            "scenarios": 11,
+            "task_success": 0.09090909090909091,
+            "successes": 1
+          },
+          "shift_mul+const_shift": {
+            "scenarios": 10,
+            "task_success": 0.0,
+            "successes": 0
+          },
+          "sum_range": {
+            "scenarios": 11,
+            "task_success": 0.18181818181818182,
+            "successes": 2
+          },
+          "sum_range+repeated_add": {
+            "scenarios": 10,
+            "task_success": 0.0,
+            "successes": 0
+          }
+        },
+        "success_by_execution_length": {
+          "01-08": {
+            "scenarios": 54,
+            "task_success": 0.16666666666666666,
+            "successes": 9
+          },
+          "09-24": {
+            "scenarios": 12,
+            "task_success": 0.08333333333333333,
+            "successes": 1
+          },
+          "25-48": {
+            "scenarios": 53,
+            "task_success": 0.22641509433962265,
+            "successes": 12
+          },
+          "49-96": {
+            "scenarios": 68,
+            "task_success": 0.19117647058823528,
+            "successes": 13
+          },
+          "97-192": {
+            "scenarios": 5,
+            "task_success": 0.0,
+            "successes": 0
+          }
+        },
+        "chunk_validity": 0.9912941265462439,
+        "generated_action_validity": 0.9942282669932597,
+        "mean_generated_chunk_length": 3.142644905575932,
+        "chunk_calls": 7109,
+        "action_head_forward_passes": 21908,
+        "mean_chunk_generation_ms": 2.4307714903798368,
+        "mean_rollout_without_diagnostic_validation_ms": 90.42020872569385,
+        "early_termination": {
+          "branch": 5710,
+          "store": 94,
+          "halt": 961
+        }
+      }
+    },
+    "chunk8_commit2": {
+      "summary": {
+        "scenarios": 192,
+        "task_success": 0.057291666666666664,
+        "successes": 11,
+        "completion": 0.7552083333333334,
+        "composition_success": 0.0,
+        "invalid_action_rate": 0.004344209261484425,
+        "premature_termination_rate": 0.6979166666666666,
+        "mean_steps": 29.442708333333332,
+        "mean_forwards": 56.348958333333336,
+        "mean_rollout_ms": 44.18192272896704,
+        "first_divergence_mean": null,
+        "successful_alternative_paths": 0,
+        "first_error_decomposition": {
+          "wrong_value_identity": 0,
+          "wrong_operation": 0,
+          "wrong_constant_value": 0,
+          "wrong_control_flow_target": 0,
+          "wrong_return_value": 0,
+          "premature_termination": 0
+        },
+        "ood_groups": {},
+        "families": {
+          "add3": {
+            "scenarios": 11,
+            "task_success": 0.0,
+            "successes": 0
+          },
+          "add3+bitmix": {
+            "scenarios": 10,
+            "task_success": 0.0,
+            "successes": 0
+          },
+          "array_sum": {
+            "scenarios": 11,
+            "task_success": 0.0,
+            "successes": 0
+          },
+          "array_sum+copy": {
+            "scenarios": 10,
+            "task_success": 0.0,
+            "successes": 0
+          },
+          "bitmix": {
+            "scenarios": 11,
+            "task_success": 0.36363636363636365,
+            "successes": 4
+          },
+          "conditional": {
+            "scenarios": 11,
+            "task_success": 0.0,
+            "successes": 0
+          },
+          "conditional+popcount": {
+            "scenarios": 10,
+            "task_success": 0.0,
+            "successes": 0
+          },
+          "const_shift": {
+            "scenarios": 11,
+            "task_success": 0.36363636363636365,
+            "successes": 4
+          },
+          "copy": {
+            "scenarios": 11,
+            "task_success": 0.09090909090909091,
+            "successes": 1
+          },
+          "count_lt": {
+            "scenarios": 11,
+            "task_success": 0.0,
+            "successes": 0
+          },
+          "count_lt+array_sum": {
+            "scenarios": 10,
+            "task_success": 0.0,
+            "successes": 0
+          },
+          "find": {
+            "scenarios": 11,
+            "task_success": 0.09090909090909091,
+            "successes": 1
+          },
+          "popcount": {
+            "scenarios": 11,
+            "task_success": 0.09090909090909091,
+            "successes": 1
+          },
+          "repeated_add": {
+            "scenarios": 11,
+            "task_success": 0.0,
+            "successes": 0
+          },
+          "shift_mul": {
+            "scenarios": 11,
+            "task_success": 0.0,
+            "successes": 0
+          },
+          "shift_mul+const_shift": {
+            "scenarios": 10,
+            "task_success": 0.0,
+            "successes": 0
+          },
+          "sum_range": {
+            "scenarios": 11,
+            "task_success": 0.0,
+            "successes": 0
+          },
+          "sum_range+repeated_add": {
+            "scenarios": 10,
+            "task_success": 0.0,
+            "successes": 0
+          }
+        },
+        "success_by_execution_length": {
+          "01-08": {
+            "scenarios": 54,
+            "task_success": 0.14814814814814814,
+            "successes": 8
+          },
+          "09-24": {
+            "scenarios": 12,
+            "task_success": 0.0,
+            "successes": 0
+          },
+          "25-48": {
+            "scenarios": 53,
+            "task_success": 0.03773584905660377,
+            "successes": 2
+          },
+          "49-96": {
+            "scenarios": 68,
+            "task_success": 0.014705882352941176,
+            "successes": 1
+          },
+          "97-192": {
+            "scenarios": 5,
+            "task_success": 0.0,
+            "successes": 0
+          }
+        },
+        "chunk_validity": 0.9625650380104479,
+        "generated_action_validity": 0.9790559022918784,
+        "mean_generated_chunk_length": 3.629653870125163,
+        "chunk_calls": 3190,
+        "action_head_forward_passes": 10819,
+        "mean_chunk_generation_ms": 2.749066795622619,
+        "mean_rollout_without_diagnostic_validation_ms": 44.017777666946735,
+        "early_termination": {
+          "branch": 2474,
+          "store": 38,
+          "halt": 476
+        }
+      }
+    }
+  },
+  "peak_rss_mb": 182.640625
+}

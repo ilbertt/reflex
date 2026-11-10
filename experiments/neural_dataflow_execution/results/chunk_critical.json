@@ -1,0 +1,583 @@
+{
+  "checkpoint": "/Users/ilbert/Documents/dev/reflex/experiments/neural_dataflow_execution/checkpoints/df_pointer_chunk_seed0.pt",
+  "metadata": {
+    "kind": "df_pointer",
+    "seed": 0,
+    "epochs": 35,
+    "batch_size": 16,
+    "lr": 0.001,
+    "train_limit": 1024,
+    "device": "cpu",
+    "hidden": 96,
+    "recurrent": 128,
+    "provenance": true,
+    "immediate": "compositional",
+    "persistent": true,
+    "curriculum": true,
+    "decoder": "chunk",
+    "chunk_size": 8,
+    "data": "experiments/neural_dataflow_execution/results/data"
+  },
+  "split": "critical",
+  "conditions": {
+    "chunk1_commit1": {
+      "summary": {
+        "scenarios": 64,
+        "task_success": 0.0,
+        "successes": 0,
+        "completion": 0.453125,
+        "composition_success": 0.0,
+        "invalid_action_rate": 0.013197586726998492,
+        "premature_termination_rate": 0.453125,
+        "mean_steps": 40.890625,
+        "mean_forwards": 41.4375,
+        "mean_rollout_ms": 33.30272593802874,
+        "first_divergence_mean": null,
+        "successful_alternative_paths": 0,
+        "first_error_decomposition": {
+          "wrong_value_identity": 0,
+          "wrong_operation": 0,
+          "wrong_constant_value": 0,
+          "wrong_control_flow_target": 0,
+          "wrong_return_value": 0,
+          "premature_termination": 0
+        },
+        "ood_groups": {
+          "critical_composition": {
+            "scenarios": 64,
+            "task_success": 0.0,
+            "successes": 0
+          }
+        },
+        "families": {
+          "count_lt+array_sum+copy": {
+            "scenarios": 64,
+            "task_success": 0.0,
+            "successes": 0
+          }
+        },
+        "success_by_execution_length": {
+          "49-96": {
+            "scenarios": 24,
+            "task_success": 0.0,
+            "successes": 0
+          },
+          "97-192": {
+            "scenarios": 40,
+            "task_success": 0.0,
+            "successes": 0
+          }
+        },
+        "chunk_validity": 0.9710532768522704,
+        "generated_action_validity": 0.9710532768522704,
+        "mean_generated_chunk_length": 1.0,
+        "chunk_calls": 2652,
+        "action_head_forward_passes": 2652,
+        "mean_chunk_generation_ms": 0.7720996454498539,
+        "mean_rollout_without_diagnostic_validation_ms": 33.11200687812743,
+        "early_termination": {
+          "branch": 413,
+          "store": 0,
+          "halt": 29
+        }
+      }
+    },
+    "chunk2_commit2": {
+      "summary": {
+        "scenarios": 64,
+        "task_success": 0.0,
+        "successes": 0,
+        "completion": 0.25,
+        "composition_success": 0.0,
+        "invalid_action_rate": 0.02063628546861565,
+        "premature_termination_rate": 0.25,
+        "mean_steps": 34.890625,
+        "mean_forwards": 36.34375,
+        "mean_rollout_ms": 30.780229782976676,
+        "first_divergence_mean": null,
+        "successful_alternative_paths": 0,
+        "first_error_decomposition": {
+          "wrong_value_identity": 0,
+          "wrong_operation": 0,
+          "wrong_constant_value": 0,
+          "wrong_control_flow_target": 0,
+          "wrong_return_value": 0,
+          "premature_termination": 0
+        },
+        "ood_groups": {
+          "critical_composition": {
+            "scenarios": 64,
+            "task_success": 0.0,
+            "successes": 0
+          }
+        },
+        "families": {
+          "count_lt+array_sum+copy": {
+            "scenarios": 64,
+            "task_success": 0.0,
+            "successes": 0
+          }
+        },
+        "success_by_execution_length": {
+          "49-96": {
+            "scenarios": 24,
+            "task_success": 0.0,
+            "successes": 0
+          },
+          "97-192": {
+            "scenarios": 40,
+            "task_success": 0.0,
+            "successes": 0
+          }
+        },
+        "chunk_validity": 0.929388408969732,
+        "generated_action_validity": 0.9255921759211652,
+        "mean_generated_chunk_length": 1.824568163513503,
+        "chunk_calls": 1290,
+        "action_head_forward_passes": 2326,
+        "mean_chunk_generation_ms": 1.5018370753571029,
+        "mean_rollout_without_diagnostic_validation_ms": 30.616239719165605,
+        "early_termination": {
+          "branch": 343,
+          "store": 0,
+          "halt": 16
+        }
+      }
+    },
+    "chunk2_commit1": {
+      "summary": {
+        "scenarios": 64,
+        "task_success": 0.0,
+        "successes": 0,
+        "completion": 0.453125,
+        "composition_success": 0.0,
+        "invalid_action_rate": 0.007198683669271904,
+        "premature_termination_rate": 0.453125,
+        "mean_steps": 40.890625,
+        "mean_forwards": 75.96875,
+        "mean_rollout_ms": 61.72658264040365,
+        "first_divergence_mean": null,
+        "successful_alternative_paths": 0,
+        "first_error_decomposition": {
+          "wrong_value_identity": 0,
+          "wrong_operation": 0,
+          "wrong_constant_value": 0,
+          "wrong_control_flow_target": 0,
+          "wrong_return_value": 0,
+          "premature_termination": 0
+        },
+        "ood_groups": {
+          "critical_composition": {
+            "scenarios": 64,
+            "task_success": 0.0,
+            "successes": 0
+          }
+        },
+        "families": {
+          "count_lt+array_sum+copy": {
+            "scenarios": 64,
+            "task_success": 0.0,
+            "successes": 0
+          }
+        },
+        "success_by_execution_length": {
+          "49-96": {
+            "scenarios": 24,
+            "task_success": 0.0,
+            "successes": 0
+          },
+          "97-192": {
+            "scenarios": 40,
+            "task_success": 0.0,
+            "successes": 0
+          }
+        },
+        "chunk_validity": 0.9683819392199953,
+        "generated_action_validity": 0.9682729922466082,
+        "mean_generated_chunk_length": 1.8567655753133174,
+        "chunk_calls": 2652,
+        "action_head_forward_passes": 4862,
+        "mean_chunk_generation_ms": 1.458569259137135,
+        "mean_rollout_without_diagnostic_validation_ms": 61.4285359065434,
+        "early_termination": {
+          "branch": 776,
+          "store": 0,
+          "halt": 59
+        }
+      }
+    },
+    "chunk4_commit4": {
+      "summary": {
+        "scenarios": 64,
+        "task_success": 0.0,
+        "successes": 0,
+        "completion": 0.125,
+        "composition_success": 0.0,
+        "invalid_action_rate": 0.02282918874847126,
+        "premature_termination_rate": 0.125,
+        "mean_steps": 34.984375,
+        "mean_forwards": 38.328125,
+        "mean_rollout_ms": 30.67388667295745,
+        "first_divergence_mean": null,
+        "successful_alternative_paths": 0,
+        "first_error_decomposition": {
+          "wrong_value_identity": 0,
+          "wrong_operation": 0,
+          "wrong_constant_value": 0,
+          "wrong_control_flow_target": 0,
+          "wrong_return_value": 0,
+          "premature_termination": 0
+        },
+        "ood_groups": {
+          "critical_composition": {
+            "scenarios": 64,
+            "task_success": 0.0,
+            "successes": 0
+          }
+        },
+        "families": {
+          "count_lt+array_sum+copy": {
+            "scenarios": 64,
+            "task_success": 0.0,
+            "successes": 0
+          }
+        },
+        "success_by_execution_length": {
+          "49-96": {
+            "scenarios": 24,
+            "task_success": 0.0,
+            "successes": 0
+          },
+          "97-192": {
+            "scenarios": 40,
+            "task_success": 0.0,
+            "successes": 0
+          }
+        },
+        "chunk_validity": 0.8776934216499865,
+        "generated_action_validity": 0.8638220555391741,
+        "mean_generated_chunk_length": 3.2537461277083213,
+        "chunk_calls": 808,
+        "action_head_forward_passes": 2453,
+        "mean_chunk_generation_ms": 2.5194105705925134,
+        "mean_rollout_without_diagnostic_validation_ms": 30.54750173851062,
+        "early_termination": {
+          "branch": 361,
+          "store": 0,
+          "halt": 8
+        }
+      }
+    },
+    "chunk4_commit1": {
+      "summary": {
+        "scenarios": 64,
+        "task_success": 0.0,
+        "successes": 0,
+        "completion": 0.453125,
+        "composition_success": 0.0,
+        "invalid_action_rate": 0.004337588300904697,
+        "premature_termination_rate": 0.453125,
+        "mean_steps": 40.890625,
+        "mean_forwards": 126.078125,
+        "mean_rollout_ms": 102.23542115863893,
+        "first_divergence_mean": null,
+        "successful_alternative_paths": 0,
+        "first_error_decomposition": {
+          "wrong_value_identity": 0,
+          "wrong_operation": 0,
+          "wrong_constant_value": 0,
+          "wrong_control_flow_target": 0,
+          "wrong_return_value": 0,
+          "premature_termination": 0
+        },
+        "ood_groups": {
+          "critical_composition": {
+            "scenarios": 64,
+            "task_success": 0.0,
+            "successes": 0
+          }
+        },
+        "families": {
+          "count_lt+array_sum+copy": {
+            "scenarios": 64,
+            "task_success": 0.0,
+            "successes": 0
+          }
+        },
+        "success_by_execution_length": {
+          "49-96": {
+            "scenarios": 24,
+            "task_success": 0.0,
+            "successes": 0
+          },
+          "97-192": {
+            "scenarios": 40,
+            "task_success": 0.0,
+            "successes": 0
+          }
+        },
+        "chunk_validity": 0.9613467042855153,
+        "generated_action_validity": 0.9607420949578622,
+        "mean_generated_chunk_length": 3.153519081455636,
+        "chunk_calls": 2652,
+        "action_head_forward_passes": 8069,
+        "mean_chunk_generation_ms": 2.4774948296408965,
+        "mean_rollout_without_diagnostic_validation_ms": 101.81792337198203,
+        "early_termination": {
+          "branch": 1550,
+          "store": 0,
+          "halt": 120
+        }
+      }
+    },
+    "chunk4_commit2": {
+      "summary": {
+        "scenarios": 64,
+        "task_success": 0.0,
+        "successes": 0,
+        "completion": 0.25,
+        "composition_success": 0.0,
+        "invalid_action_rate": 0.01212733703890854,
+        "premature_termination_rate": 0.25,
+        "mean_steps": 34.890625,
+        "mean_forwards": 61.84375,
+        "mean_rollout_ms": 48.55308661126401,
+        "first_divergence_mean": null,
+        "successful_alternative_paths": 0,
+        "first_error_decomposition": {
+          "wrong_value_identity": 0,
+          "wrong_operation": 0,
+          "wrong_constant_value": 0,
+          "wrong_control_flow_target": 0,
+          "wrong_return_value": 0,
+          "premature_termination": 0
+        },
+        "ood_groups": {
+          "critical_composition": {
+            "scenarios": 64,
+            "task_success": 0.0,
+            "successes": 0
+          }
+        },
+        "families": {
+          "count_lt+array_sum+copy": {
+            "scenarios": 64,
+            "task_success": 0.0,
+            "successes": 0
+          }
+        },
+        "success_by_execution_length": {
+          "49-96": {
+            "scenarios": 24,
+            "task_success": 0.0,
+            "successes": 0
+          },
+          "97-192": {
+            "scenarios": 40,
+            "task_success": 0.0,
+            "successes": 0
+          }
+        },
+        "chunk_validity": 0.9215349863506843,
+        "generated_action_validity": 0.9150970094656311,
+        "mean_generated_chunk_length": 3.190942731354387,
+        "chunk_calls": 1290,
+        "action_head_forward_passes": 3958,
+        "mean_chunk_generation_ms": 2.4264769325300124,
+        "mean_rollout_without_diagnostic_validation_ms": 48.35520496362733,
+        "early_termination": {
+          "branch": 707,
+          "store": 0,
+          "halt": 35
+        }
+      }
+    },
+    "chunk8_commit8": {
+      "summary": {
+        "scenarios": 64,
+        "task_success": 0.0,
+        "successes": 0,
+        "completion": 0.140625,
+        "composition_success": 0.0,
+        "invalid_action_rate": 0.02806122448979592,
+        "premature_termination_rate": 0.140625,
+        "mean_steps": 25.9375,
+        "mean_forwards": 30.625,
+        "mean_rollout_ms": 24.000718077786587,
+        "first_divergence_mean": null,
+        "successful_alternative_paths": 0,
+        "first_error_decomposition": {
+          "wrong_value_identity": 0,
+          "wrong_operation": 0,
+          "wrong_constant_value": 0,
+          "wrong_control_flow_target": 0,
+          "wrong_return_value": 0,
+          "premature_termination": 0
+        },
+        "ood_groups": {
+          "critical_composition": {
+            "scenarios": 64,
+            "task_success": 0.0,
+            "successes": 0
+          }
+        },
+        "families": {
+          "count_lt+array_sum+copy": {
+            "scenarios": 64,
+            "task_success": 0.0,
+            "successes": 0
+          }
+        },
+        "success_by_execution_length": {
+          "49-96": {
+            "scenarios": 24,
+            "task_success": 0.0,
+            "successes": 0
+          },
+          "97-192": {
+            "scenarios": 40,
+            "task_success": 0.0,
+            "successes": 0
+          }
+        },
+        "chunk_validity": 0.772891127969253,
+        "generated_action_validity": 0.7837243698582302,
+        "mean_generated_chunk_length": 5.500785879255548,
+        "chunk_calls": 380,
+        "action_head_forward_passes": 1960,
+        "mean_chunk_generation_ms": 4.151046308087451,
+        "mean_rollout_without_diagnostic_validation_ms": 23.91685993234205,
+        "early_termination": {
+          "branch": 272,
+          "store": 0,
+          "halt": 10
+        }
+      }
+    },
+    "chunk8_commit1": {
+      "summary": {
+        "scenarios": 64,
+        "task_success": 0.0,
+        "successes": 0,
+        "completion": 0.453125,
+        "composition_success": 0.0,
+        "invalid_action_rate": 0.003330795584316711,
+        "premature_termination_rate": 0.453125,
+        "mean_steps": 40.890625,
+        "mean_forwards": 164.1875,
+        "mean_rollout_ms": 129.38222527964172,
+        "first_divergence_mean": null,
+        "successful_alternative_paths": 0,
+        "first_error_decomposition": {
+          "wrong_value_identity": 0,
+          "wrong_operation": 0,
+          "wrong_constant_value": 0,
+          "wrong_control_flow_target": 0,
+          "wrong_return_value": 0,
+          "premature_termination": 0
+        },
+        "ood_groups": {
+          "critical_composition": {
+            "scenarios": 64,
+            "task_success": 0.0,
+            "successes": 0
+          }
+        },
+        "families": {
+          "count_lt+array_sum+copy": {
+            "scenarios": 64,
+            "task_success": 0.0,
+            "successes": 0
+          }
+        },
+        "success_by_execution_length": {
+          "49-96": {
+            "scenarios": 24,
+            "task_success": 0.0,
+            "successes": 0
+          },
+          "97-192": {
+            "scenarios": 40,
+            "task_success": 0.0,
+            "successes": 0
+          }
+        },
+        "chunk_validity": 0.9518561808022855,
+        "generated_action_validity": 0.9516487468522927,
+        "mean_generated_chunk_length": 4.3115535102612945,
+        "chunk_calls": 2652,
+        "action_head_forward_passes": 10508,
+        "mean_chunk_generation_ms": 3.3535216663315537,
+        "mean_rollout_without_diagnostic_validation_ms": 128.89637009448052,
+        "early_termination": {
+          "branch": 2221,
+          "store": 0,
+          "halt": 121
+        }
+      }
+    },
+    "chunk8_commit2": {
+      "summary": {
+        "scenarios": 64,
+        "task_success": 0.0,
+        "successes": 0,
+        "completion": 0.25,
+        "composition_success": 0.0,
+        "invalid_action_rate": 0.00910643141718839,
+        "premature_termination_rate": 0.25,
+        "mean_steps": 34.890625,
+        "mean_forwards": 82.359375,
+        "mean_rollout_ms": 66.32574870491226,
+        "first_divergence_mean": null,
+        "successful_alternative_paths": 0,
+        "first_error_decomposition": {
+          "wrong_value_identity": 0,
+          "wrong_operation": 0,
+          "wrong_constant_value": 0,
+          "wrong_control_flow_target": 0,
+          "wrong_return_value": 0,
+          "premature_termination": 0
+        },
+        "ood_groups": {
+          "critical_composition": {
+            "scenarios": 64,
+            "task_success": 0.0,
+            "successes": 0
+          }
+        },
+        "families": {
+          "count_lt+array_sum+copy": {
+            "scenarios": 64,
+            "task_success": 0.0,
+            "successes": 0
+          }
+        },
+        "success_by_execution_length": {
+          "49-96": {
+            "scenarios": 24,
+            "task_success": 0.0,
+            "successes": 0
+          },
+          "97-192": {
+            "scenarios": 40,
+            "task_success": 0.0,
+            "successes": 0
+          }
+        },
+        "chunk_validity": 0.9089183495152975,
+        "generated_action_validity": 0.9103562176202146,
+        "mean_generated_chunk_length": 4.481540517991268,
+        "chunk_calls": 1290,
+        "action_head_forward_passes": 5271,
+        "mean_chunk_generation_ms": 3.5082851362296172,
+        "mean_rollout_without_diagnostic_validation_ms": 66.06391432023884,
+        "early_termination": {
+          "branch": 1085,
+          "store": 0,
+          "halt": 37
+        }
+      }
+    }
+  },
+  "peak_rss_mb": 180.078125
+}
