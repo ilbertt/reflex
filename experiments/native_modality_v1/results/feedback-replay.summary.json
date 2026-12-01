@@ -1,0 +1,38 @@
+{
+  "unique_attempts": 216,
+  "attempted_train_prompts": 72,
+  "reconfirmed_successes": 153,
+  "eligible_positives": 55,
+  "eligible_corrections": 17,
+  "admitted": {
+    "sampled_alternative": 3,
+    "sampled_reference": 45,
+    "reference_correction": 17
+  },
+  "rows": 65,
+  "prompt_count": 65,
+  "diagnostics": {
+    "verified_sampled_reference": 148,
+    "rejected_on_execution_or_link": 58,
+    "incomplete_generation": 5,
+    "claimed_success_rejected": 2,
+    "verified_sampled_alternative": 5,
+    "duplicate_positive_target": 98
+  },
+  "limits": {
+    "positives": 48,
+    "corrections": 24,
+    "per_prompt": 2,
+    "min_failures": 2,
+    "deduplicate": true,
+    "alternatives_only": false
+  },
+  "seed": 20261201,
+  "corpus_sha256": "9e398d5cc4f7f24097fe9f1ed4d115757d66dd9d11508831cc7058a29248596b",
+  "attempt_files": {
+    "train-sample-11.jsonl": "9bc04bd3b62019f961f7eb3935b105b3bcd93f6133328ffd3a0086c321cc0719",
+    "train-sample-37.jsonl": "9f00b09791de4d6e68c40ba68ad550434e98ae896fb463843da73965d1f481fc",
+    "train-sample-83.jsonl": "9e65a1eaa3087f60af246ffd1c46c4867e58248ca13c5ca389368e78ef8ea26a"
+  },
+  "replay_sha256": "8501d20287cb4af2b16319e7f9ac3034cd7b421616429c91a20d28da5ce5324e"
+}

@@ -1,0 +1,23 @@
+{
+  "new_descriptions": 353,
+  "new_programs": 0,
+  "combined_rows": 793,
+  "splits": {
+    "train": 706,
+    "validation": 39,
+    "test": 30,
+    "held_out_family": 18
+  },
+  "base_sha256": "9e398d5cc4f7f24097fe9f1ed4d115757d66dd9d11508831cc7058a29248596b",
+  "expansion_sha256": "ecc89c00ee62ddf051148b2ab2ed341cf7f1eb9728e13a1aa38ce2973f2168d7",
+  "train_only_sha256": "f4fedda11023fac2262ac527968d35321e26681405fee40888d39947becf3044",
+  "combined_sha256": "effe4105cd09a97cf893ceb826ceee1bf11f8b1433e6bfded58e49b6b5b4e54a",
+  "family_descriptions": {
+    "word_calculator": 90,
+    "sample_reducer": 75,
+    "event_counter": 62,
+    "math_tile": 57,
+    "rail_simulation": 40,
+    "catch_game": 29
+  }
+}

@@ -1,0 +1,1741 @@
+{
+  "arms": {
+    "assembly": {
+      "backbone_dtype": "torch.bfloat16",
+      "correct": 11,
+      "counts": {
+        "lora": 2179072,
+        "numerical_rows": 0,
+        "total": 2179072
+      },
+      "device": "cuda",
+      "hardware": "NVIDIA GeForce RTX 3090",
+      "mean_margin": 1.8469402181605499,
+      "rows": [
+        {
+          "correct": {
+            "continuation": "word[::-1]",
+            "mean_logp": -0.36164286732673645,
+            "sum_logp": -1.4465714693069458,
+            "token_ids": [
+              1158,
+              62154,
+              16,
+              60
+            ],
+            "token_logp": [
+              -1.444596529006958,
+              -0.0014354411978274584,
+              -1.0728830375228426e-06,
+              -0.0005384425749070942
+            ],
+            "tokens": 4
+          },
+          "correct_preferred": true,
+          "foil": {
+            "continuation": "word[::1]",
+            "mean_logp": -2.602778196334839,
+            "sum_logp": -13.013891220092773,
+            "token_ids": [
+              1158,
+              58,
+              486,
+              16,
+              60
+            ],
+            "token_logp": [
+              -1.444596529006958,
+              -8.001435279846191,
+              -0.09616684168577194,
+              -3.4709630012512207,
+              -0.0007297713309526443
+            ],
+            "tokens": 5
+          },
+          "id": "reverse",
+          "margin_per_token": 2.2411353290081024,
+          "prompt": "Python: def reversed_word(word): return ____\nReturn word in reverse order."
+        },
+        {
+          "correct": {
+            "continuation": "items[-1]",
+            "mean_logp": -0.7346628308296204,
+            "sum_logp": -2.9386513233184814,
+            "token_ids": [
+              3615,
+              7609,
+              16,
+              60
+            ],
+            "token_logp": [
+              -2.928349256515503,
+              -0.009371575899422169,
+              -2.0265558760002023e-06,
+              -0.0009285667329095304
+            ],
+            "tokens": 4
+          },
+          "correct_preferred": true,
+          "foil": {
+            "continuation": "items[0]",
+            "mean_logp": -2.720186710357666,
+            "sum_logp": -10.880746841430664,
+            "token_ids": [
+              3615,
+              58,
+              15,
+              60
+            ],
+            "token_logp": [
+              -2.928349256515503,
+              -7.571871757507324,
+              -0.36659809947013855,
+              -0.013927415013313293
+            ],
+            "tokens": 4
+          },
+          "id": "last",
+          "margin_per_token": 1.9855238795280457,
+          "prompt": "Python: def last(items): return ____\nReturn the last element of a nonempty list."
+        },
+        {
+          "correct": {
+            "continuation": "counts.get(key, 0) + 1",
+            "mean_logp": -1.086143970489502,
+            "sum_logp": -10.86143970489502,
+            "token_ids": [
+              44859,
+              670,
+              4857,
+              11,
+              220,
+              15,
+              8,
+              488,
+              220,
+              16
+            ],
+            "token_logp": [
+              -0.35493552684783936,
+              -10.501046180725098,
+              -4.7801782784517854e-05,
+              -0.00013362467871047556,
+              -0.001731921685859561,
+              -8.702239938429557e-06,
+              -0.00010048838157672435,
+              -0.0033478662371635437,
+              -8.67805938469246e-05,
+              -1.7881377516459906e-06
+            ],
+            "tokens": 10
+          },
+          "correct_preferred": true,
+          "foil": {
+            "continuation": "counts.get(key, 0) - 1",
+            "mean_logp": -2.4311625957489014,
+            "sum_logp": -24.311626434326172,
+            "token_ids": [
+              44859,
+              670,
+              4857,
+              11,
+              220,
+              15,
+              8,
+              481,
+              220,
+              16
+            ],
+            "token_logp": [
+              -0.35493552684783936,
+              -10.501046180725098,
+              -4.7801782784517854e-05,
+              -0.00013362467871047556,
+              -0.001731921685859561,
+              -8.702239938429557e-06,
+              -0.00010048838157672435,
+              -13.440847396850586,
+              -0.012708392925560474,
+              -6.711257447022945e-05
+            ],
+            "tokens": 10
+          },
+          "id": "increment",
+          "margin_per_token": 1.3450186252593994,
+          "prompt": "Python: counts[key] = ____\nIncrement the previous count by one. Missing keys start at zero."
+        },
+        {
+          "correct": {
+            "continuation": "sum(values) / len(values)",
+            "mean_logp": -0.1330863982439041,
+            "sum_logp": -0.93160480260849,
+            "token_ids": [
+              1242,
+              20103,
+              8,
+              608,
+              2422,
+              20103,
+              8
+            ],
+            "token_logp": [
+              -0.926186203956604,
+              -0.00014149141497910023,
+              -0.003246871754527092,
+              -3.194758028257638e-05,
+              -0.00023100091493688524,
+              -1.9430925021879375e-05,
+              -0.001747867907397449
+            ],
+            "tokens": 7
+          },
+          "correct_preferred": true,
+          "foil": {
+            "continuation": "sum(values) * len(values)",
+            "mean_logp": -2.9798943996429443,
+            "sum_logp": -20.85926055908203,
+            "token_ids": [
+              1242,
+              20103,
+              8,
+              353,
+              2422,
+              20103,
+              8
+            ],
+            "token_logp": [
+              -0.926186203956604,
+              -0.00014149141497910023,
+              -0.003246871754527092,
+              -14.750031471252441,
+              -5.16737699508667,
+              -8.225102646974847e-05,
+              -0.012196250259876251
+            ],
+            "tokens": 7
+          },
+          "id": "mean",
+          "margin_per_token": 2.8468080013990402,
+          "prompt": "Python: def mean(values): return ____\nReturn the arithmetic mean of a nonempty list of numbers."
+        },
+        {
+          "correct": {
+            "continuation": "range(1, n + 1)",
+            "mean_logp": -0.37101656198501587,
+            "sum_logp": -3.339148998260498,
+            "token_ids": [
+              9669,
+              7,
+              16,
+              11,
+              308,
+              488,
+              220,
+              16,
+              8
+            ],
+            "token_logp": [
+              -2.8445777893066406,
+              -0.011137224733829498,
+              -1.1920858014491387e-05,
+              -0.0008528171456418931,
+              -0.0002213471452705562,
+              -0.47414347529411316,
+              -5.876845170860179e-05,
+              -2.7418097943154862e-06,
+              -0.008143081329762936
+            ],
+            "tokens": 9
+          },
+          "correct_preferred": true,
+          "foil": {
+            "continuation": "range(1, n - 1)",
+            "mean_logp": -2.208510637283325,
+            "sum_logp": -19.876596450805664,
+            "token_ids": [
+              9669,
+              7,
+              16,
+              11,
+              308,
+              481,
+              220,
+              16,
+              8
+            ],
+            "token_logp": [
+              -2.8445777893066406,
+              -0.011137224733829498,
+              -1.1920858014491387e-05,
+              -0.0008528171456418931,
+              -0.0002213471452705562,
+              -16.724143981933594,
+              -0.00902702659368515,
+              -0.1479826122522354,
+              -0.13864094018936157
+            ],
+            "tokens": 9
+          },
+          "id": "inclusive",
+          "margin_per_token": 1.8374940752983093,
+          "prompt": "Python: for i in ____: print(i)\nPrint each integer from 1 through n inclusive in ascending order."
+        },
+        {
+          "correct": {
+            "continuation": "lo = mid + 1",
+            "mean_logp": -1.0551966428756714,
+            "sum_logp": -6.331180095672607,
+            "token_ids": [
+              385,
+              284,
+              5099,
+              488,
+              220,
+              16
+            ],
+            "token_logp": [
+              -6.326821804046631,
+              -0.0014224658953025937,
+              -0.00019107422849629074,
+              -0.0025403392501175404,
+              -0.00019858295854646713,
+              -6.198863957251888e-06
+            ],
+            "tokens": 6
+          },
+          "correct_preferred": true,
+          "foil": {
+            "continuation": "hi = mid + 1",
+            "mean_logp": -1.7634329795837402,
+            "sum_logp": -10.580597877502441,
+            "token_ids": [
+              6023,
+              284,
+              5099,
+              488,
+              220,
+              16
+            ],
+            "token_logp": [
+              -9.983072280883789,
+              -0.5505574941635132,
+              -0.010825831443071365,
+              -0.03521859273314476,
+              -0.0008624648326076567,
+              -6.246371776796877e-05
+            ],
+            "tokens": 6
+          },
+          "id": "binary_search",
+          "margin_per_token": 0.7082363367080688,
+          "prompt": "Python binary search: when a[mid] is smaller than the target, discard a[lo:mid+1]. Complete the update statement: ____"
+        },
+        {
+          "correct": {
+            "continuation": "n % 2 == 0",
+            "mean_logp": -0.4096691906452179,
+            "sum_logp": -2.8676843643188477,
+            "token_ids": [
+              77,
+              1018,
+              220,
+              17,
+              621,
+              220,
+              15
+            ],
+            "token_logp": [
+              -2.8667073249816895,
+              -0.0007072569569572806,
+              -8.821448318485636e-06,
+              -4.768370445162873e-07,
+              -0.00023445718397852033,
+              -2.5987286790041253e-05,
+              -3.576278118089249e-07
+            ],
+            "tokens": 7
+          },
+          "correct_preferred": true,
+          "foil": {
+            "continuation": "n % 2 == 1",
+            "mean_logp": -2.6953835487365723,
+            "sum_logp": -18.867685317993164,
+            "token_ids": [
+              77,
+              1018,
+              220,
+              17,
+              621,
+              220,
+              16
+            ],
+            "token_logp": [
+              -2.8667073249816895,
+              -0.0007072569569572806,
+              -8.821448318485636e-06,
+              -4.768370445162873e-07,
+              -0.00023445718397852033,
+              -2.5987286790041253e-05,
+              -16.0
+            ],
+            "tokens": 7
+          },
+          "id": "remainder",
+          "margin_per_token": 2.2857143580913544,
+          "prompt": "Python: def is_even(n): return ____\nReturn True exactly when the integer is even."
+        },
+        {
+          "correct": {
+            "continuation": "IS NULL",
+            "mean_logp": -1.2999908924102783,
+            "sum_logp": -2.5999817848205566,
+            "token_ids": [
+              1637,
+              1770
+            ],
+            "token_logp": [
+              -2.5956385135650635,
+              -0.004343362059444189
+            ],
+            "tokens": 2
+          },
+          "correct_preferred": true,
+          "foil": {
+            "continuation": "IS NOT NULL",
+            "mean_logp": -4.534958362579346,
+            "sum_logp": -13.604875564575195,
+            "token_ids": [
+              1637,
+              4183,
+              1770
+            ],
+            "token_logp": [
+              -2.5956385135650635,
+              -11.004343032836914,
+              -0.004894299898296595
+            ],
+            "tokens": 3
+          },
+          "id": "sql_null",
+          "margin_per_token": 3.2349674701690674,
+          "prompt": "SQL: SELECT id FROM tickets WHERE closed_at ____;\nSelect only tickets whose closed_at is NULL."
+        },
+        {
+          "correct": {
+            "continuation": "DESC",
+            "mean_logp": -0.20130348205566406,
+            "sum_logp": -0.20130348205566406,
+            "token_ids": [
+              30910
+            ],
+            "token_logp": [
+              -0.20130348205566406
+            ],
+            "tokens": 1
+          },
+          "correct_preferred": true,
+          "foil": {
+            "continuation": "ASC",
+            "mean_logp": -3.076303482055664,
+            "sum_logp": -3.076303482055664,
+            "token_ids": [
+              23705
+            ],
+            "token_logp": [
+              -3.076303482055664
+            ],
+            "tokens": 1
+          },
+          "id": "sql_desc",
+          "margin_per_token": 2.875,
+          "prompt": "SQL: SELECT name FROM scores ORDER BY points ____ LIMIT 1;\nSelect the name with the greatest points."
+        },
+        {
+          "correct": {
+            "continuation": "every",
+            "mean_logp": -5.730186939239502,
+            "sum_logp": -5.730186939239502,
+            "token_ids": [
+              29015
+            ],
+            "token_logp": [
+              -5.730186939239502
+            ],
+            "tokens": 1
+          },
+          "correct_preferred": false,
+          "foil": {
+            "continuation": "some",
+            "mean_logp": -4.855186939239502,
+            "sum_logp": -4.855186939239502,
+            "token_ids": [
+              14689
+            ],
+            "token_logp": [
+              -4.855186939239502
+            ],
+            "tokens": 1
+          },
+          "id": "js_every",
+          "margin_per_token": -0.875,
+          "prompt": "JavaScript: const allPositive = xs.____(x => x > 0);\nUse the method that tests all elements."
+        },
+        {
+          "correct": {
+            "continuation": "removeFirst",
+            "mean_logp": -1.0526219606399536,
+            "sum_logp": -2.1052439212799072,
+            "token_ids": [
+              5399,
+              5338
+            ],
+            "token_logp": [
+              -2.0805771350860596,
+              -0.024666769430041313
+            ],
+            "tokens": 2
+          },
+          "correct_preferred": true,
+          "foil": {
+            "continuation": "removeLast",
+            "mean_logp": -3.365121841430664,
+            "sum_logp": -6.730243682861328,
+            "token_ids": [
+              5399,
+              5842
+            ],
+            "token_logp": [
+              -2.0805771350860596,
+              -4.649666786193848
+            ],
+            "tokens": 2
+          },
+          "id": "fifo",
+          "margin_per_token": 2.3124998807907104,
+          "prompt": "Java: Use an ArrayDeque as a FIFO queue. New elements are inserted with addLast. Remove and return the oldest element: queue.____();"
+        },
+        {
+          "correct": {
+            "continuation": "n.saturating_sub(1)",
+            "mean_logp": -1.3541592359542847,
+            "sum_logp": -10.833273887634277,
+            "token_ids": [
+              77,
+              514,
+              2628,
+              1095,
+              5228,
+              7,
+              16,
+              8
+            ],
+            "token_logp": [
+              -8.820043563842773,
+              -2.0075631141662598,
+              -0.0003673355677165091,
+              -0.0007738456479273736,
+              -0.0006785474251955748,
+              -1.1801649634435307e-05,
+              -2.861018856492592e-06,
+              -0.0038340408354997635
+            ],
+            "tokens": 8
+          },
+          "correct_preferred": true,
+          "foil": {
+            "continuation": "n.saturating_add(1)",
+            "mean_logp": -2.720043897628784,
+            "sum_logp": -21.760351181030273,
+            "token_ids": [
+              77,
+              514,
+              2628,
+              1095,
+              2891,
+              7,
+              16,
+              8
+            ],
+            "token_logp": [
+              -8.820043563842773,
+              -2.0075631141662598,
+              -0.0003673355677165091,
+              -0.0007738456479273736,
+              -9.250679016113281,
+              -0.17254860699176788,
+              -1.1488903760910034,
+              -0.3594874143600464
+            ],
+            "tokens": 8
+          },
+          "id": "rust_saturate",
+          "margin_per_token": 1.3658846616744995,
+          "prompt": "Rust: fn previous(n: u8) -> u8 { ____ }\nSubtract one, clamping the result at zero."
+        }
+      ],
+      "ties": 0,
+      "total": 12
+    },
+    "native": {
+      "backbone_dtype": "torch.bfloat16",
+      "correct": 11,
+      "counts": {
+        "lora": 2179072,
+        "numerical_rows": 38295,
+        "total": 2217367
+      },
+      "device": "cuda",
+      "hardware": "NVIDIA GeForce RTX 3090",
+      "mean_margin": 1.6618125587701797,
+      "rows": [
+        {
+          "correct": {
+            "continuation": "word[::-1]",
+            "mean_logp": -0.9407310485839844,
+            "sum_logp": -3.7629241943359375,
+            "token_ids": [
+              1158,
+              62154,
+              16,
+              60
+            ],
+            "token_logp": [
+              -3.7601187229156494,
+              -0.000736918649636209,
+              -5.006777428206988e-06,
+              -0.002063527936115861
+            ],
+            "tokens": 4
+          },
+          "correct_preferred": true,
+          "foil": {
+            "continuation": "word[::1]",
+            "mean_logp": -3.3753952980041504,
+            "sum_logp": -16.876976013183594,
+            "token_ids": [
+              1158,
+              58,
+              486,
+              16,
+              60
+            ],
+            "token_logp": [
+              -3.7601187229156494,
+              -9.313237190246582,
+              -0.14470712840557098,
+              -3.6501080989837646,
+              -0.008805729448795319
+            ],
+            "tokens": 5
+          },
+          "id": "reverse",
+          "margin_per_token": 2.434664249420166,
+          "prompt": "Python: def reversed_word(word): return ____\nReturn word in reverse order."
+        },
+        {
+          "correct": {
+            "continuation": "items[-1]",
+            "mean_logp": -1.5137395858764648,
+            "sum_logp": -6.054958343505859,
+            "token_ids": [
+              3615,
+              7609,
+              16,
+              60
+            ],
+            "token_logp": [
+              -6.034189701080322,
+              -0.018725404515862465,
+              -1.9073304429184645e-05,
+              -0.0020242691971361637
+            ],
+            "tokens": 4
+          },
+          "correct_preferred": true,
+          "foil": {
+            "continuation": "items[0]",
+            "mean_logp": -3.40799617767334,
+            "sum_logp": -13.63198471069336,
+            "token_ids": [
+              3615,
+              58,
+              15,
+              60
+            ],
+            "token_logp": [
+              -6.034189701080322,
+              -6.893725395202637,
+              -0.66001296043396,
+              -0.0440555140376091
+            ],
+            "tokens": 4
+          },
+          "id": "last",
+          "margin_per_token": 1.894256591796875,
+          "prompt": "Python: def last(items): return ____\nReturn the last element of a nonempty list."
+        },
+        {
+          "correct": {
+            "continuation": "counts.get(key, 0) + 1",
+            "mean_logp": -1.0665514469146729,
+            "sum_logp": -10.665514945983887,
+            "token_ids": [
+              44859,
+              670,
+              4857,
+              11,
+              220,
+              15,
+              8,
+              488,
+              220,
+              16
+            ],
+            "token_logp": [
+              -1.8355696201324463,
+              -8.81733512878418,
+              -5.543078441405669e-05,
+              -0.00024863966973498464,
+              -0.0017196642002090812,
+              -3.635817120084539e-05,
+              -0.00029476112104021013,
+              -0.010122393257915974,
+              -0.00011586471373448148,
+              -1.7165990357170813e-05
+            ],
+            "tokens": 10
+          },
+          "correct_preferred": true,
+          "foil": {
+            "continuation": "counts.get(key, 0) - 1",
+            "mean_logp": -2.2737956047058105,
+            "sum_logp": -22.737957000732422,
+            "token_ids": [
+              44859,
+              670,
+              4857,
+              11,
+              220,
+              15,
+              8,
+              481,
+              220,
+              16
+            ],
+            "token_logp": [
+              -1.8355696201324463,
+              -8.81733512878418,
+              -5.543078441405669e-05,
+              -0.00024863966973498464,
+              -0.0017196642002090812,
+              -3.635817120084539e-05,
+              -0.00029476112104021013,
+              -11.072622299194336,
+              -1.0070457458496094,
+              -0.0030292836017906666
+            ],
+            "tokens": 10
+          },
+          "id": "increment",
+          "margin_per_token": 1.2072441577911377,
+          "prompt": "Python: counts[key] = ____\nIncrement the previous count by one. Missing keys start at zero."
+        },
+        {
+          "correct": {
+            "continuation": "sum(values) / len(values)",
+            "mean_logp": -0.9715056419372559,
+            "sum_logp": -6.800539493560791,
+            "token_ids": [
+              1242,
+              20103,
+              8,
+              608,
+              2422,
+              20103,
+              8
+            ],
+            "token_logp": [
+              -6.777959823608398,
+              -0.0003003622987307608,
+              -0.014809553511440754,
+              -0.00016366096679121256,
+              -0.0008629412623122334,
+              -4.3748852476710454e-05,
+              -0.006399377249181271
+            ],
+            "tokens": 7
+          },
+          "correct_preferred": true,
+          "foil": {
+            "continuation": "sum(values) * len(values)",
+            "mean_logp": -3.2890756130218506,
+            "sum_logp": -23.023529052734375,
+            "token_ids": [
+              1242,
+              20103,
+              8,
+              353,
+              2422,
+              20103,
+              8
+            ],
+            "token_logp": [
+              -6.777959823608398,
+              -0.0003003622987307608,
+              -0.014809553511440754,
+              -12.625164031982422,
+              -3.5912818908691406,
+              -0.0001289761275984347,
+              -0.013885445892810822
+            ],
+            "tokens": 7
+          },
+          "id": "mean",
+          "margin_per_token": 2.3175699710845947,
+          "prompt": "Python: def mean(values): return ____\nReturn the arithmetic mean of a nonempty list of numbers."
+        },
+        {
+          "correct": {
+            "continuation": "range(1, n + 1)",
+            "mean_logp": -0.5583746433258057,
+            "sum_logp": -5.025371551513672,
+            "token_ids": [
+              9669,
+              7,
+              16,
+              11,
+              308,
+              488,
+              220,
+              16,
+              8
+            ],
+            "token_logp": [
+              -4.392127990722656,
+              -0.0898175835609436,
+              -4.458328112377785e-05,
+              -0.0022819212172180414,
+              -0.000459565402707085,
+              -0.5242292881011963,
+              -8.654219709569588e-05,
+              -1.3708974620385561e-05,
+              -0.016310347244143486
+            ],
+            "tokens": 9
+          },
+          "correct_preferred": true,
+          "foil": {
+            "continuation": "range(1, n - 1)",
+            "mean_logp": -2.088487148284912,
+            "sum_logp": -18.796384811401367,
+            "token_ids": [
+              9669,
+              7,
+              16,
+              11,
+              308,
+              481,
+              220,
+              16,
+              8
+            ],
+            "token_logp": [
+              -4.392127990722656,
+              -0.0898175835609436,
+              -4.458328112377785e-05,
+              -0.0022819212172180414,
+              -0.000459565402707085,
+              -14.086729049682617,
+              -0.009252998977899551,
+              -0.024909701198339462,
+              -0.19076088070869446
+            ],
+            "tokens": 9
+          },
+          "id": "inclusive",
+          "margin_per_token": 1.5301125049591064,
+          "prompt": "Python: for i in ____: print(i)\nPrint each integer from 1 through n inclusive in ascending order."
+        },
+        {
+          "correct": {
+            "continuation": "lo = mid + 1",
+            "mean_logp": -1.4038715362548828,
+            "sum_logp": -8.423229217529297,
+            "token_ids": [
+              385,
+              284,
+              5099,
+              488,
+              220,
+              16
+            ],
+            "token_logp": [
+              -8.40793514251709,
+              -0.010538876987993717,
+              -0.00034397884155623615,
+              -0.004145719110965729,
+              -0.00023541064001619816,
+              -2.9801878554280847e-05
+            ],
+            "tokens": 6
+          },
+          "correct_preferred": true,
+          "foil": {
+            "continuation": "hi = mid + 1",
+            "mean_logp": -2.3577091693878174,
+            "sum_logp": -14.146255493164062,
+            "token_ids": [
+              6023,
+              284,
+              5099,
+              488,
+              220,
+              16
+            ],
+            "token_logp": [
+              -12.84543514251709,
+              -1.047075867652893,
+              -0.1492076814174652,
+              -0.10255737602710724,
+              -0.001549473381601274,
+              -0.0004292996891308576
+            ],
+            "tokens": 6
+          },
+          "id": "binary_search",
+          "margin_per_token": 0.9538376331329346,
+          "prompt": "Python binary search: when a[mid] is smaller than the target, discard a[lo:mid+1]. Complete the update statement: ____"
+        },
+        {
+          "correct": {
+            "continuation": "n % 2 == 0",
+            "mean_logp": -1.1166257858276367,
+            "sum_logp": -7.816380500793457,
+            "token_ids": [
+              77,
+              1018,
+              220,
+              17,
+              621,
+              220,
+              15
+            ],
+            "token_logp": [
+              -7.814543724060059,
+              -0.0017018134240061045,
+              -2.5510462364763953e-05,
+              -2.50339189733495e-06,
+              -8.141662692651153e-05,
+              -2.288792165927589e-05,
+              -2.7418097943154862e-06
+            ],
+            "tokens": 7
+          },
+          "correct_preferred": true,
+          "foil": {
+            "continuation": "n % 2 == 1",
+            "mean_logp": -3.4023396968841553,
+            "sum_logp": -23.816377639770508,
+            "token_ids": [
+              77,
+              1018,
+              220,
+              17,
+              621,
+              220,
+              16
+            ],
+            "token_logp": [
+              -7.814543724060059,
+              -0.0017018134240061045,
+              -2.5510462364763953e-05,
+              -2.50339189733495e-06,
+              -8.141662692651153e-05,
+              -2.288792165927589e-05,
+              -16.000001907348633
+            ],
+            "tokens": 7
+          },
+          "id": "remainder",
+          "margin_per_token": 2.2857139110565186,
+          "prompt": "Python: def is_even(n): return ____\nReturn True exactly when the integer is even."
+        },
+        {
+          "correct": {
+            "continuation": "IS NULL",
+            "mean_logp": -0.9157901406288147,
+            "sum_logp": -1.8315802812576294,
+            "token_ids": [
+              1637,
+              1770
+            ],
+            "token_logp": [
+              -1.8267766237258911,
+              -0.004803664516657591
+            ],
+            "tokens": 2
+          },
+          "correct_preferred": true,
+          "foil": {
+            "continuation": "IS NOT NULL",
+            "mean_logp": -4.069249629974365,
+            "sum_logp": -12.207748413085938,
+            "token_ids": [
+              1637,
+              4183,
+              1770
+            ],
+            "token_logp": [
+              -1.8267766237258911,
+              -10.379803657531738,
+              -0.0011680454481393099
+            ],
+            "tokens": 3
+          },
+          "id": "sql_null",
+          "margin_per_token": 3.1534594893455505,
+          "prompt": "SQL: SELECT id FROM tickets WHERE closed_at ____;\nSelect only tickets whose closed_at is NULL."
+        },
+        {
+          "correct": {
+            "continuation": "DESC",
+            "mean_logp": -1.761725664138794,
+            "sum_logp": -1.761725664138794,
+            "token_ids": [
+              30910
+            ],
+            "token_logp": [
+              -1.761725664138794
+            ],
+            "tokens": 1
+          },
+          "correct_preferred": true,
+          "foil": {
+            "continuation": "ASC",
+            "mean_logp": -2.574225664138794,
+            "sum_logp": -2.574225664138794,
+            "token_ids": [
+              23705
+            ],
+            "token_logp": [
+              -2.574225664138794
+            ],
+            "tokens": 1
+          },
+          "id": "sql_desc",
+          "margin_per_token": 0.8125,
+          "prompt": "SQL: SELECT name FROM scores ORDER BY points ____ LIMIT 1;\nSelect the name with the greatest points."
+        },
+        {
+          "correct": {
+            "continuation": "every",
+            "mean_logp": -7.320300102233887,
+            "sum_logp": -7.320300102233887,
+            "token_ids": [
+              29015
+            ],
+            "token_logp": [
+              -7.320300102233887
+            ],
+            "tokens": 1
+          },
+          "correct_preferred": false,
+          "foil": {
+            "continuation": "some",
+            "mean_logp": -6.632800102233887,
+            "sum_logp": -6.632800102233887,
+            "token_ids": [
+              14689
+            ],
+            "token_logp": [
+              -6.632800102233887
+            ],
+            "tokens": 1
+          },
+          "id": "js_every",
+          "margin_per_token": -0.6875,
+          "prompt": "JavaScript: const allPositive = xs.____(x => x > 0);\nUse the method that tests all elements."
+        },
+        {
+          "correct": {
+            "continuation": "removeFirst",
+            "mean_logp": -1.2103523015975952,
+            "sum_logp": -2.4207046031951904,
+            "token_ids": [
+              5399,
+              5338
+            ],
+            "token_logp": [
+              -2.364736557006836,
+              -0.05596805736422539
+            ],
+            "tokens": 2
+          },
+          "correct_preferred": true,
+          "foil": {
+            "continuation": "removeLast",
+            "mean_logp": -3.9603524208068848,
+            "sum_logp": -7.9207048416137695,
+            "token_ids": [
+              5399,
+              5842
+            ],
+            "token_logp": [
+              -2.364736557006836,
+              -5.555968284606934
+            ],
+            "tokens": 2
+          },
+          "id": "fifo",
+          "margin_per_token": 2.7500001192092896,
+          "prompt": "Java: Use an ArrayDeque as a FIFO queue. New elements are inserted with addLast. Remove and return the oldest element: queue.____();"
+        },
+        {
+          "correct": {
+            "continuation": "n.saturating_sub(1)",
+            "mean_logp": -1.9837220907211304,
+            "sum_logp": -15.869776725769043,
+            "token_ids": [
+              77,
+              514,
+              2628,
+              1095,
+              5228,
+              7,
+              16,
+              8
+            ],
+            "token_logp": [
+              -13.62597942352295,
+              -2.237678050994873,
+              -0.00012706902634818107,
+              -0.000302745756926015,
+              -0.001668252982199192,
+              -0.00019500737835187465,
+              -2.002696055569686e-05,
+              -0.0038077959325164557
+            ],
+            "tokens": 8
+          },
+          "correct_preferred": true,
+          "foil": {
+            "continuation": "n.saturating_add(1)",
+            "mean_logp": -3.2736141681671143,
+            "sum_logp": -26.188913345336914,
+            "token_ids": [
+              77,
+              514,
+              2628,
+              1095,
+              2891,
+              7,
+              16,
+              8
+            ],
+            "token_logp": [
+              -13.62597942352295,
+              -2.237678050994873,
+              -0.00012706902634818107,
+              -0.000302745756926015,
+              -9.126667976379395,
+              -0.9820913076400757,
+              -0.10474099218845367,
+              -0.11132865399122238
+            ],
+            "tokens": 8
+          },
+          "id": "rust_saturate",
+          "margin_per_token": 1.2898920774459839,
+          "prompt": "Rust: fn previous(n: u8) -> u8 { ____ }\nSubtract one, clamping the result at zero."
+        }
+      ],
+      "ties": 0,
+      "total": 12
+    },
+    "original": {
+      "backbone_dtype": "torch.bfloat16",
+      "correct": 11,
+      "counts": {
+        "lora": 0,
+        "numerical_rows": 0,
+        "total": 0
+      },
+      "device": "cuda",
+      "hardware": "NVIDIA GeForce RTX 3090",
+      "mean_margin": 1.3486804241935413,
+      "rows": [
+        {
+          "correct": {
+            "continuation": "word[::-1]",
+            "mean_logp": -0.642239511013031,
+            "sum_logp": -2.568958044052124,
+            "token_ids": [
+              1158,
+              62154,
+              16,
+              60
+            ],
+            "token_logp": [
+              -2.5651135444641113,
+              -0.001739775761961937,
+              -3.755022044060752e-05,
+              -0.0020673349499702454
+            ],
+            "tokens": 4
+          },
+          "correct_preferred": true,
+          "foil": {
+            "continuation": "word[::1]",
+            "mean_logp": -2.5268142223358154,
+            "sum_logp": -12.634071350097656,
+            "token_ids": [
+              1158,
+              58,
+              486,
+              16,
+              60
+            ],
+            "token_logp": [
+              -2.5651135444641113,
+              -8.564239501953125,
+              -0.12658675014972687,
+              -1.374786376953125,
+              -0.003344777040183544
+            ],
+            "tokens": 5
+          },
+          "id": "reverse",
+          "margin_per_token": 1.8845747113227844,
+          "prompt": "Python: def reversed_word(word): return ____\nReturn word in reverse order."
+        },
+        {
+          "correct": {
+            "continuation": "items[-1]",
+            "mean_logp": -0.954258143901825,
+            "sum_logp": -3.8170325756073,
+            "token_ids": [
+              3615,
+              7609,
+              16,
+              60
+            ],
+            "token_logp": [
+              -3.7773571014404297,
+              -0.03751280531287193,
+              -8.785339014139026e-05,
+              -0.002075067488476634
+            ],
+            "tokens": 4
+          },
+          "correct_preferred": true,
+          "foil": {
+            "continuation": "items[0]",
+            "mean_logp": -2.360330581665039,
+            "sum_logp": -9.441322326660156,
+            "token_ids": [
+              3615,
+              58,
+              15,
+              60
+            ],
+            "token_logp": [
+              -3.7773571014404297,
+              -5.41251277923584,
+              -0.22081492841243744,
+              -0.030637672170996666
+            ],
+            "tokens": 4
+          },
+          "id": "last",
+          "margin_per_token": 1.4060724377632141,
+          "prompt": "Python: def last(items): return ____\nReturn the last element of a nonempty list."
+        },
+        {
+          "correct": {
+            "continuation": "counts.get(key, 0) + 1",
+            "mean_logp": -1.0415664911270142,
+            "sum_logp": -10.415664672851562,
+            "token_ids": [
+              44859,
+              670,
+              4857,
+              11,
+              220,
+              15,
+              8,
+              488,
+              220,
+              16
+            ],
+            "token_logp": [
+              -2.122328996658325,
+              -8.25723648071289,
+              -0.0005894353962503374,
+              -0.0014763895887881517,
+              -0.005013276357203722,
+              -0.0005423743859864771,
+              -0.0008866431307978928,
+              -0.02713148482143879,
+              -0.00043478095903992653,
+              -2.455681169521995e-05
+            ],
+            "tokens": 10
+          },
+          "correct_preferred": true,
+          "foil": {
+            "continuation": "counts.get(key, 0) - 1",
+            "mean_logp": -2.045250415802002,
+            "sum_logp": -20.452503204345703,
+            "token_ids": [
+              44859,
+              670,
+              4857,
+              11,
+              220,
+              15,
+              8,
+              481,
+              220,
+              16
+            ],
+            "token_logp": [
+              -2.122328996658325,
+              -8.25723648071289,
+              -0.0005894353962503374,
+              -0.0014763895887881517,
+              -0.005013276357203722,
+              -0.0005423743859864771,
+              -0.0008866431307978928,
+              -9.839631080627441,
+              -0.22245733439922333,
+              -0.0023421018850058317
+            ],
+            "tokens": 10
+          },
+          "id": "increment",
+          "margin_per_token": 1.0036839246749878,
+          "prompt": "Python: counts[key] = ____\nIncrement the previous count by one. Missing keys start at zero."
+        },
+        {
+          "correct": {
+            "continuation": "sum(values) / len(values)",
+            "mean_logp": -0.6047911643981934,
+            "sum_logp": -4.2335381507873535,
+            "token_ids": [
+              1242,
+              20103,
+              8,
+              608,
+              2422,
+              20103,
+              8
+            ],
+            "token_logp": [
+              -4.189885139465332,
+              -0.0012665116228163242,
+              -0.03526163473725319,
+              -0.0010412277188152075,
+              -0.0019546705298125744,
+              -0.00013767725613433868,
+              -0.0039910199120640755
+            ],
+            "tokens": 7
+          },
+          "correct_preferred": true,
+          "foil": {
+            "continuation": "sum(values) * len(values)",
+            "mean_logp": -2.558664560317993,
+            "sum_logp": -17.91065216064453,
+            "token_ids": [
+              1242,
+              20103,
+              8,
+              353,
+              2422,
+              20103,
+              8
+            ],
+            "token_logp": [
+              -4.189885139465332,
+              -0.0012665116228163242,
+              -0.03526163473725319,
+              -10.376041412353516,
+              -3.2811737060546875,
+              -0.0004514628672040999,
+              -0.02657327987253666
+            ],
+            "tokens": 7
+          },
+          "id": "mean",
+          "margin_per_token": 1.9538733959197998,
+          "prompt": "Python: def mean(values): return ____\nReturn the arithmetic mean of a nonempty list of numbers."
+        },
+        {
+          "correct": {
+            "continuation": "range(1, n + 1)",
+            "mean_logp": -0.3199193775653839,
+            "sum_logp": -2.879274368286133,
+            "token_ids": [
+              9669,
+              7,
+              16,
+              11,
+              308,
+              488,
+              220,
+              16,
+              8
+            ],
+            "token_logp": [
+              -2.138434886932373,
+              -0.1296999603509903,
+              -0.0004189328756183386,
+              -0.005981165450066328,
+              -0.0040708063170313835,
+              -0.5829694867134094,
+              -0.00022480344341602176,
+              -6.615896563744172e-05,
+              -0.017408430576324463
+            ],
+            "tokens": 9
+          },
+          "correct_preferred": true,
+          "foil": {
+            "continuation": "range(1, n - 1)",
+            "mean_logp": -1.523572325706482,
+            "sum_logp": -13.712150573730469,
+            "token_ids": [
+              9669,
+              7,
+              16,
+              11,
+              308,
+              481,
+              220,
+              16,
+              8
+            ],
+            "token_logp": [
+              -2.138434886932373,
+              -0.1296999603509903,
+              -0.0004189328756183386,
+              -0.005981165450066328,
+              -0.0040708063170313835,
+              -11.207969665527344,
+              -0.011843955144286156,
+              -0.015315194614231586,
+              -0.19841645658016205
+            ],
+            "tokens": 9
+          },
+          "id": "inclusive",
+          "margin_per_token": 1.203652948141098,
+          "prompt": "Python: for i in ____: print(i)\nPrint each integer from 1 through n inclusive in ascending order."
+        },
+        {
+          "correct": {
+            "continuation": "lo = mid + 1",
+            "mean_logp": -0.8974829316139221,
+            "sum_logp": -5.384897708892822,
+            "token_ids": [
+              385,
+              284,
+              5099,
+              488,
+              220,
+              16
+            ],
+            "token_logp": [
+              -5.338297367095947,
+              -0.031031833961606026,
+              -0.003170228097587824,
+              -0.010612481273710728,
+              -0.0013184197014197707,
+              -0.0004677870310842991
+            ],
+            "tokens": 6
+          },
+          "correct_preferred": true,
+          "foil": {
+            "continuation": "hi = mid + 1",
+            "mean_logp": -2.1294844150543213,
+            "sum_logp": -12.776906967163086,
+            "token_ids": [
+              6023,
+              284,
+              5099,
+              488,
+              220,
+              16
+            ],
+            "token_logp": [
+              -10.525796890258789,
+              -1.4650242328643799,
+              -0.43468549847602844,
+              -0.34245893359184265,
+              -0.006714283023029566,
+              -0.002227684250101447
+            ],
+            "tokens": 6
+          },
+          "id": "binary_search",
+          "margin_per_token": 1.2320014834403992,
+          "prompt": "Python binary search: when a[mid] is smaller than the target, discard a[lo:mid+1]. Complete the update statement: ____"
+        },
+        {
+          "correct": {
+            "continuation": "n % 2 == 0",
+            "mean_logp": -0.5278329849243164,
+            "sum_logp": -3.694830894470215,
+            "token_ids": [
+              77,
+              1018,
+              220,
+              17,
+              621,
+              220,
+              15
+            ],
+            "token_logp": [
+              -3.6837351322174072,
+              -0.009967435151338577,
+              -0.00014697425649501383,
+              -1.0371154530730564e-05,
+              -0.0007759897271171212,
+              -0.00015793983766343445,
+              -3.755022044060752e-05
+            ],
+            "tokens": 7
+          },
+          "correct_preferred": true,
+          "foil": {
+            "continuation": "n % 2 == 1",
+            "mean_logp": -2.0456900596618652,
+            "sum_logp": -14.319830894470215,
+            "token_ids": [
+              77,
+              1018,
+              220,
+              17,
+              621,
+              220,
+              16
+            ],
+            "token_logp": [
+              -3.6837351322174072,
+              -0.009967435151338577,
+              -0.00014697425649501383,
+              -1.0371154530730564e-05,
+              -0.0007759897271171212,
+              -0.00015793983766343445,
+              -10.62503719329834
+            ],
+            "tokens": 7
+          },
+          "id": "remainder",
+          "margin_per_token": 1.5178570747375488,
+          "prompt": "Python: def is_even(n): return ____\nReturn True exactly when the integer is even."
+        },
+        {
+          "correct": {
+            "continuation": "IS NULL",
+            "mean_logp": -0.716069757938385,
+            "sum_logp": -1.43213951587677,
+            "token_ids": [
+              1637,
+              1770
+            ],
+            "token_logp": [
+              -1.422257423400879,
+              -0.009882098063826561
+            ],
+            "tokens": 2
+          },
+          "correct_preferred": true,
+          "foil": {
+            "continuation": "IS NOT NULL",
+            "mean_logp": -2.95979905128479,
+            "sum_logp": -8.87939739227295,
+            "token_ids": [
+              1637,
+              4183,
+              1770
+            ],
+            "token_logp": [
+              -1.422257423400879,
+              -7.447381973266602,
+              -0.009757797233760357
+            ],
+            "tokens": 3
+          },
+          "id": "sql_null",
+          "margin_per_token": 2.243729293346405,
+          "prompt": "SQL: SELECT id FROM tickets WHERE closed_at ____;\nSelect only tickets whose closed_at is NULL."
+        },
+        {
+          "correct": {
+            "continuation": "DESC",
+            "mean_logp": -1.119286298751831,
+            "sum_logp": -1.119286298751831,
+            "token_ids": [
+              30910
+            ],
+            "token_logp": [
+              -1.119286298751831
+            ],
+            "tokens": 1
+          },
+          "correct_preferred": true,
+          "foil": {
+            "continuation": "ASC",
+            "mean_logp": -2.306786298751831,
+            "sum_logp": -2.306786298751831,
+            "token_ids": [
+              23705
+            ],
+            "token_logp": [
+              -2.306786298751831
+            ],
+            "tokens": 1
+          },
+          "id": "sql_desc",
+          "margin_per_token": 1.1875,
+          "prompt": "SQL: SELECT name FROM scores ORDER BY points ____ LIMIT 1;\nSelect the name with the greatest points."
+        },
+        {
+          "correct": {
+            "continuation": "every",
+            "mean_logp": -5.824197292327881,
+            "sum_logp": -5.824197292327881,
+            "token_ids": [
+              29015
+            ],
+            "token_logp": [
+              -5.824197292327881
+            ],
+            "tokens": 1
+          },
+          "correct_preferred": false,
+          "foil": {
+            "continuation": "some",
+            "mean_logp": -5.136697292327881,
+            "sum_logp": -5.136697292327881,
+            "token_ids": [
+              14689
+            ],
+            "token_logp": [
+              -5.136697292327881
+            ],
+            "tokens": 1
+          },
+          "id": "js_every",
+          "margin_per_token": -0.6875,
+          "prompt": "JavaScript: const allPositive = xs.____(x => x > 0);\nUse the method that tests all elements."
+        },
+        {
+          "correct": {
+            "continuation": "removeFirst",
+            "mean_logp": -1.3257288932800293,
+            "sum_logp": -2.6514577865600586,
+            "token_ids": [
+              5399,
+              5338
+            ],
+            "token_logp": [
+              -2.582047700881958,
+              -0.06941009312868118
+            ],
+            "tokens": 2
+          },
+          "correct_preferred": true,
+          "foil": {
+            "continuation": "removeLast",
+            "mean_logp": -3.5132288932800293,
+            "sum_logp": -7.026457786560059,
+            "token_ids": [
+              5399,
+              5842
+            ],
+            "token_logp": [
+              -2.582047700881958,
+              -4.44441032409668
+            ],
+            "tokens": 2
+          },
+          "id": "fifo",
+          "margin_per_token": 2.1875,
+          "prompt": "Java: Use an ArrayDeque as a FIFO queue. New elements are inserted with addLast. Remove and return the oldest element: queue.____();"
+        },
+        {
+          "correct": {
+            "continuation": "n.saturating_sub(1)",
+            "mean_logp": -1.343279480934143,
+            "sum_logp": -10.746235847473145,
+            "token_ids": [
+              77,
+              514,
+              2628,
+              1095,
+              5228,
+              7,
+              16,
+              8
+            ],
+            "token_logp": [
+              -7.739001274108887,
+              -2.993962526321411,
+              -0.0004884004010818899,
+              -0.00034171465085819364,
+              -0.0037467535585165024,
+              -0.0011193446116521955,
+              -0.0001532914029667154,
+              -0.0074220155365765095
+            ],
+            "tokens": 8
+          },
+          "correct_preferred": true,
+          "foil": {
+            "continuation": "n.saturating_add(1)",
+            "mean_logp": -2.3944993019104004,
+            "sum_logp": -19.155994415283203,
+            "token_ids": [
+              77,
+              514,
+              2628,
+              1095,
+              2891,
+              7,
+              16,
+              8
+            ],
+            "token_logp": [
+              -7.739001274108887,
+              -2.993962526321411,
+              -0.0004884004010818899,
+              -0.00034171465085819364,
+              -6.81624698638916,
+              -0.34695005416870117,
+              -0.7728981971740723,
+              -0.4861050844192505
+            ],
+            "tokens": 8
+          },
+          "id": "rust_saturate",
+          "margin_per_token": 1.0512198209762573,
+          "prompt": "Rust: fn previous(n: u8) -> u8 { ____ }\nSubtract one, clamping the result at zero."
+        }
+      ],
+      "ties": 0,
+      "total": 12
+    }
+  },
+  "assembly_adapter": "adapters/assembly.safetensors",
+  "backbone": "/tmp/reflex-v1/qwen",
+  "cases_sha256": "15ed63eb0fdbedcc8d2ae23fd5a7b19dd0d78640ac6190a53042da68aef14b1c",
+  "method": "Teacher-forced continuation log probabilities, length-normalized by response tokens. Both alternatives use ordinary language embeddings and LM head. The four attention LoRA updates per layer remain active via merged weights in adapted conditions. Ties are recorded and score zero.",
+  "native_adapter": "adapters/native.safetensors",
+  "schema": 1,
+  "scope": "12 hand-authored short choices. This measures preference shifts on these items only; it does not evaluate open-ended coding, execution or broad language retention.",
+  "system": "Fill the missing expression or statement in the code as requested. Return only the missing code.",
+  "torch_version": "2.8.0+cu128"
+}

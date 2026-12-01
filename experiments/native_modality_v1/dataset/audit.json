@@ -1,0 +1,30 @@
+{
+  "attempted": 360,
+  "accepted": 360,
+  "rejected": [],
+  "splits": {
+    "train": 273,
+    "validation": 39,
+    "test": 30,
+    "held_out_family": 18
+  },
+  "families": {
+    "word_calculator": 90,
+    "sample_reducer": 75,
+    "event_counter": 60,
+    "math_tile": 54,
+    "rail_simulation": 36,
+    "catch_game": 27,
+    "reaction_game": 18
+  },
+  "authored_templates": 120,
+  "normalized_groups": 109,
+  "unique_machine_images": 360,
+  "behavior_audit": {
+    "shared_semantic_probe_trials": 16,
+    "frames_per_probe": 16,
+    "unique_probe_signatures": 360,
+    "matching_probe_signatures": [],
+    "blank_program_passes": []
+  }
+}

@@ -1,0 +1,43 @@
+{
+  "id": "math_tile.diagonal.threshold.A",
+  "split": "test",
+  "selection": "systematic test case selected after primary evaluation for a visual demonstration",
+  "program_prompt": "Draw a 16 by 8 mathematical tile at the top left. For each (x,y) let v be x minus twice y, then add A. Set the pixel to 0xff8800 if bit 3 is set, else black. Zero-App 160x120. A and B are unsigned 32-bit arena words at offsets 0 and 4. Keys are L=1 R=2 U=4 D=8 Action=16. Use wrapping 32-bit arithmetic. Tick is the current u32 millisecond input. Present each frame and leave all other pixels and all other first 96 arena bytes unchanged. Remaining arena bytes are scratch.",
+  "edit_request": "Set A to 7.",
+  "hidden_verification": {
+    "functional_pass": true,
+    "frames": 16
+  },
+  "absent_from_train": true,
+  "edit_result": {
+    "request": "Set A to 7.",
+    "generated_ids": [
+      67,
+      801,
+      112,
+      114,
+      256,
+      114,
+      270,
+      65
+    ],
+    "stop_reason": "commit",
+    "expected_version": 3,
+    "ok": true,
+    "applied": true,
+    "generation_s": 0.43415177008137107,
+    "model_passes": 8,
+    "decoded": {
+      "operation": "write",
+      "region": 1,
+      "offset": 0,
+      "width": 4,
+      "value": 7
+    },
+    "before": 1,
+    "version": 4,
+    "after": 7,
+    "status": "written"
+  },
+  "after_edit_and_resume_pixels_match": true
+}

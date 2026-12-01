@@ -1,0 +1,31 @@
+{
+  "id": "challenge.right_edge",
+  "selection": "chosen from successful natural requests after the matched study",
+  "expected": [
+    0,
+    1,
+    1,
+    1,
+    2,
+    2,
+    2,
+    3
+  ],
+  "observed": [
+    0,
+    1,
+    1,
+    1,
+    2,
+    2,
+    2,
+    3
+  ],
+  "code_sha256": "681adc68add4cdd01c9e34ac0ae6e606492033794dcd5d02cbb884effe3b1dec",
+  "training_image": false,
+  "reference_image": false,
+  "extra_inputs": {
+    "passed": true,
+    "frames": 192
+  }
+}

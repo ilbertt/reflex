@@ -1,0 +1,42 @@
+{
+  "rows": 80,
+  "family_counts": {
+    "word_calculator": 18,
+    "sample_reducer": 18,
+    "event_counter": 14,
+    "rail_simulation": 10,
+    "math_tile": 12,
+    "catch_game": 8
+  },
+  "represented_train_templates": 78,
+  "frozen_original_rows": 360,
+  "frozen_challenges": 6,
+  "combined_rows": 440,
+  "reserved_behavior_signatures": 363,
+  "unique_new_signatures": 80,
+  "reserved_probe_collisions": [
+    [
+      "word_calculator.xor.bits.tickB",
+      "challenge.clock_bits"
+    ],
+    [
+      "sample_reducer.small.min.8",
+      "sample_reducer.nonzero.min.8"
+    ],
+    [
+      "sample_reducer.small.min.16",
+      "sample_reducer.nonzero.min.16"
+    ]
+  ],
+  "behavioral_probe": {
+    "scenarios": 20,
+    "frames_per_scenario": 19
+  },
+  "skips": {
+    "reserved_prompt_spec_or_shape": 7,
+    "matching_behavior_signature": 1
+  },
+  "base_sha256": "9e398d5cc4f7f24097fe9f1ed4d115757d66dd9d11508831cc7058a29248596b",
+  "challenge_sha256": "74e5f56bb20a25a38f58b041d9ed1a52ffa9c9d6e718b0f63ba6d4f91001e5df",
+  "expansion_sha256": "ecc89c00ee62ddf051148b2ab2ed341cf7f1eb9728e13a1aa38ce2973f2168d7"
+}

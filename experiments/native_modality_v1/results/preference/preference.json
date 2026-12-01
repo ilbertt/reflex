@@ -1,0 +1,45 @@
+{
+  "method": "DPO; grammar-legal unit-temperature summed numerical logp through COMMIT; no artificial EOS",
+  "recorded_attempts": 216,
+  "distinct_behavior_pairs": 11,
+  "distinct_paired_train_prompts": 7,
+  "verification_counts": {
+    "eligible": 95,
+    "incomplete_or_malformed": 5,
+    "verification_disagrees": 2,
+    "duplicate_trajectory": 114
+  },
+  "verification_s": 1.6797701821196824,
+  "attempt_files": [
+    {
+      "name": "train-sample-11.jsonl",
+      "sha256": "9bc04bd3b62019f961f7eb3935b105b3bcd93f6133328ffd3a0086c321cc0719"
+    },
+    {
+      "name": "train-sample-37.jsonl",
+      "sha256": "9f00b09791de4d6e68c40ba68ad550434e98ae896fb463843da73965d1f481fc"
+    },
+    {
+      "name": "train-sample-83.jsonl",
+      "sha256": "9e65a1eaa3087f60af246ffd1c46c4867e58248ca13c5ca389368e78ef8ea26a"
+    }
+  ],
+  "corpus_sha256": "9e398d5cc4f7f24097fe9f1ed4d115757d66dd9d11508831cc7058a29248596b",
+  "initial_adapter_sha256": "1599382738987760044ed01f8752fe87b15b89f7deb0b3d46ee11c4d36beb697",
+  "lr": 5e-05,
+  "beta": 0.1,
+  "seed": 42,
+  "oracle_seed": 20261203,
+  "parent_steps": 400,
+  "trainable_parameters": 2217367,
+  "outcome": "trained",
+  "updates": 50,
+  "effective_pairs_per_step": 2,
+  "training_s": 12.507865801919252,
+  "pair_updates_per_s": 7.9949690525665575,
+  "target_tokens_per_s": 1391.9241120518377,
+  "peak_cuda_bytes": 7312956928,
+  "device": "cuda",
+  "gpu": "NVIDIA GeForce RTX 3090",
+  "training_pairs_relative_margin_improved": 11
+}

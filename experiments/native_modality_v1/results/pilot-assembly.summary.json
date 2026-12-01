@@ -1,0 +1,44 @@
+{
+  "all": {
+    "n": 24,
+    "encoded": 22,
+    "passed": 16,
+    "valid_abi": null,
+    "mean_passes": 120.08333333333333,
+    "median_generation_s": 2.7444261834025383,
+    "median_prompt_to_image_s": 2.6190317494254405,
+    "reasons": {
+      "wrong_behavior": 6,
+      "pass": 16,
+      "invalid_program": 2
+    }
+  },
+  "train": {
+    "n": 12,
+    "encoded": 11,
+    "passed": 9,
+    "valid_abi": null,
+    "mean_passes": 118.66666666666667,
+    "median_generation_s": 2.965238051954657,
+    "median_prompt_to_image_s": 2.4989521049909005,
+    "reasons": {
+      "wrong_behavior": 2,
+      "pass": 9,
+      "invalid_program": 1
+    }
+  },
+  "validation": {
+    "n": 12,
+    "encoded": 11,
+    "passed": 7,
+    "valid_abi": null,
+    "mean_passes": 121.5,
+    "median_generation_s": 2.7444261834025383,
+    "median_prompt_to_image_s": 2.7391113938599805,
+    "reasons": {
+      "invalid_program": 1,
+      "pass": 7,
+      "wrong_behavior": 4
+    }
+  }
+}

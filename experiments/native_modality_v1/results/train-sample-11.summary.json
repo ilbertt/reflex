@@ -1,0 +1,32 @@
+{
+  "all": {
+    "n": 72,
+    "encoded": 71,
+    "passed": 50,
+    "valid_abi": 71,
+    "mean_passes": 79.45833333333333,
+    "median_generation_s": 1.7756493269698694,
+    "median_prompt_to_image_s": 1.7755691658411907,
+    "reasons": {
+      "pass": 50,
+      "wrong_behavior": 20,
+      "runtime_fault": 1,
+      "length": 1
+    }
+  },
+  "train": {
+    "n": 72,
+    "encoded": 71,
+    "passed": 50,
+    "valid_abi": 71,
+    "mean_passes": 79.45833333333333,
+    "median_generation_s": 1.7756493269698694,
+    "median_prompt_to_image_s": 1.7755691658411907,
+    "reasons": {
+      "pass": 50,
+      "wrong_behavior": 20,
+      "runtime_fault": 1,
+      "length": 1
+    }
+  }
+}

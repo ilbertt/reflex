@@ -1,0 +1,30 @@
+{
+  "all": {
+    "n": 8,
+    "encoded": 5,
+    "passed": 0,
+    "valid_abi": null,
+    "mean_passes": 84.5,
+    "median_generation_s": 2.022523561026901,
+    "median_prompt_to_image_s": 1.6379929531433013,
+    "reasons": {
+      "invalid_program": 3,
+      "runtime_fault": 2,
+      "wrong_behavior": 3
+    }
+  },
+  "test": {
+    "n": 8,
+    "encoded": 5,
+    "passed": 0,
+    "valid_abi": null,
+    "mean_passes": 84.5,
+    "median_generation_s": 2.022523561026901,
+    "median_prompt_to_image_s": 1.6379929531433013,
+    "reasons": {
+      "invalid_program": 3,
+      "runtime_fault": 2,
+      "wrong_behavior": 3
+    }
+  }
+}
