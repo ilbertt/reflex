@@ -1,0 +1,765 @@
+{
+  "reference_kernel_sha256": "c400e3a87bf6e9f4f5a6b4889b6533f47c6b3790fd999f8ac246bba0cf09731f",
+  "applications": {
+    "arkanoid": {
+      "idle": {
+        "accelerator": "tcg",
+        "guest_sha256": "a6e83cef02ce7b121318f6ac1f7c74b77a064d365fcd6b6cd790c03d95b84967",
+        "linked_sha256": "a65d1bdf2d13713d3130a3d02c4f66c55b0262f7c51015bc04af9fa66006f846",
+        "link_and_input_setup_ns": 6441083,
+        "vm_boot_ns": 149178958,
+        "frame_roundtrip_ns": 1350917,
+        "frames": [
+          {
+            "keys": 0,
+            "reason": 0,
+            "vector": 0,
+            "status": 0,
+            "pixel_hash": "7B0D91F5814381CC",
+            "guest_execution_ns": 309448
+          },
+          {
+            "keys": 0,
+            "reason": 0,
+            "vector": 0,
+            "status": 0,
+            "pixel_hash": "90045213E5AE2786",
+            "guest_execution_ns": 96827
+          },
+          {
+            "keys": 0,
+            "reason": 0,
+            "vector": 0,
+            "status": 0,
+            "pixel_hash": "2E5B7960867BA9A4",
+            "guest_execution_ns": 63886
+          },
+          {
+            "keys": 0,
+            "reason": 0,
+            "vector": 0,
+            "status": 0,
+            "pixel_hash": "9A3D449BB035340E",
+            "guest_execution_ns": 64884
+          },
+          {
+            "keys": 0,
+            "reason": 0,
+            "vector": 0,
+            "status": 0,
+            "pixel_hash": "940AFB37739417BC",
+            "guest_execution_ns": 142745
+          },
+          {
+            "keys": 0,
+            "reason": 0,
+            "vector": 0,
+            "status": 0,
+            "pixel_hash": "D32F964403162156",
+            "guest_execution_ns": 62887
+          },
+          {
+            "keys": 0,
+            "reason": 0,
+            "vector": 0,
+            "status": 0,
+            "pixel_hash": "DBC5BF249AA17314",
+            "guest_execution_ns": 63886
+          },
+          {
+            "keys": 0,
+            "reason": 0,
+            "vector": 0,
+            "status": 0,
+            "pixel_hash": "C20350806E777B94",
+            "guest_execution_ns": 61890
+          }
+        ],
+        "matches_published_os": true
+      },
+      "active": {
+        "accelerator": "tcg",
+        "guest_sha256": "a6e83cef02ce7b121318f6ac1f7c74b77a064d365fcd6b6cd790c03d95b84967",
+        "linked_sha256": "a65d1bdf2d13713d3130a3d02c4f66c55b0262f7c51015bc04af9fa66006f846",
+        "link_and_input_setup_ns": 5285292,
+        "vm_boot_ns": 99982750,
+        "frame_roundtrip_ns": 1599500,
+        "frames": [
+          {
+            "keys": 2,
+            "reason": 0,
+            "vector": 0,
+            "status": 0,
+            "pixel_hash": "C73EB3D4B829764C",
+            "guest_execution_ns": 313722
+          },
+          {
+            "keys": 2,
+            "reason": 0,
+            "vector": 0,
+            "status": 0,
+            "pixel_hash": "5636BA444406E786",
+            "guest_execution_ns": 112900
+          },
+          {
+            "keys": 16,
+            "reason": 0,
+            "vector": 0,
+            "status": 0,
+            "pixel_hash": "C357DBEA5CD20E24",
+            "guest_execution_ns": 81927
+          },
+          {
+            "keys": 4,
+            "reason": 0,
+            "vector": 0,
+            "status": 0,
+            "pixel_hash": "2F047B352413120E",
+            "guest_execution_ns": 219805
+          },
+          {
+            "keys": 0,
+            "reason": 0,
+            "vector": 0,
+            "status": 0,
+            "pixel_hash": "57B5982B761A6C3C",
+            "guest_execution_ns": 73934
+          },
+          {
+            "keys": 1,
+            "reason": 0,
+            "vector": 0,
+            "status": 0,
+            "pixel_hash": "D5D81D0CFDE43FD6",
+            "guest_execution_ns": 72935
+          },
+          {
+            "keys": 8,
+            "reason": 0,
+            "vector": 0,
+            "status": 0,
+            "pixel_hash": "E1C5602377665594",
+            "guest_execution_ns": 67940
+          },
+          {
+            "keys": 2,
+            "reason": 0,
+            "vector": 0,
+            "status": 0,
+            "pixel_hash": "2F43F36B9446BB94",
+            "guest_execution_ns": 71937
+          }
+        ],
+        "matches_published_os": true
+      }
+    },
+    "falling_sand": {
+      "idle": {
+        "accelerator": "tcg",
+        "guest_sha256": "a6e83cef02ce7b121318f6ac1f7c74b77a064d365fcd6b6cd790c03d95b84967",
+        "linked_sha256": "9457164bfbbfc9116a5d6695d776d41216f8e801c1fcc6ab17e56c68e4461097",
+        "link_and_input_setup_ns": 5127958,
+        "vm_boot_ns": 99759458,
+        "frame_roundtrip_ns": 1460584,
+        "frames": [
+          {
+            "keys": 0,
+            "reason": 0,
+            "vector": 0,
+            "status": 0,
+            "pixel_hash": "F6408029030EE531",
+            "guest_execution_ns": 290728
+          },
+          {
+            "keys": 0,
+            "reason": 0,
+            "vector": 0,
+            "status": 0,
+            "pixel_hash": "7013C5F7139D8531",
+            "guest_execution_ns": 110896
+          },
+          {
+            "keys": 0,
+            "reason": 0,
+            "vector": 0,
+            "status": 0,
+            "pixel_hash": "904FCF478D422D31",
+            "guest_execution_ns": 65939
+          },
+          {
+            "keys": 0,
+            "reason": 0,
+            "vector": 0,
+            "status": 0,
+            "pixel_hash": "033125DC05E81D31",
+            "guest_execution_ns": 75929
+          },
+          {
+            "keys": 0,
+            "reason": 0,
+            "vector": 0,
+            "status": 0,
+            "pixel_hash": "56C404A09DC8F531",
+            "guest_execution_ns": 185827
+          },
+          {
+            "keys": 0,
+            "reason": 0,
+            "vector": 0,
+            "status": 0,
+            "pixel_hash": "1741DB5F120E7531",
+            "guest_execution_ns": 68935
+          },
+          {
+            "keys": 0,
+            "reason": 0,
+            "vector": 0,
+            "status": 0,
+            "pixel_hash": "C78B3BA4FAE62D31",
+            "guest_execution_ns": 62941
+          },
+          {
+            "keys": 0,
+            "reason": 0,
+            "vector": 0,
+            "status": 0,
+            "pixel_hash": "13A476F39AE23D31",
+            "guest_execution_ns": 67936
+          }
+        ],
+        "matches_published_os": true
+      },
+      "active": {
+        "accelerator": "tcg",
+        "guest_sha256": "a6e83cef02ce7b121318f6ac1f7c74b77a064d365fcd6b6cd790c03d95b84967",
+        "linked_sha256": "9457164bfbbfc9116a5d6695d776d41216f8e801c1fcc6ab17e56c68e4461097",
+        "link_and_input_setup_ns": 5275375,
+        "vm_boot_ns": 97801459,
+        "frame_roundtrip_ns": 1512166,
+        "frames": [
+          {
+            "keys": 2,
+            "reason": 0,
+            "vector": 0,
+            "status": 0,
+            "pixel_hash": "B2622C71862C6291",
+            "guest_execution_ns": 290772
+          },
+          {
+            "keys": 2,
+            "reason": 0,
+            "vector": 0,
+            "status": 0,
+            "pixel_hash": "DE1AF1EEBF825D31",
+            "guest_execution_ns": 105916
+          },
+          {
+            "keys": 16,
+            "reason": 0,
+            "vector": 0,
+            "status": 0,
+            "pixel_hash": "C5C97EF695D0F531",
+            "guest_execution_ns": 82935
+          },
+          {
+            "keys": 4,
+            "reason": 0,
+            "vector": 0,
+            "status": 0,
+            "pixel_hash": "1019E57C2F898931",
+            "guest_execution_ns": 80937
+          },
+          {
+            "keys": 0,
+            "reason": 0,
+            "vector": 0,
+            "status": 0,
+            "pixel_hash": "9EFB29CD51428131",
+            "guest_execution_ns": 141888
+          },
+          {
+            "keys": 1,
+            "reason": 0,
+            "vector": 0,
+            "status": 0,
+            "pixel_hash": "1643646A1762C691",
+            "guest_execution_ns": 77939
+          },
+          {
+            "keys": 8,
+            "reason": 0,
+            "vector": 0,
+            "status": 0,
+            "pixel_hash": "56E41A91EB26F291",
+            "guest_execution_ns": 74941
+          },
+          {
+            "keys": 2,
+            "reason": 0,
+            "vector": 0,
+            "status": 0,
+            "pixel_hash": "69C1C7D2877FFD31",
+            "guest_execution_ns": 82935
+          }
+        ],
+        "matches_published_os": true
+      }
+    },
+    "flappy_bird": {
+      "idle": {
+        "accelerator": "tcg",
+        "guest_sha256": "a6e83cef02ce7b121318f6ac1f7c74b77a064d365fcd6b6cd790c03d95b84967",
+        "linked_sha256": "cd8b0c8e0aaec14761a373c47305cb80105666c81927312f521900935dddbcbf",
+        "link_and_input_setup_ns": 5087458,
+        "vm_boot_ns": 96646292,
+        "frame_roundtrip_ns": 1471417,
+        "frames": [
+          {
+            "keys": 0,
+            "reason": 0,
+            "vector": 0,
+            "status": 0,
+            "pixel_hash": "34D4E36DC1267597",
+            "guest_execution_ns": 357773
+          },
+          {
+            "keys": 0,
+            "reason": 0,
+            "vector": 0,
+            "status": 0,
+            "pixel_hash": "E73DA991209EC1BE",
+            "guest_execution_ns": 109930
+          },
+          {
+            "keys": 0,
+            "reason": 0,
+            "vector": 0,
+            "status": 0,
+            "pixel_hash": "056049E7F81394B1",
+            "guest_execution_ns": 64959
+          },
+          {
+            "keys": 0,
+            "reason": 0,
+            "vector": 0,
+            "status": 0,
+            "pixel_hash": "C5BF3CBA44FCE262",
+            "guest_execution_ns": 69956
+          },
+          {
+            "keys": 0,
+            "reason": 0,
+            "vector": 0,
+            "status": 0,
+            "pixel_hash": "A9B17C0B7AD0F8B0",
+            "guest_execution_ns": 157900
+          },
+          {
+            "keys": 0,
+            "reason": 0,
+            "vector": 0,
+            "status": 0,
+            "pixel_hash": "F70246D52BE0B1EB",
+            "guest_execution_ns": 60961
+          },
+          {
+            "keys": 0,
+            "reason": 0,
+            "vector": 0,
+            "status": 0,
+            "pixel_hash": "77E7AD7697843D05",
+            "guest_execution_ns": 62960
+          },
+          {
+            "keys": 0,
+            "reason": 0,
+            "vector": 0,
+            "status": 0,
+            "pixel_hash": "8AC9291B17EB8ECF",
+            "guest_execution_ns": 60961
+          }
+        ],
+        "matches_published_os": true
+      },
+      "active": {
+        "accelerator": "tcg",
+        "guest_sha256": "a6e83cef02ce7b121318f6ac1f7c74b77a064d365fcd6b6cd790c03d95b84967",
+        "linked_sha256": "cd8b0c8e0aaec14761a373c47305cb80105666c81927312f521900935dddbcbf",
+        "link_and_input_setup_ns": 5089583,
+        "vm_boot_ns": 97814167,
+        "frame_roundtrip_ns": 1567000,
+        "frames": [
+          {
+            "keys": 2,
+            "reason": 0,
+            "vector": 0,
+            "status": 0,
+            "pixel_hash": "34D4E36DC1267597",
+            "guest_execution_ns": 393750
+          },
+          {
+            "keys": 2,
+            "reason": 0,
+            "vector": 0,
+            "status": 0,
+            "pixel_hash": "E73DA991209EC1BE",
+            "guest_execution_ns": 117925
+          },
+          {
+            "keys": 16,
+            "reason": 0,
+            "vector": 0,
+            "status": 0,
+            "pixel_hash": "F18E7ED37E042AE3",
+            "guest_execution_ns": 80948
+          },
+          {
+            "keys": 4,
+            "reason": 0,
+            "vector": 0,
+            "status": 0,
+            "pixel_hash": "E4653F19FBBEB498",
+            "guest_execution_ns": 70955
+          },
+          {
+            "keys": 0,
+            "reason": 0,
+            "vector": 0,
+            "status": 0,
+            "pixel_hash": "C9942D147096DCF0",
+            "guest_execution_ns": 146907
+          },
+          {
+            "keys": 1,
+            "reason": 0,
+            "vector": 0,
+            "status": 0,
+            "pixel_hash": "8B219E03099E7C2B",
+            "guest_execution_ns": 65959
+          },
+          {
+            "keys": 8,
+            "reason": 0,
+            "vector": 0,
+            "status": 0,
+            "pixel_hash": "22980D9124C46805",
+            "guest_execution_ns": 68957
+          },
+          {
+            "keys": 2,
+            "reason": 0,
+            "vector": 0,
+            "status": 0,
+            "pixel_hash": "858EC07D940B784F",
+            "guest_execution_ns": 66958
+          }
+        ],
+        "matches_published_os": true
+      }
+    },
+    "mandelbrot": {
+      "idle": {
+        "accelerator": "tcg",
+        "guest_sha256": "a6e83cef02ce7b121318f6ac1f7c74b77a064d365fcd6b6cd790c03d95b84967",
+        "linked_sha256": "855c9e07409e0cca9786a45fd6a4a2113bdf87cc7695d27acd5914f4be3e1bf8",
+        "link_and_input_setup_ns": 5102084,
+        "vm_boot_ns": 96645333,
+        "frame_roundtrip_ns": 11624750,
+        "frames": [
+          {
+            "keys": 0,
+            "reason": 0,
+            "vector": 0,
+            "status": 0,
+            "pixel_hash": "6D5628E97CB6A654",
+            "guest_execution_ns": 1708172
+          },
+          {
+            "keys": 0,
+            "reason": 0,
+            "vector": 0,
+            "status": 0,
+            "pixel_hash": "6D5628E97CB6A654",
+            "guest_execution_ns": 1444299
+          },
+          {
+            "keys": 0,
+            "reason": 0,
+            "vector": 0,
+            "status": 0,
+            "pixel_hash": "6D5628E97CB6A654",
+            "guest_execution_ns": 1381330
+          },
+          {
+            "keys": 0,
+            "reason": 0,
+            "vector": 0,
+            "status": 0,
+            "pixel_hash": "6D5628E97CB6A654",
+            "guest_execution_ns": 1388327
+          },
+          {
+            "keys": 0,
+            "reason": 0,
+            "vector": 0,
+            "status": 0,
+            "pixel_hash": "6D5628E97CB6A654",
+            "guest_execution_ns": 1412315
+          },
+          {
+            "keys": 0,
+            "reason": 0,
+            "vector": 0,
+            "status": 0,
+            "pixel_hash": "6D5628E97CB6A654",
+            "guest_execution_ns": 1220408
+          },
+          {
+            "keys": 0,
+            "reason": 0,
+            "vector": 0,
+            "status": 0,
+            "pixel_hash": "6D5628E97CB6A654",
+            "guest_execution_ns": 1231403
+          },
+          {
+            "keys": 0,
+            "reason": 0,
+            "vector": 0,
+            "status": 0,
+            "pixel_hash": "6D5628E97CB6A654",
+            "guest_execution_ns": 1306367
+          }
+        ],
+        "matches_published_os": true
+      },
+      "active": {
+        "accelerator": "tcg",
+        "guest_sha256": "a6e83cef02ce7b121318f6ac1f7c74b77a064d365fcd6b6cd790c03d95b84967",
+        "linked_sha256": "855c9e07409e0cca9786a45fd6a4a2113bdf87cc7695d27acd5914f4be3e1bf8",
+        "link_and_input_setup_ns": 5076958,
+        "vm_boot_ns": 95788333,
+        "frame_roundtrip_ns": 10964417,
+        "frames": [
+          {
+            "keys": 2,
+            "reason": 0,
+            "vector": 0,
+            "status": 0,
+            "pixel_hash": "0E492E24099B813D",
+            "guest_execution_ns": 1410329
+          },
+          {
+            "keys": 2,
+            "reason": 0,
+            "vector": 0,
+            "status": 0,
+            "pixel_hash": "3405C5735FFC4BE3",
+            "guest_execution_ns": 1405334
+          },
+          {
+            "keys": 16,
+            "reason": 0,
+            "vector": 0,
+            "status": 0,
+            "pixel_hash": "3405C5735FFC4BE3",
+            "guest_execution_ns": 1232539
+          },
+          {
+            "keys": 4,
+            "reason": 0,
+            "vector": 0,
+            "status": 0,
+            "pixel_hash": "3D55EDBE24534900",
+            "guest_execution_ns": 1261505
+          },
+          {
+            "keys": 0,
+            "reason": 0,
+            "vector": 0,
+            "status": 0,
+            "pixel_hash": "3D55EDBE24534900",
+            "guest_execution_ns": 1246523
+          },
+          {
+            "keys": 1,
+            "reason": 0,
+            "vector": 0,
+            "status": 0,
+            "pixel_hash": "E6AA577721B68506",
+            "guest_execution_ns": 1263503
+          },
+          {
+            "keys": 8,
+            "reason": 0,
+            "vector": 0,
+            "status": 0,
+            "pixel_hash": "0E492E24099B813D",
+            "guest_execution_ns": 1232540
+          },
+          {
+            "keys": 2,
+            "reason": 0,
+            "vector": 0,
+            "status": 0,
+            "pixel_hash": "3405C5735FFC4BE3",
+            "guest_execution_ns": 1303455
+          }
+        ],
+        "matches_published_os": true
+      }
+    },
+    "snake": {
+      "idle": {
+        "accelerator": "tcg",
+        "guest_sha256": "a6e83cef02ce7b121318f6ac1f7c74b77a064d365fcd6b6cd790c03d95b84967",
+        "linked_sha256": "7cc5d450f4d8e4d95553a83da88d69ba4519f03594e5fcb785b6aa57803dcd45",
+        "link_and_input_setup_ns": 5019583,
+        "vm_boot_ns": 96259458,
+        "frame_roundtrip_ns": 1335209,
+        "frames": [
+          {
+            "keys": 0,
+            "reason": 0,
+            "vector": 0,
+            "status": 0,
+            "pixel_hash": "1FF7F3337FCAC755",
+            "guest_execution_ns": 287803
+          },
+          {
+            "keys": 0,
+            "reason": 0,
+            "vector": 0,
+            "status": 0,
+            "pixel_hash": "1FF7F3337FCAC755",
+            "guest_execution_ns": 105927
+          },
+          {
+            "keys": 0,
+            "reason": 0,
+            "vector": 0,
+            "status": 0,
+            "pixel_hash": "1FF7F3337FCAC755",
+            "guest_execution_ns": 61957
+          },
+          {
+            "keys": 0,
+            "reason": 0,
+            "vector": 0,
+            "status": 0,
+            "pixel_hash": "DDEB470568A822D5",
+            "guest_execution_ns": 104928
+          },
+          {
+            "keys": 0,
+            "reason": 0,
+            "vector": 0,
+            "status": 0,
+            "pixel_hash": "DDEB470568A822D5",
+            "guest_execution_ns": 55962
+          },
+          {
+            "keys": 0,
+            "reason": 0,
+            "vector": 0,
+            "status": 0,
+            "pixel_hash": "DDEB470568A822D5",
+            "guest_execution_ns": 56961
+          },
+          {
+            "keys": 0,
+            "reason": 0,
+            "vector": 0,
+            "status": 0,
+            "pixel_hash": "DDEB470568A822D5",
+            "guest_execution_ns": 54962
+          },
+          {
+            "keys": 0,
+            "reason": 0,
+            "vector": 0,
+            "status": 0,
+            "pixel_hash": "78A91B702AAD1855",
+            "guest_execution_ns": 58960
+          }
+        ],
+        "matches_published_os": true
+      },
+      "active": {
+        "accelerator": "tcg",
+        "guest_sha256": "a6e83cef02ce7b121318f6ac1f7c74b77a064d365fcd6b6cd790c03d95b84967",
+        "linked_sha256": "7cc5d450f4d8e4d95553a83da88d69ba4519f03594e5fcb785b6aa57803dcd45",
+        "link_and_input_setup_ns": 4934625,
+        "vm_boot_ns": 99219000,
+        "frame_roundtrip_ns": 1410084,
+        "frames": [
+          {
+            "keys": 2,
+            "reason": 0,
+            "vector": 0,
+            "status": 0,
+            "pixel_hash": "1FF7F3337FCAC755",
+            "guest_execution_ns": 245795
+          },
+          {
+            "keys": 2,
+            "reason": 0,
+            "vector": 0,
+            "status": 0,
+            "pixel_hash": "1FF7F3337FCAC755",
+            "guest_execution_ns": 97918
+          },
+          {
+            "keys": 16,
+            "reason": 0,
+            "vector": 0,
+            "status": 0,
+            "pixel_hash": "1FF7F3337FCAC755",
+            "guest_execution_ns": 59950
+          },
+          {
+            "keys": 4,
+            "reason": 0,
+            "vector": 0,
+            "status": 0,
+            "pixel_hash": "D5B0E8DB32608F55",
+            "guest_execution_ns": 109908
+          },
+          {
+            "keys": 0,
+            "reason": 0,
+            "vector": 0,
+            "status": 0,
+            "pixel_hash": "D5B0E8DB32608F55",
+            "guest_execution_ns": 133888
+          },
+          {
+            "keys": 1,
+            "reason": 0,
+            "vector": 0,
+            "status": 0,
+            "pixel_hash": "D5B0E8DB32608F55",
+            "guest_execution_ns": 63947
+          },
+          {
+            "keys": 8,
+            "reason": 0,
+            "vector": 0,
+            "status": 0,
+            "pixel_hash": "D5B0E8DB32608F55",
+            "guest_execution_ns": 58951
+          },
+          {
+            "keys": 2,
+            "reason": 0,
+            "vector": 0,
+            "status": 0,
+            "pixel_hash": "DACE857FF9917E15",
+            "guest_execution_ns": 69942
+          }
+        ],
+        "matches_published_os": true
+      }
+    }
+  }
+}

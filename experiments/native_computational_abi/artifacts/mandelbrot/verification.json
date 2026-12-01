@@ -1,0 +1,152 @@
+{
+  "abi": {
+    "active": {
+      "arena_sha256": "2c6d2eee2584f1e840ee2eb0e296bb256d1d807c22f71d0a598c5fe6e5df76a0",
+      "first_frame_ns": 124172416,
+      "frame_hashes": [
+        "e561d31b81d2fe0db09a4d9adf11b741d0c0ca5d04a41d82d98908bd73944b5b",
+        "8d031371d5c87c28f855041e9198c5b6a02f6a6f36d4759cba21e1f49f46e22f",
+        "8d031371d5c87c28f855041e9198c5b6a02f6a6f36d4759cba21e1f49f46e22f",
+        "9f53793505071c99fea81bb5f2aa5fdce8b639be38110a0f779422042b4b28d0",
+        "9f53793505071c99fea81bb5f2aa5fdce8b639be38110a0f779422042b4b28d0",
+        "2e6c6917413a93191f14ed93dc1a436596fac97cda97f045a91013a9d1ea1f68",
+        "e561d31b81d2fe0db09a4d9adf11b741d0c0ca5d04a41d82d98908bd73944b5b",
+        "8d031371d5c87c28f855041e9198c5b6a02f6a6f36d4759cba21e1f49f46e22f"
+      ],
+      "frame_statuses": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "framebuffer_sha256": "8d031371d5c87c28f855041e9198c5b6a02f6a6f36d4759cba21e1f49f46e22f",
+      "frames": 8,
+      "median_frame_ns": 124419000.5,
+      "oracle": true,
+      "terminal_status": 0
+    },
+    "idle": {
+      "arena_sha256": "6c109e4396160b5a42c7ea6d194dc483f3166f2380799260a76ab2e8c09538a1",
+      "first_frame_ns": 124021458,
+      "frame_hashes": [
+        "aabc883df50ac972e9e0ac96a4bfbd6b74092ec89915ba24b826c27c897564ea",
+        "aabc883df50ac972e9e0ac96a4bfbd6b74092ec89915ba24b826c27c897564ea",
+        "aabc883df50ac972e9e0ac96a4bfbd6b74092ec89915ba24b826c27c897564ea",
+        "aabc883df50ac972e9e0ac96a4bfbd6b74092ec89915ba24b826c27c897564ea",
+        "aabc883df50ac972e9e0ac96a4bfbd6b74092ec89915ba24b826c27c897564ea",
+        "aabc883df50ac972e9e0ac96a4bfbd6b74092ec89915ba24b826c27c897564ea",
+        "aabc883df50ac972e9e0ac96a4bfbd6b74092ec89915ba24b826c27c897564ea",
+        "aabc883df50ac972e9e0ac96a4bfbd6b74092ec89915ba24b826c27c897564ea"
+      ],
+      "frame_statuses": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "framebuffer_sha256": "aabc883df50ac972e9e0ac96a4bfbd6b74092ec89915ba24b826c27c897564ea",
+      "frames": 8,
+      "median_frame_ns": 124329500.0,
+      "oracle": true,
+      "terminal_status": 0
+    }
+  },
+  "abi_bytes": 596,
+  "abi_commands": 77,
+  "abi_decode_encode_ns": 6750,
+  "abi_decode_ns": 3500,
+  "abi_encode_ns": 3250,
+  "abi_link_ns": 291,
+  "assembly_ok": true,
+  "binary_equivalent": true,
+  "blocks": 12,
+  "encoder_process_ns": 4877875,
+  "executable_bytes": 269,
+  "execution_ok": true,
+  "family": "mandelbrot",
+  "frame_equivalent": true,
+  "functional_pass": true,
+  "generation": null,
+  "id": "mandelbrot",
+  "input_reactive": true,
+  "instructions": 64,
+  "offline_conversion_ns": 201542,
+  "origin": "upstream",
+  "original": {
+    "active": {
+      "arena_sha256": "2c6d2eee2584f1e840ee2eb0e296bb256d1d807c22f71d0a598c5fe6e5df76a0",
+      "first_frame_ns": 125433292,
+      "frame_hashes": [
+        "e561d31b81d2fe0db09a4d9adf11b741d0c0ca5d04a41d82d98908bd73944b5b",
+        "8d031371d5c87c28f855041e9198c5b6a02f6a6f36d4759cba21e1f49f46e22f",
+        "8d031371d5c87c28f855041e9198c5b6a02f6a6f36d4759cba21e1f49f46e22f",
+        "9f53793505071c99fea81bb5f2aa5fdce8b639be38110a0f779422042b4b28d0",
+        "9f53793505071c99fea81bb5f2aa5fdce8b639be38110a0f779422042b4b28d0",
+        "2e6c6917413a93191f14ed93dc1a436596fac97cda97f045a91013a9d1ea1f68",
+        "e561d31b81d2fe0db09a4d9adf11b741d0c0ca5d04a41d82d98908bd73944b5b",
+        "8d031371d5c87c28f855041e9198c5b6a02f6a6f36d4759cba21e1f49f46e22f"
+      ],
+      "frame_statuses": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "framebuffer_sha256": "8d031371d5c87c28f855041e9198c5b6a02f6a6f36d4759cba21e1f49f46e22f",
+      "frames": 8,
+      "median_frame_ns": 124927895.5,
+      "oracle": true,
+      "terminal_status": 0
+    },
+    "idle": {
+      "arena_sha256": "6c109e4396160b5a42c7ea6d194dc483f3166f2380799260a76ab2e8c09538a1",
+      "first_frame_ns": 124711750,
+      "frame_hashes": [
+        "aabc883df50ac972e9e0ac96a4bfbd6b74092ec89915ba24b826c27c897564ea",
+        "aabc883df50ac972e9e0ac96a4bfbd6b74092ec89915ba24b826c27c897564ea",
+        "aabc883df50ac972e9e0ac96a4bfbd6b74092ec89915ba24b826c27c897564ea",
+        "aabc883df50ac972e9e0ac96a4bfbd6b74092ec89915ba24b826c27c897564ea",
+        "aabc883df50ac972e9e0ac96a4bfbd6b74092ec89915ba24b826c27c897564ea",
+        "aabc883df50ac972e9e0ac96a4bfbd6b74092ec89915ba24b826c27c897564ea",
+        "aabc883df50ac972e9e0ac96a4bfbd6b74092ec89915ba24b826c27c897564ea",
+        "aabc883df50ac972e9e0ac96a4bfbd6b74092ec89915ba24b826c27c897564ea"
+      ],
+      "frame_statuses": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "framebuffer_sha256": "aabc883df50ac972e9e0ac96a4bfbd6b74092ec89915ba24b826c27c897564ea",
+      "frames": 8,
+      "median_frame_ns": 124687271.0,
+      "oracle": true,
+      "terminal_status": 0
+    }
+  },
+  "reference_bytes": 267,
+  "reference_instructions": 63,
+  "request": "Draw a Mandelbrot fractal that the arrow keys can pan.",
+  "source_bytes": 885,
+  "source_sha256": "7492fd004f32cefc805632b6ca5f36c10bdbbf0157c9ab1fab9bbbb712f1b941",
+  "source_tokens": 450,
+  "symbols": 295,
+  "uasm_parse_encode_link_ns": 3765792,
+  "uasm_setup_ns": 168833
+}

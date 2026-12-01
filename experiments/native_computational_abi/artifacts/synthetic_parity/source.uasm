@@ -1,0 +1,14 @@
+mov rbp,0x10100000
+mov ecx,r13d
+and ecx,16
+test ecx,ecx
+jz save
+cmp dword [rbp+4],0
+jne save
+xor dword [rbp],0xff00ff
+save:
+mov [rbp+4],ecx
+mov edx,[rbp]
+mov [r15],edx
+xor eax,eax
+jmp exit

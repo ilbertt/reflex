@@ -1,0 +1,11 @@
+{
+  "accelerator": "tcg",
+  "seconds": 90.14374142093584,
+  "deadline_s": 90,
+  "guest_prompt": true,
+  "model_ready": true,
+  "command": "gentest arkanoid",
+  "passed": false,
+  "exit_before_cleanup": null,
+  "serial": "======================================================================\n  ZERO-APP EPHEMERAL OS (Stage 3) - Bare-Metal MiniCPM5-2B + Ring 3 Sandbox\n  ABI: fb_ptr | stride | input_state (PS/2 kbd+mouse) | ticks_ms | exit\n======================================================================\n[boot] LFB=0x00000000FD000000 (1024x768x32)  APIC=0x00000000FEE00000 (1kHz)  TSC=2005 MHz\n[boot] Type 'help' or 'selftest'.\n[ai] Found MiniCPM5-2B (NVDIMM) @ 0x0000000100000000 (2560 MiB)\n[ai] Arena @ 0x0000000022000000 (512 MiB) | SMP AVX2 pool: 2/2 active cores (idle HLT)\n[ai] MiniCPM5-2B Q8_0 ready (2560 MiB)\n[ai] Repair mode: PATCH (up to 6 surgical steps)\n[ai] 2/2 AVX2 cores (idle HLT)\n--- Quick Start ---\n1: #PF -> AI Repair -> Ocean\n2: #PF -> AI Repair -> Mandel\n3: #UD -> AI Repair -> Matrix\n4: AI Gen Blue Mandelbrot\n5: #PF -> AI PATCH -> Canary Crossing\n6: AI Gen Snow Blizzard\n7: Golden Arkanoid | or prompt!\nzero-app> gentest arkanoid\n\n=== TASK ===\narkanoid\n[ai] Streaming x86-64 uasm...\n"
+}

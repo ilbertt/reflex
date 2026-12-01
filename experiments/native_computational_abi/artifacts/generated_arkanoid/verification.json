@@ -1,0 +1,152 @@
+{
+  "abi": {
+    "active": {
+      "arena_sha256": "9b45ab2ceeb56c98ea9e59bef69e4d9f67b7ecf1c9f10651dae3697c2f1e758e",
+      "first_frame_ns": 4124625,
+      "frame_hashes": [
+        "d3de94eb62fc681d2b6896a1de8af9c1e91c7347ca3eac7c653eb12a7bfd704f",
+        "89f305edf43b420b13201bb688fba991bfab8e4e28a9ededc417dcb652b13390",
+        "634a999d444876c89d3c4a1e0209913be169648b3e30ec038943b50ac113d3c4",
+        "5dfc3ac5d4f124d0d7e204d84c23ebe95e45ed62b16de926d038076041e65387",
+        "d50f8db17e608fff5273b7f12a3c463d98b9188ee3c4e22c06de10a30f9b28ce",
+        "fcb7aac60d65437ddbce9146a834c4cfe2b204c62a77f3636432cac13ea7b39b",
+        "3d05c7dad176dbdc3f59d01ee3a7d04e73d0c156252ed94bfe5681e11f03b8b2",
+        "40aa142f09d2655bc13a6aa7cc49576fc5e24d44bcb7d69140663d72e58d248e"
+      ],
+      "frame_statuses": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "framebuffer_sha256": "40aa142f09d2655bc13a6aa7cc49576fc5e24d44bcb7d69140663d72e58d248e",
+      "frames": 8,
+      "median_frame_ns": 4073041.5,
+      "oracle": true,
+      "terminal_status": 0
+    },
+    "idle": {
+      "arena_sha256": "b71a65b3ca9b08db3536a167ad7306115b87e0cb762a1534d895968c3f639c02",
+      "first_frame_ns": 4123666,
+      "frame_hashes": [
+        "f91c00403b6220f86df8c0d2014dcad0b09ff9a9cc347532657cf3c22a10812f",
+        "78a11b6957355f65616c3aba7522012395db18d53cce7b16b285a0df97fb478e",
+        "550b36968528086e336122e7959ca1f49e308c47f9c46222f86260e867a91046",
+        "fcee8632c256002bf5cf5b1b1ee69e4d287a5779d4e1af0aaafb1d483dad8485",
+        "9393f7c580925ef7b1a2c166bbebbd4f4090456d8ecde989ea1e191882f86038",
+        "8ae3afaceba992971f357a3a850a07df7bea43d4c68916a8ddc3548ebf52844e",
+        "4c5dc5f0c19e94c80a1ac2b8a94d4bf1ef77dd202344cd81c3b36ef8a996e5bc",
+        "1ead5a3176f6a1603b984dd884656ec73d04e05da5d7f39c503dc97a3e37c215"
+      ],
+      "frame_statuses": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "framebuffer_sha256": "1ead5a3176f6a1603b984dd884656ec73d04e05da5d7f39c503dc97a3e37c215",
+      "frames": 8,
+      "median_frame_ns": 4133437.0,
+      "oracle": true,
+      "terminal_status": 0
+    }
+  },
+  "abi_bytes": 1654,
+  "abi_commands": 205,
+  "abi_decode_encode_ns": 14333,
+  "abi_decode_ns": 8167,
+  "abi_encode_ns": 6166,
+  "abi_link_ns": 708,
+  "assembly_ok": true,
+  "binary_equivalent": true,
+  "blocks": 26,
+  "encoder_process_ns": 4960459,
+  "executable_bytes": 757,
+  "execution_ok": true,
+  "family": "arkanoid",
+  "frame_equivalent": true,
+  "functional_pass": true,
+  "generation": "results/generations/arkanoid.json",
+  "id": "generated_arkanoid",
+  "input_reactive": true,
+  "instructions": 178,
+  "offline_conversion_ns": 426958,
+  "origin": "model",
+  "original": {
+    "active": {
+      "arena_sha256": "9b45ab2ceeb56c98ea9e59bef69e4d9f67b7ecf1c9f10651dae3697c2f1e758e",
+      "first_frame_ns": 4397125,
+      "frame_hashes": [
+        "d3de94eb62fc681d2b6896a1de8af9c1e91c7347ca3eac7c653eb12a7bfd704f",
+        "89f305edf43b420b13201bb688fba991bfab8e4e28a9ededc417dcb652b13390",
+        "634a999d444876c89d3c4a1e0209913be169648b3e30ec038943b50ac113d3c4",
+        "5dfc3ac5d4f124d0d7e204d84c23ebe95e45ed62b16de926d038076041e65387",
+        "d50f8db17e608fff5273b7f12a3c463d98b9188ee3c4e22c06de10a30f9b28ce",
+        "fcb7aac60d65437ddbce9146a834c4cfe2b204c62a77f3636432cac13ea7b39b",
+        "3d05c7dad176dbdc3f59d01ee3a7d04e73d0c156252ed94bfe5681e11f03b8b2",
+        "40aa142f09d2655bc13a6aa7cc49576fc5e24d44bcb7d69140663d72e58d248e"
+      ],
+      "frame_statuses": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "framebuffer_sha256": "40aa142f09d2655bc13a6aa7cc49576fc5e24d44bcb7d69140663d72e58d248e",
+      "frames": 8,
+      "median_frame_ns": 4250958.5,
+      "oracle": true,
+      "terminal_status": 0
+    },
+    "idle": {
+      "arena_sha256": "b71a65b3ca9b08db3536a167ad7306115b87e0cb762a1534d895968c3f639c02",
+      "first_frame_ns": 5147875,
+      "frame_hashes": [
+        "f91c00403b6220f86df8c0d2014dcad0b09ff9a9cc347532657cf3c22a10812f",
+        "78a11b6957355f65616c3aba7522012395db18d53cce7b16b285a0df97fb478e",
+        "550b36968528086e336122e7959ca1f49e308c47f9c46222f86260e867a91046",
+        "fcee8632c256002bf5cf5b1b1ee69e4d287a5779d4e1af0aaafb1d483dad8485",
+        "9393f7c580925ef7b1a2c166bbebbd4f4090456d8ecde989ea1e191882f86038",
+        "8ae3afaceba992971f357a3a850a07df7bea43d4c68916a8ddc3548ebf52844e",
+        "4c5dc5f0c19e94c80a1ac2b8a94d4bf1ef77dd202344cd81c3b36ef8a996e5bc",
+        "1ead5a3176f6a1603b984dd884656ec73d04e05da5d7f39c503dc97a3e37c215"
+      ],
+      "frame_statuses": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "framebuffer_sha256": "1ead5a3176f6a1603b984dd884656ec73d04e05da5d7f39c503dc97a3e37c215",
+      "frames": 8,
+      "median_frame_ns": 4201646.0,
+      "oracle": true,
+      "terminal_status": 0
+    }
+  },
+  "reference_bytes": 755,
+  "reference_instructions": 177,
+  "request": "arkanoid",
+  "source_bytes": 2344,
+  "source_sha256": "e41a7407e392d1a3619e80250fab408657ed1ffa895c5b97979ca18697cf7eef",
+  "source_tokens": 1242,
+  "symbols": 824,
+  "uasm_parse_encode_link_ns": 7018792,
+  "uasm_setup_ns": 99000
+}

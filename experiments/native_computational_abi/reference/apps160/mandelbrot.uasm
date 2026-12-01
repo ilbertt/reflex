@@ -1,0 +1,73 @@
+mov rbp,0x10100000
+cmp dword [rbp],0
+jnz ready
+mov dword [rbp],1
+mov dword [rbp+4],-2048
+mov dword [rbp+8],-1200
+ready:
+test r13d,1
+jz k_r
+sub dword [rbp+4],40
+k_r:
+test r13d,2
+jz k_u
+add dword [rbp+4],40
+k_u:
+test r13d,4
+jz k_d
+sub dword [rbp+8],40
+k_d:
+test r13d,8
+jz draw
+add dword [rbp+8],40
+draw:
+mov rdi,r15
+mov r8d,120
+mov r11d,[rbp+8]
+row:
+mov r9d,160
+mov r10d,[rbp+4]
+pixel:
+xor esi,esi
+xor ecx,ecx
+xor eax,eax
+mov [rbp+12],eax
+orbit:
+mov eax,esi
+imul eax,esi
+mov edx,[rbp+12]
+imul edx,edx
+mov ebx,eax
+add ebx,edx
+cmp ebx,4194304
+ja shade
+mov ebx,[rbp+12]
+imul ebx,esi
+sar ebx,9
+add ebx,r11d
+mov [rbp+12],ebx
+sub eax,edx
+sar eax,10
+mov esi,eax
+add esi,r10d
+inc ecx
+cmp ecx,32
+jb orbit
+xor edx,edx
+jmp put
+shade:
+mov edx,ecx
+imul edx,edx,197379
+put:
+mov [rdi],edx
+add rdi,4
+add r10d,20
+dec r9d
+jnz pixel
+add rdi,r14
+sub rdi,640
+add r11d,20
+dec r8d
+jnz row
+xor eax,eax
+jmp exit

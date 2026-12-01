@@ -1,0 +1,185 @@
+{
+  "attempts": [
+    {
+      "id": "arkanoid",
+      "origin": "upstream",
+      "paired": true,
+      "status": "behavior_verified",
+      "verification": "artifacts/arkanoid/verification.json"
+    },
+    {
+      "id": "falling_sand",
+      "origin": "upstream",
+      "paired": true,
+      "status": "behavior_verified",
+      "verification": "artifacts/falling_sand/verification.json"
+    },
+    {
+      "id": "flappy_bird",
+      "origin": "upstream",
+      "paired": true,
+      "status": "behavior_verified",
+      "verification": "artifacts/flappy_bird/verification.json"
+    },
+    {
+      "id": "generated_arkanoid",
+      "origin": "model",
+      "paired": true,
+      "status": "behavior_verified",
+      "verification": "artifacts/generated_arkanoid/verification.json"
+    },
+    {
+      "id": "generated_flappy",
+      "origin": "model",
+      "paired": true,
+      "status": "behavior_verified",
+      "verification": "artifacts/generated_flappy/verification.json"
+    },
+    {
+      "id": "generated_lamp",
+      "origin": "model",
+      "paired": false,
+      "status": "assembly_failed",
+      "verification": "artifacts/generated_lamp/verification.json"
+    },
+    {
+      "id": "generated_meter",
+      "origin": "model",
+      "paired": false,
+      "status": "assembly_failed",
+      "verification": "artifacts/generated_meter/verification.json"
+    },
+    {
+      "id": "generated_paddle",
+      "origin": "model",
+      "paired": false,
+      "status": "assembly_failed",
+      "verification": "artifacts/generated_paddle/verification.json"
+    },
+    {
+      "id": "generated_snow",
+      "origin": "model",
+      "paired": false,
+      "status": "assembly_failed",
+      "verification": "artifacts/generated_snow/verification.json"
+    },
+    {
+      "id": "mandelbrot",
+      "origin": "upstream",
+      "paired": true,
+      "status": "behavior_verified",
+      "verification": "artifacts/mandelbrot/verification.json"
+    },
+    {
+      "id": "snake",
+      "origin": "upstream",
+      "paired": true,
+      "status": "behavior_verified",
+      "verification": "artifacts/snake/verification.json"
+    },
+    {
+      "id": "synthetic_clock",
+      "origin": "synthetic",
+      "paired": true,
+      "status": "behavior_verified",
+      "verification": "artifacts/synthetic_clock/verification.json"
+    },
+    {
+      "id": "synthetic_cursor",
+      "origin": "synthetic",
+      "paired": true,
+      "status": "behavior_verified",
+      "verification": "artifacts/synthetic_cursor/verification.json"
+    },
+    {
+      "id": "synthetic_lamp",
+      "origin": "synthetic",
+      "paired": true,
+      "status": "behavior_verified",
+      "verification": "artifacts/synthetic_lamp/verification.json"
+    },
+    {
+      "id": "synthetic_parity",
+      "origin": "synthetic",
+      "paired": true,
+      "status": "behavior_verified",
+      "verification": "artifacts/synthetic_parity/verification.json"
+    }
+  ],
+  "byte_model_offset": 131364,
+  "distinct_canonical_streams": 9,
+  "distinct_machine_images": 9,
+  "exact_duplicates": [
+    {
+      "a": "arkanoid",
+      "b": "generated_arkanoid",
+      "matching": [
+        "assembly",
+        "abi",
+        "machine_code",
+        "operand_masked_template"
+      ]
+    },
+    {
+      "a": "flappy_bird",
+      "b": "generated_flappy",
+      "matching": [
+        "assembly",
+        "abi",
+        "machine_code",
+        "operand_masked_template"
+      ]
+    }
+  ],
+  "groups": 9,
+  "native_model_offset": 130560,
+  "original_model_revision": "e3dd18c9f97bda59264b8b9010fb4e5d3d2e6ede",
+  "paired": 11,
+  "paired_status_counts": {
+    "behavior_verified": 11
+  },
+  "similar_templates": [
+    {
+      "a": "arkanoid",
+      "b": "generated_arkanoid",
+      "instruction_sequence_similarity": 1.0
+    },
+    {
+      "a": "flappy_bird",
+      "b": "generated_flappy",
+      "instruction_sequence_similarity": 1.0
+    }
+  ],
+  "splits": {
+    "held_out_family": [
+      "mandelbrot",
+      "synthetic_parity"
+    ],
+    "test": [
+      "snake"
+    ],
+    "train": [
+      "arkanoid",
+      "flappy_bird",
+      "generated_arkanoid",
+      "generated_flappy",
+      "synthetic_clock",
+      "synthetic_cursor",
+      "synthetic_lamp"
+    ],
+    "validation": [
+      "falling_sand"
+    ]
+  },
+  "status_counts": {
+    "assembly_failed": 4,
+    "behavior_verified": 11
+  },
+  "total_attempts": 15,
+  "verified_per_split": {
+    "held_out_family": 2,
+    "test": 1,
+    "train": 7,
+    "validation": 1
+  }
+}

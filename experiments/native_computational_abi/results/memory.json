@@ -1,0 +1,753 @@
+{
+  "aggregate": "median peak RSS over fresh process samples, 5 apps x repetitions",
+  "arch": "arm64",
+  "median_host_rss_bytes": {
+    "abi": {
+      "after_common_import": 26574848,
+      "after_construction": 26591232,
+      "after_first_frame": 28835840,
+      "encoder_child": 1966080,
+      "initial": 20905984
+    },
+    "original": {
+      "after_common_import": 26361856,
+      "after_construction": 28229632,
+      "after_first_frame": 28557312,
+      "initial": 20742144
+    },
+    "replay_compiled": {
+      "after_common_import": 26574848,
+      "after_construction": 26574848,
+      "after_first_frame": 28491776,
+      "initial": 20938752
+    }
+  },
+  "platform": "macOS-27.2.1-arm64-arm-64bit",
+  "python": "3.12.1",
+  "repetitions": 3,
+  "samples": [
+    {
+      "arena_sha256": "2c5be6e41e48b8d1d842eb0d6bff006ceaf98cda7f3a7be12b69b6ac2ade562f",
+      "arm": "original",
+      "fixture": "arkanoid",
+      "frame_sha256": "f91c00403b6220f86df8c0d2014dcad0b09ff9a9cc347532657cf3c22a10812f",
+      "host_rss_bytes": {
+        "after_common_import": 27295744,
+        "after_construction": 29474816,
+        "after_first_frame": 29933568,
+        "encoder_child": null,
+        "initial": 20938752
+      },
+      "mapped_assembler_guest_bytes": 180224,
+      "mapped_frame_guest_bytes": 217088,
+      "trial": 0
+    },
+    {
+      "arena_sha256": "2c5be6e41e48b8d1d842eb0d6bff006ceaf98cda7f3a7be12b69b6ac2ade562f",
+      "arm": "abi",
+      "fixture": "arkanoid",
+      "frame_sha256": "f91c00403b6220f86df8c0d2014dcad0b09ff9a9cc347532657cf3c22a10812f",
+      "host_rss_bytes": {
+        "after_common_import": 26574848,
+        "after_construction": 26574848,
+        "after_first_frame": 28999680,
+        "encoder_child": 1966080,
+        "initial": 20938752
+      },
+      "mapped_assembler_guest_bytes": null,
+      "mapped_frame_guest_bytes": 217088,
+      "trial": 0
+    },
+    {
+      "arena_sha256": "2c5be6e41e48b8d1d842eb0d6bff006ceaf98cda7f3a7be12b69b6ac2ade562f",
+      "arm": "replay_compiled",
+      "fixture": "arkanoid",
+      "frame_sha256": "f91c00403b6220f86df8c0d2014dcad0b09ff9a9cc347532657cf3c22a10812f",
+      "host_rss_bytes": {
+        "after_common_import": 26591232,
+        "after_construction": 26591232,
+        "after_first_frame": 28950528,
+        "encoder_child": null,
+        "initial": 20938752
+      },
+      "mapped_assembler_guest_bytes": null,
+      "mapped_frame_guest_bytes": 217088,
+      "trial": 0
+    },
+    {
+      "arena_sha256": "c5806732a243129c9f5b4e2b01701752aee87306be379cbc26fe653cd6e7eb64",
+      "arm": "original",
+      "fixture": "falling_sand",
+      "frame_sha256": "c459d99dbcb186dbe45be5a5fed32223fdf19cb519392d1df559d813268b13cd",
+      "host_rss_bytes": {
+        "after_common_import": 26345472,
+        "after_construction": 28491776,
+        "after_first_frame": 29065216,
+        "encoder_child": null,
+        "initial": 20742144
+      },
+      "mapped_assembler_guest_bytes": 180224,
+      "mapped_frame_guest_bytes": 217088,
+      "trial": 0
+    },
+    {
+      "arena_sha256": "c5806732a243129c9f5b4e2b01701752aee87306be379cbc26fe653cd6e7eb64",
+      "arm": "abi",
+      "fixture": "falling_sand",
+      "frame_sha256": "c459d99dbcb186dbe45be5a5fed32223fdf19cb519392d1df559d813268b13cd",
+      "host_rss_bytes": {
+        "after_common_import": 26591232,
+        "after_construction": 26591232,
+        "after_first_frame": 29048832,
+        "encoder_child": 1966080,
+        "initial": 20938752
+      },
+      "mapped_assembler_guest_bytes": null,
+      "mapped_frame_guest_bytes": 217088,
+      "trial": 0
+    },
+    {
+      "arena_sha256": "c5806732a243129c9f5b4e2b01701752aee87306be379cbc26fe653cd6e7eb64",
+      "arm": "replay_compiled",
+      "fixture": "falling_sand",
+      "frame_sha256": "c459d99dbcb186dbe45be5a5fed32223fdf19cb519392d1df559d813268b13cd",
+      "host_rss_bytes": {
+        "after_common_import": 26574848,
+        "after_construction": 26574848,
+        "after_first_frame": 28524544,
+        "encoder_child": null,
+        "initial": 20938752
+      },
+      "mapped_assembler_guest_bytes": null,
+      "mapped_frame_guest_bytes": 217088,
+      "trial": 0
+    },
+    {
+      "arena_sha256": "5064d4a6c7333e9a75149d3e0b821e118b4b99e60538e97a76b2a6bba2da79ed",
+      "arm": "original",
+      "fixture": "flappy_bird",
+      "frame_sha256": "58dfb0f98c5d8737bdda5a2ffac43700903247163e36a5dedb9b522cadedc5fc",
+      "host_rss_bytes": {
+        "after_common_import": 26345472,
+        "after_construction": 28229632,
+        "after_first_frame": 29507584,
+        "encoder_child": null,
+        "initial": 20742144
+      },
+      "mapped_assembler_guest_bytes": 180224,
+      "mapped_frame_guest_bytes": 217088,
+      "trial": 0
+    },
+    {
+      "arena_sha256": "5064d4a6c7333e9a75149d3e0b821e118b4b99e60538e97a76b2a6bba2da79ed",
+      "arm": "abi",
+      "fixture": "flappy_bird",
+      "frame_sha256": "58dfb0f98c5d8737bdda5a2ffac43700903247163e36a5dedb9b522cadedc5fc",
+      "host_rss_bytes": {
+        "after_common_import": 26345472,
+        "after_construction": 26345472,
+        "after_first_frame": 28426240,
+        "encoder_child": 1966080,
+        "initial": 20742144
+      },
+      "mapped_assembler_guest_bytes": null,
+      "mapped_frame_guest_bytes": 217088,
+      "trial": 0
+    },
+    {
+      "arena_sha256": "5064d4a6c7333e9a75149d3e0b821e118b4b99e60538e97a76b2a6bba2da79ed",
+      "arm": "replay_compiled",
+      "fixture": "flappy_bird",
+      "frame_sha256": "58dfb0f98c5d8737bdda5a2ffac43700903247163e36a5dedb9b522cadedc5fc",
+      "host_rss_bytes": {
+        "after_common_import": 26574848,
+        "after_construction": 26574848,
+        "after_first_frame": 28491776,
+        "encoder_child": null,
+        "initial": 20938752
+      },
+      "mapped_assembler_guest_bytes": null,
+      "mapped_frame_guest_bytes": 217088,
+      "trial": 0
+    },
+    {
+      "arena_sha256": "6c109e4396160b5a42c7ea6d194dc483f3166f2380799260a76ab2e8c09538a1",
+      "arm": "original",
+      "fixture": "mandelbrot",
+      "frame_sha256": "aabc883df50ac972e9e0ac96a4bfbd6b74092ec89915ba24b826c27c897564ea",
+      "host_rss_bytes": {
+        "after_common_import": 26591232,
+        "after_construction": 28213248,
+        "after_first_frame": 28557312,
+        "encoder_child": null,
+        "initial": 20938752
+      },
+      "mapped_assembler_guest_bytes": 180224,
+      "mapped_frame_guest_bytes": 217088,
+      "trial": 0
+    },
+    {
+      "arena_sha256": "6c109e4396160b5a42c7ea6d194dc483f3166f2380799260a76ab2e8c09538a1",
+      "arm": "abi",
+      "fixture": "mandelbrot",
+      "frame_sha256": "aabc883df50ac972e9e0ac96a4bfbd6b74092ec89915ba24b826c27c897564ea",
+      "host_rss_bytes": {
+        "after_common_import": 26574848,
+        "after_construction": 26574848,
+        "after_first_frame": 28622848,
+        "encoder_child": 1933312,
+        "initial": 20922368
+      },
+      "mapped_assembler_guest_bytes": null,
+      "mapped_frame_guest_bytes": 217088,
+      "trial": 0
+    },
+    {
+      "arena_sha256": "6c109e4396160b5a42c7ea6d194dc483f3166f2380799260a76ab2e8c09538a1",
+      "arm": "replay_compiled",
+      "fixture": "mandelbrot",
+      "frame_sha256": "aabc883df50ac972e9e0ac96a4bfbd6b74092ec89915ba24b826c27c897564ea",
+      "host_rss_bytes": {
+        "after_common_import": 26345472,
+        "after_construction": 26345472,
+        "after_first_frame": 28426240,
+        "encoder_child": null,
+        "initial": 20742144
+      },
+      "mapped_assembler_guest_bytes": null,
+      "mapped_frame_guest_bytes": 217088,
+      "trial": 0
+    },
+    {
+      "arena_sha256": "bf14bad5e4439fe648c51105188c3f812046cc18cd5348d144cb48bbde2e7b49",
+      "arm": "original",
+      "fixture": "snake",
+      "frame_sha256": "213470f83d4bb008f164deba7644e401fd2df4ca9824301efd632e79746131c8",
+      "host_rss_bytes": {
+        "after_common_import": 26591232,
+        "after_construction": 28442624,
+        "after_first_frame": 29736960,
+        "encoder_child": null,
+        "initial": 20938752
+      },
+      "mapped_assembler_guest_bytes": 180224,
+      "mapped_frame_guest_bytes": 217088,
+      "trial": 0
+    },
+    {
+      "arena_sha256": "bf14bad5e4439fe648c51105188c3f812046cc18cd5348d144cb48bbde2e7b49",
+      "arm": "abi",
+      "fixture": "snake",
+      "frame_sha256": "213470f83d4bb008f164deba7644e401fd2df4ca9824301efd632e79746131c8",
+      "host_rss_bytes": {
+        "after_common_import": 26542080,
+        "after_construction": 26607616,
+        "after_first_frame": 29065216,
+        "encoder_child": 1966080,
+        "initial": 20905984
+      },
+      "mapped_assembler_guest_bytes": null,
+      "mapped_frame_guest_bytes": 217088,
+      "trial": 0
+    },
+    {
+      "arena_sha256": "bf14bad5e4439fe648c51105188c3f812046cc18cd5348d144cb48bbde2e7b49",
+      "arm": "replay_compiled",
+      "fixture": "snake",
+      "frame_sha256": "213470f83d4bb008f164deba7644e401fd2df4ca9824301efd632e79746131c8",
+      "host_rss_bytes": {
+        "after_common_import": 26345472,
+        "after_construction": 26345472,
+        "after_first_frame": 28295168,
+        "encoder_child": null,
+        "initial": 20742144
+      },
+      "mapped_assembler_guest_bytes": null,
+      "mapped_frame_guest_bytes": 217088,
+      "trial": 0
+    },
+    {
+      "arena_sha256": "2c5be6e41e48b8d1d842eb0d6bff006ceaf98cda7f3a7be12b69b6ac2ade562f",
+      "arm": "abi",
+      "fixture": "arkanoid",
+      "frame_sha256": "f91c00403b6220f86df8c0d2014dcad0b09ff9a9cc347532657cf3c22a10812f",
+      "host_rss_bytes": {
+        "after_common_import": 26984448,
+        "after_construction": 26984448,
+        "after_first_frame": 28999680,
+        "encoder_child": 1949696,
+        "initial": 20889600
+      },
+      "mapped_assembler_guest_bytes": null,
+      "mapped_frame_guest_bytes": 217088,
+      "trial": 1
+    },
+    {
+      "arena_sha256": "2c5be6e41e48b8d1d842eb0d6bff006ceaf98cda7f3a7be12b69b6ac2ade562f",
+      "arm": "replay_compiled",
+      "fixture": "arkanoid",
+      "frame_sha256": "f91c00403b6220f86df8c0d2014dcad0b09ff9a9cc347532657cf3c22a10812f",
+      "host_rss_bytes": {
+        "after_common_import": 26542080,
+        "after_construction": 26542080,
+        "after_first_frame": 28459008,
+        "encoder_child": null,
+        "initial": 20905984
+      },
+      "mapped_assembler_guest_bytes": null,
+      "mapped_frame_guest_bytes": 217088,
+      "trial": 1
+    },
+    {
+      "arena_sha256": "2c5be6e41e48b8d1d842eb0d6bff006ceaf98cda7f3a7be12b69b6ac2ade562f",
+      "arm": "original",
+      "fixture": "arkanoid",
+      "frame_sha256": "f91c00403b6220f86df8c0d2014dcad0b09ff9a9cc347532657cf3c22a10812f",
+      "host_rss_bytes": {
+        "after_common_import": 26361856,
+        "after_construction": 28098560,
+        "after_first_frame": 28377088,
+        "encoder_child": null,
+        "initial": 20742144
+      },
+      "mapped_assembler_guest_bytes": 180224,
+      "mapped_frame_guest_bytes": 217088,
+      "trial": 1
+    },
+    {
+      "arena_sha256": "c5806732a243129c9f5b4e2b01701752aee87306be379cbc26fe653cd6e7eb64",
+      "arm": "abi",
+      "fixture": "falling_sand",
+      "frame_sha256": "c459d99dbcb186dbe45be5a5fed32223fdf19cb519392d1df559d813268b13cd",
+      "host_rss_bytes": {
+        "after_common_import": 26345472,
+        "after_construction": 26345472,
+        "after_first_frame": 28835840,
+        "encoder_child": 1966080,
+        "initial": 20742144
+      },
+      "mapped_assembler_guest_bytes": null,
+      "mapped_frame_guest_bytes": 217088,
+      "trial": 1
+    },
+    {
+      "arena_sha256": "c5806732a243129c9f5b4e2b01701752aee87306be379cbc26fe653cd6e7eb64",
+      "arm": "replay_compiled",
+      "fixture": "falling_sand",
+      "frame_sha256": "c459d99dbcb186dbe45be5a5fed32223fdf19cb519392d1df559d813268b13cd",
+      "host_rss_bytes": {
+        "after_common_import": 26345472,
+        "after_construction": 26345472,
+        "after_first_frame": 28327936,
+        "encoder_child": null,
+        "initial": 20725760
+      },
+      "mapped_assembler_guest_bytes": null,
+      "mapped_frame_guest_bytes": 217088,
+      "trial": 1
+    },
+    {
+      "arena_sha256": "c5806732a243129c9f5b4e2b01701752aee87306be379cbc26fe653cd6e7eb64",
+      "arm": "original",
+      "fixture": "falling_sand",
+      "frame_sha256": "c459d99dbcb186dbe45be5a5fed32223fdf19cb519392d1df559d813268b13cd",
+      "host_rss_bytes": {
+        "after_common_import": 26361856,
+        "after_construction": 28049408,
+        "after_first_frame": 28377088,
+        "encoder_child": null,
+        "initial": 20742144
+      },
+      "mapped_assembler_guest_bytes": 180224,
+      "mapped_frame_guest_bytes": 217088,
+      "trial": 1
+    },
+    {
+      "arena_sha256": "5064d4a6c7333e9a75149d3e0b821e118b4b99e60538e97a76b2a6bba2da79ed",
+      "arm": "abi",
+      "fixture": "flappy_bird",
+      "frame_sha256": "58dfb0f98c5d8737bdda5a2ffac43700903247163e36a5dedb9b522cadedc5fc",
+      "host_rss_bytes": {
+        "after_common_import": 26591232,
+        "after_construction": 26591232,
+        "after_first_frame": 28999680,
+        "encoder_child": 1966080,
+        "initial": 20938752
+      },
+      "mapped_assembler_guest_bytes": null,
+      "mapped_frame_guest_bytes": 217088,
+      "trial": 1
+    },
+    {
+      "arena_sha256": "5064d4a6c7333e9a75149d3e0b821e118b4b99e60538e97a76b2a6bba2da79ed",
+      "arm": "replay_compiled",
+      "fixture": "flappy_bird",
+      "frame_sha256": "58dfb0f98c5d8737bdda5a2ffac43700903247163e36a5dedb9b522cadedc5fc",
+      "host_rss_bytes": {
+        "after_common_import": 26656768,
+        "after_construction": 26656768,
+        "after_first_frame": 28426240,
+        "encoder_child": null,
+        "initial": 20938752
+      },
+      "mapped_assembler_guest_bytes": null,
+      "mapped_frame_guest_bytes": 217088,
+      "trial": 1
+    },
+    {
+      "arena_sha256": "5064d4a6c7333e9a75149d3e0b821e118b4b99e60538e97a76b2a6bba2da79ed",
+      "arm": "original",
+      "fixture": "flappy_bird",
+      "frame_sha256": "58dfb0f98c5d8737bdda5a2ffac43700903247163e36a5dedb9b522cadedc5fc",
+      "host_rss_bytes": {
+        "after_common_import": 26361856,
+        "after_construction": 28098560,
+        "after_first_frame": 28459008,
+        "encoder_child": null,
+        "initial": 20742144
+      },
+      "mapped_assembler_guest_bytes": 180224,
+      "mapped_frame_guest_bytes": 217088,
+      "trial": 1
+    },
+    {
+      "arena_sha256": "6c109e4396160b5a42c7ea6d194dc483f3166f2380799260a76ab2e8c09538a1",
+      "arm": "abi",
+      "fixture": "mandelbrot",
+      "frame_sha256": "aabc883df50ac972e9e0ac96a4bfbd6b74092ec89915ba24b826c27c897564ea",
+      "host_rss_bytes": {
+        "after_common_import": 26361856,
+        "after_construction": 26361856,
+        "after_first_frame": 28409856,
+        "encoder_child": 1933312,
+        "initial": 20742144
+      },
+      "mapped_assembler_guest_bytes": null,
+      "mapped_frame_guest_bytes": 217088,
+      "trial": 1
+    },
+    {
+      "arena_sha256": "6c109e4396160b5a42c7ea6d194dc483f3166f2380799260a76ab2e8c09538a1",
+      "arm": "replay_compiled",
+      "fixture": "mandelbrot",
+      "frame_sha256": "aabc883df50ac972e9e0ac96a4bfbd6b74092ec89915ba24b826c27c897564ea",
+      "host_rss_bytes": {
+        "after_common_import": 27443200,
+        "after_construction": 27443200,
+        "after_first_frame": 29458432,
+        "encoder_child": null,
+        "initial": 21626880
+      },
+      "mapped_assembler_guest_bytes": null,
+      "mapped_frame_guest_bytes": 217088,
+      "trial": 1
+    },
+    {
+      "arena_sha256": "6c109e4396160b5a42c7ea6d194dc483f3166f2380799260a76ab2e8c09538a1",
+      "arm": "original",
+      "fixture": "mandelbrot",
+      "frame_sha256": "aabc883df50ac972e9e0ac96a4bfbd6b74092ec89915ba24b826c27c897564ea",
+      "host_rss_bytes": {
+        "after_common_import": 26345472,
+        "after_construction": 28000256,
+        "after_first_frame": 28393472,
+        "encoder_child": null,
+        "initial": 20725760
+      },
+      "mapped_assembler_guest_bytes": 180224,
+      "mapped_frame_guest_bytes": 217088,
+      "trial": 1
+    },
+    {
+      "arena_sha256": "bf14bad5e4439fe648c51105188c3f812046cc18cd5348d144cb48bbde2e7b49",
+      "arm": "abi",
+      "fixture": "snake",
+      "frame_sha256": "213470f83d4bb008f164deba7644e401fd2df4ca9824301efd632e79746131c8",
+      "host_rss_bytes": {
+        "after_common_import": 26689536,
+        "after_construction": 26689536,
+        "after_first_frame": 29229056,
+        "encoder_child": 1966080,
+        "initial": 21020672
+      },
+      "mapped_assembler_guest_bytes": null,
+      "mapped_frame_guest_bytes": 217088,
+      "trial": 1
+    },
+    {
+      "arena_sha256": "bf14bad5e4439fe648c51105188c3f812046cc18cd5348d144cb48bbde2e7b49",
+      "arm": "replay_compiled",
+      "fixture": "snake",
+      "frame_sha256": "213470f83d4bb008f164deba7644e401fd2df4ca9824301efd632e79746131c8",
+      "host_rss_bytes": {
+        "after_common_import": 28655616,
+        "after_construction": 28655616,
+        "after_first_frame": 30572544,
+        "encoder_child": null,
+        "initial": 22396928
+      },
+      "mapped_assembler_guest_bytes": null,
+      "mapped_frame_guest_bytes": 217088,
+      "trial": 1
+    },
+    {
+      "arena_sha256": "bf14bad5e4439fe648c51105188c3f812046cc18cd5348d144cb48bbde2e7b49",
+      "arm": "original",
+      "fixture": "snake",
+      "frame_sha256": "213470f83d4bb008f164deba7644e401fd2df4ca9824301efd632e79746131c8",
+      "host_rss_bytes": {
+        "after_common_import": 28639232,
+        "after_construction": 30605312,
+        "after_first_frame": 31604736,
+        "encoder_child": null,
+        "initial": 22380544
+      },
+      "mapped_assembler_guest_bytes": 180224,
+      "mapped_frame_guest_bytes": 217088,
+      "trial": 1
+    },
+    {
+      "arena_sha256": "2c5be6e41e48b8d1d842eb0d6bff006ceaf98cda7f3a7be12b69b6ac2ade562f",
+      "arm": "replay_compiled",
+      "fixture": "arkanoid",
+      "frame_sha256": "f91c00403b6220f86df8c0d2014dcad0b09ff9a9cc347532657cf3c22a10812f",
+      "host_rss_bytes": {
+        "after_common_import": 26591232,
+        "after_construction": 26591232,
+        "after_first_frame": 28491776,
+        "encoder_child": null,
+        "initial": 20938752
+      },
+      "mapped_assembler_guest_bytes": null,
+      "mapped_frame_guest_bytes": 217088,
+      "trial": 2
+    },
+    {
+      "arena_sha256": "2c5be6e41e48b8d1d842eb0d6bff006ceaf98cda7f3a7be12b69b6ac2ade562f",
+      "arm": "original",
+      "fixture": "arkanoid",
+      "frame_sha256": "f91c00403b6220f86df8c0d2014dcad0b09ff9a9cc347532657cf3c22a10812f",
+      "host_rss_bytes": {
+        "after_common_import": 26542080,
+        "after_construction": 28278784,
+        "after_first_frame": 28540928,
+        "encoder_child": null,
+        "initial": 20905984
+      },
+      "mapped_assembler_guest_bytes": 180224,
+      "mapped_frame_guest_bytes": 217088,
+      "trial": 2
+    },
+    {
+      "arena_sha256": "2c5be6e41e48b8d1d842eb0d6bff006ceaf98cda7f3a7be12b69b6ac2ade562f",
+      "arm": "abi",
+      "fixture": "arkanoid",
+      "frame_sha256": "f91c00403b6220f86df8c0d2014dcad0b09ff9a9cc347532657cf3c22a10812f",
+      "host_rss_bytes": {
+        "after_common_import": 26591232,
+        "after_construction": 26591232,
+        "after_first_frame": 28508160,
+        "encoder_child": 1966080,
+        "initial": 20938752
+      },
+      "mapped_assembler_guest_bytes": null,
+      "mapped_frame_guest_bytes": 217088,
+      "trial": 2
+    },
+    {
+      "arena_sha256": "c5806732a243129c9f5b4e2b01701752aee87306be379cbc26fe653cd6e7eb64",
+      "arm": "replay_compiled",
+      "fixture": "falling_sand",
+      "frame_sha256": "c459d99dbcb186dbe45be5a5fed32223fdf19cb519392d1df559d813268b13cd",
+      "host_rss_bytes": {
+        "after_common_import": 26558464,
+        "after_construction": 26558464,
+        "after_first_frame": 28491776,
+        "encoder_child": null,
+        "initial": 20905984
+      },
+      "mapped_assembler_guest_bytes": null,
+      "mapped_frame_guest_bytes": 217088,
+      "trial": 2
+    },
+    {
+      "arena_sha256": "c5806732a243129c9f5b4e2b01701752aee87306be379cbc26fe653cd6e7eb64",
+      "arm": "original",
+      "fixture": "falling_sand",
+      "frame_sha256": "c459d99dbcb186dbe45be5a5fed32223fdf19cb519392d1df559d813268b13cd",
+      "host_rss_bytes": {
+        "after_common_import": 26345472,
+        "after_construction": 28065792,
+        "after_first_frame": 28409856,
+        "encoder_child": null,
+        "initial": 20742144
+      },
+      "mapped_assembler_guest_bytes": 180224,
+      "mapped_frame_guest_bytes": 217088,
+      "trial": 2
+    },
+    {
+      "arena_sha256": "c5806732a243129c9f5b4e2b01701752aee87306be379cbc26fe653cd6e7eb64",
+      "arm": "abi",
+      "fixture": "falling_sand",
+      "frame_sha256": "c459d99dbcb186dbe45be5a5fed32223fdf19cb519392d1df559d813268b13cd",
+      "host_rss_bytes": {
+        "after_common_import": 26558464,
+        "after_construction": 26558464,
+        "after_first_frame": 28508160,
+        "encoder_child": 1949696,
+        "initial": 20905984
+      },
+      "mapped_assembler_guest_bytes": null,
+      "mapped_frame_guest_bytes": 217088,
+      "trial": 2
+    },
+    {
+      "arena_sha256": "5064d4a6c7333e9a75149d3e0b821e118b4b99e60538e97a76b2a6bba2da79ed",
+      "arm": "replay_compiled",
+      "fixture": "flappy_bird",
+      "frame_sha256": "58dfb0f98c5d8737bdda5a2ffac43700903247163e36a5dedb9b522cadedc5fc",
+      "host_rss_bytes": {
+        "after_common_import": 26591232,
+        "after_construction": 26591232,
+        "after_first_frame": 28491776,
+        "encoder_child": null,
+        "initial": 20938752
+      },
+      "mapped_assembler_guest_bytes": null,
+      "mapped_frame_guest_bytes": 217088,
+      "trial": 2
+    },
+    {
+      "arena_sha256": "5064d4a6c7333e9a75149d3e0b821e118b4b99e60538e97a76b2a6bba2da79ed",
+      "arm": "original",
+      "fixture": "flappy_bird",
+      "frame_sha256": "58dfb0f98c5d8737bdda5a2ffac43700903247163e36a5dedb9b522cadedc5fc",
+      "host_rss_bytes": {
+        "after_common_import": 26361856,
+        "after_construction": 28229632,
+        "after_first_frame": 29179904,
+        "encoder_child": null,
+        "initial": 20742144
+      },
+      "mapped_assembler_guest_bytes": 180224,
+      "mapped_frame_guest_bytes": 217088,
+      "trial": 2
+    },
+    {
+      "arena_sha256": "5064d4a6c7333e9a75149d3e0b821e118b4b99e60538e97a76b2a6bba2da79ed",
+      "arm": "abi",
+      "fixture": "flappy_bird",
+      "frame_sha256": "58dfb0f98c5d8737bdda5a2ffac43700903247163e36a5dedb9b522cadedc5fc",
+      "host_rss_bytes": {
+        "after_common_import": 26361856,
+        "after_construction": 26361856,
+        "after_first_frame": 28770304,
+        "encoder_child": 1966080,
+        "initial": 20742144
+      },
+      "mapped_assembler_guest_bytes": null,
+      "mapped_frame_guest_bytes": 217088,
+      "trial": 2
+    },
+    {
+      "arena_sha256": "6c109e4396160b5a42c7ea6d194dc483f3166f2380799260a76ab2e8c09538a1",
+      "arm": "replay_compiled",
+      "fixture": "mandelbrot",
+      "frame_sha256": "aabc883df50ac972e9e0ac96a4bfbd6b74092ec89915ba24b826c27c897564ea",
+      "host_rss_bytes": {
+        "after_common_import": 26542080,
+        "after_construction": 26542080,
+        "after_first_frame": 28491776,
+        "encoder_child": null,
+        "initial": 20889600
+      },
+      "mapped_assembler_guest_bytes": null,
+      "mapped_frame_guest_bytes": 217088,
+      "trial": 2
+    },
+    {
+      "arena_sha256": "6c109e4396160b5a42c7ea6d194dc483f3166f2380799260a76ab2e8c09538a1",
+      "arm": "original",
+      "fixture": "mandelbrot",
+      "frame_sha256": "aabc883df50ac972e9e0ac96a4bfbd6b74092ec89915ba24b826c27c897564ea",
+      "host_rss_bytes": {
+        "after_common_import": 26591232,
+        "after_construction": 28213248,
+        "after_first_frame": 28557312,
+        "encoder_child": null,
+        "initial": 20938752
+      },
+      "mapped_assembler_guest_bytes": 180224,
+      "mapped_frame_guest_bytes": 217088,
+      "trial": 2
+    },
+    {
+      "arena_sha256": "6c109e4396160b5a42c7ea6d194dc483f3166f2380799260a76ab2e8c09538a1",
+      "arm": "abi",
+      "fixture": "mandelbrot",
+      "frame_sha256": "aabc883df50ac972e9e0ac96a4bfbd6b74092ec89915ba24b826c27c897564ea",
+      "host_rss_bytes": {
+        "after_common_import": 26591232,
+        "after_construction": 26591232,
+        "after_first_frame": 28540928,
+        "encoder_child": 1933312,
+        "initial": 20938752
+      },
+      "mapped_assembler_guest_bytes": null,
+      "mapped_frame_guest_bytes": 217088,
+      "trial": 2
+    },
+    {
+      "arena_sha256": "bf14bad5e4439fe648c51105188c3f812046cc18cd5348d144cb48bbde2e7b49",
+      "arm": "replay_compiled",
+      "fixture": "snake",
+      "frame_sha256": "213470f83d4bb008f164deba7644e401fd2df4ca9824301efd632e79746131c8",
+      "host_rss_bytes": {
+        "after_common_import": 26591232,
+        "after_construction": 26591232,
+        "after_first_frame": 28491776,
+        "encoder_child": null,
+        "initial": 20938752
+      },
+      "mapped_assembler_guest_bytes": null,
+      "mapped_frame_guest_bytes": 217088,
+      "trial": 2
+    },
+    {
+      "arena_sha256": "bf14bad5e4439fe648c51105188c3f812046cc18cd5348d144cb48bbde2e7b49",
+      "arm": "original",
+      "fixture": "snake",
+      "frame_sha256": "213470f83d4bb008f164deba7644e401fd2df4ca9824301efd632e79746131c8",
+      "host_rss_bytes": {
+        "after_common_import": 26902528,
+        "after_construction": 28672000,
+        "after_first_frame": 29048832,
+        "encoder_child": null,
+        "initial": 20938752
+      },
+      "mapped_assembler_guest_bytes": 180224,
+      "mapped_frame_guest_bytes": 217088,
+      "trial": 2
+    },
+    {
+      "arena_sha256": "bf14bad5e4439fe648c51105188c3f812046cc18cd5348d144cb48bbde2e7b49",
+      "arm": "abi",
+      "fixture": "snake",
+      "frame_sha256": "213470f83d4bb008f164deba7644e401fd2df4ca9824301efd632e79746131c8",
+      "host_rss_bytes": {
+        "after_common_import": 27197440,
+        "after_construction": 27197440,
+        "after_first_frame": 28901376,
+        "encoder_child": 1966080,
+        "initial": 20905984
+      },
+      "mapped_assembler_guest_bytes": null,
+      "mapped_frame_guest_bytes": 217088,
+      "trial": 2
+    }
+  ],
+  "scope": "Parent high-water marks at checkpoints. Rust child RSS is separate. Replay loads the saved ABI image and executes one idle frame. Guest mapped bytes are virtual and independent of host RSS.",
+  "unicorn": "2.1.4",
+  "unit": "bytes"
+}

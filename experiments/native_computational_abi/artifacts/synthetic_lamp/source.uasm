@@ -1,0 +1,13 @@
+mov edx,0xff0000
+test r13d,16
+jz paint
+mov edx,0xff
+paint:
+xor ecx,ecx
+fill:
+mov [r15+rcx*4],edx
+inc ecx
+cmp ecx,19200
+jb fill
+xor eax,eax
+jmp exit

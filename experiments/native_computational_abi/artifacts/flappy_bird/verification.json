@@ -1,0 +1,152 @@
+{
+  "abi": {
+    "active": {
+      "arena_sha256": "e1b24c6ab97f833036aabda204b9ec92f686f793dadbb8c83804a7ee1ac56826",
+      "first_frame_ns": 6161542,
+      "frame_hashes": [
+        "58dfb0f98c5d8737bdda5a2ffac43700903247163e36a5dedb9b522cadedc5fc",
+        "52a794ce5273b1c81de4edac230ea3f083e457207b3c84180f3f96ea605e1dac",
+        "523aec6db374c305fd8832066fe2f3e67c9057f622e9d0d16ef5495a13e5ed15",
+        "ad347b85610be5c903a8b43d0304b9db47dd4999456119e6d7972946a6b9e448",
+        "16fe8ece0aaafa532a474bff519f1c0fdb6b51d3c0487f18bd5f3a89a6aab877",
+        "ae1859e2ec3d19038316b34b1b95fbae7bdbe6150ae86bb278ae71a3be7bf8bc",
+        "ae5d3047d22aebd49e624a4e16fe2a2a9119c33bbda545b9a548b9786350e118",
+        "f247739b5ebbafca21ce0021c03dc8f21f0f9ee75950e8c2daa5abcfaeb40c24"
+      ],
+      "frame_statuses": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "framebuffer_sha256": "f247739b5ebbafca21ce0021c03dc8f21f0f9ee75950e8c2daa5abcfaeb40c24",
+      "frames": 8,
+      "median_frame_ns": 6158146.0,
+      "oracle": true,
+      "terminal_status": 0
+    },
+    "idle": {
+      "arena_sha256": "51388730c4f0f8c454018635db18199afe4450c50b16cb08baba754725daf9c5",
+      "first_frame_ns": 6084583,
+      "frame_hashes": [
+        "58dfb0f98c5d8737bdda5a2ffac43700903247163e36a5dedb9b522cadedc5fc",
+        "52a794ce5273b1c81de4edac230ea3f083e457207b3c84180f3f96ea605e1dac",
+        "494647c018805e95f255029b50d925ce049dd8cdba64b31d386cf87a45049a75",
+        "262a46482692cf036c21393bfdbc1e36a46a9c04de02a246ad6a3d7ad4f5613a",
+        "d86cd78162dbbd92155dc95488acbf81efbed140fd0d6ad876c5f7bc53f8cdb3",
+        "f8fcd656fc7b4ff1932732ece6703336ef386b6f29edefe2f8a4899e6de60d85",
+        "1345230faca296b53b5d8732922e260d15297574e62752e8c49d7f68488aba49",
+        "53c0161bc9492644e0846101bb2fd60655067b496c00c21031da754a675c2fbf"
+      ],
+      "frame_statuses": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "framebuffer_sha256": "53c0161bc9492644e0846101bb2fd60655067b496c00c21031da754a675c2fbf",
+      "frames": 8,
+      "median_frame_ns": 6109854.0,
+      "oracle": true,
+      "terminal_status": 0
+    }
+  },
+  "abi_bytes": 2018,
+  "abi_commands": 253,
+  "abi_decode_encode_ns": 13542,
+  "abi_decode_ns": 7959,
+  "abi_encode_ns": 5583,
+  "abi_link_ns": 833,
+  "assembly_ok": true,
+  "binary_equivalent": true,
+  "blocks": 21,
+  "encoder_process_ns": 4105292,
+  "executable_bytes": 1076,
+  "execution_ok": true,
+  "family": "flappy_bird",
+  "frame_equivalent": true,
+  "functional_pass": true,
+  "generation": null,
+  "id": "flappy_bird",
+  "input_reactive": true,
+  "instructions": 231,
+  "offline_conversion_ns": 492125,
+  "origin": "upstream",
+  "original": {
+    "active": {
+      "arena_sha256": "e1b24c6ab97f833036aabda204b9ec92f686f793dadbb8c83804a7ee1ac56826",
+      "first_frame_ns": 6459333,
+      "frame_hashes": [
+        "58dfb0f98c5d8737bdda5a2ffac43700903247163e36a5dedb9b522cadedc5fc",
+        "52a794ce5273b1c81de4edac230ea3f083e457207b3c84180f3f96ea605e1dac",
+        "523aec6db374c305fd8832066fe2f3e67c9057f622e9d0d16ef5495a13e5ed15",
+        "ad347b85610be5c903a8b43d0304b9db47dd4999456119e6d7972946a6b9e448",
+        "16fe8ece0aaafa532a474bff519f1c0fdb6b51d3c0487f18bd5f3a89a6aab877",
+        "ae1859e2ec3d19038316b34b1b95fbae7bdbe6150ae86bb278ae71a3be7bf8bc",
+        "ae5d3047d22aebd49e624a4e16fe2a2a9119c33bbda545b9a548b9786350e118",
+        "f247739b5ebbafca21ce0021c03dc8f21f0f9ee75950e8c2daa5abcfaeb40c24"
+      ],
+      "frame_statuses": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "framebuffer_sha256": "f247739b5ebbafca21ce0021c03dc8f21f0f9ee75950e8c2daa5abcfaeb40c24",
+      "frames": 8,
+      "median_frame_ns": 6415749.5,
+      "oracle": true,
+      "terminal_status": 0
+    },
+    "idle": {
+      "arena_sha256": "51388730c4f0f8c454018635db18199afe4450c50b16cb08baba754725daf9c5",
+      "first_frame_ns": 6613916,
+      "frame_hashes": [
+        "58dfb0f98c5d8737bdda5a2ffac43700903247163e36a5dedb9b522cadedc5fc",
+        "52a794ce5273b1c81de4edac230ea3f083e457207b3c84180f3f96ea605e1dac",
+        "494647c018805e95f255029b50d925ce049dd8cdba64b31d386cf87a45049a75",
+        "262a46482692cf036c21393bfdbc1e36a46a9c04de02a246ad6a3d7ad4f5613a",
+        "d86cd78162dbbd92155dc95488acbf81efbed140fd0d6ad876c5f7bc53f8cdb3",
+        "f8fcd656fc7b4ff1932732ece6703336ef386b6f29edefe2f8a4899e6de60d85",
+        "1345230faca296b53b5d8732922e260d15297574e62752e8c49d7f68488aba49",
+        "53c0161bc9492644e0846101bb2fd60655067b496c00c21031da754a675c2fbf"
+      ],
+      "frame_statuses": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "framebuffer_sha256": "53c0161bc9492644e0846101bb2fd60655067b496c00c21031da754a675c2fbf",
+      "frames": 8,
+      "median_frame_ns": 6398042.0,
+      "oracle": true,
+      "terminal_status": 0
+    }
+  },
+  "reference_bytes": 1074,
+  "reference_instructions": 230,
+  "request": "Fly a bird through moving pipes. Action makes the bird flap.",
+  "source_bytes": 3044,
+  "source_sha256": "65c66b5663f4de41713b3a9590db6527da6dd330c5594af0efff52e70b14d8e0",
+  "source_tokens": 1594,
+  "symbols": 1006,
+  "uasm_parse_encode_link_ns": 8036959,
+  "uasm_setup_ns": 116416
+}

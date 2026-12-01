@@ -1,0 +1,14 @@
+xor ecx,ecx
+mov ebx,r12d
+bit:
+mov eax,ebx
+and eax,1
+neg eax
+and eax,16777215
+mov [r15+rcx*4],eax
+shr ebx,1
+inc ecx
+cmp ecx,8
+jb bit
+xor eax,eax
+jmp exit

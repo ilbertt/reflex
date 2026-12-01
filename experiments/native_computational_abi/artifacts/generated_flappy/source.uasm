@@ -1,0 +1,253 @@
+mov rbp,0x10100000
+cmp dword [rbp],0
+jnz update
+reset:
+mov dword [rbp],1
+mov dword [rbp+4],13312
+mov dword [rbp+8],0
+mov dword [rbp+12],29184
+mov dword [rbp+16],32
+update:
+mov eax,r13d
+and eax,20
+cmp eax,0
+je gravity
+cmp dword [rbp+20],0
+jne glide
+mov dword [rbp+8],-535
+glide:
+add dword [rbp+8],10
+jmp move
+gravity:
+add dword [rbp+8],23
+move:
+mov [rbp+20],eax
+mov ecx,[rbp+8]
+cmp ecx,530
+jle fall
+mov ecx,530
+mov [rbp+8],ecx
+fall:
+add [rbp+4],ecx
+mov esi,[rbp+4]
+sar esi,8
+cmp esi,1
+jl reset
+cmp esi,93
+jg reset
+sub dword [rbp+12],272
+mov r8d,[rbp+12]
+sar r8d,8
+cmp r8d,-24
+jg check_gate
+mov dword [rbp+12],40960
+mov r8d,160
+add dword [rbp+16],15
+cmp dword [rbp+16],49
+jle check_gate
+sub dword [rbp+16],43
+check_gate:
+cmp r8d,46
+jge sky
+cmp r8d,6
+jle sky
+cmp esi,[rbp+16]
+jl reset
+mov eax,[rbp+16]
+add eax,36
+cmp esi,eax
+jg reset
+sky:
+xor r8d,r8d
+xor r9d,r9d
+mov r10d,160
+mov r11d,104
+mov edx,0x54BBD4
+call rect
+mov r9d,23
+mov r11d,81
+mov edx,0x78D4DA
+call rect
+mov r9d,63
+mov r11d,41
+mov edx,0xA0E3D6
+call rect
+mov r8d,119
+mov r9d,10
+mov r10d,15
+mov r11d,15
+mov edx,0xFFF1BE
+call rect
+mov r8d,122
+mov r9d,7
+mov r10d,9
+mov r11d,21
+call rect
+mov r8d,r12d
+shr r8d,6
+and r8d,127
+neg r8d
+add r8d,127
+mov r9d,34
+call cloud
+add r8d,73
+mov r9d,52
+call cloud
+sub r8d,148
+mov r9d,21
+call cloud
+xor r8d,r8d
+mov r9d,101
+mov r10d,160
+mov r11d,19
+mov edx,0x574262
+call rect
+mov r11d,4
+mov edx,0xF3C47A
+call rect
+mov r9d,105
+mov r11d,3
+mov edx,0xBD7966
+call rect
+mov esi,r12d
+shr esi,4
+and esi,15
+neg esi
+turf:
+mov r8d,esi
+mov r9d,110
+mov r10d,8
+mov r11d,2
+mov edx,0x795370
+call rect
+add esi,16
+cmp esi,160
+jl turf
+mov r8d,[rbp+12]
+sar r8d,8
+xor r9d,r9d
+mov r10d,24
+mov r11d,[rbp+16]
+call pipe
+mov r9d,[rbp+16]
+sub r9d,4
+mov r11d,4
+call lip
+mov r9d,[rbp+16]
+add r9d,44
+call lip
+add r9d,4
+mov r11d,101
+sub r11d,r9d
+call pipe
+mov r9d,[rbp+4]
+sar r9d,8
+mov r8d,30
+mov r10d,12
+mov r11d,8
+mov edx,0x6D3A4B
+call rect
+inc r8d
+inc r9d
+mov r10d,10
+mov r11d,6
+mov edx,0xFFD64F
+call rect
+mov r8d,29
+add r9d,2
+mov r10d,6
+mov r11d,3
+mov edx,0xED993F
+test dword [rbp+20],20
+jz wing
+sub r9d,3
+mov edx,0xFFF1BE
+wing:
+call rect
+mov r8d,42
+mov r10d,4
+mov r11d,2
+mov edx,0xFF8960
+call rect
+mov r9d,[rbp+4]
+sar r9d,8
+inc r9d
+mov r8d,38
+mov r10d,2
+mov r11d,3
+mov edx,0x3D304D
+call rect
+xor eax,eax
+jmp exit
+
+cloud:
+mov r10d,21
+mov r11d,3
+mov edx,0xD2F1DF
+call rect
+add r8d,5
+sub r9d,3
+mov r10d,10
+call rect
+sub r8d,5
+ret
+
+pipe:
+mov edx,0x1B635E
+call rect
+add r8d,2
+mov r10d,18
+mov edx,0x3B9D77
+call rect
+inc r8d
+mov r10d,3
+mov edx,0x9DD582
+call rect
+sub r8d,3
+mov r10d,24
+ret
+
+lip:
+mov edx,0x235E5C
+call rect
+inc r9d
+mov r11d,2
+mov edx,0x7BBD7B
+call rect
+dec r9d
+mov r11d,4
+ret
+
+rect:
+mov eax,r8d
+mov ecx,r10d
+test eax,eax
+jge clip_right
+add ecx,eax
+xor eax,eax
+clip_right:
+mov ebx,160
+sub ebx,eax
+cmp ecx,ebx
+jle clip_done
+mov ecx,ebx
+clip_done:
+test ecx,ecx
+jle rect_end
+mov edi,r9d
+imul rdi,r14
+lea rdi,[rdi+rax*4]
+add rdi,r15
+mov eax,r11d
+rect_row:
+xor ebx,ebx
+rect_pixel:
+mov [rdi+rbx*4],edx
+inc ebx
+cmp ebx,ecx
+jb rect_pixel
+add rdi,r14
+dec eax
+jnz rect_row
+rect_end:
+ret

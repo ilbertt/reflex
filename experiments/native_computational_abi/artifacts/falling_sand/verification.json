@@ -1,0 +1,152 @@
+{
+  "abi": {
+    "active": {
+      "arena_sha256": "b727bf721887e50d4dd304817ae52605074f9f31ffe1574657277642dca29256",
+      "first_frame_ns": 5204208,
+      "frame_hashes": [
+        "dd5dae44b0cb0c3d46c9902d7b2226d4d4e1b7235f058254dfe79afb860422bc",
+        "ccfbf64911e3c334bca8883418c59caf5138843f9dffc77cddd3aee44a79d195",
+        "f9b9a4cc2087c33baaf9afdd9625f084de57665e536f9de2213101ba28b8c481",
+        "bc2f2f0c1a91258c19b91d7d69b3db58314dab24a867bb4b7c827381419ea25b",
+        "368cc3391f10ba81eaf500f14ff72d4cdfc534c339c6e7d0cacdc03019b7a991",
+        "70edeebdbe58c960bea894f89c23baa484ea4764182d44f4a567aba2bda84f57",
+        "7570d1132805328cb568f7afcce53f27e58ccdde8e64c4bc412a89c7a7221b45",
+        "c42a1b214bb7259ee867dfa8dbaeb76fefab8c97020f5afdc1c4dce640edbe1b"
+      ],
+      "frame_statuses": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "framebuffer_sha256": "c42a1b214bb7259ee867dfa8dbaeb76fefab8c97020f5afdc1c4dce640edbe1b",
+      "frames": 8,
+      "median_frame_ns": 5208208.0,
+      "oracle": true,
+      "terminal_status": 0
+    },
+    "idle": {
+      "arena_sha256": "3ba220d51616686bee155306186d5e80e12528f5e94dd5b743c15e487c37cfeb",
+      "first_frame_ns": 5782666,
+      "frame_hashes": [
+        "c459d99dbcb186dbe45be5a5fed32223fdf19cb519392d1df559d813268b13cd",
+        "0e7c4fa49605b32c0a9bb0f405ad4a64f12a04d2edb7682601be34bf9f3d5b88",
+        "9070d3bb731f940d5555463932331ac1031eb2a4335a028bba886425b46bc087",
+        "bd2778d5af7c0aea0829da5e3113383b7bb40c206c4f97a4eedc499facdc87d5",
+        "c45f19b70fce52a46015ed1f1e07da35d0db06a90cf6a363114cf8636b2e7cd2",
+        "5f003c72a8c664aea9a75116b8618535c6844c99f5b05a9566ed76afa1bb214c",
+        "57925b8fc382318db5ddb4880a7fd8e299953e0e4ce1633ea49c3fc9e01755f5",
+        "d05de8fd96f7386108f2c1fa2d85b1d514059d52e076e6c20d95e55a78d9b2c1"
+      ],
+      "frame_statuses": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "framebuffer_sha256": "d05de8fd96f7386108f2c1fa2d85b1d514059d52e076e6c20d95e55a78d9b2c1",
+      "frames": 8,
+      "median_frame_ns": 5268812.5,
+      "oracle": true,
+      "terminal_status": 0
+    }
+  },
+  "abi_bytes": 1206,
+  "abi_commands": 140,
+  "abi_decode_encode_ns": 11292,
+  "abi_decode_ns": 7042,
+  "abi_encode_ns": 4417,
+  "abi_link_ns": 583,
+  "assembly_ok": true,
+  "binary_equivalent": true,
+  "blocks": 21,
+  "encoder_process_ns": 4327875,
+  "executable_bytes": 554,
+  "execution_ok": true,
+  "family": "falling_sand",
+  "frame_equivalent": true,
+  "functional_pass": true,
+  "generation": null,
+  "id": "falling_sand",
+  "input_reactive": true,
+  "instructions": 118,
+  "offline_conversion_ns": 311334,
+  "origin": "upstream",
+  "original": {
+    "active": {
+      "arena_sha256": "b727bf721887e50d4dd304817ae52605074f9f31ffe1574657277642dca29256",
+      "first_frame_ns": 5295542,
+      "frame_hashes": [
+        "dd5dae44b0cb0c3d46c9902d7b2226d4d4e1b7235f058254dfe79afb860422bc",
+        "ccfbf64911e3c334bca8883418c59caf5138843f9dffc77cddd3aee44a79d195",
+        "f9b9a4cc2087c33baaf9afdd9625f084de57665e536f9de2213101ba28b8c481",
+        "bc2f2f0c1a91258c19b91d7d69b3db58314dab24a867bb4b7c827381419ea25b",
+        "368cc3391f10ba81eaf500f14ff72d4cdfc534c339c6e7d0cacdc03019b7a991",
+        "70edeebdbe58c960bea894f89c23baa484ea4764182d44f4a567aba2bda84f57",
+        "7570d1132805328cb568f7afcce53f27e58ccdde8e64c4bc412a89c7a7221b45",
+        "c42a1b214bb7259ee867dfa8dbaeb76fefab8c97020f5afdc1c4dce640edbe1b"
+      ],
+      "frame_statuses": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "framebuffer_sha256": "c42a1b214bb7259ee867dfa8dbaeb76fefab8c97020f5afdc1c4dce640edbe1b",
+      "frames": 8,
+      "median_frame_ns": 5307333.5,
+      "oracle": true,
+      "terminal_status": 0
+    },
+    "idle": {
+      "arena_sha256": "3ba220d51616686bee155306186d5e80e12528f5e94dd5b743c15e487c37cfeb",
+      "first_frame_ns": 5378667,
+      "frame_hashes": [
+        "c459d99dbcb186dbe45be5a5fed32223fdf19cb519392d1df559d813268b13cd",
+        "0e7c4fa49605b32c0a9bb0f405ad4a64f12a04d2edb7682601be34bf9f3d5b88",
+        "9070d3bb731f940d5555463932331ac1031eb2a4335a028bba886425b46bc087",
+        "bd2778d5af7c0aea0829da5e3113383b7bb40c206c4f97a4eedc499facdc87d5",
+        "c45f19b70fce52a46015ed1f1e07da35d0db06a90cf6a363114cf8636b2e7cd2",
+        "5f003c72a8c664aea9a75116b8618535c6844c99f5b05a9566ed76afa1bb214c",
+        "57925b8fc382318db5ddb4880a7fd8e299953e0e4ce1633ea49c3fc9e01755f5",
+        "d05de8fd96f7386108f2c1fa2d85b1d514059d52e076e6c20d95e55a78d9b2c1"
+      ],
+      "frame_statuses": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "framebuffer_sha256": "d05de8fd96f7386108f2c1fa2d85b1d514059d52e076e6c20d95e55a78d9b2c1",
+      "frames": 8,
+      "median_frame_ns": 5348854.5,
+      "oracle": true,
+      "terminal_status": 0
+    }
+  },
+  "reference_bytes": 552,
+  "reference_instructions": 117,
+  "request": "Move a sand brush with the arrow keys and deposit falling grains with Action.",
+  "source_bytes": 1651,
+  "source_sha256": "206a915d93b915b925ad8336c5c0ce6832b2addf0d78067bc7f591ae0fcc5f4c",
+  "source_tokens": 921,
+  "symbols": 600,
+  "uasm_parse_encode_link_ns": 5703834,
+  "uasm_setup_ns": 116416
+}

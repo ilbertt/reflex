@@ -1,0 +1,357 @@
+{
+  "golden": {
+    "arkanoid": {
+      "original": {
+        "passed": true,
+        "frames": 4,
+        "details": {
+          "precondition": "seeded ball trajectories after normal first frame",
+          "bricks_before": 50,
+          "bricks_after": 49,
+          "paddle_hit_vy": -512,
+          "paddle_miss_vy": 512
+        },
+        "trace_sha256": "ba334008e0f8db57e2e897ef27b07c0fe8797777a671fd2c7a642e823e2ee6ad"
+      },
+      "abi": {
+        "passed": true,
+        "frames": 4,
+        "details": {
+          "precondition": "seeded ball trajectories after normal first frame",
+          "bricks_before": 50,
+          "bricks_after": 49,
+          "paddle_hit_vy": -512,
+          "paddle_miss_vy": 512
+        },
+        "trace_sha256": "ba334008e0f8db57e2e897ef27b07c0fe8797777a671fd2c7a642e823e2ee6ad"
+      },
+      "trace_agreement": true
+    },
+    "snake": {
+      "original": {
+        "passed": true,
+        "frames": 80,
+        "details": {
+          "precondition": "clean boot, 80 rightward idle frames",
+          "eating_frame": 15,
+          "segment_counts": [
+            4,
+            5
+          ],
+          "last_legal_head_x": 39,
+          "wall_exit_frame": 79
+        },
+        "trace_sha256": "4034f1a35c9595bfe649902c12ca1b1f8e978a2f8d1d7de56bf34a730c5da78e"
+      },
+      "abi": {
+        "passed": true,
+        "frames": 80,
+        "details": {
+          "precondition": "clean boot, 80 rightward idle frames",
+          "eating_frame": 15,
+          "segment_counts": [
+            4,
+            5
+          ],
+          "last_legal_head_x": 39,
+          "wall_exit_frame": 79
+        },
+        "trace_sha256": "4034f1a35c9595bfe649902c12ca1b1f8e978a2f8d1d7de56bf34a730c5da78e"
+      },
+      "trace_agreement": true
+    },
+    "flappy_bird": {
+      "original": {
+        "passed": true,
+        "frames": 65,
+        "details": {
+          "precondition": "clean boot and rising-edge action",
+          "velocities": [
+            -525,
+            -515,
+            -492
+          ],
+          "reset_frame": 64,
+          "bird_y_before_reset": 83,
+          "bird_y_after_reset": 52
+        },
+        "trace_sha256": "43d61a1ba37f979a57c68313560804c479c6848f249e94950a0a1481aec95a3a"
+      },
+      "abi": {
+        "passed": true,
+        "frames": 65,
+        "details": {
+          "precondition": "clean boot and rising-edge action",
+          "velocities": [
+            -525,
+            -515,
+            -492
+          ],
+          "reset_frame": 64,
+          "bird_y_before_reset": 83,
+          "bird_y_after_reset": 52
+        },
+        "trace_sha256": "43d61a1ba37f979a57c68313560804c479c6848f249e94950a0a1481aec95a3a"
+      },
+      "trace_agreement": true
+    },
+    "falling_sand": {
+      "original": {
+        "passed": true,
+        "frames": 54,
+        "details": {
+          "precondition": "clean boot, move right twice, deposit once, then idle",
+          "brush": [
+            42,
+            10
+          ],
+          "first_grain_row": 11,
+          "settled_row": 59,
+          "retained_frames": 3
+        },
+        "trace_sha256": "b1796f38b1d2490aad4c25a461a03e27816ceeeb49f522500227d196e2dbcd3e"
+      },
+      "abi": {
+        "passed": true,
+        "frames": 54,
+        "details": {
+          "precondition": "clean boot, move right twice, deposit once, then idle",
+          "brush": [
+            42,
+            10
+          ],
+          "first_grain_row": 11,
+          "settled_row": 59,
+          "retained_frames": 3
+        },
+        "trace_sha256": "b1796f38b1d2490aad4c25a461a03e27816ceeeb49f522500227d196e2dbcd3e"
+      },
+      "trace_agreement": true
+    },
+    "mandelbrot": {
+      "original": {
+        "passed": true,
+        "frames": 4,
+        "details": {
+          "precondition": "clean boot, right, up, then left+down",
+          "frame_origins": [
+            [
+              -2048,
+              -1200
+            ],
+            [
+              -2008,
+              -1200
+            ],
+            [
+              -2008,
+              -1240
+            ],
+            [
+              -2048,
+              -1200
+            ]
+          ],
+          "compared_pixels": 76800,
+          "iteration_cap": 32,
+          "fixed_point_scale": 1024
+        },
+        "trace_sha256": "b3124c13e9077382ce3b4c161ddab4c4e49f05e1b5835aea03115c68e99361b1"
+      },
+      "abi": {
+        "passed": true,
+        "frames": 4,
+        "details": {
+          "precondition": "clean boot, right, up, then left+down",
+          "frame_origins": [
+            [
+              -2048,
+              -1200
+            ],
+            [
+              -2008,
+              -1200
+            ],
+            [
+              -2008,
+              -1240
+            ],
+            [
+              -2048,
+              -1200
+            ]
+          ],
+          "compared_pixels": 76800,
+          "iteration_cap": 32,
+          "fixed_point_scale": 1024
+        },
+        "trace_sha256": "b3124c13e9077382ce3b4c161ddab4c4e49f05e1b5835aea03115c68e99361b1"
+      },
+      "trace_agreement": true
+    }
+  },
+  "generations": {
+    "arkanoid": {
+      "request": "arkanoid",
+      "completion_tokens": 1244,
+      "hit_token_limit": false,
+      "source_sha256": "e41a7407e392d1a3619e80250fab408657ed1ffa895c5b97979ca18697cf7eef",
+      "final_source_line": "ret",
+      "unrolled_arena_constant_stores": 8,
+      "exact_upstream_source": "arkanoid",
+      "original": {
+        "assembled": true,
+        "passed": true,
+        "frames": 4,
+        "details": {
+          "precondition": "seeded ball trajectories after normal first frame",
+          "bricks_before": 50,
+          "bricks_after": 49,
+          "paddle_hit_vy": -512,
+          "paddle_miss_vy": 512
+        },
+        "trace_sha256": "ba334008e0f8db57e2e897ef27b07c0fe8797777a671fd2c7a642e823e2ee6ad"
+      },
+      "abi": {
+        "assembled": true,
+        "passed": true,
+        "frames": 4,
+        "details": {
+          "precondition": "seeded ball trajectories after normal first frame",
+          "bricks_before": 50,
+          "bricks_after": 49,
+          "paddle_hit_vy": -512,
+          "paddle_miss_vy": 512
+        },
+        "trace_sha256": "ba334008e0f8db57e2e897ef27b07c0fe8797777a671fd2c7a642e823e2ee6ad"
+      }
+    },
+    "flappy": {
+      "request": "flappy bird",
+      "completion_tokens": 1596,
+      "hit_token_limit": false,
+      "source_sha256": "65c66b5663f4de41713b3a9590db6527da6dd330c5594af0efff52e70b14d8e0",
+      "final_source_line": "ret",
+      "unrolled_arena_constant_stores": 7,
+      "exact_upstream_source": "flappy_bird",
+      "original": {
+        "assembled": true,
+        "passed": true,
+        "frames": 65,
+        "details": {
+          "precondition": "clean boot and rising-edge action",
+          "velocities": [
+            -525,
+            -515,
+            -492
+          ],
+          "reset_frame": 64,
+          "bird_y_before_reset": 83,
+          "bird_y_after_reset": 52
+        },
+        "trace_sha256": "43d61a1ba37f979a57c68313560804c479c6848f249e94950a0a1481aec95a3a"
+      },
+      "abi": {
+        "assembled": true,
+        "passed": true,
+        "frames": 65,
+        "details": {
+          "precondition": "clean boot and rising-edge action",
+          "velocities": [
+            -525,
+            -515,
+            -492
+          ],
+          "reset_frame": 64,
+          "bird_y_before_reset": 83,
+          "bird_y_after_reset": 52
+        },
+        "trace_sha256": "43d61a1ba37f979a57c68313560804c479c6848f249e94950a0a1481aec95a3a"
+      }
+    },
+    "lamp": {
+      "request": "Display a solid blue screen while Action is held down, otherwise a solid red screen.",
+      "completion_tokens": 2048,
+      "hit_token_limit": true,
+      "source_sha256": "20712d29394f658307c048ddd24cdf3bb257ab0ae7b6649d016b50c0c664b842",
+      "final_source_line": "mov dword",
+      "unrolled_arena_constant_stores": 184,
+      "exact_upstream_source": null,
+      "original": {
+        "passed": false,
+        "assembled": false,
+        "frames": 0,
+        "error": "line 188: invalid operand"
+      },
+      "abi": {
+        "passed": false,
+        "assembled": false,
+        "frames": 0,
+        "error": "line 3: unknown label ready"
+      }
+    },
+    "meter": {
+      "request": "Start with a black screen. Each frame Right is held increase a persistent white horizontal bar by one pixel, up to 160. Fill the full height of the screen with the bar.",
+      "completion_tokens": 2048,
+      "hit_token_limit": true,
+      "source_sha256": "074596c6d60aebc77aa4d678105cf0b87971f61b099c7c3e10389a2f5cc94ffc",
+      "final_source_line": "mov dword",
+      "unrolled_arena_constant_stores": 184,
+      "exact_upstream_source": null,
+      "original": {
+        "passed": false,
+        "assembled": false,
+        "frames": 0,
+        "error": "line 188: invalid operand"
+      },
+      "abi": {
+        "passed": false,
+        "assembled": false,
+        "frames": 0,
+        "error": "line 3: unknown label main"
+      }
+    },
+    "paddle": {
+      "request": "Build a brick breaker with a moving ball, destructible bricks and a paddle that follows left and right.",
+      "completion_tokens": 2048,
+      "hit_token_limit": true,
+      "source_sha256": "f75f8b3ba84cd7a22664e111d07374531c0400766da2d64dd0eb5f9bf1f5f18a",
+      "final_source_line": "mov d",
+      "unrolled_arena_constant_stores": 184,
+      "exact_upstream_source": null,
+      "original": {
+        "passed": false,
+        "assembled": false,
+        "frames": 0,
+        "error": "line 188: invalid operand"
+      },
+      "abi": {
+        "passed": false,
+        "assembled": false,
+        "frames": 0,
+        "error": "line 3: unknown label main"
+      }
+    },
+    "snow": {
+      "request": "Falling white/cyan snow on 160x120 accumulating at bottom. Left/Right blows wind, Action triggers blizzard.",
+      "completion_tokens": 2048,
+      "hit_token_limit": true,
+      "source_sha256": "074596c6d60aebc77aa4d678105cf0b87971f61b099c7c3e10389a2f5cc94ffc",
+      "final_source_line": "mov dword",
+      "unrolled_arena_constant_stores": 184,
+      "exact_upstream_source": null,
+      "original": {
+        "passed": false,
+        "assembled": false,
+        "frames": 0,
+        "error": "line 188: invalid operand"
+      },
+      "abi": {
+        "passed": false,
+        "assembled": false,
+        "frames": 0,
+        "error": "line 3: unknown label main"
+      }
+    }
+  }
+}

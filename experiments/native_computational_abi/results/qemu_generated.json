@@ -1,0 +1,288 @@
+{
+  "kernel_sha256": "c400e3a87bf6e9f4f5a6b4889b6533f47c6b3790fd999f8ac246bba0cf09731f",
+  "qemu": "QEMU emulator version 11.1.1",
+  "accelerator": "tcg",
+  "backend": "published x86-64 kernel eval160 vs Unicorn Reflex x86-64",
+  "tapes": {
+    "idle": [
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0
+    ],
+    "active": [
+      2,
+      2,
+      16,
+      4,
+      0,
+      1,
+      8,
+      2
+    ]
+  },
+  "applications": {
+    "arkanoid": {
+      "source_sha256": "e41a7407e392d1a3619e80250fab408657ed1ffa895c5b97979ca18697cf7eef",
+      "tapes": {
+        "idle": {
+          "os": {
+            "response": "EVAL_OK insns=177 bytes=755 frames=8 exit=0 h0=7B0D91F5814381CC h15=0000000000000000 h30=0000000000000000 hlast=C20350806E777B94 nonbg0=19200 nonbg_last=19200 colors=8 diff015=0 diff1530=0 diff30last=18 ms=1",
+            "fields": {
+              "insns": "177",
+              "bytes": "755",
+              "frames": "8",
+              "exit": "0",
+              "h0": "7B0D91F5814381CC",
+              "h15": "0000000000000000",
+              "h30": "0000000000000000",
+              "hlast": "C20350806E777B94",
+              "nonbg0": "19200",
+              "nonbg_last": "19200",
+              "colors": "8",
+              "diff015": "0",
+              "diff1530": "0",
+              "diff30last": "18",
+              "ms": "1"
+            },
+            "ok": true,
+            "boot_s": 0.11218370898859575,
+            "serial_eval_s": 0.03312741604167968
+          },
+          "abi": {
+            "h0": "7B0D91F5814381CC",
+            "hlast": "C20350806E777B94",
+            "frames": 8,
+            "early_exit": 0
+          },
+          "matches": true
+        },
+        "active": {
+          "os": {
+            "response": "EVAL_OK insns=177 bytes=755 frames=8 exit=0 h0=C73EB3D4B829764C h15=0000000000000000 h30=0000000000000000 hlast=2F43F36B9446BB94 nonbg0=19200 nonbg_last=19200 colors=8 diff015=0 diff1530=0 diff30last=42 ms=1",
+            "fields": {
+              "insns": "177",
+              "bytes": "755",
+              "frames": "8",
+              "exit": "0",
+              "h0": "C73EB3D4B829764C",
+              "h15": "0000000000000000",
+              "h30": "0000000000000000",
+              "hlast": "2F43F36B9446BB94",
+              "nonbg0": "19200",
+              "nonbg_last": "19200",
+              "colors": "8",
+              "diff015": "0",
+              "diff1530": "0",
+              "diff30last": "42",
+              "ms": "1"
+            },
+            "ok": true,
+            "boot_s": 0.1047082080040127,
+            "serial_eval_s": 0.03281745803542435
+          },
+          "abi": {
+            "h0": "C73EB3D4B829764C",
+            "hlast": "2F43F36B9446BB94",
+            "frames": 8,
+            "early_exit": 0
+          },
+          "matches": true
+        }
+      }
+    },
+    "flappy": {
+      "source_sha256": "65c66b5663f4de41713b3a9590db6527da6dd330c5594af0efff52e70b14d8e0",
+      "tapes": {
+        "idle": {
+          "os": {
+            "response": "EVAL_OK insns=230 bytes=1074 frames=8 exit=0 h0=34D4E36DC1267597 h15=0000000000000000 h30=0000000000000000 hlast=8AC9291B17EB8ECF nonbg0=19200 nonbg_last=19200 colors=19 diff015=0 diff1530=0 diff30last=1679 ms=2",
+            "fields": {
+              "insns": "230",
+              "bytes": "1074",
+              "frames": "8",
+              "exit": "0",
+              "h0": "34D4E36DC1267597",
+              "h15": "0000000000000000",
+              "h30": "0000000000000000",
+              "hlast": "8AC9291B17EB8ECF",
+              "nonbg0": "19200",
+              "nonbg_last": "19200",
+              "colors": "19",
+              "diff015": "0",
+              "diff1530": "0",
+              "diff30last": "1679",
+              "ms": "2"
+            },
+            "ok": true,
+            "boot_s": 0.09996925003360957,
+            "serial_eval_s": 0.041246957960538566
+          },
+          "abi": {
+            "h0": "34D4E36DC1267597",
+            "hlast": "8AC9291B17EB8ECF",
+            "frames": 8,
+            "early_exit": 0
+          },
+          "matches": true
+        },
+        "active": {
+          "os": {
+            "response": "EVAL_OK insns=230 bytes=1074 frames=8 exit=0 h0=34D4E36DC1267597 h15=0000000000000000 h30=0000000000000000 hlast=858EC07D940B784F nonbg0=19200 nonbg_last=19200 colors=19 diff015=0 diff1530=0 diff30last=1756 ms=2",
+            "fields": {
+              "insns": "230",
+              "bytes": "1074",
+              "frames": "8",
+              "exit": "0",
+              "h0": "34D4E36DC1267597",
+              "h15": "0000000000000000",
+              "h30": "0000000000000000",
+              "hlast": "858EC07D940B784F",
+              "nonbg0": "19200",
+              "nonbg_last": "19200",
+              "colors": "19",
+              "diff015": "0",
+              "diff1530": "0",
+              "diff30last": "1756",
+              "ms": "2"
+            },
+            "ok": true,
+            "boot_s": 0.09857387497322634,
+            "serial_eval_s": 0.04136199998902157
+          },
+          "abi": {
+            "h0": "34D4E36DC1267597",
+            "hlast": "858EC07D940B784F",
+            "frames": 8,
+            "early_exit": 0
+          },
+          "matches": true
+        }
+      }
+    },
+    "lamp": {
+      "source_sha256": "20712d29394f658307c048ddd24cdf3bb257ab0ae7b6649d016b50c0c664b842",
+      "tapes": {
+        "idle": {
+          "os": {
+            "response": "EVAL_ERR asm line=188 msg=invalid operand",
+            "fields": {
+              "line": "188",
+              "msg": "invalid"
+            },
+            "ok": false,
+            "boot_s": 0.09955945803085342,
+            "serial_eval_s": 0.04947345796972513
+          }
+        },
+        "active": {
+          "os": {
+            "response": "EVAL_ERR asm line=188 msg=invalid operand",
+            "fields": {
+              "line": "188",
+              "msg": "invalid"
+            },
+            "ok": false,
+            "boot_s": 0.09929637500317767,
+            "serial_eval_s": 0.04988975002197549
+          }
+        }
+      },
+      "abi_compile_error": "line 3: unknown label ready"
+    },
+    "meter": {
+      "source_sha256": "074596c6d60aebc77aa4d678105cf0b87971f61b099c7c3e10389a2f5cc94ffc",
+      "tapes": {
+        "idle": {
+          "os": {
+            "response": "EVAL_ERR asm line=188 msg=invalid operand",
+            "fields": {
+              "line": "188",
+              "msg": "invalid"
+            },
+            "ok": false,
+            "boot_s": 0.09820729098282754,
+            "serial_eval_s": 0.04986112500773743
+          }
+        },
+        "active": {
+          "os": {
+            "response": "EVAL_ERR asm line=188 msg=invalid operand",
+            "fields": {
+              "line": "188",
+              "msg": "invalid"
+            },
+            "ok": false,
+            "boot_s": 0.09918299998389557,
+            "serial_eval_s": 0.049451083003077656
+          }
+        }
+      },
+      "abi_compile_error": "line 3: unknown label main"
+    },
+    "paddle": {
+      "source_sha256": "f75f8b3ba84cd7a22664e111d07374531c0400766da2d64dd0eb5f9bf1f5f18a",
+      "tapes": {
+        "idle": {
+          "os": {
+            "response": "EVAL_ERR asm line=188 msg=invalid operand",
+            "fields": {
+              "line": "188",
+              "msg": "invalid"
+            },
+            "ok": false,
+            "boot_s": 0.09879254101542756,
+            "serial_eval_s": 0.04987820895621553
+          }
+        },
+        "active": {
+          "os": {
+            "response": "EVAL_ERR asm line=188 msg=invalid operand",
+            "fields": {
+              "line": "188",
+              "msg": "invalid"
+            },
+            "ok": false,
+            "boot_s": 0.09830008295830339,
+            "serial_eval_s": 0.04991387500194833
+          }
+        }
+      },
+      "abi_compile_error": "line 3: unknown label main"
+    },
+    "snow": {
+      "source_sha256": "074596c6d60aebc77aa4d678105cf0b87971f61b099c7c3e10389a2f5cc94ffc",
+      "tapes": {
+        "idle": {
+          "os": {
+            "response": "EVAL_ERR asm line=188 msg=invalid operand",
+            "fields": {
+              "line": "188",
+              "msg": "invalid"
+            },
+            "ok": false,
+            "boot_s": 0.09924512502038851,
+            "serial_eval_s": 0.04970845801290125
+          }
+        },
+        "active": {
+          "os": {
+            "response": "EVAL_ERR asm line=188 msg=invalid operand",
+            "fields": {
+              "line": "188",
+              "msg": "invalid"
+            },
+            "ok": false,
+            "boot_s": 0.0984894159482792,
+            "serial_eval_s": 0.04949775000568479
+          }
+        }
+      },
+      "abi_compile_error": "line 3: unknown label main"
+    }
+  }
+}

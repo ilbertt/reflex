@@ -1,0 +1,375 @@
+{
+  "kernel_sha256": "c400e3a87bf6e9f4f5a6b4889b6533f47c6b3790fd999f8ac246bba0cf09731f",
+  "qemu": "QEMU emulator version 11.1.1",
+  "accelerator": "tcg",
+  "backend": "published x86-64 kernel eval160 vs Unicorn Reflex x86-64",
+  "tapes": {
+    "idle": [
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0
+    ],
+    "active": [
+      2,
+      2,
+      16,
+      4,
+      0,
+      1,
+      8,
+      2
+    ]
+  },
+  "applications": {
+    "arkanoid": {
+      "source_sha256": "e41a7407e392d1a3619e80250fab408657ed1ffa895c5b97979ca18697cf7eef",
+      "tapes": {
+        "idle": {
+          "os": {
+            "response": "EVAL_OK insns=177 bytes=755 frames=8 exit=0 h0=7B0D91F5814381CC h15=0000000000000000 h30=0000000000000000 hlast=C20350806E777B94 nonbg0=19200 nonbg_last=19200 colors=8 diff015=0 diff1530=0 diff30last=18 ms=1",
+            "fields": {
+              "insns": "177",
+              "bytes": "755",
+              "frames": "8",
+              "exit": "0",
+              "h0": "7B0D91F5814381CC",
+              "h15": "0000000000000000",
+              "h30": "0000000000000000",
+              "hlast": "C20350806E777B94",
+              "nonbg0": "19200",
+              "nonbg_last": "19200",
+              "colors": "8",
+              "diff015": "0",
+              "diff1530": "0",
+              "diff30last": "18",
+              "ms": "1"
+            },
+            "ok": true,
+            "boot_s": 0.11106983403442428,
+            "serial_eval_s": 0.02859662496484816
+          },
+          "abi": {
+            "h0": "7B0D91F5814381CC",
+            "hlast": "C20350806E777B94",
+            "frames": 8,
+            "early_exit": 0
+          },
+          "matches": true
+        },
+        "active": {
+          "os": {
+            "response": "EVAL_OK insns=177 bytes=755 frames=8 exit=0 h0=C73EB3D4B829764C h15=0000000000000000 h30=0000000000000000 hlast=2F43F36B9446BB94 nonbg0=19200 nonbg_last=19200 colors=8 diff015=0 diff1530=0 diff30last=42 ms=1",
+            "fields": {
+              "insns": "177",
+              "bytes": "755",
+              "frames": "8",
+              "exit": "0",
+              "h0": "C73EB3D4B829764C",
+              "h15": "0000000000000000",
+              "h30": "0000000000000000",
+              "hlast": "2F43F36B9446BB94",
+              "nonbg0": "19200",
+              "nonbg_last": "19200",
+              "colors": "8",
+              "diff015": "0",
+              "diff1530": "0",
+              "diff30last": "42",
+              "ms": "1"
+            },
+            "ok": true,
+            "boot_s": 0.10288862499874085,
+            "serial_eval_s": 0.028235416975803673
+          },
+          "abi": {
+            "h0": "C73EB3D4B829764C",
+            "hlast": "2F43F36B9446BB94",
+            "frames": 8,
+            "early_exit": 0
+          },
+          "matches": true
+        }
+      }
+    },
+    "falling_sand": {
+      "source_sha256": "206a915d93b915b925ad8336c5c0ce6832b2addf0d78067bc7f591ae0fcc5f4c",
+      "tapes": {
+        "idle": {
+          "os": {
+            "response": "EVAL_OK insns=117 bytes=552 frames=8 exit=0 h0=F6408029030EE531 h15=0000000000000000 h30=0000000000000000 hlast=13A476F39AE23D31 nonbg0=19200 nonbg_last=19200 colors=5 diff015=0 diff1530=0 diff30last=24 ms=1",
+            "fields": {
+              "insns": "117",
+              "bytes": "552",
+              "frames": "8",
+              "exit": "0",
+              "h0": "F6408029030EE531",
+              "h15": "0000000000000000",
+              "h30": "0000000000000000",
+              "hlast": "13A476F39AE23D31",
+              "nonbg0": "19200",
+              "nonbg_last": "19200",
+              "colors": "5",
+              "diff015": "0",
+              "diff1530": "0",
+              "diff30last": "24",
+              "ms": "1"
+            },
+            "ok": true,
+            "boot_s": 0.10168487497139722,
+            "serial_eval_s": 0.020394292019773275
+          },
+          "abi": {
+            "h0": "F6408029030EE531",
+            "hlast": "13A476F39AE23D31",
+            "frames": 8,
+            "early_exit": 0
+          },
+          "matches": true
+        },
+        "active": {
+          "os": {
+            "response": "EVAL_OK insns=117 bytes=552 frames=8 exit=0 h0=B2622C71862C6291 h15=0000000000000000 h30=0000000000000000 hlast=69C1C7D2877FFD31 nonbg0=19200 nonbg_last=19200 colors=5 diff015=0 diff1530=0 diff30last=36 ms=1",
+            "fields": {
+              "insns": "117",
+              "bytes": "552",
+              "frames": "8",
+              "exit": "0",
+              "h0": "B2622C71862C6291",
+              "h15": "0000000000000000",
+              "h30": "0000000000000000",
+              "hlast": "69C1C7D2877FFD31",
+              "nonbg0": "19200",
+              "nonbg_last": "19200",
+              "colors": "5",
+              "diff015": "0",
+              "diff1530": "0",
+              "diff30last": "36",
+              "ms": "1"
+            },
+            "ok": true,
+            "boot_s": 0.10303254099562764,
+            "serial_eval_s": 0.02071854198584333
+          },
+          "abi": {
+            "h0": "B2622C71862C6291",
+            "hlast": "69C1C7D2877FFD31",
+            "frames": 8,
+            "early_exit": 0
+          },
+          "matches": true
+        }
+      }
+    },
+    "flappy_bird": {
+      "source_sha256": "65c66b5663f4de41713b3a9590db6527da6dd330c5594af0efff52e70b14d8e0",
+      "tapes": {
+        "idle": {
+          "os": {
+            "response": "EVAL_OK insns=230 bytes=1074 frames=8 exit=0 h0=34D4E36DC1267597 h15=0000000000000000 h30=0000000000000000 hlast=8AC9291B17EB8ECF nonbg0=19200 nonbg_last=19200 colors=19 diff015=0 diff1530=0 diff30last=1679 ms=2",
+            "fields": {
+              "insns": "230",
+              "bytes": "1074",
+              "frames": "8",
+              "exit": "0",
+              "h0": "34D4E36DC1267597",
+              "h15": "0000000000000000",
+              "h30": "0000000000000000",
+              "hlast": "8AC9291B17EB8ECF",
+              "nonbg0": "19200",
+              "nonbg_last": "19200",
+              "colors": "19",
+              "diff015": "0",
+              "diff1530": "0",
+              "diff30last": "1679",
+              "ms": "2"
+            },
+            "ok": true,
+            "boot_s": 0.1015625,
+            "serial_eval_s": 0.0359184579574503
+          },
+          "abi": {
+            "h0": "34D4E36DC1267597",
+            "hlast": "8AC9291B17EB8ECF",
+            "frames": 8,
+            "early_exit": 0
+          },
+          "matches": true
+        },
+        "active": {
+          "os": {
+            "response": "EVAL_OK insns=230 bytes=1074 frames=8 exit=0 h0=34D4E36DC1267597 h15=0000000000000000 h30=0000000000000000 hlast=858EC07D940B784F nonbg0=19200 nonbg_last=19200 colors=19 diff015=0 diff1530=0 diff30last=1756 ms=2",
+            "fields": {
+              "insns": "230",
+              "bytes": "1074",
+              "frames": "8",
+              "exit": "0",
+              "h0": "34D4E36DC1267597",
+              "h15": "0000000000000000",
+              "h30": "0000000000000000",
+              "hlast": "858EC07D940B784F",
+              "nonbg0": "19200",
+              "nonbg_last": "19200",
+              "colors": "19",
+              "diff015": "0",
+              "diff1530": "0",
+              "diff30last": "1756",
+              "ms": "2"
+            },
+            "ok": true,
+            "boot_s": 0.11145737499464303,
+            "serial_eval_s": 0.036119791970122606
+          },
+          "abi": {
+            "h0": "34D4E36DC1267597",
+            "hlast": "858EC07D940B784F",
+            "frames": 8,
+            "early_exit": 0
+          },
+          "matches": true
+        }
+      }
+    },
+    "mandelbrot": {
+      "source_sha256": "7492fd004f32cefc805632b6ca5f36c10bdbbf0157c9ab1fab9bbbb712f1b941",
+      "tapes": {
+        "idle": {
+          "os": {
+            "response": "EVAL_OK insns=63 bytes=267 frames=8 exit=0 h0=6D5628E97CB6A654 h15=0000000000000000 h30=0000000000000000 hlast=6D5628E97CB6A654 nonbg0=14875 nonbg_last=14875 colors=31 diff015=0 diff1530=0 diff30last=0 ms=11",
+            "fields": {
+              "insns": "63",
+              "bytes": "267",
+              "frames": "8",
+              "exit": "0",
+              "h0": "6D5628E97CB6A654",
+              "h15": "0000000000000000",
+              "h30": "0000000000000000",
+              "hlast": "6D5628E97CB6A654",
+              "nonbg0": "14875",
+              "nonbg_last": "14875",
+              "colors": "31",
+              "diff015": "0",
+              "diff1530": "0",
+              "diff30last": "0",
+              "ms": "11"
+            },
+            "ok": true,
+            "boot_s": 0.10695908399065956,
+            "serial_eval_s": 0.02275387500412762
+          },
+          "abi": {
+            "h0": "6D5628E97CB6A654",
+            "hlast": "6D5628E97CB6A654",
+            "frames": 8,
+            "early_exit": 0
+          },
+          "matches": true
+        },
+        "active": {
+          "os": {
+            "response": "EVAL_OK insns=63 bytes=267 frames=8 exit=0 h0=0E492E24099B813D h15=0000000000000000 h30=0000000000000000 hlast=3405C5735FFC4BE3 nonbg0=14877 nonbg_last=14879 colors=31 diff015=0 diff1530=0 diff30last=4361 ms=12",
+            "fields": {
+              "insns": "63",
+              "bytes": "267",
+              "frames": "8",
+              "exit": "0",
+              "h0": "0E492E24099B813D",
+              "h15": "0000000000000000",
+              "h30": "0000000000000000",
+              "hlast": "3405C5735FFC4BE3",
+              "nonbg0": "14877",
+              "nonbg_last": "14879",
+              "colors": "31",
+              "diff015": "0",
+              "diff1530": "0",
+              "diff30last": "4361",
+              "ms": "12"
+            },
+            "ok": true,
+            "boot_s": 0.10842262499500066,
+            "serial_eval_s": 0.023617541999556124
+          },
+          "abi": {
+            "h0": "0E492E24099B813D",
+            "hlast": "3405C5735FFC4BE3",
+            "frames": 8,
+            "early_exit": 0
+          },
+          "matches": true
+        }
+      }
+    },
+    "snake": {
+      "source_sha256": "f0cdf50a4289313d95a3ad885a7d5f4a4fb0b17cf69d99e6de702f9a24e3314e",
+      "tapes": {
+        "idle": {
+          "os": {
+            "response": "EVAL_OK insns=148 bytes=681 frames=8 exit=0 h0=1FF7F3337FCAC755 h15=0000000000000000 h30=0000000000000000 hlast=78A91B702AAD1855 nonbg0=19200 nonbg_last=19200 colors=4 diff015=0 diff1530=0 diff30last=80 ms=1",
+            "fields": {
+              "insns": "148",
+              "bytes": "681",
+              "frames": "8",
+              "exit": "0",
+              "h0": "1FF7F3337FCAC755",
+              "h15": "0000000000000000",
+              "h30": "0000000000000000",
+              "hlast": "78A91B702AAD1855",
+              "nonbg0": "19200",
+              "nonbg_last": "19200",
+              "colors": "4",
+              "diff015": "0",
+              "diff1530": "0",
+              "diff30last": "80",
+              "ms": "1"
+            },
+            "ok": true,
+            "boot_s": 0.10746795800514519,
+            "serial_eval_s": 0.025718582968693227
+          },
+          "abi": {
+            "h0": "1FF7F3337FCAC755",
+            "hlast": "78A91B702AAD1855",
+            "frames": 8,
+            "early_exit": 0
+          },
+          "matches": true
+        },
+        "active": {
+          "os": {
+            "response": "EVAL_OK insns=148 bytes=681 frames=8 exit=0 h0=1FF7F3337FCAC755 h15=0000000000000000 h30=0000000000000000 hlast=DACE857FF9917E15 nonbg0=19200 nonbg_last=19200 colors=4 diff015=0 diff1530=0 diff30last=80 ms=1",
+            "fields": {
+              "insns": "148",
+              "bytes": "681",
+              "frames": "8",
+              "exit": "0",
+              "h0": "1FF7F3337FCAC755",
+              "h15": "0000000000000000",
+              "h30": "0000000000000000",
+              "hlast": "DACE857FF9917E15",
+              "nonbg0": "19200",
+              "nonbg_last": "19200",
+              "colors": "4",
+              "diff015": "0",
+              "diff1530": "0",
+              "diff30last": "80",
+              "ms": "1"
+            },
+            "ok": true,
+            "boot_s": 0.10739662504056469,
+            "serial_eval_s": 0.025791458960156888
+          },
+          "abi": {
+            "h0": "1FF7F3337FCAC755",
+            "hlast": "DACE857FF9917E15",
+            "frames": 8,
+            "early_exit": 0
+          },
+          "matches": true
+        }
+      }
+    }
+  }
+}

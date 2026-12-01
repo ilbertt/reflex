@@ -1,0 +1,22 @@
+{
+  "name": "reflex-abi-baseline-dec01",
+  "image": "runpod/pytorch:1.0.2-cu1281-torch280-ubuntu2404",
+  "disk": 25,
+  "cloud": "SECURE",
+  "gpu": {
+    "id": "NVIDIA RTX PRO 4500 Blackwell",
+    "count": 1,
+    "minCudaVersion": "12.8"
+  },
+  "mounts": {
+    "persistent": {
+      "path": "/workspace",
+      "size": 10
+    }
+  },
+  "ports": [
+    "22/tcp"
+  ],
+  "startSsh": true,
+  "startJupyter": false
+}

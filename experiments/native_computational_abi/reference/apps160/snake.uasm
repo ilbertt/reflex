@@ -1,0 +1,165 @@
+mov rbp,0x10100000
+cmp dword [rbp],0
+jnz a
+mov dword [rbp],1
+mov dword [rbp+4],3
+mov dword [rbp+12],1
+mov dword [rbp+20],1
+mov dword [rbp+28],24
+mov dword [rbp+32],15
+mov dword [rbp+36],19088743
+mov dword [rbp+64],3857
+mov dword [rbp+68],3858
+mov dword [rbp+72],3859
+mov dword [rbp+76],3860
+a:
+test r13d,1
+jz b
+cmp dword [rbp+12],1
+je b
+mov dword [rbp+20],-1
+mov dword [rbp+24],0
+b:
+test r13d,2
+jz c
+cmp dword [rbp+12],-1
+je c
+mov dword [rbp+20],1
+mov dword [rbp+24],0
+c:
+test r13d,4
+jz d
+cmp dword [rbp+16],1
+je d
+mov dword [rbp+20],0
+mov dword [rbp+24],-1
+d:
+test r13d,8
+jz tk
+cmp dword [rbp+16],-1
+je tk
+mov dword [rbp+20],0
+mov dword [rbp+24],1
+tk:
+inc dword [rbp+40]
+test dword [rbp+40],3
+jnz drw
+mov eax,[rbp+20]
+mov [rbp+12],eax
+mov ebx,[rbp+24]
+mov [rbp+16],ebx
+mov ecx,[rbp+4]
+mov edx,[rbp+rcx*4+64]
+mov r8d,edx
+and r8d,255
+add r8d,eax
+mov r9d,edx
+shr r9d,8
+add r9d,ebx
+cmp r8d,0
+jl die
+cmp r8d,40
+jge die
+cmp r9d,0
+jl die
+cmp r9d,30
+jge die
+mov r10d,r9d
+shl r10d,8
+or r10d,r8d
+mov eax,[rbp+8]
+mov ebx,[rbp+4]
+sc:
+cmp [rbp+rax*4+64],r10d
+je die
+cmp eax,ebx
+je ok
+inc eax
+and eax,1023
+jmp sc
+ok:
+mov eax,[rbp+4]
+inc eax
+and eax,1023
+mov [rbp+4],eax
+mov [rbp+rax*4+64],r10d
+cmp r8d,[rbp+28]
+jne mt
+cmp r9d,[rbp+32]
+jne mt
+mov eax,[rbp+36]
+imul eax,eax,1103515245
+add eax,12345
+mov [rbp+36],eax
+mov ecx,eax
+shr ecx,16
+and ecx,31
+add ecx,4
+mov [rbp+28],ecx
+shr eax,8
+and eax,15
+add eax,6
+mov [rbp+32],eax
+jmp drw
+mt:
+mov eax,[rbp+8]
+inc eax
+and eax,1023
+mov [rbp+8],eax
+drw:
+mov rdi,r15
+xor ecx,ecx
+clr:
+cmp ecx,19200
+jae df
+mov dword [rdi+rcx*4],0x101820
+inc ecx
+jmp clr
+df:
+mov r8d,[rbp+28]
+mov r9d,[rbp+32]
+mov edx,0xFF4433
+call dt
+mov ebx,[rbp+8]
+mov esi,[rbp+4]
+sl:
+mov eax,[rbp+rbx*4+64]
+mov r8d,eax
+and r8d,255
+mov r9d,eax
+shr r9d,8
+mov edx,0x33DD66
+cmp ebx,esi
+jne sd
+mov edx,0xAAFF44
+sd:
+call dt
+cmp ebx,esi
+je fin
+inc ebx
+and ebx,1023
+jmp sl
+fin:
+xor eax,eax
+jmp exit
+die:
+mov eax,1
+jmp exit
+dt:
+mov eax,r9d
+shl eax,2
+imul rax,r14
+mov ecx,r8d
+shl ecx,2
+lea rdi,[r15+rax]
+lea rdi,[rdi+rcx*4]
+mov ecx,4
+dy:
+mov [rdi],edx
+mov [rdi+4],edx
+mov [rdi+8],edx
+mov [rdi+12],edx
+add rdi,r14
+dec ecx
+jnz dy
+ret

@@ -1,0 +1,16 @@
+{
+  "abi_error": "line 3: unknown label main",
+  "assembly_error": "line 188: invalid operand",
+  "assembly_ok": false,
+  "binary_equivalent": false,
+  "execution_ok": false,
+  "family": "meter",
+  "functional_pass": false,
+  "generation": "results/generations/meter.json",
+  "id": "generated_meter",
+  "origin": "model",
+  "request": "Start with a black screen. Each frame Right is held increase a persistent white horizontal bar by one pixel, up to 160. Fill the full height of the screen with the bar.",
+  "source_bytes": 4074,
+  "source_sha256": "074596c6d60aebc77aa4d678105cf0b87971f61b099c7c3e10389a2f5cc94ffc",
+  "source_tokens": 2049
+}

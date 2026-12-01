@@ -1,0 +1,152 @@
+{
+  "abi": {
+    "active": {
+      "arena_sha256": "de2f256064a0af797747c2b97505dc0b9f3df0de4f489eac731c23ae9ca9cc31",
+      "first_frame_ns": 2646625,
+      "frame_hashes": [
+        "7cf8993e328f70eecfa6cc88be6883a68a5f87b6d634ac60d927a652d4951bd0",
+        "7cf8993e328f70eecfa6cc88be6883a68a5f87b6d634ac60d927a652d4951bd0",
+        "a49c3aca5a1f9ff51c3a3a281219fd5f048cdfd3de471f5a3dd7d4f0a4237368",
+        "7cf8993e328f70eecfa6cc88be6883a68a5f87b6d634ac60d927a652d4951bd0",
+        "7cf8993e328f70eecfa6cc88be6883a68a5f87b6d634ac60d927a652d4951bd0",
+        "7cf8993e328f70eecfa6cc88be6883a68a5f87b6d634ac60d927a652d4951bd0",
+        "7cf8993e328f70eecfa6cc88be6883a68a5f87b6d634ac60d927a652d4951bd0",
+        "7cf8993e328f70eecfa6cc88be6883a68a5f87b6d634ac60d927a652d4951bd0"
+      ],
+      "frame_statuses": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "framebuffer_sha256": "7cf8993e328f70eecfa6cc88be6883a68a5f87b6d634ac60d927a652d4951bd0",
+      "frames": 8,
+      "median_frame_ns": 4843646.0,
+      "oracle": true,
+      "terminal_status": 0
+    },
+    "idle": {
+      "arena_sha256": "de2f256064a0af797747c2b97505dc0b9f3df0de4f489eac731c23ae9ca9cc31",
+      "first_frame_ns": 2560500,
+      "frame_hashes": [
+        "7cf8993e328f70eecfa6cc88be6883a68a5f87b6d634ac60d927a652d4951bd0",
+        "7cf8993e328f70eecfa6cc88be6883a68a5f87b6d634ac60d927a652d4951bd0",
+        "7cf8993e328f70eecfa6cc88be6883a68a5f87b6d634ac60d927a652d4951bd0",
+        "7cf8993e328f70eecfa6cc88be6883a68a5f87b6d634ac60d927a652d4951bd0",
+        "7cf8993e328f70eecfa6cc88be6883a68a5f87b6d634ac60d927a652d4951bd0",
+        "7cf8993e328f70eecfa6cc88be6883a68a5f87b6d634ac60d927a652d4951bd0",
+        "7cf8993e328f70eecfa6cc88be6883a68a5f87b6d634ac60d927a652d4951bd0",
+        "7cf8993e328f70eecfa6cc88be6883a68a5f87b6d634ac60d927a652d4951bd0"
+      ],
+      "frame_statuses": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "framebuffer_sha256": "7cf8993e328f70eecfa6cc88be6883a68a5f87b6d634ac60d927a652d4951bd0",
+      "frames": 8,
+      "median_frame_ns": 2581249.5,
+      "oracle": true,
+      "terminal_status": 0
+    }
+  },
+  "abi_bytes": 112,
+  "abi_commands": 17,
+  "abi_decode_encode_ns": 2750,
+  "abi_decode_ns": 1459,
+  "abi_encode_ns": 1375,
+  "abi_link_ns": 166,
+  "assembly_ok": true,
+  "binary_equivalent": true,
+  "blocks": 4,
+  "encoder_process_ns": 4930833,
+  "executable_bytes": 54,
+  "execution_ok": true,
+  "family": "lamp",
+  "frame_equivalent": true,
+  "functional_pass": true,
+  "generation": null,
+  "id": "synthetic_lamp",
+  "input_reactive": true,
+  "instructions": 12,
+  "offline_conversion_ns": 83875,
+  "origin": "synthetic",
+  "original": {
+    "active": {
+      "arena_sha256": "de2f256064a0af797747c2b97505dc0b9f3df0de4f489eac731c23ae9ca9cc31",
+      "first_frame_ns": 8097542,
+      "frame_hashes": [
+        "7cf8993e328f70eecfa6cc88be6883a68a5f87b6d634ac60d927a652d4951bd0",
+        "7cf8993e328f70eecfa6cc88be6883a68a5f87b6d634ac60d927a652d4951bd0",
+        "a49c3aca5a1f9ff51c3a3a281219fd5f048cdfd3de471f5a3dd7d4f0a4237368",
+        "7cf8993e328f70eecfa6cc88be6883a68a5f87b6d634ac60d927a652d4951bd0",
+        "7cf8993e328f70eecfa6cc88be6883a68a5f87b6d634ac60d927a652d4951bd0",
+        "7cf8993e328f70eecfa6cc88be6883a68a5f87b6d634ac60d927a652d4951bd0",
+        "7cf8993e328f70eecfa6cc88be6883a68a5f87b6d634ac60d927a652d4951bd0",
+        "7cf8993e328f70eecfa6cc88be6883a68a5f87b6d634ac60d927a652d4951bd0"
+      ],
+      "frame_statuses": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "framebuffer_sha256": "7cf8993e328f70eecfa6cc88be6883a68a5f87b6d634ac60d927a652d4951bd0",
+      "frames": 8,
+      "median_frame_ns": 7726625.0,
+      "oracle": true,
+      "terminal_status": 0
+    },
+    "idle": {
+      "arena_sha256": "de2f256064a0af797747c2b97505dc0b9f3df0de4f489eac731c23ae9ca9cc31",
+      "first_frame_ns": 7677666,
+      "frame_hashes": [
+        "7cf8993e328f70eecfa6cc88be6883a68a5f87b6d634ac60d927a652d4951bd0",
+        "7cf8993e328f70eecfa6cc88be6883a68a5f87b6d634ac60d927a652d4951bd0",
+        "7cf8993e328f70eecfa6cc88be6883a68a5f87b6d634ac60d927a652d4951bd0",
+        "7cf8993e328f70eecfa6cc88be6883a68a5f87b6d634ac60d927a652d4951bd0",
+        "7cf8993e328f70eecfa6cc88be6883a68a5f87b6d634ac60d927a652d4951bd0",
+        "7cf8993e328f70eecfa6cc88be6883a68a5f87b6d634ac60d927a652d4951bd0",
+        "7cf8993e328f70eecfa6cc88be6883a68a5f87b6d634ac60d927a652d4951bd0",
+        "7cf8993e328f70eecfa6cc88be6883a68a5f87b6d634ac60d927a652d4951bd0"
+      ],
+      "frame_statuses": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "framebuffer_sha256": "7cf8993e328f70eecfa6cc88be6883a68a5f87b6d634ac60d927a652d4951bd0",
+      "frames": 8,
+      "median_frame_ns": 7490187.5,
+      "oracle": true,
+      "terminal_status": 0
+    }
+  },
+  "reference_bytes": 52,
+  "reference_instructions": 11,
+  "request": "Fill the screen in red while idle, blue while Action is down.",
+  "source_bytes": 148,
+  "source_sha256": "6ae59a05744de64a8643a7707e9d38a237fa8c4d8d51167f9f6e77af7c216078",
+  "source_tokens": 72,
+  "symbols": 53,
+  "uasm_parse_encode_link_ns": 2179208,
+  "uasm_setup_ns": 108209
+}

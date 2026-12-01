@@ -1,0 +1,152 @@
+{
+  "abi": {
+    "active": {
+      "arena_sha256": "66d475477b5ff01243de16586536f142726ad1b272a41145381d1ab938af9173",
+      "first_frame_ns": 239125,
+      "frame_hashes": [
+        "7dfa003877400d02388569070ebc7f802f565671ab1840ad98596151e63914d2",
+        "f6ee3a3fdcbf5af873507ca04f6e4c1cff4d926d1fc7e313ca886b24c5e045bb",
+        "f6ee3a3fdcbf5af873507ca04f6e4c1cff4d926d1fc7e313ca886b24c5e045bb",
+        "f6ee3a3fdcbf5af873507ca04f6e4c1cff4d926d1fc7e313ca886b24c5e045bb",
+        "f6ee3a3fdcbf5af873507ca04f6e4c1cff4d926d1fc7e313ca886b24c5e045bb",
+        "f6ee3a3fdcbf5af873507ca04f6e4c1cff4d926d1fc7e313ca886b24c5e045bb",
+        "f6ee3a3fdcbf5af873507ca04f6e4c1cff4d926d1fc7e313ca886b24c5e045bb",
+        "6edd0308a5e0a8a728543fccd04f8b7414ad0f2df85cfdd905c84ae1e76e044f"
+      ],
+      "frame_statuses": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "framebuffer_sha256": "6edd0308a5e0a8a728543fccd04f8b7414ad0f2df85cfdd905c84ae1e76e044f",
+      "frames": 8,
+      "median_frame_ns": 253354.5,
+      "oracle": true,
+      "terminal_status": 0
+    },
+    "idle": {
+      "arena_sha256": "de2f256064a0af797747c2b97505dc0b9f3df0de4f489eac731c23ae9ca9cc31",
+      "first_frame_ns": 336542,
+      "frame_hashes": [
+        "4a807f3306268a2d8cdb6724c04fa6e67dab74698435ae3950015a958a30c094",
+        "4a807f3306268a2d8cdb6724c04fa6e67dab74698435ae3950015a958a30c094",
+        "4a807f3306268a2d8cdb6724c04fa6e67dab74698435ae3950015a958a30c094",
+        "4a807f3306268a2d8cdb6724c04fa6e67dab74698435ae3950015a958a30c094",
+        "4a807f3306268a2d8cdb6724c04fa6e67dab74698435ae3950015a958a30c094",
+        "4a807f3306268a2d8cdb6724c04fa6e67dab74698435ae3950015a958a30c094",
+        "4a807f3306268a2d8cdb6724c04fa6e67dab74698435ae3950015a958a30c094",
+        "4a807f3306268a2d8cdb6724c04fa6e67dab74698435ae3950015a958a30c094"
+      ],
+      "frame_statuses": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "framebuffer_sha256": "4a807f3306268a2d8cdb6724c04fa6e67dab74698435ae3950015a958a30c094",
+      "frames": 8,
+      "median_frame_ns": 336437.5,
+      "oracle": true,
+      "terminal_status": 0
+    }
+  },
+  "abi_bytes": 126,
+  "abi_commands": 16,
+  "abi_decode_encode_ns": 3000,
+  "abi_decode_ns": 1500,
+  "abi_encode_ns": 1458,
+  "abi_link_ns": 125,
+  "assembly_ok": true,
+  "binary_equivalent": true,
+  "blocks": 3,
+  "encoder_process_ns": 5232542,
+  "executable_bytes": 58,
+  "execution_ok": true,
+  "family": "cursor",
+  "frame_equivalent": true,
+  "functional_pass": true,
+  "generation": null,
+  "id": "synthetic_cursor",
+  "input_reactive": true,
+  "instructions": 12,
+  "offline_conversion_ns": 90458,
+  "origin": "synthetic",
+  "original": {
+    "active": {
+      "arena_sha256": "66d475477b5ff01243de16586536f142726ad1b272a41145381d1ab938af9173",
+      "first_frame_ns": 261917,
+      "frame_hashes": [
+        "7dfa003877400d02388569070ebc7f802f565671ab1840ad98596151e63914d2",
+        "f6ee3a3fdcbf5af873507ca04f6e4c1cff4d926d1fc7e313ca886b24c5e045bb",
+        "f6ee3a3fdcbf5af873507ca04f6e4c1cff4d926d1fc7e313ca886b24c5e045bb",
+        "f6ee3a3fdcbf5af873507ca04f6e4c1cff4d926d1fc7e313ca886b24c5e045bb",
+        "f6ee3a3fdcbf5af873507ca04f6e4c1cff4d926d1fc7e313ca886b24c5e045bb",
+        "f6ee3a3fdcbf5af873507ca04f6e4c1cff4d926d1fc7e313ca886b24c5e045bb",
+        "f6ee3a3fdcbf5af873507ca04f6e4c1cff4d926d1fc7e313ca886b24c5e045bb",
+        "6edd0308a5e0a8a728543fccd04f8b7414ad0f2df85cfdd905c84ae1e76e044f"
+      ],
+      "frame_statuses": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "framebuffer_sha256": "6edd0308a5e0a8a728543fccd04f8b7414ad0f2df85cfdd905c84ae1e76e044f",
+      "frames": 8,
+      "median_frame_ns": 261771.0,
+      "oracle": true,
+      "terminal_status": 0
+    },
+    "idle": {
+      "arena_sha256": "de2f256064a0af797747c2b97505dc0b9f3df0de4f489eac731c23ae9ca9cc31",
+      "first_frame_ns": 487834,
+      "frame_hashes": [
+        "4a807f3306268a2d8cdb6724c04fa6e67dab74698435ae3950015a958a30c094",
+        "4a807f3306268a2d8cdb6724c04fa6e67dab74698435ae3950015a958a30c094",
+        "4a807f3306268a2d8cdb6724c04fa6e67dab74698435ae3950015a958a30c094",
+        "4a807f3306268a2d8cdb6724c04fa6e67dab74698435ae3950015a958a30c094",
+        "4a807f3306268a2d8cdb6724c04fa6e67dab74698435ae3950015a958a30c094",
+        "4a807f3306268a2d8cdb6724c04fa6e67dab74698435ae3950015a958a30c094",
+        "4a807f3306268a2d8cdb6724c04fa6e67dab74698435ae3950015a958a30c094",
+        "4a807f3306268a2d8cdb6724c04fa6e67dab74698435ae3950015a958a30c094"
+      ],
+      "frame_statuses": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "framebuffer_sha256": "4a807f3306268a2d8cdb6724c04fa6e67dab74698435ae3950015a958a30c094",
+      "frames": 8,
+      "median_frame_ns": 318541.5,
+      "oracle": true,
+      "terminal_status": 0
+    }
+  },
+  "reference_bytes": 56,
+  "reference_instructions": 11,
+  "request": "Move a green cursor right on a circular 16-pixel strip when Right is held.",
+  "source_bytes": 166,
+  "source_sha256": "cda16901ebea855a657fb46a3295bef662ea8c729c2451f0af3d9ea773532477",
+  "source_tokens": 85,
+  "symbols": 60,
+  "uasm_parse_encode_link_ns": 2336000,
+  "uasm_setup_ns": 109625
+}

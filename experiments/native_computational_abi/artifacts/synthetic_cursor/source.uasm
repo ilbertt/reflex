@@ -1,0 +1,12 @@
+mov rbp,0x10100000
+mov ecx,[rbp]
+mov dword [r15+rcx*4],0
+test r13d,2
+jz draw
+inc ecx
+and ecx,15
+mov [rbp],ecx
+draw:
+mov dword [r15+rcx*4],0xff00
+xor eax,eax
+jmp exit

@@ -1,0 +1,178 @@
+{
+  "application": "upstream apps160/flappy_bird",
+  "backend": "Unicorn frame worker",
+  "state_region": 1,
+  "velocity_offset": 8,
+  "gravity_block": 5,
+  "arena_bytes": 65536,
+  "original_velocity": 23,
+  "edited_velocity_on_next_frame": 151,
+  "patched_velocity_on_next_frame": 530,
+  "rolled_back_velocity_on_next_frame": 174,
+  "velocity_after_action": -525,
+  "patched_frame_sha256": "2f9dfa226909d319de64eee794e2f69fd8ea5d0f200463a2bbf8b339e03715cf",
+  "rolled_back_frame_sha256": "01d0373ecbc06b7b51053cbe548adcdba0f93d1544f3a0b1662ff176eab257e2",
+  "events": [
+    {
+      "operation": "STEP",
+      "status": "OK",
+      "version": 2,
+      "latency_us": 59163.2
+    },
+    {
+      "operation": "READ",
+      "status": "OK",
+      "version": 2,
+      "latency_us": 405.5
+    },
+    {
+      "operation": "WRITE",
+      "status": "OK",
+      "version": 3,
+      "latency_us": 736.6
+    },
+    {
+      "operation": "STEP",
+      "status": "OK",
+      "version": 4,
+      "latency_us": 57842.8
+    },
+    {
+      "operation": "READ",
+      "status": "OK",
+      "version": 4,
+      "latency_us": 415.0
+    },
+    {
+      "operation": "GET_BLOCK",
+      "status": "OK",
+      "version": 4,
+      "latency_us": 317.0
+    },
+    {
+      "operation": "VALIDATE_BLOCK",
+      "status": "OK",
+      "version": 4,
+      "latency_us": 62682.6
+    },
+    {
+      "operation": "PATCH_BLOCK",
+      "status": "OK",
+      "version": 5,
+      "latency_us": 64141.6
+    },
+    {
+      "operation": "READ",
+      "status": "OK",
+      "version": 5,
+      "latency_us": 387.0
+    },
+    {
+      "operation": "STEP",
+      "status": "OK",
+      "version": 6,
+      "latency_us": 61692.0
+    },
+    {
+      "operation": "READ",
+      "status": "OK",
+      "version": 6,
+      "latency_us": 444.1
+    },
+    {
+      "operation": "OBSERVE",
+      "status": "OK",
+      "version": 6,
+      "latency_us": 282.5
+    },
+    {
+      "operation": "ROLLBACK",
+      "status": "OK",
+      "version": 7,
+      "latency_us": 844.4
+    },
+    {
+      "operation": "READ",
+      "status": "OK",
+      "version": 7,
+      "latency_us": 328.7
+    },
+    {
+      "operation": "PATCH_BLOCK",
+      "status": "FAULT",
+      "version": 7,
+      "latency_us": 59667.2
+    },
+    {
+      "operation": "GET_BLOCK",
+      "status": "OK",
+      "version": 7,
+      "latency_us": 556.1
+    },
+    {
+      "operation": "STEP",
+      "status": "OK",
+      "version": 8,
+      "latency_us": 60513.6
+    },
+    {
+      "operation": "READ",
+      "status": "OK",
+      "version": 8,
+      "latency_us": 398.1
+    },
+    {
+      "operation": "OBSERVE",
+      "status": "OK",
+      "version": 8,
+      "latency_us": 258.2
+    },
+    {
+      "operation": "STEP",
+      "status": "OK",
+      "version": 9,
+      "latency_us": 61093.5
+    },
+    {
+      "operation": "READ",
+      "status": "OK",
+      "version": 9,
+      "latency_us": 520.7
+    }
+  ],
+  "overhead": {
+    "first_frame": true,
+    "repeats": 5,
+    "raw_timings": {
+      "in_process_us": [
+        7916.9,
+        7215.1,
+        6983.8,
+        6479.8,
+        6452.5
+      ],
+      "worker_us": [
+        64329.7,
+        61887.2,
+        57559.4,
+        58720.3,
+        56665.5
+      ],
+      "sqlite_and_worker_us": [
+        63176.8,
+        63598.2,
+        63710.8,
+        59192.5,
+        56438.5
+      ]
+    },
+    "median_us": {
+      "in_process_us": 6983.8,
+      "worker_us": 58720.3,
+      "sqlite_and_worker_us": 63176.8
+    },
+    "database_bytes_after_one_frame": 430080,
+    "driver_peak_rss_bytes": 42336256,
+    "max_child_peak_rss_bytes": 26787840
+  }
+}
