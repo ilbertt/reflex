@@ -1,0 +1,30 @@
+{
+  "clean_after_replay": true,
+  "dataflow_aggregate_bytes_identical": true,
+  "legacy_tests": {
+    "abi": 90,
+    "abi_subtests": 31,
+    "native_v1": 80,
+    "native_v2": 26,
+    "neural_dataflow": 16
+  },
+  "release_recovery": "empty local artifact stores, HTTPS verification and content digests",
+  "source": "fresh GitHub checkout",
+  "v1_archived_generations": 1722,
+  "v2_primary_final_attempts": 1353,
+  "v3_recorded_attempts": {
+    "coverage_primary_and_controls": 56,
+    "historical_replications": 104,
+    "primary_validation_latency_secondary": 738,
+    "separate_handwritten_edits": 48,
+    "typed_and_legacy_edits": 456
+  },
+  "v3_tests": {
+    "binding": 8,
+    "corpus": 4,
+    "coverage": 2,
+    "metrics": 5,
+    "workbench": 15
+  },
+  "verified_source": "79c026b315e8ef28362aa0e88059e6deb08caa01"
+}

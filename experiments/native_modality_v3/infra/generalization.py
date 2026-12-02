@@ -20,6 +20,7 @@ def run(corpus):
     trains=[r for r in ref.values() if r["split"]=="train"]
     shapes={ops(r["native"]) for r in trains}
     images={r["code_sha256"] for r in trains}
+    training_encoders=images|{hashlib.sha256(bytes.fromhex(r["upstream_code_hex"])).hexdigest() for r in trains}
     checks={}
     cohorts={}
     failure_examples={}
@@ -50,6 +51,9 @@ def run(corpus):
                         outputs.append(dict(seed=seed,passed=r["functional_pass"],frames=r["frames"]))
                     checks[key]=outputs
                 audit["original_successes"]+=1
+                audit["outside_training_images"]+=int(rec["code_sha256"] not in training_encoders)
+                audit["matches_either_reference_encoder"]+=int(rec["code_sha256"] in
+                    (row["code_sha256"],hashlib.sha256(bytes.fromhex(row["upstream_code_hex"])).hexdigest()))
                 audit["passed_all_extra_tapes"]+=int(all(x["passed"] for x in checks[key]))
             elif rec["cohort"] in ("unfamiliar","composition","long") and rec["arm"]=="native":
                 entry=failures.setdefault(rec["cohort"],dict(n=0,linked=0,training_opcode_shape=0,training_image=0,first_fields=Counter(),first_index=[]))
