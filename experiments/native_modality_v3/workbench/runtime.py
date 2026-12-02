@@ -57,21 +57,33 @@ def initial_memory(a,b,capacity):
 
 class EventKernel(PRIVATE.Kernel):
     """Atomically deliver an extended input event and commit one isolated frame."""
+    def __init__(self,path):
+        super().__init__(path)
+        from workbench import volumes
+        volumes.initialize(self)
+
     def apply(self, db, app, op, body):
+        from workbench import volumes
+        if op not in (Op.STEP,Op.VALIDATE_BLOCK,Op.PATCH_BLOCK):
+            return super().apply(db,app,op,body)
+        disk=volumes.mounted(db,app["id"])
+        state=bytearray(app["state"])
+        volumes.refresh(state,disk)
         if op==Op.STEP and len(body)==EVENT.size:
             keys,x,y,char=EVENT.unpack(body)
             PRIVATE.require(keys<32 and x<160 and y<120 and char<128)
             # Old v1 clients can still submit a one-byte key mask. This extension
             # requires a workbench's event mailbox in its allocated app arena.
-            PRIVATE.require(len(app["state"])>=16 and app["first"]==0 and app["extent"]>=16,PRIVATE.Status.DENIED)
-            state=bytearray(app["state"])
+            PRIVATE.require(len(state)>=16 and app["first"]==0 and app["extent"]>=16,PRIVATE.Status.DENIED)
             struct.pack_into("<II",state,8,160*y+x,char)
-            frame_app=dict(app)
-            frame_app["state"]=bytes(state)
-            # Parent executes in a separate worker; version, state, pixels and stack
-            # are published by its single SQLite transaction only upon success.
-            return super().apply(db,frame_app,op,bytes([keys]))
-        return super().apply(db,app,op,body)
+            body=bytes([keys])
+        frame_app=dict(app)
+        frame_app["state"]=bytes(state)
+        # Parent executes in a separate worker; version, state, pixels, stack
+        # and changed volume bytes publish in the same SQLite transaction.
+        result=super().apply(db,frame_app,op,body)
+        if op==Op.STEP:volumes.commit_frame(db,app["id"],disk)
+        return result
 
 
 @contextmanager
@@ -111,6 +123,28 @@ class Workbench(Session):
     def open(self,app):
         if not isinstance(app,int) or app<1:raise ValueError("use a positive application number")
         return self.resume(self.root/"tickets"/f"{app}.ticket")
+
+    def allocate_volume(self,size):
+        from workbench import volumes
+        ticket=volumes.create(self.store,size)
+        key,_=volumes.TOKEN.unpack(ticket)
+        dest=self.root/"volumes"
+        dest.mkdir(exist_ok=True,mode=0o700)
+        with os.fdopen(os.open(dest/f"{key}.ticket",os.O_EXCL|os.O_CREAT|os.O_WRONLY,0o600),"wb") as file:
+            file.write(ticket)
+        return key
+
+    def volume_ticket(self,key):
+        if type(key) is not int or key<1:raise ValueError("use a positive volume ID")
+        return (self.root/"volumes"/f"{key}.ticket").read_bytes()
+
+    def mount_volume(self,key,offset):
+        from workbench import volumes
+        return volumes.mount(self.store,self.ticket,self.request(Op.OBSERVE).version,self.volume_ticket(key),offset)
+
+    def volume_snapshot(self,key):
+        from workbench import volumes
+        return volumes.read(self.store,self.volume_ticket(key))
 
     def create(self,engine,prompt,folder,*,a=1,b=3,capacity=65536,max_tokens=384):
         from evaluation.run import forward_counter

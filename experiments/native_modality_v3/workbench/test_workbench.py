@@ -128,3 +128,44 @@ def test_typed_edit_journal_and_stale_rejection(tmp_path,records):
     json_file(folder/"verification.json",result)
     json_file(folder.parent/"summary.json",dict(attempts=[dict(id=row["id"],creation=True,model_free=True)]))
     assert replay(folder.parent,rows_file)["verified_edits"]==1
+
+
+def test_volume_capabilities_cross_application_visibility_and_atomic_faults(tmp_path,records):
+    from workbench import volumes
+    desk=Workbench(tmp_path/"desk")
+    row=next(r for r in records if r["id"]=="wb.files.rename.0")
+    eng=FixtureConstructor({row["prompt"]:row["native"]})
+    first=desk.create(eng,row["prompt"],tmp_path/"manager",a=1201,b=431)
+    volume=desk.allocate_volume(16)
+    ticket=desk.volume_ticket(volume)
+    with pytest.raises(ValueError):volumes.read(desk.store,ticket[:8]+bytes(16))
+    with pytest.raises(ValueError):volumes.mount(desk.store,b"bad",1,ticket,128)
+    with pytest.raises(ValueError):desk.mount_volume(volume,8)
+    desk.mount_volume(volume,128)
+    desk.event(16,0,0)
+    version,data=desk.volume_snapshot(volume)
+    assert version==2 and struct.unpack("<IIII",data)==(1201,431,0,0)
+
+    # A second capability-authorized program can browse and rename the same
+    # volume. Its untouched private control memory is independent.
+    second=desk.create(eng,row["prompt"],tmp_path/"viewer",a=6702,b=99)
+    desk.mount_volume(volume,128)
+    desk.event(0,0,0)
+    assert word(desk.read(1,32,4),0)==431
+    desk.event(1,0,0)
+    assert struct.unpack_from("<II",desk.volume_snapshot(volume)[1])==(6702,431)
+    desk.open(first)
+    desk.event(0,0,0)
+    assert desk.pixel(0,0)==6702 and word(desk.read(1,32,4),0)==431
+
+    # A valid program attempts a read beyond its smaller granted private
+    # allocation after writing to the mapped region. The worker fault discards
+    # the partial frame and the external volume write together.
+    asm="mov rbp,0x10100000\nmov eax,5\nmov [rbp+128],eax\nmov eax,[rbp+4096]\nxor eax,eax\njmp exit"
+    ids=wire.symbols(convert(asm))
+    desk.create(FixtureConstructor({"short":ids}),"short",tmp_path/"short",capacity=144)
+    desk.mount_volume(volume,128)
+    before=desk.volume_snapshot(volume)
+    revision=desk.inspect()["version"]
+    with pytest.raises(ValueError):desk.event(16,0,0)
+    assert desk.inspect()["version"]==revision and desk.volume_snapshot(volume)==before

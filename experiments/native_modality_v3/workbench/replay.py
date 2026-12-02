@@ -53,12 +53,20 @@ def replay(records,corpus):
             must(check["functional_pass"]==out["creation"],task)
             if not out["creation"]:continue
             accepted+=1
+            volume=None
             for event in report.get("journal",[]):
                 op=event["op"]
-                if op=="input":desk.inputs(event["a"],event["b"])
+                if op=="volume_mount":
+                    volume=desk.allocate_volume(event["size"])
+                    mounted=desk.mount_volume(volume,event["offset"])
+                    must(mounted["version"]==event["version"],"volume mount revision")
+                elif op=="input":desk.inputs(event["a"],event["b"])
                 elif op=="event":
                     old=event["observation"]
                     observed=desk.event(old["keys"],old["x"],old["y"],old["char"])
+                    if volume is not None:
+                        ver,data=desk.volume_snapshot(volume)
+                        must(ver==old["volume_revision"] and sha(data)==old["volume_sha256"],"volume replay")
                     compare_fields(observed,old,("frame","version","ended","state_sha256","pixel_sha256"))
                 elif op=="snapshot":
                     old=Image.open(folder/event["file"]).convert("RGB")

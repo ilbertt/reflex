@@ -29,7 +29,7 @@ def main():
         return
     model=binder=reader=observation=None
     print("new REQUEST | apps | open ID | input A B | event KEYS X Y [ASCII] | inspect | "
-          "read OFFSET BYTES | text OFFSET BYTES | png PATH | inspect-model REQUEST | modify REQUEST | patch HANDLE REQUEST | rollback | quit")
+          "volume-create BYTES | mount VOLUME OFFSET | volume-read VOLUME START COUNT | read OFFSET BYTES | text OFFSET BYTES | png PATH | inspect-model REQUEST | modify REQUEST | patch HANDLE REQUEST | rollback | quit")
     while True:
         try:
             cmd,_,rest=input("workbench> ").strip().partition(" ")
@@ -37,6 +37,14 @@ def main():
             if cmd in ("quit","exit"):break
             if cmd=="apps":print(desk.tickets());continue
             if cmd=="open":print(desk.open(int(rest)).version);continue
+            if cmd=="volume-create":print(desk.allocate_volume(int(rest,0)));continue
+            if cmd=="mount":print(json.dumps(desk.mount_volume(*(int(x,0) for x in rest.split()))));continue
+            if cmd=="volume-read":
+                vid,start,size=(int(x,0) for x in rest.split())
+                ver,data=desk.volume_snapshot(vid)
+                if start<0 or size<0 or start+size>len(data):raise ValueError("read outside volume")
+                print(json.dumps(dict(version=ver,hex=data[start:start+size].hex())))
+                continue
             if cmd=="new" or desk.ticket is None and cmd not in {"inspect","input","event","read","text","png","modify","inspect-model","patch","rollback"}:
                 if model is None:model=load_engine(a.backbone,a.adapter)
                 attempts=a.root/"attempts"

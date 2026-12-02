@@ -24,6 +24,11 @@ def play(desk,row,app,folder,binder,reader):
     pixels=bytearray(76800)
     spec=row["oracle"]
     report=dict(frames=[],journal=[],model_edits=[],resumed_model_free=False)
+    volume=None
+    if spec["category"]=="files":
+        volume=desk.allocate_volume(1024)
+        mount=desk.mount_volume(volume,128)
+        report["journal"].append(dict(op="volume_mount",size=1024,offset=128,version=mount["version"]))
     def event(key,x,y,char=0,resume=False):
         if resume:
             command=[sys.executable,str(paths.HERE/"console.py"),"--root",str(desk.root),
@@ -37,6 +42,10 @@ def play(desk,row,app,folder,binder,reader):
         transition(spec,state,pixels,key)
         if obs["state_sha256"]!=sha(state) or obs["pixel_sha256"]!=sha(pixels):
             raise ValueError("persisted frame differs from independent state law")
+        if volume is not None:
+            v,data=desk.volume_snapshot(volume)
+            if data!=state[128:1152]:raise ValueError("published volume bytes differ from guest state law")
+            obs.update(volume_revision=v,volume_sha256=sha(data))
         report["frames"].append(obs)
         report["journal"].append(dict(op="event",observation=obs))
     def human_input(a,b):
@@ -97,6 +106,7 @@ def play(desk,row,app,folder,binder,reader):
     if spec["category"]=="files":
         event(spec["mask"],0,0,resume=True)
         event(0,1,0)
+        report["volume_persisted_after_restart"]=True
         report["directory"]=[dict(name=word(state,spec["base"]+8*i),contents=word(state,spec["base"]+8*i+4))
                              for i in range(spec["n"])]
     else:
