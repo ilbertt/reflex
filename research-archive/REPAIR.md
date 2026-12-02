@@ -1,0 +1,16 @@
+# December 2026 GitHub synchronization
+
+Two Git blobs exceeded 50 MiB in the complete original object database. Both first entered `0205d1e42738bbce6f0e38c3f34b6489d4d5aa1f` in the dataflow results directory. They were present in that commit and its thirteen descendant commits through v2. Four experiment branch tips inherited them. No v3 branch existed at the time of repair.
+
+| File under experiments/neural_dataflow_execution/results | Bytes | SHA-256 |
+|---|---:|---|
+| df_pointer_n64_seed0.json | 464,708,656 | 2ffeda1882e8771996ade92185b01678034dfdd6d829587116c445d5d5a07f0a |
+| df_categorical_n256_seed0.json | 203,811,307 | 621306cc1bbbc76ca55f036c37b53e1bda73dd6af6ceb3c78b3c68d81d282792 |
+
+The original repository was copied outside the working tree. Verification compared 66,387 relative paths, modes, link targets and file contents totaling 5,089,338,515 file bytes. Both the copied repository and a separate all-ref Git bundle verified. The private backup is `~/Reflex-Archives/sync-20261202/`. Use the `repository/` subdirectory for a full working-copy recovery, including ignored files. Use `original-refs.bundle` for pre-rewrite Git history. The `oversized/` subdirectory contains both original JSON files and their SHA256SUMS file. A distinct backup of the complete repository matters because the public research release excludes local environments, private logs, optimizer checkpoints and other ignored data.
+
+git-filter-repo removed 284 generated/output paths from unpublished history in an isolated mirror. There are 283 distinct archived object versions. For each unpublished commit the retained tree entries (paths, modes and blob IDs) and mapped parents were compared to the original. The repair retained existing published branch and tag identities. Append-only maintenance commits on four branches installed manifests and hooks. Eight experiment branches were pushed atomically without force and their exact GitHub ref values were verified. The largest remaining ordinary blob at publication was 13,852,028 bytes. [Historical mapping](commit-map.tsv) · [Local and published branch heads](published-heads.tsv)
+
+Gitleaks scanned the original all-ref history (59 commits, approximately 1.01 GB) and the outgoing branch history. Both scans reported the same ten generic-key findings: a tokenizer digest and nine result-file checksum fields. Review of the checksum producer and field locations identified them as SHA-256 data. A path audit found no credential files or capability tickets. A separate decoded-content scan of all 224 public asset object versions found no credential signatures. The original, fully verified private repository was kept off GitHub.
+
+A fresh repaired checkout restored the artifacts and reproduced all 35 v2 validation cohorts, all 32 final cohorts, the latency cohorts, edit records and the live demonstration evidence. The dataflow suite passed 16 tests and regenerated both its aggregate metrics and oracle summary byte for byte. A staged 51 MiB test blob was refused by the index hook. The pre-push hook also refused it when the tip deleted it but its parent still contained it. [Storage and restoration instructions](README.md) · [Research release](https://github.com/ilbertt/reflex/releases/tag/research-artifacts-2026-12-02)
