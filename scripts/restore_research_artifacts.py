@@ -4,6 +4,7 @@ import argparse
 import hashlib
 import json
 import os
+import re
 from pathlib import Path
 import shutil
 import tarfile
@@ -43,8 +44,16 @@ def main():
         missing={}
         for path, e in manifest["paths"].items():
             if e["group"]!=group or (e["private"] and not args.include_private): continue
-            dest=ROOT/path
-            if not dest.resolve().is_relative_to(ROOT): raise ValueError(f"unsafe destination: {dest}")
+            relative=Path(path)
+            if (relative.is_absolute() or ".." in relative.parts or ".git" in relative.parts
+                    or not relative.parts or relative.parts[0]!="experiments"):
+                raise ValueError(f"invalid research artifact path: {path}")
+            if (not re.fullmatch(r"[a-f0-9]{40}|[a-f0-9]{64}",e["oid"])
+                    or not re.fullmatch(r"[a-f0-9]{64}",e["sha256"])
+                    or type(e["bytes"]) is not int or e["bytes"]<0):
+                raise ValueError(f"invalid object descriptor: {path}")
+            dest=ROOT/relative
+            if not dest.resolve().is_relative_to(ROOT/"experiments"): raise ValueError(f"unsafe destination: {dest}")
             if dest.exists():
                 if digest(dest)!=e["sha256"]: raise ValueError(f"existing file differs: {dest}")
                 continue
