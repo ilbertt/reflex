@@ -50,5 +50,6 @@ for log in results/feedback/train-samples*.jsonl; do
 done
 "$py" infra/verify_evidence.py
 "$py" infra/novelty.py --check
+"$py" infra/stress.py --check
 "$py" metrics.py --check
 echo "Verified tracked v2 evidence in $run"

@@ -1,0 +1,22 @@
+{
+  "provider": "RunPod",
+  "currency": "USD",
+  "cumulative_authorized_usd": 5,
+  "prior_v1_posted_costs": {"xxj1lybls0cwsa": 0.33625314733944833, "r2ts6piabb1tnv": 0.09561886370647699},
+  "available_at_start_usd": 4.568127988954075,
+  "v2": {
+    "pod_id": "wie9jpc5imdxgu",
+    "created_utc": "2026-12-02T13:03:22.237Z",
+    "cloud": "SECURE",
+    "data_center": "CA-MTL-1",
+    "gpu": "NVIDIA A40",
+    "vram_mib": 46068,
+    "driver": "595.112.07",
+    "image": "runpod/pytorch:1.0.2-cu1281-torch280-ubuntu2404",
+    "torch": "2.8.0+cu128",
+    "hourly_compute_usd": 0.59,
+    "container_disk_gb": 35,
+    "temporary_pod_volume_gb": 10,
+    "state": "running_clean_verification"
+  }
+}

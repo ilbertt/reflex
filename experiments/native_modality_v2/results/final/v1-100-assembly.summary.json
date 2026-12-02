@@ -1,0 +1,72 @@
+{
+  "cohorts": {
+    "held_out_family": {
+      "tasks": 14,
+      "greedy_passed": 0,
+      "greedy_wilson_95": [
+        1.3877787807814457e-17,
+        0.2153108027376358
+      ],
+      "greedy_linked": 11,
+      "greedy_valid_abi": null,
+      "greedy_failure_categories": {
+        "invalid_program": 3,
+        "execution_failure": 11
+      },
+      "mean_output_ids": 110.64285714285714,
+      "mean_neural_passes": 111.64285714285714,
+      "actual_batch_neural_calls": 357,
+      "forward_calls_source": "transformer_hook",
+      "median_generation_s": 2.3043882669880986,
+      "median_linked_construction_ns": 6125935,
+      "median_linked_prompt_to_image_s": 2.853989300896046
+    },
+    "test": {
+      "tasks": 19,
+      "greedy_passed": 0,
+      "greedy_wilson_95": [
+        0.0,
+        0.16817922405261626
+      ],
+      "greedy_linked": 17,
+      "greedy_valid_abi": null,
+      "greedy_failure_categories": {
+        "execution_failure": 17,
+        "invalid_program": 2
+      },
+      "mean_output_ids": 104.52631578947368,
+      "mean_neural_passes": 105.52631578947368,
+      "actual_batch_neural_calls": 275,
+      "forward_calls_source": "transformer_hook",
+      "median_generation_s": 2.6106823461595923,
+      "median_linked_construction_ns": 5809134,
+      "median_linked_prompt_to_image_s": 4.3138963988059515
+    }
+  },
+  "corpus_sha256": "938665a34b8b96ead3d1d2c7927080058a719c10233bef4264345f8467bcfd04",
+  "verifier_sha256": {
+    "native_modality_v2/data/benchmark.py": "91987180f5183a5fd6d895eea0c2a7f20202dfac2a738b215d899e19ba1e3fa2",
+    "native_modality_v1/corpus.py": "734d47041d26db4cc0add27fdbd1b4b810de0f26b3fdbc529a4a670389b731f4",
+    "native_computational_abi/frame.py": "1414d6a5652294086b86a0bfe0ef7c05389b3e99cb87c010dbb407cde688c291"
+  },
+  "adapter_sha256": "bfcd5f9e7886ae91574db16fdde25f754f170cee1bd2d2832e662b2ac98ae886",
+  "config": {
+    "backbone": "/tmp/reflex-v1/qwen",
+    "adapter": "/workspace/reflex/experiments/native_modality_v2/adapters/historical/v1-100-assembly.safetensors",
+    "arm": "assembly",
+    "corpus": "/workspace/reflex/experiments/native_modality_v2/data/verified.jsonl",
+    "splits": [
+      "test",
+      "held_out_family"
+    ],
+    "limit": 0,
+    "ids": null,
+    "samples": 0,
+    "temperature": 0.7,
+    "top_k": 20,
+    "seed": 7123,
+    "max_tokens": 384,
+    "batch_size": 12,
+    "out": "results/final/v1-100-assembly.jsonl"
+  }
+}

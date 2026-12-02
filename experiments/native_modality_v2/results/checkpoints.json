@@ -1,0 +1,276 @@
+{
+  "checkpoints": [
+    {
+      "path": "assembly-42-1000/adapter.pt",
+      "size_bytes": 26500707,
+      "sha256": "7970cf10dcfb047a1a172a1f7666d4ffbebb15de6160ff3759e8a856df5a64c5",
+      "training_sha256": "c77890497014fed1cd08ec36e4b6f0856e9435dbed109d7741c3f85cf9a0bc03"
+    },
+    {
+      "path": "assembly-42-1000/step-600/adapter.pt",
+      "size_bytes": 26468259,
+      "sha256": "3b85ba618664843127e5324afb7009fdfa39b15d76946a93da93de6f74e4c18d",
+      "training_sha256": "ea91ba3cc6a1b9c6d69294d14df8cf0f7bc46c09a82d60daaa9abda3c54b6033"
+    },
+    {
+      "path": "assembly-42-300/adapter.pt",
+      "size_bytes": 26442915,
+      "sha256": "04c24a08f826006fd2eac8d1d748156dd213fa2252817e6b4648ef45711d1d33",
+      "training_sha256": "00763e783e6ac6613367287e6c7285c9d274a8da1a25dc73be2e7ae5dae267c0"
+    },
+    {
+      "path": "assembly-42-300/step-100/adapter.pt",
+      "size_bytes": 26426787,
+      "sha256": "cf149a6fe9e7ad07948ba825638a33f43c037225e9d1a7fac8a630b4c727ae7d",
+      "training_sha256": "62342711c2be3ded78997a7e6ecb5cc1eeb3ad1d7cc14a63a375989dcdf57ea1"
+    },
+    {
+      "path": "assembly-42-300/token-match/adapter.pt",
+      "size_bytes": 26432163,
+      "sha256": "3cc98011fcb1554cf5e65375e7d9320ca3f07a9477531a6f63b27c0b5e6132c3",
+      "training_sha256": "087dd521f48800928f0d390541bc971021a607feffd194fb2b2cd5b06c8aa176"
+    },
+    {
+      "path": "assembly-91-1000/adapter.pt",
+      "size_bytes": 26499683,
+      "sha256": "85ea2041f9b1c0dc131ecd52ec1f7bd0ccdf842032c7cdd24c556907b7747b46",
+      "training_sha256": "652f901572e07df734be8a70183b87f418d14623fd1125e3631ea11d07f4a7d0"
+    },
+    {
+      "path": "assembly-91-1000/step-300/adapter.pt",
+      "size_bytes": 26442915,
+      "sha256": "aa41ee6c1402b2af5b9b9407f02d09932644dac86b0c2c5d5268f0668afeba97",
+      "training_sha256": "eef9c7b8d830c72d041a6e3ea1edc7fffd6e14b982101d0e09f69df4ca5c816a"
+    },
+    {
+      "path": "assembly-91-1000/step-600/adapter.pt",
+      "size_bytes": 26467235,
+      "sha256": "012150694b51053027e4ddc0cbf3e9bf2bd177c3d95ae5a487fabf7dc63f147a",
+      "training_sha256": "79b21e18e1ff6bfdffb32e161f2db72d6014a1f66c9f2f7a60e92d069132e496"
+    },
+    {
+      "path": "assembly-transfer-42/adapter.pt",
+      "size_bytes": 26500585,
+      "sha256": "2a7b9cece9af32b22edf6c893372769f475ee501f5cbe35ec44f7c12e2948acf",
+      "training_sha256": "6e5a662d6716b2429435dc6855205c0eef74d7e148365e4f88d7da01d96a8e3c"
+    },
+    {
+      "path": "assembly-transfer-91/adapter.pt",
+      "size_bytes": 26500585,
+      "sha256": "b40f1dc2ffca171053b88e27cc33eeddcc12e89b2653ca4e24dc5ada954ed0f2",
+      "training_sha256": "8f7dd86f40d2034504f2e3a2ef83532664efd3d3f605caa885ead63d4afc7403"
+    },
+    {
+      "path": "continued-42/adapter.pt",
+      "size_bytes": 26974501,
+      "sha256": "323c0945d5c8d8481216f871928e6309fb027c1c3c9dfbc7cac279d17200ebf5",
+      "training_sha256": "f7a21df9d7b6be1bce5c1ffeb7362c442c798ff46ce7106a17830a8b944c85ff"
+    },
+    {
+      "path": "correction-hard-42/adapter.pt",
+      "size_bytes": 26974565,
+      "sha256": "ce144ca564217d4fc1c57cf3f5ec790de27481bf01c401fe8735584ccd26a690",
+      "training_sha256": "da897f38f3fd696bef544d6f97e9401d36ac65ab4dca4ac4139e855b9dbf3070"
+    },
+    {
+      "path": "correction-hard-91/adapter.pt",
+      "size_bytes": 26974437,
+      "sha256": "7395f587a43c087a37705106ad4d4a5602df49536e2faba3a35de85bc9387dfd",
+      "training_sha256": "e5f720913e7eec790a303d32c27760a346a8d7227fcccabd563429ea66fe110d"
+    },
+    {
+      "path": "correction-random-42/adapter.pt",
+      "size_bytes": 26974565,
+      "sha256": "af4d1152b129e88d2cf9fa25676bd31dc0f6f9068eac03f93af4885d4f6b4846",
+      "training_sha256": "ce3866b62e9a975b3b5b451560ad520eaea44235868a5e2b738a654ca4f762df"
+    },
+    {
+      "path": "correction-random-91/adapter.pt",
+      "size_bytes": 26974437,
+      "sha256": "d64c2ed2a64ec185e89fad1107a48cef00161d98f0a66789e2a902349792b62f",
+      "training_sha256": "318bc766207f8172125f0b8516fce845163a996d2a0cd1287cf7e3d10887d69c"
+    },
+    {
+      "path": "direct-42-1000/adapter.pt",
+      "size_bytes": 26963283,
+      "sha256": "26caf6fa39cf930296afee07de1519a048e44faf490822d7e49446fa3e539418",
+      "training_sha256": "b9899697aa023da4e599ef1f15033d6ee95ccd43bcac1b2f0567a4854eb9cbd3"
+    },
+    {
+      "path": "direct-42-1000/step-600/adapter.pt",
+      "size_bytes": 26931027,
+      "sha256": "921249b63cfa82471c6773336e48e06e7f9495ed75b800e893de49dd22b69152",
+      "training_sha256": "e9a568b3a4975d606573502a3f3762b6c950c95d0769adacce64060f914d6ab3"
+    },
+    {
+      "path": "direct-42-300/adapter.pt",
+      "size_bytes": 26904897,
+      "sha256": "a7837b2bf8ad7c20add19fd3d013aafcad5ed6ceeacf5ef89bf5e3f33cf76edc",
+      "training_sha256": "726bc40746d9a9b54698fa7297029e85c15440de4265205bd06e9ee2f7955fa7"
+    },
+    {
+      "path": "direct-42-300/step-100/adapter.pt",
+      "size_bytes": 26888897,
+      "sha256": "3fb1d3191e4a7de3f381d946f6ba8fa966f122ce17508ccaf1436a10d632bd1c",
+      "training_sha256": "4ae9bff42fba7023b4d6f272151e074604511b4637e7b04b44f317b90532f6ae"
+    },
+    {
+      "path": "direct-42-300/token-match/adapter.pt",
+      "size_bytes": 26900737,
+      "sha256": "7f5e0b1b091e4db3eeb8dd1fa7e0cb9e98e80d71f46b2ac6c6019853db8020c7",
+      "training_sha256": "f3a5640cd575c2383e59d024756ffac2938de68d95621cfcd3f3196fa1a4f06f"
+    },
+    {
+      "path": "direct-91-1000/adapter.pt",
+      "size_bytes": 26962259,
+      "sha256": "b30429b41f739ef4055463b281c9b53dc1fd8d02f00733b332ddf61d2a9d29c9",
+      "training_sha256": "f92a9bb902e964b532732e1884fee634d806c5ffe6d4f98a7cb0ec77baca7b6f"
+    },
+    {
+      "path": "direct-91-1000/step-300/adapter.pt",
+      "size_bytes": 26905811,
+      "sha256": "7b817dc73b22bd3a4014fdc268aa9e63064811d8badfc8c0f8e51634f51bf628",
+      "training_sha256": "881f60f17f11d6a83ed0f0430bd4c9345debf6ee3362ce7395f9121ec3c3db8d"
+    },
+    {
+      "path": "direct-91-1000/step-600/adapter.pt",
+      "size_bytes": 26930003,
+      "sha256": "1e52a1e2070137f926e4ebd7988984de90008fad133aeca8ba6502efca1ef950",
+      "training_sha256": "2c4609443b6d93fe313b3f569f3a1f82a18832699a0b6c51f4d884b8f49a401e"
+    },
+    {
+      "path": "direct-random-42-300/adapter.pt",
+      "size_bytes": 26906725,
+      "sha256": "1e7c6c7bda6632610e290966708d812c79166e841b12df29e28d6f42e3470a3a",
+      "training_sha256": "8ae8718c3222726c8a2349299d1f0576d253255cb5cdbf46ebe2d9e16c2bdbcb"
+    },
+    {
+      "path": "feedback-42/adapter.pt",
+      "size_bytes": 26974565,
+      "sha256": "2bc1cf7e0210aa5c9b046d724c01cdf09b7867ca5af07bb931cdb11d207901e9",
+      "training_sha256": "acb7342f94fc48907914c1805e625f5d1e2b937b508ac1a4edb8ae3fd1635a70"
+    },
+    {
+      "path": "historical/reference/assembly/adapter.pt",
+      "size_bytes": 26424477,
+      "sha256": "83bf127708fc02aa7a6bb99b99e305659faf09fe4d8da8adb9957ed594904a20"
+    },
+    {
+      "path": "historical/reference/native/adapter.pt",
+      "size_bytes": 26888339,
+      "sha256": "b95f79ca334bc07b567576d166d37af9ef97e1f2e883891ae1f052aa4555bb50"
+    },
+    {
+      "path": "interleaved-42-300/adapter.pt",
+      "size_bytes": 26906981,
+      "sha256": "ae1ca094577fb4a37b68151204af802544814ad6d816d3a06990826f1ae2c15a",
+      "training_sha256": "085cd37cf402cec0d7f28433f4d753c75c3e3a189a1b27462ae52802b27b219b"
+    },
+    {
+      "path": "progressive-42-1000/adapter.pt",
+      "size_bytes": 26964261,
+      "sha256": "c86b4d6b8fa9371c20574748ac68bb499cfcdc31b7423047f9f41ba80f37cacf",
+      "training_sha256": "c60a1693fa4c437a785da50faa620ce2a79e3ef42c136cb7d7829931c2dc1c1c"
+    },
+    {
+      "path": "progressive-42-300/adapter.pt",
+      "size_bytes": 26906067,
+      "sha256": "8b5786598971055bf5815ea6fa05153a40d71bc3f9b8c496ac9b85c01013fad7",
+      "training_sha256": "00617f65f84343775c555f6b6eff1c5fdde808fafd938c36d8f529ab25bf610f"
+    },
+    {
+      "path": "progressive-42-300/step-100/adapter.pt",
+      "size_bytes": 26890067,
+      "sha256": "d4e0019d0419dae8d0d16aaf77702b335b1b20535dfaee0a86db712c14e2801c",
+      "training_sha256": "3d67afb0930aca6b6e976d2c184a7537bcc390f69b6c33ad1b5524b578c3bef6"
+    },
+    {
+      "path": "progressive-42-300/token-match/adapter.pt",
+      "size_bytes": 26899347,
+      "sha256": "1a387bcf2524349888510ce974b09a8e025be655c8b6a0fd8f9eeb25416beff8",
+      "training_sha256": "30355f6870c1c3c2ee9ec224633254b7d1e5de8afc11fd46612186275da7f183"
+    },
+    {
+      "path": "progressive-random-42-300/adapter.pt",
+      "size_bytes": 26906067,
+      "sha256": "84df08d266b7814335fe2a7888c3857a44b4eff9f43cb66292103c37f5ea8ef3",
+      "training_sha256": "c49c2f64e0344acaa46352689f3d3890758a6cda15138dc9e06dc31865fc8aa9"
+    },
+    {
+      "path": "progressive-random-42-300/step-100/adapter.pt",
+      "size_bytes": 26890067,
+      "sha256": "60936d0d09eef956be9ccfce4da0ac5341349fd066e522b0d341cd3610d3c023",
+      "training_sha256": "68609e2e92e6478658e7541954d43a3c754e711ee2814be0675961280c5a6630"
+    },
+    {
+      "path": "progressive-random-42-300/token-match/adapter.pt",
+      "size_bytes": 26899347,
+      "sha256": "5352c2758dc1a8bde4dee7abcd1b8017e8e32726c815fdb9df9055a951917b05",
+      "training_sha256": "ba67146ac81d0f26012ff9d0c9e2559d1982398bb9bebef92a4424a0c9edcea5"
+    },
+    {
+      "path": "transfer-42/adapter.pt",
+      "size_bytes": 26963173,
+      "sha256": "0e496b96323b1b16008f055e0e0f5e528f4e969e8446fd8afdff34dbcab07894",
+      "training_sha256": "a747037859fd58f551c5c86286f564212ff7a63ca5e7889f40c4cea233ae7b5d"
+    },
+    {
+      "path": "transfer-91/adapter.pt",
+      "size_bytes": 26963173,
+      "sha256": "1c92c813f542b23e5574a88c1bf7e36193c8d423e1ebe69f04f8d30f81af6923",
+      "training_sha256": "5a5d064edd421a2b223750d48c0b4cecc459056ca24009707f0e348720c62b0f"
+    }
+  ],
+  "exports": [
+    {
+      "path": "adapters/assembly-42-1000.safetensors",
+      "size_bytes": 8740200,
+      "sha256": "8494e6725473e0f96c5b2b65be63fd739721d65d5b817b27bed97cce94f83483"
+    },
+    {
+      "path": "adapters/assembly-42-600.safetensors",
+      "size_bytes": 8740200,
+      "sha256": "1a7d2a50289ef2667ecc787348d3a9c58646eb951923acff79e25dade31156fc"
+    },
+    {
+      "path": "adapters/direct-42-1000.safetensors",
+      "size_bytes": 13852028,
+      "sha256": "1a533972569c6cc664fbf9f0f8cb1f3a89f5f39fb32a76145faa8dc1d6f4be18"
+    },
+    {
+      "path": "adapters/direct-91-1000.safetensors",
+      "size_bytes": 13852028,
+      "sha256": "0df3eabea808ad9547356b1f7f735bb3fbdc0de2a3a30d704805497962a49dcd"
+    },
+    {
+      "path": "adapters/feedback-42.safetensors",
+      "size_bytes": 13852028,
+      "sha256": "cee7f448ae552b0987d1a4a24b73f9a62a3f6597417a5684d5d4d0ef97545ff0"
+    },
+    {
+      "path": "adapters/historical/v1-100-assembly.safetensors",
+      "size_bytes": 8740200,
+      "sha256": "bfcd5f9e7886ae91574db16fdde25f754f170cee1bd2d2832e662b2ac98ae886"
+    },
+    {
+      "path": "adapters/historical/v1-100-native.safetensors",
+      "size_bytes": 13852028,
+      "sha256": "38b47f4ebb367330dfa27fcf44e1c38ef4d3fb91a3aa8b0613a5978a16a8a687"
+    },
+    {
+      "path": "adapters/interleaved-42-300.safetensors",
+      "size_bytes": 13852028,
+      "sha256": "2a0546f8eec4894ea31985fc5cc72c95acdcffd2bbde73ccba7679b7922598a0"
+    },
+    {
+      "path": "adapters/progressive-42-1000.safetensors",
+      "size_bytes": 13852028,
+      "sha256": "ca4a56ba31b1fd7e153ce86a845b6a339f9416d7b8949b43fb8e2740edb89965"
+    },
+    {
+      "path": "adapters/transfer-42.safetensors",
+      "size_bytes": 13852028,
+      "sha256": "21340e9a94e17ea4c5c404498bd6d3556358633ca127b86868182a620e310863"
+    }
+  ]
+}

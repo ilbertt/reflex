@@ -1,0 +1,50 @@
+{
+  "raw": {
+    "fields": {
+      "operation": {
+        "n": 255,
+        "correct": 224,
+        "raw_nll_sum": 90.31853900391297
+      },
+      "register": {
+        "n": 515,
+        "correct": 508,
+        "raw_nll_sum": 41.654740772156565
+      },
+      "syntax": {
+        "n": 526,
+        "correct": 526,
+        "raw_nll_sum": 0.8231052327229946
+      },
+      "number": {
+        "n": 371,
+        "correct": 371,
+        "raw_nll_sum": 0.1069272312583891
+      },
+      "mixed": {
+        "n": 51,
+        "correct": 47,
+        "raw_nll_sum": 20.044622314298124
+      },
+      "branch_reference": {
+        "n": 38,
+        "correct": 38,
+        "raw_nll_sum": 2.511629208966042
+      },
+      "block_definition": {
+        "n": 19,
+        "correct": 19,
+        "raw_nll_sum": 0.013554459319493617
+      },
+      "eos": {
+        "n": 19,
+        "correct": 19,
+        "raw_nll_sum": 0.060301322024315596
+      }
+    },
+    "first_error": {
+      "operation": 18,
+      "mixed": 1
+    }
+  }
+}

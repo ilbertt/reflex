@@ -1,0 +1,129 @@
+{
+  "id": "v2.memory_router.toggle.B.A",
+  "split": "test",
+  "prompt": "Route a word into a four-cell memory bank at arena byte 32. The low two bits of B select the cell (index zero first). With A as input, toggle the input's set bits in the selected cell. Store that result and show it at (1,0). A and B are unsigned arena words at bytes 0 and 4. Tick is milliseconds. Keys is the input mask (Left 1, Right 2, Up 4, Down 8, Action 16). Use wrapping u32 arithmetic. Present every frame. Preserve all unmentioned arena words and pixels.",
+  "adapter": "/workspace/reflex/experiments/native_modality_v2/adapters/direct-42-1000.safetensors",
+  "edit_adapter": "/workspace/reflex/experiments/native_modality_v1/adapters/edit.safetensors",
+  "fresh_generation": true,
+  "functional_pass": true,
+  "disabled_text_interfaces": [
+    "decode",
+    "batch_decode",
+    "semantic_spelling",
+    "convert",
+    "assemble",
+    "assemble_measured"
+  ],
+  "installed_version": 1,
+  "hidden_verification": {
+    "functional_pass": true,
+    "functional": true,
+    "frames": 20,
+    "error": null
+  },
+  "inspection": {
+    "request": "Read A.",
+    "operation": "read",
+    "generated_ids": [
+      66,
+      801,
+      112,
+      114,
+      256,
+      65
+    ],
+    "observation_input_ids": [],
+    "ok": true,
+    "applied": false,
+    "status": "read",
+    "expected_version": 3,
+    "stop_reason": "commit",
+    "generation_s": 0.11830380116589367,
+    "model_passes": 6,
+    "decoded": {
+      "operation": "read",
+      "region": 1,
+      "offset": 0,
+      "width": 4,
+      "value": null
+    },
+    "before": 1,
+    "after": 1,
+    "version": 3,
+    "program": 1
+  },
+  "observation_input_ids": [
+    804,
+    66,
+    801,
+    112,
+    114,
+    256,
+    65,
+    114,
+    258
+  ],
+  "modification": {
+    "request": "Set A to 7.",
+    "operation": "write",
+    "generated_ids": [
+      67,
+      801,
+      112,
+      114,
+      256,
+      114,
+      270,
+      65
+    ],
+    "observation_input_ids": [
+      804,
+      66,
+      801,
+      112,
+      114,
+      256,
+      65,
+      114,
+      258
+    ],
+    "ok": true,
+    "applied": true,
+    "status": "written",
+    "expected_version": 3,
+    "stop_reason": "commit",
+    "generation_s": 0.1828602971509099,
+    "model_passes": 8,
+    "decoded": {
+      "operation": "write",
+      "region": 1,
+      "offset": 0,
+      "width": 4,
+      "value": 7
+    },
+    "before": 1,
+    "version": 4,
+    "after": 7,
+    "program": 1
+  },
+  "stale_retry": {
+    "ok": false,
+    "applied": false,
+    "expected_version": 3,
+    "decoded": {
+      "operation": "write",
+      "region": 1,
+      "offset": 0,
+      "width": 4,
+      "value": 7
+    },
+    "status": "refused",
+    "error": "kernel READ returned STALE"
+  },
+  "counterfactual_visual_change": [
+    true,
+    false,
+    true
+  ],
+  "resumed_frames_verified": 3
+}

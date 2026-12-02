@@ -1,0 +1,336 @@
+{
+  "checks": {
+    "assembly-42-1000": {
+      "held_out_family": {
+        "tasks": 14
+      },
+      "test": {
+        "functional_pass": 5,
+        "matches_either_reference_encoder": 5,
+        "outside_all_training_images": 5,
+        "tasks": 19
+      }
+    },
+    "assembly-42-300": {
+      "held_out_family": {
+        "tasks": 14
+      },
+      "test": {
+        "functional_pass": 12,
+        "matches_either_reference_encoder": 12,
+        "outside_all_training_images": 12,
+        "tasks": 19
+      }
+    },
+    "assembly-42-600": {
+      "held_out_family": {
+        "tasks": 14
+      },
+      "test": {
+        "functional_pass": 12,
+        "matches_either_reference_encoder": 12,
+        "outside_all_training_images": 12,
+        "tasks": 19
+      }
+    },
+    "assembly-91-1000": {
+      "held_out_family": {
+        "tasks": 14
+      },
+      "test": {
+        "functional_pass": 12,
+        "matches_either_reference_encoder": 12,
+        "outside_all_training_images": 12,
+        "tasks": 19
+      }
+    },
+    "assembly-91-300": {
+      "held_out_family": {
+        "tasks": 14
+      },
+      "test": {
+        "functional_pass": 12,
+        "matches_either_reference_encoder": 12,
+        "outside_all_training_images": 12,
+        "tasks": 19
+      }
+    },
+    "assembly-91-600": {
+      "held_out_family": {
+        "tasks": 14
+      },
+      "test": {
+        "functional_pass": 9,
+        "matches_either_reference_encoder": 9,
+        "outside_all_training_images": 9,
+        "tasks": 19
+      }
+    },
+    "assembly-transfer-42": {
+      "held_out_family": {
+        "tasks": 14
+      },
+      "test": {
+        "functional_pass": 4,
+        "matches_either_reference_encoder": 4,
+        "outside_all_training_images": 4,
+        "tasks": 19
+      }
+    },
+    "assembly-transfer-91": {
+      "held_out_family": {
+        "tasks": 14
+      },
+      "test": {
+        "functional_pass": 12,
+        "matches_either_reference_encoder": 12,
+        "outside_all_training_images": 12,
+        "tasks": 19
+      }
+    },
+    "continued-42": {
+      "held_out_family": {
+        "tasks": 14
+      },
+      "test": {
+        "functional_pass": 8,
+        "matches_either_reference_encoder": 4,
+        "outside_all_training_images": 8,
+        "tasks": 19
+      }
+    },
+    "correction-hard-42": {
+      "held_out_family": {
+        "tasks": 14
+      },
+      "test": {
+        "functional_pass": 4,
+        "matches_either_reference_encoder": 4,
+        "outside_all_training_images": 4,
+        "tasks": 19
+      }
+    },
+    "correction-hard-91": {
+      "held_out_family": {
+        "tasks": 14
+      },
+      "test": {
+        "functional_pass": 12,
+        "matches_either_reference_encoder": 12,
+        "outside_all_training_images": 12,
+        "tasks": 19
+      }
+    },
+    "correction-random-42": {
+      "held_out_family": {
+        "tasks": 14
+      },
+      "test": {
+        "functional_pass": 10,
+        "matches_either_reference_encoder": 10,
+        "outside_all_training_images": 10,
+        "tasks": 19
+      }
+    },
+    "correction-random-91": {
+      "held_out_family": {
+        "tasks": 14
+      },
+      "test": {
+        "functional_pass": 12,
+        "matches_either_reference_encoder": 12,
+        "outside_all_training_images": 12,
+        "tasks": 19
+      }
+    },
+    "direct-42-1000": {
+      "held_out_family": {
+        "tasks": 14
+      },
+      "test": {
+        "functional_pass": 15,
+        "matches_either_reference_encoder": 15,
+        "outside_all_training_images": 15,
+        "tasks": 19
+      }
+    },
+    "direct-42-300": {
+      "held_out_family": {
+        "tasks": 14
+      },
+      "test": {
+        "functional_pass": 8,
+        "matches_either_reference_encoder": 8,
+        "outside_all_training_images": 8,
+        "tasks": 19
+      }
+    },
+    "direct-42-600": {
+      "held_out_family": {
+        "tasks": 14
+      },
+      "test": {
+        "functional_pass": 4,
+        "matches_either_reference_encoder": 4,
+        "outside_all_training_images": 4,
+        "tasks": 19
+      }
+    },
+    "direct-91-1000": {
+      "held_out_family": {
+        "tasks": 14
+      },
+      "test": {
+        "functional_pass": 12,
+        "matches_either_reference_encoder": 12,
+        "outside_all_training_images": 12,
+        "tasks": 19
+      }
+    },
+    "direct-91-300": {
+      "held_out_family": {
+        "tasks": 14
+      },
+      "test": {
+        "functional_pass": 15,
+        "matches_either_reference_encoder": 12,
+        "outside_all_training_images": 15,
+        "tasks": 19
+      }
+    },
+    "direct-91-600": {
+      "held_out_family": {
+        "tasks": 14
+      },
+      "test": {
+        "functional_pass": 12,
+        "matches_either_reference_encoder": 12,
+        "outside_all_training_images": 12,
+        "tasks": 19
+      }
+    },
+    "direct-random-42-300": {
+      "held_out_family": {
+        "tasks": 14
+      },
+      "test": {
+        "tasks": 19
+      }
+    },
+    "feedback-42": {
+      "held_out_family": {
+        "tasks": 14
+      },
+      "test": {
+        "functional_pass": 12,
+        "matches_either_reference_encoder": 12,
+        "outside_all_training_images": 12,
+        "tasks": 19
+      }
+    },
+    "interleaved-42-300": {
+      "held_out_family": {
+        "tasks": 14
+      },
+      "test": {
+        "functional_pass": 12,
+        "matches_either_reference_encoder": 8,
+        "outside_all_training_images": 12,
+        "tasks": 19
+      }
+    },
+    "pretrained": {
+      "held_out_family": {
+        "tasks": 14
+      },
+      "test": {
+        "tasks": 19
+      }
+    },
+    "progressive-42-1000": {
+      "held_out_family": {
+        "tasks": 14
+      },
+      "test": {
+        "functional_pass": 18,
+        "matches_either_reference_encoder": 17,
+        "outside_all_training_images": 18,
+        "tasks": 19
+      }
+    },
+    "progressive-42-300": {
+      "held_out_family": {
+        "tasks": 14
+      },
+      "test": {
+        "functional_pass": 6,
+        "matches_either_reference_encoder": 6,
+        "outside_all_training_images": 6,
+        "tasks": 19
+      }
+    },
+    "progressive-random-42-300": {
+      "held_out_family": {
+        "tasks": 14
+      },
+      "test": {
+        "tasks": 19
+      }
+    },
+    "transfer-42": {
+      "held_out_family": {
+        "tasks": 14
+      },
+      "test": {
+        "functional_pass": 4,
+        "matches_either_reference_encoder": 4,
+        "outside_all_training_images": 4,
+        "tasks": 19
+      }
+    },
+    "transfer-91": {
+      "held_out_family": {
+        "tasks": 14
+      },
+      "test": {
+        "functional_pass": 3,
+        "matches_either_reference_encoder": 3,
+        "outside_all_training_images": 3,
+        "tasks": 19
+      }
+    },
+    "v1-100-assembly": {
+      "held_out_family": {
+        "tasks": 14
+      },
+      "test": {
+        "tasks": 19
+      }
+    },
+    "v1-100-native": {
+      "held_out_family": {
+        "tasks": 14
+      },
+      "test": {
+        "tasks": 19
+      }
+    },
+    "v1-400-assembly": {
+      "held_out_family": {
+        "tasks": 14
+      },
+      "test": {
+        "tasks": 19
+      }
+    },
+    "v1-400-native": {
+      "held_out_family": {
+        "tasks": 14
+      },
+      "test": {
+        "tasks": 19
+      }
+    }
+  },
+  "training_image_union": 1082
+}

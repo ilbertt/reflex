@@ -1,0 +1,166 @@
+{
+  "raw": {
+    "fields": {
+      "block": {
+        "n": 57,
+        "correct": 57,
+        "raw_nll_sum": 0.06405112073844066
+      },
+      "block_definition": {
+        "n": 57,
+        "correct": 57,
+        "raw_nll_sum": 0.00431849613050872
+      },
+      "operation": {
+        "n": 251,
+        "correct": 231,
+        "raw_nll_sum": 161.81465060606143
+      },
+      "register": {
+        "n": 267,
+        "correct": 255,
+        "raw_nll_sum": 76.2102880164083
+      },
+      "region": {
+        "n": 19,
+        "correct": 19,
+        "raw_nll_sum": 0.009962995478417724
+      },
+      "memory_width": {
+        "n": 67,
+        "correct": 67,
+        "raw_nll_sum": 0.007935058086559366
+      },
+      "address_base": {
+        "n": 67,
+        "correct": 66,
+        "raw_nll_sum": 1.9143284602041604
+      },
+      "address_index": {
+        "n": 67,
+        "correct": 67,
+        "raw_nll_sum": 0.2886387961640935
+      },
+      "address_scale": {
+        "n": 67,
+        "correct": 67,
+        "raw_nll_sum": 0.0020156474734065455
+      },
+      "displacement_digit": {
+        "n": 67,
+        "correct": 63,
+        "raw_nll_sum": 8.299351174062394
+      },
+      "immediate_marker": {
+        "n": 31,
+        "correct": 30,
+        "raw_nll_sum": 2.1211949661346807
+      },
+      "immediate_digit": {
+        "n": 47,
+        "correct": 45,
+        "raw_nll_sum": 3.037502610888623
+      },
+      "branch_reference": {
+        "n": 38,
+        "correct": 38,
+        "raw_nll_sum": 0.02043225767556578
+      },
+      "commit": {
+        "n": 19,
+        "correct": 19,
+        "raw_nll_sum": 0.00015246795805978763
+      },
+      "eos": {
+        "n": 19,
+        "correct": 19,
+        "raw_nll_sum": 0.0010293403902323917
+      }
+    },
+    "first_error": {
+      "register": 6,
+      "operation": 11,
+      "exact": 1,
+      "immediate_marker": 1
+    }
+  },
+  "grammar": {
+    "fields": {
+      "block": {
+        "n": 57,
+        "correct": 57,
+        "raw_nll_sum": 0.06405112073844066
+      },
+      "block_definition": {
+        "n": 57,
+        "correct": 57,
+        "raw_nll_sum": 0.00431849613050872
+      },
+      "operation": {
+        "n": 251,
+        "correct": 231,
+        "raw_nll_sum": 161.81465060606143
+      },
+      "register": {
+        "n": 267,
+        "correct": 255,
+        "raw_nll_sum": 76.2102880164083
+      },
+      "region": {
+        "n": 19,
+        "correct": 19,
+        "raw_nll_sum": 0.009962995478417724
+      },
+      "memory_width": {
+        "n": 67,
+        "correct": 67,
+        "raw_nll_sum": 0.007935058086559366
+      },
+      "address_base": {
+        "n": 67,
+        "correct": 66,
+        "raw_nll_sum": 1.9143284602041604
+      },
+      "address_index": {
+        "n": 67,
+        "correct": 67,
+        "raw_nll_sum": 0.2886387961640935
+      },
+      "address_scale": {
+        "n": 67,
+        "correct": 67,
+        "raw_nll_sum": 0.0020156474734065455
+      },
+      "displacement_digit": {
+        "n": 67,
+        "correct": 67,
+        "raw_nll_sum": 8.299351174062394
+      },
+      "immediate_marker": {
+        "n": 31,
+        "correct": 31,
+        "raw_nll_sum": 2.1211949661346807
+      },
+      "immediate_digit": {
+        "n": 47,
+        "correct": 45,
+        "raw_nll_sum": 3.037502610888623
+      },
+      "branch_reference": {
+        "n": 38,
+        "correct": 38,
+        "raw_nll_sum": 0.02043225767556578
+      },
+      "commit": {
+        "n": 19,
+        "correct": 19,
+        "raw_nll_sum": 0.00015246795805978763
+      }
+    },
+    "first_error": {
+      "register": 6,
+      "operation": 12,
+      "exact": 1
+    }
+  }
+}

@@ -2,8 +2,11 @@
 import argparse
 import hashlib
 import json
+import os
 from pathlib import Path
 import shutil
+import subprocess
+import sys
 
 
 def fingerprint(path):
@@ -12,6 +15,16 @@ def fingerprint(path):
 
 
 def collect(root, results):
+    selection=results/"selection.json"
+    if selection.is_file():
+        plan=json.loads(selection.read_text())
+        v2=results.parent
+        for label in ("progressive-42-1000","interleaved-42-300","transfer-42"):
+            target=v2/"adapters"/(label+".safetensors")
+            if not target.is_file():
+                subprocess.run([sys.executable,str(v2.parent/"native_modality_v1/export_adapter.py"),
+                                plan["paths"][label],str(target),"--backbone",
+                                os.environ.get("REFLEX_V2_BACKBONE","/tmp/reflex-v1/qwen")],check=True)
     artifacts=[]
     for path in sorted(root.glob("**/adapter.pt")):
         name=path.relative_to(root)

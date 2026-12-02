@@ -11,6 +11,7 @@ base=${REFLEX_V2_BACKBONE:-/tmp/reflex-v1/qwen}
 cargo build --release --locked --manifest-path ../native_computational_abi/Cargo.toml
 cargo build --release --locked --manifest-path ../native_modality_v1/bridge/Cargo.toml
 "$py" -m pytest -q .
+"$py" infra/verify_model_exports.py --backbone "$base" --root "$original" --out "$dest/exports.json"
 "$py" train.py --method direct --seed 42 --until 100 --backbone "$base" --out "$dest/pilot"
 "$py" infra/same_training.py "$original/direct-42-300/step-100" "$dest/pilot" --out "$dest/determinism.json"
 winner=$("$py" -c 'import json;print(json.load(open("results/selection.json"))["winner"])')

@@ -229,6 +229,9 @@ def final(s):
     for name in sorted({winner,s["matched_assembly"],s["best_assembly_validation"]}):
         path,arm=names[name]
         evaluate(name,path,arm,"latency","--splits","test","--batch-size",1,"--limit",6)
+    for name in sorted({winner,s["matched_assembly"],s["best_assembly_validation"],
+                        "direct-42-300","progressive-42-300","progressive-random-42-300","interleaved-42-300"}):
+        path,arm=names[name]
         field_dir=RESULT/"fields"/name
         if not (field_dir/f"{arm}.json").exists():
             call("diagnosis/teacher_forced.py","--backbone",BASE,"--corpus","data/verified.jsonl","--arm",arm,

@@ -89,12 +89,15 @@ def pairs(left,right,panels,corpus):
             x,y = int(a[task]["functional_pass"]),int(b[task]["functional_pass"])
             counts[(x,y)]+=1
             groups[corpus[task]["template_group"]].append(x-y)
+        joint=[k for k in shared if a[k]["functional_pass"] and b[k]["functional_pass"]]
+        joint_passes={label:statistics.mean(side[k]["passes"] for k in joint) if joint else None
+                     for label,side in (("left",a),("right",b))}
         deltas = {key:sum(values)/len(values) for key,values in sorted(groups.items())}
         splits[split] = dict(paired_tasks=len(shared),left_only_ids=sorted(a.keys()-b.keys()),
                              right_only_ids=sorted(b.keys()-a.keys()),both_pass=counts[1,1],
                              left_pass_right_fail=counts[1,0],left_fail_right_pass=counts[0,1],
                              both_fail=counts[0,0],delta_fraction=(counts[1,0]-counts[0,1])/len(shared) if shared else None,
-                             group_delta_fractions=deltas,
+                             joint_success_mean_forward_passes=joint_passes,group_delta_fractions=deltas,
                              macro_group_delta=statistics.mean(deltas.values()) if deltas else None)
     return result | dict(status="observed",cohorts=splits)
 

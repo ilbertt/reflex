@@ -1,0 +1,71 @@
+{
+  "cohorts": {
+    "held_out_family": {
+      "tasks": 14,
+      "greedy_passed": 0,
+      "greedy_wilson_95": [
+        1.3877787807814457e-17,
+        0.2153108027376358
+      ],
+      "greedy_linked": 14,
+      "greedy_valid_abi": 14,
+      "greedy_failure_categories": {
+        "execution_failure": 14
+      },
+      "mean_output_ids": 61.92857142857143,
+      "mean_neural_passes": 61.92857142857143,
+      "actual_batch_neural_calls": 149,
+      "forward_calls_source": "transformer_hook",
+      "median_generation_s": 1.365904430509545,
+      "median_linked_construction_ns": 26341.5,
+      "median_linked_prompt_to_image_s": 1.9325479641013552
+    },
+    "test": {
+      "tasks": 19,
+      "greedy_passed": 8,
+      "greedy_wilson_95": [
+        0.23141891282454238,
+        0.6372409646574496
+      ],
+      "greedy_linked": 19,
+      "greedy_valid_abi": 19,
+      "greedy_failure_categories": {
+        "execution_failure": 11,
+        "pass": 8
+      },
+      "mean_output_ids": 58.94736842105263,
+      "mean_neural_passes": 58.94736842105263,
+      "actual_batch_neural_calls": 133,
+      "forward_calls_source": "transformer_hook",
+      "median_generation_s": 1.7724938271567225,
+      "median_linked_construction_ns": 50536,
+      "median_linked_prompt_to_image_s": 2.119362566953385
+    }
+  },
+  "corpus_sha256": "938665a34b8b96ead3d1d2c7927080058a719c10233bef4264345f8467bcfd04",
+  "verifier_sha256": {
+    "native_modality_v2/data/benchmark.py": "91987180f5183a5fd6d895eea0c2a7f20202dfac2a738b215d899e19ba1e3fa2",
+    "native_modality_v1/corpus.py": "734d47041d26db4cc0add27fdbd1b4b810de0f26b3fdbc529a4a670389b731f4",
+    "native_computational_abi/frame.py": "1414d6a5652294086b86a0bfe0ef7c05389b3e99cb87c010dbb407cde688c291"
+  },
+  "adapter_sha256": "a7837b2bf8ad7c20add19fd3d013aafcad5ed6ceeacf5ef89bf5e3f33cf76edc",
+  "config": {
+    "backbone": "/tmp/reflex-v1/qwen",
+    "adapter": "/tmp/reflex-v2/direct-42-300",
+    "arm": "native",
+    "corpus": "/workspace/reflex/experiments/native_modality_v2/data/verified.jsonl",
+    "splits": [
+      "test",
+      "held_out_family"
+    ],
+    "limit": 0,
+    "ids": null,
+    "samples": 0,
+    "temperature": 0.7,
+    "top_k": 20,
+    "seed": 7123,
+    "max_tokens": 384,
+    "batch_size": 12,
+    "out": "results/final/direct-42-300.jsonl"
+  }
+}
