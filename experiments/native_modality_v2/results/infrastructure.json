@@ -27,12 +27,35 @@
     "compute_estimate_usd": 0.806661111111111,
     "storage_estimate_usd": 0.008545138888888889,
     "measured_lifetime_estimate_usd": 0.8152062499999999,
-    "posted_gpu_usd": 0.22563468478620052,
-    "posted_disk_usd": 0.0026041670935228467,
-    "posted_to_date_usd": 0.22823885187972337,
-    "billing_fully_posted": false,
-    "billing_observation": "Initial posted row covers only part of the lifetime.",
-    "storage_rate_source": "https://docs.runpod.io/pods/pricing"
+    "posted_gpu_usd": 0.8066273536533117,
+    "posted_disk_usd": 0.008564816205762327,
+    "posted_to_date_usd": 0.8151921698590741,
+    "billing_fully_posted": true,
+    "billing_observation": "Final per-Pod billing records reconcile with the audited lifetime and quoted rate.",
+    "storage_rate_source": "https://docs.runpod.io/pods/pricing",
+    "first_partial_posted_usd": 0.22823885187972337,
+    "final_posted_usd": 0.8151921698590741,
+    "billing_records": [
+      {
+        "cpuAmount": 0,
+        "diskAmount": 0.005729167605750263,
+        "endTime": "2026-12-02T14:00:00Z",
+        "gpuAmount": 0.5205338913947344,
+        "podId": "wie9jpc5imdxgu",
+        "startTime": "2026-12-02T13:00:00Z",
+        "totalAmount": 0.5262630590004846
+      },
+      {
+        "cpuAmount": 0,
+        "diskAmount": 0.002835648600012064,
+        "endTime": "2026-12-02T15:00:00Z",
+        "gpuAmount": 0.28609346225857735,
+        "podId": "wie9jpc5imdxgu",
+        "startTime": "2026-12-02T14:00:00Z",
+        "totalAmount": 0.2889291108585894
+      }
+    ],
+    "billing_checked_utc": "2026-12-02T15:26:40.454960+00:00"
   },
   "estimated_shared_total_usd": 1.2470782610459252,
   "estimated_remaining_usd": 3.7529217389540745,
@@ -40,5 +63,7 @@
     "pods": 0,
     "network_volumes": 0,
     "global_volumes": 0
-  }
+  },
+  "shared_total_posted_usd": 1.2470641809049994,
+  "remaining_usd": 3.7529358190950006
 }
