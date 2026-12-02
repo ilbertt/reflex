@@ -2,10 +2,18 @@
 set -euo pipefail
 ROOT="$(cd "$(dirname "${BASH_SOURCE[0]}")/../.." && pwd)"
 EXP="$ROOT/experiments/neural_dataflow_execution"
-PY="${PY:-$ROOT/experiments/cross_representation_distillation/.venv/bin/python}"
+default_python="$ROOT/experiments/cross_representation_distillation/.venv/bin/python"
+if [[ ! -x "$default_python" ]]; then default_python=python3; fi
+PY="${PY:-$default_python}"
 export PYTHONPATH="$EXP:$ROOT/experiments/cross_representation_distillation:$ROOT/experiments/neural_compute_machine:$ROOT"
 cd "$ROOT"
-SEEDS=(${SEEDS:-"0 1 2"})
+if [[ ${1:-} == --replay ]]; then
+  "$PY" scripts/restore_research_artifacts.py neural_dataflow_execution
+  "$PY" -m pytest "$EXP/tests" -q
+  "$PY" -m nde.replay
+  exit 0
+fi
+read -r -a run_seeds <<< "${SEEDS:-0 1 2}"
 EPOCHS=${EPOCHS:-35}
 
 run_eval() {
@@ -34,7 +42,7 @@ if [[ ! -f "$EXP/results/data/manifest.json" ]]; then
   "$PY" -m nde.tasks > "$EXP/results/generate.log" 2>&1
 fi
 "$PY" -m pytest "$EXP/tests" -q | tee "$EXP/results/test.log"
-for seed in "${SEEDS[@]}"; do
+for seed in "${run_seeds[@]}"; do
   run_eval "df_pointer_seed$seed" --kind df_pointer
   run_eval "df_categorical_seed$seed" --kind df_categorical
 done
@@ -63,4 +71,4 @@ if [[ ! -f "$EXP/results/device_benchmark.json" ]]; then
   "$PY" -m nde.benchmark > "$EXP/results/device_benchmark.log" 2>&1
 fi
 "$PY" -m nde.evaluate --deterministic --out "$EXP/results/deterministic.json" > "$EXP/results/deterministic.log" 2>&1
-"$PY" -m nde.summarize --root "$EXP"
+"$PY" -m nde.summarize --root experiments/neural_dataflow_execution
