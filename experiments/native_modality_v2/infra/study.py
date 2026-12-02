@@ -174,7 +174,27 @@ def extensions(state):
     return state
 
 
+def focused_feedback(s):
+    """Secondary mechanism control; hold the primary selection fixed."""
+    method=s["promoted"]
+    source=s["base_label"]
+    until=int(source.split("-")[-1])+100
+    for seed in (42,91):
+        start=s["paths"][source.replace("-42-",f"-{seed}-")]
+        sampled="train-samples" if seed==42 else "train-samples-91"
+        evaluate(sampled,start,"native","feedback","--splits","train","--limit",72,"--samples",3)
+        folder=RESULT/"feedback"/f"hard-cases-{seed}"
+        if not (folder/"selection.json").exists():
+            call("evaluation/hard_cases.py","--attempts",RESULT/"feedback"/(sampled+".jsonl"),"--out-dir",folder)
+        for group in ("hard","random"):
+            name=f"correction-{group}-{seed}"
+            out=train(method,seed,until,name,resume=Path(start),replay=folder/(group+".jsonl"))
+            s["paths"][name]=str(out)
+            s["validation"][name]=evaluate(name,out,"native","validation","--splits","validation")["validation"]
+
+
 def final(s):
+    focused_feedback(s)
     method,paths=s["promoted"],s["paths"]
     winner=s["winner"]
     names={f"{m}-42-300":(WORK/f"{m}-42-300","assembly" if m=="assembly" else "native") for m in (*NATIVE,"assembly")}
@@ -187,17 +207,26 @@ def final(s):
             call(V1/"export_adapter.py",WORK/f"historical/reference/{arm}",historical,"--backbone",BASE)
         names[f"v1-100-{arm}"]=(historical,arm)
     names["pretrained"]=(None,"assembly")
+    # Freeze an independently validation-selected assembly comparator before opening final tasks.
+    matched_assembly=s["matched_assembly"]
+    if matched_assembly not in s["validation"]:
+        s["validation"][matched_assembly]=evaluate(matched_assembly,names[matched_assembly][0],"assembly",
+                                                    "validation","--splits","validation")["validation"]
+    choices=[(name,stats) for name,stats in s["validation"].items()
+             if name.startswith("assembly") and "42" in name.split("-")]
+    s["best_assembly_validation"]=min(choices,key=ranking)[0]
+    (RESULT/"selection.json").write_text(json.dumps(s,indent=2)+"\n")
     (RESULT/"demos").mkdir(exist_ok=True)
     (V2/"adapters").mkdir(exist_ok=True)
-    for name in sorted({winner,winner.replace("42","91"),s["matched_assembly"],s["matched_native"],"feedback-42"}):
+    for name in sorted({winner,winner.replace("42","91"),s["matched_assembly"],s["matched_native"],s["best_assembly_validation"],"feedback-42"}):
         path=V2/"adapters"/f"{name}.safetensors"
         if not path.exists():
             call(V1/"export_adapter.py",names[name][0],path,"--backbone",BASE)
         names[name]=(path,names[name][1])
     for name,(path,arm) in names.items():
-        samples=3 if name in {winner,s["matched_native"],s["matched_assembly"]} else 0
+        samples=3 if name in {winner,s["matched_native"],s["matched_assembly"],s["best_assembly_validation"]} else 0
         evaluate(name,path,arm,"final","--splits","test","held_out_family","--samples",samples)
-    for name in sorted({winner,s["matched_assembly"]}):
+    for name in sorted({winner,s["matched_assembly"],s["best_assembly_validation"]}):
         path,arm=names[name]
         evaluate(name,path,arm,"latency","--splits","test","--batch-size",1,"--limit",6)
         field_dir=RESULT/"fields"/name

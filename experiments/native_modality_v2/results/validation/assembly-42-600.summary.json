@@ -1,0 +1,50 @@
+{
+  "cohorts": {
+    "validation": {
+      "tasks": 19,
+      "greedy_passed": 11,
+      "greedy_wilson_95": [
+        0.3627590353425504,
+        0.7685810871754576
+      ],
+      "greedy_linked": 19,
+      "greedy_valid_abi": null,
+      "greedy_failure_categories": {
+        "pass": 11,
+        "execution_failure": 8
+      },
+      "mean_output_ids": 95.52631578947368,
+      "mean_neural_passes": 96.52631578947368,
+      "actual_batch_neural_calls": 213,
+      "forward_calls_source": "transformer_hook",
+      "median_generation_s": 2.1893993699923158,
+      "median_linked_construction_ns": 6746428,
+      "median_linked_prompt_to_image_s": 2.8048344630179165
+    }
+  },
+  "corpus_sha256": "938665a34b8b96ead3d1d2c7927080058a719c10233bef4264345f8467bcfd04",
+  "verifier_sha256": {
+    "native_modality_v2/data/benchmark.py": "91987180f5183a5fd6d895eea0c2a7f20202dfac2a738b215d899e19ba1e3fa2",
+    "native_modality_v1/corpus.py": "734d47041d26db4cc0add27fdbd1b4b810de0f26b3fdbc529a4a670389b731f4",
+    "native_computational_abi/frame.py": "1414d6a5652294086b86a0bfe0ef7c05389b3e99cb87c010dbb407cde688c291"
+  },
+  "adapter_sha256": "3b85ba618664843127e5324afb7009fdfa39b15d76946a93da93de6f74e4c18d",
+  "config": {
+    "backbone": "/tmp/reflex-v1/qwen",
+    "adapter": "/tmp/reflex-v2/assembly-42-1000/step-600",
+    "arm": "assembly",
+    "corpus": "/workspace/reflex/experiments/native_modality_v2/data/verified.jsonl",
+    "splits": [
+      "validation"
+    ],
+    "limit": 0,
+    "ids": null,
+    "samples": 0,
+    "temperature": 0.7,
+    "top_k": 20,
+    "seed": 7123,
+    "max_tokens": 384,
+    "batch_size": 12,
+    "out": "results/validation/assembly-42-600.jsonl"
+  }
+}

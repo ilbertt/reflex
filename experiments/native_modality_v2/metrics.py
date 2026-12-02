@@ -101,7 +101,7 @@ def pairs(left,right,panels,corpus):
 
 def selected_pairs(selection,panels,corpus):
     lhs = selection.get("winner")
-    expected = [selection.get("matched_assembly"),selection.get("matched_native"),
+    expected = [selection.get("matched_assembly"),selection.get("matched_native"),selection.get("best_assembly_validation"),
                 "v1-100-native","v1-400-native","v1-100-assembly","v1-400-assembly","pretrained",
                 "feedback-42","continued-42","transfer-42"]
     expected.extend(sorted(k for k in panels if k.startswith("direct-")))
@@ -110,7 +110,12 @@ def selected_pairs(selection,panels,corpus):
         comparisons.append((selection["matched_native"],selection["matched_assembly"]))
     if lhs and selection.get("matched_assembly"):
         comparisons.append((lhs.replace("42","91"),selection["matched_assembly"].replace("42","91")))
+    if lhs and selection.get("best_assembly_validation"):
+        comparisons.append((lhs.replace("42","91"),selection["best_assembly_validation"].replace("42","91")))
     comparisons.append(("feedback-42","continued-42"))
+    for seed in (42,91):
+        if f"correction-hard-{seed}" in panels:
+            comparisons.append((f"correction-hard-{seed}",f"correction-random-{seed}"))
     # Repeat the matched comparison separately for every other recorded seed
     # when cohort filenames encode method, seed and optimizer step count.
     n = re.fullmatch(r"(.+)-(\d+)-(\d+)",selection.get("matched_native","") or "")
@@ -208,6 +213,7 @@ def aggregate(results,corpus_path):
     data["missing_expected_final_models"]=sorted(expected_models-final_panels.keys())
     data["feedback"]={p.name.removesuffix(".summary.json"):load(p)
                       for p in sorted((results/"feedback").glob("*.summary.json"))}
+    data["focused_feedback"]={p.parent.name:load(p) for p in sorted((results/"feedback").glob("hard-cases-*/selection.json"))}
     if not data["feedback"]:
         missing.append("feedback/*.summary.json")
     data["modifications"]=optional("modifications.summary.json")

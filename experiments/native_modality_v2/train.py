@@ -113,7 +113,7 @@ def run(args):
         crossed = total_targets < args.token_snapshot <= total_targets+count
         total_targets += count
         if step % 100 == 0 or step in snapshots or crossed or step==args.until:
-            print(step,stage,round(loss.item(),4),total_targets,round(seconds,2),flush=True)
+            print(step,history[-1]["stage"],round(loss.item(),4),total_targets,round(seconds,2),flush=True)
         if step in snapshots or crossed or step==args.until:
             with torch.no_grad():
                 engine.eval()

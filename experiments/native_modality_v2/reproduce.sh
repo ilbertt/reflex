@@ -12,6 +12,7 @@ cargo build --release --locked --manifest-path ../native_computational_abi/Cargo
 cargo build --release --locked --manifest-path ../native_modality_v1/bridge/Cargo.toml
 "$py" -m pytest -q ../native_modality_v1/tests
 "$py" -m pytest -q .
+"$py" ../native_modality_v1/replay_results.py
 "$py" data/build.py --check
 "$py" transfer/practice.py --out "$run/transfer"
 cmp "$run/transfer/practice.jsonl" transfer/practice.jsonl
@@ -36,8 +37,16 @@ done
 for log in results/feedback/train-samples*.jsonl; do
   name=$(basename "$log")
   target=${name/train-samples/replay}
-  "$py" evaluation/feedback.py --attempts "$log" --out "$run/$target" --include-corrections
-  cmp "$run/$target" "results/feedback/$target"
+  if [[ -f "results/feedback/$target" ]]; then
+    "$py" evaluation/feedback.py --attempts "$log" --out "$run/$target" --include-corrections
+    cmp "$run/$target" "results/feedback/$target"
+  fi
+  seed=42
+  if [[ "$name" == *-91.jsonl ]]; then seed=91; fi
+  "$py" evaluation/hard_cases.py --attempts "$log" --out-dir "$run/hard-cases-$seed"
+  for group in hard random; do
+    cmp "$run/hard-cases-$seed/$group.jsonl" "results/feedback/hard-cases-$seed/$group.jsonl"
+  done
 done
 "$py" infra/verify_evidence.py
 "$py" infra/novelty.py --check
