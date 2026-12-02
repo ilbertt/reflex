@@ -82,6 +82,7 @@ def main():
     for k,path in [('edit','edit-heldout.summary.json'),('replay','feedback-replay.summary.json'),
                    ('preference','preference/preference.json'),('challenge_stress','challenge-stress.json'),
                    ('clean_pilots','reproduction/pilot-comparison.json'),('infrastructure','infrastructure.json'),
+                   ('determinism','reproduction/deterministic-comparison.json'),('native_exports','reproduction/exports.json'),
                    ('live_demo','demo/verification.json'),('input_counter','human-demo/verification.json')]:
         if (result/path).exists():info[k]=doc(result/path)
     (result/'metrics.json').write_text(json.dumps(info,indent=2,sort_keys=True)+'\n')

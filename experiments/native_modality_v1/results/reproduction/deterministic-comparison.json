@@ -1,0 +1,24 @@
+{
+  "assembly": {
+    "trials": 24,
+    "functional_passes": 15,
+    "identical_outputs": 24,
+    "identical_outcomes": 24,
+    "training_steps": 100,
+    "identical_trajectory": true,
+    "parameter_tensors": 224,
+    "bit_identical_tensors": 224,
+    "maximum_parameter_difference": 0.0
+  },
+  "native": {
+    "trials": 24,
+    "functional_passes": 5,
+    "identical_outputs": 24,
+    "identical_outcomes": 24,
+    "training_steps": 100,
+    "identical_trajectory": true,
+    "parameter_tensors": 227,
+    "bit_identical_tensors": 227,
+    "maximum_parameter_difference": 0.0
+  }
+}

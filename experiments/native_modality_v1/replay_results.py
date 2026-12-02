@@ -18,7 +18,9 @@ def main():
     corpus={r['id']:r for f in ('verified.jsonl','challenge.jsonl','blind.jsonl') for r in read_corpus(ROOT/'dataset'/f)}
     sets=0
     count=0
-    for archive in sorted(args.results.glob('*.jsonl')):
+    trials = list(args.results.glob('*.jsonl'))
+    trials.extend((args.results/'reproduction/deterministic').glob('*.jsonl'))
+    for archive in sorted(trials):
         rows=read_corpus(archive)
         if not rows or 'category' not in rows[0] or 'encoded' not in rows[0]:
             continue
@@ -35,6 +37,10 @@ def main():
         sets+=1
     if not sets:
         raise ValueError('no generation records')
+    for name,evidence in json.loads((args.results/'reproduction/exports.json').read_text()).items():
+        with (ROOT/'adapters'/f'{name}.safetensors').open('rb') as adapter:
+            if hashlib.file_digest(adapter,'sha256').hexdigest()!=evidence['bundled_sha256']:
+                raise ValueError(f'{name} differs from the verified native export')
     from edit_control import Fixture,trial
     edits=read_corpus(args.results/'edit-heldout.jsonl')
     edit_tasks={r['id']:r for r in read_corpus(ROOT/'dataset/edits.jsonl')}

@@ -1,0 +1,11 @@
+{
+  "scope": "December 1 RTX 3090 ordinary-CUDA pilots, transcribed from the saved comparison output before the Pod was deleted",
+  "assembly": {
+    "trials": 24, "functional_passes": 16, "identical_outputs": 17, "identical_outcomes": 20,
+    "parameter_tensors": 224, "bit_identical_tensors": 0, "maximum_parameter_difference": 0.012759632430970669
+  },
+  "native": {
+    "trials": 24, "functional_passes": 5, "identical_outputs": 6, "identical_outcomes": 18,
+    "parameter_tensors": 227, "bit_identical_tensors": 0, "maximum_parameter_difference": 0.13379907608032227
+  }
+}

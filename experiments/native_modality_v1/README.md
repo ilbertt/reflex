@@ -32,6 +32,10 @@ For the independently worded input-counter demonstration, run `python human_demo
 
 ## Verify the experiment
 
+The three shipped native adapters include their fixed BF16 input and output anchors. The loader reads those tensors directly. The original and bundled exports generated identical IDs for the tile, counter and state-edit demonstrations. [Export checks](results/reproduction/exports.json)
+
+To repeat the deterministic training comparison on a provisioned CUDA host, run `bash infra/setup.sh`, `bash infra/fetch.sh qwen`, then `tmux new-session -s reflex-det 'bash infra/deterministic_pilots.sh /tmp/reflex-det-new'` from this directory. Choose a fresh output directory. The script starts two independent 100-update runs per arm and compares their training traces, parameters, generated IDs and execution outcomes. [Deterministic comparison](results/reproduction/deterministic-comparison.json)
+
 From the experiment directory, run the replay in tmux:
 
 ```bash
