@@ -32,6 +32,14 @@ def main(args):
         run("workbench/demo.py","--backbone",args.backbone,"--binder",binder,"--adapter",V3/"adapters"/(selection["live_model"]+".safetensors"),
             "--corpus",wording,"--out",output,"--ids","wb.user.calculator","wb.user.drawing","wb.user.files")
     run("workbench/replay.py","--corpus",wording,"--out",output)
+    patch_output=result/"patch-study"
+    if not (patch_output/"summary.json").exists():
+        creator=selection.get("enriched_model",selection["live_model"])
+        run("workbench/patch_study.py","run","--corpus",corpus,"--backbone",args.backbone,
+            "--adapter",V3/"adapters"/(selection["live_model"]+".safetensors"),
+            "--creator",V3/"adapters"/(creator+".safetensors"),"--out",patch_output,
+            "--export",V3/"adapters/observed-block-42.safetensors","--checkpoint-dir",args.work/"models/observed-block-42")
+    run("workbench/patch_study.py","replay","--corpus",corpus,"--out",patch_output)
     run("coverage/experiment.py","run","--source",corpus,"--work",args.work/"coverage","--backbone",args.backbone)
     run("infra/collect.py","--work",args.work)
 if __name__=="__main__":

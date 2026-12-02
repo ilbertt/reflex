@@ -237,9 +237,13 @@ def demos(results):
                     details[filename.removesuffix(".json")+"_sha256"]=sha(path)
                     measured=read(path)
                     for key in ("stale_retry","canvas_preserved","unchanged_outside_word","resumed_model_free",
-                                "final_frame_verified","executable_modification","generation_wall_ns","install_ns","forward_calls"):
+                                "final_frame_verified","volume_persisted_after_restart","executable_modification","generation_wall_ns","install_ns","forward_calls"):
                         if key in measured:
                             details[key]=measured[key]
+                    frames=[f["step_ns"]/1e6 for f in measured.get("frames",[]) if "step_ns" in f]
+                    if frames:
+                        details["measured_frame_events"]=len(frames)
+                        details["median_bounded_frame_ms"]=statistics.median(frames)
             # Older indexes used null for a rejected generated patch, and ignored
             # rollback when checking its behavior. Always derive success from
             # the full receipt. Retain the original index value for traceability.
@@ -251,6 +255,7 @@ def demos(results):
             details["executable"] = (isinstance(patch,dict) and patch.get("applied") is True
                                      and patch.get("state_preserved") is True
                                      and patch.get("rolled_back") is not True
+                                     and patch.get("success", True) is True
                                      and (patch.get("behavior") or {}).get("functional_pass") is True
                                     ) if attempted else None
             attempts.append(details)
@@ -337,6 +342,7 @@ def aggregate(results, prior=None, strict=False):
     analysis["demos"]=demos(results)
     analysis["binding_handwritten"]=optional(results,"binding-challenge/metrics.json")
     analysis["binding_cpu_repeat"]=optional(results,"reproduction/cpu-binding.json")
+    analysis["block_edit_study"]=optional(results,"patch-study/summary.json")
     analysis["coverage_diagnostic"]=optional(results,"coverage/metrics.json")
     analysis["coverage_eligibility"]=optional(results,"coverage/eligibility.json")
     stress=optional(results,"generalization-audit.json")

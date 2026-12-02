@@ -28,6 +28,7 @@ shopt -s nullglob
 for folder in results/demos/*; do "$py" workbench/replay.py --corpus .runs/combined.jsonl --out "$folder"; done
 "$py" workbench/requests.py --corpus .runs/combined.jsonl --out .runs/workbench-wording.jsonl
 "$py" workbench/replay.py --corpus .runs/workbench-wording.jsonl --out results/wording-demo
+"$py" workbench/patch_study.py replay --corpus .runs/combined.jsonl --out results/patch-study
 "$py" infra/generalization.py --corpus .runs/combined.jsonl --check
 "$py" metrics.py --check
 echo "Verified Reflex v3"

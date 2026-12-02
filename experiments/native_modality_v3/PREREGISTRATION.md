@@ -31,3 +31,7 @@ If the primary live candidate scores below 4/4 on the workbench validation reque
 ## Additional user-worded workbench probe
 
 Before any primary test generation, freeze three ordinary-language requests for a multiplier, persistent drawing editor, and four-slot notebook. They use familiar behaviors with previously unseen wording and a single common device contract. The primary live model receives only these requests. Score against the already frozen corresponding behavior laws and record every creation, subsequent edit and failure separately. These probes cannot change the primary model selection or the six fixed demonstration requests. [Prompts and device interface](workbench/requests.py)
+
+## Observed-block editing supplement
+
+Train one separate seed-42 editor for 200 updates from the validation-selected native constructor, using the observed numerical block prefix that the workbench uses for a patch. Its 72 training-only transitions exclude the eight fixed evaluation transitions. Compare the original constructor and the trained editor on the same installed source, requested change, state and oracle. The separate live product-to-sum session uses a fresh constructor output from the predefined enriched workbench adapter when it exists, otherwise from the primary. This choice is made before the first final workbench generation. The patch study cannot affect any primary score or constructor selection. [Patch protocol](workbench/PATCH_PROTOCOL.md)
