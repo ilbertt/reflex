@@ -1,0 +1,422 @@
+{
+  "pair_sha256": "f81f7e9c669ba0e4a48bf0b34d535698dfa7c453d568520bf27b8f08daac72ed",
+  "training_pairs": 72,
+  "test_pairs": 8,
+  "training_by_category": {
+    "calculator": 48,
+    "drawing": 20,
+    "files": 4
+  },
+  "test_ids": [
+    {
+      "source": "wb.calculator.product.0",
+      "target": "wb.calculator.sum.0",
+      "handle": 1,
+      "prompt": "Change the running calculator formula to A plus B. Keep its result word and display position."
+    },
+    {
+      "source": "wb.calculator.product.2",
+      "target": "wb.calculator.sum.2",
+      "handle": 1,
+      "prompt": "Change the running calculator formula to A plus B. Keep its result word and display position."
+    },
+    {
+      "source": "wb.calculator.difference.0",
+      "target": "wb.calculator.union.0",
+      "handle": 1,
+      "prompt": "Change the running calculator formula to the bitwise OR of A and B. Keep its result word and display position."
+    },
+    {
+      "source": "wb.calculator.difference.2",
+      "target": "wb.calculator.union.2",
+      "handle": 1,
+      "prompt": "Change the running calculator formula to the bitwise OR of A and B. Keep its result word and display position."
+    },
+    {
+      "source": "wb.drawing.toggle.0",
+      "target": "wb.drawing.paint.0",
+      "handle": 1,
+      "prompt": "Change the brush to replace the pointed pixel with ink A. Keep the existing button, pointer and canvas."
+    },
+    {
+      "source": "wb.drawing.toggle.1",
+      "target": "wb.drawing.paint.1",
+      "handle": 1,
+      "prompt": "Change the brush to replace the pointed pixel with ink A. Keep the existing button, pointer and canvas."
+    },
+    {
+      "source": "wb.files.rename.1",
+      "target": "wb.files.rename.3",
+      "handle": 2,
+      "prompt": "Use Right as the rename key for this file manager. Keep its directory, current contents and other controls."
+    },
+    {
+      "source": "wb.files.rename.3",
+      "target": "wb.files.rename.1",
+      "handle": 2,
+      "prompt": "Use Left as the rename key for this file manager. Keep its directory, current contents and other controls."
+    }
+  ],
+  "training_ids": [
+    [
+      "wb.calculator.difference.0",
+      "wb.calculator.product.0",
+      1
+    ],
+    [
+      "wb.calculator.difference.0",
+      "wb.calculator.sum.0",
+      1
+    ],
+    [
+      "wb.calculator.difference.1",
+      "wb.calculator.product.1",
+      1
+    ],
+    [
+      "wb.calculator.difference.1",
+      "wb.calculator.sum.1",
+      1
+    ],
+    [
+      "wb.calculator.difference.2",
+      "wb.calculator.product.2",
+      1
+    ],
+    [
+      "wb.calculator.difference.2",
+      "wb.calculator.sum.2",
+      1
+    ],
+    [
+      "wb.calculator.difference.3",
+      "wb.calculator.product.3",
+      1
+    ],
+    [
+      "wb.calculator.difference.3",
+      "wb.calculator.sum.3",
+      1
+    ],
+    [
+      "wb.calculator.difference.4",
+      "wb.calculator.product.4",
+      1
+    ],
+    [
+      "wb.calculator.difference.4",
+      "wb.calculator.sum.4",
+      1
+    ],
+    [
+      "wb.calculator.difference.5",
+      "wb.calculator.product.5",
+      1
+    ],
+    [
+      "wb.calculator.difference.5",
+      "wb.calculator.sum.5",
+      1
+    ],
+    [
+      "wb.calculator.product.0",
+      "wb.calculator.difference.0",
+      1
+    ],
+    [
+      "wb.calculator.product.0",
+      "wb.calculator.union.0",
+      1
+    ],
+    [
+      "wb.calculator.product.1",
+      "wb.calculator.difference.1",
+      1
+    ],
+    [
+      "wb.calculator.product.1",
+      "wb.calculator.union.1",
+      1
+    ],
+    [
+      "wb.calculator.product.2",
+      "wb.calculator.difference.2",
+      1
+    ],
+    [
+      "wb.calculator.product.2",
+      "wb.calculator.union.2",
+      1
+    ],
+    [
+      "wb.calculator.product.3",
+      "wb.calculator.difference.3",
+      1
+    ],
+    [
+      "wb.calculator.product.3",
+      "wb.calculator.union.3",
+      1
+    ],
+    [
+      "wb.calculator.product.4",
+      "wb.calculator.difference.4",
+      1
+    ],
+    [
+      "wb.calculator.product.4",
+      "wb.calculator.union.4",
+      1
+    ],
+    [
+      "wb.calculator.product.5",
+      "wb.calculator.difference.5",
+      1
+    ],
+    [
+      "wb.calculator.product.5",
+      "wb.calculator.union.5",
+      1
+    ],
+    [
+      "wb.calculator.sum.0",
+      "wb.calculator.difference.0",
+      1
+    ],
+    [
+      "wb.calculator.sum.0",
+      "wb.calculator.union.0",
+      1
+    ],
+    [
+      "wb.calculator.sum.1",
+      "wb.calculator.difference.1",
+      1
+    ],
+    [
+      "wb.calculator.sum.1",
+      "wb.calculator.union.1",
+      1
+    ],
+    [
+      "wb.calculator.sum.2",
+      "wb.calculator.difference.2",
+      1
+    ],
+    [
+      "wb.calculator.sum.2",
+      "wb.calculator.union.2",
+      1
+    ],
+    [
+      "wb.calculator.sum.3",
+      "wb.calculator.difference.3",
+      1
+    ],
+    [
+      "wb.calculator.sum.3",
+      "wb.calculator.union.3",
+      1
+    ],
+    [
+      "wb.calculator.sum.4",
+      "wb.calculator.difference.4",
+      1
+    ],
+    [
+      "wb.calculator.sum.4",
+      "wb.calculator.union.4",
+      1
+    ],
+    [
+      "wb.calculator.sum.5",
+      "wb.calculator.difference.5",
+      1
+    ],
+    [
+      "wb.calculator.sum.5",
+      "wb.calculator.union.5",
+      1
+    ],
+    [
+      "wb.calculator.union.0",
+      "wb.calculator.product.0",
+      1
+    ],
+    [
+      "wb.calculator.union.0",
+      "wb.calculator.sum.0",
+      1
+    ],
+    [
+      "wb.calculator.union.1",
+      "wb.calculator.product.1",
+      1
+    ],
+    [
+      "wb.calculator.union.1",
+      "wb.calculator.sum.1",
+      1
+    ],
+    [
+      "wb.calculator.union.2",
+      "wb.calculator.product.2",
+      1
+    ],
+    [
+      "wb.calculator.union.2",
+      "wb.calculator.sum.2",
+      1
+    ],
+    [
+      "wb.calculator.union.3",
+      "wb.calculator.product.3",
+      1
+    ],
+    [
+      "wb.calculator.union.3",
+      "wb.calculator.sum.3",
+      1
+    ],
+    [
+      "wb.calculator.union.4",
+      "wb.calculator.product.4",
+      1
+    ],
+    [
+      "wb.calculator.union.4",
+      "wb.calculator.sum.4",
+      1
+    ],
+    [
+      "wb.calculator.union.5",
+      "wb.calculator.product.5",
+      1
+    ],
+    [
+      "wb.calculator.union.5",
+      "wb.calculator.sum.5",
+      1
+    ],
+    [
+      "wb.drawing.highlight.0",
+      "wb.drawing.paint.0",
+      1
+    ],
+    [
+      "wb.drawing.highlight.0",
+      "wb.drawing.toggle.0",
+      1
+    ],
+    [
+      "wb.drawing.highlight.1",
+      "wb.drawing.paint.1",
+      1
+    ],
+    [
+      "wb.drawing.highlight.1",
+      "wb.drawing.toggle.1",
+      1
+    ],
+    [
+      "wb.drawing.highlight.2",
+      "wb.drawing.paint.2",
+      1
+    ],
+    [
+      "wb.drawing.highlight.2",
+      "wb.drawing.toggle.2",
+      1
+    ],
+    [
+      "wb.drawing.highlight.3",
+      "wb.drawing.paint.3",
+      1
+    ],
+    [
+      "wb.drawing.highlight.3",
+      "wb.drawing.toggle.3",
+      1
+    ],
+    [
+      "wb.drawing.highlight.4",
+      "wb.drawing.paint.4",
+      1
+    ],
+    [
+      "wb.drawing.highlight.4",
+      "wb.drawing.toggle.4",
+      1
+    ],
+    [
+      "wb.drawing.paint.0",
+      "wb.drawing.highlight.0",
+      1
+    ],
+    [
+      "wb.drawing.paint.1",
+      "wb.drawing.highlight.1",
+      1
+    ],
+    [
+      "wb.drawing.paint.2",
+      "wb.drawing.highlight.2",
+      1
+    ],
+    [
+      "wb.drawing.paint.3",
+      "wb.drawing.highlight.3",
+      1
+    ],
+    [
+      "wb.drawing.paint.4",
+      "wb.drawing.highlight.4",
+      1
+    ],
+    [
+      "wb.drawing.toggle.0",
+      "wb.drawing.highlight.0",
+      1
+    ],
+    [
+      "wb.drawing.toggle.1",
+      "wb.drawing.highlight.1",
+      1
+    ],
+    [
+      "wb.drawing.toggle.2",
+      "wb.drawing.highlight.2",
+      1
+    ],
+    [
+      "wb.drawing.toggle.3",
+      "wb.drawing.highlight.3",
+      1
+    ],
+    [
+      "wb.drawing.toggle.4",
+      "wb.drawing.highlight.4",
+      1
+    ],
+    [
+      "wb.files.rename.0",
+      "wb.files.rename.4",
+      2
+    ],
+    [
+      "wb.files.rename.2",
+      "wb.files.rename.5",
+      2
+    ],
+    [
+      "wb.files.rename.4",
+      "wb.files.rename.0",
+      2
+    ],
+    [
+      "wb.files.rename.5",
+      "wb.files.rename.2",
+      2
+    ]
+  ]
+}
