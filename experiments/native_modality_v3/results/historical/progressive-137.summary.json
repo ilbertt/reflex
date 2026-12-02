@@ -1,0 +1,93 @@
+{
+  "cohorts": {
+    "held_out_family": {
+      "tasks": 14,
+      "greedy_passed": 0,
+      "greedy_wilson_95": [
+        1.3877787807814457e-17,
+        0.2153108027376358
+      ],
+      "greedy_linked": 14,
+      "greedy_valid_abi": 14,
+      "greedy_failure_categories": {
+        "execution_failure": 14
+      },
+      "mean_output_ids": 46.357142857142854,
+      "mean_neural_passes": 46.357142857142854,
+      "actual_batch_neural_calls": 91,
+      "forward_calls_source": "transformer_hook",
+      "median_generation_s": 1.0815106279915199,
+      "median_linked_construction_ns": 22895.5,
+      "median_linked_prompt_to_image_s": 1.226457184479997
+    },
+    "test": {
+      "tasks": 19,
+      "greedy_passed": 18,
+      "greedy_wilson_95": [
+        0.753612688331012,
+        0.9906480059376995
+      ],
+      "greedy_linked": 19,
+      "greedy_valid_abi": 19,
+      "greedy_failure_categories": {
+        "pass": 18,
+        "execution_failure": 1
+      },
+      "mean_output_ids": 56.31578947368421,
+      "mean_neural_passes": 56.31578947368421,
+      "actual_batch_neural_calls": 124,
+      "forward_calls_source": "transformer_hook",
+      "median_generation_s": 1.243765114020789,
+      "median_linked_construction_ns": 54917,
+      "median_linked_prompt_to_image_s": 1.4596045749982487
+    },
+    "validation": {
+      "tasks": 19,
+      "greedy_passed": 7,
+      "greedy_wilson_95": [
+        0.19149512745135072,
+        0.5896046683519693
+      ],
+      "greedy_linked": 19,
+      "greedy_valid_abi": 19,
+      "greedy_failure_categories": {
+        "pass": 7,
+        "execution_failure": 12
+      },
+      "mean_output_ids": 59,
+      "mean_neural_passes": 59,
+      "actual_batch_neural_calls": 129,
+      "forward_calls_source": "transformer_hook",
+      "median_generation_s": 1.5217868089966942,
+      "median_linked_construction_ns": 42075,
+      "median_linked_prompt_to_image_s": 1.7317721379881172
+    }
+  },
+  "corpus_sha256": "938665a34b8b96ead3d1d2c7927080058a719c10233bef4264345f8467bcfd04",
+  "verifier_sha256": {
+    "native_modality_v2/data/benchmark.py": "91987180f5183a5fd6d895eea0c2a7f20202dfac2a738b215d899e19ba1e3fa2",
+    "native_modality_v1/corpus.py": "734d47041d26db4cc0add27fdbd1b4b810de0f26b3fdbc529a4a670389b731f4",
+    "native_computational_abi/frame.py": "1414d6a5652294086b86a0bfe0ef7c05389b3e99cb87c010dbb407cde688c291"
+  },
+  "adapter_sha256": "ea662529c95e6b24599ac79f8b2aa198205c86a821965edab27c34f57ffa5eb6",
+  "config": {
+    "backbone": "/tmp/reflex-v1/qwen",
+    "adapter": "/tmp/reflex-v3/models/historical-progressive-137",
+    "arm": "native",
+    "corpus": "native_modality_v2/data/verified.jsonl",
+    "splits": [
+      "validation",
+      "test",
+      "held_out_family"
+    ],
+    "limit": 0,
+    "ids": null,
+    "samples": 0,
+    "temperature": 0.7,
+    "top_k": 20,
+    "seed": 7123,
+    "max_tokens": 384,
+    "batch_size": 12,
+    "out": "native_modality_v3/results/historical/progressive-137.jsonl"
+  }
+}

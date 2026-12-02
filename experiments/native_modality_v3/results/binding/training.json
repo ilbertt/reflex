@@ -1,0 +1,48 @@
+{
+  "seed": 427,
+  "train_rows": 2048,
+  "validation_rows": 128,
+  "steps": 600,
+  "batch_size": 64,
+  "train_sha256": "3aa295762a35da96ff16b7559077cf85d915bcd7da32cbdf6acf3b548e17d868",
+  "validation_sha256": "e716adc5a540498d8279b4520d43056aae29672686d8fd7f7f0a1bf9cc3b1761",
+  "selected_step": 100,
+  "trainable_parameters": 44532,
+  "device": "cuda",
+  "device_name": "NVIDIA RTX A5000",
+  "training_s": 8.558789981994778,
+  "examples_per_s": 4486.6155240147855,
+  "peak_cuda_bytes": 39416832,
+  "torch": "2.8.0+cu128",
+  "validation": [
+    {
+      "step": 100,
+      "training_loss": 0.001325011719018221,
+      "validation_correct": 128,
+      "validation_n": 128,
+      "elapsed_s": 1.790186433994677
+    },
+    {
+      "step": 250,
+      "training_loss": 0.00024453806690871716,
+      "validation_correct": 128,
+      "validation_n": 128,
+      "elapsed_s": 4.171312242018757
+    },
+    {
+      "step": 450,
+      "training_loss": 0.00012469096691347659,
+      "validation_correct": 128,
+      "validation_n": 128,
+      "elapsed_s": 6.252261122019263
+    },
+    {
+      "step": 600,
+      "training_loss": 7.643825665581971e-05,
+      "validation_correct": 128,
+      "validation_n": 128,
+      "elapsed_s": 8.558575569011737
+    }
+  ],
+  "model_sha256": "ff4eb4d1e8900468dcb66de027703ac19335a249ff480f85dfc1f8db56e37c47"
+}
