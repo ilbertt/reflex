@@ -1,0 +1,57 @@
+{
+  "cohorts": {
+    "validation": {
+      "tasks": 19,
+      "greedy_passed": 2,
+      "greedy_wilson_95": [
+        0.02935856029887013,
+        0.31394082711109006
+      ],
+      "greedy_linked": 15,
+      "greedy_valid_abi": null,
+      "greedy_failure_categories": {
+        "execution_failure": 13,
+        "invalid_program": 4,
+        "pass": 2
+      },
+      "mean_output_ids": 110.52631578947368,
+      "mean_neural_passes": 111.52631578947368,
+      "actual_batch_neural_calls": 331,
+      "forward_calls_source": "transformer_hook",
+      "median_generation_s": 2.7663705949671566,
+      "median_linked_construction_ns": 5345523,
+      "median_linked_prompt_to_image_s": 4.344233116012784
+    }
+  },
+  "corpus_sha256": "938665a34b8b96ead3d1d2c7927080058a719c10233bef4264345f8467bcfd04",
+  "adapter_sha256": "3cc98011fcb1554cf5e65375e7d9320ca3f07a9477531a6f63b27c0b5e6132c3",
+  "config": {
+    "backbone": "/tmp/reflex-v1/qwen",
+    "adapter": "/tmp/reflex-v2/assembly-42-300/token-match",
+    "arm": "assembly",
+    "corpus": "/workspace/reflex/experiments/native_modality_v2/data/verified.jsonl",
+    "splits": [
+      "validation"
+    ],
+    "limit": 0,
+    "samples": 0,
+    "temperature": 0.7,
+    "top_k": 20,
+    "seed": 7123,
+    "max_tokens": 384,
+    "batch_size": 12,
+    "out": "results/validation/assembly-42-300-token-match.jsonl"
+  },
+  "verifier_sha256": {
+    "native_modality_v2/data/benchmark.py": "91987180f5183a5fd6d895eea0c2a7f20202dfac2a738b215d899e19ba1e3fa2",
+    "native_modality_v1/corpus.py": "734d47041d26db4cc0add27fdbd1b4b810de0f26b3fdbc529a4a670389b731f4",
+    "native_computational_abi/frame.py": "1414d6a5652294086b86a0bfe0ef7c05389b3e99cb87c010dbb407cde688c291"
+  },
+  "regraded_from": {
+    "records": "assembly-42-300-token-match.jsonl",
+    "sha256": "bfd06f4502745e53c59c142244346de41933e6365ec59798b1d236a93fa35c94",
+    "summary_sha256": "ac9b8756499a25d60545c15e6d58f8ee421dc707d413ed0b36a6fad40185b84d",
+    "source_corpus_sha256": "938665a34b8b96ead3d1d2c7927080058a719c10233bef4264345f8467bcfd04",
+    "changed_attempts": []
+  }
+}

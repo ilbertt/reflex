@@ -108,6 +108,8 @@ def selected_pairs(selection,panels,corpus):
     comparisons = [(lhs,b) for b in expected if lhs and b and lhs!=b]
     if selection.get("matched_native") and selection.get("matched_assembly"):
         comparisons.append((selection["matched_native"],selection["matched_assembly"]))
+    if lhs and selection.get("matched_assembly"):
+        comparisons.append((lhs.replace("42","91"),selection["matched_assembly"].replace("42","91")))
     comparisons.append(("feedback-42","continued-42"))
     # Repeat the matched comparison separately for every other recorded seed
     # when cohort filenames encode method, seed and optimizer step count.
@@ -135,7 +137,7 @@ def training_curve(path):
         losses[str(window[-1]["step"])] = dict(first_step=window[0]["step"],target_tokens=n,
                 mean_token_loss=sum(r["loss"]*r["target_tokens"] for r in window)/n if n else None,
                 stages=dict(Counter(r.get("stage","unspecified") for r in window)))
-    keys = ("method","seed","steps","batch_size","training_rows","replay_rows","replay_sha256","resume_step",
+    keys = ("method","seed","steps","batch_size","training_rows","transfer_rows","transfer_sha256","replay_rows","replay_sha256","resume_step",
             "target_tokens_total","target_tokens_per_s","trainable_parameters","peak_cuda_bytes","gpu",
             "training_s","validation_losses","corpus_sha256")
     return {k:data[k] for k in keys if k in data} | dict(sha256=digest(path),

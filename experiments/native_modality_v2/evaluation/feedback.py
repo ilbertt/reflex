@@ -9,6 +9,8 @@ from run import V2, read_rows, score, sha
 
 def build(rows, attempts, seed, max_per_prompt, include_corrections):
     train = {r["id"]:r for r in rows if r["split"]=="train"}
+    reserved_images = {r["code_sha256"] for r in rows if r["split"]!="train"}
+    reserved_images.update(sha(bytes.fromhex(r["upstream_code_hex"])) for r in rows if r["split"]!="train")
     # Validate the entire input before processing any model output.
     for event in attempts:
         row = train.get(event["id"])
@@ -35,6 +37,9 @@ def build(rows, attempts, seed, max_per_prompt, include_corrections):
         observation["audit"] = additional
         if not additional["functional_pass"]:
             observation["status"] = "failed_independent_tapes"
+            continue
+        if additional["code_sha256"] in reserved_images:
+            observation["status"] = "excluded_reserved_image_digest"
             continue
         key = (row["id"],additional["code_sha256"])
         if key in seen or successes[row["id"]] >= max_per_prompt:

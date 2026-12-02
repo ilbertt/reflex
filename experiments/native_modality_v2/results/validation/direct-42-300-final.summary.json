@@ -1,0 +1,43 @@
+{
+  "cohorts": {
+    "validation": {
+      "tasks": 19,
+      "greedy_passed": 5,
+      "greedy_wilson_95": [
+        0.11806412346782508,
+        0.487915508978151
+      ],
+      "greedy_linked": 19,
+      "greedy_valid_abi": 19,
+      "greedy_failure_categories": {
+        "execution_failure": 14,
+        "pass": 5
+      },
+      "mean_output_ids": 61.73684210526316,
+      "mean_neural_passes": 61.73684210526316,
+      "actual_batch_neural_calls": 144,
+      "median_generation_s": 1.6439868949819356,
+      "median_linked_construction_ns": 36607,
+      "median_linked_prompt_to_image_s": 2.0552957480700584
+    }
+  },
+  "corpus_sha256": "938665a34b8b96ead3d1d2c7927080058a719c10233bef4264345f8467bcfd04",
+  "adapter_sha256": "a7837b2bf8ad7c20add19fd3d013aafcad5ed6ceeacf5ef89bf5e3f33cf76edc",
+  "config": {
+    "backbone": "/tmp/reflex-v1/qwen",
+    "adapter": "/tmp/reflex-v2/direct-42-300",
+    "arm": "native",
+    "corpus": "/workspace/reflex/experiments/native_modality_v2/data/verified.jsonl",
+    "splits": [
+      "validation"
+    ],
+    "limit": 0,
+    "samples": 0,
+    "temperature": 0.7,
+    "top_k": 20,
+    "seed": 7123,
+    "max_tokens": 384,
+    "batch_size": 12,
+    "out": "results/validation/direct-42-300-final.jsonl"
+  }
+}

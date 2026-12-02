@@ -40,5 +40,6 @@ for log in results/feedback/train-samples*.jsonl; do
   cmp "$run/$target" "results/feedback/$target"
 done
 "$py" infra/verify_evidence.py
+"$py" infra/novelty.py --check
 "$py" metrics.py --check
 echo "Verified tracked v2 evidence in $run"

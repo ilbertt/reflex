@@ -1,0 +1,56 @@
+{
+  "cohorts": {
+    "validation": {
+      "tasks": 19,
+      "greedy_passed": 0,
+      "greedy_wilson_95": [
+        0.0,
+        0.16817922405261626
+      ],
+      "greedy_linked": 19,
+      "greedy_valid_abi": 19,
+      "greedy_failure_categories": {
+        "execution_failure": 19
+      },
+      "mean_output_ids": 72.94736842105263,
+      "mean_neural_passes": 72.94736842105263,
+      "actual_batch_neural_calls": 324,
+      "forward_calls_source": "transformer_hook",
+      "median_generation_s": 1.6521676629781723,
+      "median_linked_construction_ns": 32551,
+      "median_linked_prompt_to_image_s": 3.5054789987986763
+    }
+  },
+  "corpus_sha256": "938665a34b8b96ead3d1d2c7927080058a719c10233bef4264345f8467bcfd04",
+  "verifier_sha256": {
+    "native_modality_v2/data/benchmark.py": "91987180f5183a5fd6d895eea0c2a7f20202dfac2a738b215d899e19ba1e3fa2",
+    "native_modality_v1/corpus.py": "734d47041d26db4cc0add27fdbd1b4b810de0f26b3fdbc529a4a670389b731f4",
+    "native_computational_abi/frame.py": "1414d6a5652294086b86a0bfe0ef7c05389b3e99cb87c010dbb407cde688c291"
+  },
+  "adapter_sha256": "5352c2758dc1a8bde4dee7abcd1b8017e8e32726c815fdb9df9055a951917b05",
+  "config": {
+    "backbone": "/tmp/reflex-v1/qwen",
+    "adapter": "/tmp/reflex-v2/progressive-random-42-300/token-match",
+    "arm": "native",
+    "corpus": "/workspace/reflex/experiments/native_modality_v2/data/verified.jsonl",
+    "splits": [
+      "validation"
+    ],
+    "limit": 0,
+    "ids": null,
+    "samples": 0,
+    "temperature": 0.7,
+    "top_k": 20,
+    "seed": 7123,
+    "max_tokens": 384,
+    "batch_size": 12,
+    "out": "results/validation/progressive-random-42-300-token-match.jsonl"
+  },
+  "regraded_from": {
+    "records": "progressive-random-42-300-token-match.jsonl",
+    "sha256": "2f47e1369cede308a3e01aed110b9b2fa66807656b3bd3d10e7fdcd1ead043db",
+    "summary_sha256": "5bb66791b71efd5344175a5dd9e5ff561d1a3ca97e9e4ba5f9875f802606a360",
+    "source_corpus_sha256": "938665a34b8b96ead3d1d2c7927080058a719c10233bef4264345f8467bcfd04",
+    "changed_attempts": []
+  }
+}

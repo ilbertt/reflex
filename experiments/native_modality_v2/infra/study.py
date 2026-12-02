@@ -128,8 +128,18 @@ def extensions(state):
         out=train("assembly",seed,1000,label,transfer=Path("transfer/practice.jsonl"))
         paths[label]=str(out)
         validation[label]=evaluate(label,out,"assembly","validation","--splits","validation")["validation"]
-    candidates=[source,"continued-42","feedback-42","transfer-42","interleaved-42-300"]
+    # Test whether fully native training after the scaffold catches up at the longer budget.
+    progressive="progressive-42-1000"
+    if progressive not in paths:
+        paths[progressive]=str(train("progressive",42,1000,progressive,resume=WORK/"progressive-42-300"))
+        validation[progressive]=evaluate(progressive,paths[progressive],"native","validation",
+                                         "--splits","validation")["validation"]
+    candidates=[source,"continued-42","feedback-42","transfer-42","interleaved-42-300",progressive]
     winner=min(((name,validation[name]) for name in candidates),key=ranking)[0]
+    if winner==progressive and "progressive-91-1000" not in paths:
+        label="progressive-91-1000"
+        paths[label]=str(train("progressive",91,1000,label))
+        validation[label]=evaluate(label,paths[label],"native","validation","--splits","validation")["validation"]
     if winner=="interleaved-42-300":
         label="interleaved-91-300"
         paths[label]=str(train("interleaved",91,300,label))
@@ -146,13 +156,19 @@ def extensions(state):
                      "--out",extra,"--include-corrections")
         paths[label]=str(train(method,91,step+100,label,resume=Path(start),replay=extra))
         validation[label]=evaluate(label,paths[label],"native","validation","--splits","validation")["validation"]
-    matched_step=300 if winner.startswith("interleaved") else step
+    matched_step=300 if winner.startswith("interleaved") else 1000 if winner==progressive else step
     if winner.startswith(("feedback","continued")):
         for seed in (42,91):
             name=f"assembly-{seed}-{step+100}"
             paths[name]=str(train("assembly",seed,step+100,name,resume=Path(paths[f"assembly-{seed}-{step}"])))
         matched_step=step+100
-    state.update(winner=winner,matched_native=source,matched_assembly="assembly-transfer-42" if winner=="transfer-42" else f"assembly-42-{matched_step}",
+    if winner in ("feedback-42","continued-42"):
+        native_control="continued-42"
+        paths["continued-91"]=str(train(method,91,step+100,"continued-91",resume=Path(paths[source.replace("-42-","-91-")])))
+    else:
+        control_step=1000 if winner=="transfer-42" else matched_step
+        native_control=f"{method}-42-{control_step}"
+    state.update(winner=winner,matched_native=native_control,matched_assembly="assembly-transfer-42" if winner=="transfer-42" else f"assembly-42-{matched_step}",
                  candidates=candidates,validation=validation,paths=paths)
     (RESULT/"selection.json").write_text(json.dumps(state,indent=2)+"\n")
     return state

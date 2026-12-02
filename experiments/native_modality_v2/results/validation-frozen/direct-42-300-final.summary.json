@@ -1,0 +1,56 @@
+{
+  "cohorts": {
+    "validation": {
+      "tasks": 19,
+      "greedy_passed": 5,
+      "greedy_wilson_95": [
+        0.11806412346782508,
+        0.487915508978151
+      ],
+      "greedy_linked": 19,
+      "greedy_valid_abi": 19,
+      "greedy_failure_categories": {
+        "execution_failure": 14,
+        "pass": 5
+      },
+      "mean_output_ids": 61.73684210526316,
+      "mean_neural_passes": 61.73684210526316,
+      "actual_batch_neural_calls": 144,
+      "forward_calls_source": "decoder_steps",
+      "median_generation_s": 1.6439868949819356,
+      "median_linked_construction_ns": 36607,
+      "median_linked_prompt_to_image_s": 2.0552957480700584
+    }
+  },
+  "corpus_sha256": "938665a34b8b96ead3d1d2c7927080058a719c10233bef4264345f8467bcfd04",
+  "adapter_sha256": "a7837b2bf8ad7c20add19fd3d013aafcad5ed6ceeacf5ef89bf5e3f33cf76edc",
+  "config": {
+    "backbone": "/tmp/reflex-v1/qwen",
+    "adapter": "/tmp/reflex-v2/direct-42-300",
+    "arm": "native",
+    "corpus": "/workspace/reflex/experiments/native_modality_v2/data/verified.jsonl",
+    "splits": [
+      "validation"
+    ],
+    "limit": 0,
+    "samples": 0,
+    "temperature": 0.7,
+    "top_k": 20,
+    "seed": 7123,
+    "max_tokens": 384,
+    "batch_size": 12,
+    "out": "results/validation/direct-42-300-final.jsonl"
+  },
+  "verifier_sha256": {
+    "native_modality_v2/data/benchmark.py": "91987180f5183a5fd6d895eea0c2a7f20202dfac2a738b215d899e19ba1e3fa2",
+    "native_modality_v1/corpus.py": "734d47041d26db4cc0add27fdbd1b4b810de0f26b3fdbc529a4a670389b731f4",
+    "native_computational_abi/frame.py": "1414d6a5652294086b86a0bfe0ef7c05389b3e99cb87c010dbb407cde688c291"
+  },
+  "regraded_from": {
+    "records": "direct-42-300-final.jsonl",
+    "sha256": "cd48c661a279497ef0be4b522da2512265d5f0891a266c9d45f9d9d33ec85de3",
+    "summary_sha256": "77a15a8b5f8303e587ac5f13275fe4fb89bfa946161c45ba20fca9b5a83e7008",
+    "source_corpus_sha256": "938665a34b8b96ead3d1d2c7927080058a719c10233bef4264345f8467bcfd04",
+    "changed_attempts": []
+  }
+}

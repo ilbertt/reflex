@@ -60,7 +60,7 @@ def audit(practice,files):
             for kind,key in signatures(row).items():
                 if key in wanted[kind]:
                     observed[(split,kind)]+=1
-        checks.append(dict(file="/".join(path.parts[-3:]),dataset_sha256=hashlib.sha256(path.read_bytes()).hexdigest(),
+        checks.append(dict(file="/".join(path.resolve().parts[-3:]),dataset_sha256=hashlib.sha256(path.read_bytes()).hexdigest(),
                            splits={s:{"n":n,**{k:observed[s,k] for k in keys}} for s,n in sorted(counts.items())}))
     return dict(practice_sha256=FROZEN,practice_rows=len(frozen),practice_distinct={k:len(v) for k,v in wanted.items()},checks=checks)
 

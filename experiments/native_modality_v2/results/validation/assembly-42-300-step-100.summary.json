@@ -1,0 +1,44 @@
+{
+  "cohorts": {
+    "validation": {
+      "tasks": 19,
+      "greedy_passed": 2,
+      "greedy_wilson_95": [
+        0.02935856029887013,
+        0.31394082711109006
+      ],
+      "greedy_linked": 18,
+      "greedy_valid_abi": null,
+      "greedy_failure_categories": {
+        "execution_failure": 16,
+        "invalid_program": 1,
+        "pass": 2
+      },
+      "mean_output_ids": 97.21052631578948,
+      "mean_neural_passes": 98.21052631578948,
+      "actual_batch_neural_calls": 233,
+      "median_generation_s": 2.3099686570931226,
+      "median_linked_construction_ns": 6003518.5,
+      "median_linked_prompt_to_image_s": 2.966611242544846
+    }
+  },
+  "corpus_sha256": "938665a34b8b96ead3d1d2c7927080058a719c10233bef4264345f8467bcfd04",
+  "adapter_sha256": "cf149a6fe9e7ad07948ba825638a33f43c037225e9d1a7fac8a630b4c727ae7d",
+  "config": {
+    "backbone": "/tmp/reflex-v1/qwen",
+    "adapter": "/tmp/reflex-v2/assembly-42-300/step-100",
+    "arm": "assembly",
+    "corpus": "/workspace/reflex/experiments/native_modality_v2/data/verified.jsonl",
+    "splits": [
+      "validation"
+    ],
+    "limit": 0,
+    "samples": 0,
+    "temperature": 0.7,
+    "top_k": 20,
+    "seed": 7123,
+    "max_tokens": 384,
+    "batch_size": 12,
+    "out": "results/validation/assembly-42-300-step-100.jsonl"
+  }
+}

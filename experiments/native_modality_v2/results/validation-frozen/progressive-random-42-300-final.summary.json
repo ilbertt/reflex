@@ -1,0 +1,58 @@
+{
+  "cohorts": {
+    "validation": {
+      "tasks": 19,
+      "greedy_passed": 2,
+      "greedy_wilson_95": [
+        0.02935856029887013,
+        0.31394082711109006
+      ],
+      "greedy_linked": 16,
+      "greedy_valid_abi": 16,
+      "greedy_failure_categories": {
+        "length": 3,
+        "execution_failure": 14,
+        "pass": 2
+      },
+      "mean_output_ids": 113.3157894736842,
+      "mean_neural_passes": 113.3157894736842,
+      "actual_batch_neural_calls": 768,
+      "forward_calls_source": "transformer_hook",
+      "median_generation_s": 1.6397783770225942,
+      "median_linked_construction_ns": 26779.5,
+      "median_linked_prompt_to_image_s": 8.150463426489367
+    }
+  },
+  "corpus_sha256": "938665a34b8b96ead3d1d2c7927080058a719c10233bef4264345f8467bcfd04",
+  "verifier_sha256": {
+    "native_modality_v2/data/benchmark.py": "91987180f5183a5fd6d895eea0c2a7f20202dfac2a738b215d899e19ba1e3fa2",
+    "native_modality_v1/corpus.py": "734d47041d26db4cc0add27fdbd1b4b810de0f26b3fdbc529a4a670389b731f4",
+    "native_computational_abi/frame.py": "1414d6a5652294086b86a0bfe0ef7c05389b3e99cb87c010dbb407cde688c291"
+  },
+  "adapter_sha256": "84df08d266b7814335fe2a7888c3857a44b4eff9f43cb66292103c37f5ea8ef3",
+  "config": {
+    "backbone": "/tmp/reflex-v1/qwen",
+    "adapter": "/tmp/reflex-v2/progressive-random-42-300",
+    "arm": "native",
+    "corpus": "/workspace/reflex/experiments/native_modality_v2/data/verified.jsonl",
+    "splits": [
+      "validation"
+    ],
+    "limit": 0,
+    "ids": null,
+    "samples": 0,
+    "temperature": 0.7,
+    "top_k": 20,
+    "seed": 7123,
+    "max_tokens": 384,
+    "batch_size": 12,
+    "out": "results/validation/progressive-random-42-300-final.jsonl"
+  },
+  "regraded_from": {
+    "records": "progressive-random-42-300-final.jsonl",
+    "sha256": "7c277bfbf67c1222f3a85af699fd9fb45e1c08a0641499bcc3666e8344f10d27",
+    "summary_sha256": "4ec9658a51a4c24f8e53c8d1a06e49a2ccc74cfa28777c00fb7aebd606b49a2c",
+    "source_corpus_sha256": "938665a34b8b96ead3d1d2c7927080058a719c10233bef4264345f8467bcfd04",
+    "changed_attempts": []
+  }
+}
