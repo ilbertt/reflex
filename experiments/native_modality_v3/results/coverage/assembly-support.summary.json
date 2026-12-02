@@ -1,0 +1,53 @@
+{
+  "adapter_sha256": "0c35ed814bf771b82dd5ae3d6443ffbb9fe6fb13ecddd50e9ae9cc9e3c2787ef",
+  "cap": 384,
+  "cohorts": {
+    "delta_probe": {
+      "linked": 8,
+      "mean_active_forwards": 73,
+      "mean_ids": 72,
+      "median_construction_ms": 4.331032,
+      "median_execution_ms": 31.2112055,
+      "median_generation_s": 1.8771248399862088,
+      "median_prompt_to_executable_s": 2.2516951230175164,
+      "passed": 8,
+      "tasks": 8
+    },
+    "trained_common": {
+      "linked": 4,
+      "mean_active_forwards": 87.75,
+      "mean_ids": 86.75,
+      "median_construction_ms": 4.804838500000001,
+      "median_execution_ms": 32.299468,
+      "median_generation_s": 2.180106903993874,
+      "median_prompt_to_executable_s": 2.2521689295175165,
+      "passed": 4,
+      "tasks": 4
+    },
+    "trained_treatment": {
+      "linked": 2,
+      "mean_active_forwards": 77.5,
+      "mean_ids": 76.5,
+      "median_construction_ms": 4.4672184999999995,
+      "median_execution_ms": 29.8764075,
+      "median_generation_s": 1.556567844003439,
+      "median_prompt_to_executable_s": 1.592847830496399,
+      "passed": 2,
+      "tasks": 2
+    }
+  },
+  "corpus_sha256": "8541151dfb521df2826f31836743b02ea5ff55155a4a5598e399165dd87b3082",
+  "overall": {
+    "linked": 14,
+    "mean_active_forwards": 77.85714285714286,
+    "mean_ids": 76.85714285714286,
+    "median_construction_ms": 4.5542115,
+    "median_execution_ms": 31.2112055,
+    "median_generation_s": 1.8771248399862088,
+    "median_prompt_to_executable_s": 2.251802018017516,
+    "passed": 14,
+    "tasks": 14,
+    "transformer_calls": 170
+  },
+  "raw_sha256": "ec010cd08b2b291b09dc185e63447dc9f84203c484fd2c1ea0ce78ac85d87f01"
+}

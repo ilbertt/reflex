@@ -1,0 +1,204 @@
+{
+  "checkpoints": [
+    {
+      "path": "coverage/models/assembly-absent/adapter.pt",
+      "sha256": "c4dfb0edc125afd7b7378c12e45e416e4a0dc2e9075c2d81dffd9a0eb90f8647",
+      "size": 26468137,
+      "training_sha256": "4cede7b08e566f896973fc2c3d52620b547a673a7724807d0daad832062a73f0"
+    },
+    {
+      "path": "coverage/models/assembly-support/adapter.pt",
+      "sha256": "0c35ed814bf771b82dd5ae3d6443ffbb9fe6fb13ecddd50e9ae9cc9e3c2787ef",
+      "size": 26468137,
+      "training_sha256": "f2e98fca93982705b6d66960298aa894c1dbf1c41aedbd1d7a30657357179f25"
+    },
+    {
+      "path": "coverage/models/direct-absent/adapter.pt",
+      "sha256": "b7d50a2a3385374b074f1ba66561bee17103a4311abe046477ef6a084bfa7c37",
+      "size": 26930853,
+      "training_sha256": "3db894e3b4f1a24e012fbf9ffdb3af1eb19f5fafc749a8ef8c3b29f0cfe481a0"
+    },
+    {
+      "path": "coverage/models/direct-support/adapter.pt",
+      "sha256": "fc825f2c15e9cc98f96b30ac2004069583bbd4e2724a192dde1b0938b8e238b8",
+      "size": 26930853,
+      "training_sha256": "b6be21eb8caafe833d9faf4967f46c24944a7520f3349226723a978766a9a446"
+    },
+    {
+      "path": "models/assembly-137/adapter.pt",
+      "sha256": "da8d8cffff2cb0e71c555c0bbe0f8c0a2e8fd608a9ce3e52423d8cd4eb3c983a",
+      "size": 26500521,
+      "training_sha256": "42efbc4fa127fa241740febb7c3f510079a92ffa3b14cd692329aff893223f63"
+    },
+    {
+      "path": "models/assembly-137/step-600/adapter.pt",
+      "sha256": "1c4af308d1cac4e104c10aa1224e0ccf4a4b8d6e6840edd4069eb81f5e5a5880",
+      "size": 26468137,
+      "training_sha256": "a22708ebb59473feb8cf78a0d8a41bb06949d5ddd5717f1232bc3ef39350f8f5"
+    },
+    {
+      "path": "models/assembly-42/adapter.pt",
+      "sha256": "b9a523bd4ad419f879be623f558fd065d06083cd570a34461fe6bc7ec0ee5f66",
+      "size": 26500585,
+      "training_sha256": "9b0e3e154954e95eea44f66b43e227d07ea1284662fb18152fce5e6da80b9ab4"
+    },
+    {
+      "path": "models/assembly-42/step-600/adapter.pt",
+      "sha256": "2bc02bb7c8b0386ad0772568f63d391b8b2e059fba7fbd1ef0e83fe28dfba4bf",
+      "size": 26468201,
+      "training_sha256": "16a73deae2428446ffe3fab04367fceaae38b92d37c44620b8d1f7cbd726abd7"
+    },
+    {
+      "path": "models/assembly-42/token-match/adapter.pt",
+      "sha256": "9b135f5c4153b46d9d18c61dbd9b4b3ab3e836de869b86996289b0f3a4962869",
+      "size": 26433321,
+      "training_sha256": "453032b4482b2e184fb1179aceee7c18dc280fcba125b04fde2d2b685ed1b80e"
+    },
+    {
+      "path": "models/assembly-91/adapter.pt",
+      "sha256": "2f714dde493ccc7372fc10b2efeeaa984c6916a47b4ce15ec28bcd32a2324d69",
+      "size": 26500521,
+      "training_sha256": "1b44d41e05a9199c4ffadbb921fcb803bb1050fa86801b3ed2b128944ff9700d"
+    },
+    {
+      "path": "models/assembly-91/step-600/adapter.pt",
+      "sha256": "2399522cae7b92668bb8688c2d2f3a1308303d63bb2f77ad9804def6a8fc0f33",
+      "size": 26468137,
+      "training_sha256": "3f9b2a5041ea7ef6bfdf106a00e51682434f68f18b28b609128e7b2c10bcea3d"
+    },
+    {
+      "path": "models/direct-137/adapter.pt",
+      "sha256": "412273f90ea98f7c510113b2b4e3e2954e6b77b99a4a8fdc79ce6433134e0965",
+      "size": 26962981,
+      "training_sha256": "02028963e4f41c670e730d1955557692c63327d23ea70b20895891ea24c0057e"
+    },
+    {
+      "path": "models/direct-137/step-600/adapter.pt",
+      "sha256": "b70e62eaf4df660cda77d7ed894f34e930090a04d7d29ff475b4ede3616ed064",
+      "size": 26930789,
+      "training_sha256": "653e0d3cdff9b4d415c0e060d603f7eb86ea7242d5dc1b7e22e73b1b16fc0c33"
+    },
+    {
+      "path": "models/direct-42/adapter.pt",
+      "sha256": "04f568539fcd25860d46f87cb75dc6f4f70f46af0ed3bad131360d348dce634b",
+      "size": 26963045,
+      "training_sha256": "be37481416ec5255daf6451901082c94a91b8ff7836372245c56abf5b3da09b2"
+    },
+    {
+      "path": "models/direct-42/step-600/adapter.pt",
+      "sha256": "099c0cd4b8bf1b18d8d0ceae05a1766f4c8c2664ff54f55d2ddc1a1d1dac8f3b",
+      "size": 26930853,
+      "training_sha256": "776e532ba48ffb0fe8a9cd50813d58b6b12fd353d56e02d5d4f60190251f8504"
+    },
+    {
+      "path": "models/direct-42/token-match/adapter.pt",
+      "sha256": "a9c1104a24ccf258556a28f438faf2b8c5910f17b0960d3f14d66fbf00700523",
+      "size": 26903397,
+      "training_sha256": "fc785ea0ef8842a94c7236bc037c51d74d32251b14c0b3c18172e844805fd45e"
+    },
+    {
+      "path": "models/direct-91/adapter.pt",
+      "sha256": "41246fd4de935d35c5fda3823d962829933102077da9189685f41827d58641bf",
+      "size": 26962981,
+      "training_sha256": "f77fee7ba2c60ea8b54e543f39c7d7561f1057d35eab5baffffa0bcac5e53c93"
+    },
+    {
+      "path": "models/direct-91/step-600/adapter.pt",
+      "sha256": "6c5905385c496252b67621651a58137dcce191cfb5640a6044cbe43400be877c",
+      "size": 26930789,
+      "training_sha256": "554f7488be2c430cca2ae9558ab1ebed607a2a8170620f5c20bbbfdea14bbf14"
+    },
+    {
+      "path": "models/historical-progressive-137/adapter.pt",
+      "sha256": "ea662529c95e6b24599ac79f8b2aa198205c86a821965edab27c34f57ffa5eb6",
+      "size": 26963365,
+      "training_sha256": "97c973a28e7fde879b8f1da6901d28f0b9184bfe46dd62e192621efc6d850b20"
+    },
+    {
+      "path": "models/historical-progressive-91/adapter.pt",
+      "sha256": "507bb61b51a63deab6f17c349e3a26546486d691c08b115492d2fceec122989e",
+      "size": 26961601,
+      "training_sha256": "8d0318697291154ec0e085c2360c0912e88d934e72beecf317ec69d788011ef7"
+    },
+    {
+      "path": "models/observed-block-42/adapter.pt",
+      "sha256": "1ad3784219b83a0d6a25e24c2e0d82eb04fd7207bcd244833b6034f0f08ec7c2",
+      "size": 31848675
+    },
+    {
+      "path": "models/progressive-137/adapter.pt",
+      "sha256": "6fa83e29adf449b354aec26c02eab78cc277533df09854fdd04773fca4cd0b1e",
+      "size": 26963237,
+      "training_sha256": "f32a0841078a8ee94574800854b949d20be7701febebd8c92b7e9a35d9699906"
+    },
+    {
+      "path": "models/progressive-137/step-600/adapter.pt",
+      "sha256": "2861d0b7ab7d3a054405cb6df6b5b46610dafd699863d35e69707994534758aa",
+      "size": 26931045,
+      "training_sha256": "6993d2b45a224e66d93b53ac8e0b330cdb2e8eb06232b843528d273944cce73b"
+    },
+    {
+      "path": "models/progressive-42/adapter.pt",
+      "sha256": "bdf86b519feb22a5faa6e1376c1d052b34de51060579571d9c4232ad8503dc41",
+      "size": 26963301,
+      "training_sha256": "b343df5f36e06bfc066b1bf8fd4afac271445055e4628e604469df75b37acefc"
+    },
+    {
+      "path": "models/progressive-42/step-600/adapter.pt",
+      "sha256": "a9ed8332395f50a099ed2dc081ceb027cbebf6910d775a04654c47408257b688",
+      "size": 26931109,
+      "training_sha256": "38ee875a1b9b34513b5bbe50a8017bb14c2b2bb955d339d1bfbdd01e40343dca"
+    },
+    {
+      "path": "models/progressive-42/token-match/adapter.pt",
+      "sha256": "68b4e58ff5680f8728ad0409cf668e2ebd466a6b3800256a1942b6bac7c8be26",
+      "size": 26900901,
+      "training_sha256": "2cdf2f7c9559c88269a075d83a78a706a95911e2e279f84da96c936993c38be6"
+    },
+    {
+      "path": "models/progressive-91/adapter.pt",
+      "sha256": "486791d84c0bcb3c203c14b94d2790e8d4e21ee4cd59569f4b0fb9508866e5bc",
+      "size": 26963237,
+      "training_sha256": "4a228fa8511fed866af73f23feb992bfef8e1a9414a5895ddedce2e4d1f6190e"
+    },
+    {
+      "path": "models/progressive-91/step-600/adapter.pt",
+      "sha256": "e4e38b20375cd6a26ad04eabad45fcf0e0a2adc699fa96cea6c4322730029970",
+      "size": 26931045,
+      "training_sha256": "bddd3b0982d0e6e3bb85a0c897d42661f088297e8b812736a685b0c597bcb6ae"
+    },
+    {
+      "path": "models/workbench-direct-42/adapter.pt",
+      "sha256": "d7f59e80e3d2b8641869bd20ee28f7804b04c23ec0259bcf75c8f3020a1a43e2",
+      "size": 26990309,
+      "training_sha256": "f5c5119bfaeadba4e6c631c32646b90b579f2b205e0486f8a698e67c8fe38a2b"
+    }
+  ],
+  "exports": [
+    {
+      "bytes": 180120,
+      "path": "adapters/binder.safetensors",
+      "sha256": "ff4eb4d1e8900468dcb66de027703ac19335a249ff480f85dfc1f8db56e37c47"
+    },
+    {
+      "bytes": 13852028,
+      "path": "adapters/direct-42.safetensors",
+      "sha256": "205441545b6ffd09ef3141ed62bee3e191df0b479905dd60ec18029e34725536"
+    },
+    {
+      "bytes": 13852028,
+      "path": "adapters/observed-block-42.safetensors",
+      "sha256": "2346f4971f260b319caace28522c244f04f0049d42e7f1e04b2faf08015d7559"
+    },
+    {
+      "bytes": 13852028,
+      "path": "adapters/progressive-42.safetensors",
+      "sha256": "abd14006a2fc3c197829b9ab8c8a21dffe891f78826017294a5500e15e938493"
+    },
+    {
+      "bytes": 13852028,
+      "path": "adapters/workbench-direct-42.safetensors",
+      "sha256": "1893c80c2c83673016582ed36d737d2d18bae8b9f33c85ada5f7c20d83840b62"
+    }
+  ]
+}

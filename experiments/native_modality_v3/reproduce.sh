@@ -30,5 +30,6 @@ for folder in results/demos/*; do "$py" workbench/replay.py --corpus .runs/combi
 "$py" workbench/replay.py --corpus .runs/workbench-wording.jsonl --out results/wording-demo
 "$py" workbench/patch_study.py replay --corpus .runs/combined.jsonl --out results/patch-study
 "$py" infra/generalization.py --corpus .runs/combined.jsonl --check
+"$py" infra/pack_evidence.py --check
 "$py" metrics.py --check
 echo "Verified Reflex v3"

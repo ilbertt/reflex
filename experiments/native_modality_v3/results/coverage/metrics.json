@@ -1,0 +1,189 @@
+{
+  "conditions": {
+    "assembly-absent": {
+      "calibration": {
+        "trained_common": {
+          "linked": 4,
+          "mean_active_forwards": 87.75,
+          "mean_ids": 86.75,
+          "median_construction_ms": 4.7908565,
+          "median_execution_ms": 30.713844,
+          "median_generation_s": 2.12955495150527,
+          "median_prompt_to_executable_s": 2.201658256494517,
+          "passed": 4,
+          "tasks": 4
+        },
+        "trained_treatment": {
+          "linked": 2,
+          "mean_active_forwards": 87.5,
+          "mean_ids": 86.5,
+          "median_construction_ms": 4.9016795,
+          "median_execution_ms": 31.025927499999998,
+          "median_generation_s": 1.720463291494525,
+          "median_prompt_to_executable_s": 1.7945924595168266,
+          "passed": 2,
+          "tasks": 2
+        }
+      },
+      "probe": {
+        "linked": 8,
+        "mean_active_forwards": 72.125,
+        "mean_ids": 71.125,
+        "median_construction_ms": 4.4864,
+        "median_execution_ms": 1.636705,
+        "median_generation_s": 1.808216657023877,
+        "median_prompt_to_executable_s": 2.201353799994517,
+        "passed": 0,
+        "tasks": 8
+      },
+      "probe_n": 8,
+      "probe_pass": 0
+    },
+    "assembly-support": {
+      "calibration": {
+        "trained_common": {
+          "linked": 4,
+          "mean_active_forwards": 87.75,
+          "mean_ids": 86.75,
+          "median_construction_ms": 4.804838500000001,
+          "median_execution_ms": 32.299468,
+          "median_generation_s": 2.180106903993874,
+          "median_prompt_to_executable_s": 2.2521689295175165,
+          "passed": 4,
+          "tasks": 4
+        },
+        "trained_treatment": {
+          "linked": 2,
+          "mean_active_forwards": 77.5,
+          "mean_ids": 76.5,
+          "median_construction_ms": 4.4672184999999995,
+          "median_execution_ms": 29.8764075,
+          "median_generation_s": 1.556567844003439,
+          "median_prompt_to_executable_s": 1.592847830496399,
+          "passed": 2,
+          "tasks": 2
+        }
+      },
+      "probe": {
+        "linked": 8,
+        "mean_active_forwards": 73,
+        "mean_ids": 72,
+        "median_construction_ms": 4.331032,
+        "median_execution_ms": 31.2112055,
+        "median_generation_s": 1.8771248399862088,
+        "median_prompt_to_executable_s": 2.2516951230175164,
+        "passed": 8,
+        "tasks": 8
+      },
+      "probe_n": 8,
+      "probe_pass": 8
+    },
+    "direct-absent": {
+      "calibration": {
+        "trained_common": {
+          "linked": 4,
+          "mean_active_forwards": 52,
+          "mean_ids": 52,
+          "median_construction_ms": 0.054677,
+          "median_execution_ms": 33.007413,
+          "median_generation_s": 1.4797513149969745,
+          "median_prompt_to_executable_s": 2.248564253980723,
+          "passed": 4,
+          "tasks": 4
+        },
+        "trained_treatment": {
+          "linked": 2,
+          "mean_active_forwards": 54,
+          "mean_ids": 54,
+          "median_construction_ms": 0.0687555,
+          "median_execution_ms": 31.851117,
+          "median_generation_s": 1.0946759234939236,
+          "median_prompt_to_executable_s": 1.136231985495873,
+          "passed": 2,
+          "tasks": 2
+        }
+      },
+      "probe": {
+        "linked": 8,
+        "mean_active_forwards": 60.25,
+        "mean_ids": 60.25,
+        "median_construction_ms": 0.023891500000000003,
+        "median_execution_ms": 1.792134,
+        "median_generation_s": 1.58590006949089,
+        "median_prompt_to_executable_s": 2.2485334684807228,
+        "passed": 0,
+        "tasks": 8
+      },
+      "probe_n": 8,
+      "probe_pass": 0
+    },
+    "direct-support": {
+      "calibration": {
+        "trained_common": {
+          "linked": 4,
+          "mean_active_forwards": 53,
+          "mean_ids": 53,
+          "median_construction_ms": 0.044648,
+          "median_execution_ms": 16.2654885,
+          "median_generation_s": 1.5333591059898026,
+          "median_prompt_to_executable_s": 1.6309500070230178,
+          "passed": 2,
+          "tasks": 4
+        },
+        "trained_treatment": {
+          "linked": 2,
+          "mean_active_forwards": 52.5,
+          "mean_ids": 52.5,
+          "median_construction_ms": 0.07873050000000001,
+          "median_execution_ms": 31.825119,
+          "median_generation_s": 1.1275001725007314,
+          "median_prompt_to_executable_s": 1.182780324492533,
+          "passed": 2,
+          "tasks": 2
+        }
+      },
+      "probe": {
+        "linked": 8,
+        "mean_active_forwards": 51.5,
+        "mean_ids": 51.5,
+        "median_construction_ms": 0.048724500000000004,
+        "median_execution_ms": 15.669694999999999,
+        "median_generation_s": 1.5229203924973262,
+        "median_prompt_to_executable_s": 1.6309540835230179,
+        "passed": 4,
+        "tasks": 8
+      },
+      "probe_n": 8,
+      "probe_pass": 4
+    }
+  },
+  "paired_effects": {
+    "assembly": {
+      "absent_only": [],
+      "support_minus_absent": 8,
+      "support_only": [
+        "v3.delay_display.delta.A.16",
+        "v3.delay_display.delta.A.20",
+        "v3.delay_display.delta.B.16",
+        "v3.delay_display.delta.B.20",
+        "v3.delay_display.delta.keys.16",
+        "v3.delay_display.delta.keys.20",
+        "v3.delay_display.delta.tick.16",
+        "v3.delay_display.delta.tick.20"
+      ]
+    },
+    "direct": {
+      "absent_only": [],
+      "support_minus_absent": 4,
+      "support_only": [
+        "v3.delay_display.delta.A.16",
+        "v3.delay_display.delta.A.20",
+        "v3.delay_display.delta.B.16",
+        "v3.delay_display.delta.B.20"
+      ]
+    }
+  },
+  "probe_template": "v3.delay_display.delta",
+  "seed": 42,
+  "updates": 600
+}
