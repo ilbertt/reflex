@@ -33,8 +33,9 @@ def main():
     p.add_argument("groups", nargs="+", help="native_modality_v1, native_modality_v2, neural_dataflow_execution or all")
     p.add_argument("--store",type=Path,default=Path(os.environ.get("REFLEX_ARTIFACT_STORE",Path.home()/"Reflex-Archives/sync-20261202/artifacts/objects")))
     p.add_argument("--include-private",action="store_true",help="also restore private logs and checkpoints from the local object store")
+    p.add_argument("--manifest",type=Path,default=ROOT/"research-archive/manifest.json",help="versioned archive manifest")
     args=p.parse_args()
-    manifest=json.loads((ROOT/"research-archive/manifest.json").read_text())
+    manifest=json.loads(args.manifest.read_text())
     groups={e["group"] for e in manifest["paths"].values()}
     wanted=groups if "all" in args.groups else set(args.groups)
     if wanted-groups: p.error(f"unknown group(s): {wanted-groups}")
