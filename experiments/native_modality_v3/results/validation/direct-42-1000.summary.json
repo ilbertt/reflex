@@ -1,0 +1,75 @@
+{
+  "adapter_sha256": "04f568539fcd25860d46f87cb75dc6f4f70f46af0ed3bad131360d348dce634b",
+  "cap": 384,
+  "cohorts": {
+    "composition": {
+      "linked": 3,
+      "mean_active_forwards": 58.333333333333336,
+      "mean_ids": 58.333333333333336,
+      "median_construction_ms": 0.094849,
+      "median_execution_ms": 44.952091,
+      "median_generation_s": 1.5851951889926568,
+      "median_prompt_to_executable_s": 1.9107422410110146,
+      "passed": 3,
+      "tasks": 3
+    },
+    "familiar": {
+      "linked": 6,
+      "mean_active_forwards": 57.166666666666664,
+      "mean_ids": 57.166666666666664,
+      "median_construction_ms": 0.038304500000000005,
+      "median_execution_ms": 2.102245,
+      "median_generation_s": 1.5544309029937722,
+      "median_prompt_to_executable_s": 1.9106856965110146,
+      "passed": 0,
+      "tasks": 6
+    },
+    "long": {
+      "linked": 4,
+      "mean_active_forwards": 70,
+      "mean_ids": 70,
+      "median_construction_ms": 0.0386615,
+      "median_execution_ms": 2.1542440000000003,
+      "median_generation_s": 1.8237212449894287,
+      "median_prompt_to_executable_s": 1.9106860535110148,
+      "passed": 0,
+      "tasks": 4
+    },
+    "unfamiliar": {
+      "linked": 3,
+      "mean_active_forwards": 79,
+      "mean_ids": 79,
+      "median_construction_ms": 0.030162,
+      "median_execution_ms": 1.759895,
+      "median_generation_s": 1.7423752339964267,
+      "median_prompt_to_executable_s": 2.8931459119901017,
+      "passed": 0,
+      "tasks": 3
+    },
+    "workbench": {
+      "linked": 4,
+      "mean_active_forwards": 68.5,
+      "mean_ids": 68.5,
+      "median_construction_ms": 0.0523345,
+      "median_execution_ms": 17.214568500000002,
+      "median_generation_s": 1.1013496140076313,
+      "median_prompt_to_executable_s": 2.893168084490102,
+      "passed": 2,
+      "tasks": 4
+    }
+  },
+  "corpus_sha256": "5a54e2b09003d9cb056e4608fe82d2a8055b2af883a256cb880912ec0b0684da",
+  "overall": {
+    "linked": 20,
+    "mean_active_forwards": 65.45,
+    "mean_ids": 65.45,
+    "median_construction_ms": 0.039655499999999996,
+    "median_execution_ms": 2.1315844999999998,
+    "median_generation_s": 1.5925107410002965,
+    "median_prompt_to_executable_s": 1.9107388930110147,
+    "passed": 5,
+    "tasks": 20,
+    "transformer_calls": 207
+  },
+  "raw_sha256": "845469b3cdf93652bf848170a62e0c69b98ca7479a9ea2c25797bfb1a9982749"
+}
