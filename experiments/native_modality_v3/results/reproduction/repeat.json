@@ -1,0 +1,150 @@
+{
+  "primary": {
+    "model": "direct-42",
+    "attempts": [
+      {
+        "id": "wb.calculator.double_sum.0",
+        "split": "test",
+        "category": "calculator",
+        "creation": false,
+        "personalization": null,
+        "personalization_attempted": false,
+        "model_free": false,
+        "executable_attempted": false,
+        "executable": null
+      },
+      {
+        "id": "wb.drawing.subtract.0",
+        "split": "test",
+        "category": "drawing",
+        "creation": true,
+        "personalization": true,
+        "personalization_attempted": true,
+        "model_free": true,
+        "executable_attempted": false,
+        "executable": null
+      },
+      {
+        "id": "wb.files.exchange.0",
+        "split": "test",
+        "category": "files",
+        "creation": false,
+        "personalization": null,
+        "personalization_attempted": false,
+        "model_free": false,
+        "executable_attempted": false,
+        "executable": null
+      },
+      {
+        "id": "wb.calculator.product.0",
+        "split": "train",
+        "category": "calculator",
+        "creation": true,
+        "personalization": true,
+        "personalization_attempted": true,
+        "model_free": true,
+        "executable_attempted": true,
+        "executable": false
+      },
+      {
+        "id": "wb.drawing.paint.0",
+        "split": "train",
+        "category": "drawing",
+        "creation": true,
+        "personalization": true,
+        "personalization_attempted": true,
+        "model_free": true,
+        "executable_attempted": false,
+        "executable": null
+      },
+      {
+        "id": "wb.files.rename.1",
+        "split": "train",
+        "category": "files",
+        "creation": false,
+        "personalization": null,
+        "personalization_attempted": false,
+        "model_free": false,
+        "executable_attempted": false,
+        "executable": null
+      }
+    ]
+  },
+  "enriched": {
+    "model": "workbench-direct-42",
+    "attempts": [
+      {
+        "id": "wb.calculator.double_sum.0",
+        "split": "test",
+        "category": "calculator",
+        "creation": false,
+        "personalization": null,
+        "personalization_attempted": false,
+        "model_free": false,
+        "executable_attempted": false,
+        "executable": null
+      },
+      {
+        "id": "wb.drawing.subtract.0",
+        "split": "test",
+        "category": "drawing",
+        "creation": true,
+        "personalization": true,
+        "personalization_attempted": true,
+        "model_free": true,
+        "executable_attempted": false,
+        "executable": null
+      },
+      {
+        "id": "wb.files.exchange.0",
+        "split": "test",
+        "category": "files",
+        "creation": false,
+        "personalization": null,
+        "personalization_attempted": false,
+        "model_free": false,
+        "executable_attempted": false,
+        "executable": null
+      },
+      {
+        "id": "wb.calculator.product.0",
+        "split": "train",
+        "category": "calculator",
+        "creation": true,
+        "personalization": true,
+        "personalization_attempted": true,
+        "model_free": true,
+        "executable_attempted": true,
+        "executable": false
+      },
+      {
+        "id": "wb.drawing.paint.0",
+        "split": "train",
+        "category": "drawing",
+        "creation": true,
+        "personalization": true,
+        "personalization_attempted": true,
+        "model_free": true,
+        "executable_attempted": false,
+        "executable": null
+      },
+      {
+        "id": "wb.files.rename.1",
+        "split": "train",
+        "category": "files",
+        "creation": true,
+        "personalization": true,
+        "personalization_attempted": true,
+        "model_free": true,
+        "executable_attempted": false,
+        "executable": null
+      }
+    ]
+  },
+  "formula": {
+    "creation": true,
+    "patch_attempted": true,
+    "patched": true,
+    "resumed_model_free": true
+  }
+}

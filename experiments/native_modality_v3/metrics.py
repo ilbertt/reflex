@@ -312,9 +312,12 @@ def aggregate(results, prior=None, strict=False):
     training={}
     for path in sorted((results/"training").glob("*.json")):
         t=read(path)
-        if t.get("corpus_sha256")!=spec["corpus_sha256"]:
+        historical_name=f"historical-progressive-{t.get('seed')}"
+        historical_run=path.stem==historical_name and t.get("seed") in (91,137) and t.get("method")=="progressive"
+        expected_corpus=analysis["historical_v2"]["corpus_sha256"] if historical_run else spec["corpus_sha256"]
+        if not expected_corpus or t.get("corpus_sha256")!=expected_corpus:
             raise ValueError(f"{path}: training corpus differs")
-        training[path.stem]={**t,"source_sha256":sha(path)}
+        training[path.stem]={**t,"source_sha256":sha(path),"study":"historical_v2" if historical_run else "primary_v3"}
     analysis["training"]=training
     selection=optional(results,"selection.json")
     if selection:

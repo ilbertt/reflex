@@ -811,8 +811,221 @@
     "protocol_sha256": "f81f7e9c669ba0e4a48bf0b34d535698dfa7c453d568520bf27b8f08daac72ed"
   },
   "corpus_sha256": "5a54e2b09003d9cb056e4608fe82d2a8055b2af883a256cb880912ec0b0684da",
-  "coverage_diagnostic": null,
-  "coverage_eligibility": null,
+  "coverage_diagnostic": {
+    "conditions": {
+      "assembly-absent": {
+        "calibration": {
+          "trained_common": {
+            "linked": 4,
+            "mean_active_forwards": 87.75,
+            "mean_ids": 86.75,
+            "median_construction_ms": 4.7908565,
+            "median_execution_ms": 30.713844,
+            "median_generation_s": 2.12955495150527,
+            "median_prompt_to_executable_s": 2.201658256494517,
+            "passed": 4,
+            "tasks": 4
+          },
+          "trained_treatment": {
+            "linked": 2,
+            "mean_active_forwards": 87.5,
+            "mean_ids": 86.5,
+            "median_construction_ms": 4.9016795,
+            "median_execution_ms": 31.025927499999998,
+            "median_generation_s": 1.720463291494525,
+            "median_prompt_to_executable_s": 1.7945924595168266,
+            "passed": 2,
+            "tasks": 2
+          }
+        },
+        "probe": {
+          "linked": 8,
+          "mean_active_forwards": 72.125,
+          "mean_ids": 71.125,
+          "median_construction_ms": 4.4864,
+          "median_execution_ms": 1.636705,
+          "median_generation_s": 1.808216657023877,
+          "median_prompt_to_executable_s": 2.201353799994517,
+          "passed": 0,
+          "tasks": 8
+        },
+        "probe_n": 8,
+        "probe_pass": 0
+      },
+      "assembly-support": {
+        "calibration": {
+          "trained_common": {
+            "linked": 4,
+            "mean_active_forwards": 87.75,
+            "mean_ids": 86.75,
+            "median_construction_ms": 4.804838500000001,
+            "median_execution_ms": 32.299468,
+            "median_generation_s": 2.180106903993874,
+            "median_prompt_to_executable_s": 2.2521689295175165,
+            "passed": 4,
+            "tasks": 4
+          },
+          "trained_treatment": {
+            "linked": 2,
+            "mean_active_forwards": 77.5,
+            "mean_ids": 76.5,
+            "median_construction_ms": 4.4672184999999995,
+            "median_execution_ms": 29.8764075,
+            "median_generation_s": 1.556567844003439,
+            "median_prompt_to_executable_s": 1.592847830496399,
+            "passed": 2,
+            "tasks": 2
+          }
+        },
+        "probe": {
+          "linked": 8,
+          "mean_active_forwards": 73,
+          "mean_ids": 72,
+          "median_construction_ms": 4.331032,
+          "median_execution_ms": 31.2112055,
+          "median_generation_s": 1.8771248399862088,
+          "median_prompt_to_executable_s": 2.2516951230175164,
+          "passed": 8,
+          "tasks": 8
+        },
+        "probe_n": 8,
+        "probe_pass": 8
+      },
+      "direct-absent": {
+        "calibration": {
+          "trained_common": {
+            "linked": 4,
+            "mean_active_forwards": 52,
+            "mean_ids": 52,
+            "median_construction_ms": 0.054677,
+            "median_execution_ms": 33.007413,
+            "median_generation_s": 1.4797513149969745,
+            "median_prompt_to_executable_s": 2.248564253980723,
+            "passed": 4,
+            "tasks": 4
+          },
+          "trained_treatment": {
+            "linked": 2,
+            "mean_active_forwards": 54,
+            "mean_ids": 54,
+            "median_construction_ms": 0.0687555,
+            "median_execution_ms": 31.851117,
+            "median_generation_s": 1.0946759234939236,
+            "median_prompt_to_executable_s": 1.136231985495873,
+            "passed": 2,
+            "tasks": 2
+          }
+        },
+        "probe": {
+          "linked": 8,
+          "mean_active_forwards": 60.25,
+          "mean_ids": 60.25,
+          "median_construction_ms": 0.023891500000000003,
+          "median_execution_ms": 1.792134,
+          "median_generation_s": 1.58590006949089,
+          "median_prompt_to_executable_s": 2.2485334684807228,
+          "passed": 0,
+          "tasks": 8
+        },
+        "probe_n": 8,
+        "probe_pass": 0
+      },
+      "direct-support": {
+        "calibration": {
+          "trained_common": {
+            "linked": 4,
+            "mean_active_forwards": 53,
+            "mean_ids": 53,
+            "median_construction_ms": 0.044648,
+            "median_execution_ms": 16.2654885,
+            "median_generation_s": 1.5333591059898026,
+            "median_prompt_to_executable_s": 1.6309500070230178,
+            "passed": 2,
+            "tasks": 4
+          },
+          "trained_treatment": {
+            "linked": 2,
+            "mean_active_forwards": 52.5,
+            "mean_ids": 52.5,
+            "median_construction_ms": 0.07873050000000001,
+            "median_execution_ms": 31.825119,
+            "median_generation_s": 1.1275001725007314,
+            "median_prompt_to_executable_s": 1.182780324492533,
+            "passed": 2,
+            "tasks": 2
+          }
+        },
+        "probe": {
+          "linked": 8,
+          "mean_active_forwards": 51.5,
+          "mean_ids": 51.5,
+          "median_construction_ms": 0.048724500000000004,
+          "median_execution_ms": 15.669694999999999,
+          "median_generation_s": 1.5229203924973262,
+          "median_prompt_to_executable_s": 1.6309540835230179,
+          "passed": 4,
+          "tasks": 8
+        },
+        "probe_n": 8,
+        "probe_pass": 4
+      }
+    },
+    "paired_effects": {
+      "assembly": {
+        "absent_only": [],
+        "support_minus_absent": 8,
+        "support_only": [
+          "v3.delay_display.delta.A.16",
+          "v3.delay_display.delta.A.20",
+          "v3.delay_display.delta.B.16",
+          "v3.delay_display.delta.B.20",
+          "v3.delay_display.delta.keys.16",
+          "v3.delay_display.delta.keys.20",
+          "v3.delay_display.delta.tick.16",
+          "v3.delay_display.delta.tick.20"
+        ]
+      },
+      "direct": {
+        "absent_only": [],
+        "support_minus_absent": 4,
+        "support_only": [
+          "v3.delay_display.delta.A.16",
+          "v3.delay_display.delta.A.20",
+          "v3.delay_display.delta.B.16",
+          "v3.delay_display.delta.B.20"
+        ]
+      }
+    },
+    "probe_template": "v3.delay_display.delta",
+    "seed": 42,
+    "updates": 600
+  },
+  "coverage_eligibility": {
+    "incomplete_novelty_ids": [
+      "v3.repeat_streak.streak.A",
+      "v3.repeat_streak.streak.B",
+      "v3.repeat_streak.streak.tick"
+    ],
+    "selected_native": "direct-42",
+    "shared_validation_failure_ids": [
+      "v3.delay_display.shared.A.16",
+      "v3.delay_display.shared.B.20",
+      "v3.delay_display.shared.tick.16",
+      "v3.raster_filter.clip.A.4",
+      "v3.raster_filter.clip.B.8",
+      "v3.raster_filter.clip.keys.4",
+      "v3.raster_filter.union_above.A.5",
+      "v3.raster_filter.union_above.B.6",
+      "v3.raster_filter.union_above.keys.7",
+      "v3.raster_filter.union_above.tick.8",
+      "v3.repeat_streak.streak.A",
+      "v3.repeat_streak.streak.B",
+      "v3.repeat_streak.streak.tick",
+      "wb.drawing.stencil.0",
+      "wb.files.erase.0"
+    ],
+    "triggered": true
+  },
   "demos": {
     "enriched": {
       "attempts": [
@@ -1617,8 +1830,287 @@
       }
     }
   },
-  "deterministic_repeat": null,
-  "export_verification": null,
+  "deterministic_repeat": {
+    "gpu": "NVIDIA RTX A5000",
+    "matches": {
+      "optimizer": true,
+      "parameters": true,
+      "sampler": true,
+      "spec": true,
+      "steps": true,
+      "training_trace": true
+    },
+    "steps": 259,
+    "tensors": 227
+  },
+  "export_verification": {
+    "binder": {
+      "sha256": "ff4eb4d1e8900468dcb66de027703ac19335a249ff480f85dfc1f8db56e37c47",
+      "validation_outputs": 128
+    },
+    "direct-42": {
+      "fixed_anchors": 2,
+      "learned_tensors": 227,
+      "matched_generation": {
+        "code_sha256": "7b5b705491ef667cadf586f3779180b7742556ddd83ef2592cfc30ce3a3785d1",
+        "ids": [
+          64,
+          513,
+          1,
+          101,
+          801,
+          1,
+          80,
+          112,
+          133,
+          160,
+          161,
+          256,
+          1,
+          82,
+          112,
+          133,
+          160,
+          161,
+          288,
+          1,
+          112,
+          143,
+          160,
+          161,
+          264,
+          82,
+          1,
+          112,
+          133,
+          160,
+          161,
+          288,
+          80,
+          13,
+          80,
+          4,
+          80,
+          82,
+          1,
+          112,
+          143,
+          160,
+          161,
+          256,
+          80,
+          6,
+          80,
+          80,
+          23,
+          514,
+          64,
+          514,
+          37,
+          65
+        ],
+        "passed": false,
+        "passes": 54,
+        "stop": "commit"
+      },
+      "task": "v3.delay_display.shared.A.16"
+    },
+    "observed-block-42": {
+      "fixed_anchors": 2,
+      "learned_tensors": 227,
+      "matched_generation": {
+        "code_sha256": "4ab9627f5c04d5725d558398e33ac59c9712a938cbed50cf3318c3e61c0bd02b",
+        "ids": [
+          64,
+          513,
+          1,
+          101,
+          801,
+          1,
+          80,
+          112,
+          133,
+          160,
+          161,
+          256,
+          1,
+          81,
+          112,
+          133,
+          160,
+          161,
+          288,
+          1,
+          112,
+          143,
+          160,
+          161,
+          264,
+          81,
+          1,
+          112,
+          133,
+          160,
+          161,
+          288,
+          80,
+          3,
+          80,
+          81,
+          1,
+          112,
+          143,
+          160,
+          161,
+          256,
+          80,
+          6,
+          80,
+          80,
+          23,
+          514,
+          64,
+          514,
+          37,
+          65
+        ],
+        "passed": false,
+        "passes": 52,
+        "stop": "commit"
+      },
+      "task": "v3.delay_display.shared.A.16"
+    },
+    "progressive-42": {
+      "fixed_anchors": 2,
+      "learned_tensors": 227,
+      "matched_generation": {
+        "code_sha256": "07dfe46ece741ff8dc6e6c3ab9ff5c8128205f730ef01fc49d92d445b307fdaa",
+        "ids": [
+          64,
+          513,
+          1,
+          101,
+          801,
+          1,
+          80,
+          112,
+          133,
+          160,
+          161,
+          256,
+          1,
+          82,
+          112,
+          133,
+          160,
+          161,
+          288,
+          1,
+          112,
+          143,
+          160,
+          161,
+          264,
+          82,
+          1,
+          112,
+          133,
+          160,
+          161,
+          288,
+          80,
+          3,
+          80,
+          82,
+          1,
+          112,
+          143,
+          160,
+          161,
+          256,
+          80,
+          6,
+          80,
+          80,
+          23,
+          514,
+          64,
+          514,
+          37,
+          65
+        ],
+        "passed": false,
+        "passes": 52,
+        "stop": "commit"
+      },
+      "task": "v3.delay_display.shared.A.16"
+    },
+    "workbench-direct-42": {
+      "fixed_anchors": 2,
+      "learned_tensors": 227,
+      "matched_generation": {
+        "code_sha256": "07dfe46ece741ff8dc6e6c3ab9ff5c8128205f730ef01fc49d92d445b307fdaa",
+        "ids": [
+          64,
+          513,
+          1,
+          101,
+          801,
+          1,
+          80,
+          112,
+          133,
+          160,
+          161,
+          256,
+          1,
+          82,
+          112,
+          133,
+          160,
+          161,
+          288,
+          1,
+          112,
+          143,
+          160,
+          161,
+          264,
+          82,
+          1,
+          112,
+          133,
+          160,
+          161,
+          288,
+          80,
+          3,
+          80,
+          82,
+          1,
+          112,
+          143,
+          160,
+          161,
+          256,
+          80,
+          6,
+          80,
+          80,
+          23,
+          514,
+          64,
+          514,
+          37,
+          65
+        ],
+        "passed": false,
+        "passes": 52,
+        "stop": "commit"
+      },
+      "task": "v3.delay_display.shared.A.16"
+    }
+  },
   "final": {
     "assembly-137": {
       "adapter_sha256": "da8d8cffff2cb0e71c555c0bbe0f8c0a2e8fd608a9ce3e52423d8cd4eb3c983a",
@@ -8583,7 +9075,32 @@
       "minimum": 16
     }
   },
-  "infrastructure": null,
+  "infrastructure": {
+    "additional_authorized_cap_usd": 3.75,
+    "audited_lifetime_seconds": 5049,
+    "billing_fully_posted": false,
+    "container_disk_gb": 35,
+    "currency": "USD",
+    "estimated_shared_remaining_usd": 3.3654951940950006,
+    "estimated_shared_total_usd": 1.6345048059049994,
+    "final_inventory": {
+      "global_volumes": 0,
+      "network_volumes": 0,
+      "pods": 0
+    },
+    "first_partial_posted_usd": 0.10587286681402475,
+    "gpu": "NVIDIA RTX A5000",
+    "gpu_count": 1,
+    "hourly_gpu_usd": 0.27,
+    "measured_lifetime_estimate_usd": 0.38744062500000004,
+    "prior_posted_usd": 1.2470641809049994,
+    "provider": "RunPod",
+    "shared_budget_usd": 5.0,
+    "temporary_volume_gb": 10,
+    "termination_confirmed": true,
+    "torch": "2.8.0+cu128",
+    "vram_mib": 24564
+  },
   "latency": {
     "assembly-42": {
       "adapter_sha256": "b9a523bd4ad419f879be623f558fd065d06083cd570a34461fe6bc7ec0ee5f66",
@@ -12413,6 +12930,7 @@
       },
       "source_sha256": "9e0d98ecebd37069f3597663f5eb1f8bc34d70f1b662d9a8417a8a8b06083f70",
       "steps": 1000,
+      "study": "primary_v3",
       "target_tokens_per_s": 1266.2617547390878,
       "target_tokens_total": 382336,
       "torch": "2.8.0+cu128",
@@ -12562,6 +13080,7 @@
       },
       "source_sha256": "7014765e70ef138aeb5c0effb2755d2a46d265d93f3c555ad84675734e04d872",
       "steps": 1000,
+      "study": "primary_v3",
       "target_tokens_per_s": 1264.3845014066187,
       "target_tokens_total": 381715,
       "torch": "2.8.0+cu128",
@@ -12574,6 +13093,51 @@
         "1000": 0.26195234879602036,
         "169": 0.2636733956699105,
         "600": 0.3225072347567938
+      }
+    },
+    "assembly-42-tokens": {
+      "base_vocab": 151936,
+      "batch_size": 4,
+      "corpus_sha256": "5a54e2b09003d9cb056e4608fe82d2a8055b2af883a256cb880912ec0b0684da",
+      "deterministic": true,
+      "gpu": "NVIDIA RTX A5000",
+      "hidden_size": 1536,
+      "layers": 28,
+      "lr": 0.0003,
+      "method": "assembly",
+      "model_type": "qwen2",
+      "numerical_controls": {
+        "BEGIN": 152740,
+        "EOS": 152742,
+        "PAD": 152741
+      },
+      "peak_cuda_bytes": 10352216576,
+      "replay_rows": 0,
+      "replay_sha256": null,
+      "resume_step": 0,
+      "row_lr": 0.003,
+      "seed": 42,
+      "settings": {
+        "alpha": 16,
+        "arm": "assembly",
+        "init": "semantic",
+        "rank": 8,
+        "row_rank": 16,
+        "seed": 42
+      },
+      "source_sha256": "1f132739ca62212e318f15f046a2a8b9e68dcea22be623f7670dab88b9caf415",
+      "steps": 169,
+      "study": "primary_v3",
+      "target_tokens_per_s": 1263.0248608404395,
+      "target_tokens_total": 65151,
+      "torch": "2.8.0+cu128",
+      "trainable_parameters": 2179072,
+      "training_rows": 632,
+      "training_s": 51.58330767665757,
+      "transfer_rows": 0,
+      "transfer_sha256": null,
+      "validation_losses": {
+        "169": 0.2636733956699105
       }
     },
     "assembly-91": {
@@ -12712,6 +13276,7 @@
       },
       "source_sha256": "a04c6da3ef3af8a945fe99854baa74bc3e7d51cea2de719243b25a28c8c01932",
       "steps": 1000,
+      "study": "primary_v3",
       "target_tokens_per_s": 1261.4485064096077,
       "target_tokens_total": 379178,
       "torch": "2.8.0+cu128",
@@ -12861,6 +13426,7 @@
       },
       "source_sha256": "e054dc393abf1d30bf9bdcb3574ff10053ddc656ebf90da2181f49c6f349f5a3",
       "steps": 1000,
+      "study": "primary_v3",
       "target_tokens_per_s": 987.2070916422527,
       "target_tokens_total": 251316,
       "torch": "2.8.0+cu128",
@@ -13010,6 +13576,7 @@
       },
       "source_sha256": "bea22aeeb61975260d1f9afe8c1119efadaeb11e23b2d8a9f54129ea87cfe7fa",
       "steps": 1000,
+      "study": "primary_v3",
       "target_tokens_per_s": 979.1376892266285,
       "target_tokens_total": 251247,
       "torch": "2.8.0+cu128",
@@ -13022,6 +13589,51 @@
         "1000": 0.5538974385600277,
         "259": 0.6724051080135152,
         "600": 0.7539049688683346
+      }
+    },
+    "direct-42-tokens": {
+      "base_vocab": 151936,
+      "batch_size": 4,
+      "corpus_sha256": "5a54e2b09003d9cb056e4608fe82d2a8055b2af883a256cb880912ec0b0684da",
+      "deterministic": true,
+      "gpu": "NVIDIA RTX A5000",
+      "hidden_size": 1536,
+      "layers": 28,
+      "lr": 0.0003,
+      "method": "direct",
+      "model_type": "qwen2",
+      "numerical_controls": {
+        "BEGIN": 152740,
+        "EOS": 152742,
+        "PAD": 152741
+      },
+      "peak_cuda_bytes": 8927537152,
+      "replay_rows": 0,
+      "replay_sha256": null,
+      "resume_step": 0,
+      "row_lr": 0.003,
+      "seed": 42,
+      "settings": {
+        "alpha": 16,
+        "arm": "native",
+        "init": "semantic",
+        "rank": 8,
+        "row_rank": 16,
+        "seed": 42
+      },
+      "source_sha256": "24f55fb201812b5bc397203fe17e6f9cdd80a7118766ab22c6c4479613233ac4",
+      "steps": 259,
+      "study": "primary_v3",
+      "target_tokens_per_s": 975.5724290406503,
+      "target_tokens_total": 65350,
+      "torch": "2.8.0+cu128",
+      "trainable_parameters": 2217367,
+      "training_rows": 632,
+      "training_s": 66.98631291196216,
+      "transfer_rows": 0,
+      "transfer_sha256": null,
+      "validation_losses": {
+        "259": 0.6724051080135152
       }
     },
     "direct-91": {
@@ -13160,6 +13772,7 @@
       },
       "source_sha256": "23a3d1c9fc00623a2d1c442bf83717b675f4541e7d462f7912f58620c8ae90a6",
       "steps": 1000,
+      "study": "primary_v3",
       "target_tokens_per_s": 968.9088347448856,
       "target_tokens_total": 249349,
       "torch": "2.8.0+cu128",
@@ -13171,6 +13784,96 @@
       "validation_losses": {
         "1000": 0.7714684607276996,
         "600": 0.7609651768796666
+      }
+    },
+    "historical-progressive-137": {
+      "base_vocab": 151936,
+      "batch_size": 4,
+      "corpus_sha256": "938665a34b8b96ead3d1d2c7927080058a719c10233bef4264345f8467bcfd04",
+      "deterministic": true,
+      "gpu": "NVIDIA RTX A5000",
+      "hidden_size": 1536,
+      "layers": 28,
+      "lr": 0.0003,
+      "method": "progressive",
+      "model_type": "qwen2",
+      "numerical_controls": {
+        "BEGIN": 152740,
+        "EOS": 152742,
+        "PAD": 152741
+      },
+      "peak_cuda_bytes": 10005901312,
+      "replay_rows": 0,
+      "replay_sha256": null,
+      "resume_step": 0,
+      "row_lr": 0.003,
+      "seed": 137,
+      "settings": {
+        "alpha": 16,
+        "arm": "native",
+        "init": "semantic",
+        "rank": 8,
+        "row_rank": 16,
+        "seed": 137
+      },
+      "source_sha256": "3747a9d60bdeaf7f00ec05528388965e2613be5385ee6b4ece12933e4c14074a",
+      "steps": 1000,
+      "study": "historical_v2",
+      "target_tokens_per_s": 1031.8586559650562,
+      "target_tokens_total": 276577,
+      "torch": "2.8.0+cu128",
+      "trainable_parameters": 2217367,
+      "training_rows": 445,
+      "training_s": 268.03767977439566,
+      "transfer_rows": 0,
+      "transfer_sha256": null,
+      "validation_losses": {
+        "1000": 0.11871901518969567
+      }
+    },
+    "historical-progressive-91": {
+      "base_vocab": 151936,
+      "batch_size": 4,
+      "corpus_sha256": "938665a34b8b96ead3d1d2c7927080058a719c10233bef4264345f8467bcfd04",
+      "deterministic": true,
+      "gpu": "NVIDIA RTX A5000",
+      "hidden_size": 1536,
+      "layers": 28,
+      "lr": 0.0003,
+      "method": "progressive",
+      "model_type": "qwen2",
+      "numerical_controls": {
+        "BEGIN": 152740,
+        "EOS": 152742,
+        "PAD": 152741
+      },
+      "peak_cuda_bytes": 10228275200,
+      "replay_rows": 0,
+      "replay_sha256": null,
+      "resume_step": 0,
+      "row_lr": 0.003,
+      "seed": 91,
+      "settings": {
+        "alpha": 16,
+        "arm": "native",
+        "init": "semantic",
+        "rank": 8,
+        "row_rank": 16,
+        "seed": 91
+      },
+      "source_sha256": "0f31d021ff9ac6ce3c2e0c6ebcee6d86a253a683194aa8ab11a9f0b9ad72e57c",
+      "steps": 1000,
+      "study": "historical_v2",
+      "target_tokens_per_s": 1034.045624065759,
+      "target_tokens_total": 275217,
+      "torch": "2.8.0+cu128",
+      "trainable_parameters": 2217367,
+      "training_rows": 445,
+      "training_s": 266.15556760239997,
+      "transfer_rows": 0,
+      "transfer_sha256": null,
+      "validation_losses": {
+        "1000": 0.04977028180085319
       }
     },
     "progressive-137": {
@@ -13309,6 +14012,7 @@
       },
       "source_sha256": "286e1d252d7b2ead60208c223fc62af800debd03add19f741d493bf9a2a601b1",
       "steps": 1000,
+      "study": "primary_v3",
       "target_tokens_per_s": 1011.6050792663876,
       "target_tokens_total": 259701,
       "torch": "2.8.0+cu128",
@@ -13458,6 +14162,7 @@
       },
       "source_sha256": "b037449ec0937981291897d4f301076e7676326615a254788b7d033ecdec76ea",
       "steps": 1000,
+      "study": "primary_v3",
       "target_tokens_per_s": 1008.9017527336632,
       "target_tokens_total": 259540,
       "torch": "2.8.0+cu128",
@@ -13470,6 +14175,51 @@
         "1000": 0.950104571781446,
         "224": 0.6329315053244923,
         "600": 0.7817813035772118
+      }
+    },
+    "progressive-42-tokens": {
+      "base_vocab": 151936,
+      "batch_size": 4,
+      "corpus_sha256": "5a54e2b09003d9cb056e4608fe82d2a8055b2af883a256cb880912ec0b0684da",
+      "deterministic": true,
+      "gpu": "NVIDIA RTX A5000",
+      "hidden_size": 1536,
+      "layers": 28,
+      "lr": 0.0003,
+      "method": "progressive",
+      "model_type": "qwen2",
+      "numerical_controls": {
+        "BEGIN": 152740,
+        "EOS": 152742,
+        "PAD": 152741
+      },
+      "peak_cuda_bytes": 10223961088,
+      "replay_rows": 0,
+      "replay_sha256": null,
+      "resume_step": 0,
+      "row_lr": 0.003,
+      "seed": 42,
+      "settings": {
+        "alpha": 16,
+        "arm": "native",
+        "init": "semantic",
+        "rank": 8,
+        "row_rank": 16,
+        "seed": 42
+      },
+      "source_sha256": "64e8030356a964642d3b9ddacf812f609bd76569976a8d1f475ab7fd28e6f832",
+      "steps": 224,
+      "study": "primary_v3",
+      "target_tokens_per_s": 1077.0997730225224,
+      "target_tokens_total": 65238,
+      "torch": "2.8.0+cu128",
+      "trainable_parameters": 2217367,
+      "training_rows": 632,
+      "training_s": 60.56820513194543,
+      "transfer_rows": 0,
+      "transfer_sha256": null,
+      "validation_losses": {
+        "224": 0.6329315053244923
       }
     },
     "progressive-91": {
@@ -13608,6 +14358,7 @@
       },
       "source_sha256": "83a6b14fba22527fd896026527a6d1253797dddf385da7edecff4e75aa0c8942",
       "steps": 1000,
+      "study": "primary_v3",
       "target_tokens_per_s": 997.4037680183476,
       "target_tokens_total": 257826,
       "torch": "2.8.0+cu128",
@@ -13787,6 +14538,7 @@
       },
       "source_sha256": "4d8ebbe0d1601104a0011e92ca3c1cd0833b66b34c66397e320b1281c3d3fe6a",
       "steps": 1300,
+      "study": "primary_v3",
       "target_tokens_per_s": 935.730692871607,
       "target_tokens_total": 320888,
       "torch": "2.8.0+cu128",

@@ -1,0 +1,26 @@
+{
+  "additional_authorized_cap_usd": 3.75,
+  "audited_lifetime_seconds": 5049,
+  "billing_fully_posted": false,
+  "container_disk_gb": 35,
+  "currency": "USD",
+  "estimated_shared_remaining_usd": 3.3654951940950006,
+  "estimated_shared_total_usd": 1.6345048059049994,
+  "final_inventory": {
+    "global_volumes": 0,
+    "network_volumes": 0,
+    "pods": 0
+  },
+  "first_partial_posted_usd": 0.10587286681402475,
+  "gpu": "NVIDIA RTX A5000",
+  "gpu_count": 1,
+  "hourly_gpu_usd": 0.27,
+  "measured_lifetime_estimate_usd": 0.38744062500000004,
+  "prior_posted_usd": 1.2470641809049994,
+  "provider": "RunPod",
+  "shared_budget_usd": 5.0,
+  "temporary_volume_gb": 10,
+  "termination_confirmed": true,
+  "torch": "2.8.0+cu128",
+  "vram_mib": 24564
+}
