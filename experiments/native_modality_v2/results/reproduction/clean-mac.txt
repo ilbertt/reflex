@@ -1,0 +1,99 @@
+   Compiling reflex-encode v0.1.0 (/private/tmp/reflex-v2-published-clean/experiments/native_computational_abi)
+    Finished `release` profile [optimized] target(s) in 1.21s
+   Compiling reflex-encode v0.1.0 (/private/tmp/reflex-v2-published-clean/experiments/native_computational_abi)
+   Compiling reflex-native-path v0.1.0 (/private/tmp/reflex-v2-published-clean/experiments/native_modality_v1/bridge)
+    Finished `release` profile [optimized] target(s) in 0.30s
+........................................................................ [ 90%]
+........                                                                 [100%]
+80 passed in 5.52s
+..........................                                               [100%]
+26 passed in 3.71s
+1722 program generations in 40 evaluation cohorts, 36 edits, 10 calibration and 16 latency trials, live numeric dispatch and two terminal apps reproduced
+497 programs, 144 new; {'train': 445, 'validation': 19, 'test': 19, 'held_out_family': 14}
+{"rows": 96, "families": {"practice_channels": 24, "practice_accumulate": 24, "practice_sample_change": 24, "practice_compare": 24}, "unique_machine_images": 96, "unique_finite_behavior_signatures": 96, "verified_frames_per_encoder": 1248, "blank_control_false_positives": 0, "dataset_sha256": "21813cd3d761b9f3a1b9997c13775e5e2697095e9d817dd24604754f9f08d31c", "groups": ["practice.accumulate", "practice.channels", "practice.compare", "practice.sample_change"], "split": "train"}
+1722 attempts 40 cohorts
+assembly-42-1000.jsonl: reproduced 19 attempts, 0 functional passes
+assembly-42-300-final.jsonl: reproduced 19 attempts, 4 functional passes
+assembly-42-300-step-100.jsonl: reproduced 19 attempts, 2 functional passes
+assembly-42-300-token-match.jsonl: reproduced 19 attempts, 2 functional passes
+assembly-42-600.jsonl: reproduced 19 attempts, 11 functional passes
+assembly-91-1000.jsonl: reproduced 19 attempts, 2 functional passes
+assembly-91-300.jsonl: reproduced 19 attempts, 5 functional passes
+assembly-91-600.jsonl: reproduced 19 attempts, 3 functional passes
+assembly-transfer-42.jsonl: reproduced 19 attempts, 8 functional passes
+assembly-transfer-91.jsonl: reproduced 19 attempts, 13 functional passes
+continued-42.jsonl: reproduced 19 attempts, 7 functional passes
+correction-hard-42.jsonl: reproduced 19 attempts, 0 functional passes
+correction-hard-91.jsonl: reproduced 19 attempts, 7 functional passes
+correction-random-42.jsonl: reproduced 19 attempts, 1 functional passes
+correction-random-91.jsonl: reproduced 19 attempts, 7 functional passes
+direct-42-1000.jsonl: reproduced 19 attempts, 7 functional passes
+direct-42-300-final.jsonl: reproduced 19 attempts, 5 functional passes
+direct-42-300-step-100.jsonl: reproduced 19 attempts, 0 functional passes
+direct-42-300-token-match.jsonl: reproduced 19 attempts, 7 functional passes
+direct-42-600.jsonl: reproduced 19 attempts, 0 functional passes
+direct-91-1000.jsonl: reproduced 19 attempts, 6 functional passes
+direct-91-300.jsonl: reproduced 19 attempts, 1 functional passes
+direct-91-600.jsonl: reproduced 19 attempts, 7 functional passes
+direct-random-42-300.jsonl: reproduced 19 attempts, 0 functional passes
+feedback-42.jsonl: reproduced 19 attempts, 7 functional passes
+interleaved-42-300.jsonl: reproduced 19 attempts, 5 functional passes
+progressive-42-1000.jsonl: reproduced 19 attempts, 4 functional passes
+progressive-42-300-final.jsonl: reproduced 19 attempts, 3 functional passes
+progressive-42-300-step-100.jsonl: reproduced 19 attempts, 0 functional passes
+progressive-42-300-token-match.jsonl: reproduced 19 attempts, 5 functional passes
+progressive-random-42-300-final.jsonl: reproduced 19 attempts, 2 functional passes
+progressive-random-42-300-step-100.jsonl: reproduced 19 attempts, 0 functional passes
+progressive-random-42-300-token-match.jsonl: reproduced 19 attempts, 0 functional passes
+transfer-42.jsonl: reproduced 19 attempts, 7 functional passes
+transfer-91.jsonl: reproduced 19 attempts, 3 functional passes
+assembly-42-1000.jsonl: reproduced 132 attempts, 25 functional passes
+assembly-42-300.jsonl: reproduced 33 attempts, 12 functional passes
+assembly-42-600.jsonl: reproduced 132 attempts, 42 functional passes
+assembly-91-1000.jsonl: reproduced 33 attempts, 12 functional passes
+assembly-91-300.jsonl: reproduced 33 attempts, 12 functional passes
+assembly-91-600.jsonl: reproduced 33 attempts, 9 functional passes
+assembly-transfer-42.jsonl: reproduced 33 attempts, 4 functional passes
+assembly-transfer-91.jsonl: reproduced 33 attempts, 12 functional passes
+continued-42.jsonl: reproduced 33 attempts, 8 functional passes
+correction-hard-42.jsonl: reproduced 33 attempts, 4 functional passes
+correction-hard-91.jsonl: reproduced 33 attempts, 12 functional passes
+correction-random-42.jsonl: reproduced 33 attempts, 10 functional passes
+correction-random-91.jsonl: reproduced 33 attempts, 12 functional passes
+direct-42-1000.jsonl: reproduced 132 attempts, 60 functional passes
+direct-42-300.jsonl: reproduced 33 attempts, 8 functional passes
+direct-42-600.jsonl: reproduced 33 attempts, 4 functional passes
+direct-91-1000.jsonl: reproduced 33 attempts, 12 functional passes
+direct-91-300.jsonl: reproduced 33 attempts, 15 functional passes
+direct-91-600.jsonl: reproduced 33 attempts, 12 functional passes
+direct-random-42-300.jsonl: reproduced 33 attempts, 0 functional passes
+feedback-42.jsonl: reproduced 33 attempts, 12 functional passes
+interleaved-42-300.jsonl: reproduced 33 attempts, 12 functional passes
+pretrained.jsonl: reproduced 33 attempts, 0 functional passes
+progressive-42-1000.jsonl: reproduced 33 attempts, 18 functional passes
+progressive-42-300.jsonl: reproduced 33 attempts, 6 functional passes
+progressive-random-42-300.jsonl: reproduced 33 attempts, 0 functional passes
+transfer-42.jsonl: reproduced 33 attempts, 4 functional passes
+transfer-91.jsonl: reproduced 33 attempts, 3 functional passes
+v1-100-assembly.jsonl: reproduced 33 attempts, 0 functional passes
+v1-100-native.jsonl: reproduced 33 attempts, 0 functional passes
+v1-400-assembly.jsonl: reproduced 33 attempts, 0 functional passes
+v1-400-native.jsonl: reproduced 33 attempts, 0 functional passes
+assembly-42-1000.jsonl: reproduced 6 attempts, 2 functional passes
+assembly-42-600.jsonl: reproduced 6 attempts, 4 functional passes
+direct-42-1000.jsonl: reproduced 6 attempts, 6 functional passes
+train-samples-91.jsonl: reproduced 288 attempts, 251 functional passes
+train-samples.jsonl: reproduced 288 attempts, 254 functional passes
+{"passed": 0, "n": 12, "wilson_95": [2.7755575615628914e-17, 0.24249400665524085], "successes_by_offset": {}, "corpus_sha256": "e4de99cd372d6a740d5003a693c37791059a014865d7a8ba1e81908a5bebc77a"}
+{"attempts": 288, "attempted_tasks": 72, "eligible_tasks": 11, "replay_rows": {"hard": 88, "random": 88}, "overlap": ["event_counter.press.flip.Action"]}
+{"attempts": 288, "attempted_tasks": 72, "training_rows": 72, "admitted": {"sampled_reference": 66, "reference_correction": 6}, "decisions": {"sampled_reference": 66, "failed_original_execution": 34, "verified_but_duplicate_or_capped": 188, "reference_correction": 6}, "seed": 20261203, "attempts_sha256": "8afbc2d59224c6e3f989d9e24b912293428abc12bd99030de60217e6d261ca45", "corpus_sha256": "938665a34b8b96ead3d1d2c7927080058a719c10233bef4264345f8467bcfd04"}
+{"attempts": 288, "attempted_tasks": 72, "eligible_tasks": 11, "replay_rows": {"hard": 88, "random": 88}, "overlap": ["expansion.catch_game.held.score.6", "rail_simulation.spring.clamp.3"]}
+frame 0  keys 0  pixel(0,0) 0x00000000  version 2  status 0
+frame 1  keys 2  pixel(0,0) 0x00000000  version 3  status 0
+frame 2  keys 0  pixel(0,0) 0x00000000  version 5  status 0
+frame 3  keys 16  pixel(0,0) 0x00000000  version 6  status 0
+frame 4  keys 2  pixel(0,0) 0x00000000  version 7  status 0
+Verified 10 adapters and 1 archived application demonstrations.
+Independently re-executed 43 distinct successful task/image pairs.
+35 validation, 32 final and 3 latency cohorts; 0 missing artifact categories
+Verified tracked v2 evidence in /private/tmp/reflex-v2-published-clean/experiments/native_modality_v2/.cache/replay.wNF3hN

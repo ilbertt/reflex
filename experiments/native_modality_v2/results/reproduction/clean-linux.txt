@@ -1,0 +1,99 @@
+   Compiling reflex-encode v0.1.0 (/tmp/reflex-v2-clean-8f0a17165172/experiments/native_computational_abi)
+    Finished release [optimized] target(s) in 0.95s
+   Compiling reflex-encode v0.1.0 (/tmp/reflex-v2-clean-8f0a17165172/experiments/native_computational_abi)
+   Compiling reflex-native-path v0.1.0 (/tmp/reflex-v2-clean-8f0a17165172/experiments/native_modality_v1/bridge)
+    Finished release [optimized] target(s) in 0.78s
+..........................                                               [100%]
+26 passed in 9.03s
+[transformers] `torch_dtype` is deprecated! Use `dtype` instead!
+
+Loading weights:   0%|          | 0/338 [00:00<?, ?it/s]
+Loading weights: 100%|██████████| 338/338 [00:00<00:00, 5437.60it/s]
+
+Loading weights:   0%|          | 0/338 [00:00<?, ?it/s]
+Loading weights: 100%|██████████| 338/338 [00:00<00:00, 9569.57it/s]
+assembly-42-1000 matched 224 learned tensors and 77 output IDs
+
+Loading weights:   0%|          | 0/338 [00:00<?, ?it/s]
+Loading weights: 100%|██████████| 338/338 [00:00<00:00, 10205.56it/s]
+
+Loading weights:   0%|          | 0/338 [00:00<?, ?it/s]
+Loading weights: 100%|██████████| 338/338 [00:00<00:00, 10902.42it/s]
+assembly-42-600 matched 224 learned tensors and 77 output IDs
+
+Loading weights:   0%|          | 0/338 [00:00<?, ?it/s]
+Loading weights: 100%|██████████| 338/338 [00:00<00:00, 8032.24it/s]
+
+Loading weights:   0%|          | 0/338 [00:00<?, ?it/s]
+Loading weights: 100%|██████████| 338/338 [00:00<00:00, 10576.74it/s]
+direct-42-1000 matched 227 learned tensors and 56 output IDs
+
+Loading weights:   0%|          | 0/338 [00:00<?, ?it/s]
+Loading weights: 100%|██████████| 338/338 [00:00<00:00, 9606.86it/s]
+
+Loading weights:   0%|          | 0/338 [00:00<?, ?it/s]
+Loading weights: 100%|██████████| 338/338 [00:00<00:00, 7480.70it/s]
+direct-91-1000 matched 227 learned tensors and 56 output IDs
+
+Loading weights:   0%|          | 0/338 [00:00<?, ?it/s]
+Loading weights: 100%|██████████| 338/338 [00:00<00:00, 9905.50it/s]
+
+Loading weights:   0%|          | 0/338 [00:00<?, ?it/s]
+Loading weights: 100%|██████████| 338/338 [00:00<00:00, 8570.62it/s]
+feedback-42 matched 227 learned tensors and 56 output IDs
+
+Loading weights:   0%|          | 0/338 [00:00<?, ?it/s]
+Loading weights: 100%|██████████| 338/338 [00:00<00:00, 7284.77it/s]
+
+Loading weights:   0%|          | 0/338 [00:00<?, ?it/s]
+Loading weights: 100%|██████████| 338/338 [00:00<00:00, 7581.15it/s]
+v1-100-assembly matched 224 learned tensors and 68 output IDs
+
+Loading weights:   0%|          | 0/338 [00:00<?, ?it/s]
+Loading weights: 100%|██████████| 338/338 [00:00<00:00, 9366.68it/s]
+
+Loading weights:   0%|          | 0/338 [00:00<?, ?it/s]
+Loading weights: 100%|██████████| 338/338 [00:00<00:00, 11124.51it/s]
+v1-100-native matched 227 learned tensors and 68 output IDs
+
+Loading weights:   0%|          | 0/338 [00:00<?, ?it/s]
+Loading weights: 100%|██████████| 338/338 [00:00<00:00, 8710.86it/s]
+
+Loading weights:   0%|          | 0/338 [00:00<?, ?it/s]
+Loading weights: 100%|██████████| 338/338 [00:00<00:00, 9107.04it/s]
+interleaved-42-300 matched 227 learned tensors and 56 output IDs
+
+Loading weights:   0%|          | 0/338 [00:00<?, ?it/s]
+Loading weights: 100%|██████████| 338/338 [00:00<00:00, 7669.45it/s]
+
+Loading weights:   0%|          | 0/338 [00:00<?, ?it/s]
+Loading weights: 100%|██████████| 338/338 [00:00<00:00, 9383.98it/s]
+progressive-42-1000 matched 227 learned tensors and 56 output IDs
+
+Loading weights:   0%|          | 0/338 [00:00<?, ?it/s]
+Loading weights: 100%|██████████| 338/338 [00:00<00:00, 9073.35it/s]
+
+Loading weights:   0%|          | 0/338 [00:00<?, ?it/s]
+Loading weights: 100%|██████████| 338/338 [00:00<00:00, 9071.55it/s]
+transfer-42 matched 227 learned tensors and 56 output IDs
+[transformers] `torch_dtype` is deprecated! Use `dtype` instead!
+
+Loading weights:   0%|          | 0/338 [00:00<?, ?it/s]
+Loading weights: 100%|██████████| 338/338 [00:00<00:00, 5536.02it/s]
+100 native 0.1459 25951 24.31
+{'parameters': True, 'optimizer': True, 'sampler': True, 'steps': True, 'spec': True, 'training_trace': True}
+[transformers] `torch_dtype` is deprecated! Use `dtype` instead!
+
+Loading weights:   0%|          | 0/338 [00:00<?, ?it/s]
+Loading weights: 100%|██████████| 338/338 [00:00<00:00, 5138.10it/s]
+frame 0  keys 0  pixel(0,0) 0x00000000  version 2  status 0
+frame 1  keys 2  pixel(0,0) 0x00000000  version 3  status 0
+
+Loading weights:   0%|          | 0/338 [00:00<?, ?it/s]
+Loading weights: 100%|██████████| 338/338 [00:00<00:00, 6383.91it/s]
+frame 2  keys 0  pixel(0,0) 0x00000000  version 5  status 0
+frame 3  keys 16  pixel(0,0) 0x00000000  version 6  status 0
+frame 4  keys 2  pixel(0,0) 0x00000000  version 7  status 0
+{"id": "v2.memory_router.toggle.B.A", "split": "test", "prompt": "Route a word into a four-cell memory bank at arena byte 32. The low two bits of B select the cell (index zero first). With A as input, toggle the input's set bits in the selected cell. Store that result and show it at (1,0). A and B are unsigned arena words at bytes 0 and 4. Tick is milliseconds. Keys is the input mask (Left 1, Right 2, Up 4, Down 8, Action 16). Use wrapping u32 arithmetic. Present every frame. Preserve all unmentioned arena words and pixels.", "adapter": "adapters/direct-42-1000.safetensors", "edit_adapter": "/tmp/reflex-v2-clean-8f0a17165172/experiments/native_modality_v1/adapters/edit.safetensors", "fresh_generation": true, "functional_pass": true, "disabled_text_interfaces": ["decode", "batch_decode", "semantic_spelling", "convert", "assemble", "assemble_measured"], "installed_version": 1, "hidden_verification": {"functional_pass": true, "functional": true, "frames": 20, "error": null}, "inspection": {"request": "Read A.", "operation": "read", "generated_ids": [66, 801, 112, 114, 256, 65], "observation_input_ids": [], "ok": true, "applied": false, "status": "read", "expected_version": 3, "stop_reason": "commit", "generation_s": 0.13247604691423476, "model_passes": 6, "decoded": {"operation": "read", "region": 1, "offset": 0, "width": 4, "value": null}, "before": 1, "after": 1, "version": 3, "program": 1}, "observation_input_ids": [804, 66, 801, 112, 114, 256, 65, 114, 258], "modification": {"request": "Set A to 7.", "operation": "write", "generated_ids": [67, 801, 112, 114, 256, 114, 270, 65], "observation_input_ids": [804, 66, 801, 112, 114, 256, 65, 114, 258], "ok": true, "applied": true, "status": "written", "expected_version": 3, "stop_reason": "commit", "generation_s": 0.17054866906255484, "model_passes": 8, "decoded": {"operation": "write", "region": 1, "offset": 0, "width": 4, "value": 7}, "before": 1, "version": 4, "after": 7, "program": 1}, "stale_retry": {"ok": false, "applied": false, "expected_version": 3, "decoded": {"operation": "write", "region": 1, "offset": 0, "width": 4, "value": 7}, "status": "refused", "error": "kernel READ returned STALE"}, "counterfactual_visual_change": [true, false, true], "resumed_frames_verified": 3}
+Repeated fresh generation, inspection, personalization and model-free resumption.
+Clean GPU Git tree and fresh generations verified at 8f0a17165172.

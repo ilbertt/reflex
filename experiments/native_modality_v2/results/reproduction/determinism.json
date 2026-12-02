@@ -1,0 +1,13 @@
+{
+  "matches": {
+    "parameters": true,
+    "optimizer": true,
+    "sampler": true,
+    "steps": true,
+    "spec": true,
+    "training_trace": true
+  },
+  "steps": 100,
+  "tensors": 227,
+  "gpu": "NVIDIA A40"
+}

@@ -2,7 +2,10 @@
   "provider": "RunPod",
   "currency": "USD",
   "cumulative_authorized_usd": 5,
-  "prior_v1_posted_costs": {"xxj1lybls0cwsa": 0.33625314733944833, "r2ts6piabb1tnv": 0.09561886370647699},
+  "prior_v1_posted_costs": {
+    "xxj1lybls0cwsa": 0.33625314733944833,
+    "r2ts6piabb1tnv": 0.09561886370647699
+  },
   "available_at_start_usd": 4.568127988954075,
   "v2": {
     "pod_id": "wie9jpc5imdxgu",
@@ -17,6 +20,25 @@
     "hourly_compute_usd": 0.59,
     "container_disk_gb": 35,
     "temporary_pod_volume_gb": 10,
-    "state": "running_clean_verification"
+    "state": "deleted",
+    "deleted_utc": "2026-12-02T14:25:24Z",
+    "delete_http_status": 204,
+    "elapsed_seconds": 4922,
+    "compute_estimate_usd": 0.806661111111111,
+    "storage_estimate_usd": 0.008545138888888889,
+    "measured_lifetime_estimate_usd": 0.8152062499999999,
+    "posted_gpu_usd": 0.22563468478620052,
+    "posted_disk_usd": 0.0026041670935228467,
+    "posted_to_date_usd": 0.22823885187972337,
+    "billing_fully_posted": false,
+    "billing_observation": "Initial posted row covers only part of the lifetime.",
+    "storage_rate_source": "https://docs.runpod.io/pods/pricing"
+  },
+  "estimated_shared_total_usd": 1.2470782610459252,
+  "estimated_remaining_usd": 3.7529217389540745,
+  "final_inventory": {
+    "pods": 0,
+    "network_volumes": 0,
+    "global_volumes": 0
   }
 }

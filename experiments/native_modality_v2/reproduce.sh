@@ -10,6 +10,7 @@ mkdir -p .cache
 run=$(mktemp -d "$PWD/.cache/replay.XXXXXX")
 cargo build --release --locked --manifest-path ../native_computational_abi/Cargo.toml
 cargo build --release --locked --manifest-path ../native_modality_v1/bridge/Cargo.toml
+"$py" -m pytest -q ../native_computational_abi/tests
 "$py" -m pytest -q ../native_modality_v1/tests
 "$py" -m pytest -q .
 "$py" ../native_modality_v1/replay_results.py

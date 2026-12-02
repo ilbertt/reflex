@@ -238,6 +238,14 @@ def aggregate(results,corpus_path):
             data["training"][str(p.relative_to(results/"training"))]=curve
     if not data["training"]:
         missing.append("training/**/*.json with training history")
+    data["teacher_forced_validation"]={
+        str(p.relative_to(results/"fields")):load(p) for p in sorted((results/"fields").glob("*/*.json"))}
+    for key,filename in (("image_novelty","image-novelty.json"),("additional_hidden_tapes","stress.json"),
+                         ("deterministic_retraining","reproduction/determinism.json")):
+        path=results/filename
+        if path.exists():
+            record=load(path)
+            data[key]={k:v for k,v in record.items() if k!="checks"} if key=="additional_hidden_tapes" else record
     data["infrastructure"]=optional("infrastructure.json")
     data["missing_artifacts"]=missing
     return data

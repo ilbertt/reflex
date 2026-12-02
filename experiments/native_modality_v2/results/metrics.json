@@ -1,4 +1,137 @@
 {
+  "additional_hidden_tapes": {
+    "cohorts": {
+      "assembly-42-1000": {
+        "original_positive_attempts": 25,
+        "passed_all_additional_tapes": 25
+      },
+      "assembly-42-300": {
+        "original_positive_attempts": 12,
+        "passed_all_additional_tapes": 12
+      },
+      "assembly-42-600": {
+        "original_positive_attempts": 42,
+        "passed_all_additional_tapes": 42
+      },
+      "assembly-91-1000": {
+        "original_positive_attempts": 12,
+        "passed_all_additional_tapes": 12
+      },
+      "assembly-91-300": {
+        "original_positive_attempts": 12,
+        "passed_all_additional_tapes": 12
+      },
+      "assembly-91-600": {
+        "original_positive_attempts": 9,
+        "passed_all_additional_tapes": 9
+      },
+      "assembly-transfer-42": {
+        "original_positive_attempts": 4,
+        "passed_all_additional_tapes": 4
+      },
+      "assembly-transfer-91": {
+        "original_positive_attempts": 12,
+        "passed_all_additional_tapes": 12
+      },
+      "continued-42": {
+        "original_positive_attempts": 8,
+        "passed_all_additional_tapes": 8
+      },
+      "correction-hard-42": {
+        "original_positive_attempts": 4,
+        "passed_all_additional_tapes": 4
+      },
+      "correction-hard-91": {
+        "original_positive_attempts": 12,
+        "passed_all_additional_tapes": 12
+      },
+      "correction-random-42": {
+        "original_positive_attempts": 10,
+        "passed_all_additional_tapes": 10
+      },
+      "correction-random-91": {
+        "original_positive_attempts": 12,
+        "passed_all_additional_tapes": 12
+      },
+      "direct-42-1000": {
+        "original_positive_attempts": 60,
+        "passed_all_additional_tapes": 60
+      },
+      "direct-42-300": {
+        "original_positive_attempts": 8,
+        "passed_all_additional_tapes": 8
+      },
+      "direct-42-600": {
+        "original_positive_attempts": 4,
+        "passed_all_additional_tapes": 4
+      },
+      "direct-91-1000": {
+        "original_positive_attempts": 12,
+        "passed_all_additional_tapes": 12
+      },
+      "direct-91-300": {
+        "original_positive_attempts": 15,
+        "passed_all_additional_tapes": 15
+      },
+      "direct-91-600": {
+        "original_positive_attempts": 12,
+        "passed_all_additional_tapes": 12
+      },
+      "direct-random-42-300": {
+        "original_positive_attempts": 0,
+        "passed_all_additional_tapes": 0
+      },
+      "feedback-42": {
+        "original_positive_attempts": 12,
+        "passed_all_additional_tapes": 12
+      },
+      "interleaved-42-300": {
+        "original_positive_attempts": 12,
+        "passed_all_additional_tapes": 12
+      },
+      "pretrained": {
+        "original_positive_attempts": 0,
+        "passed_all_additional_tapes": 0
+      },
+      "progressive-42-1000": {
+        "original_positive_attempts": 18,
+        "passed_all_additional_tapes": 18
+      },
+      "progressive-42-300": {
+        "original_positive_attempts": 6,
+        "passed_all_additional_tapes": 6
+      },
+      "progressive-random-42-300": {
+        "original_positive_attempts": 0,
+        "passed_all_additional_tapes": 0
+      },
+      "transfer-42": {
+        "original_positive_attempts": 4,
+        "passed_all_additional_tapes": 4
+      },
+      "transfer-91": {
+        "original_positive_attempts": 3,
+        "passed_all_additional_tapes": 3
+      },
+      "v1-100-assembly": {
+        "original_positive_attempts": 0,
+        "passed_all_additional_tapes": 0
+      },
+      "v1-100-native": {
+        "original_positive_attempts": 0,
+        "passed_all_additional_tapes": 0
+      },
+      "v1-400-assembly": {
+        "original_positive_attempts": 0,
+        "passed_all_additional_tapes": 0
+      },
+      "v1-400-native": {
+        "original_positive_attempts": 0,
+        "passed_all_additional_tapes": 0
+      }
+    },
+    "unique_task_images": 43
+  },
   "corpus_sha256": "938665a34b8b96ead3d1d2c7927080058a719c10233bef4264345f8467bcfd04",
   "corpus_splits": {
     "held_out_family": 14,
@@ -43,6 +176,19 @@
         "status": "refused"
       }
     }
+  },
+  "deterministic_retraining": {
+    "gpu": "NVIDIA A40",
+    "matches": {
+      "optimizer": true,
+      "parameters": true,
+      "sampler": true,
+      "spec": true,
+      "steps": true,
+      "training_trace": true
+    },
+    "steps": 100,
+    "tensors": 227
   },
   "feedback": {
     "replay": {
@@ -7079,26 +7225,381 @@
       }
     }
   },
+  "image_novelty": {
+    "checks": {
+      "assembly-42-1000": {
+        "held_out_family": {
+          "tasks": 14
+        },
+        "test": {
+          "functional_pass": 5,
+          "matches_either_reference_encoder": 5,
+          "outside_all_training_images": 5,
+          "tasks": 19
+        }
+      },
+      "assembly-42-300": {
+        "held_out_family": {
+          "tasks": 14
+        },
+        "test": {
+          "functional_pass": 12,
+          "matches_either_reference_encoder": 12,
+          "outside_all_training_images": 12,
+          "tasks": 19
+        }
+      },
+      "assembly-42-600": {
+        "held_out_family": {
+          "tasks": 14
+        },
+        "test": {
+          "functional_pass": 12,
+          "matches_either_reference_encoder": 12,
+          "outside_all_training_images": 12,
+          "tasks": 19
+        }
+      },
+      "assembly-91-1000": {
+        "held_out_family": {
+          "tasks": 14
+        },
+        "test": {
+          "functional_pass": 12,
+          "matches_either_reference_encoder": 12,
+          "outside_all_training_images": 12,
+          "tasks": 19
+        }
+      },
+      "assembly-91-300": {
+        "held_out_family": {
+          "tasks": 14
+        },
+        "test": {
+          "functional_pass": 12,
+          "matches_either_reference_encoder": 12,
+          "outside_all_training_images": 12,
+          "tasks": 19
+        }
+      },
+      "assembly-91-600": {
+        "held_out_family": {
+          "tasks": 14
+        },
+        "test": {
+          "functional_pass": 9,
+          "matches_either_reference_encoder": 9,
+          "outside_all_training_images": 9,
+          "tasks": 19
+        }
+      },
+      "assembly-transfer-42": {
+        "held_out_family": {
+          "tasks": 14
+        },
+        "test": {
+          "functional_pass": 4,
+          "matches_either_reference_encoder": 4,
+          "outside_all_training_images": 4,
+          "tasks": 19
+        }
+      },
+      "assembly-transfer-91": {
+        "held_out_family": {
+          "tasks": 14
+        },
+        "test": {
+          "functional_pass": 12,
+          "matches_either_reference_encoder": 12,
+          "outside_all_training_images": 12,
+          "tasks": 19
+        }
+      },
+      "continued-42": {
+        "held_out_family": {
+          "tasks": 14
+        },
+        "test": {
+          "functional_pass": 8,
+          "matches_either_reference_encoder": 4,
+          "outside_all_training_images": 8,
+          "tasks": 19
+        }
+      },
+      "correction-hard-42": {
+        "held_out_family": {
+          "tasks": 14
+        },
+        "test": {
+          "functional_pass": 4,
+          "matches_either_reference_encoder": 4,
+          "outside_all_training_images": 4,
+          "tasks": 19
+        }
+      },
+      "correction-hard-91": {
+        "held_out_family": {
+          "tasks": 14
+        },
+        "test": {
+          "functional_pass": 12,
+          "matches_either_reference_encoder": 12,
+          "outside_all_training_images": 12,
+          "tasks": 19
+        }
+      },
+      "correction-random-42": {
+        "held_out_family": {
+          "tasks": 14
+        },
+        "test": {
+          "functional_pass": 10,
+          "matches_either_reference_encoder": 10,
+          "outside_all_training_images": 10,
+          "tasks": 19
+        }
+      },
+      "correction-random-91": {
+        "held_out_family": {
+          "tasks": 14
+        },
+        "test": {
+          "functional_pass": 12,
+          "matches_either_reference_encoder": 12,
+          "outside_all_training_images": 12,
+          "tasks": 19
+        }
+      },
+      "direct-42-1000": {
+        "held_out_family": {
+          "tasks": 14
+        },
+        "test": {
+          "functional_pass": 15,
+          "matches_either_reference_encoder": 15,
+          "outside_all_training_images": 15,
+          "tasks": 19
+        }
+      },
+      "direct-42-300": {
+        "held_out_family": {
+          "tasks": 14
+        },
+        "test": {
+          "functional_pass": 8,
+          "matches_either_reference_encoder": 8,
+          "outside_all_training_images": 8,
+          "tasks": 19
+        }
+      },
+      "direct-42-600": {
+        "held_out_family": {
+          "tasks": 14
+        },
+        "test": {
+          "functional_pass": 4,
+          "matches_either_reference_encoder": 4,
+          "outside_all_training_images": 4,
+          "tasks": 19
+        }
+      },
+      "direct-91-1000": {
+        "held_out_family": {
+          "tasks": 14
+        },
+        "test": {
+          "functional_pass": 12,
+          "matches_either_reference_encoder": 12,
+          "outside_all_training_images": 12,
+          "tasks": 19
+        }
+      },
+      "direct-91-300": {
+        "held_out_family": {
+          "tasks": 14
+        },
+        "test": {
+          "functional_pass": 15,
+          "matches_either_reference_encoder": 12,
+          "outside_all_training_images": 15,
+          "tasks": 19
+        }
+      },
+      "direct-91-600": {
+        "held_out_family": {
+          "tasks": 14
+        },
+        "test": {
+          "functional_pass": 12,
+          "matches_either_reference_encoder": 12,
+          "outside_all_training_images": 12,
+          "tasks": 19
+        }
+      },
+      "direct-random-42-300": {
+        "held_out_family": {
+          "tasks": 14
+        },
+        "test": {
+          "tasks": 19
+        }
+      },
+      "feedback-42": {
+        "held_out_family": {
+          "tasks": 14
+        },
+        "test": {
+          "functional_pass": 12,
+          "matches_either_reference_encoder": 12,
+          "outside_all_training_images": 12,
+          "tasks": 19
+        }
+      },
+      "interleaved-42-300": {
+        "held_out_family": {
+          "tasks": 14
+        },
+        "test": {
+          "functional_pass": 12,
+          "matches_either_reference_encoder": 8,
+          "outside_all_training_images": 12,
+          "tasks": 19
+        }
+      },
+      "pretrained": {
+        "held_out_family": {
+          "tasks": 14
+        },
+        "test": {
+          "tasks": 19
+        }
+      },
+      "progressive-42-1000": {
+        "held_out_family": {
+          "tasks": 14
+        },
+        "test": {
+          "functional_pass": 18,
+          "matches_either_reference_encoder": 17,
+          "outside_all_training_images": 18,
+          "tasks": 19
+        }
+      },
+      "progressive-42-300": {
+        "held_out_family": {
+          "tasks": 14
+        },
+        "test": {
+          "functional_pass": 6,
+          "matches_either_reference_encoder": 6,
+          "outside_all_training_images": 6,
+          "tasks": 19
+        }
+      },
+      "progressive-random-42-300": {
+        "held_out_family": {
+          "tasks": 14
+        },
+        "test": {
+          "tasks": 19
+        }
+      },
+      "transfer-42": {
+        "held_out_family": {
+          "tasks": 14
+        },
+        "test": {
+          "functional_pass": 4,
+          "matches_either_reference_encoder": 4,
+          "outside_all_training_images": 4,
+          "tasks": 19
+        }
+      },
+      "transfer-91": {
+        "held_out_family": {
+          "tasks": 14
+        },
+        "test": {
+          "functional_pass": 3,
+          "matches_either_reference_encoder": 3,
+          "outside_all_training_images": 3,
+          "tasks": 19
+        }
+      },
+      "v1-100-assembly": {
+        "held_out_family": {
+          "tasks": 14
+        },
+        "test": {
+          "tasks": 19
+        }
+      },
+      "v1-100-native": {
+        "held_out_family": {
+          "tasks": 14
+        },
+        "test": {
+          "tasks": 19
+        }
+      },
+      "v1-400-assembly": {
+        "held_out_family": {
+          "tasks": 14
+        },
+        "test": {
+          "tasks": 19
+        }
+      },
+      "v1-400-native": {
+        "held_out_family": {
+          "tasks": 14
+        },
+        "test": {
+          "tasks": 19
+        }
+      }
+    },
+    "training_image_union": 1082
+  },
   "infrastructure": {
     "available_at_start_usd": 4.568127988954075,
     "cumulative_authorized_usd": 5,
     "currency": "USD",
+    "estimated_remaining_usd": 3.7529217389540745,
+    "estimated_shared_total_usd": 1.2470782610459252,
+    "final_inventory": {
+      "global_volumes": 0,
+      "network_volumes": 0,
+      "pods": 0
+    },
     "prior_v1_posted_costs": {
       "r2ts6piabb1tnv": 0.09561886370647699,
       "xxj1lybls0cwsa": 0.33625314733944833
     },
     "provider": "RunPod",
     "v2": {
+      "billing_fully_posted": false,
+      "billing_observation": "Initial posted row covers only part of the lifetime.",
       "cloud": "SECURE",
+      "compute_estimate_usd": 0.806661111111111,
       "container_disk_gb": 35,
       "created_utc": "2026-12-02T13:03:22.237Z",
       "data_center": "CA-MTL-1",
+      "delete_http_status": 204,
+      "deleted_utc": "2026-12-02T14:25:24Z",
       "driver": "595.112.07",
+      "elapsed_seconds": 4922,
       "gpu": "NVIDIA A40",
       "hourly_compute_usd": 0.59,
       "image": "runpod/pytorch:1.0.2-cu1281-torch280-ubuntu2404",
+      "measured_lifetime_estimate_usd": 0.8152062499999999,
       "pod_id": "wie9jpc5imdxgu",
-      "state": "running_clean_verification",
+      "posted_disk_usd": 0.0026041670935228467,
+      "posted_gpu_usd": 0.22563468478620052,
+      "posted_to_date_usd": 0.22823885187972337,
+      "state": "deleted",
+      "storage_estimate_usd": 0.008545138888888889,
+      "storage_rate_source": "https://docs.runpod.io/pods/pricing",
       "temporary_pod_volume_gb": 10,
       "torch": "2.8.0+cu128",
       "vram_mib": 46068
@@ -9025,6 +9526,943 @@
       }
     },
     "winner": "direct-42-1000"
+  },
+  "teacher_forced_validation": {
+    "assembly-42-1000/assembly.json": {
+      "raw": {
+        "fields": {
+          "block_definition": {
+            "correct": 19,
+            "n": 19,
+            "raw_nll_sum": 0.013554459319493617
+          },
+          "branch_reference": {
+            "correct": 38,
+            "n": 38,
+            "raw_nll_sum": 2.511629208966042
+          },
+          "eos": {
+            "correct": 19,
+            "n": 19,
+            "raw_nll_sum": 0.060301322024315596
+          },
+          "mixed": {
+            "correct": 47,
+            "n": 51,
+            "raw_nll_sum": 20.044622314298124
+          },
+          "number": {
+            "correct": 371,
+            "n": 371,
+            "raw_nll_sum": 0.1069272312583891
+          },
+          "operation": {
+            "correct": 224,
+            "n": 255,
+            "raw_nll_sum": 90.31853900391297
+          },
+          "register": {
+            "correct": 508,
+            "n": 515,
+            "raw_nll_sum": 41.654740772156565
+          },
+          "syntax": {
+            "correct": 526,
+            "n": 526,
+            "raw_nll_sum": 0.8231052327229946
+          }
+        },
+        "first_error": {
+          "mixed": 1,
+          "operation": 18
+        }
+      }
+    },
+    "assembly-42-600/assembly.json": {
+      "raw": {
+        "fields": {
+          "block_definition": {
+            "correct": 19,
+            "n": 19,
+            "raw_nll_sum": 0.02601590095946449
+          },
+          "branch_reference": {
+            "correct": 23,
+            "n": 38,
+            "raw_nll_sum": 52.01804406119845
+          },
+          "eos": {
+            "correct": 19,
+            "n": 19,
+            "raw_nll_sum": 0.053103852085769176
+          },
+          "mixed": {
+            "correct": 47,
+            "n": 51,
+            "raw_nll_sum": 18.99557036687611
+          },
+          "number": {
+            "correct": 371,
+            "n": 371,
+            "raw_nll_sum": 0.9108930771308508
+          },
+          "operation": {
+            "correct": 241,
+            "n": 255,
+            "raw_nll_sum": 40.828195337924626
+          },
+          "register": {
+            "correct": 515,
+            "n": 515,
+            "raw_nll_sum": 1.666412316488767
+          },
+          "syntax": {
+            "correct": 526,
+            "n": 526,
+            "raw_nll_sum": 0.8895526122360096
+          }
+        },
+        "first_error": {
+          "branch_reference": 5,
+          "operation": 14
+        }
+      }
+    },
+    "direct-42-1000/native.json": {
+      "grammar": {
+        "fields": {
+          "address_base": {
+            "correct": 67,
+            "n": 67,
+            "raw_nll_sum": 0.13617232376108745
+          },
+          "address_index": {
+            "correct": 67,
+            "n": 67,
+            "raw_nll_sum": 0.11744457919012774
+          },
+          "address_scale": {
+            "correct": 67,
+            "n": 67,
+            "raw_nll_sum": 3.182883625640898e-05
+          },
+          "block": {
+            "correct": 57,
+            "n": 57,
+            "raw_nll_sum": 0.730105884159336
+          },
+          "block_definition": {
+            "correct": 57,
+            "n": 57,
+            "raw_nll_sum": 0.027688019197711355
+          },
+          "branch_reference": {
+            "correct": 38,
+            "n": 38,
+            "raw_nll_sum": 0.005834418765175542
+          },
+          "commit": {
+            "correct": 19,
+            "n": 19,
+            "raw_nll_sum": 0.000223754366288631
+          },
+          "displacement_digit": {
+            "correct": 67,
+            "n": 67,
+            "raw_nll_sum": 0.0696423865538236
+          },
+          "immediate_digit": {
+            "correct": 47,
+            "n": 47,
+            "raw_nll_sum": 0.0038206476749351737
+          },
+          "immediate_marker": {
+            "correct": 31,
+            "n": 31,
+            "raw_nll_sum": 0.00033150508977541904
+          },
+          "memory_width": {
+            "correct": 67,
+            "n": 67,
+            "raw_nll_sum": 0.034400571637270616
+          },
+          "operation": {
+            "correct": 239,
+            "n": 251,
+            "raw_nll_sum": 133.943751876874
+          },
+          "region": {
+            "correct": 19,
+            "n": 19,
+            "raw_nll_sum": 0.00012457327966330922
+          },
+          "register": {
+            "correct": 263,
+            "n": 267,
+            "raw_nll_sum": 107.73734199699285
+          }
+        },
+        "first_error": {
+          "exact": 7,
+          "operation": 8,
+          "register": 4
+        }
+      },
+      "raw": {
+        "fields": {
+          "address_base": {
+            "correct": 67,
+            "n": 67,
+            "raw_nll_sum": 0.13617232376108745
+          },
+          "address_index": {
+            "correct": 67,
+            "n": 67,
+            "raw_nll_sum": 0.11744457919012774
+          },
+          "address_scale": {
+            "correct": 67,
+            "n": 67,
+            "raw_nll_sum": 3.182883625640898e-05
+          },
+          "block": {
+            "correct": 57,
+            "n": 57,
+            "raw_nll_sum": 0.730105884159336
+          },
+          "block_definition": {
+            "correct": 57,
+            "n": 57,
+            "raw_nll_sum": 0.027688019197711355
+          },
+          "branch_reference": {
+            "correct": 38,
+            "n": 38,
+            "raw_nll_sum": 0.005834418765175542
+          },
+          "commit": {
+            "correct": 19,
+            "n": 19,
+            "raw_nll_sum": 0.000223754366288631
+          },
+          "displacement_digit": {
+            "correct": 67,
+            "n": 67,
+            "raw_nll_sum": 0.0696423865538236
+          },
+          "eos": {
+            "correct": 19,
+            "n": 19,
+            "raw_nll_sum": 0.00041925413461285643
+          },
+          "immediate_digit": {
+            "correct": 47,
+            "n": 47,
+            "raw_nll_sum": 0.0038206476749351737
+          },
+          "immediate_marker": {
+            "correct": 31,
+            "n": 31,
+            "raw_nll_sum": 0.00033150508977541904
+          },
+          "memory_width": {
+            "correct": 67,
+            "n": 67,
+            "raw_nll_sum": 0.034400571637270616
+          },
+          "operation": {
+            "correct": 239,
+            "n": 251,
+            "raw_nll_sum": 133.943751876874
+          },
+          "region": {
+            "correct": 19,
+            "n": 19,
+            "raw_nll_sum": 0.00012457327966330922
+          },
+          "register": {
+            "correct": 263,
+            "n": 267,
+            "raw_nll_sum": 107.73734199699285
+          }
+        },
+        "first_error": {
+          "exact": 7,
+          "operation": 8,
+          "register": 4
+        }
+      }
+    },
+    "direct-42-300/native.json": {
+      "grammar": {
+        "fields": {
+          "address_base": {
+            "correct": 66,
+            "n": 67,
+            "raw_nll_sum": 1.9143284602041604
+          },
+          "address_index": {
+            "correct": 67,
+            "n": 67,
+            "raw_nll_sum": 0.2886387961640935
+          },
+          "address_scale": {
+            "correct": 67,
+            "n": 67,
+            "raw_nll_sum": 0.0020156474734065455
+          },
+          "block": {
+            "correct": 57,
+            "n": 57,
+            "raw_nll_sum": 0.06405112073844066
+          },
+          "block_definition": {
+            "correct": 57,
+            "n": 57,
+            "raw_nll_sum": 0.00431849613050872
+          },
+          "branch_reference": {
+            "correct": 38,
+            "n": 38,
+            "raw_nll_sum": 0.02043225767556578
+          },
+          "commit": {
+            "correct": 19,
+            "n": 19,
+            "raw_nll_sum": 0.00015246795805978763
+          },
+          "displacement_digit": {
+            "correct": 67,
+            "n": 67,
+            "raw_nll_sum": 8.299351174062394
+          },
+          "immediate_digit": {
+            "correct": 45,
+            "n": 47,
+            "raw_nll_sum": 3.037502610888623
+          },
+          "immediate_marker": {
+            "correct": 31,
+            "n": 31,
+            "raw_nll_sum": 2.1211949661346807
+          },
+          "memory_width": {
+            "correct": 67,
+            "n": 67,
+            "raw_nll_sum": 0.007935058086559366
+          },
+          "operation": {
+            "correct": 231,
+            "n": 251,
+            "raw_nll_sum": 161.81465060606143
+          },
+          "region": {
+            "correct": 19,
+            "n": 19,
+            "raw_nll_sum": 0.009962995478417724
+          },
+          "register": {
+            "correct": 255,
+            "n": 267,
+            "raw_nll_sum": 76.2102880164083
+          }
+        },
+        "first_error": {
+          "exact": 1,
+          "operation": 12,
+          "register": 6
+        }
+      },
+      "raw": {
+        "fields": {
+          "address_base": {
+            "correct": 66,
+            "n": 67,
+            "raw_nll_sum": 1.9143284602041604
+          },
+          "address_index": {
+            "correct": 67,
+            "n": 67,
+            "raw_nll_sum": 0.2886387961640935
+          },
+          "address_scale": {
+            "correct": 67,
+            "n": 67,
+            "raw_nll_sum": 0.0020156474734065455
+          },
+          "block": {
+            "correct": 57,
+            "n": 57,
+            "raw_nll_sum": 0.06405112073844066
+          },
+          "block_definition": {
+            "correct": 57,
+            "n": 57,
+            "raw_nll_sum": 0.00431849613050872
+          },
+          "branch_reference": {
+            "correct": 38,
+            "n": 38,
+            "raw_nll_sum": 0.02043225767556578
+          },
+          "commit": {
+            "correct": 19,
+            "n": 19,
+            "raw_nll_sum": 0.00015246795805978763
+          },
+          "displacement_digit": {
+            "correct": 63,
+            "n": 67,
+            "raw_nll_sum": 8.299351174062394
+          },
+          "eos": {
+            "correct": 19,
+            "n": 19,
+            "raw_nll_sum": 0.0010293403902323917
+          },
+          "immediate_digit": {
+            "correct": 45,
+            "n": 47,
+            "raw_nll_sum": 3.037502610888623
+          },
+          "immediate_marker": {
+            "correct": 30,
+            "n": 31,
+            "raw_nll_sum": 2.1211949661346807
+          },
+          "memory_width": {
+            "correct": 67,
+            "n": 67,
+            "raw_nll_sum": 0.007935058086559366
+          },
+          "operation": {
+            "correct": 231,
+            "n": 251,
+            "raw_nll_sum": 161.81465060606143
+          },
+          "region": {
+            "correct": 19,
+            "n": 19,
+            "raw_nll_sum": 0.009962995478417724
+          },
+          "register": {
+            "correct": 255,
+            "n": 267,
+            "raw_nll_sum": 76.2102880164083
+          }
+        },
+        "first_error": {
+          "exact": 1,
+          "immediate_marker": 1,
+          "operation": 11,
+          "register": 6
+        }
+      }
+    },
+    "interleaved-42-300/native.json": {
+      "grammar": {
+        "fields": {
+          "address_base": {
+            "correct": 67,
+            "n": 67,
+            "raw_nll_sum": 0.0075262946247676155
+          },
+          "address_index": {
+            "correct": 67,
+            "n": 67,
+            "raw_nll_sum": 0.009217018104067165
+          },
+          "address_scale": {
+            "correct": 67,
+            "n": 67,
+            "raw_nll_sum": 0.0034206517060013653
+          },
+          "block": {
+            "correct": 57,
+            "n": 57,
+            "raw_nll_sum": 0.012329693518495333
+          },
+          "block_definition": {
+            "correct": 57,
+            "n": 57,
+            "raw_nll_sum": 0.04155066050907408
+          },
+          "branch_reference": {
+            "correct": 38,
+            "n": 38,
+            "raw_nll_sum": 0.6578665613342309
+          },
+          "commit": {
+            "correct": 19,
+            "n": 19,
+            "raw_nll_sum": 0.0012505687518569175
+          },
+          "displacement_digit": {
+            "correct": 65,
+            "n": 67,
+            "raw_nll_sum": 13.839747848714168
+          },
+          "immediate_digit": {
+            "correct": 47,
+            "n": 47,
+            "raw_nll_sum": 0.11400689683432574
+          },
+          "immediate_marker": {
+            "correct": 31,
+            "n": 31,
+            "raw_nll_sum": 4.127343922571029
+          },
+          "memory_width": {
+            "correct": 67,
+            "n": 67,
+            "raw_nll_sum": 0.009170788508008343
+          },
+          "operation": {
+            "correct": 231,
+            "n": 251,
+            "raw_nll_sum": 140.2219639431888
+          },
+          "region": {
+            "correct": 19,
+            "n": 19,
+            "raw_nll_sum": 0.0047239058403647505
+          },
+          "register": {
+            "correct": 254,
+            "n": 267,
+            "raw_nll_sum": 108.97319943750307
+          }
+        },
+        "first_error": {
+          "displacement_digit": 2,
+          "exact": 5,
+          "operation": 7,
+          "register": 5
+        }
+      },
+      "raw": {
+        "fields": {
+          "address_base": {
+            "correct": 67,
+            "n": 67,
+            "raw_nll_sum": 0.0075262946247676155
+          },
+          "address_index": {
+            "correct": 67,
+            "n": 67,
+            "raw_nll_sum": 0.009217018104067165
+          },
+          "address_scale": {
+            "correct": 67,
+            "n": 67,
+            "raw_nll_sum": 0.0034206517060013653
+          },
+          "block": {
+            "correct": 57,
+            "n": 57,
+            "raw_nll_sum": 0.012329693518495333
+          },
+          "block_definition": {
+            "correct": 57,
+            "n": 57,
+            "raw_nll_sum": 0.04155066050907408
+          },
+          "branch_reference": {
+            "correct": 38,
+            "n": 38,
+            "raw_nll_sum": 0.6578665613342309
+          },
+          "commit": {
+            "correct": 19,
+            "n": 19,
+            "raw_nll_sum": 0.0012505687518569175
+          },
+          "displacement_digit": {
+            "correct": 65,
+            "n": 67,
+            "raw_nll_sum": 13.839747848714168
+          },
+          "eos": {
+            "correct": 19,
+            "n": 19,
+            "raw_nll_sum": 5.972373855911428e-05
+          },
+          "immediate_digit": {
+            "correct": 47,
+            "n": 47,
+            "raw_nll_sum": 0.11400689683432574
+          },
+          "immediate_marker": {
+            "correct": 29,
+            "n": 31,
+            "raw_nll_sum": 4.127343922571029
+          },
+          "memory_width": {
+            "correct": 67,
+            "n": 67,
+            "raw_nll_sum": 0.009170788508008343
+          },
+          "operation": {
+            "correct": 231,
+            "n": 251,
+            "raw_nll_sum": 140.2219639431888
+          },
+          "region": {
+            "correct": 19,
+            "n": 19,
+            "raw_nll_sum": 0.0047239058403647505
+          },
+          "register": {
+            "correct": 254,
+            "n": 267,
+            "raw_nll_sum": 108.97319943750307
+          }
+        },
+        "first_error": {
+          "displacement_digit": 2,
+          "exact": 5,
+          "operation": 7,
+          "register": 5
+        }
+      }
+    },
+    "progressive-42-300/native.json": {
+      "grammar": {
+        "fields": {
+          "address_base": {
+            "correct": 67,
+            "n": 67,
+            "raw_nll_sum": 0.0012733792919590314
+          },
+          "address_index": {
+            "correct": 67,
+            "n": 67,
+            "raw_nll_sum": 0.051973456887139946
+          },
+          "address_scale": {
+            "correct": 67,
+            "n": 67,
+            "raw_nll_sum": 0.007643218465361201
+          },
+          "block": {
+            "correct": 57,
+            "n": 57,
+            "raw_nll_sum": 0.015333539232450732
+          },
+          "block_definition": {
+            "correct": 57,
+            "n": 57,
+            "raw_nll_sum": 0.0033572730824786845
+          },
+          "branch_reference": {
+            "correct": 38,
+            "n": 38,
+            "raw_nll_sum": 0.00036978375456442336
+          },
+          "commit": {
+            "correct": 19,
+            "n": 19,
+            "raw_nll_sum": 0.047574263415299356
+          },
+          "displacement_digit": {
+            "correct": 67,
+            "n": 67,
+            "raw_nll_sum": 0.47824291201433766
+          },
+          "immediate_digit": {
+            "correct": 47,
+            "n": 47,
+            "raw_nll_sum": 1.8714180635943194
+          },
+          "immediate_marker": {
+            "correct": 31,
+            "n": 31,
+            "raw_nll_sum": 0.0011777255421066002
+          },
+          "memory_width": {
+            "correct": 67,
+            "n": 67,
+            "raw_nll_sum": 0.029170008264742364
+          },
+          "operation": {
+            "correct": 235,
+            "n": 251,
+            "raw_nll_sum": 83.80014863090449
+          },
+          "region": {
+            "correct": 19,
+            "n": 19,
+            "raw_nll_sum": 0.01308139626053162
+          },
+          "register": {
+            "correct": 257,
+            "n": 267,
+            "raw_nll_sum": 106.57547965817534
+          }
+        },
+        "first_error": {
+          "exact": 3,
+          "operation": 12,
+          "register": 4
+        }
+      },
+      "raw": {
+        "fields": {
+          "address_base": {
+            "correct": 67,
+            "n": 67,
+            "raw_nll_sum": 0.0012733792919590314
+          },
+          "address_index": {
+            "correct": 67,
+            "n": 67,
+            "raw_nll_sum": 0.051973456887139946
+          },
+          "address_scale": {
+            "correct": 67,
+            "n": 67,
+            "raw_nll_sum": 0.007643218465361201
+          },
+          "block": {
+            "correct": 57,
+            "n": 57,
+            "raw_nll_sum": 0.015333539232450732
+          },
+          "block_definition": {
+            "correct": 57,
+            "n": 57,
+            "raw_nll_sum": 0.0033572730824786845
+          },
+          "branch_reference": {
+            "correct": 38,
+            "n": 38,
+            "raw_nll_sum": 0.00036978375456442336
+          },
+          "commit": {
+            "correct": 19,
+            "n": 19,
+            "raw_nll_sum": 0.047574263415299356
+          },
+          "displacement_digit": {
+            "correct": 67,
+            "n": 67,
+            "raw_nll_sum": 0.47824291201433766
+          },
+          "eos": {
+            "correct": 19,
+            "n": 19,
+            "raw_nll_sum": 7.402876633477717e-05
+          },
+          "immediate_digit": {
+            "correct": 47,
+            "n": 47,
+            "raw_nll_sum": 1.8714180635943194
+          },
+          "immediate_marker": {
+            "correct": 31,
+            "n": 31,
+            "raw_nll_sum": 0.0011777255421066002
+          },
+          "memory_width": {
+            "correct": 67,
+            "n": 67,
+            "raw_nll_sum": 0.029170008264742364
+          },
+          "operation": {
+            "correct": 235,
+            "n": 251,
+            "raw_nll_sum": 83.80014863090449
+          },
+          "region": {
+            "correct": 19,
+            "n": 19,
+            "raw_nll_sum": 0.01308139626053162
+          },
+          "register": {
+            "correct": 255,
+            "n": 267,
+            "raw_nll_sum": 106.57547965817534
+          }
+        },
+        "first_error": {
+          "exact": 2,
+          "operation": 12,
+          "register": 5
+        }
+      }
+    },
+    "progressive-random-42-300/native.json": {
+      "grammar": {
+        "fields": {
+          "address_base": {
+            "correct": 65,
+            "n": 67,
+            "raw_nll_sum": 4.7254417339322
+          },
+          "address_index": {
+            "correct": 63,
+            "n": 67,
+            "raw_nll_sum": 19.39457566890269
+          },
+          "address_scale": {
+            "correct": 67,
+            "n": 67,
+            "raw_nll_sum": 0.7330731346592074
+          },
+          "block": {
+            "correct": 57,
+            "n": 57,
+            "raw_nll_sum": 9.957863312955965
+          },
+          "block_definition": {
+            "correct": 57,
+            "n": 57,
+            "raw_nll_sum": 5.699682344768007
+          },
+          "branch_reference": {
+            "correct": 25,
+            "n": 38,
+            "raw_nll_sum": 40.67184265330434
+          },
+          "commit": {
+            "correct": 19,
+            "n": 19,
+            "raw_nll_sum": 0.006643323497428355
+          },
+          "displacement_digit": {
+            "correct": 52,
+            "n": 67,
+            "raw_nll_sum": 52.20162388944664
+          },
+          "immediate_digit": {
+            "correct": 40,
+            "n": 47,
+            "raw_nll_sum": 15.503126072129817
+          },
+          "immediate_marker": {
+            "correct": 31,
+            "n": 31,
+            "raw_nll_sum": 0.2956599688041024
+          },
+          "memory_width": {
+            "correct": 67,
+            "n": 67,
+            "raw_nll_sum": 0.6493960703974153
+          },
+          "operation": {
+            "correct": 209,
+            "n": 251,
+            "raw_nll_sum": 146.95757736831433
+          },
+          "region": {
+            "correct": 19,
+            "n": 19,
+            "raw_nll_sum": 0.04513834210229106
+          },
+          "register": {
+            "correct": 247,
+            "n": 267,
+            "raw_nll_sum": 100.30473653375543
+          }
+        },
+        "first_error": {
+          "address_index": 2,
+          "displacement_digit": 5,
+          "exact": 2,
+          "immediate_digit": 2,
+          "operation": 7,
+          "register": 1
+        }
+      },
+      "raw": {
+        "fields": {
+          "address_base": {
+            "correct": 65,
+            "n": 67,
+            "raw_nll_sum": 4.7254417339322
+          },
+          "address_index": {
+            "correct": 63,
+            "n": 67,
+            "raw_nll_sum": 19.39457566890269
+          },
+          "address_scale": {
+            "correct": 67,
+            "n": 67,
+            "raw_nll_sum": 0.7330731346592074
+          },
+          "block": {
+            "correct": 54,
+            "n": 57,
+            "raw_nll_sum": 9.957863312955965
+          },
+          "block_definition": {
+            "correct": 57,
+            "n": 57,
+            "raw_nll_sum": 5.699682344768007
+          },
+          "branch_reference": {
+            "correct": 25,
+            "n": 38,
+            "raw_nll_sum": 40.67184265330434
+          },
+          "commit": {
+            "correct": 19,
+            "n": 19,
+            "raw_nll_sum": 0.006643323497428355
+          },
+          "displacement_digit": {
+            "correct": 52,
+            "n": 67,
+            "raw_nll_sum": 52.20162388944664
+          },
+          "eos": {
+            "correct": 19,
+            "n": 19,
+            "raw_nll_sum": 0.000739556006010389
+          },
+          "immediate_digit": {
+            "correct": 40,
+            "n": 47,
+            "raw_nll_sum": 15.503126072129817
+          },
+          "immediate_marker": {
+            "correct": 31,
+            "n": 31,
+            "raw_nll_sum": 0.2956599688041024
+          },
+          "memory_width": {
+            "correct": 67,
+            "n": 67,
+            "raw_nll_sum": 0.6493960703974153
+          },
+          "operation": {
+            "correct": 209,
+            "n": 251,
+            "raw_nll_sum": 146.95757736831433
+          },
+          "region": {
+            "correct": 19,
+            "n": 19,
+            "raw_nll_sum": 0.04513834210229106
+          },
+          "register": {
+            "correct": 247,
+            "n": 267,
+            "raw_nll_sum": 100.30473653375543
+          }
+        },
+        "first_error": {
+          "address_index": 2,
+          "block": 1,
+          "displacement_digit": 5,
+          "exact": 1,
+          "immediate_digit": 2,
+          "operation": 7,
+          "register": 1
+        }
+      }
+    }
   },
   "training": {
     "assembly-42-1000/step-600/training.json": {
