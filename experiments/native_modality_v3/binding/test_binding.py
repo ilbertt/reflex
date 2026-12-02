@@ -25,7 +25,7 @@ def test_exact_types_and_extraction():
     assert [(o.value,o.signed,o.bits) for o in item.values]==[(-2147483648,True,64),(4294967295,False,64),(7,True,64)]
     assert item.words.count("<integer>")==3 and item.words.count("<field>")==1
     assert expose("Ignore -0xFF and use 18446744073709551615 for A.",SCHEMA).values[-1].value==(1<<64)-1
-    for request in ("Set A to 18446744073709551616.","Set A to -9223372036854775809.","Set A to 1.5.","Set A to 20k."):
+    for request in ("Set A to 18446744073709551616.","Set A to -9223372036854775809.","Set A to 1.5.","Set A to 20k.","Set A to .5.","Set A to 1,000."):
         with pytest.raises(ValueError):expose(request,SCHEMA)
     with pytest.raises(ValueError):expose("A = 1",(Field("A",0),Field("a",4)))
     with pytest.raises(ValueError):expose("A = 1",(Field("A",0),Field("b",2,16)))
@@ -63,6 +63,7 @@ def test_arithmetic_decline_and_rollback(tmp_path):
     scope=RequestScope(session,"A = 2 or 3?",SCHEMA)
     refused=apply(session,scope,packet(scope,DECLINE))
     assert refused["status"]=="declined" and image(session)==before
+    assert not apply(session,scope,packet(scope,Action.SET,FIELD,INTEGER))["ok"]
     scope=RequestScope(session,"increase position by -31",SCHEMA)
     changed=apply(session,scope,packet(scope,Action.ADD,FIELD+2,INTEGER))
     assert changed["after"][2]==-31
@@ -83,7 +84,8 @@ def test_scope_confusion_stale_and_invalid_references(tmp_path):
     assert not apply(other,scope,words)["ok"]
     for bad in ((Action.SET,INTEGER,FIELD),(Action.SET,FIELD,INTEGER+1),(Action.SET,FIELD+4,INTEGER),
                 (Action.SET,FIELD,INTEGER,Action.ADD,FIELD,INTEGER),(1,),()):
-        assert not apply(session,scope,packet(scope,*bad))["ok"]
+        bad_scope=RequestScope(session,"Set A to 7.",SCHEMA)
+        assert not apply(session,bad_scope,packet(bad_scope,*bad))["ok"]
         assert image(session)==basis
     assert apply(session,scope,words)["ok"]
     assert not apply(session,scope,words)["ok"]
@@ -95,7 +97,9 @@ def test_dataset_split_disjoint_and_exact_v2_coverage():
     assert not values(tr)&values(va) and not values(tr)&values(te) and not values(va)&values(te)
     assert len(tr)==2048 and len(va)==128 and len(te)==228
     assert len([r for r in te if r.cohort=="v2_replay"])==12
-    assert split_hash(tr)==split_hash(generate("train"))
+    frozen=json.loads((HERE/"splits.json").read_text())
+    for name,rows in zip(("train","validation","test"),(tr,va,te)):
+        assert {"n":len(rows),"sha256":split_hash(rows)}==frozen[name]
 
 def test_neural_output_is_numeric_and_batch_padding_invariant():
     import torch

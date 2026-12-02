@@ -1,4 +1,5 @@
 """Numerical, request-scoped references to exact integer objects and arena fields."""
+from copy import copy
 from dataclasses import dataclass
 from enum import IntEnum
 from pathlib import Path
@@ -6,6 +7,7 @@ import re
 import secrets
 import struct
 import sys
+from threading import Lock
 
 ABI = Path(__file__).resolve().parents[2] / "native_computational_abi"
 sys.path.insert(0, str(ABI))
@@ -62,6 +64,8 @@ class Input:
 def expose(request, fields):
     if not isinstance(request,str) or not 0 < len(request) <= 1024:
         raise ValueError("invalid request length")
+    if re.search(r"(?<![a-zA-Z0-9_])\.[0-9]|[0-9][,_][0-9]{3}(?![0-9])|0[xX][0-9a-fA-F]+\.[0-9]", request):
+        raise ValueError("unsupported numerical literal")
     if not 1 <= len(fields) <= MAX_FIELDS:
         raise ValueError("invalid field count")
     names = {field.name.casefold():i for i,field in enumerate(fields)}
@@ -96,14 +100,29 @@ def read_span(session, offset, count, version):
 class RequestScope:
     def __init__(self,session,request,fields):
         self.session = session
+        # Session.resume/open can retarget its ticket. All operations on this scope
+        # retain the capability that supplied its original observation.
+        self._pinned = copy(session)
+        self._lock = Lock()
+        self._active = True
         self.fields = tuple(fields)
         self.input = expose(request,self.fields)
         self.values = self.input.values
-        snapshot = session.request(Op.OBSERVE)
+        snapshot = self._pinned.request(Op.OBSERVE)
         self.program,self.version = snapshot.program,snapshot.version
         self.nonce = secrets.token_bytes(16)
-        self.observed = tuple(int.from_bytes(read_span(session,f.offset,f.width,self.version),
+        self.observed = tuple(int.from_bytes(read_span(self._pinned,f.offset,f.width,self.version),
                                              "little",signed=f.signed) for f in self.fields)
+
+    def close(self):
+        with self._lock:
+            self._active = False
+
+    def _consume(self):
+        with self._lock:
+            if not self._active:
+                raise ValueError("expired request scope")
+            self._active = False
 
 @dataclass(frozen=True)
 class Packet:
@@ -112,16 +131,20 @@ class Packet:
 
 def apply(session,scope,packet):
     receipt = dict(ok=False,applied=False,status="refused",program=scope.program,
-                   expected_version=scope.version,words=list(packet.words),before=list(scope.observed))
+                   expected_version=scope.version,words=[],before=list(scope.observed))
     try:
-        if session is not scope.session or packet.nonce!=scope.nonce:
+        if not isinstance(packet,Packet) or not isinstance(packet.words,tuple) or len(packet.words)>3*MAX_VALUES+1:
+            raise ValueError("invalid packet")
+        if any(isinstance(w,bool) or not isinstance(w,int) for w in packet.words):
+            raise ValueError("expected numerical action IDs")
+        receipt["words"] = list(packet.words)
+        if session is not scope.session or type(packet.nonce) is not bytes or not secrets.compare_digest(packet.nonce,scope.nonce):
             raise ValueError("expired or foreign request handles")
+        scope._consume()
         current = session.request(Op.OBSERVE)
         if current.program!=scope.program or current.version!=scope.version:
             raise ValueError("stale application or version")
         words = packet.words
-        if not isinstance(words,tuple) or any(type(w) is not int for w in words):
-            raise ValueError("expected numerical action IDs")
         if words==(DECLINE,COMMIT):
             return receipt | dict(ok=True,status="declined",version=scope.version,after=list(scope.observed))
         if not (4<=len(words)<=3*MAX_VALUES+1 and len(words)%3==1 and words[-1]==COMMIT):
@@ -144,13 +167,13 @@ def apply(session,scope,packet):
             after[slot] = result
         lo = min(scope.fields[i].offset for i in changes)
         hi = max(scope.fields[i].offset+len(payload) for i,payload in changes.items())
-        image = bytearray(read_span(session,lo,hi-lo,scope.version))
+        image = bytearray(read_span(scope._pinned,lo,hi-lo,scope.version))
         for slot,payload in changes.items():
             pos = scope.fields[slot].offset-lo
             image[pos:pos+len(payload)] = payload
         # The existing kernel checks the revision and the full contiguous write grant
         # inside one SQLite transaction. Bytes between named fields retain their value.
-        reply = session.request(Op.WRITE,struct.pack("<HI",1,lo)+image,scope.version)
+        reply = scope._pinned.request(Op.WRITE,struct.pack("<HI",1,lo)+image,scope.version)
         receipt.update(ok=True,applied=True,status="written",version=reply.version,after=after)
     except ValueError as exc:
         receipt["error"]=str(exc)
