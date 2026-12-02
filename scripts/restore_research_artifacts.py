@@ -6,6 +6,7 @@ import json
 import os
 from pathlib import Path
 import shutil
+import subprocess
 import tarfile
 import tempfile
 import urllib.request
@@ -14,6 +15,19 @@ ROOT = Path(__file__).resolve().parents[1]
 def digest(p):
     with p.open("rb") as f:
         return hashlib.file_digest(f, "sha256").hexdigest()
+
+def download(url, output):
+    # The system curl can use platform trust roots even when a separate Python
+    # installation has no CA bundle. Both transports verify HTTPS certificates.
+    curl = shutil.which("curl")
+    if curl:
+        subprocess.run([curl, "--fail", "--silent", "--show-error", "--location",
+                        "--proto", "=https", "--proto-redir", "=https", "--retry", "3",
+                        "--connect-timeout", "20", "--max-time", "240", "--output", str(output), url],
+                       check=True)
+    else:
+        with urllib.request.urlopen(url,timeout=120) as source, output.open("wb") as target:
+            shutil.copyfileobj(source,target)
 
 def restore(source, dest, entry):
     dest.parent.mkdir(parents=True, exist_ok=True)
@@ -57,8 +71,7 @@ def main():
             asset=manifest["assets"][group]
             with tempfile.TemporaryDirectory() as d:
                 pack=Path(d)/asset["name"]
-                with urllib.request.urlopen(manifest["release"]+"/"+asset["name"],timeout=120) as src, pack.open("wb") as out:
-                    shutil.copyfileobj(src,out)
+                download(manifest["release"]+"/"+asset["name"],pack)
                 if digest(pack)!=asset["sha256"]: raise ValueError("archive checksum mismatch")
                 with tarfile.open(pack,"r:gz") as t:
                     for oid, destinations in missing.items():
