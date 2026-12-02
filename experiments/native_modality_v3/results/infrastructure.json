@@ -1,7 +1,8 @@
 {
   "additional_authorized_cap_usd": 3.75,
   "audited_lifetime_seconds": 5049,
-  "billing_fully_posted": false,
+  "billing_fully_posted": true,
+  "checked_utc": "2026-12-02T18:31:18.430681+00:00",
   "container_disk_gb": 35,
   "currency": "USD",
   "estimated_shared_remaining_usd": 3.3654951940950006,
@@ -16,11 +17,17 @@
   "gpu_count": 1,
   "hourly_gpu_usd": 0.27,
   "measured_lifetime_estimate_usd": 0.38744062500000004,
+  "posted_gpu_usd": 0.37866299925372005,
+  "posted_shared_total_usd": 1.6348128297831863,
+  "posted_temporary_storage_usd": 0.009085649624466896,
+  "posted_v3_usd": 0.38774864887818694,
   "prior_posted_usd": 1.2470641809049994,
   "provider": "RunPod",
+  "remaining_shared_usd": 3.3651871702168137,
   "shared_budget_usd": 5.0,
   "temporary_volume_gb": 10,
   "termination_confirmed": true,
   "torch": "2.8.0+cu128",
+  "unused_v3_authorization_usd": 3.362251351121813,
   "vram_mib": 24564
 }
