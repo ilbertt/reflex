@@ -116,3 +116,28 @@ def test_binding_threshold_cannot_hide_destination_regression(tmp_path):
     assert not data["binding_target"]["meets_exact_and_destination_rule"]
     pack(path,dict(arms=dict(pointer=binding(19,20),v1_direct=binding(2,20))))
     assert metrics.aggregate(tmp_path,tmp_path/"no-prior")["binding_target"]["meets_exact_and_destination_rule"]
+
+
+def test_patch_denominator_uses_attempts_and_checks_state_and_rollback(tmp_path):
+    base = tmp_path/"demos/primary"
+    cases = {
+        "good": (True, dict(applied=True, state_preserved=True, behavior={"functional_pass":True})),
+        "different_state": (True, dict(applied=True, state_preserved=False,
+                                       rolled_back=True, behavior={"functional_pass":True})),
+        "rolled_back": (True, dict(applied=True, state_preserved=True,
+                                   rolled_back=True, behavior={"functional_pass":True})),
+        "refused": (None, dict(applied=False, error="unchanged candidate")),
+        "exception": (False, dict(attempted=True, applied=False, error="failed")),
+        "no_patch": (None,None),
+    }
+    pack(base/"summary.json",dict(attempts=[dict(id=k,executable=v[0]) for k,v in cases.items()]))
+    for name,(_,receipt) in cases.items():
+        if receipt is not None:
+            pack(base/name/"verification.json",dict(executable_modification=receipt))
+    result=metrics.demos(tmp_path)["primary"]
+    assert result["totals"]["executable"]==dict(passed=1,tasks=5,fraction=.2,unmeasured=1)
+    assert result["end_to_end_per_requested_app"]["executable"]==dict(passed=1,tasks=6,fraction=1/6)
+    for row in result["attempts"]:
+        old,receipt=cases[row["id"]]
+        assert row["indexed_executable"] is old
+        assert row.get("executable_modification")==receipt

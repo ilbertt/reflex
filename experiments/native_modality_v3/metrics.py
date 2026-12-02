@@ -240,12 +240,31 @@ def demos(results):
                                 "final_frame_verified","executable_modification","generation_wall_ns","install_ns","forward_calls"):
                         if key in measured:
                             details[key]=measured[key]
+            # Older indexes used null for a rejected generated patch, and ignored
+            # rollback when checking its behavior. Always derive success from
+            # the full receipt. Retain the original index value for traceability.
+            patch = details.get("executable_modification")
+            attempted = (isinstance(patch,dict) or item.get("executable_attempted") is True
+                         or isinstance(item.get("executable"),bool))
+            details["indexed_executable"] = item.get("executable")
+            details["executable_attempted"] = attempted
+            details["executable"] = (isinstance(patch,dict) and patch.get("applied") is True
+                                     and patch.get("state_preserved") is True
+                                     and patch.get("rolled_back") is not True
+                                     and (patch.get("behavior") or {}).get("functional_pass") is True
+                                    ) if attempted else None
             attempts.append(details)
         def counted(key):
             outcomes=[r[key] for r in attempts if isinstance(r.get(key),bool)]
             return dict(**rate(sum(outcomes),len(outcomes)),unmeasured=len(attempts)-len(outcomes))
         output[phase]=dict(source=base.get("source"),initial_apps=base.get("initial_apps"),attempts=attempts,
                            totals={k:counted(k) for k in ("creation","personalization","model_free","executable")},
+                           end_to_end_per_requested_app={
+                               k:rate(sum(r.get(k) is True for r in attempts),len(attempts))
+                               for k in ("creation","personalization","model_free","executable")},
+                           denominator_note=("totals excludes unmeasured stages; executable counts every attempted "
+                                             "patch, including refusals and rollbacks. end_to_end_per_requested_app "
+                                             "includes every original creation request."),
                            summary_sha256=sha(summary))
     return output
 
