@@ -1,0 +1,119 @@
+{
+  "practice_sha256": "21813cd3d761b9f3a1b9997c13775e5e2697095e9d817dd24604754f9f08d31c",
+  "practice_rows": 96,
+  "practice_distinct": {
+    "machine": 96,
+    "typed_shape": 96,
+    "opcode_sequence": 96,
+    "prompt_sha256": 96
+  },
+  "checks": [
+    {
+      "file": "native_modality_v1/dataset/verified.jsonl",
+      "dataset_sha256": "9e398d5cc4f7f24097fe9f1ed4d115757d66dd9d11508831cc7058a29248596b",
+      "splits": {
+        "held_out_family": {
+          "n": 18,
+          "machine": 0,
+          "typed_shape": 0,
+          "opcode_sequence": 0,
+          "prompt_sha256": 0
+        },
+        "test": {
+          "n": 30,
+          "machine": 0,
+          "typed_shape": 0,
+          "opcode_sequence": 0,
+          "prompt_sha256": 0
+        },
+        "train": {
+          "n": 273,
+          "machine": 0,
+          "typed_shape": 0,
+          "opcode_sequence": 0,
+          "prompt_sha256": 0
+        },
+        "validation": {
+          "n": 39,
+          "machine": 0,
+          "typed_shape": 0,
+          "opcode_sequence": 0,
+          "prompt_sha256": 0
+        }
+      }
+    },
+    {
+      "file": "native_modality_v1/dataset/expansion.jsonl",
+      "dataset_sha256": "ecc89c00ee62ddf051148b2ab2ed341cf7f1eb9728e13a1aa38ce2973f2168d7",
+      "splits": {
+        "train": {
+          "n": 80,
+          "machine": 0,
+          "typed_shape": 0,
+          "opcode_sequence": 0,
+          "prompt_sha256": 0
+        }
+      }
+    },
+    {
+      "file": "native_modality_v1/dataset/challenge.jsonl",
+      "dataset_sha256": "74e5f56bb20a25a38f58b041d9ed1a52ffa9c9d6e718b0f63ba6d4f91001e5df",
+      "splits": {
+        "test": {
+          "n": 6,
+          "machine": 0,
+          "typed_shape": 0,
+          "opcode_sequence": 0,
+          "prompt_sha256": 0
+        }
+      }
+    },
+    {
+      "file": "native_modality_v1/dataset/blind.jsonl",
+      "dataset_sha256": "35bab39757a359cd41e6a31f23d1ec2b43b616a60427fc886d6d64cc057b1a4b",
+      "splits": {
+        "test": {
+          "n": 8,
+          "machine": 0,
+          "typed_shape": 0,
+          "opcode_sequence": 0,
+          "prompt_sha256": 0
+        }
+      }
+    },
+    {
+      "file": "native_modality_v2/data/verified.jsonl",
+      "dataset_sha256": "938665a34b8b96ead3d1d2c7927080058a719c10233bef4264345f8467bcfd04",
+      "splits": {
+        "held_out_family": {
+          "n": 14,
+          "machine": 0,
+          "typed_shape": 0,
+          "opcode_sequence": 0,
+          "prompt_sha256": 0
+        },
+        "test": {
+          "n": 19,
+          "machine": 0,
+          "typed_shape": 0,
+          "opcode_sequence": 0,
+          "prompt_sha256": 0
+        },
+        "train": {
+          "n": 445,
+          "machine": 0,
+          "typed_shape": 0,
+          "opcode_sequence": 0,
+          "prompt_sha256": 0
+        },
+        "validation": {
+          "n": 19,
+          "machine": 0,
+          "typed_shape": 0,
+          "opcode_sequence": 0,
+          "prompt_sha256": 0
+        }
+      }
+    }
+  ]
+}

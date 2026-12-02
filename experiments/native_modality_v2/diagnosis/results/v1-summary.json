@@ -1,0 +1,4598 @@
+{
+  "cohorts": {
+    "blind-plain700-assembly": {
+      "comparison": {
+        "assembly_unconvertible": 1,
+        "different": 7
+      },
+      "early_commit_at_first_difference": 0,
+      "encoded": 7,
+      "failed_opcode_edits": {
+        "extra_ops_emitted": 8,
+        "original_ops_omitted": 28,
+        "original_ops_replaced": 8
+      },
+      "failures_with_excess_adjacent_duplicate_commands": 0,
+      "first_failed_field": {
+        "memory_width": 1,
+        "operation": 4,
+        "register": 2
+      },
+      "first_failed_symbol_median": 6,
+      "first_failed_transition": {
+        "memory_width->immediate_marker": 1,
+        "operation->operation": 4,
+        "register->register": 2
+      },
+      "intervention": {},
+      "median_reference_fraction_before_failed_divergence": 0.0967741935483871,
+      "modes": {
+        "invalid_program": 1,
+        "runtime_fault": 2,
+        "wrong_behavior": 5
+      },
+      "n": 8,
+      "passed": 0,
+      "rescued_first_field": {},
+      "truncation_stop": 0
+    },
+    "blind-plain700-native": {
+      "comparison": {
+        "different": 8
+      },
+      "early_commit_at_first_difference": 0,
+      "encoded": 8,
+      "failed_opcode_edits": {
+        "extra_ops_emitted": 21,
+        "original_ops_omitted": 35,
+        "original_ops_replaced": 15
+      },
+      "failures_with_excess_adjacent_duplicate_commands": 0,
+      "first_failed_field": {
+        "displacement_digit": 1,
+        "memory_width": 1,
+        "operation": 3,
+        "register": 3
+      },
+      "first_failed_symbol_median": 4.5,
+      "first_failed_transition": {
+        "displacement_digit->displacement_digit": 1,
+        "memory_width->immediate_marker": 1,
+        "operation->operation": 3,
+        "register->register": 3
+      },
+      "intervention": {
+        "runtime_fault": 1
+      },
+      "median_reference_fraction_before_failed_divergence": 0.0912442396313364,
+      "modes": {
+        "runtime_fault": 5,
+        "wrong_behavior": 3
+      },
+      "n": 8,
+      "passed": 0,
+      "rescued_first_field": {},
+      "truncation_stop": 0
+    },
+    "blind-step400-assembly": {
+      "comparison": {
+        "assembly_unconvertible": 3,
+        "different": 5
+      },
+      "early_commit_at_first_difference": 0,
+      "encoded": 5,
+      "failed_opcode_edits": {
+        "extra_ops_emitted": 2,
+        "original_ops_omitted": 26,
+        "original_ops_replaced": 8
+      },
+      "failures_with_excess_adjacent_duplicate_commands": 0,
+      "first_failed_field": {
+        "address_base": 1,
+        "memory_width": 1,
+        "operation": 1,
+        "register": 2
+      },
+      "first_failed_symbol_median": 6,
+      "first_failed_transition": {
+        "address_base->address_base": 1,
+        "memory_width->immediate_marker": 1,
+        "operation->operation": 1,
+        "register->register": 2
+      },
+      "intervention": {},
+      "median_reference_fraction_before_failed_divergence": 0.0967741935483871,
+      "modes": {
+        "invalid_program": 3,
+        "runtime_fault": 2,
+        "wrong_behavior": 3
+      },
+      "n": 8,
+      "passed": 0,
+      "rescued_first_field": {},
+      "truncation_stop": 0
+    },
+    "blind-step400-native": {
+      "comparison": {
+        "different": 8
+      },
+      "early_commit_at_first_difference": 0,
+      "encoded": 7,
+      "failed_opcode_edits": {
+        "extra_ops_emitted": 111,
+        "original_ops_omitted": 38,
+        "original_ops_replaced": 11
+      },
+      "failures_with_excess_adjacent_duplicate_commands": 2,
+      "first_failed_field": {
+        "displacement_digit": 1,
+        "memory_width": 2,
+        "operation": 2,
+        "register": 3
+      },
+      "first_failed_symbol_median": 4.5,
+      "first_failed_transition": {
+        "displacement_digit->displacement_digit": 1,
+        "memory_width->immediate_marker": 2,
+        "operation->operation": 2,
+        "register->register": 3
+      },
+      "intervention": {
+        "wrong_behavior": 1
+      },
+      "median_reference_fraction_before_failed_divergence": 0.0912442396313364,
+      "modes": {
+        "length": 1,
+        "runtime_fault": 3,
+        "wrong_behavior": 4
+      },
+      "n": 8,
+      "passed": 0,
+      "rescued_first_field": {},
+      "truncation_stop": 1
+    },
+    "blind-views700-assembly": {
+      "comparison": {
+        "different": 8
+      },
+      "early_commit_at_first_difference": 0,
+      "encoded": 8,
+      "failed_opcode_edits": {
+        "extra_ops_emitted": 62,
+        "original_ops_omitted": 17,
+        "original_ops_replaced": 44
+      },
+      "failures_with_excess_adjacent_duplicate_commands": 1,
+      "first_failed_field": {
+        "displacement_digit": 2,
+        "operation": 3,
+        "register": 3
+      },
+      "first_failed_symbol_median": 4.5,
+      "first_failed_transition": {
+        "displacement_digit->displacement_digit": 2,
+        "operation->operation": 3,
+        "register->register": 3
+      },
+      "intervention": {},
+      "median_reference_fraction_before_failed_divergence": 0.0912442396313364,
+      "modes": {
+        "length": 2,
+        "runtime_fault": 1,
+        "wrong_behavior": 5
+      },
+      "n": 8,
+      "passed": 0,
+      "rescued_first_field": {},
+      "truncation_stop": 2
+    },
+    "blind-views700-native": {
+      "comparison": {
+        "different": 8
+      },
+      "early_commit_at_first_difference": 0,
+      "encoded": 8,
+      "failed_opcode_edits": {
+        "extra_ops_emitted": 21,
+        "original_ops_omitted": 24,
+        "original_ops_replaced": 11
+      },
+      "failures_with_excess_adjacent_duplicate_commands": 0,
+      "first_failed_field": {
+        "displacement_digit": 2,
+        "memory_width": 1,
+        "operation": 2,
+        "register": 3
+      },
+      "first_failed_symbol_median": 4.5,
+      "first_failed_transition": {
+        "displacement_digit->displacement_digit": 2,
+        "memory_width->immediate_marker": 1,
+        "operation->operation": 2,
+        "register->register": 3
+      },
+      "intervention": {
+        "runtime_fault": 1,
+        "wrong_behavior": 2
+      },
+      "median_reference_fraction_before_failed_divergence": 0.0912442396313364,
+      "modes": {
+        "runtime_fault": 3,
+        "wrong_behavior": 5
+      },
+      "n": 8,
+      "passed": 0,
+      "rescued_first_field": {},
+      "truncation_stop": 0
+    },
+    "challenge-assembly": {
+      "comparison": {
+        "different": 6
+      },
+      "early_commit_at_first_difference": 0,
+      "encoded": 6,
+      "failed_opcode_edits": {
+        "extra_ops_emitted": 10,
+        "original_ops_omitted": 14,
+        "original_ops_replaced": 1
+      },
+      "failures_with_excess_adjacent_duplicate_commands": 0,
+      "first_failed_field": {
+        "operation": 4,
+        "register": 1
+      },
+      "first_failed_symbol_median": 12,
+      "first_failed_transition": {
+        "operation->operation": 4,
+        "register->register": 1
+      },
+      "intervention": {},
+      "median_reference_fraction_before_failed_divergence": 0.25806451612903225,
+      "modes": {
+        "pass": 1,
+        "wrong_behavior": 5
+      },
+      "n": 6,
+      "passed": 1,
+      "rescued_first_field": {},
+      "truncation_stop": 0
+    },
+    "challenge-native": {
+      "comparison": {
+        "different": 6
+      },
+      "early_commit_at_first_difference": 0,
+      "encoded": 6,
+      "failed_opcode_edits": {
+        "extra_ops_emitted": 7,
+        "original_ops_omitted": 4,
+        "original_ops_replaced": 3
+      },
+      "failures_with_excess_adjacent_duplicate_commands": 0,
+      "first_failed_field": {
+        "displacement_digit": 1,
+        "memory_width": 2,
+        "operation": 1,
+        "register": 2
+      },
+      "first_failed_symbol_median": 7.0,
+      "first_failed_transition": {
+        "displacement_digit->displacement_digit": 1,
+        "memory_width->immediate_marker": 2,
+        "operation->operation": 1,
+        "register->immediate_marker": 1,
+        "register->register": 1
+      },
+      "intervention": {
+        "pass": 1,
+        "runtime_fault": 1
+      },
+      "median_reference_fraction_before_failed_divergence": 0.20264681555004135,
+      "modes": {
+        "runtime_fault": 1,
+        "wrong_behavior": 5
+      },
+      "n": 6,
+      "passed": 0,
+      "rescued_first_field": {
+        "displacement_digit": 1
+      },
+      "truncation_stop": 0
+    },
+    "challenge-plain700-assembly": {
+      "comparison": {
+        "different": 5,
+        "exact": 1
+      },
+      "early_commit_at_first_difference": 0,
+      "encoded": 6,
+      "failed_opcode_edits": {
+        "extra_ops_emitted": 7,
+        "original_ops_omitted": 3,
+        "original_ops_replaced": 2
+      },
+      "failures_with_excess_adjacent_duplicate_commands": 0,
+      "first_failed_field": {
+        "operation": 3,
+        "register": 1
+      },
+      "first_failed_symbol_median": 13.0,
+      "first_failed_transition": {
+        "operation->operation": 3,
+        "register->memory_width": 1
+      },
+      "intervention": {},
+      "median_reference_fraction_before_failed_divergence": 0.3205128205128205,
+      "modes": {
+        "pass": 2,
+        "wrong_behavior": 4
+      },
+      "n": 6,
+      "passed": 2,
+      "rescued_first_field": {},
+      "truncation_stop": 0
+    },
+    "challenge-plain700-native": {
+      "comparison": {
+        "different": 6
+      },
+      "early_commit_at_first_difference": 0,
+      "encoded": 6,
+      "failed_opcode_edits": {
+        "extra_ops_emitted": 5,
+        "original_ops_omitted": 5,
+        "original_ops_replaced": 2
+      },
+      "failures_with_excess_adjacent_duplicate_commands": 0,
+      "first_failed_field": {
+        "operation": 3,
+        "register": 3
+      },
+      "first_failed_symbol_median": 13.0,
+      "first_failed_transition": {
+        "operation->operation": 3,
+        "register->memory_width": 1,
+        "register->register": 2
+      },
+      "intervention": {
+        "wrong_behavior": 4
+      },
+      "median_reference_fraction_before_failed_divergence": 0.3284313725490196,
+      "modes": {
+        "wrong_behavior": 6
+      },
+      "n": 6,
+      "passed": 0,
+      "rescued_first_field": {},
+      "truncation_stop": 0
+    },
+    "challenge-views700-assembly": {
+      "comparison": {
+        "different": 4,
+        "exact": 2
+      },
+      "early_commit_at_first_difference": 0,
+      "encoded": 6,
+      "failed_opcode_edits": {
+        "original_ops_omitted": 3,
+        "original_ops_replaced": 1
+      },
+      "failures_with_excess_adjacent_duplicate_commands": 0,
+      "first_failed_field": {
+        "address_base": 1,
+        "immediate_digit": 1,
+        "operation": 2
+      },
+      "first_failed_symbol_median": 14.5,
+      "first_failed_transition": {
+        "address_base->address_base": 1,
+        "immediate_digit->immediate_digit": 1,
+        "operation->operation": 2
+      },
+      "intervention": {},
+      "median_reference_fraction_before_failed_divergence": 0.43413978494623656,
+      "modes": {
+        "pass": 2,
+        "wrong_behavior": 4
+      },
+      "n": 6,
+      "passed": 2,
+      "rescued_first_field": {},
+      "truncation_stop": 0
+    },
+    "challenge-views700-native": {
+      "comparison": {
+        "different": 5,
+        "exact": 1
+      },
+      "early_commit_at_first_difference": 0,
+      "encoded": 6,
+      "failed_opcode_edits": {
+        "original_ops_omitted": 2
+      },
+      "failures_with_excess_adjacent_duplicate_commands": 0,
+      "first_failed_field": {
+        "immediate_marker": 1,
+        "operation": 1,
+        "register": 1
+      },
+      "first_failed_symbol_median": 15,
+      "first_failed_transition": {
+        "immediate_marker->register": 1,
+        "operation->operation": 1,
+        "register->register": 1
+      },
+      "intervention": {
+        "pass": 1
+      },
+      "median_reference_fraction_before_failed_divergence": 0.4027777777777778,
+      "modes": {
+        "pass": 3,
+        "wrong_behavior": 3
+      },
+      "n": 6,
+      "passed": 3,
+      "rescued_first_field": {
+        "register": 1
+      },
+      "truncation_stop": 0
+    },
+    "expanded-assembly": {
+      "comparison": {
+        "assembly_unconvertible": 5,
+        "different": 31,
+        "exact": 51
+      },
+      "early_commit_at_first_difference": 0,
+      "encoded": 77,
+      "failed_opcode_edits": {
+        "extra_ops_emitted": 1,
+        "original_ops_omitted": 228,
+        "original_ops_replaced": 5
+      },
+      "failures_with_excess_adjacent_duplicate_commands": 0,
+      "first_failed_field": {
+        "displacement_digit": 2,
+        "operation": 12,
+        "register": 16
+      },
+      "first_failed_symbol_median": 13.0,
+      "first_failed_transition": {
+        "displacement_digit->displacement_digit": 2,
+        "operation->operation": 12,
+        "register->register": 16
+      },
+      "intervention": {},
+      "median_reference_fraction_before_failed_divergence": 0.11818181818181818,
+      "modes": {
+        "invalid_program": 10,
+        "pass": 52,
+        "runtime_fault": 1,
+        "wrong_behavior": 24
+      },
+      "n": 87,
+      "passed": 52,
+      "rescued_first_field": {},
+      "truncation_stop": 0
+    },
+    "expanded-challenge-assembly": {
+      "comparison": {
+        "different": 6
+      },
+      "early_commit_at_first_difference": 0,
+      "encoded": 6,
+      "failed_opcode_edits": {
+        "extra_ops_emitted": 3,
+        "original_ops_omitted": 9,
+        "original_ops_replaced": 5
+      },
+      "failures_with_excess_adjacent_duplicate_commands": 0,
+      "first_failed_field": {
+        "displacement_digit": 1,
+        "immediate_digit": 1,
+        "operation": 2,
+        "register": 2
+      },
+      "first_failed_symbol_median": 12.5,
+      "first_failed_transition": {
+        "displacement_digit->displacement_digit": 1,
+        "immediate_digit->immediate_digit": 1,
+        "operation->operation": 2,
+        "register->memory_width": 2
+      },
+      "intervention": {},
+      "median_reference_fraction_before_failed_divergence": 0.2818100358422939,
+      "modes": {
+        "runtime_fault": 1,
+        "wrong_behavior": 5
+      },
+      "n": 6,
+      "passed": 0,
+      "rescued_first_field": {},
+      "truncation_stop": 0
+    },
+    "expanded-challenge-native": {
+      "comparison": {
+        "different": 5,
+        "exact": 1
+      },
+      "early_commit_at_first_difference": 0,
+      "encoded": 6,
+      "failed_opcode_edits": {
+        "extra_ops_emitted": 6,
+        "original_ops_omitted": 3,
+        "original_ops_replaced": 3
+      },
+      "failures_with_excess_adjacent_duplicate_commands": 0,
+      "first_failed_field": {
+        "address_base": 1,
+        "operation": 4
+      },
+      "first_failed_symbol_median": 12,
+      "first_failed_transition": {
+        "address_base->address_base": 1,
+        "operation->operation": 4
+      },
+      "intervention": {
+        "wrong_behavior": 2
+      },
+      "median_reference_fraction_before_failed_divergence": 0.3235294117647059,
+      "modes": {
+        "pass": 1,
+        "wrong_behavior": 5
+      },
+      "n": 6,
+      "passed": 1,
+      "rescued_first_field": {},
+      "truncation_stop": 0
+    },
+    "expanded-native": {
+      "comparison": {
+        "different": 46,
+        "exact": 41
+      },
+      "early_commit_at_first_difference": 0,
+      "encoded": 85,
+      "failed_opcode_edits": {
+        "extra_ops_emitted": 226,
+        "original_ops_omitted": 247,
+        "original_ops_replaced": 29
+      },
+      "failures_with_excess_adjacent_duplicate_commands": 0,
+      "first_failed_field": {
+        "block": 3,
+        "immediate_digit": 2,
+        "immediate_marker": 3,
+        "operation": 16,
+        "register": 19
+      },
+      "first_failed_symbol_median": 15,
+      "first_failed_transition": {
+        "block->operation": 3,
+        "immediate_digit->immediate_digit": 2,
+        "immediate_marker->register": 3,
+        "operation->operation": 16,
+        "register->register": 19
+      },
+      "intervention": {
+        "pass": 2,
+        "runtime_fault": 5,
+        "wrong_behavior": 19
+      },
+      "median_reference_fraction_before_failed_divergence": 0.30985915492957744,
+      "modes": {
+        "length": 2,
+        "pass": 44,
+        "runtime_fault": 4,
+        "wrong_behavior": 37
+      },
+      "n": 87,
+      "passed": 44,
+      "rescued_first_field": {
+        "immediate_digit": 2
+      },
+      "truncation_stop": 2
+    },
+    "pilot-assembly": {
+      "comparison": {
+        "assembly_unconvertible": 2,
+        "different": 7,
+        "exact": 15
+      },
+      "early_commit_at_first_difference": 0,
+      "encoded": 22,
+      "failed_opcode_edits": {
+        "extra_ops_emitted": 11,
+        "original_ops_omitted": 3,
+        "original_ops_replaced": 5
+      },
+      "failures_with_excess_adjacent_duplicate_commands": 0,
+      "first_failed_field": {
+        "displacement_digit": 1,
+        "operation": 4,
+        "register": 1
+      },
+      "first_failed_symbol_median": 32.0,
+      "first_failed_transition": {
+        "displacement_digit->displacement_digit": 1,
+        "operation->operation": 4,
+        "register->register": 1
+      },
+      "intervention": {},
+      "median_reference_fraction_before_failed_divergence": 0.4458245536209382,
+      "modes": {
+        "invalid_program": 2,
+        "pass": 16,
+        "wrong_behavior": 6
+      },
+      "n": 24,
+      "passed": 16,
+      "rescued_first_field": {},
+      "truncation_stop": 0
+    },
+    "pilot-native": {
+      "comparison": {
+        "different": 17,
+        "exact": 7
+      },
+      "early_commit_at_first_difference": 0,
+      "encoded": 24,
+      "failed_opcode_edits": {
+        "extra_ops_emitted": 24,
+        "original_ops_omitted": 22,
+        "original_ops_replaced": 15
+      },
+      "failures_with_excess_adjacent_duplicate_commands": 1,
+      "first_failed_field": {
+        "displacement_digit": 2,
+        "operation": 12,
+        "register": 1
+      },
+      "first_failed_symbol_median": 27,
+      "first_failed_transition": {
+        "displacement_digit->displacement_digit": 2,
+        "operation->operation": 12,
+        "register->register": 1
+      },
+      "intervention": {
+        "pass": 1,
+        "wrong_behavior": 6
+      },
+      "median_reference_fraction_before_failed_divergence": 0.358695652173913,
+      "modes": {
+        "pass": 9,
+        "wrong_behavior": 15
+      },
+      "n": 24,
+      "passed": 9,
+      "rescued_first_field": {
+        "operation": 1
+      },
+      "truncation_stop": 0
+    },
+    "plain700-assembly": {
+      "comparison": {
+        "assembly_unconvertible": 5,
+        "different": 28,
+        "exact": 54
+      },
+      "early_commit_at_first_difference": 0,
+      "encoded": 82,
+      "failed_opcode_edits": {
+        "extra_ops_emitted": 7,
+        "original_ops_omitted": 141,
+        "original_ops_replaced": 1
+      },
+      "failures_with_excess_adjacent_duplicate_commands": 0,
+      "first_failed_field": {
+        "operation": 15,
+        "register": 13
+      },
+      "first_failed_symbol_median": 19.0,
+      "first_failed_transition": {
+        "operation->operation": 15,
+        "register->register": 13
+      },
+      "intervention": {},
+      "median_reference_fraction_before_failed_divergence": 0.37047511312217196,
+      "modes": {
+        "invalid_program": 4,
+        "length": 1,
+        "pass": 54,
+        "runtime_fault": 1,
+        "wrong_behavior": 27
+      },
+      "n": 87,
+      "passed": 54,
+      "rescued_first_field": {},
+      "truncation_stop": 1
+    },
+    "plain700-native": {
+      "comparison": {
+        "different": 24,
+        "exact": 63
+      },
+      "early_commit_at_first_difference": 0,
+      "encoded": 87,
+      "failed_opcode_edits": {
+        "extra_ops_emitted": 13,
+        "original_ops_omitted": 267,
+        "original_ops_replaced": 36
+      },
+      "failures_with_excess_adjacent_duplicate_commands": 0,
+      "first_failed_field": {
+        "operation": 6,
+        "register": 18
+      },
+      "first_failed_symbol_median": 13.0,
+      "first_failed_transition": {
+        "operation->operation": 6,
+        "register->register": 18
+      },
+      "intervention": {
+        "runtime_fault": 5,
+        "wrong_behavior": 13
+      },
+      "median_reference_fraction_before_failed_divergence": 0.11659427284427284,
+      "modes": {
+        "pass": 63,
+        "runtime_fault": 8,
+        "wrong_behavior": 16
+      },
+      "n": 87,
+      "passed": 63,
+      "rescued_first_field": {},
+      "truncation_stop": 0
+    },
+    "preference-eval": {
+      "comparison": {
+        "different": 65,
+        "exact": 22
+      },
+      "early_commit_at_first_difference": 0,
+      "encoded": 84,
+      "failed_opcode_edits": {
+        "extra_ops_emitted": 251,
+        "original_ops_omitted": 261,
+        "original_ops_replaced": 109
+      },
+      "failures_with_excess_adjacent_duplicate_commands": 2,
+      "first_failed_field": {
+        "address_base": 1,
+        "immediate_digit": 4,
+        "memory_width": 18,
+        "operation": 42
+      },
+      "first_failed_symbol_median": 27,
+      "first_failed_transition": {
+        "address_base->address_base": 1,
+        "immediate_digit->immediate_digit": 4,
+        "memory_width->immediate_marker": 18,
+        "operation->block": 1,
+        "operation->operation": 41
+      },
+      "intervention": {
+        "pass": 4,
+        "runtime_fault": 3,
+        "wrong_behavior": 9
+      },
+      "median_reference_fraction_before_failed_divergence": 0.36585365853658536,
+      "modes": {
+        "length": 3,
+        "pass": 22,
+        "runtime_fault": 18,
+        "wrong_behavior": 44
+      },
+      "n": 87,
+      "passed": 22,
+      "rescued_first_field": {
+        "operation": 4
+      },
+      "truncation_stop": 3
+    },
+    "random100": {
+      "comparison": {
+        "different": 24
+      },
+      "early_commit_at_first_difference": 0,
+      "encoded": 23,
+      "failed_opcode_edits": {
+        "extra_ops_emitted": 73,
+        "original_ops_omitted": 52,
+        "original_ops_replaced": 22
+      },
+      "failures_with_excess_adjacent_duplicate_commands": 1,
+      "first_failed_field": {
+        "displacement_digit": 3,
+        "immediate_digit": 3,
+        "immediate_marker": 4,
+        "memory_width": 1,
+        "operation": 9,
+        "register": 4
+      },
+      "first_failed_symbol_median": 21.0,
+      "first_failed_transition": {
+        "displacement_digit->displacement_digit": 3,
+        "immediate_digit->immediate_digit": 3,
+        "immediate_marker->memory_width": 4,
+        "memory_width->register": 1,
+        "operation->operation": 9,
+        "register->memory_width": 2,
+        "register->register": 2
+      },
+      "intervention": {
+        "wrong_behavior": 12
+      },
+      "median_reference_fraction_before_failed_divergence": 0.28044610875936177,
+      "modes": {
+        "length": 1,
+        "wrong_behavior": 23
+      },
+      "n": 24,
+      "passed": 0,
+      "rescued_first_field": {},
+      "truncation_stop": 1
+    },
+    "reference-assembly": {
+      "comparison": {
+        "different": 10,
+        "exact": 14
+      },
+      "early_commit_at_first_difference": 0,
+      "encoded": 24,
+      "failed_opcode_edits": {
+        "original_ops_omitted": 8,
+        "original_ops_replaced": 3
+      },
+      "failures_with_excess_adjacent_duplicate_commands": 0,
+      "first_failed_field": {
+        "address_base": 3,
+        "displacement_digit": 3,
+        "operation": 2,
+        "register": 1
+      },
+      "first_failed_symbol_median": 56,
+      "first_failed_transition": {
+        "address_base->address_base": 3,
+        "displacement_digit->displacement_digit": 3,
+        "operation->operation": 2,
+        "register->memory_width": 1
+      },
+      "intervention": {},
+      "median_reference_fraction_before_failed_divergence": 0.4409448818897638,
+      "modes": {
+        "pass": 15,
+        "wrong_behavior": 9
+      },
+      "n": 24,
+      "passed": 15,
+      "rescued_first_field": {},
+      "truncation_stop": 0
+    },
+    "reference-native": {
+      "comparison": {
+        "different": 19,
+        "exact": 5
+      },
+      "early_commit_at_first_difference": 0,
+      "encoded": 24,
+      "failed_opcode_edits": {
+        "extra_ops_emitted": 29,
+        "original_ops_omitted": 31,
+        "original_ops_replaced": 25
+      },
+      "failures_with_excess_adjacent_duplicate_commands": 0,
+      "first_failed_field": {
+        "displacement_digit": 1,
+        "immediate_digit": 2,
+        "operation": 14,
+        "register": 2
+      },
+      "first_failed_symbol_median": 27,
+      "first_failed_transition": {
+        "displacement_digit->displacement_digit": 1,
+        "immediate_digit->immediate_digit": 2,
+        "operation->operation": 14,
+        "register->register": 2
+      },
+      "intervention": {
+        "pass": 2,
+        "wrong_behavior": 9
+      },
+      "median_reference_fraction_before_failed_divergence": 0.3235294117647059,
+      "modes": {
+        "pass": 5,
+        "runtime_fault": 1,
+        "wrong_behavior": 18
+      },
+      "n": 24,
+      "passed": 5,
+      "rescued_first_field": {
+        "immediate_digit": 1,
+        "operation": 1
+      },
+      "truncation_stop": 0
+    },
+    "repeat-assembly": {
+      "comparison": {
+        "different": 10,
+        "exact": 14
+      },
+      "early_commit_at_first_difference": 0,
+      "encoded": 24,
+      "failed_opcode_edits": {
+        "original_ops_omitted": 8,
+        "original_ops_replaced": 3
+      },
+      "failures_with_excess_adjacent_duplicate_commands": 0,
+      "first_failed_field": {
+        "address_base": 3,
+        "displacement_digit": 3,
+        "operation": 2,
+        "register": 1
+      },
+      "first_failed_symbol_median": 56,
+      "first_failed_transition": {
+        "address_base->address_base": 3,
+        "displacement_digit->displacement_digit": 3,
+        "operation->operation": 2,
+        "register->memory_width": 1
+      },
+      "intervention": {},
+      "median_reference_fraction_before_failed_divergence": 0.4409448818897638,
+      "modes": {
+        "pass": 15,
+        "wrong_behavior": 9
+      },
+      "n": 24,
+      "passed": 15,
+      "rescued_first_field": {},
+      "truncation_stop": 0
+    },
+    "repeat-native": {
+      "comparison": {
+        "different": 19,
+        "exact": 5
+      },
+      "early_commit_at_first_difference": 0,
+      "encoded": 24,
+      "failed_opcode_edits": {
+        "extra_ops_emitted": 29,
+        "original_ops_omitted": 31,
+        "original_ops_replaced": 25
+      },
+      "failures_with_excess_adjacent_duplicate_commands": 0,
+      "first_failed_field": {
+        "displacement_digit": 1,
+        "immediate_digit": 2,
+        "operation": 14,
+        "register": 2
+      },
+      "first_failed_symbol_median": 27,
+      "first_failed_transition": {
+        "displacement_digit->displacement_digit": 1,
+        "immediate_digit->immediate_digit": 2,
+        "operation->operation": 14,
+        "register->register": 2
+      },
+      "intervention": {
+        "pass": 2,
+        "wrong_behavior": 9
+      },
+      "median_reference_fraction_before_failed_divergence": 0.3235294117647059,
+      "modes": {
+        "pass": 5,
+        "runtime_fault": 1,
+        "wrong_behavior": 18
+      },
+      "n": 24,
+      "passed": 5,
+      "rescued_first_field": {
+        "immediate_digit": 1,
+        "operation": 1
+      },
+      "truncation_stop": 0
+    },
+    "step250-assembly": {
+      "comparison": {
+        "different": 3,
+        "exact": 9
+      },
+      "early_commit_at_first_difference": 0,
+      "encoded": 12,
+      "failed_opcode_edits": {
+        "original_ops_omitted": 1,
+        "original_ops_replaced": 1
+      },
+      "failures_with_excess_adjacent_duplicate_commands": 0,
+      "first_failed_field": {
+        "displacement_digit": 2,
+        "operation": 1
+      },
+      "first_failed_symbol_median": 56,
+      "first_failed_transition": {
+        "displacement_digit->displacement_digit": 2,
+        "operation->operation": 1
+      },
+      "intervention": {},
+      "median_reference_fraction_before_failed_divergence": 0.4409448818897638,
+      "modes": {
+        "pass": 9,
+        "wrong_behavior": 3
+      },
+      "n": 12,
+      "passed": 9,
+      "rescued_first_field": {},
+      "truncation_stop": 0
+    },
+    "step250-native": {
+      "comparison": {
+        "different": 6,
+        "exact": 6
+      },
+      "early_commit_at_first_difference": 0,
+      "encoded": 12,
+      "failed_opcode_edits": {
+        "extra_ops_emitted": 6,
+        "original_ops_omitted": 10,
+        "original_ops_replaced": 4
+      },
+      "failures_with_excess_adjacent_duplicate_commands": 0,
+      "first_failed_field": {
+        "address_base": 2,
+        "operation": 4
+      },
+      "first_failed_symbol_median": 50.0,
+      "first_failed_transition": {
+        "address_base->address_base": 2,
+        "operation->operation": 4
+      },
+      "intervention": {
+        "wrong_behavior": 5
+      },
+      "median_reference_fraction_before_failed_divergence": 0.41732283464566927,
+      "modes": {
+        "pass": 6,
+        "wrong_behavior": 6
+      },
+      "n": 12,
+      "passed": 6,
+      "rescued_first_field": {},
+      "truncation_stop": 0
+    },
+    "step400-assembly": {
+      "comparison": {
+        "different": 30,
+        "exact": 57
+      },
+      "early_commit_at_first_difference": 0,
+      "encoded": 87,
+      "failed_opcode_edits": {
+        "extra_ops_emitted": 30,
+        "original_ops_omitted": 215,
+        "original_ops_replaced": 20
+      },
+      "failures_with_excess_adjacent_duplicate_commands": 0,
+      "first_failed_field": {
+        "displacement_digit": 2,
+        "memory_width": 1,
+        "operation": 3,
+        "register": 19
+      },
+      "first_failed_symbol_median": 13,
+      "first_failed_transition": {
+        "displacement_digit->displacement_digit": 2,
+        "memory_width->register": 1,
+        "operation->operation": 3,
+        "register->register": 19
+      },
+      "intervention": {},
+      "median_reference_fraction_before_failed_divergence": 0.11711711711711711,
+      "modes": {
+        "pass": 62,
+        "wrong_behavior": 25
+      },
+      "n": 87,
+      "passed": 62,
+      "rescued_first_field": {},
+      "truncation_stop": 0
+    },
+    "step400-native": {
+      "comparison": {
+        "different": 38,
+        "exact": 49
+      },
+      "early_commit_at_first_difference": 0,
+      "encoded": 82,
+      "failed_opcode_edits": {
+        "extra_ops_emitted": 206,
+        "original_ops_omitted": 244,
+        "original_ops_replaced": 47
+      },
+      "failures_with_excess_adjacent_duplicate_commands": 1,
+      "first_failed_field": {
+        "memory_width": 18,
+        "operation": 18
+      },
+      "first_failed_symbol_median": 14.5,
+      "first_failed_transition": {
+        "memory_width->immediate_marker": 18,
+        "operation->operation": 18
+      },
+      "intervention": {
+        "pass": 1,
+        "wrong_behavior": 12
+      },
+      "median_reference_fraction_before_failed_divergence": 0.15567139282735615,
+      "modes": {
+        "length": 5,
+        "pass": 51,
+        "runtime_fault": 2,
+        "wrong_behavior": 29
+      },
+      "n": 87,
+      "passed": 51,
+      "rescued_first_field": {
+        "operation": 1
+      },
+      "truncation_stop": 5
+    },
+    "step400-unconstrained": {
+      "comparison": {
+        "different": 42,
+        "exact": 45
+      },
+      "early_commit_at_first_difference": 0,
+      "encoded": 59,
+      "failed_opcode_edits": {
+        "extra_ops_emitted": 144,
+        "original_ops_omitted": 274,
+        "original_ops_replaced": 43
+      },
+      "failures_with_excess_adjacent_duplicate_commands": 1,
+      "first_failed_field": {
+        "branch_reference": 3,
+        "memory_width": 18,
+        "operation": 19
+      },
+      "first_failed_symbol_median": 22.0,
+      "first_failed_transition": {
+        "branch_reference->register": 3,
+        "memory_width->immediate_marker": 18,
+        "operation->immediate_marker": 1,
+        "operation->operation": 18
+      },
+      "intervention": {
+        "pass": 1,
+        "wrong_behavior": 8
+      },
+      "median_reference_fraction_before_failed_divergence": 0.24770642201834864,
+      "modes": {
+        "invalid_program": 26,
+        "length": 2,
+        "pass": 47,
+        "wrong_behavior": 12
+      },
+      "n": 87,
+      "passed": 47,
+      "rescued_first_field": {
+        "operation": 1
+      },
+      "truncation_stop": 2
+    },
+    "step500-control": {
+      "comparison": {
+        "different": 26,
+        "exact": 61
+      },
+      "early_commit_at_first_difference": 0,
+      "encoded": 87,
+      "failed_opcode_edits": {
+        "extra_ops_emitted": 42,
+        "original_ops_omitted": 198,
+        "original_ops_replaced": 30
+      },
+      "failures_with_excess_adjacent_duplicate_commands": 0,
+      "first_failed_field": {
+        "displacement_digit": 4,
+        "operation": 7,
+        "register": 14
+      },
+      "first_failed_symbol_median": 13,
+      "first_failed_transition": {
+        "displacement_digit->displacement_digit": 4,
+        "operation->operation": 7,
+        "register->register": 14
+      },
+      "intervention": {
+        "runtime_fault": 3,
+        "wrong_behavior": 15
+      },
+      "median_reference_fraction_before_failed_divergence": 0.11607142857142858,
+      "modes": {
+        "pass": 62,
+        "runtime_fault": 3,
+        "wrong_behavior": 22
+      },
+      "n": 87,
+      "passed": 62,
+      "rescued_first_field": {},
+      "truncation_stop": 0
+    },
+    "step500-replay": {
+      "comparison": {
+        "different": 30,
+        "exact": 57
+      },
+      "early_commit_at_first_difference": 0,
+      "encoded": 87,
+      "failed_opcode_edits": {
+        "extra_ops_emitted": 42,
+        "original_ops_omitted": 214,
+        "original_ops_replaced": 20
+      },
+      "failures_with_excess_adjacent_duplicate_commands": 0,
+      "first_failed_field": {
+        "immediate_digit": 6,
+        "operation": 6,
+        "register": 18
+      },
+      "first_failed_symbol_median": 13.0,
+      "first_failed_transition": {
+        "immediate_digit->immediate_digit": 6,
+        "operation->operation": 6,
+        "register->register": 18
+      },
+      "intervention": {
+        "pass": 2,
+        "runtime_fault": 5,
+        "wrong_behavior": 17
+      },
+      "median_reference_fraction_before_failed_divergence": 0.11764946764946765,
+      "modes": {
+        "pass": 57,
+        "runtime_fault": 5,
+        "wrong_behavior": 25
+      },
+      "n": 87,
+      "passed": 57,
+      "rescued_first_field": {
+        "immediate_digit": 2
+      },
+      "truncation_stop": 0
+    },
+    "train-sample-11": {
+      "comparison": {
+        "different": 24,
+        "exact": 48
+      },
+      "early_commit_at_first_difference": 0,
+      "encoded": 71,
+      "failed_opcode_edits": {
+        "extra_ops_emitted": 76,
+        "original_ops_omitted": 32,
+        "original_ops_replaced": 10
+      },
+      "failures_with_excess_adjacent_duplicate_commands": 0,
+      "first_failed_field": {
+        "immediate_digit": 2,
+        "operation": 19,
+        "register": 1
+      },
+      "first_failed_symbol_median": 27.0,
+      "first_failed_transition": {
+        "immediate_digit->immediate_digit": 2,
+        "operation->operation": 19,
+        "register->register": 1
+      },
+      "intervention": {
+        "pass": 3,
+        "runtime_fault": 1,
+        "wrong_behavior": 8
+      },
+      "median_reference_fraction_before_failed_divergence": 0.33636788048552757,
+      "modes": {
+        "length": 1,
+        "pass": 50,
+        "runtime_fault": 1,
+        "wrong_behavior": 20
+      },
+      "n": 72,
+      "passed": 50,
+      "rescued_first_field": {
+        "operation": 3
+      },
+      "truncation_stop": 1
+    },
+    "train-sample-37": {
+      "comparison": {
+        "different": 23,
+        "exact": 49
+      },
+      "early_commit_at_first_difference": 0,
+      "encoded": 69,
+      "failed_opcode_edits": {
+        "extra_ops_emitted": 151,
+        "original_ops_omitted": 33,
+        "original_ops_replaced": 13
+      },
+      "failures_with_excess_adjacent_duplicate_commands": 0,
+      "first_failed_field": {
+        "operation": 21,
+        "register": 1
+      },
+      "first_failed_symbol_median": 27.0,
+      "first_failed_transition": {
+        "operation->operation": 21,
+        "register->register": 1
+      },
+      "intervention": {
+        "pass": 2,
+        "wrong_behavior": 6
+      },
+      "median_reference_fraction_before_failed_divergence": 0.32555780933062883,
+      "modes": {
+        "length": 3,
+        "pass": 50,
+        "wrong_behavior": 19
+      },
+      "n": 72,
+      "passed": 50,
+      "rescued_first_field": {
+        "operation": 2
+      },
+      "truncation_stop": 3
+    },
+    "train-sample-83": {
+      "comparison": {
+        "different": 21,
+        "exact": 51
+      },
+      "early_commit_at_first_difference": 0,
+      "encoded": 71,
+      "failed_opcode_edits": {
+        "extra_ops_emitted": 70,
+        "original_ops_omitted": 23,
+        "original_ops_replaced": 15
+      },
+      "failures_with_excess_adjacent_duplicate_commands": 0,
+      "first_failed_field": {
+        "displacement_digit": 1,
+        "operation": 15,
+        "register": 1
+      },
+      "first_failed_symbol_median": 27,
+      "first_failed_transition": {
+        "displacement_digit->displacement_digit": 1,
+        "operation->operation": 15,
+        "register->register": 1
+      },
+      "intervention": {
+        "pass": 3,
+        "wrong_behavior": 6
+      },
+      "median_reference_fraction_before_failed_divergence": 0.3235294117647059,
+      "modes": {
+        "length": 1,
+        "pass": 55,
+        "wrong_behavior": 16
+      },
+      "n": 72,
+      "passed": 55,
+      "rescued_first_field": {
+        "operation": 3
+      },
+      "truncation_stop": 1
+    },
+    "views700-assembly": {
+      "comparison": {
+        "assembly_unconvertible": 4,
+        "different": 18,
+        "exact": 65
+      },
+      "early_commit_at_first_difference": 0,
+      "encoded": 83,
+      "failed_opcode_edits": {
+        "extra_ops_emitted": 20,
+        "original_ops_omitted": 148,
+        "original_ops_replaced": 4
+      },
+      "failures_with_excess_adjacent_duplicate_commands": 0,
+      "first_failed_field": {
+        "operation": 4,
+        "register": 14
+      },
+      "first_failed_symbol_median": 13.0,
+      "first_failed_transition": {
+        "operation->operation": 4,
+        "register->register": 14
+      },
+      "intervention": {},
+      "median_reference_fraction_before_failed_divergence": 0.11711711711711711,
+      "modes": {
+        "invalid_program": 4,
+        "pass": 65,
+        "wrong_behavior": 18
+      },
+      "n": 87,
+      "passed": 65,
+      "rescued_first_field": {},
+      "truncation_stop": 0
+    },
+    "views700-native": {
+      "comparison": {
+        "different": 30,
+        "exact": 57
+      },
+      "early_commit_at_first_difference": 0,
+      "encoded": 87,
+      "failed_opcode_edits": {
+        "extra_ops_emitted": 44,
+        "original_ops_omitted": 188,
+        "original_ops_replaced": 31
+      },
+      "failures_with_excess_adjacent_duplicate_commands": 1,
+      "first_failed_field": {
+        "memory_width": 3,
+        "operation": 9,
+        "register": 18
+      },
+      "first_failed_symbol_median": 13.0,
+      "first_failed_transition": {
+        "memory_width->register": 3,
+        "operation->operation": 9,
+        "register->register": 18
+      },
+      "intervention": {
+        "runtime_fault": 17,
+        "wrong_behavior": 8
+      },
+      "median_reference_fraction_before_failed_divergence": 0.11764946764946765,
+      "modes": {
+        "pass": 57,
+        "runtime_fault": 17,
+        "wrong_behavior": 13
+      },
+      "n": 87,
+      "passed": 57,
+      "rescued_first_field": {},
+      "truncation_stop": 0
+    },
+    "zero-shot": {
+      "comparison": {
+        "assembly_unconvertible": 87
+      },
+      "early_commit_at_first_difference": 0,
+      "encoded": 0,
+      "failed_opcode_edits": {},
+      "failures_with_excess_adjacent_duplicate_commands": 0,
+      "first_failed_field": {},
+      "first_failed_symbol_median": null,
+      "first_failed_transition": {},
+      "intervention": {},
+      "median_reference_fraction_before_failed_divergence": null,
+      "modes": {
+        "length": 87
+      },
+      "n": 87,
+      "passed": 0,
+      "rescued_first_field": {},
+      "truncation_stop": 87
+    },
+    "zero-shot-chat": {
+      "comparison": {
+        "assembly_unconvertible": 47,
+        "different": 40
+      },
+      "early_commit_at_first_difference": 0,
+      "encoded": 38,
+      "failed_opcode_edits": {
+        "extra_ops_emitted": 22,
+        "original_ops_omitted": 466,
+        "original_ops_replaced": 17
+      },
+      "failures_with_excess_adjacent_duplicate_commands": 0,
+      "first_failed_field": {
+        "operation": 40
+      },
+      "first_failed_symbol_median": 2.0,
+      "first_failed_transition": {
+        "operation->operation": 40
+      },
+      "intervention": {},
+      "median_reference_fraction_before_failed_divergence": 0.03278688524590164,
+      "modes": {
+        "invalid_program": 3,
+        "length": 49,
+        "wrong_behavior": 35
+      },
+      "n": 87,
+      "passed": 0,
+      "rescued_first_field": {},
+      "truncation_stop": 49
+    }
+  },
+  "native_anchors": {
+    "native": {
+      "inputs": {
+        "active_train_symbols": 85,
+        "coincident_adapted_rows": [],
+        "coincident_anchor_rows": [
+          [
+            101,
+            133
+          ],
+          [
+            103,
+            135
+          ],
+          [
+            111,
+            143
+          ],
+          [
+            161,
+            258
+          ],
+          [
+            163,
+            264
+          ],
+          [
+            282,
+            318
+          ]
+        ],
+        "median_delta_to_anchor_norm": 0.6568279266357422,
+        "shape": [
+          807,
+          1536
+        ]
+      },
+      "outputs": {
+        "active_train_symbols": 85,
+        "coincident_adapted_rows": [],
+        "coincident_anchor_rows": [
+          [
+            101,
+            133
+          ],
+          [
+            103,
+            135
+          ],
+          [
+            111,
+            143
+          ],
+          [
+            161,
+            258
+          ],
+          [
+            163,
+            264
+          ],
+          [
+            282,
+            318
+          ]
+        ],
+        "median_delta_to_anchor_norm": 0.6568279266357422,
+        "shape": [
+          807,
+          1536
+        ]
+      }
+    },
+    "native-views": {
+      "inputs": {
+        "active_train_symbols": 85,
+        "coincident_adapted_rows": [],
+        "coincident_anchor_rows": [
+          [
+            101,
+            133
+          ],
+          [
+            103,
+            135
+          ],
+          [
+            111,
+            143
+          ],
+          [
+            161,
+            258
+          ],
+          [
+            163,
+            264
+          ],
+          [
+            282,
+            318
+          ]
+        ],
+        "median_delta_to_anchor_norm": 0.9299997091293335,
+        "shape": [
+          807,
+          1536
+        ]
+      },
+      "outputs": {
+        "active_train_symbols": 85,
+        "coincident_adapted_rows": [],
+        "coincident_anchor_rows": [
+          [
+            101,
+            133
+          ],
+          [
+            103,
+            135
+          ],
+          [
+            111,
+            143
+          ],
+          [
+            161,
+            258
+          ],
+          [
+            163,
+            264
+          ],
+          [
+            282,
+            318
+          ]
+        ],
+        "median_delta_to_anchor_norm": 0.9299997091293335,
+        "shape": [
+          807,
+          1536
+        ]
+      }
+    }
+  },
+  "pairs": {
+    "blind-plain700": {
+      "neither": 8
+    },
+    "blind-step400": {
+      "neither": 8
+    },
+    "blind-views700": {
+      "neither": 8
+    },
+    "challenge": {
+      "assembly_only": 1,
+      "neither": 5
+    },
+    "challenge-plain700": {
+      "assembly_only": 2,
+      "neither": 4
+    },
+    "challenge-views700": {
+      "both": 2,
+      "native_only": 1,
+      "neither": 3
+    },
+    "expanded": {
+      "assembly_only": 13,
+      "both": 39,
+      "native_only": 5,
+      "neither": 30
+    },
+    "expanded-challenge": {
+      "native_only": 1,
+      "neither": 5
+    },
+    "pilot": {
+      "assembly_only": 8,
+      "both": 8,
+      "native_only": 1,
+      "neither": 7
+    },
+    "plain700": {
+      "both": 54,
+      "native_only": 9,
+      "neither": 24
+    },
+    "reference": {
+      "assembly_only": 10,
+      "both": 5,
+      "neither": 9
+    },
+    "repeat": {
+      "assembly_only": 10,
+      "both": 5,
+      "neither": 9
+    },
+    "step250": {
+      "assembly_only": 4,
+      "both": 5,
+      "native_only": 1,
+      "neither": 2
+    },
+    "step400": {
+      "assembly_only": 12,
+      "both": 50,
+      "native_only": 1,
+      "neither": 24
+    },
+    "views700": {
+      "assembly_only": 8,
+      "both": 57,
+      "neither": 22
+    }
+  },
+  "split_by_cohort": {
+    "blind-plain700-assembly": {
+      "test": {
+        "comparison": {
+          "assembly_unconvertible": 1,
+          "different": 7
+        },
+        "early_commit_at_first_difference": 0,
+        "encoded": 7,
+        "failed_opcode_edits": {
+          "extra_ops_emitted": 8,
+          "original_ops_omitted": 28,
+          "original_ops_replaced": 8
+        },
+        "failures_with_excess_adjacent_duplicate_commands": 0,
+        "first_failed_field": {
+          "memory_width": 1,
+          "operation": 4,
+          "register": 2
+        },
+        "first_failed_symbol_median": 6,
+        "first_failed_transition": {
+          "memory_width->immediate_marker": 1,
+          "operation->operation": 4,
+          "register->register": 2
+        },
+        "intervention": {},
+        "median_reference_fraction_before_failed_divergence": 0.0967741935483871,
+        "modes": {
+          "invalid_program": 1,
+          "runtime_fault": 2,
+          "wrong_behavior": 5
+        },
+        "n": 8,
+        "passed": 0,
+        "rescued_first_field": {},
+        "truncation_stop": 0
+      }
+    },
+    "blind-plain700-native": {
+      "test": {
+        "comparison": {
+          "different": 8
+        },
+        "early_commit_at_first_difference": 0,
+        "encoded": 8,
+        "failed_opcode_edits": {
+          "extra_ops_emitted": 21,
+          "original_ops_omitted": 35,
+          "original_ops_replaced": 15
+        },
+        "failures_with_excess_adjacent_duplicate_commands": 0,
+        "first_failed_field": {
+          "displacement_digit": 1,
+          "memory_width": 1,
+          "operation": 3,
+          "register": 3
+        },
+        "first_failed_symbol_median": 4.5,
+        "first_failed_transition": {
+          "displacement_digit->displacement_digit": 1,
+          "memory_width->immediate_marker": 1,
+          "operation->operation": 3,
+          "register->register": 3
+        },
+        "intervention": {
+          "runtime_fault": 1
+        },
+        "median_reference_fraction_before_failed_divergence": 0.0912442396313364,
+        "modes": {
+          "runtime_fault": 5,
+          "wrong_behavior": 3
+        },
+        "n": 8,
+        "passed": 0,
+        "rescued_first_field": {},
+        "truncation_stop": 0
+      }
+    },
+    "blind-step400-assembly": {
+      "test": {
+        "comparison": {
+          "assembly_unconvertible": 3,
+          "different": 5
+        },
+        "early_commit_at_first_difference": 0,
+        "encoded": 5,
+        "failed_opcode_edits": {
+          "extra_ops_emitted": 2,
+          "original_ops_omitted": 26,
+          "original_ops_replaced": 8
+        },
+        "failures_with_excess_adjacent_duplicate_commands": 0,
+        "first_failed_field": {
+          "address_base": 1,
+          "memory_width": 1,
+          "operation": 1,
+          "register": 2
+        },
+        "first_failed_symbol_median": 6,
+        "first_failed_transition": {
+          "address_base->address_base": 1,
+          "memory_width->immediate_marker": 1,
+          "operation->operation": 1,
+          "register->register": 2
+        },
+        "intervention": {},
+        "median_reference_fraction_before_failed_divergence": 0.0967741935483871,
+        "modes": {
+          "invalid_program": 3,
+          "runtime_fault": 2,
+          "wrong_behavior": 3
+        },
+        "n": 8,
+        "passed": 0,
+        "rescued_first_field": {},
+        "truncation_stop": 0
+      }
+    },
+    "blind-step400-native": {
+      "test": {
+        "comparison": {
+          "different": 8
+        },
+        "early_commit_at_first_difference": 0,
+        "encoded": 7,
+        "failed_opcode_edits": {
+          "extra_ops_emitted": 111,
+          "original_ops_omitted": 38,
+          "original_ops_replaced": 11
+        },
+        "failures_with_excess_adjacent_duplicate_commands": 2,
+        "first_failed_field": {
+          "displacement_digit": 1,
+          "memory_width": 2,
+          "operation": 2,
+          "register": 3
+        },
+        "first_failed_symbol_median": 4.5,
+        "first_failed_transition": {
+          "displacement_digit->displacement_digit": 1,
+          "memory_width->immediate_marker": 2,
+          "operation->operation": 2,
+          "register->register": 3
+        },
+        "intervention": {
+          "wrong_behavior": 1
+        },
+        "median_reference_fraction_before_failed_divergence": 0.0912442396313364,
+        "modes": {
+          "length": 1,
+          "runtime_fault": 3,
+          "wrong_behavior": 4
+        },
+        "n": 8,
+        "passed": 0,
+        "rescued_first_field": {},
+        "truncation_stop": 1
+      }
+    },
+    "blind-views700-assembly": {
+      "test": {
+        "comparison": {
+          "different": 8
+        },
+        "early_commit_at_first_difference": 0,
+        "encoded": 8,
+        "failed_opcode_edits": {
+          "extra_ops_emitted": 62,
+          "original_ops_omitted": 17,
+          "original_ops_replaced": 44
+        },
+        "failures_with_excess_adjacent_duplicate_commands": 1,
+        "first_failed_field": {
+          "displacement_digit": 2,
+          "operation": 3,
+          "register": 3
+        },
+        "first_failed_symbol_median": 4.5,
+        "first_failed_transition": {
+          "displacement_digit->displacement_digit": 2,
+          "operation->operation": 3,
+          "register->register": 3
+        },
+        "intervention": {},
+        "median_reference_fraction_before_failed_divergence": 0.0912442396313364,
+        "modes": {
+          "length": 2,
+          "runtime_fault": 1,
+          "wrong_behavior": 5
+        },
+        "n": 8,
+        "passed": 0,
+        "rescued_first_field": {},
+        "truncation_stop": 2
+      }
+    },
+    "blind-views700-native": {
+      "test": {
+        "comparison": {
+          "different": 8
+        },
+        "early_commit_at_first_difference": 0,
+        "encoded": 8,
+        "failed_opcode_edits": {
+          "extra_ops_emitted": 21,
+          "original_ops_omitted": 24,
+          "original_ops_replaced": 11
+        },
+        "failures_with_excess_adjacent_duplicate_commands": 0,
+        "first_failed_field": {
+          "displacement_digit": 2,
+          "memory_width": 1,
+          "operation": 2,
+          "register": 3
+        },
+        "first_failed_symbol_median": 4.5,
+        "first_failed_transition": {
+          "displacement_digit->displacement_digit": 2,
+          "memory_width->immediate_marker": 1,
+          "operation->operation": 2,
+          "register->register": 3
+        },
+        "intervention": {
+          "runtime_fault": 1,
+          "wrong_behavior": 2
+        },
+        "median_reference_fraction_before_failed_divergence": 0.0912442396313364,
+        "modes": {
+          "runtime_fault": 3,
+          "wrong_behavior": 5
+        },
+        "n": 8,
+        "passed": 0,
+        "rescued_first_field": {},
+        "truncation_stop": 0
+      }
+    },
+    "challenge-assembly": {
+      "test": {
+        "comparison": {
+          "different": 6
+        },
+        "early_commit_at_first_difference": 0,
+        "encoded": 6,
+        "failed_opcode_edits": {
+          "extra_ops_emitted": 10,
+          "original_ops_omitted": 14,
+          "original_ops_replaced": 1
+        },
+        "failures_with_excess_adjacent_duplicate_commands": 0,
+        "first_failed_field": {
+          "operation": 4,
+          "register": 1
+        },
+        "first_failed_symbol_median": 12,
+        "first_failed_transition": {
+          "operation->operation": 4,
+          "register->register": 1
+        },
+        "intervention": {},
+        "median_reference_fraction_before_failed_divergence": 0.25806451612903225,
+        "modes": {
+          "pass": 1,
+          "wrong_behavior": 5
+        },
+        "n": 6,
+        "passed": 1,
+        "rescued_first_field": {},
+        "truncation_stop": 0
+      }
+    },
+    "challenge-native": {
+      "test": {
+        "comparison": {
+          "different": 6
+        },
+        "early_commit_at_first_difference": 0,
+        "encoded": 6,
+        "failed_opcode_edits": {
+          "extra_ops_emitted": 7,
+          "original_ops_omitted": 4,
+          "original_ops_replaced": 3
+        },
+        "failures_with_excess_adjacent_duplicate_commands": 0,
+        "first_failed_field": {
+          "displacement_digit": 1,
+          "memory_width": 2,
+          "operation": 1,
+          "register": 2
+        },
+        "first_failed_symbol_median": 7.0,
+        "first_failed_transition": {
+          "displacement_digit->displacement_digit": 1,
+          "memory_width->immediate_marker": 2,
+          "operation->operation": 1,
+          "register->immediate_marker": 1,
+          "register->register": 1
+        },
+        "intervention": {
+          "pass": 1,
+          "runtime_fault": 1
+        },
+        "median_reference_fraction_before_failed_divergence": 0.20264681555004135,
+        "modes": {
+          "runtime_fault": 1,
+          "wrong_behavior": 5
+        },
+        "n": 6,
+        "passed": 0,
+        "rescued_first_field": {
+          "displacement_digit": 1
+        },
+        "truncation_stop": 0
+      }
+    },
+    "challenge-plain700-assembly": {
+      "test": {
+        "comparison": {
+          "different": 5,
+          "exact": 1
+        },
+        "early_commit_at_first_difference": 0,
+        "encoded": 6,
+        "failed_opcode_edits": {
+          "extra_ops_emitted": 7,
+          "original_ops_omitted": 3,
+          "original_ops_replaced": 2
+        },
+        "failures_with_excess_adjacent_duplicate_commands": 0,
+        "first_failed_field": {
+          "operation": 3,
+          "register": 1
+        },
+        "first_failed_symbol_median": 13.0,
+        "first_failed_transition": {
+          "operation->operation": 3,
+          "register->memory_width": 1
+        },
+        "intervention": {},
+        "median_reference_fraction_before_failed_divergence": 0.3205128205128205,
+        "modes": {
+          "pass": 2,
+          "wrong_behavior": 4
+        },
+        "n": 6,
+        "passed": 2,
+        "rescued_first_field": {},
+        "truncation_stop": 0
+      }
+    },
+    "challenge-plain700-native": {
+      "test": {
+        "comparison": {
+          "different": 6
+        },
+        "early_commit_at_first_difference": 0,
+        "encoded": 6,
+        "failed_opcode_edits": {
+          "extra_ops_emitted": 5,
+          "original_ops_omitted": 5,
+          "original_ops_replaced": 2
+        },
+        "failures_with_excess_adjacent_duplicate_commands": 0,
+        "first_failed_field": {
+          "operation": 3,
+          "register": 3
+        },
+        "first_failed_symbol_median": 13.0,
+        "first_failed_transition": {
+          "operation->operation": 3,
+          "register->memory_width": 1,
+          "register->register": 2
+        },
+        "intervention": {
+          "wrong_behavior": 4
+        },
+        "median_reference_fraction_before_failed_divergence": 0.3284313725490196,
+        "modes": {
+          "wrong_behavior": 6
+        },
+        "n": 6,
+        "passed": 0,
+        "rescued_first_field": {},
+        "truncation_stop": 0
+      }
+    },
+    "challenge-views700-assembly": {
+      "test": {
+        "comparison": {
+          "different": 4,
+          "exact": 2
+        },
+        "early_commit_at_first_difference": 0,
+        "encoded": 6,
+        "failed_opcode_edits": {
+          "original_ops_omitted": 3,
+          "original_ops_replaced": 1
+        },
+        "failures_with_excess_adjacent_duplicate_commands": 0,
+        "first_failed_field": {
+          "address_base": 1,
+          "immediate_digit": 1,
+          "operation": 2
+        },
+        "first_failed_symbol_median": 14.5,
+        "first_failed_transition": {
+          "address_base->address_base": 1,
+          "immediate_digit->immediate_digit": 1,
+          "operation->operation": 2
+        },
+        "intervention": {},
+        "median_reference_fraction_before_failed_divergence": 0.43413978494623656,
+        "modes": {
+          "pass": 2,
+          "wrong_behavior": 4
+        },
+        "n": 6,
+        "passed": 2,
+        "rescued_first_field": {},
+        "truncation_stop": 0
+      }
+    },
+    "challenge-views700-native": {
+      "test": {
+        "comparison": {
+          "different": 5,
+          "exact": 1
+        },
+        "early_commit_at_first_difference": 0,
+        "encoded": 6,
+        "failed_opcode_edits": {
+          "original_ops_omitted": 2
+        },
+        "failures_with_excess_adjacent_duplicate_commands": 0,
+        "first_failed_field": {
+          "immediate_marker": 1,
+          "operation": 1,
+          "register": 1
+        },
+        "first_failed_symbol_median": 15,
+        "first_failed_transition": {
+          "immediate_marker->register": 1,
+          "operation->operation": 1,
+          "register->register": 1
+        },
+        "intervention": {
+          "pass": 1
+        },
+        "median_reference_fraction_before_failed_divergence": 0.4027777777777778,
+        "modes": {
+          "pass": 3,
+          "wrong_behavior": 3
+        },
+        "n": 6,
+        "passed": 3,
+        "rescued_first_field": {
+          "register": 1
+        },
+        "truncation_stop": 0
+      }
+    },
+    "expanded-assembly": {
+      "held_out_family": {
+        "comparison": {
+          "assembly_unconvertible": 2,
+          "different": 16
+        },
+        "early_commit_at_first_difference": 0,
+        "encoded": 11,
+        "failed_opcode_edits": {
+          "extra_ops_emitted": 1,
+          "original_ops_omitted": 203,
+          "original_ops_replaced": 1
+        },
+        "failures_with_excess_adjacent_duplicate_commands": 0,
+        "first_failed_field": {
+          "register": 16
+        },
+        "first_failed_symbol_median": 13.0,
+        "first_failed_transition": {
+          "register->register": 16
+        },
+        "intervention": {},
+        "median_reference_fraction_before_failed_divergence": 0.11607142857142858,
+        "modes": {
+          "invalid_program": 7,
+          "runtime_fault": 1,
+          "wrong_behavior": 10
+        },
+        "n": 18,
+        "passed": 0,
+        "rescued_first_field": {},
+        "truncation_stop": 0
+      },
+      "test": {
+        "comparison": {
+          "assembly_unconvertible": 3,
+          "different": 8,
+          "exact": 19
+        },
+        "early_commit_at_first_difference": 0,
+        "encoded": 27,
+        "failed_opcode_edits": {
+          "original_ops_omitted": 13,
+          "original_ops_replaced": 1
+        },
+        "failures_with_excess_adjacent_duplicate_commands": 0,
+        "first_failed_field": {
+          "displacement_digit": 1,
+          "operation": 6
+        },
+        "first_failed_symbol_median": 28,
+        "first_failed_transition": {
+          "displacement_digit->displacement_digit": 1,
+          "operation->operation": 6
+        },
+        "intervention": {},
+        "median_reference_fraction_before_failed_divergence": 0.45161290322580644,
+        "modes": {
+          "invalid_program": 3,
+          "pass": 20,
+          "wrong_behavior": 7
+        },
+        "n": 30,
+        "passed": 20,
+        "rescued_first_field": {},
+        "truncation_stop": 0
+      },
+      "validation": {
+        "comparison": {
+          "different": 7,
+          "exact": 32
+        },
+        "early_commit_at_first_difference": 0,
+        "encoded": 39,
+        "failed_opcode_edits": {
+          "original_ops_omitted": 12,
+          "original_ops_replaced": 3
+        },
+        "failures_with_excess_adjacent_duplicate_commands": 0,
+        "first_failed_field": {
+          "displacement_digit": 1,
+          "operation": 6
+        },
+        "first_failed_symbol_median": 24,
+        "first_failed_transition": {
+          "displacement_digit->displacement_digit": 1,
+          "operation->operation": 6
+        },
+        "intervention": {},
+        "median_reference_fraction_before_failed_divergence": 0.3380281690140845,
+        "modes": {
+          "pass": 32,
+          "wrong_behavior": 7
+        },
+        "n": 39,
+        "passed": 32,
+        "rescued_first_field": {},
+        "truncation_stop": 0
+      }
+    },
+    "expanded-challenge-assembly": {
+      "test": {
+        "comparison": {
+          "different": 6
+        },
+        "early_commit_at_first_difference": 0,
+        "encoded": 6,
+        "failed_opcode_edits": {
+          "extra_ops_emitted": 3,
+          "original_ops_omitted": 9,
+          "original_ops_replaced": 5
+        },
+        "failures_with_excess_adjacent_duplicate_commands": 0,
+        "first_failed_field": {
+          "displacement_digit": 1,
+          "immediate_digit": 1,
+          "operation": 2,
+          "register": 2
+        },
+        "first_failed_symbol_median": 12.5,
+        "first_failed_transition": {
+          "displacement_digit->displacement_digit": 1,
+          "immediate_digit->immediate_digit": 1,
+          "operation->operation": 2,
+          "register->memory_width": 2
+        },
+        "intervention": {},
+        "median_reference_fraction_before_failed_divergence": 0.2818100358422939,
+        "modes": {
+          "runtime_fault": 1,
+          "wrong_behavior": 5
+        },
+        "n": 6,
+        "passed": 0,
+        "rescued_first_field": {},
+        "truncation_stop": 0
+      }
+    },
+    "expanded-challenge-native": {
+      "test": {
+        "comparison": {
+          "different": 5,
+          "exact": 1
+        },
+        "early_commit_at_first_difference": 0,
+        "encoded": 6,
+        "failed_opcode_edits": {
+          "extra_ops_emitted": 6,
+          "original_ops_omitted": 3,
+          "original_ops_replaced": 3
+        },
+        "failures_with_excess_adjacent_duplicate_commands": 0,
+        "first_failed_field": {
+          "address_base": 1,
+          "operation": 4
+        },
+        "first_failed_symbol_median": 12,
+        "first_failed_transition": {
+          "address_base->address_base": 1,
+          "operation->operation": 4
+        },
+        "intervention": {
+          "wrong_behavior": 2
+        },
+        "median_reference_fraction_before_failed_divergence": 0.3235294117647059,
+        "modes": {
+          "pass": 1,
+          "wrong_behavior": 5
+        },
+        "n": 6,
+        "passed": 1,
+        "rescued_first_field": {},
+        "truncation_stop": 0
+      }
+    },
+    "expanded-native": {
+      "held_out_family": {
+        "comparison": {
+          "different": 18
+        },
+        "early_commit_at_first_difference": 0,
+        "encoded": 16,
+        "failed_opcode_edits": {
+          "extra_ops_emitted": 207,
+          "original_ops_omitted": 226,
+          "original_ops_replaced": 21
+        },
+        "failures_with_excess_adjacent_duplicate_commands": 0,
+        "first_failed_field": {
+          "register": 18
+        },
+        "first_failed_symbol_median": 13.0,
+        "first_failed_transition": {
+          "register->register": 18
+        },
+        "intervention": {
+          "runtime_fault": 4,
+          "wrong_behavior": 12
+        },
+        "median_reference_fraction_before_failed_divergence": 0.11555783817951959,
+        "modes": {
+          "length": 2,
+          "runtime_fault": 4,
+          "wrong_behavior": 12
+        },
+        "n": 18,
+        "passed": 0,
+        "rescued_first_field": {},
+        "truncation_stop": 2
+      },
+      "test": {
+        "comparison": {
+          "different": 12,
+          "exact": 18
+        },
+        "early_commit_at_first_difference": 0,
+        "encoded": 30,
+        "failed_opcode_edits": {
+          "extra_ops_emitted": 6,
+          "original_ops_omitted": 7,
+          "original_ops_replaced": 1
+        },
+        "failures_with_excess_adjacent_duplicate_commands": 0,
+        "first_failed_field": {
+          "block": 3,
+          "immediate_digit": 2,
+          "operation": 4
+        },
+        "first_failed_symbol_median": 61,
+        "first_failed_transition": {
+          "block->operation": 3,
+          "immediate_digit->immediate_digit": 2,
+          "operation->operation": 4
+        },
+        "intervention": {
+          "pass": 2,
+          "wrong_behavior": 3
+        },
+        "median_reference_fraction_before_failed_divergence": 0.6131386861313869,
+        "modes": {
+          "pass": 21,
+          "wrong_behavior": 9
+        },
+        "n": 30,
+        "passed": 21,
+        "rescued_first_field": {
+          "immediate_digit": 2
+        },
+        "truncation_stop": 0
+      },
+      "validation": {
+        "comparison": {
+          "different": 16,
+          "exact": 23
+        },
+        "early_commit_at_first_difference": 0,
+        "encoded": 39,
+        "failed_opcode_edits": {
+          "extra_ops_emitted": 13,
+          "original_ops_omitted": 14,
+          "original_ops_replaced": 7
+        },
+        "failures_with_excess_adjacent_duplicate_commands": 0,
+        "first_failed_field": {
+          "immediate_marker": 3,
+          "operation": 12,
+          "register": 1
+        },
+        "first_failed_symbol_median": 22.0,
+        "first_failed_transition": {
+          "immediate_marker->register": 3,
+          "operation->operation": 12,
+          "register->register": 1
+        },
+        "intervention": {
+          "runtime_fault": 1,
+          "wrong_behavior": 4
+        },
+        "median_reference_fraction_before_failed_divergence": 0.39403794037940376,
+        "modes": {
+          "pass": 23,
+          "wrong_behavior": 16
+        },
+        "n": 39,
+        "passed": 23,
+        "rescued_first_field": {},
+        "truncation_stop": 0
+      }
+    },
+    "pilot-assembly": {
+      "train": {
+        "comparison": {
+          "assembly_unconvertible": 1,
+          "different": 2,
+          "exact": 9
+        },
+        "early_commit_at_first_difference": 0,
+        "encoded": 11,
+        "failed_opcode_edits": {
+          "extra_ops_emitted": 1,
+          "original_ops_omitted": 2,
+          "original_ops_replaced": 1
+        },
+        "failures_with_excess_adjacent_duplicate_commands": 0,
+        "first_failed_field": {
+          "operation": 2
+        },
+        "first_failed_symbol_median": 54.0,
+        "first_failed_transition": {
+          "operation->operation": 2
+        },
+        "intervention": {},
+        "median_reference_fraction_before_failed_divergence": 0.5045955882352942,
+        "modes": {
+          "invalid_program": 1,
+          "pass": 9,
+          "wrong_behavior": 2
+        },
+        "n": 12,
+        "passed": 9,
+        "rescued_first_field": {},
+        "truncation_stop": 0
+      },
+      "validation": {
+        "comparison": {
+          "assembly_unconvertible": 1,
+          "different": 5,
+          "exact": 6
+        },
+        "early_commit_at_first_difference": 0,
+        "encoded": 11,
+        "failed_opcode_edits": {
+          "extra_ops_emitted": 10,
+          "original_ops_omitted": 1,
+          "original_ops_replaced": 4
+        },
+        "failures_with_excess_adjacent_duplicate_commands": 0,
+        "first_failed_field": {
+          "displacement_digit": 1,
+          "operation": 2,
+          "register": 1
+        },
+        "first_failed_symbol_median": 32.0,
+        "first_failed_transition": {
+          "displacement_digit->displacement_digit": 1,
+          "operation->operation": 2,
+          "register->register": 1
+        },
+        "intervention": {},
+        "median_reference_fraction_before_failed_divergence": 0.4458245536209382,
+        "modes": {
+          "invalid_program": 1,
+          "pass": 7,
+          "wrong_behavior": 4
+        },
+        "n": 12,
+        "passed": 7,
+        "rescued_first_field": {},
+        "truncation_stop": 0
+      }
+    },
+    "pilot-native": {
+      "train": {
+        "comparison": {
+          "different": 9,
+          "exact": 3
+        },
+        "early_commit_at_first_difference": 0,
+        "encoded": 12,
+        "failed_opcode_edits": {
+          "extra_ops_emitted": 14,
+          "original_ops_omitted": 12,
+          "original_ops_replaced": 4
+        },
+        "failures_with_excess_adjacent_duplicate_commands": 0,
+        "first_failed_field": {
+          "displacement_digit": 1,
+          "operation": 7
+        },
+        "first_failed_symbol_median": 25.5,
+        "first_failed_transition": {
+          "displacement_digit->displacement_digit": 1,
+          "operation->operation": 7
+        },
+        "intervention": {
+          "pass": 1,
+          "wrong_behavior": 2
+        },
+        "median_reference_fraction_before_failed_divergence": 0.34111253196930946,
+        "modes": {
+          "pass": 4,
+          "wrong_behavior": 8
+        },
+        "n": 12,
+        "passed": 4,
+        "rescued_first_field": {
+          "operation": 1
+        },
+        "truncation_stop": 0
+      },
+      "validation": {
+        "comparison": {
+          "different": 8,
+          "exact": 4
+        },
+        "early_commit_at_first_difference": 0,
+        "encoded": 12,
+        "failed_opcode_edits": {
+          "extra_ops_emitted": 10,
+          "original_ops_omitted": 10,
+          "original_ops_replaced": 11
+        },
+        "failures_with_excess_adjacent_duplicate_commands": 1,
+        "first_failed_field": {
+          "displacement_digit": 1,
+          "operation": 5,
+          "register": 1
+        },
+        "first_failed_symbol_median": 27,
+        "first_failed_transition": {
+          "displacement_digit->displacement_digit": 1,
+          "operation->operation": 5,
+          "register->register": 1
+        },
+        "intervention": {
+          "wrong_behavior": 4
+        },
+        "median_reference_fraction_before_failed_divergence": 0.36065573770491804,
+        "modes": {
+          "pass": 5,
+          "wrong_behavior": 7
+        },
+        "n": 12,
+        "passed": 5,
+        "rescued_first_field": {},
+        "truncation_stop": 0
+      }
+    },
+    "plain700-assembly": {
+      "held_out_family": {
+        "comparison": {
+          "assembly_unconvertible": 5,
+          "different": 13
+        },
+        "early_commit_at_first_difference": 0,
+        "encoded": 13,
+        "failed_opcode_edits": {
+          "original_ops_omitted": 127,
+          "original_ops_replaced": 1
+        },
+        "failures_with_excess_adjacent_duplicate_commands": 0,
+        "first_failed_field": {
+          "register": 13
+        },
+        "first_failed_symbol_median": 13,
+        "first_failed_transition": {
+          "register->register": 13
+        },
+        "intervention": {},
+        "median_reference_fraction_before_failed_divergence": 0.11607142857142858,
+        "modes": {
+          "invalid_program": 4,
+          "length": 1,
+          "wrong_behavior": 13
+        },
+        "n": 18,
+        "passed": 0,
+        "rescued_first_field": {},
+        "truncation_stop": 1
+      },
+      "test": {
+        "comparison": {
+          "different": 9,
+          "exact": 21
+        },
+        "early_commit_at_first_difference": 0,
+        "encoded": 30,
+        "failed_opcode_edits": {
+          "extra_ops_emitted": 1,
+          "original_ops_omitted": 8
+        },
+        "failures_with_excess_adjacent_duplicate_commands": 0,
+        "first_failed_field": {
+          "operation": 9
+        },
+        "first_failed_symbol_median": 36,
+        "first_failed_transition": {
+          "operation->operation": 9
+        },
+        "intervention": {},
+        "median_reference_fraction_before_failed_divergence": 0.4878048780487805,
+        "modes": {
+          "pass": 21,
+          "wrong_behavior": 9
+        },
+        "n": 30,
+        "passed": 21,
+        "rescued_first_field": {},
+        "truncation_stop": 0
+      },
+      "validation": {
+        "comparison": {
+          "different": 6,
+          "exact": 33
+        },
+        "early_commit_at_first_difference": 0,
+        "encoded": 39,
+        "failed_opcode_edits": {
+          "extra_ops_emitted": 6,
+          "original_ops_omitted": 6
+        },
+        "failures_with_excess_adjacent_duplicate_commands": 0,
+        "first_failed_field": {
+          "operation": 6
+        },
+        "first_failed_symbol_median": 67.0,
+        "first_failed_transition": {
+          "operation->operation": 6
+        },
+        "intervention": {},
+        "median_reference_fraction_before_failed_divergence": 0.614799570508232,
+        "modes": {
+          "pass": 33,
+          "runtime_fault": 1,
+          "wrong_behavior": 5
+        },
+        "n": 39,
+        "passed": 33,
+        "rescued_first_field": {},
+        "truncation_stop": 0
+      }
+    },
+    "plain700-native": {
+      "held_out_family": {
+        "comparison": {
+          "different": 18
+        },
+        "early_commit_at_first_difference": 0,
+        "encoded": 18,
+        "failed_opcode_edits": {
+          "extra_ops_emitted": 8,
+          "original_ops_omitted": 229,
+          "original_ops_replaced": 29
+        },
+        "failures_with_excess_adjacent_duplicate_commands": 0,
+        "first_failed_field": {
+          "register": 18
+        },
+        "first_failed_symbol_median": 13.0,
+        "first_failed_transition": {
+          "register->register": 18
+        },
+        "intervention": {
+          "runtime_fault": 5,
+          "wrong_behavior": 13
+        },
+        "median_reference_fraction_before_failed_divergence": 0.11555783817951959,
+        "modes": {
+          "runtime_fault": 5,
+          "wrong_behavior": 13
+        },
+        "n": 18,
+        "passed": 0,
+        "rescued_first_field": {},
+        "truncation_stop": 0
+      },
+      "test": {
+        "comparison": {
+          "different": 3,
+          "exact": 27
+        },
+        "early_commit_at_first_difference": 0,
+        "encoded": 30,
+        "failed_opcode_edits": {
+          "extra_ops_emitted": 5,
+          "original_ops_omitted": 16,
+          "original_ops_replaced": 4
+        },
+        "failures_with_excess_adjacent_duplicate_commands": 0,
+        "first_failed_field": {
+          "operation": 3
+        },
+        "first_failed_symbol_median": 72,
+        "first_failed_transition": {
+          "operation->operation": 3
+        },
+        "intervention": {},
+        "median_reference_fraction_before_failed_divergence": 0.5255474452554745,
+        "modes": {
+          "pass": 27,
+          "runtime_fault": 1,
+          "wrong_behavior": 2
+        },
+        "n": 30,
+        "passed": 27,
+        "rescued_first_field": {},
+        "truncation_stop": 0
+      },
+      "validation": {
+        "comparison": {
+          "different": 3,
+          "exact": 36
+        },
+        "early_commit_at_first_difference": 0,
+        "encoded": 39,
+        "failed_opcode_edits": {
+          "original_ops_omitted": 22,
+          "original_ops_replaced": 3
+        },
+        "failures_with_excess_adjacent_duplicate_commands": 0,
+        "first_failed_field": {
+          "operation": 3
+        },
+        "first_failed_symbol_median": 72,
+        "first_failed_transition": {
+          "operation->operation": 3
+        },
+        "intervention": {},
+        "median_reference_fraction_before_failed_divergence": 0.5669291338582677,
+        "modes": {
+          "pass": 36,
+          "runtime_fault": 2,
+          "wrong_behavior": 1
+        },
+        "n": 39,
+        "passed": 36,
+        "rescued_first_field": {},
+        "truncation_stop": 0
+      }
+    },
+    "preference-eval": {
+      "held_out_family": {
+        "comparison": {
+          "different": 18
+        },
+        "early_commit_at_first_difference": 0,
+        "encoded": 16,
+        "failed_opcode_edits": {
+          "extra_ops_emitted": 129,
+          "original_ops_omitted": 216,
+          "original_ops_replaced": 36
+        },
+        "failures_with_excess_adjacent_duplicate_commands": 0,
+        "first_failed_field": {
+          "memory_width": 18
+        },
+        "first_failed_symbol_median": 7.0,
+        "first_failed_transition": {
+          "memory_width->immediate_marker": 18
+        },
+        "intervention": {},
+        "median_reference_fraction_before_failed_divergence": 0.06222345132743363,
+        "modes": {
+          "length": 2,
+          "runtime_fault": 6,
+          "wrong_behavior": 10
+        },
+        "n": 18,
+        "passed": 0,
+        "rescued_first_field": {},
+        "truncation_stop": 2
+      },
+      "test": {
+        "comparison": {
+          "different": 22,
+          "exact": 8
+        },
+        "early_commit_at_first_difference": 0,
+        "encoded": 30,
+        "failed_opcode_edits": {
+          "extra_ops_emitted": 52,
+          "original_ops_omitted": 29,
+          "original_ops_replaced": 32
+        },
+        "failures_with_excess_adjacent_duplicate_commands": 0,
+        "first_failed_field": {
+          "immediate_digit": 1,
+          "operation": 21
+        },
+        "first_failed_symbol_median": 27.0,
+        "first_failed_transition": {
+          "immediate_digit->immediate_digit": 1,
+          "operation->block": 1,
+          "operation->operation": 20
+        },
+        "intervention": {
+          "pass": 4,
+          "runtime_fault": 1,
+          "wrong_behavior": 8
+        },
+        "median_reference_fraction_before_failed_divergence": 0.4098360655737705,
+        "modes": {
+          "pass": 8,
+          "runtime_fault": 6,
+          "wrong_behavior": 16
+        },
+        "n": 30,
+        "passed": 8,
+        "rescued_first_field": {
+          "operation": 4
+        },
+        "truncation_stop": 0
+      },
+      "validation": {
+        "comparison": {
+          "different": 25,
+          "exact": 14
+        },
+        "early_commit_at_first_difference": 0,
+        "encoded": 38,
+        "failed_opcode_edits": {
+          "extra_ops_emitted": 70,
+          "original_ops_omitted": 16,
+          "original_ops_replaced": 41
+        },
+        "failures_with_excess_adjacent_duplicate_commands": 2,
+        "first_failed_field": {
+          "address_base": 1,
+          "immediate_digit": 3,
+          "operation": 21
+        },
+        "first_failed_symbol_median": 27,
+        "first_failed_transition": {
+          "address_base->address_base": 1,
+          "immediate_digit->immediate_digit": 3,
+          "operation->operation": 21
+        },
+        "intervention": {
+          "runtime_fault": 2,
+          "wrong_behavior": 1
+        },
+        "median_reference_fraction_before_failed_divergence": 0.4909090909090909,
+        "modes": {
+          "length": 1,
+          "pass": 14,
+          "runtime_fault": 6,
+          "wrong_behavior": 18
+        },
+        "n": 39,
+        "passed": 14,
+        "rescued_first_field": {},
+        "truncation_stop": 1
+      }
+    },
+    "random100": {
+      "train": {
+        "comparison": {
+          "different": 12
+        },
+        "early_commit_at_first_difference": 0,
+        "encoded": 12,
+        "failed_opcode_edits": {
+          "extra_ops_emitted": 10,
+          "original_ops_omitted": 29,
+          "original_ops_replaced": 10
+        },
+        "failures_with_excess_adjacent_duplicate_commands": 0,
+        "first_failed_field": {
+          "displacement_digit": 1,
+          "immediate_digit": 2,
+          "immediate_marker": 2,
+          "memory_width": 1,
+          "operation": 3,
+          "register": 3
+        },
+        "first_failed_symbol_median": 19.5,
+        "first_failed_transition": {
+          "displacement_digit->displacement_digit": 1,
+          "immediate_digit->immediate_digit": 2,
+          "immediate_marker->memory_width": 2,
+          "memory_width->register": 1,
+          "operation->operation": 3,
+          "register->memory_width": 1,
+          "register->register": 2
+        },
+        "intervention": {
+          "wrong_behavior": 6
+        },
+        "median_reference_fraction_before_failed_divergence": 0.2709071580439405,
+        "modes": {
+          "wrong_behavior": 12
+        },
+        "n": 12,
+        "passed": 0,
+        "rescued_first_field": {},
+        "truncation_stop": 0
+      },
+      "validation": {
+        "comparison": {
+          "different": 12
+        },
+        "early_commit_at_first_difference": 0,
+        "encoded": 11,
+        "failed_opcode_edits": {
+          "extra_ops_emitted": 63,
+          "original_ops_omitted": 23,
+          "original_ops_replaced": 12
+        },
+        "failures_with_excess_adjacent_duplicate_commands": 1,
+        "first_failed_field": {
+          "displacement_digit": 2,
+          "immediate_digit": 1,
+          "immediate_marker": 2,
+          "operation": 6,
+          "register": 1
+        },
+        "first_failed_symbol_median": 21.0,
+        "first_failed_transition": {
+          "displacement_digit->displacement_digit": 2,
+          "immediate_digit->immediate_digit": 1,
+          "immediate_marker->memory_width": 2,
+          "operation->operation": 6,
+          "register->memory_width": 1
+        },
+        "intervention": {
+          "wrong_behavior": 6
+        },
+        "median_reference_fraction_before_failed_divergence": 0.28943287549844926,
+        "modes": {
+          "length": 1,
+          "wrong_behavior": 11
+        },
+        "n": 12,
+        "passed": 0,
+        "rescued_first_field": {},
+        "truncation_stop": 1
+      }
+    },
+    "reference-assembly": {
+      "train": {
+        "comparison": {
+          "different": 5,
+          "exact": 7
+        },
+        "early_commit_at_first_difference": 0,
+        "encoded": 12,
+        "failed_opcode_edits": {
+          "original_ops_omitted": 6
+        },
+        "failures_with_excess_adjacent_duplicate_commands": 0,
+        "first_failed_field": {
+          "address_base": 2,
+          "displacement_digit": 1,
+          "operation": 1,
+          "register": 1
+        },
+        "first_failed_symbol_median": 56,
+        "first_failed_transition": {
+          "address_base->address_base": 2,
+          "displacement_digit->displacement_digit": 1,
+          "operation->operation": 1,
+          "register->memory_width": 1
+        },
+        "intervention": {},
+        "median_reference_fraction_before_failed_divergence": 0.4375,
+        "modes": {
+          "pass": 7,
+          "wrong_behavior": 5
+        },
+        "n": 12,
+        "passed": 7,
+        "rescued_first_field": {},
+        "truncation_stop": 0
+      },
+      "validation": {
+        "comparison": {
+          "different": 5,
+          "exact": 7
+        },
+        "early_commit_at_first_difference": 0,
+        "encoded": 12,
+        "failed_opcode_edits": {
+          "original_ops_omitted": 2,
+          "original_ops_replaced": 3
+        },
+        "failures_with_excess_adjacent_duplicate_commands": 0,
+        "first_failed_field": {
+          "address_base": 1,
+          "displacement_digit": 2,
+          "operation": 1
+        },
+        "first_failed_symbol_median": 56.0,
+        "first_failed_transition": {
+          "address_base->address_base": 1,
+          "displacement_digit->displacement_digit": 2,
+          "operation->operation": 1
+        },
+        "intervention": {},
+        "median_reference_fraction_before_failed_divergence": 0.4458245536209382,
+        "modes": {
+          "pass": 8,
+          "wrong_behavior": 4
+        },
+        "n": 12,
+        "passed": 8,
+        "rescued_first_field": {},
+        "truncation_stop": 0
+      }
+    },
+    "reference-native": {
+      "train": {
+        "comparison": {
+          "different": 9,
+          "exact": 3
+        },
+        "early_commit_at_first_difference": 0,
+        "encoded": 12,
+        "failed_opcode_edits": {
+          "extra_ops_emitted": 14,
+          "original_ops_omitted": 22,
+          "original_ops_replaced": 9
+        },
+        "failures_with_excess_adjacent_duplicate_commands": 0,
+        "first_failed_field": {
+          "displacement_digit": 1,
+          "operation": 7,
+          "register": 1
+        },
+        "first_failed_symbol_median": 27,
+        "first_failed_transition": {
+          "displacement_digit->displacement_digit": 1,
+          "operation->operation": 7,
+          "register->register": 1
+        },
+        "intervention": {
+          "pass": 1,
+          "wrong_behavior": 4
+        },
+        "median_reference_fraction_before_failed_divergence": 0.39285714285714285,
+        "modes": {
+          "pass": 3,
+          "runtime_fault": 1,
+          "wrong_behavior": 8
+        },
+        "n": 12,
+        "passed": 3,
+        "rescued_first_field": {
+          "operation": 1
+        },
+        "truncation_stop": 0
+      },
+      "validation": {
+        "comparison": {
+          "different": 10,
+          "exact": 2
+        },
+        "early_commit_at_first_difference": 0,
+        "encoded": 12,
+        "failed_opcode_edits": {
+          "extra_ops_emitted": 15,
+          "original_ops_omitted": 9,
+          "original_ops_replaced": 16
+        },
+        "failures_with_excess_adjacent_duplicate_commands": 0,
+        "first_failed_field": {
+          "immediate_digit": 2,
+          "operation": 7,
+          "register": 1
+        },
+        "first_failed_symbol_median": 24.5,
+        "first_failed_transition": {
+          "immediate_digit->immediate_digit": 2,
+          "operation->operation": 7,
+          "register->register": 1
+        },
+        "intervention": {
+          "pass": 1,
+          "wrong_behavior": 5
+        },
+        "median_reference_fraction_before_failed_divergence": 0.30833866837387963,
+        "modes": {
+          "pass": 2,
+          "wrong_behavior": 10
+        },
+        "n": 12,
+        "passed": 2,
+        "rescued_first_field": {
+          "immediate_digit": 1
+        },
+        "truncation_stop": 0
+      }
+    },
+    "repeat-assembly": {
+      "train": {
+        "comparison": {
+          "different": 5,
+          "exact": 7
+        },
+        "early_commit_at_first_difference": 0,
+        "encoded": 12,
+        "failed_opcode_edits": {
+          "original_ops_omitted": 6
+        },
+        "failures_with_excess_adjacent_duplicate_commands": 0,
+        "first_failed_field": {
+          "address_base": 2,
+          "displacement_digit": 1,
+          "operation": 1,
+          "register": 1
+        },
+        "first_failed_symbol_median": 56,
+        "first_failed_transition": {
+          "address_base->address_base": 2,
+          "displacement_digit->displacement_digit": 1,
+          "operation->operation": 1,
+          "register->memory_width": 1
+        },
+        "intervention": {},
+        "median_reference_fraction_before_failed_divergence": 0.4375,
+        "modes": {
+          "pass": 7,
+          "wrong_behavior": 5
+        },
+        "n": 12,
+        "passed": 7,
+        "rescued_first_field": {},
+        "truncation_stop": 0
+      },
+      "validation": {
+        "comparison": {
+          "different": 5,
+          "exact": 7
+        },
+        "early_commit_at_first_difference": 0,
+        "encoded": 12,
+        "failed_opcode_edits": {
+          "original_ops_omitted": 2,
+          "original_ops_replaced": 3
+        },
+        "failures_with_excess_adjacent_duplicate_commands": 0,
+        "first_failed_field": {
+          "address_base": 1,
+          "displacement_digit": 2,
+          "operation": 1
+        },
+        "first_failed_symbol_median": 56.0,
+        "first_failed_transition": {
+          "address_base->address_base": 1,
+          "displacement_digit->displacement_digit": 2,
+          "operation->operation": 1
+        },
+        "intervention": {},
+        "median_reference_fraction_before_failed_divergence": 0.4458245536209382,
+        "modes": {
+          "pass": 8,
+          "wrong_behavior": 4
+        },
+        "n": 12,
+        "passed": 8,
+        "rescued_first_field": {},
+        "truncation_stop": 0
+      }
+    },
+    "repeat-native": {
+      "train": {
+        "comparison": {
+          "different": 9,
+          "exact": 3
+        },
+        "early_commit_at_first_difference": 0,
+        "encoded": 12,
+        "failed_opcode_edits": {
+          "extra_ops_emitted": 14,
+          "original_ops_omitted": 22,
+          "original_ops_replaced": 9
+        },
+        "failures_with_excess_adjacent_duplicate_commands": 0,
+        "first_failed_field": {
+          "displacement_digit": 1,
+          "operation": 7,
+          "register": 1
+        },
+        "first_failed_symbol_median": 27,
+        "first_failed_transition": {
+          "displacement_digit->displacement_digit": 1,
+          "operation->operation": 7,
+          "register->register": 1
+        },
+        "intervention": {
+          "pass": 1,
+          "wrong_behavior": 4
+        },
+        "median_reference_fraction_before_failed_divergence": 0.39285714285714285,
+        "modes": {
+          "pass": 3,
+          "runtime_fault": 1,
+          "wrong_behavior": 8
+        },
+        "n": 12,
+        "passed": 3,
+        "rescued_first_field": {
+          "operation": 1
+        },
+        "truncation_stop": 0
+      },
+      "validation": {
+        "comparison": {
+          "different": 10,
+          "exact": 2
+        },
+        "early_commit_at_first_difference": 0,
+        "encoded": 12,
+        "failed_opcode_edits": {
+          "extra_ops_emitted": 15,
+          "original_ops_omitted": 9,
+          "original_ops_replaced": 16
+        },
+        "failures_with_excess_adjacent_duplicate_commands": 0,
+        "first_failed_field": {
+          "immediate_digit": 2,
+          "operation": 7,
+          "register": 1
+        },
+        "first_failed_symbol_median": 24.5,
+        "first_failed_transition": {
+          "immediate_digit->immediate_digit": 2,
+          "operation->operation": 7,
+          "register->register": 1
+        },
+        "intervention": {
+          "pass": 1,
+          "wrong_behavior": 5
+        },
+        "median_reference_fraction_before_failed_divergence": 0.30833866837387963,
+        "modes": {
+          "pass": 2,
+          "wrong_behavior": 10
+        },
+        "n": 12,
+        "passed": 2,
+        "rescued_first_field": {
+          "immediate_digit": 1
+        },
+        "truncation_stop": 0
+      }
+    },
+    "step250-assembly": {
+      "validation": {
+        "comparison": {
+          "different": 3,
+          "exact": 9
+        },
+        "early_commit_at_first_difference": 0,
+        "encoded": 12,
+        "failed_opcode_edits": {
+          "original_ops_omitted": 1,
+          "original_ops_replaced": 1
+        },
+        "failures_with_excess_adjacent_duplicate_commands": 0,
+        "first_failed_field": {
+          "displacement_digit": 2,
+          "operation": 1
+        },
+        "first_failed_symbol_median": 56,
+        "first_failed_transition": {
+          "displacement_digit->displacement_digit": 2,
+          "operation->operation": 1
+        },
+        "intervention": {},
+        "median_reference_fraction_before_failed_divergence": 0.4409448818897638,
+        "modes": {
+          "pass": 9,
+          "wrong_behavior": 3
+        },
+        "n": 12,
+        "passed": 9,
+        "rescued_first_field": {},
+        "truncation_stop": 0
+      }
+    },
+    "step250-native": {
+      "validation": {
+        "comparison": {
+          "different": 6,
+          "exact": 6
+        },
+        "early_commit_at_first_difference": 0,
+        "encoded": 12,
+        "failed_opcode_edits": {
+          "extra_ops_emitted": 6,
+          "original_ops_omitted": 10,
+          "original_ops_replaced": 4
+        },
+        "failures_with_excess_adjacent_duplicate_commands": 0,
+        "first_failed_field": {
+          "address_base": 2,
+          "operation": 4
+        },
+        "first_failed_symbol_median": 50.0,
+        "first_failed_transition": {
+          "address_base->address_base": 2,
+          "operation->operation": 4
+        },
+        "intervention": {
+          "wrong_behavior": 5
+        },
+        "median_reference_fraction_before_failed_divergence": 0.41732283464566927,
+        "modes": {
+          "pass": 6,
+          "wrong_behavior": 6
+        },
+        "n": 12,
+        "passed": 6,
+        "rescued_first_field": {},
+        "truncation_stop": 0
+      }
+    },
+    "step400-assembly": {
+      "held_out_family": {
+        "comparison": {
+          "different": 18
+        },
+        "early_commit_at_first_difference": 0,
+        "encoded": 18,
+        "failed_opcode_edits": {
+          "extra_ops_emitted": 29,
+          "original_ops_omitted": 208,
+          "original_ops_replaced": 20
+        },
+        "failures_with_excess_adjacent_duplicate_commands": 0,
+        "first_failed_field": {
+          "register": 18
+        },
+        "first_failed_symbol_median": 13.0,
+        "first_failed_transition": {
+          "register->register": 18
+        },
+        "intervention": {},
+        "median_reference_fraction_before_failed_divergence": 0.11555783817951959,
+        "modes": {
+          "wrong_behavior": 18
+        },
+        "n": 18,
+        "passed": 0,
+        "rescued_first_field": {},
+        "truncation_stop": 0
+      },
+      "test": {
+        "comparison": {
+          "different": 10,
+          "exact": 20
+        },
+        "early_commit_at_first_difference": 0,
+        "encoded": 30,
+        "failed_opcode_edits": {
+          "extra_ops_emitted": 1,
+          "original_ops_omitted": 7
+        },
+        "failures_with_excess_adjacent_duplicate_commands": 0,
+        "first_failed_field": {
+          "displacement_digit": 1,
+          "operation": 3,
+          "register": 1
+        },
+        "first_failed_symbol_median": 84,
+        "first_failed_transition": {
+          "displacement_digit->displacement_digit": 1,
+          "operation->operation": 3,
+          "register->register": 1
+        },
+        "intervention": {},
+        "median_reference_fraction_before_failed_divergence": 0.6131386861313869,
+        "modes": {
+          "pass": 25,
+          "wrong_behavior": 5
+        },
+        "n": 30,
+        "passed": 25,
+        "rescued_first_field": {},
+        "truncation_stop": 0
+      },
+      "validation": {
+        "comparison": {
+          "different": 2,
+          "exact": 37
+        },
+        "early_commit_at_first_difference": 0,
+        "encoded": 39,
+        "failed_opcode_edits": {},
+        "failures_with_excess_adjacent_duplicate_commands": 0,
+        "first_failed_field": {
+          "displacement_digit": 1,
+          "memory_width": 1
+        },
+        "first_failed_symbol_median": 40.5,
+        "first_failed_transition": {
+          "displacement_digit->displacement_digit": 1,
+          "memory_width->register": 1
+        },
+        "intervention": {},
+        "median_reference_fraction_before_failed_divergence": 0.3965287789730509,
+        "modes": {
+          "pass": 37,
+          "wrong_behavior": 2
+        },
+        "n": 39,
+        "passed": 37,
+        "rescued_first_field": {},
+        "truncation_stop": 0
+      }
+    },
+    "step400-native": {
+      "held_out_family": {
+        "comparison": {
+          "different": 18
+        },
+        "early_commit_at_first_difference": 0,
+        "encoded": 13,
+        "failed_opcode_edits": {
+          "extra_ops_emitted": 167,
+          "original_ops_omitted": 201,
+          "original_ops_replaced": 41
+        },
+        "failures_with_excess_adjacent_duplicate_commands": 0,
+        "first_failed_field": {
+          "memory_width": 18
+        },
+        "first_failed_symbol_median": 7.0,
+        "first_failed_transition": {
+          "memory_width->immediate_marker": 18
+        },
+        "intervention": {},
+        "median_reference_fraction_before_failed_divergence": 0.06222345132743363,
+        "modes": {
+          "length": 5,
+          "runtime_fault": 1,
+          "wrong_behavior": 12
+        },
+        "n": 18,
+        "passed": 0,
+        "rescued_first_field": {},
+        "truncation_stop": 5
+      },
+      "test": {
+        "comparison": {
+          "different": 8,
+          "exact": 22
+        },
+        "early_commit_at_first_difference": 0,
+        "encoded": 30,
+        "failed_opcode_edits": {
+          "extra_ops_emitted": 2,
+          "original_ops_omitted": 25,
+          "original_ops_replaced": 5
+        },
+        "failures_with_excess_adjacent_duplicate_commands": 0,
+        "first_failed_field": {
+          "operation": 6
+        },
+        "first_failed_symbol_median": 60.5,
+        "first_failed_transition": {
+          "operation->operation": 6
+        },
+        "intervention": {
+          "wrong_behavior": 3
+        },
+        "median_reference_fraction_before_failed_divergence": 0.4669189044398313,
+        "modes": {
+          "pass": 24,
+          "wrong_behavior": 6
+        },
+        "n": 30,
+        "passed": 24,
+        "rescued_first_field": {},
+        "truncation_stop": 0
+      },
+      "validation": {
+        "comparison": {
+          "different": 12,
+          "exact": 27
+        },
+        "early_commit_at_first_difference": 0,
+        "encoded": 39,
+        "failed_opcode_edits": {
+          "extra_ops_emitted": 37,
+          "original_ops_omitted": 18,
+          "original_ops_replaced": 1
+        },
+        "failures_with_excess_adjacent_duplicate_commands": 1,
+        "first_failed_field": {
+          "operation": 12
+        },
+        "first_failed_symbol_median": 27.0,
+        "first_failed_transition": {
+          "operation->operation": 12
+        },
+        "intervention": {
+          "pass": 1,
+          "wrong_behavior": 9
+        },
+        "median_reference_fraction_before_failed_divergence": 0.33525744631724774,
+        "modes": {
+          "pass": 27,
+          "runtime_fault": 1,
+          "wrong_behavior": 11
+        },
+        "n": 39,
+        "passed": 27,
+        "rescued_first_field": {
+          "operation": 1
+        },
+        "truncation_stop": 0
+      }
+    },
+    "step400-unconstrained": {
+      "held_out_family": {
+        "comparison": {
+          "different": 18
+        },
+        "early_commit_at_first_difference": 0,
+        "encoded": 0,
+        "failed_opcode_edits": {
+          "extra_ops_emitted": 122,
+          "original_ops_omitted": 219,
+          "original_ops_replaced": 36
+        },
+        "failures_with_excess_adjacent_duplicate_commands": 0,
+        "first_failed_field": {
+          "memory_width": 18
+        },
+        "first_failed_symbol_median": 7.0,
+        "first_failed_transition": {
+          "memory_width->immediate_marker": 18
+        },
+        "intervention": {},
+        "median_reference_fraction_before_failed_divergence": 0.06222345132743363,
+        "modes": {
+          "invalid_program": 16,
+          "length": 2
+        },
+        "n": 18,
+        "passed": 0,
+        "rescued_first_field": {},
+        "truncation_stop": 2
+      },
+      "test": {
+        "comparison": {
+          "different": 11,
+          "exact": 19
+        },
+        "early_commit_at_first_difference": 0,
+        "encoded": 26,
+        "failed_opcode_edits": {
+          "extra_ops_emitted": 2,
+          "original_ops_omitted": 37,
+          "original_ops_replaced": 5
+        },
+        "failures_with_excess_adjacent_duplicate_commands": 0,
+        "first_failed_field": {
+          "branch_reference": 3,
+          "operation": 6
+        },
+        "first_failed_symbol_median": 31,
+        "first_failed_transition": {
+          "branch_reference->register": 3,
+          "operation->operation": 6
+        },
+        "intervention": {
+          "wrong_behavior": 2
+        },
+        "median_reference_fraction_before_failed_divergence": 0.5081967213114754,
+        "modes": {
+          "invalid_program": 4,
+          "pass": 21,
+          "wrong_behavior": 5
+        },
+        "n": 30,
+        "passed": 21,
+        "rescued_first_field": {},
+        "truncation_stop": 0
+      },
+      "validation": {
+        "comparison": {
+          "different": 13,
+          "exact": 26
+        },
+        "early_commit_at_first_difference": 0,
+        "encoded": 33,
+        "failed_opcode_edits": {
+          "extra_ops_emitted": 20,
+          "original_ops_omitted": 18,
+          "original_ops_replaced": 2
+        },
+        "failures_with_excess_adjacent_duplicate_commands": 1,
+        "first_failed_field": {
+          "operation": 13
+        },
+        "first_failed_symbol_median": 27,
+        "first_failed_transition": {
+          "operation->immediate_marker": 1,
+          "operation->operation": 12
+        },
+        "intervention": {
+          "pass": 1,
+          "wrong_behavior": 6
+        },
+        "median_reference_fraction_before_failed_divergence": 0.36065573770491804,
+        "modes": {
+          "invalid_program": 6,
+          "pass": 26,
+          "wrong_behavior": 7
+        },
+        "n": 39,
+        "passed": 26,
+        "rescued_first_field": {
+          "operation": 1
+        },
+        "truncation_stop": 0
+      }
+    },
+    "step500-control": {
+      "held_out_family": {
+        "comparison": {
+          "different": 18
+        },
+        "early_commit_at_first_difference": 0,
+        "encoded": 18,
+        "failed_opcode_edits": {
+          "extra_ops_emitted": 40,
+          "original_ops_omitted": 186,
+          "original_ops_replaced": 30
+        },
+        "failures_with_excess_adjacent_duplicate_commands": 0,
+        "first_failed_field": {
+          "displacement_digit": 4,
+          "register": 14
+        },
+        "first_failed_symbol_median": 13.0,
+        "first_failed_transition": {
+          "displacement_digit->displacement_digit": 4,
+          "register->register": 14
+        },
+        "intervention": {
+          "runtime_fault": 3,
+          "wrong_behavior": 15
+        },
+        "median_reference_fraction_before_failed_divergence": 0.11504424778761062,
+        "modes": {
+          "runtime_fault": 3,
+          "wrong_behavior": 15
+        },
+        "n": 18,
+        "passed": 0,
+        "rescued_first_field": {},
+        "truncation_stop": 0
+      },
+      "test": {
+        "comparison": {
+          "different": 4,
+          "exact": 26
+        },
+        "early_commit_at_first_difference": 0,
+        "encoded": 30,
+        "failed_opcode_edits": {
+          "original_ops_omitted": 8
+        },
+        "failures_with_excess_adjacent_duplicate_commands": 0,
+        "first_failed_field": {
+          "operation": 3
+        },
+        "first_failed_symbol_median": 28,
+        "first_failed_transition": {
+          "operation->operation": 3
+        },
+        "intervention": {},
+        "median_reference_fraction_before_failed_divergence": 0.45161290322580644,
+        "modes": {
+          "pass": 27,
+          "wrong_behavior": 3
+        },
+        "n": 30,
+        "passed": 27,
+        "rescued_first_field": {},
+        "truncation_stop": 0
+      },
+      "validation": {
+        "comparison": {
+          "different": 4,
+          "exact": 35
+        },
+        "early_commit_at_first_difference": 0,
+        "encoded": 39,
+        "failed_opcode_edits": {
+          "extra_ops_emitted": 2,
+          "original_ops_omitted": 4
+        },
+        "failures_with_excess_adjacent_duplicate_commands": 0,
+        "first_failed_field": {
+          "operation": 4
+        },
+        "first_failed_symbol_median": 51.5,
+        "first_failed_transition": {
+          "operation->operation": 4
+        },
+        "intervention": {},
+        "median_reference_fraction_before_failed_divergence": 0.49939430648092065,
+        "modes": {
+          "pass": 35,
+          "wrong_behavior": 4
+        },
+        "n": 39,
+        "passed": 35,
+        "rescued_first_field": {},
+        "truncation_stop": 0
+      }
+    },
+    "step500-replay": {
+      "held_out_family": {
+        "comparison": {
+          "different": 18
+        },
+        "early_commit_at_first_difference": 0,
+        "encoded": 18,
+        "failed_opcode_edits": {
+          "extra_ops_emitted": 40,
+          "original_ops_omitted": 209,
+          "original_ops_replaced": 14
+        },
+        "failures_with_excess_adjacent_duplicate_commands": 0,
+        "first_failed_field": {
+          "register": 18
+        },
+        "first_failed_symbol_median": 13.0,
+        "first_failed_transition": {
+          "register->register": 18
+        },
+        "intervention": {
+          "runtime_fault": 5,
+          "wrong_behavior": 13
+        },
+        "median_reference_fraction_before_failed_divergence": 0.11555783817951959,
+        "modes": {
+          "runtime_fault": 5,
+          "wrong_behavior": 13
+        },
+        "n": 18,
+        "passed": 0,
+        "rescued_first_field": {},
+        "truncation_stop": 0
+      },
+      "test": {
+        "comparison": {
+          "different": 5,
+          "exact": 25
+        },
+        "early_commit_at_first_difference": 0,
+        "encoded": 30,
+        "failed_opcode_edits": {
+          "original_ops_omitted": 3,
+          "original_ops_replaced": 2
+        },
+        "failures_with_excess_adjacent_duplicate_commands": 0,
+        "first_failed_field": {
+          "immediate_digit": 3,
+          "operation": 2
+        },
+        "first_failed_symbol_median": 60,
+        "first_failed_transition": {
+          "immediate_digit->immediate_digit": 3,
+          "operation->operation": 2
+        },
+        "intervention": {
+          "pass": 2,
+          "wrong_behavior": 1
+        },
+        "median_reference_fraction_before_failed_divergence": 0.43795620437956206,
+        "modes": {
+          "pass": 25,
+          "wrong_behavior": 5
+        },
+        "n": 30,
+        "passed": 25,
+        "rescued_first_field": {
+          "immediate_digit": 2
+        },
+        "truncation_stop": 0
+      },
+      "validation": {
+        "comparison": {
+          "different": 7,
+          "exact": 32
+        },
+        "early_commit_at_first_difference": 0,
+        "encoded": 39,
+        "failed_opcode_edits": {
+          "extra_ops_emitted": 2,
+          "original_ops_omitted": 2,
+          "original_ops_replaced": 4
+        },
+        "failures_with_excess_adjacent_duplicate_commands": 0,
+        "first_failed_field": {
+          "immediate_digit": 3,
+          "operation": 4
+        },
+        "first_failed_symbol_median": 32,
+        "first_failed_transition": {
+          "immediate_digit->immediate_digit": 3,
+          "operation->operation": 4
+        },
+        "intervention": {
+          "wrong_behavior": 3
+        },
+        "median_reference_fraction_before_failed_divergence": 0.43243243243243246,
+        "modes": {
+          "pass": 32,
+          "wrong_behavior": 7
+        },
+        "n": 39,
+        "passed": 32,
+        "rescued_first_field": {},
+        "truncation_stop": 0
+      }
+    },
+    "train-sample-11": {
+      "train": {
+        "comparison": {
+          "different": 24,
+          "exact": 48
+        },
+        "early_commit_at_first_difference": 0,
+        "encoded": 71,
+        "failed_opcode_edits": {
+          "extra_ops_emitted": 76,
+          "original_ops_omitted": 32,
+          "original_ops_replaced": 10
+        },
+        "failures_with_excess_adjacent_duplicate_commands": 0,
+        "first_failed_field": {
+          "immediate_digit": 2,
+          "operation": 19,
+          "register": 1
+        },
+        "first_failed_symbol_median": 27.0,
+        "first_failed_transition": {
+          "immediate_digit->immediate_digit": 2,
+          "operation->operation": 19,
+          "register->register": 1
+        },
+        "intervention": {
+          "pass": 3,
+          "runtime_fault": 1,
+          "wrong_behavior": 8
+        },
+        "median_reference_fraction_before_failed_divergence": 0.33636788048552757,
+        "modes": {
+          "length": 1,
+          "pass": 50,
+          "runtime_fault": 1,
+          "wrong_behavior": 20
+        },
+        "n": 72,
+        "passed": 50,
+        "rescued_first_field": {
+          "operation": 3
+        },
+        "truncation_stop": 1
+      }
+    },
+    "train-sample-37": {
+      "train": {
+        "comparison": {
+          "different": 23,
+          "exact": 49
+        },
+        "early_commit_at_first_difference": 0,
+        "encoded": 69,
+        "failed_opcode_edits": {
+          "extra_ops_emitted": 151,
+          "original_ops_omitted": 33,
+          "original_ops_replaced": 13
+        },
+        "failures_with_excess_adjacent_duplicate_commands": 0,
+        "first_failed_field": {
+          "operation": 21,
+          "register": 1
+        },
+        "first_failed_symbol_median": 27.0,
+        "first_failed_transition": {
+          "operation->operation": 21,
+          "register->register": 1
+        },
+        "intervention": {
+          "pass": 2,
+          "wrong_behavior": 6
+        },
+        "median_reference_fraction_before_failed_divergence": 0.32555780933062883,
+        "modes": {
+          "length": 3,
+          "pass": 50,
+          "wrong_behavior": 19
+        },
+        "n": 72,
+        "passed": 50,
+        "rescued_first_field": {
+          "operation": 2
+        },
+        "truncation_stop": 3
+      }
+    },
+    "train-sample-83": {
+      "train": {
+        "comparison": {
+          "different": 21,
+          "exact": 51
+        },
+        "early_commit_at_first_difference": 0,
+        "encoded": 71,
+        "failed_opcode_edits": {
+          "extra_ops_emitted": 70,
+          "original_ops_omitted": 23,
+          "original_ops_replaced": 15
+        },
+        "failures_with_excess_adjacent_duplicate_commands": 0,
+        "first_failed_field": {
+          "displacement_digit": 1,
+          "operation": 15,
+          "register": 1
+        },
+        "first_failed_symbol_median": 27,
+        "first_failed_transition": {
+          "displacement_digit->displacement_digit": 1,
+          "operation->operation": 15,
+          "register->register": 1
+        },
+        "intervention": {
+          "pass": 3,
+          "wrong_behavior": 6
+        },
+        "median_reference_fraction_before_failed_divergence": 0.3235294117647059,
+        "modes": {
+          "length": 1,
+          "pass": 55,
+          "wrong_behavior": 16
+        },
+        "n": 72,
+        "passed": 55,
+        "rescued_first_field": {
+          "operation": 3
+        },
+        "truncation_stop": 1
+      }
+    },
+    "views700-assembly": {
+      "held_out_family": {
+        "comparison": {
+          "assembly_unconvertible": 4,
+          "different": 14
+        },
+        "early_commit_at_first_difference": 0,
+        "encoded": 14,
+        "failed_opcode_edits": {
+          "extra_ops_emitted": 6,
+          "original_ops_omitted": 148,
+          "original_ops_replaced": 4
+        },
+        "failures_with_excess_adjacent_duplicate_commands": 0,
+        "first_failed_field": {
+          "register": 14
+        },
+        "first_failed_symbol_median": 13.0,
+        "first_failed_transition": {
+          "register->register": 14
+        },
+        "intervention": {},
+        "median_reference_fraction_before_failed_divergence": 0.11607142857142858,
+        "modes": {
+          "invalid_program": 4,
+          "wrong_behavior": 14
+        },
+        "n": 18,
+        "passed": 0,
+        "rescued_first_field": {},
+        "truncation_stop": 0
+      },
+      "test": {
+        "comparison": {
+          "different": 3,
+          "exact": 27
+        },
+        "early_commit_at_first_difference": 0,
+        "encoded": 30,
+        "failed_opcode_edits": {
+          "extra_ops_emitted": 12
+        },
+        "failures_with_excess_adjacent_duplicate_commands": 0,
+        "first_failed_field": {
+          "operation": 3
+        },
+        "first_failed_symbol_median": 94,
+        "first_failed_transition": {
+          "operation->operation": 3
+        },
+        "intervention": {},
+        "median_reference_fraction_before_failed_divergence": 0.6861313868613139,
+        "modes": {
+          "pass": 27,
+          "wrong_behavior": 3
+        },
+        "n": 30,
+        "passed": 27,
+        "rescued_first_field": {},
+        "truncation_stop": 0
+      },
+      "validation": {
+        "comparison": {
+          "different": 1,
+          "exact": 38
+        },
+        "early_commit_at_first_difference": 0,
+        "encoded": 39,
+        "failed_opcode_edits": {
+          "extra_ops_emitted": 2
+        },
+        "failures_with_excess_adjacent_duplicate_commands": 0,
+        "first_failed_field": {
+          "operation": 1
+        },
+        "first_failed_symbol_median": 84,
+        "first_failed_transition": {
+          "operation->operation": 1
+        },
+        "intervention": {},
+        "median_reference_fraction_before_failed_divergence": 0.6614173228346457,
+        "modes": {
+          "pass": 38,
+          "wrong_behavior": 1
+        },
+        "n": 39,
+        "passed": 38,
+        "rescued_first_field": {},
+        "truncation_stop": 0
+      }
+    },
+    "views700-native": {
+      "held_out_family": {
+        "comparison": {
+          "different": 18
+        },
+        "early_commit_at_first_difference": 0,
+        "encoded": 18,
+        "failed_opcode_edits": {
+          "extra_ops_emitted": 27,
+          "original_ops_omitted": 188,
+          "original_ops_replaced": 31
+        },
+        "failures_with_excess_adjacent_duplicate_commands": 1,
+        "first_failed_field": {
+          "register": 18
+        },
+        "first_failed_symbol_median": 13.0,
+        "first_failed_transition": {
+          "register->register": 18
+        },
+        "intervention": {
+          "runtime_fault": 17,
+          "wrong_behavior": 1
+        },
+        "median_reference_fraction_before_failed_divergence": 0.11555783817951959,
+        "modes": {
+          "runtime_fault": 17,
+          "wrong_behavior": 1
+        },
+        "n": 18,
+        "passed": 0,
+        "rescued_first_field": {},
+        "truncation_stop": 0
+      },
+      "test": {
+        "comparison": {
+          "different": 6,
+          "exact": 24
+        },
+        "early_commit_at_first_difference": 0,
+        "encoded": 30,
+        "failed_opcode_edits": {
+          "extra_ops_emitted": 7
+        },
+        "failures_with_excess_adjacent_duplicate_commands": 0,
+        "first_failed_field": {
+          "memory_width": 3,
+          "operation": 3
+        },
+        "first_failed_symbol_median": 54.5,
+        "first_failed_transition": {
+          "memory_width->register": 3,
+          "operation->operation": 3
+        },
+        "intervention": {
+          "wrong_behavior": 3
+        },
+        "median_reference_fraction_before_failed_divergence": 0.5069402895775996,
+        "modes": {
+          "pass": 24,
+          "wrong_behavior": 6
+        },
+        "n": 30,
+        "passed": 24,
+        "rescued_first_field": {},
+        "truncation_stop": 0
+      },
+      "validation": {
+        "comparison": {
+          "different": 6,
+          "exact": 33
+        },
+        "early_commit_at_first_difference": 0,
+        "encoded": 39,
+        "failed_opcode_edits": {
+          "extra_ops_emitted": 10
+        },
+        "failures_with_excess_adjacent_duplicate_commands": 0,
+        "first_failed_field": {
+          "operation": 6
+        },
+        "first_failed_symbol_median": 58.5,
+        "first_failed_transition": {
+          "operation->operation": 6
+        },
+        "intervention": {
+          "wrong_behavior": 4
+        },
+        "median_reference_fraction_before_failed_divergence": 0.5274299728927327,
+        "modes": {
+          "pass": 33,
+          "wrong_behavior": 6
+        },
+        "n": 39,
+        "passed": 33,
+        "rescued_first_field": {},
+        "truncation_stop": 0
+      }
+    },
+    "zero-shot": {
+      "held_out_family": {
+        "comparison": {
+          "assembly_unconvertible": 18
+        },
+        "early_commit_at_first_difference": 0,
+        "encoded": 0,
+        "failed_opcode_edits": {},
+        "failures_with_excess_adjacent_duplicate_commands": 0,
+        "first_failed_field": {},
+        "first_failed_symbol_median": null,
+        "first_failed_transition": {},
+        "intervention": {},
+        "median_reference_fraction_before_failed_divergence": null,
+        "modes": {
+          "length": 18
+        },
+        "n": 18,
+        "passed": 0,
+        "rescued_first_field": {},
+        "truncation_stop": 18
+      },
+      "test": {
+        "comparison": {
+          "assembly_unconvertible": 30
+        },
+        "early_commit_at_first_difference": 0,
+        "encoded": 0,
+        "failed_opcode_edits": {},
+        "failures_with_excess_adjacent_duplicate_commands": 0,
+        "first_failed_field": {},
+        "first_failed_symbol_median": null,
+        "first_failed_transition": {},
+        "intervention": {},
+        "median_reference_fraction_before_failed_divergence": null,
+        "modes": {
+          "length": 30
+        },
+        "n": 30,
+        "passed": 0,
+        "rescued_first_field": {},
+        "truncation_stop": 30
+      },
+      "validation": {
+        "comparison": {
+          "assembly_unconvertible": 39
+        },
+        "early_commit_at_first_difference": 0,
+        "encoded": 0,
+        "failed_opcode_edits": {},
+        "failures_with_excess_adjacent_duplicate_commands": 0,
+        "first_failed_field": {},
+        "first_failed_symbol_median": null,
+        "first_failed_transition": {},
+        "intervention": {},
+        "median_reference_fraction_before_failed_divergence": null,
+        "modes": {
+          "length": 39
+        },
+        "n": 39,
+        "passed": 0,
+        "rescued_first_field": {},
+        "truncation_stop": 39
+      }
+    },
+    "zero-shot-chat": {
+      "held_out_family": {
+        "comparison": {
+          "assembly_unconvertible": 18
+        },
+        "early_commit_at_first_difference": 0,
+        "encoded": 0,
+        "failed_opcode_edits": {},
+        "failures_with_excess_adjacent_duplicate_commands": 0,
+        "first_failed_field": {},
+        "first_failed_symbol_median": null,
+        "first_failed_transition": {},
+        "intervention": {},
+        "median_reference_fraction_before_failed_divergence": null,
+        "modes": {
+          "length": 18
+        },
+        "n": 18,
+        "passed": 0,
+        "rescued_first_field": {},
+        "truncation_stop": 18
+      },
+      "test": {
+        "comparison": {
+          "assembly_unconvertible": 17,
+          "different": 13
+        },
+        "early_commit_at_first_difference": 0,
+        "encoded": 12,
+        "failed_opcode_edits": {
+          "extra_ops_emitted": 11,
+          "original_ops_omitted": 155,
+          "original_ops_replaced": 11
+        },
+        "failures_with_excess_adjacent_duplicate_commands": 0,
+        "first_failed_field": {
+          "operation": 13
+        },
+        "first_failed_symbol_median": 2,
+        "first_failed_transition": {
+          "operation->operation": 13
+        },
+        "intervention": {},
+        "median_reference_fraction_before_failed_divergence": 0.03278688524590164,
+        "modes": {
+          "invalid_program": 3,
+          "length": 17,
+          "wrong_behavior": 10
+        },
+        "n": 30,
+        "passed": 0,
+        "rescued_first_field": {},
+        "truncation_stop": 17
+      },
+      "validation": {
+        "comparison": {
+          "assembly_unconvertible": 12,
+          "different": 27
+        },
+        "early_commit_at_first_difference": 0,
+        "encoded": 26,
+        "failed_opcode_edits": {
+          "extra_ops_emitted": 11,
+          "original_ops_omitted": 311,
+          "original_ops_replaced": 6
+        },
+        "failures_with_excess_adjacent_duplicate_commands": 0,
+        "first_failed_field": {
+          "operation": 27
+        },
+        "first_failed_symbol_median": 2,
+        "first_failed_transition": {
+          "operation->operation": 27
+        },
+        "intervention": {},
+        "median_reference_fraction_before_failed_divergence": 0.03636363636363636,
+        "modes": {
+          "length": 14,
+          "wrong_behavior": 25
+        },
+        "n": 39,
+        "passed": 0,
+        "rescued_first_field": {},
+        "truncation_stop": 14
+      }
+    }
+  },
+  "total_attempts": 1722,
+  "training": {
+    "edit-native": {
+      "init": "semantic",
+      "loss_first_10": 3.8788893699645994,
+      "loss_last_10": 0.0004765551700984361,
+      "optimizer_steps_in_trace": 500,
+      "peak_bytes": 8896147968,
+      "seed": 42,
+      "steps": 500,
+      "target_tokens": 118858,
+      "train_rows": 324,
+      "trainable": 2217367
+    },
+    "expanded-assembly": {
+      "init": "semantic",
+      "loss_first_10": 0.9416879653930664,
+      "loss_last_10": 0.0034499662433518097,
+      "optimizer_steps_in_trace": 500,
+      "peak_bytes": 8293551616,
+      "seed": 42,
+      "steps": 500,
+      "target_tokens": 204603,
+      "train_rows": 353,
+      "trainable": 2179072
+    },
+    "expanded-native": {
+      "init": "semantic",
+      "loss_first_10": 3.8788893699645994,
+      "loss_last_10": 0.009664704994065687,
+      "optimizer_steps_in_trace": 500,
+      "peak_bytes": 7370694656,
+      "seed": 42,
+      "steps": 500,
+      "target_tokens": 136232,
+      "train_rows": 353,
+      "trainable": 2217367
+    },
+    "pilot-assembly": {
+      "init": "semantic",
+      "loss_first_10": 0.9416879653930664,
+      "loss_last_10": 0.021033995365723968,
+      "optimizer_steps_in_trace": 100,
+      "peak_bytes": 8280421888,
+      "seed": 42,
+      "steps": 100,
+      "target_tokens": 39038,
+      "train_rows": 273,
+      "trainable": 2179072
+    },
+    "pilot-native": {
+      "init": "semantic",
+      "loss_first_10": 3.8788893699645994,
+      "loss_last_10": 0.07372354231774807,
+      "optimizer_steps_in_trace": 100,
+      "peak_bytes": 7347757056,
+      "seed": 42,
+      "steps": 100,
+      "target_tokens": 25981,
+      "train_rows": 273,
+      "trainable": 2217367
+    },
+    "plain700-assembly": {
+      "init": "semantic",
+      "loss_first_10": 0.9416879653930664,
+      "loss_last_10": 0.0013701130708795972,
+      "optimizer_steps_in_trace": 700,
+      "peak_bytes": 8320944640,
+      "seed": 42,
+      "steps": 700,
+      "target_tokens": 287426,
+      "train_rows": 353,
+      "trainable": 2179072
+    },
+    "plain700-native": {
+      "init": "semantic",
+      "loss_first_10": 3.8788893699645994,
+      "loss_last_10": 0.001480219054792542,
+      "optimizer_steps_in_trace": 700,
+      "peak_bytes": 7388014592,
+      "seed": 42,
+      "steps": 700,
+      "target_tokens": 191186,
+      "train_rows": 353,
+      "trainable": 2217367
+    },
+    "random-native": {
+      "init": "random",
+      "loss_first_10": 6.232296514511108,
+      "loss_last_10": 0.24503644406795502,
+      "optimizer_steps_in_trace": 100,
+      "peak_bytes": 7347757056,
+      "seed": 42,
+      "steps": 100,
+      "target_tokens": 25981,
+      "train_rows": 273,
+      "trainable": 2217367
+    },
+    "reference-assembly-training": {
+      "init": "semantic",
+      "loss_first_10": 0.941492760181427,
+      "loss_last_10": 0.014295162167400122,
+      "optimizer_steps_in_trace": 100,
+      "peak_bytes": 10331997696,
+      "seed": 42,
+      "steps": 100,
+      "target_tokens": 39038,
+      "train_rows": 273,
+      "trainable": 2179072
+    },
+    "reference-native-training": {
+      "init": "semantic",
+      "loss_first_10": 3.883202648162842,
+      "loss_last_10": 0.07499323189258575,
+      "optimizer_steps_in_trace": 100,
+      "peak_bytes": 8865009664,
+      "seed": 42,
+      "steps": 100,
+      "target_tokens": 25981,
+      "train_rows": 273,
+      "trainable": 2217367
+    },
+    "repeat-assembly-training": {
+      "init": "semantic",
+      "loss_first_10": 0.941492760181427,
+      "loss_last_10": 0.014295162167400122,
+      "optimizer_steps_in_trace": 100,
+      "peak_bytes": 10331997696,
+      "seed": 42,
+      "steps": 100,
+      "target_tokens": 39038,
+      "train_rows": 273,
+      "trainable": 2179072
+    },
+    "repeat-native-training": {
+      "init": "semantic",
+      "loss_first_10": 3.883202648162842,
+      "loss_last_10": 0.07499323189258575,
+      "optimizer_steps_in_trace": 100,
+      "peak_bytes": 8865009664,
+      "seed": 42,
+      "steps": 100,
+      "target_tokens": 25981,
+      "train_rows": 273,
+      "trainable": 2217367
+    },
+    "step400-assembly": {
+      "init": "semantic",
+      "loss_first_10": 0.9416879653930664,
+      "loss_last_10": 0.0005766234156908467,
+      "optimizer_steps_in_trace": 400,
+      "peak_bytes": 8293900288,
+      "seed": 42,
+      "steps": 400,
+      "target_tokens": 162381,
+      "train_rows": 273,
+      "trainable": 2179072
+    },
+    "step400-native": {
+      "init": "semantic",
+      "loss_first_10": 3.8788893699645994,
+      "loss_last_10": 0.010402171942405402,
+      "optimizer_steps_in_trace": 400,
+      "peak_bytes": 7347757056,
+      "seed": 42,
+      "steps": 400,
+      "target_tokens": 108169,
+      "train_rows": 273,
+      "trainable": 2217367
+    },
+    "step500-control": {
+      "init": "semantic",
+      "loss_first_10": 3.8788893699645994,
+      "loss_last_10": 0.003754336922429502,
+      "optimizer_steps_in_trace": 500,
+      "peak_bytes": 7370694656,
+      "seed": 42,
+      "steps": 500,
+      "target_tokens": 136412,
+      "train_rows": 273,
+      "trainable": 2217367
+    },
+    "step500-replay": {
+      "init": "semantic",
+      "loss_first_10": 3.8788893699645994,
+      "loss_last_10": 0.0025222827243851498,
+      "optimizer_steps_in_trace": 500,
+      "peak_bytes": 7370694656,
+      "seed": 42,
+      "steps": 500,
+      "target_tokens": 137762,
+      "train_rows": 273,
+      "trainable": 2217367
+    },
+    "views700-assembly": {
+      "init": "semantic",
+      "loss_first_10": 0.9416879653930664,
+      "loss_last_10": 0.0031201541103655474,
+      "optimizer_steps_in_trace": 700,
+      "peak_bytes": 8815108608,
+      "seed": 42,
+      "steps": 700,
+      "target_tokens": 287762,
+      "train_rows": 706,
+      "trainable": 2179072
+    },
+    "views700-native": {
+      "init": "semantic",
+      "loss_first_10": 3.8788893699645994,
+      "loss_last_10": 0.0105070379038807,
+      "optimizer_steps_in_trace": 700,
+      "peak_bytes": 7888922624,
+      "seed": 42,
+      "steps": 700,
+      "target_tokens": 191451,
+      "train_rows": 706,
+      "trainable": 2217367
+    }
+  }
+}

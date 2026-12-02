@@ -1,0 +1,21 @@
+{
+  "rows": 96,
+  "families": {
+    "practice_channels": 24,
+    "practice_accumulate": 24,
+    "practice_sample_change": 24,
+    "practice_compare": 24
+  },
+  "unique_machine_images": 96,
+  "unique_finite_behavior_signatures": 96,
+  "verified_frames_per_encoder": 1248,
+  "blank_control_false_positives": 0,
+  "dataset_sha256": "21813cd3d761b9f3a1b9997c13775e5e2697095e9d817dd24604754f9f08d31c",
+  "groups": [
+    "practice.accumulate",
+    "practice.channels",
+    "practice.compare",
+    "practice.sample_change"
+  ],
+  "split": "train"
+}
