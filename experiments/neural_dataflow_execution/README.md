@@ -168,3 +168,7 @@ This is a small templated algorithm-control benchmark with explicit component
 and ABI tokens, not open-ended programming or evidence of foundation-model
 algorithmic understanding. The original Reflex architecture and Experiments 1–5
 are not modified.
+
+## Replay the preserved study
+
+Run `bash experiments/neural_dataflow_execution/reproduce.sh --replay` from the repository root in tmux, with `PY` set to an interpreter containing the study dependencies. This verifies the research archive, runs the test suite, and checks that the reconstructed metrics and oracle summary are byte-identical to the checked-out commit. The normal invocation runs the training workflow; set `SEEDS="0 1 2"` to specify its seed list. [Archive recovery](../../research-archive/README.md)
