@@ -4,7 +4,6 @@ import json
 from pathlib import Path
 import subprocess
 import sys
-import tempfile
 
 V3=Path(__file__).resolve().parents[1]
 V2=V3.parent/"native_modality_v2"
@@ -51,7 +50,9 @@ def main(a):
     for item in old["attempts"]:
         first,last=prior/item["id"],a.out/"demo"/item["id"]
         left,right=obj(first/"generation.json"),obj(last/"generation.json")
-        if left.get("generation",{}).get("ids")!=right.get("generation",{}).get("ids"):raise ValueError("program IDs differ")
+        generated=left.get("generation",{}).get("ids")
+        if generated is None or generated!=right.get("generation",{}).get("ids"):
+            raise ValueError(f"{item['id']}: missing or different clean output IDs")
         for filename in ("program.rabi","program.bin","patched.rabi","before.png","after.png"):
             if (first/filename).is_file() or (last/filename).is_file():
                 if (first/filename).read_bytes()!=(last/filename).read_bytes():raise ValueError(f"{item['id']}: {filename} differs")

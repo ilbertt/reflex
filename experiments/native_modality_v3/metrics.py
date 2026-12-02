@@ -221,8 +221,8 @@ def historical(results, prior):
 
 def demos(results):
     output = {}
-    for phase in ("primary","enriched"):
-        directory=results/"demos"/phase
+    for phase,directory in (("primary",results/"demos/primary"),("enriched",results/"demos/enriched"),
+                            ("fresh_wording",results/"wording-demo")):
         summary=next((directory/file for file in ("summary.json","report.json") if (directory/file).exists()),None)
         if summary is None:
             continue
@@ -335,6 +335,14 @@ def aggregate(results, prior=None, strict=False):
             meets_exact_and_destination_rule=100*new["exact"]>=95*new["n"] and new["destination_correct"]>=old["destination_correct"])
     analysis["binding_training"]=optional(results,"binding/training.json")
     analysis["demos"]=demos(results)
+    analysis["binding_handwritten"]=optional(results,"binding-challenge/metrics.json")
+    analysis["binding_cpu_repeat"]=optional(results,"reproduction/cpu-binding.json")
+    analysis["coverage_diagnostic"]=optional(results,"coverage/metrics.json")
+    analysis["coverage_eligibility"]=optional(results,"coverage/eligibility.json")
+    stress=optional(results,"generalization-audit.json")
+    if stress:analysis["generalization_audit"]={k:v for k,v in stress.items() if k!="checks"}
+    analysis["export_verification"]=optional(results,"reproduction/exports.json")
+    analysis["deterministic_repeat"]=optional(results,"reproduction/determinism.json")
     analysis["infrastructure"]=optional(results,"infrastructure.json")
     return analysis
 

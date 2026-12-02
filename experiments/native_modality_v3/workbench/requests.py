@@ -1,6 +1,5 @@
 """Fixed ordinary-language workbench requests. Existing task laws only score results after generation."""
 import argparse
-import hashlib
 import json
 from pathlib import Path
 
