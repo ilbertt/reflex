@@ -27,7 +27,7 @@ def replay(records,corpus):
     from PIL import Image
     summary=json.loads((records/"summary.json").read_text())
     rows={r["id"]:r for r in map(json.loads,corpus.read_text().splitlines()) if r["id"].startswith("wb.")}
-    accepted=resumed=edits=screens=patches=0
+    accepted=resumed=edits=screens=patches=animation_frames=0
     with tempfile.TemporaryDirectory() as tmp:
         desk=Workbench(tmp)
         for out in summary["attempts"]:
@@ -41,7 +41,7 @@ def replay(records,corpus):
             must("raw" not in output and "source" not in output and all(type(x) is int for x in output["ids"]),task)
             if output["stop_reason"]!="commit":
                 must(not gen["installed"] and not out["creation"],task);continue
-            installed=kernel_adapter.install(desk.store,output["ids"],initial=initial_memory(5,7,65536),grant=(0,16))
+            installed=kernel_adapter.install(desk.store,output["ids"],initial=initial_memory(gen.get("initial_a",5),gen.get("initial_b",7),gen["capacity"]),grant=(0,16))
             must((installed.status==Status.OK)==gen["installed"],task)
             if installed.status!=Status.OK:continue
             desk.ticket=TICKET.pack(installed.program,installed.body)
@@ -54,6 +54,14 @@ def replay(records,corpus):
             if not out["creation"]:continue
             accepted+=1
             volume=None
+            gif_path=folder/"drawing.gif"
+            if gif_path.is_file():
+                from PIL import ImageSequence
+                with Image.open(gif_path) as gif:
+                    animation=[frame.convert("RGB").tobytes() for frame in ImageSequence.Iterator(gif)]
+            else:
+                animation=[]
+            frame_index=0
             for event in report.get("journal",[]):
                 op=event["op"]
                 if op=="volume_mount":
@@ -64,6 +72,11 @@ def replay(records,corpus):
                 elif op=="event":
                     old=event["observation"]
                     observed=desk.event(old["keys"],old["x"],old["y"],old["char"])
+                    if animation:
+                        rgb=Image.frombytes("RGB",(160,120),desk.read(2,0,76800),"raw","BGRX")
+                        must(frame_index<len(animation) and animation[frame_index]==rgb.tobytes(),"drawing recording")
+                        frame_index+=1
+                        animation_frames+=1
                     if volume is not None:
                         ver,data=desk.volume_snapshot(volume)
                         must(ver==old["volume_revision"] and sha(data)==old["volume_sha256"],"volume replay")
@@ -95,6 +108,7 @@ def replay(records,corpus):
                     compare_fields(now,event["receipt"],("ok","applied","status"))
                 elif op=="rollback":desk.request(Op.ROLLBACK,version=desk.request(Op.OBSERVE).version)
                 else:raise ValueError(f"unknown journal operation {op}")
+            must(frame_index==len(animation),"recording length")
             resumed+=int(out["model_free"])
             p=report.get("executable_modification")
             if p and p["applied"]:
@@ -116,7 +130,7 @@ def replay(records,corpus):
                 else:must((folder/"patched.rabi").read_bytes()==new,"patched image")
                 patches+=1
     return dict(attempts=len(summary["attempts"]),verified_programs=accepted,verified_resumed_traces=resumed,
-                verified_edits=edits,verified_screenshots=screens,verified_applied_blocks=patches)
+                verified_edits=edits,verified_screenshots=screens,verified_applied_blocks=patches,verified_animation_frames=animation_frames)
 
 
 if __name__=="__main__":

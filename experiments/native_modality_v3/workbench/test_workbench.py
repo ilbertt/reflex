@@ -1,9 +1,7 @@
-import importlib.util
 import json
 from pathlib import Path
 import struct
 import sys
-import tempfile
 from unittest.mock import patch
 
 import pytest
@@ -90,6 +88,7 @@ def test_full_reference_fixture_replay(tmp_path,records):
     score=replay(args.out,rows_file)
     assert score["verified_programs"]==3 and score["verified_resumed_traces"]==3
     assert score["verified_applied_blocks"]==1 and score["verified_screenshots"]==6
+    assert score["verified_animation_frames"]==48
 
 
 def test_glyph_lookup_is_available_to_numerical_guest(tmp_path):
@@ -108,7 +107,7 @@ def test_typed_edit_journal_and_stale_rejection(tmp_path,records):
     from types import SimpleNamespace
     from binding.runtime import Action,COMMIT,FIELD,INTEGER,Packet
     from edit_control import Edit,READ,PREFIX
-    from workbench.demo import play
+    from workbench.demo import play,example_inputs
     from workbench.runtime import json_file
     rows_file=tmp_path/"rows.jsonl"
     rows_file.write_text("".join(json.dumps(r)+"\n" for r in records))
@@ -119,9 +118,10 @@ def test_typed_edit_journal_and_stale_rejection(tmp_path,records):
             return Packet(scope.nonce,(int(Action.SET),FIELD,INTEGER,COMMIT))
     desk=Workbench(tmp_path/"desk")
     folder=tmp_path/"journal"/row["id"]
-    app=desk.create(model,row["prompt"],folder,a=5,b=7)
+    a,b=example_inputs(row)
+    app=desk.create(model,row["prompt"],folder,a=a,b=b)
     result=play(desk,row,app,folder,NumericPacketFixture(),model)
-    assert result["inspection"]["after"]==5
+    assert result["inspection"]["after"]==a
     assert result["modification_success"] and not result["stale_retry"]["applied"]
     assert result["canvas_preserved"] and result["resumed_model_free"]
     result["behavior"]=verify(row,bytes.fromhex(row["code_hex"]),hidden=True,seed=240617)

@@ -153,7 +153,7 @@ class Workbench(Session):
         folder=Path(folder)
         folder.mkdir(parents=True,exist_ok=True)
         if any(folder.iterdir()):raise ValueError("creation needs a fresh attempt directory")
-        log=dict(prompt=prompt,source="fresh_native_model",installed=False,capacity=capacity)
+        log=dict(prompt=prompt,source="fresh_native_model",installed=False,capacity=capacity,initial_a=a,initial_b=b)
         try:
             with no_text(engine) as disabled:
                 with forward_counter(engine) as calls:

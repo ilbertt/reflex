@@ -18,13 +18,20 @@ REQUESTS = ("wb.calculator.double_sum.0","wb.drawing.subtract.0","wb.files.excha
             "wb.calculator.product.0","wb.drawing.paint.0","wb.files.rename.1")
 
 
+def example_inputs(row):
+    # The drawing probe uses visible blue ink. These are operator inputs to a
+    # fresh program, separate from the independently randomized verifier.
+    return (0x2189cc,7) if row["oracle"]["category"]=="drawing" else (5,7)
+
+
 def play(desk,row,app,folder,binder,reader):
     """Compare every committed frame to a separate specification, including after restart."""
-    state=bytearray(initial_memory(5,7,65536))
+    state=bytearray(initial_memory(*example_inputs(row),65536))
     pixels=bytearray(76800)
     spec=row["oracle"]
     report=dict(frames=[],journal=[],model_edits=[],resumed_model_free=False)
     volume=None
+    recording=[]
     if spec["category"]=="files":
         volume=desk.allocate_volume(1024)
         mount=desk.mount_volume(volume,128)
@@ -34,7 +41,9 @@ def play(desk,row,app,folder,binder,reader):
             command=[sys.executable,str(paths.HERE/"console.py"),"--root",str(desk.root),
                      "--resume",str(app),"--event",*map(str,(key,x,y,char))]
             reply=json.loads(subprocess.check_output(command,text=True))
-            assert reply["model_loaded"] is False
+            if reply["model_loaded"] or reply["neural_modules"]:
+                raise RuntimeError("fresh resume process loaded a neural module")
+            report["resume_neural_modules"]=reply["neural_modules"]
             obs=reply["event"]
             report["resumed_model_free"]=True
         else:obs=desk.event(key,x,y,char)
@@ -46,6 +55,9 @@ def play(desk,row,app,folder,binder,reader):
             v,data=desk.volume_snapshot(volume)
             if data!=state[128:1152]:raise ValueError("published volume bytes differ from guest state law")
             obs.update(volume_revision=v,volume_sha256=sha(data))
+        if spec["category"]=="drawing":
+            from PIL import Image
+            recording.append(Image.frombytes("RGB",(160,120),desk.read(2,0,76800),"raw","BGRX"))
         report["frames"].append(obs)
         report["journal"].append(dict(op="event",observation=obs))
     def human_input(a,b):
@@ -60,6 +72,8 @@ def play(desk,row,app,folder,binder,reader):
         human_input(int.from_bytes(b"LIST","little"),34)
         event(16,1,0)
         event(0,0,0)
+    elif spec["category"]=="drawing":
+        for i in range(24):event(16,42+i,54+abs(12-i))
     else:
         for i in range(3):event(16,12+i,10)
     desk.picture(folder/"before.png")
@@ -109,11 +123,17 @@ def play(desk,row,app,folder,binder,reader):
         report["volume_persisted_after_restart"]=True
         report["directory"]=[dict(name=word(state,spec["base"]+8*i),contents=word(state,spec["base"]+8*i+4))
                              for i in range(spec["n"])]
+    elif spec["category"]=="drawing":
+        for i in range(24):
+            event(16,66+i,54+abs(12-i),resume=i==0)
     else:
         event(16,15,10,resume=True)
         event(16,16,10)
     desk.picture(folder/"after.png")
     report["journal"].append(dict(op="snapshot",file="after.png"))
+    if recording:
+        recording[0].save(folder/"drawing.gif",save_all=True,append_images=recording[1:],
+                          duration=80,loop=0,disposal=1)
     report.update(final_frame_verified=True,final_word_a=word(state,0),final_word_b=word(state,4))
     return report
 
@@ -141,7 +161,8 @@ def run(args):
             result=dict(id=task,split=row["split"],prompt=row["prompt"],fresh_generation=True,
                         category=row["oracle"]["category"],creation_success=False)
             try:
-                app=desk.create(engine,row["prompt"],dest,a=5,b=7,max_tokens=args.max_tokens)
+                a,b=example_inputs(row)
+                app=desk.create(engine,row["prompt"],dest,a=a,b=b,max_tokens=args.max_tokens)
                 image=(dest/"program.bin").read_bytes()
                 check=verify(row,image,hidden=True,seed=240617)
                 result["behavior"]=check

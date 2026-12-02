@@ -25,7 +25,9 @@ def main():
     desk=Workbench(a.root)
     if a.resume:desk.open(a.resume)
     if a.event is not None:
-        print(json.dumps(dict(model_loaded=False,event=desk.event(*a.event))))
+        event=desk.event(*a.event)
+        neural_modules=[m for m in ("torch","modeling","transformers","binding.selector") if m in sys.modules]
+        print(json.dumps(dict(model_loaded=bool(neural_modules),neural_modules=neural_modules,event=event)))
         return
     model=binder=reader=observation=None
     print("new REQUEST | apps | open ID | input A B | event KEYS X Y [ASCII] | inspect | "
