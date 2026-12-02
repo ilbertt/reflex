@@ -5,7 +5,6 @@ import json
 from pathlib import Path
 import shutil
 import tarfile
-import tempfile
 
 V3=Path(__file__).resolve().parents[1]
 ROOT=V3.parents[1]
@@ -17,6 +16,7 @@ def main(dest):
     obj=dest/"objects";obj.mkdir(parents=True)
     pack=dest/"native_modality_v3.tar.gz";paths={}
     sources=sorted(p for p in (V3/"results").rglob("*.jsonl") if p.is_file())
+    sources.extend(V3/".runs"/name for name in ("fresh.jsonl","workbench.jsonl","combined.jsonl"))
     if not sources:raise ValueError("missing raw results")
     for p in sources:
         name=str(p.relative_to(ROOT))
