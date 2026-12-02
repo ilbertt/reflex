@@ -1,0 +1,148 @@
+{
+  "adapter_checkpoint_sha256": "da8d8cffff2cb0e71c555c0bbe0f8c0a2e8fd608a9ce3e52423d8cd4eb3c983a",
+  "base_vocab": 151936,
+  "batch_size": 4,
+  "corpus_sha256": "5a54e2b09003d9cb056e4608fe82d2a8055b2af883a256cb880912ec0b0684da",
+  "deterministic": true,
+  "gpu": "NVIDIA RTX A5000",
+  "hidden_size": 1536,
+  "layers": 28,
+  "learning_curve": [
+    {
+      "loss": 0.11700402945280075,
+      "step": 50,
+      "target_tokens": 440
+    },
+    {
+      "loss": 0.025751540437340736,
+      "step": 100,
+      "target_tokens": 326
+    },
+    {
+      "loss": 0.010977870784699917,
+      "step": 150,
+      "target_tokens": 289
+    },
+    {
+      "loss": 0.0033223130740225315,
+      "step": 200,
+      "target_tokens": 363
+    },
+    {
+      "loss": 0.015336675569415092,
+      "step": 250,
+      "target_tokens": 451
+    },
+    {
+      "loss": 0.002565088216215372,
+      "step": 300,
+      "target_tokens": 586
+    },
+    {
+      "loss": 0.002672899980098009,
+      "step": 350,
+      "target_tokens": 422
+    },
+    {
+      "loss": 0.04308047145605087,
+      "step": 400,
+      "target_tokens": 452
+    },
+    {
+      "loss": 0.0062250797636806965,
+      "step": 450,
+      "target_tokens": 370
+    },
+    {
+      "loss": 0.0020989058539271355,
+      "step": 500,
+      "target_tokens": 391
+    },
+    {
+      "loss": 0.00048303298535756767,
+      "step": 550,
+      "target_tokens": 259
+    },
+    {
+      "loss": 0.0010643445421010256,
+      "step": 600,
+      "target_tokens": 462
+    },
+    {
+      "loss": 0.00019030299154110253,
+      "step": 650,
+      "target_tokens": 468
+    },
+    {
+      "loss": 0.0008007925353012979,
+      "step": 700,
+      "target_tokens": 362
+    },
+    {
+      "loss": 0.00013912386202719063,
+      "step": 750,
+      "target_tokens": 329
+    },
+    {
+      "loss": 0.00012486428022384644,
+      "step": 800,
+      "target_tokens": 431
+    },
+    {
+      "loss": 0.00014363290392793715,
+      "step": 850,
+      "target_tokens": 368
+    },
+    {
+      "loss": 0.0008476766524836421,
+      "step": 900,
+      "target_tokens": 449
+    },
+    {
+      "loss": 0.0010060191852971911,
+      "step": 950,
+      "target_tokens": 384
+    },
+    {
+      "loss": 0.0008576264954172075,
+      "step": 1000,
+      "target_tokens": 288
+    }
+  ],
+  "lr": 0.0003,
+  "method": "assembly",
+  "model_type": "qwen2",
+  "numerical_controls": {
+    "BEGIN": 152740,
+    "EOS": 152742,
+    "PAD": 152741
+  },
+  "padded_input_tokens": 1703776,
+  "peak_cuda_bytes": 10350412288,
+  "replay_rows": 0,
+  "replay_sha256": null,
+  "resume_step": 0,
+  "row_lr": 0.003,
+  "seed": 137,
+  "settings": {
+    "alpha": 16,
+    "arm": "assembly",
+    "init": "semantic",
+    "rank": 8,
+    "row_rank": 16,
+    "seed": 137
+  },
+  "steps": 1000,
+  "target_tokens_per_s": 1266.2617547390878,
+  "target_tokens_total": 382336,
+  "torch": "2.8.0+cu128",
+  "trainable_parameters": 2179072,
+  "training_rows": 632,
+  "training_s": 301.9407311079849,
+  "transfer_rows": 0,
+  "transfer_sha256": null,
+  "validation_losses": {
+    "1000": 0.24265909144907735,
+    "600": 0.25536474602806236
+  }
+}
