@@ -94,6 +94,14 @@ def no_text(engine):
         yield disabled
 
 
+def observed_block_input(engine, words):
+    """The numerical source block precedes the normal text and native response boundary."""
+    from modeling import BEGIN
+    original = engine.prompt_ids
+    return patch.object(engine,"prompt_ids",lambda text:
+                        [engine.vocab+BEGIN,*[engine.vocab+w for w in words]]+original(text))
+
+
 def load_engine(backbone,adapter):
     if not backbone or not adapter:raise ValueError("fresh creation requires --backbone and --adapter")
     from modeling import load_for_inference
@@ -192,20 +200,17 @@ class Workbench(Session):
     def patch_program(self,engine,handle,request,*,max_tokens=384):
         """Generate a candidate and splice only the block named by the caller."""
         from evaluation.run import forward_counter
-        from modeling import BEGIN
         from native_path import wire
         before=self.request(Op.OBSERVE)
         if not 1<=handle<=wire.MAX_BLOCK:raise ValueError("invalid block handle")
         current=self.request(Op.GET_BLOCK,struct.pack("<H",handle),before.version).body
         observed=list(struct.unpack("<"+"H"*(len(current)//2),current))
         if len(observed)>512:raise ValueError("block exceeds the observed-prefix budget")
-        orig=engine.prompt_ids
         receipt=dict(kind="fresh_native_model_block",handle=handle,request=request,applied=False,
                      prior_version=before.version,observed_block_ids=observed)
         try:
             with no_text(engine),forward_counter(engine) as calls:
-                with patch.object(engine,"prompt_ids",lambda text:
-                                  [engine.vocab+BEGIN,*[engine.vocab+w for w in observed]]+orig(text)):
+                with observed_block_input(engine,observed):
                     generated,=engine.generate([request],max_tokens,constrained=True)
                 receipt.update(generation=generated,forward_calls=calls[0])
                 if ("source" in generated or "raw" in generated or generated["stop_reason"]!="commit"

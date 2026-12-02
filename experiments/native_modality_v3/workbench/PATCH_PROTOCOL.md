@@ -9,3 +9,17 @@ This single-seed supplementary test is frozen before training a patch adapter or
 5. Separately install a **fresh model generation** for the familiar product calculator and request the withheld change to sum. The creation model is declared by the lead and recorded separately from the trained patcher. Verify creation, mutate the running application through the model-generated replacement block, and test the actual resumed formula. A failed fresh creation ends the live attempt. Never install a fixture into this path.
 
 The paired comparison measures observed-block adaptation plus extra training. Two source layouts share the same relative instruction. A single correct result cannot establish that the model used its observed source causally. Both the baseline and adapted model receive identical observations and requests.
+
+## Reproduction
+
+From the v3 directory on the prepared GPU, supply the already selected bundled primary adapter. The optional creator argument identifies a separately declared creation adapter used only for the fresh product installation; the default is the original selected primary adapter.
+
+```bash
+python workbench/patch_study.py run --backbone /tmp/reflex-v1/qwen \
+  --corpus .runs/combined.jsonl --adapter /path/to/selected.safetensors \
+  --out results/patch-study --export adapters/observed-block-42.safetensors \
+  --checkpoint-dir /tmp/reflex-v3/observed-block-42
+python workbench/patch_study.py replay --corpus .runs/combined.jsonl --out results/patch-study
+```
+
+All output locations must be fresh. The training trace records sampler choices, target token counts, elapsed optimization time and GPU peak memory. Baseline/adapted directories each store eight measured requests, actual outputs, kernel observations and applied/rolled-back results. The live directory records the separate creation, actual returned values, screenshots, and a model-free continuation on verified patch success. The replay command performs no neural inference and supplies each archived numerical stream to a disposable kernel. Only the two formally labelled benchmark arms use offline reference source programs.

@@ -147,11 +147,11 @@ def play(desk,row,app,folder,binder,reader,report=None):
     return report
 
 
-def attempt_formula(desk, engine, target, dest, result, max_tokens):
+def attempt_formula(desk, engine, target, dest, result, max_tokens, *, handle=1, request=None):
     """Keep the original attempt in the denominator even if generation or validation raises."""
     receipt = dict(attempted=True, applied=False, rolled_back=False, success=False,
-                   state_preserved=None, behavior=None, handle=1, target_id=target["id"],
-                   request=target["prompt"])
+                   state_preserved=None, behavior=None, handle=handle, target_id=target["id"],
+                   request=request if request is not None else target["prompt"])
     result["executable_modification"] = receipt
     json_file(dest/"verification.json",result)
     before = None
@@ -159,12 +159,12 @@ def attempt_formula(desk, engine, target, dest, result, max_tokens):
     try:
         before = desk.read(1,0,65536),desk.read(2,0,76800)
         original = (dest/"program.rabi").read_bytes()
-        receipt.update(desk.patch_program(engine,1,target["prompt"],max_tokens=max_tokens))
+        receipt.update(desk.patch_program(engine,handle,receipt["request"],max_tokens=max_tokens))
         if not receipt["applied"]:
             return
         block = bytes.fromhex(receipt["replacement_hex"])
-        stream = wire.replace_block(original,1,block)
-        actual = desk.request(Op.GET_BLOCK,struct.pack("<H",1),receipt["version"]).body
+        stream = wire.replace_block(original,handle,block)
+        actual = desk.request(Op.GET_BLOCK,struct.pack("<H",handle),receipt["version"]).body
         if actual != block:
             raise ValueError("installed block differs from the proposed block")
         receipt["state_preserved"] = before == (desk.read(1,0,65536),desk.read(2,0,76800))
@@ -189,8 +189,8 @@ def attempt_formula(desk, engine, target, dest, result, max_tokens):
             try:
                 desk.request(Op.ROLLBACK,version=revision)
                 receipt["rolled_back"] = True
-                restored = desk.request(Op.GET_BLOCK,struct.pack("<H",1)).body
-                if (restored != wire.split_blocks(original)[1] or
+                restored = desk.request(Op.GET_BLOCK,struct.pack("<H",handle)).body
+                if (restored != wire.split_blocks(original)[handle] or
                         before != (desk.read(1,0,65536),desk.read(2,0,76800))):
                     raise ValueError("original block or state did not survive rollback")
             except Exception as rollback_error:
