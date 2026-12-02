@@ -76,8 +76,13 @@ def main():
                 median_generation_ms=statistics.median(x['generation_wall_ns']/1e6 for x in r),
                 median_prompt_to_executable_ms=statistics.median(x['prompt_to_executable_ns']/1e6 for x in linked),
                 median_construction_ms=statistics.median(x['construction_wall_ns']/1e6 for x in linked))
+    if (result/'retention.json').exists():
+        info['language_retention']={name:{k:arm[k] for k in ('correct','total','ties','mean_margin')}
+                                   for name,arm in doc(result/'retention.json')['arms'].items()}
     for k,path in [('edit','edit-heldout.summary.json'),('replay','feedback-replay.summary.json'),
-                   ('infrastructure','infrastructure.json'),('live_demo','demo/verification.json')]:
+                   ('preference','preference/preference.json'),('challenge_stress','challenge-stress.json'),
+                   ('clean_pilots','reproduction/pilot-comparison.json'),('infrastructure','infrastructure.json'),
+                   ('live_demo','demo/verification.json'),('input_counter','human-demo/verification.json')]:
         if (result/path).exists():info[k]=doc(result/path)
     (result/'metrics.json').write_text(json.dumps(info,indent=2,sort_keys=True)+'\n')
 if __name__=='__main__':

@@ -19,6 +19,7 @@ The demonstration generates a 16×8 pattern from a systematic test request. It c
 To issue your own requests, open the terminal with a local database. By default an application grants zero editable arena bytes. The example grants the four bytes of input A. Session tickets contain local capabilities and should stay private.
 
 ```bash
+mkdir -p .runs
 python terminal.py --backbone /tmp/reflex-v1/qwen \
   --adapter adapters/native.safetensors --edit-adapter adapters/edit.safetensors \
   --db .runs/apps.sqlite --artifact-dir .runs/interactive \
@@ -26,6 +27,8 @@ python terminal.py --backbone /tmp/reflex-v1/qwen \
 ```
 
 The terminal uses the native adapter for free-form application requests. It reports generation failures. No assembly fallback is installed. Human-readable prompt processing ends at the model input. In the numerical path, Python passes integers to the linked Rust library. JSON records are diagnostics saved around the operation. [Terminal commands](TERMINAL.md) · [Wire-to-machine-code tests](NATIVE_PATH.md) · [Learned edit protocol](EDIT.md)
+
+For the independently worded input-counter demonstration, run `python human_demo.py --backbone /tmp/reflex-v1/qwen --out .runs/my-counter`. It uses the shipped 700-step adapter, issues the request afresh, resumes the application in a new process and checks the result on 192 additional frames. [Counter verification](results/human-demo/verification.json)
 
 ## Verify the experiment
 

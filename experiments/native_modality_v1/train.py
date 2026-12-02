@@ -68,11 +68,20 @@ def main():
     p.add_argument("--replay",type=Path,help="additional train-only verified examples")
     p.add_argument("--save-at",default="",help="comma-separated absolute optimizer update numbers")
     p.add_argument("--gradient-checkpointing",action="store_true")
+    p.add_argument("--deterministic",action="store_true",help="require deterministic CUDA kernels and math attention for reproducible training")
     args = p.parse_args()
     if args.steps < 1 or args.batch_size < 1 or args.max_length < 2:
         p.error("positive steps/batch size and sequence length >=2 are required")
     if min(args.rank,args.row_rank,args.alpha,args.lr,args.row_lr) <= 0:
         p.error("ranks, alpha and learning rates must be positive")
+    if args.deterministic:
+        os.environ["CUBLAS_WORKSPACE_CONFIG"]=":4096:8"
+        torch.use_deterministic_algorithms(True)
+        torch.backends.cuda.enable_flash_sdp(False)
+        torch.backends.cuda.enable_mem_efficient_sdp(False)
+        torch.backends.cuda.enable_cudnn_sdp(False)
+        torch.backends.cuda.enable_math_sdp(True)
+        torch.backends.cuda.matmul.allow_tf32=False
     saved = torch.load(_file(args.resume),map_location="cpu",weights_only=True) if args.resume else None
     if (args.out/"adapter.pt").exists() and (args.resume is None or _file(args.resume).resolve()!=(args.out/"adapter.pt").resolve()):
         p.error("destination already contains an adapter; resume it or select a fresh directory")
@@ -122,7 +131,7 @@ def main():
             "corpus_sha256":file_hash(args.corpus),"replay_sha256":file_hash(args.replay) if args.replay else None,
             "trainable_parameters":trainable,"frozen_parameters":sum(p.numel() for p in engine.parameters() if not p.requires_grad),
             "batch_size":args.batch_size,"learning_rates":[g["lr"] for g in optimizer.param_groups],
-            "gradient_checkpointing":args.gradient_checkpointing, "torch_version":str(torch.__version__),
+            "gradient_checkpointing":args.gradient_checkpointing,"deterministic":args.deterministic, "torch_version":str(torch.__version__),
             "device":str(engine.device),"gpu":torch.cuda.get_device_name() if engine.device.type=="cuda" else None,
             "preparation_s":time.monotonic()-started,"resume_step":start_step,
             "resume_path":str(args.resume) if args.resume else None}

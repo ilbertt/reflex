@@ -1,5 +1,15 @@
 # Native modality v1 progress
 
+## Paused at user request, 1 December 2026, 23:20 Europe/Rome
+
+RunPod returned HTTP 204 for deletion of `xxj1lybls0cwsa`. Post-deletion inventory confirmed zero Pods, zero network volumes and zero global volumes. Approximately 39m53s at $0.50/hour plus temporary disks gives an estimated $0.34. The per-Pod billing endpoint had no posted rows at deletion. No restart is scheduled.
+
+The five portable inference adapters and the main evidence are in local commit `a1ccb318af11` on `experiment/native-modality-v1`. All 19 original resumable optimizer checkpoints were verified against individual hashes in the local 477,378,983-byte archive `.runs/optimizer-checkpoints.tar.gz`, SHA-256 `5e216ef31455c48e4d7a338b5f44b82d0830089330f0c7e3eb5622aa14c3ab91`. The expanded and paraphrased comparisons, blind audit, DPO and both terminal demonstrations are saved locally. The independently worded input-counter program matched 192 extra frames and differed from both the reference and every training image. Both primary arms and both final comparison pairs scored 0/8 on the separate blind audit.
+
+Clean export of the implementation commit passed 79 tests and reproduced 1,626 generation outcomes on Linux; the primary tile and input counter regenerated from the portable adapters. A fresh ordinary-CUDA 100-step training repeat gave assembly 16/24 and native 5/24, versus 16/24 and 9/24 originally. Identical generated IDs: assembly 17/24, native 6/24. The extra rerun checkpoints and the in-flight deterministic-CUDA diagnostic were on temporary Pod storage, outside the verified main archive. Deterministic training reproducibility remains unverified. Local anchor-bundling code, documentation and reproduction changes after the implementation commit are uncommitted. The five preserved adapters are the original working exports; re-exporting bundled anchors and verifying them remain pending. Resume from this section.
+
+## Earlier work log
+
 Base 7a6cb34eb233. Branch experiment/native-modality-v1. The user approved $5 for v1. The lead owns the only experiment Pod, xxj1lybls0cwsa, one RTX 3090 at $0.50/hour, started 21:40:36 UTC on December 1. No network volumes. Remote source /tmp/reflex-src/native_modality_v1, weights and optimizer checkpoints /tmp/reflex-v1, tmux. Preserve all run checkpoints and delete the Pod after verification.
 
 Primary arms use the same pretrained backbone, training programs, prompts and optimizer-step budget. The unmodified assembly model is a baseline. Native generation emits numerical RABI words with syntax-only masking. Offline textual conversion and execution oracles are separate from native inference. Candidate public backbones are Qwen2.5-Coder-1.5B-Instruct at 2e1fd397ee46e1388853d2af2c993145b0f1098a and the Zero-App release at e3dd18c9f97bda59264b8b9010fb4e5d3d2e6ede.

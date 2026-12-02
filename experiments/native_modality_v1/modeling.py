@@ -87,31 +87,51 @@ def semantic_spelling(symbol):
     return None
 
 
+ANCHOR_NAMES = ("anchor.inputs", "anchor.outputs")
+
+
+def validate_anchors(anchors, spec):
+    if (spec["settings"]["arm"] != "native" or set(anchors) != set(ANCHOR_NAMES)
+            or any(t.dtype != torch.bfloat16 or tuple(t.shape) != (ROWS, spec["hidden_size"])
+                   for t in anchors.values())):
+        raise ValueError("invalid native anchor keys, dtype or shape")
+
+
+def initial_anchors(emb, out, tok, cfg):
+    hidden = emb.shape[1]
+    gen = torch.Generator(device="cpu").manual_seed(cfg.seed)
+    # Match initialization scale of each pretrained matrix (samples avoid a full FP32 copy).
+    def random_anchor(matrix):
+        scale = matrix[:256].float().std().item()
+        return (torch.randn(ROWS, hidden, generator=gen) * scale).to(matrix)
+    anchors = [random_anchor(emb), random_anchor(out)]
+    if cfg.init == "semantic":
+        # Average pretrained subword rows individually; spelling is absent during inference.
+        spellings = [semantic_spelling(s) for s in range(ROWS)]
+        active = [s for s,piece in enumerate(spellings) if piece is not None]
+        vocab = tok([spellings[s] for s in active], add_special_tokens=False)["input_ids"]
+        ids = [group or [tok.eos_token_id or 0] for group in vocab]
+        length = max(map(len, ids))
+        pieces = torch.tensor([group + [0]*(length-len(group)) for group in ids], device=emb.device)
+        valid = torch.arange(length, device=emb.device)[None, :] < torch.tensor(
+            [len(group) for group in ids], device=emb.device)[:, None]
+        for mat, target in zip((emb, out), anchors):
+            values = (mat[pieces].float() * valid.unsqueeze(-1)).sum(1) / valid.sum(1,keepdim=True)
+            target[active] = values.to(target.dtype)
+    return anchors
+
+
 class NativeRows(nn.Module):
     """Separate semantic anchors for input/output; one shared, trainable low-rank row delta."""
-    def __init__(self, lm, tok, cfg):
+    def __init__(self, lm, tok, cfg, bundled=None):
         super().__init__()
         emb, out = lm.get_input_embeddings().weight, lm.get_output_embeddings().weight
         hidden = emb.shape[1]
-        gen = torch.Generator(device="cpu").manual_seed(cfg.seed)
-        # Match initialization scale of each pretrained matrix (samples avoid a full FP32 copy).
-        def random_anchor(matrix):
-            scale = matrix[:256].float().std().item()
-            return (torch.randn(ROWS, hidden, generator=gen) * scale).to(matrix)
-        anchors = [random_anchor(emb), random_anchor(out)]
-        if cfg.init == "semantic":
-            # Average pretrained subword rows individually; spelling is absent during inference.
-            spellings = [semantic_spelling(s) for s in range(ROWS)]
-            active = [s for s,piece in enumerate(spellings) if piece is not None]
-            vocab = tok([spellings[s] for s in active], add_special_tokens=False)["input_ids"]
-            ids = [group or [tok.eos_token_id or 0] for group in vocab]
-            length = max(map(len, ids))
-            pieces = torch.tensor([group + [0]*(length-len(group)) for group in ids], device=emb.device)
-            valid = torch.arange(length, device=emb.device)[None, :] < torch.tensor(
-                [len(group) for group in ids], device=emb.device)[:, None]
-            for mat, target in zip((emb, out), anchors):
-                values = (mat[pieces].float() * valid.unsqueeze(-1)).sum(1) / valid.sum(1,keepdim=True)
-                target[active] = values.to(target.dtype)
+        if bundled is None:
+            anchors = initial_anchors(emb, out, tok, cfg)
+        else:
+            validate_anchors(bundled, {"settings":{"arm":cfg.arm}, "hidden_size":hidden})
+            anchors = [bundled[k].to(emb) for k in ANCHOR_NAMES]
         self.register_buffer("inputs", anchors[0])
         self.register_buffer("outputs", anchors[1])
         self.coefficients = nn.Parameter(torch.zeros(ROWS, cfg.row_rank, device=emb.device))
@@ -145,15 +165,18 @@ def _sync(device):
 
 
 class Engine(nn.Module):
-    def __init__(self, backbone, cfg, device=None):
+    def __init__(self, backbone, cfg, device=None, *, anchors=None, dtype=None):
         super().__init__()
         if cfg.arm not in ("native","assembly") or cfg.init not in ("semantic","random"):
             raise ValueError("invalid arm or initialization")
         self.cfg = cfg
         self.device = torch.device(device) if device is not None else _device()
         torch.manual_seed(cfg.seed)
-        dtype = torch.bfloat16 if self.device.type == "cuda" else torch.float32
-        self.tokenizer = AutoTokenizer.from_pretrained(backbone, local_files_only=True)
+        dtype = dtype or (torch.bfloat16 if self.device.type == "cuda" else torch.float32)
+        self._tokenizer_path = backbone
+        self._tokenizer = None
+        if anchors is not None and cfg.arm != "native":
+            raise ValueError("only a native adapter can carry numerical anchors")
         self.lm = AutoModelForCausalLM.from_pretrained(backbone, torch_dtype=dtype,
                                                       local_files_only=True).to(self.device)
         if self.lm.config.model_type not in ("llama","qwen2"):
@@ -166,16 +189,23 @@ class Engine(nn.Module):
             for name in ("q_proj","k_proj","v_proj","o_proj"):
                 base = getattr(layer.self_attn, name)
                 setattr(layer.self_attn, name, LowRankLinear(base, cfg.rank, cfg.alpha))
-        self.native = NativeRows(self.lm, self.tokenizer, cfg) if cfg.arm == "native" else None
+        tok = self.tokenizer if anchors is None else None
+        self.native = NativeRows(self.lm, tok, cfg, anchors) if cfg.arm == "native" else None
         self._inference_rows = None
         eos = self.lm.generation_config.eos_token_id
         self.language_stops = set(eos if isinstance(eos,list) else [eos])
-        self.language_stops.add(self.tokenizer.eos_token_id)
+        self.language_stops.add(tok.eos_token_id if tok is not None else None)
         self.language_stops.discard(None)
-        self.language_eos = self.tokenizer.eos_token_id
+        self.language_eos = tok.eos_token_id if tok is not None else None
         if self.language_eos is None:
             self.language_eos = min(self.language_stops)
         self.pad = (self.vocab+PAD) if self.native else self.language_eos
+
+    @property
+    def tokenizer(self):
+        if self._tokenizer is None:
+            self._tokenizer = AutoTokenizer.from_pretrained(self._tokenizer_path, local_files_only=True)
+        return self._tokenizer
 
     def spec(self):
         return dict(settings=asdict(self.cfg), model_type=self.family, base_vocab=self.vocab,
@@ -379,17 +409,25 @@ def read_inference_adapter(source):
         meta = data.metadata() or {}
         if meta.get("format") != "reflex-native-modality-v1":
             raise ValueError("unrecognized inference adapter format")
-        return {"spec":json.loads(meta["spec"]), "parameters":{k:data.get_tensor(k) for k in data.keys()}}
+        spec = json.loads(meta["spec"])
+        anchor_keys = [k for k in data.keys() if k.startswith("anchor.")]
+        saved = {"spec":spec,"parameters":{k:data.get_tensor(k) for k in data.keys() if k not in anchor_keys}}
+        if anchor_keys or "anchors" in meta:
+            if meta.get("anchors") != "bf16-v1":
+                raise ValueError("unknown numerical anchor format")
+            saved["anchors"] = {k:data.get_tensor(k) for k in anchor_keys}
+            validate_anchors(saved["anchors"],spec)
+        return saved
 
 
-def load_for_inference(backbone, adapter_or_none, arm, device=None):
+def load_for_inference(backbone, adapter_or_none, arm, device=None, *, dtype=None):
     saved = None
     if adapter_or_none is not None:
         saved = read_inference_adapter(adapter_or_none)
     cfg = Settings(**saved["spec"]["settings"]) if saved is not None else Settings(arm)
     if cfg.arm != arm:
         raise ValueError("arm and adapter differ")
-    engine = Engine(backbone, cfg, device=device)
+    engine = Engine(backbone,cfg,device=device,anchors=saved.get("anchors") if saved else None,dtype=dtype)
     if saved is not None:
         load_adapter(engine, saved)
     return engine.prepare_inference()

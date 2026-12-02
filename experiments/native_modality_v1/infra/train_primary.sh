@@ -25,6 +25,6 @@ done
 for arm in native assembly; do
   "$py" train.py --backbone "$cache/qwen" --corpus dataset/verified.jsonl --arm "$arm" \
     --batch-size 4 --steps 300 --save-at 250 --resume "$runs/pilot-$arm" --out "$runs/step400-$arm"
-  "$py" export_adapter.py "$runs/step400-$arm" "adapters/$arm.safetensors"
+  "$py" export_adapter.py "$runs/step400-$arm" "adapters/$arm.safetensors" --backbone "$cache/qwen"
 done
 bash infra/evaluate_study.sh

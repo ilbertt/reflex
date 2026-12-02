@@ -88,6 +88,34 @@ class ModelTest(unittest.TestCase):
             self.assertEqual(wire.symbols(wire.from_symbols(actual["ids"])), actual["ids"])
             self.assertEqual(actual["passes"],len(actual["ids"]))
 
+    def test_bundled_bfloat16_anchors_skip_tokenizer_and_spelling_at_load(self):
+        tiny_checkpoint(self.root,"qwen")
+        engine=Engine(self.root,Settings("native"),device="cpu",dtype=torch.bfloat16)
+        opt=torch.optim.AdamW(engine.trainable().values(),lr=.001)
+        save(engine,opt,random.Random(42),0,[],self.root/"checkpoint",{})
+        legacy=self.root/"legacy.safetensors"
+        bundle=self.root/"bundle.safetensors"
+        export(self.root/"checkpoint",legacy)
+        export(legacy,bundle,backbone=self.root)
+        old=load_for_inference(self.root,legacy,"native",device="cpu",dtype=torch.bfloat16)
+        prompts=["left","a word calculator"]
+        expected=old.generate(prompts,9,temperature=.5,top_k=3,seed=12)
+        with patch("modeling.semantic_spelling",side_effect=AssertionError("mnemonic initialization reached")):
+            with patch("modeling.AutoTokenizer.from_pretrained",side_effect=AssertionError("tokenizer reached during loading")):
+                new=load_for_inference(self.root,bundle,"native",device="cpu",dtype=torch.bfloat16)
+                self.assertIsNone(new._tokenizer)
+            for original,bundled in zip(old._inference_rows,new._inference_rows):
+                self.assertTrue(torch.equal(original,bundled))
+            actual=new.generate(prompts,9,temperature=.5,top_k=3,seed=12)
+        self.assertEqual([r["ids"] for r in actual],[r["ids"] for r in expected])
+        from modeling import validate_anchors
+        saved=read_inference_adapter(bundle)
+        for key in ("anchor.inputs","anchor.outputs"):
+            for bad in (saved["anchors"][key].float(),saved["anchors"][key][:1]):
+                with self.assertRaises(ValueError):
+                    validate_anchors(dict(saved["anchors"],**{key:bad}),saved["spec"])
+
+
     def test_qwen_assembly_optimizer_and_cache(self):
         tiny_checkpoint(self.root,"qwen")
         e=Engine(self.root,Settings("assembly")).train()

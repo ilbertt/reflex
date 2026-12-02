@@ -11,7 +11,7 @@ for phase in step400 plain700 views700; do
 done
 "$py" verify_live_path.py --backbone "$cache/qwen" --out results/live-path.json
 for arm in native assembly; do
-  "$py" export_adapter.py "$cache/runs/views700-$arm" "adapters/$arm-views.safetensors"
+  "$py" export_adapter.py "$cache/runs/views700-$arm" "adapters/$arm-views.safetensors" --backbone "$cache/qwen"
 done
 "$py" human_demo.py --backbone "$cache/qwen" --out results/human-demo
 "$py" audit_challenge.py

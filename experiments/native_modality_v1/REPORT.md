@@ -44,6 +44,27 @@ We drew three sampled native responses for each of 72 training prompts from the 
 
 A separate execution-preference arm built 11 distinct same-prompt pass/fail pairs across seven training prompts. It used the original adapter as the reference, normalized probabilities over grammar-legal next words, and optimized a summed-response DPO objective for 50 updates. Every selected pair's relative training margin improved. The small preference set limits the interpretation of any downstream score. [Verified candidates, pairs and optimization history](results/preference/)
 
+The preference adapter fell to **14/39 validation and 8/30 systematic test**, with 0/18 held-out-family passes. The 50 updates took 12.51 seconds and peaked at 6.81 GiB of allocated CUDA memory. Preference fitting on these seven prompts did not produce an execution-grounded improvement. Across the 23 systematic cases solved by both primary models, native averaged 56 forward passes and assembly averaged 84.74. The shorter native generations persisted when the comparison was restricted to joint successes.
+
+## Expanding programs and natural-language coverage
+
+We added 80 independently verified programs in 78 existing **training** templates, for 440 distinct programs overall. The new programs varied input bindings, reduction lengths, event masks, physical parameters and formulas. Their machine images and sampled behavior signatures were distinct from the original programs and the six challenge requests. A combined manifest retained all 87 original evaluation rows verbatim. Each arm continued from its 400-step checkpoint for 100 updates on the 353 training programs. A further pair of matched 200-step continuations compared the original descriptions with a pool that included one alternative description per training program. These 353 extra descriptions add zero programs. Published scores for these follow-ups are exploratory because the original evaluation cohorts were reused. [Expansion audit](dataset/expansion_audit.json) · [Description audit](dataset/paraphrases.summary.json)
+
+| Arm and total updates | Validation /39 | Systematic /30 | Held-out family /18 | Handwritten /6 |
+|---|---:|---:|---:|---:|
+| Assembly, 500, expanded programs | 32 | 20 | 0 | 0 |
+| Native, 500, expanded programs | 23 | 21 | 0 | 1 |
+| Assembly, 700, one description per program | 33 | 21 | 0 | 2 |
+| Native, 700, one description per program | 36 | 27 | 0 | 0 |
+| Assembly, 700, alternative descriptions included | 38 | 27 | 0 | 2 |
+| Native, 700, alternative descriptions included | 33 | 24 | 0 | 3 |
+
+Two of the native model's three handwritten successes implement distinct behaviors outside the training set: count rising Right-key edges and sum five odd-filtered samples. Each emitted different code from the offline reference and all training images. The third success, the commuted XOR task, has a training-equivalent behavior. All nine positive challenge traces across the study also passed a post-study audit on 192 additional frames each, including randomized clocks, keys, arena data and nonzero starting framebuffers. This separates demonstrated behavior on additional inputs from machine-image novelty. [Challenge stress results](results/challenge-stress.json)
+
+The final native adapter generated the input counter again when prompted through the terminal. Holding Right produced one increment. Releasing it and pressing again produced a second. A new process resumed the saved numerical program and counted a third press. Across eight frames the observed values were **0, 1, 1, 1, 2, 2, 2, 3**, exactly as specified. The demonstration was selected after evaluation. [Raw ordinary-language request and numerical output](results/human-demo/new/attempt.json) · [Independent verification](results/human-demo/verification.json)
+
+An independent engineering agent froze eight additional ordinary-language requests before inspecting their model results or dataset hashes. The author had previously seen corpus integration code. Four requests involved a single task, and four involved multiple operations or persistent state. Both official execution paths passed 20 hidden reference frames per request. Blank and constant-pixel controls failed all eight. All six tested arms (400-step, plain 700-step and description-augmented 700-step, assembly and native) scored **0/8**. Both description-augmented arms linked 8/8. This independently designed cohort remains a negative result even after the gain on the first six requests. [Locked requests](dataset/blind.jsonl) · [Independent oracle](blind_audit.py) · [Final native outcomes](results/blind-views700-native.jsonl)
+
 ## Scope
 
 All reported generalization scores come from bounded execution on small, largely procedural applications. The strongest evidence is direct generation of previously unseen executable images for combinations within familiar families. The tests do not establish open-ended application design, real-time native CPU performance or success on arbitrary user requests. The syntax constraint supports numeric forward/backward handles and compositional constants. A learned pointer head and a raw-machine-byte training arm remain follow-up conditions.

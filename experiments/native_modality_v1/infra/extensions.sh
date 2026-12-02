@@ -9,7 +9,7 @@ runs="$cache/runs"
 "$py" latency.py --backbone "$cache/qwen" --adapters adapters --out results/latency.jsonl
 "$py" train.py --backbone "$cache/qwen" --arm native --resume "$runs/step400-native" \
   --corpus dataset/edits.jsonl --steps 100 --batch-size 12 --out "$runs/edit-native"
-"$py" export_adapter.py "$runs/edit-native" adapters/edit.safetensors
+"$py" export_adapter.py "$runs/edit-native" adapters/edit.safetensors --backbone "$cache/qwen"
 "$py" edit_control.py evaluate --backbone "$cache/qwen" --adapter adapters/edit.safetensors \
   --out results/edit-heldout.jsonl --splits validation test
 "$py" demo.py --backbone "$cache/qwen" --out results/demo
