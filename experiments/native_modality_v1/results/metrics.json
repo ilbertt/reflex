@@ -15,6 +15,92 @@
       "successful": 0
     }
   },
+  "challenge_stress": [
+    {
+      "cohort": "challenge-assembly",
+      "frames": 192,
+      "id": "challenge.clock_bits",
+      "passed": true,
+      "training_image": true
+    },
+    {
+      "cohort": "challenge-plain700-assembly",
+      "frames": 192,
+      "id": "challenge.five_odd",
+      "passed": true,
+      "training_image": false
+    },
+    {
+      "cohort": "challenge-plain700-assembly",
+      "frames": 192,
+      "id": "challenge.half_time",
+      "passed": true,
+      "training_image": false
+    },
+    {
+      "cohort": "challenge-views700-assembly",
+      "frames": 192,
+      "id": "challenge.right_edge",
+      "passed": true,
+      "training_image": false
+    },
+    {
+      "cohort": "challenge-views700-assembly",
+      "frames": 192,
+      "id": "challenge.clock_bits",
+      "passed": true,
+      "training_image": false
+    },
+    {
+      "cohort": "challenge-views700-native",
+      "frames": 192,
+      "id": "challenge.right_edge",
+      "passed": true,
+      "training_image": false
+    },
+    {
+      "cohort": "challenge-views700-native",
+      "frames": 192,
+      "id": "challenge.five_odd",
+      "passed": true,
+      "training_image": false
+    },
+    {
+      "cohort": "challenge-views700-native",
+      "frames": 192,
+      "id": "challenge.clock_bits",
+      "passed": true,
+      "training_image": false
+    },
+    {
+      "cohort": "expanded-challenge-native",
+      "frames": 192,
+      "id": "challenge.clock_bits",
+      "passed": true,
+      "training_image": false
+    }
+  ],
+  "clean_pilots": {
+    "assembly": {
+      "bit_identical_tensors": 0,
+      "functional_passes": 16,
+      "identical_outcomes": 20,
+      "identical_outputs": 17,
+      "maximum_parameter_difference": 0.012759632430970669,
+      "parameter_tensors": 224,
+      "trials": 24
+    },
+    "native": {
+      "bit_identical_tensors": 0,
+      "functional_passes": 5,
+      "identical_outcomes": 18,
+      "identical_outputs": 6,
+      "maximum_parameter_difference": 0.13379907608032227,
+      "parameter_tensors": 227,
+      "trials": 24
+    },
+    "scope": "December 1 RTX 3090 ordinary-CUDA pilots, transcribed from the saved comparison output before the Pod was deleted"
+  },
   "conditions": {
     "blind-plain700-assembly": {
       "all": {
@@ -1503,6 +1589,34 @@
     },
     "unique_machine_images": 360
   },
+  "determinism": {
+    "assembly": {
+      "bit_identical_tensors": 224,
+      "functional_passes": 15,
+      "identical_optimizer": true,
+      "identical_outcomes": 24,
+      "identical_outputs": 24,
+      "identical_sampler": true,
+      "identical_trajectory": true,
+      "maximum_parameter_difference": 0.0,
+      "parameter_tensors": 224,
+      "training_steps": 100,
+      "trials": 24
+    },
+    "native": {
+      "bit_identical_tensors": 227,
+      "functional_passes": 5,
+      "identical_optimizer": true,
+      "identical_outcomes": 24,
+      "identical_outputs": 24,
+      "identical_sampler": true,
+      "identical_trajectory": true,
+      "maximum_parameter_difference": 0.0,
+      "parameter_tensors": 227,
+      "training_steps": 100,
+      "trials": 24
+    }
+  },
   "edit": {
     "test_read": {
       "executed": 6,
@@ -1621,6 +1735,102 @@
     },
     "unique_new_signatures": 80
   },
+  "infrastructure": {
+    "budget_usd": 5,
+    "currency": "USD",
+    "deterministic": {
+      "cloud": "SECURE",
+      "compute_usd_per_hour": 0.25,
+      "delete_http_status": 204,
+      "deletion_confirmed_by": "2026-12-02T09:17:26Z",
+      "disk_gb": 30,
+      "elapsed_to_deletion_confirmation_s": 1340.226,
+      "estimate_basis": "Provision to confirmed deletion, with running container and volume disk prorated at $0.10/GB per 720-hour month.",
+      "estimated_compute_usd": 0.09307125000000001,
+      "estimated_storage_usd": 0.00206825,
+      "gpu": "NVIDIA RTX A4500",
+      "gpu_count": 1,
+      "image": "runpod/pytorch:1.0.2-cu1281-torch280-ubuntu2404",
+      "invoiced_total_usd": null,
+      "pod_id": "r2ts6piabb1tnv",
+      "posted_billing_rows_at_deletion": 0,
+      "started_at": "2026-12-02T08:55:05.774Z",
+      "volume_gb": 10,
+      "vram_mib": 20470
+    },
+    "estimated_remaining_usd": 4.5686073526605515,
+    "estimated_total_usd": 0.4313926473394483,
+    "final_inventory": {
+      "global_volumes": 0,
+      "network_volumes": 0,
+      "pods": 0
+    },
+    "initial": {
+      "compute_usd_per_hour": 0.5,
+      "deleted_by": "2026-12-01T22:20:29Z",
+      "disk_gb": 35,
+      "gpu": "NVIDIA GeForce RTX 3090",
+      "gpu_count": 1,
+      "pod_id": "xxj1lybls0cwsa",
+      "posted_disk_usd": 0.0038773154374212027,
+      "posted_gpu_usd": 0.33237583190202713,
+      "posted_total_usd": 0.33625314733944833,
+      "started_at": "2026-12-01T21:40:36.292Z",
+      "volume_gb": 10
+    },
+    "provider": "RunPod"
+  },
+  "input_counter": {
+    "code_sha256": "681adc68add4cdd01c9e34ac0ae6e606492033794dcd5d02cbb884effe3b1dec",
+    "expected": [
+      0,
+      1,
+      1,
+      1,
+      2,
+      2,
+      2,
+      3
+    ],
+    "extra_inputs": {
+      "frames": 192,
+      "passed": true
+    },
+    "id": "challenge.right_edge",
+    "observed": [
+      0,
+      1,
+      1,
+      1,
+      2,
+      2,
+      2,
+      3
+    ],
+    "reference_image": false,
+    "selection": "chosen from successful natural requests after the matched study",
+    "training_image": false
+  },
+  "language_retention": {
+    "assembly": {
+      "correct": 11,
+      "mean_margin": 1.8469402181605499,
+      "ties": 0,
+      "total": 12
+    },
+    "native": {
+      "correct": 11,
+      "mean_margin": 1.6618125587701797,
+      "ties": 0,
+      "total": 12
+    },
+    "original": {
+      "correct": 11,
+      "mean_margin": 1.3486804241935413,
+      "ties": 0,
+      "total": 12
+    }
+  },
   "live_demo": {
     "absent_from_train": true,
     "after_edit_and_resume_pixels_match": true,
@@ -1663,6 +1873,53 @@
     "program_prompt": "Draw a 16 by 8 mathematical tile at the top left. For each (x,y) let v be x minus twice y, then add A. Set the pixel to 0xff8800 if bit 3 is set, else black. Zero-App 160x120. A and B are unsigned 32-bit arena words at offsets 0 and 4. Keys are L=1 R=2 U=4 D=8 Action=16. Use wrapping 32-bit arithmetic. Tick is the current u32 millisecond input. Present each frame and leave all other pixels and all other first 96 arena bytes unchanged. Remaining arena bytes are scratch.",
     "selection": "systematic test case selected after primary evaluation for a visual demonstration",
     "split": "test"
+  },
+  "native_exports": {
+    "edit": {
+      "anchor_dtype": "bfloat16",
+      "anchor_shape": [
+        807,
+        1536
+      ],
+      "bundled_sha256": "3311587b1941937852dfeb013716cd437b95f1d9839c60e16f731b88764cd28f",
+      "equivalent_anchors": true,
+      "functional_pass": true,
+      "generated_symbols": 8,
+      "identical_to_original_and_recorded": true,
+      "original_sha256": "639c0729c6c1ec95a2eaaf9aa0c186c788c88242ca4d1f894f728ac6e73c2e86",
+      "trainable_tensors": 227,
+      "trainable_tensors_identical": true
+    },
+    "native": {
+      "anchor_dtype": "bfloat16",
+      "anchor_shape": [
+        807,
+        1536
+      ],
+      "bundled_sha256": "5437dc8aec3af97050e8b0c1527e9468789b06e4727d1db940968c7905a9aec9",
+      "equivalent_anchors": true,
+      "functional_pass": true,
+      "generated_symbols": 82,
+      "identical_to_original_and_recorded": true,
+      "original_sha256": "984eff71b61060633f6c0c1f39e781da5278cdb2bfa7f7d8936104782dc43c14",
+      "trainable_tensors": 227,
+      "trainable_tensors_identical": true
+    },
+    "native-views": {
+      "anchor_dtype": "bfloat16",
+      "anchor_shape": [
+        807,
+        1536
+      ],
+      "bundled_sha256": "17ee229c3664e66922662274aef7bc14604278b656e11ac5dc8cd0266ab95597",
+      "equivalent_anchors": true,
+      "functional_pass": true,
+      "generated_symbols": 68,
+      "identical_to_original_and_recorded": true,
+      "original_sha256": "e6e579818f32ee09785392fd8e89cc91a0dbb66d50a0badddc147fb4a372b77c",
+      "trainable_tensors": 227,
+      "trainable_tensors_identical": true
+    }
   },
   "per_family": {
     "assembly": {
@@ -1725,6 +1982,51 @@
         "passes": 18
       }
     }
+  },
+  "preference": {
+    "attempt_files": [
+      {
+        "name": "train-sample-11.jsonl",
+        "sha256": "9bc04bd3b62019f961f7eb3935b105b3bcd93f6133328ffd3a0086c321cc0719"
+      },
+      {
+        "name": "train-sample-37.jsonl",
+        "sha256": "9f00b09791de4d6e68c40ba68ad550434e98ae896fb463843da73965d1f481fc"
+      },
+      {
+        "name": "train-sample-83.jsonl",
+        "sha256": "9e65a1eaa3087f60af246ffd1c46c4867e58248ca13c5ca389368e78ef8ea26a"
+      }
+    ],
+    "beta": 0.1,
+    "corpus_sha256": "9e398d5cc4f7f24097fe9f1ed4d115757d66dd9d11508831cc7058a29248596b",
+    "device": "cuda",
+    "distinct_behavior_pairs": 11,
+    "distinct_paired_train_prompts": 7,
+    "effective_pairs_per_step": 2,
+    "gpu": "NVIDIA GeForce RTX 3090",
+    "initial_adapter_sha256": "1599382738987760044ed01f8752fe87b15b89f7deb0b3d46ee11c4d36beb697",
+    "lr": 5e-05,
+    "method": "DPO; grammar-legal unit-temperature summed numerical logp through COMMIT; no artificial EOS",
+    "oracle_seed": 20261203,
+    "outcome": "trained",
+    "pair_updates_per_s": 7.9949690525665575,
+    "parent_steps": 400,
+    "peak_cuda_bytes": 7312956928,
+    "recorded_attempts": 216,
+    "seed": 42,
+    "target_tokens_per_s": 1391.9241120518377,
+    "trainable_parameters": 2217367,
+    "training_pairs_relative_margin_improved": 11,
+    "training_s": 12.507865801919252,
+    "updates": 50,
+    "verification_counts": {
+      "duplicate_trajectory": 114,
+      "eligible": 95,
+      "incomplete_or_malformed": 5,
+      "verification_disagrees": 2
+    },
+    "verification_s": 1.6797701821196824
   },
   "replay": {
     "admitted": {

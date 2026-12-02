@@ -67,4 +67,14 @@ An independent engineering agent froze eight additional ordinary-language reques
 
 ## Scope
 
+### Training reproducibility and adapter export
+
+The original same-seed RTX 3090 pilot repeat matched 17/24 assembly output streams and 6/24 native streams. A subsequent controlled check used an RTX A4500, PyTorch 2.8.0+cu128, driver 595.112.07, deterministic algorithms, a fixed cuBLAS workspace and math attention. We trained each arm twice from independent process starts for 100 updates with seed 42. Every step's loss, gradient norm and target count matched within each arm. All 224 assembly parameter tensors and all 227 native tensors, plus the optimizer and sampler states, were bit-identical. Both repeats produced the same 24 output streams per arm and the same 15/24 assembly and 5/24 native functional scores. This establishes same-configuration repeatability for these pilots. Replication across GPU architectures or PyTorch versions remains unmeasured. [Ordinary CUDA comparison](results/reproduction/pilot-comparison.json) · [Deterministic comparison](results/reproduction/deterministic-comparison.json)
+
+The primary, description-augmented and state-edit native adapters now carry their 807 × 1536 BF16 input and output anchor tables. Every trainable tensor matched the original export. With mnemonic initialization and tokenizer loading disabled at model construction, the adapters reproduced the recorded 82-symbol tile, 68-symbol counter and eight-symbol state edit and passed execution checks. The clean Linux verification passed 80 tests and replayed 1,722 generation records in 40 cohorts, 36 state edits, ten calibration and 16 latency trials. Both freshly generated demo images matched their saved machine bytes. [Bundle checks](results/reproduction/exports.json) · [Clean Linux verification](results/reproduction/clean-linux.txt)
+
+The original Pod charge posted at $0.336253. The resume Pod ran for approximately 22 minutes 20 seconds at $0.25/hour. Including temporary disks, the estimated combined charge was $0.431393 of $5. RunPod had posted no billing row for the second Pod at teardown. Both were deleted, and the final inventory contained zero Pods or volumes. [Infrastructure record](results/infrastructure.json) · [Storage pricing](https://docs.runpod.io/pods/pricing)
+
+### Generalization limits
+
 All reported generalization scores come from bounded execution on small, largely procedural applications. The strongest evidence is direct generation of previously unseen executable images for combinations within familiar families. The tests do not establish open-ended application design, real-time native CPU performance or success on arbitrary user requests. The syntax constraint supports numeric forward/backward handles and compositional constants. A learned pointer head and a raw-machine-byte training arm remain follow-up conditions.

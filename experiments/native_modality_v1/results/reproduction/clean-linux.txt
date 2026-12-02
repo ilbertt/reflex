@@ -1,0 +1,11 @@
+Git export 7282a150cce5; Linux x86_64; RTX A4500
+80 passed in 12.41s
+1722 program generations in 40 evaluation cohorts, 36 edits, 10 calibration and 16 latency trials, live numeric dispatch and two terminal apps reproduced
+Verified /tmp/reflex-clean/experiments/native_modality_v1/.cache/replay.igmD4s
+native 82 symbols verified
+native-views 68 symbols verified
+edit 8 symbols verified
+math_tile.diagonal.threshold.A 82 native symbols, linked image 5b2d404f7768d2537e9f4a7426d444f46a6453e4b1c6c2ba114a5cdb6db7ee35 {'functional_pass': True, 'frames': 16}
+5b2d404f7768d2537e9f4a7426d444f46a6453e4b1c6c2ba114a5cdb6db7ee35  /tmp/clean-tile/new/program.bin
+681adc68add4cdd01c9e34ac0ae6e606492033794dcd5d02cbb884effe3b1dec  /tmp/clean-human/new/program.bin
+verified

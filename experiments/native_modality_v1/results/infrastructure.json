@@ -1,0 +1,45 @@
+{
+  "provider": "RunPod",
+  "budget_usd": 5,
+  "currency": "USD",
+  "initial": {
+    "pod_id": "xxj1lybls0cwsa",
+    "gpu": "NVIDIA GeForce RTX 3090",
+    "gpu_count": 1,
+    "compute_usd_per_hour": 0.5,
+    "started_at": "2026-12-01T21:40:36.292Z",
+    "deleted_by": "2026-12-01T22:20:29Z",
+    "disk_gb": 35,
+    "volume_gb": 10,
+    "posted_gpu_usd": 0.33237583190202713,
+    "posted_disk_usd": 0.0038773154374212027,
+    "posted_total_usd": 0.33625314733944833
+  },
+  "deterministic": {
+    "pod_id": "r2ts6piabb1tnv",
+    "gpu": "NVIDIA RTX A4500",
+    "cloud": "SECURE",
+    "gpu_count": 1,
+    "vram_mib": 20470,
+    "image": "runpod/pytorch:1.0.2-cu1281-torch280-ubuntu2404",
+    "started_at": "2026-12-02T08:55:05.774Z",
+    "deletion_confirmed_by": "2026-12-02T09:17:26Z",
+    "elapsed_to_deletion_confirmation_s": 1340.226,
+    "compute_usd_per_hour": 0.25,
+    "disk_gb": 30,
+    "volume_gb": 10,
+    "estimated_compute_usd": 0.09307125000000001,
+    "estimated_storage_usd": 0.00206825,
+    "estimate_basis": "Provision to confirmed deletion, with running container and volume disk prorated at $0.10/GB per 720-hour month.",
+    "posted_billing_rows_at_deletion": 0,
+    "invoiced_total_usd": null,
+    "delete_http_status": 204
+  },
+  "estimated_total_usd": 0.4313926473394483,
+  "estimated_remaining_usd": 4.5686073526605515,
+  "final_inventory": {
+    "pods": 0,
+    "network_volumes": 0,
+    "global_volumes": 0
+  }
+}

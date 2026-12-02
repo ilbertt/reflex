@@ -21,3 +21,12 @@ for arm in native assembly; do
 done
 "$py" infra/compare_rerun.py --original-runs "$work/links/models" --original-results "$work/links/results" \
   --rerun "$work/repeat" --out results/reproduction/deterministic-comparison.json --require-identical
+evidence=results/reproduction/deterministic
+mkdir -p "$evidence"
+for replicate in reference repeat; do
+  for arm in assembly native; do
+    cp "$work/$replicate/$arm/training.json" "$evidence/$replicate-$arm-training.json"
+    cp "$work/$replicate/$arm.jsonl" "$evidence/$replicate-$arm.jsonl"
+  done
+done
+(cd "$work" && sha256sum reference/*/adapter.pt repeat/*/adapter.pt) > "$evidence/checkpoints.sha256"
