@@ -1,5 +1,29 @@
 # Reflex v3 study
 
+**Progressive native generation passed 5, 4 and 4 of 28 fresh requests across three seeds. Matched assembly passed 4, 4 and 2. Direct native passed 2, 3 and 4.** Progressive exceeded assembly in two seeds and tied in the third, meeting the narrow preregistered overall seed-count rule. Direct exceeded assembly in one seed. Every primary model scored zero on the unfamiliar families, new mechanism composition, long scan and paraphrases. The progressive transfer criterion was unmet.
+
+| Model, 1,000 updates | Seed 42 | Seed 91 | Seed 137 | Median /28 |
+|---|---:|---:|---:|---:|
+| Direct native | 2 | 3 | 4 | 3 |
+| Progressive native | 5 | 4 | 4 | 4 |
+| Matched assembly | 4 | 4 | 2 | 4 |
+
+The gains came from the six familiar-family requests and four new workbench variants. On those cohorts, direct scored 1/6 and 1/4 at seed 42, 3/6 and 0/4 at seed 91, then 3/6 and 1/4 at seed 137. Progressive scored 3/6 at every seed, with 2/4, 1/4 and 1/4 on the workbench. Assembly scored 3/6, 3/6 and 2/6, and 1/4, 1/4 and 0/4 respectively. Each model saw the same 3 composition, 8 unfamiliar-family, 4 long and 3 paraphrase requests. All 32 positive primary attempts passed three additional independent hidden input seeds. These were 10 distinct task/image pairs. [Paired per-task results](results/metrics.json) · [Representative failures and additional execution tapes](results/generalization-audit.json)
+
+![Paired model outcomes across three training seeds and six test cohorts](results/primary-comparison.png)
+
+## Compute and latency
+
+The seed-42 comparison used 2,217,367 trainable native parameters and 2,179,072 for assembly. A complete run with batch size four presented 4,000 program examples. The table counts supervised response positions and synchronized optimization time. Data preparation, evaluation, checkpoint I/O and deployment are additional wall time.
+
+| Seed 42 | Response targets | Optimization seconds | Targets/s | Peak allocated GiB | Validation at ~65k targets |
+|---|---:|---:|---:|---:|---:|
+| Direct | 251,247 | 256.60 | 979 | 8.31 | 2/20 at update 259 |
+| Progressive | 259,540 | 257.25 | 1,009 | 9.52 | 2/20 at update 224 |
+| Assembly | 381,715 | 301.90 | 1,264 | 9.64 | 4/20 at update 169 |
+
+On the 28 seed-42 final requests, mean active neural steps were 62.25 direct, 60.68 progressive and 109.29 assembly. The shared batched panels executed 324, 254 and 618 transformer calls, including padding until the last active response in each batch. On six preselected singleton requests, median warm prompt-to-executable time was 0.971 s, 1.002 s and 1.773 s. Direct and progressive linked all six; assembly linked five. Median construction took 0.093 ms, 0.096 ms and 5.199 ms respectively. The three models passed 0, 1 and 0 of these six functional checks. Shorter time to a linked image on this small panel is distinct from time to a correct application. Execution/verification time and live per-frame worker time are available separately in the records. [Singleton timing measurements](results/latency/)
+
 ## Historical progressive-migration replication
 
 With the original v2 training corpus and 1,000 progressive updates, the independent seeds 91 and 137 passed **16/19 and 18/19** familiar-family tests. The original seed 42 passed 18/19, giving 52 successes in 57 repeated task evaluations. All three scored **0/14** on the two unfamiliar v2 families. The stronger familiar-family result replicated on this fixed panel. It did not extend to an unfamiliar application family. Seed 42 ran on the earlier A40 and the two new fits ran on an A5000. [Historical attempts and summary](results/historical/) · [Preregistration](PREREGISTRATION.md)

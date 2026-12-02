@@ -1,0 +1,41 @@
+{
+  "enriched_model": "workbench-direct-42",
+  "enriched_validation": {
+    "linked": 4,
+    "mean_active_forwards": 68,
+    "mean_ids": 68,
+    "median_construction_ms": 0.0289175,
+    "median_execution_ms": 2.871936,
+    "median_generation_s": 1.2192173149960581,
+    "median_prompt_to_executable_s": 2.303523305504765,
+    "passed": 0,
+    "tasks": 4
+  },
+  "live_method": "direct",
+  "live_model": "direct-42",
+  "primary_checkpoint": 1000,
+  "seed42_validation_ranking": [
+    [
+      -5,
+      65.45,
+      "direct"
+    ],
+    [
+      -4,
+      59.1,
+      "progressive"
+    ]
+  ],
+  "unique_workbench_replay": 45,
+  "workbench_validation": {
+    "linked": 4,
+    "mean_active_forwards": 68.5,
+    "mean_ids": 68.5,
+    "median_construction_ms": 0.0523345,
+    "median_execution_ms": 17.214568500000002,
+    "median_generation_s": 1.1013496140076313,
+    "median_prompt_to_executable_s": 2.893168084490102,
+    "passed": 2,
+    "tasks": 4
+  }
+}
