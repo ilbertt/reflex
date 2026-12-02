@@ -28,6 +28,7 @@ def replay(records,corpus):
     summary=json.loads((records/"summary.json").read_text())
     rows={r["id"]:r for r in map(json.loads,corpus.read_text().splitlines()) if r["id"].startswith("wb.")}
     accepted=resumed=edits=screens=patches=animation_frames=0
+    patch_attempts=verified_patches=0
     with tempfile.TemporaryDirectory() as tmp:
         desk=Workbench(tmp)
         for out in summary["attempts"]:
@@ -111,6 +112,17 @@ def replay(records,corpus):
             must(frame_index==len(animation),"recording length")
             resumed+=int(out["model_free"])
             p=report.get("executable_modification")
+            attempted=p is not None
+            must(out.get("executable_attempted",attempted)==attempted,"patch attempt denominator")
+            if attempted:
+                patch_attempts+=1
+                must(p["attempted"],"missing recorded patch attempt")
+                expected=(p["applied"] is True and p["state_preserved"] is True and
+                          (p.get("behavior") or {}).get("functional_pass") is True and not p["rolled_back"]
+                          and p.get("resumed_frame") is not None and not p.get("error"))
+                must(p["success"]==expected and out["executable"]==expected,"incorrect executable result")
+            elif out.get("executable") is not None:
+                raise ValueError("unattempted patch has a measured outcome")
             if p and p["applied"]:
                 candidate=wire.from_symbols(p["generation"]["ids"])
                 block=wire.split_blocks(candidate)[p["handle"]]
@@ -122,15 +134,21 @@ def replay(records,corpus):
                 desk.request(Op.PATCH_BLOCK,body,v)
                 new=wire.replace_block(stream,p["handle"],block)
                 check=verify(rows[p["target_id"]],link_stream(new),hidden=True,seed=240617)
-                compare_fields(check,p["behavior"],("functional_pass","frames"))
+                if p.get("behavior") is not None:
+                    compare_fields(check,p["behavior"],("functional_pass","frames"))
                 if p.get("rolled_back"):
                     desk.request(Op.ROLLBACK,version=desk.request(Op.OBSERVE).version)
                     original=desk.request(Op.GET_BLOCK,struct.pack("<H",p["handle"])).body
                     must(original==wire.split_blocks(stream)[p["handle"]],"rollback block")
-                else:must((folder/"patched.rabi").read_bytes()==new,"patched image")
+                elif p["success"]:
+                    must((folder/"patched.rabi").read_bytes()==new,"patched image")
+                    frame=desk.event(0,0,0)
+                    compare_fields(frame,p["resumed_frame"],("frame","version","ended","state_sha256","pixel_sha256"))
+                    verified_patches+=1
                 patches+=1
     return dict(attempts=len(summary["attempts"]),verified_programs=accepted,verified_resumed_traces=resumed,
-                verified_edits=edits,verified_screenshots=screens,verified_applied_blocks=patches,verified_animation_frames=animation_frames)
+                verified_edits=edits,verified_screenshots=screens,verified_applied_blocks=patches,verified_animation_frames=animation_frames,
+                executable_attempts=patch_attempts,verified_executable_successes=verified_patches)
 
 
 if __name__=="__main__":

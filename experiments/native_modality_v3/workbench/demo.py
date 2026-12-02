@@ -24,12 +24,14 @@ def example_inputs(row):
     return (0x2189cc,7) if row["oracle"]["category"]=="drawing" else (5,7)
 
 
-def play(desk,row,app,folder,binder,reader):
+def play(desk,row,app,folder,binder,reader,report=None):
     """Compare every committed frame to a separate specification, including after restart."""
     state=bytearray(initial_memory(*example_inputs(row),65536))
     pixels=bytearray(76800)
     spec=row["oracle"]
-    report=dict(frames=[],journal=[],model_edits=[],resumed_model_free=False)
+    if report is None:
+        report={}
+    report.update(frames=[],journal=[],model_edits=[],resumed_model_free=False)
     volume=None
     recording=[]
     if spec["category"]=="files":
@@ -84,6 +86,7 @@ def play(desk,row,app,folder,binder,reader):
     else:
         target=0xff00ff if spec["category"]=="drawing" else 137
         prompt=f"Set A to {target}."
+        report.update(personalization_attempted=True,modification_success=False)
         read=desk.model_read(reader,"Read A.")
         report["inspection"]=read
         report["journal"].append(dict(op="read_model",receipt=read))
@@ -91,13 +94,19 @@ def play(desk,row,app,folder,binder,reader):
             report["personalization_status"]="model failed to inspect A"
             report["modification_success"]=False
         else:
+            record=dict(request=prompt,attempted=True)
+            report["model_edits"].append(record)
             scope,packet,edit=desk.personalize(binder,prompt,read)
+            record["receipt"]=edit
             report["journal"].append(dict(op="bind",request=prompt,receipt=edit))
-            report["model_edits"].append(dict(request=prompt,receipt=edit))
             observed=desk.read(1,0,len(state))
             edited=bytearray(state)
             struct.pack_into("<I",edited,0,target)
-            success=observed==edited and desk.read(2,0,len(pixels))==old_pixels
+            from binding.runtime import Action,FIELD,INTEGER,COMMIT
+            correct_selection=edit.get("words")==[int(Action.SET),FIELD,INTEGER,COMMIT]
+            success=(edit.get("ok") is True and edit.get("applied") is True and correct_selection and
+                     observed==edited and desk.read(2,0,len(pixels))==old_pixels)
+            report["requested_write_selected"]=correct_selection
             report.update(modification_success=success,unchanged_outside_word=observed[4:]==old_state[4:],
                           canvas_preserved=desk.read(2,0,len(pixels))==old_pixels)
             if not success:
@@ -138,6 +147,56 @@ def play(desk,row,app,folder,binder,reader):
     return report
 
 
+def attempt_formula(desk, engine, target, dest, result, max_tokens):
+    """Keep the original attempt in the denominator even if generation or validation raises."""
+    receipt = dict(attempted=True, applied=False, rolled_back=False, success=False,
+                   state_preserved=None, behavior=None, handle=1, target_id=target["id"],
+                   request=target["prompt"])
+    result["executable_modification"] = receipt
+    json_file(dest/"verification.json",result)
+    before = None
+    original = None
+    try:
+        before = desk.read(1,0,65536),desk.read(2,0,76800)
+        original = (dest/"program.rabi").read_bytes()
+        receipt.update(desk.patch_program(engine,1,target["prompt"],max_tokens=max_tokens))
+        if not receipt["applied"]:
+            return
+        block = bytes.fromhex(receipt["replacement_hex"])
+        stream = wire.replace_block(original,1,block)
+        actual = desk.request(Op.GET_BLOCK,struct.pack("<H",1),receipt["version"]).body
+        if actual != block:
+            raise ValueError("installed block differs from the proposed block")
+        receipt["state_preserved"] = before == (desk.read(1,0,65536),desk.read(2,0,76800))
+        receipt["behavior"] = verify(target,link_stream(stream),hidden=True,seed=240617)
+        if not receipt["state_preserved"] or not receipt["behavior"]["functional_pass"]:
+            raise ValueError("patch failed state preservation or independent behavior verification")
+        expected_state, expected_pixels = bytearray(before[0]),bytearray(before[1])
+        struct.pack_into("<II",expected_state,8,0,0)
+        transition(target["oracle"],expected_state,expected_pixels,0)
+        frame = desk.event(0,0,0)
+        receipt["resumed_frame"] = frame
+        if frame["state_sha256"]!=sha(expected_state) or frame["pixel_sha256"]!=sha(expected_pixels):
+            raise ValueError("resumed application did not execute the requested formula")
+        (dest/"patched.rabi").write_bytes(stream)
+        receipt["success"] = True
+    except Exception as exc:
+        # Framing/installation refusal, semantic failure and rollback all remain
+        # explicit negative results. Rollback after publication is revision-pinned.
+        receipt["error"] = str(exc)
+        if receipt["applied"]:
+            revision = receipt.get("resumed_frame",{}).get("version", receipt.get("version"))
+            try:
+                desk.request(Op.ROLLBACK,version=revision)
+                receipt["rolled_back"] = True
+                restored = desk.request(Op.GET_BLOCK,struct.pack("<H",1)).body
+                if (restored != wire.split_blocks(original)[1] or
+                        before != (desk.read(1,0,65536),desk.read(2,0,76800))):
+                    raise ValueError("original block or state did not survive rollback")
+            except Exception as rollback_error:
+                receipt["rollback_error"] = str(rollback_error)
+
+
 def run(args):
     with args.corpus.open() as f:
         rows={r["id"]:r for r in map(json.loads,f) if r["id"].startswith("wb.")}
@@ -168,39 +227,24 @@ def run(args):
                 result["behavior"]=check
                 if check["functional_pass"]:
                     result["creation_success"]=True
-                    result.update(play(desk,row,app,dest,binder,reader))
+                    play(desk,row,app,dest,binder,reader,report=result)
                     # A second, independently generated calculator law is requested
                     # after state personalization. Only its first block may be applied.
                     if row["oracle"]["category"]=="calculator" and not patch_attempted:
                         patch_attempted=True
                         target=rows["wb.calculator.sum.0"]
                         if task==target["id"]:target=rows["wb.calculator.product.0"]
-                        before=desk.read(1,0,65536),desk.read(2,0,76800)
-                        patch=desk.patch_program(engine,1,target["prompt"],max_tokens=args.max_tokens)
-                        if patch["applied"]:
-                            original=(dest/"program.rabi").read_bytes()
-                            stream=wire.replace_block(original,1,bytes.fromhex(patch["replacement_hex"]))
-                            actual=desk.request(Op.GET_BLOCK,struct.pack("<H",1),patch["version"]).body
-                            if actual!=bytes.fromhex(patch["replacement_hex"]):raise ValueError("installed block differs")
-                            patch["state_preserved"]=(before==(desk.read(1,0,65536),desk.read(2,0,76800)))
-                            patch["target_id"]=target["id"]
-                            patch["behavior"]=verify(target,link_stream(stream),hidden=True,seed=240617)
-                            if not(patch["state_preserved"] and patch["behavior"]["functional_pass"]):
-                                desk.request(Op.ROLLBACK,version=patch["version"])
-                                patch["rolled_back"]=True
-                                if desk.request(Op.GET_BLOCK,struct.pack("<H",1)).body!=wire.split_blocks(original)[1]:
-                                    raise ValueError("original block was not restored")
-                            else:
-                                (dest/"patched.rabi").write_bytes(stream)
-                                desk.event(0,0,0)
-                        result["executable_modification"]=patch
-            except (ValueError,RuntimeError,OSError) as exc:
+                        attempt_formula(desk,engine,target,dest,result,args.max_tokens)
+            except Exception as exc:
+                result["error_type"]=type(exc).__name__
                 result["error"]=str(exc)
             json_file(dest/"verification.json",result)
             index.append(dict(id=task,split=row["split"],category=result["category"],
                               creation=result["creation_success"],personalization=result.get("modification_success"),
+                              personalization_attempted=result.get("personalization_attempted",False),
                               model_free=result.get("resumed_model_free",False),
-                              executable=result.get("executable_modification",{}).get("behavior",{}).get("functional_pass")))
+                              executable_attempted="executable_modification" in result,
+                              executable=result.get("executable_modification",{}).get("success")))
             print(json.dumps(index[-1]),flush=True)
     json_file(args.out/"summary.json",dict(source="fresh_native_generation",initial_apps=0,attempts=index,
                                           backbone=args.backbone,adapter=str(args.adapter),binder=str(args.binder)))

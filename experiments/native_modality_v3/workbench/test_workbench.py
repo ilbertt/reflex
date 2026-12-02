@@ -89,6 +89,7 @@ def test_full_reference_fixture_replay(tmp_path,records):
     assert score["verified_programs"]==3 and score["verified_resumed_traces"]==3
     assert score["verified_applied_blocks"]==1 and score["verified_screenshots"]==6
     assert score["verified_animation_frames"]==48
+    assert score["executable_attempts"]==1 and score["verified_executable_successes"]==1
 
 
 def test_glyph_lookup_is_available_to_numerical_guest(tmp_path):
@@ -169,3 +170,65 @@ def test_volume_capabilities_cross_application_visibility_and_atomic_faults(tmp_
     revision=desk.inspect()["version"]
     with pytest.raises(ValueError):desk.event(16,0,0)
     assert desk.inspect()["version"]==revision and desk.volume_snapshot(volume)==before
+
+
+@pytest.mark.parametrize("condition",["unchanged","exception","wrong_formula","state_mismatch"])
+def test_failed_patches_are_attempts(tmp_path,records,condition):
+    from types import SimpleNamespace
+    src = next(r for r in records if r["id"]=="wb.calculator.product.0")
+    target = next(r for r in records if r["id"]=="wb.calculator.sum.0")
+    different = next(r for r in records if r["id"]=="wb.calculator.difference.0")
+    candidate = {"unchanged":src,"exception":src,"wrong_formula":different,"state_mismatch":target}[condition]
+    engine = FixtureConstructor({src["prompt"]:src["native"],target["prompt"]:candidate["native"]})
+    corpus = tmp_path/"rows.jsonl"
+    corpus.write_text("".join(json.dumps(r)+"\n" for r in records))
+    a=SimpleNamespace(corpus=corpus,ids=[src["id"]],out=tmp_path/"results",backbone="fixture",
+                      adapter="fixture",binder=None,max_tokens=384)
+    original_patch=Workbench.patch_program
+    original_read=Workbench.read
+    def patch_probe(self,*args,**kwargs):
+        rec = json.loads((a.out/src["id"]/"verification.json").read_text())["executable_modification"]
+        assert rec["attempted"] and rec["success"] is False
+        if condition=="exception":
+            raise ValueError("fixture generation error")
+        result=original_patch(self,*args,**kwargs)
+        self.disturb_observation=condition=="state_mismatch"
+        return result
+    def read_probe(self,region,*args,**kwargs):
+        data=original_read(self,region,*args,**kwargs)
+        if region==1 and getattr(self,"disturb_observation",False):
+            self.disturb_observation=False
+            return bytes([data[0]^1])+data[1:]
+        return data
+    with patch("workbench.demo.load_engine",return_value=engine),patch.object(Workbench,"patch_program",patch_probe),patch.object(Workbench,"read",read_probe):
+        run(a)
+    report=json.loads((a.out/src["id"]/"verification.json").read_text())
+    summary=json.loads((a.out/"summary.json").read_text())["attempts"][0]
+    receipt=report["executable_modification"]
+    assert summary["executable_attempted"] and summary["executable"] is False
+    assert receipt["attempted"] and receipt["success"] is False
+    assert receipt["applied"]==(condition in ("wrong_formula","state_mismatch"))
+    assert receipt["rolled_back"]==receipt["applied"]
+    assert "rollback_error" not in receipt
+    checks=replay(a.out,corpus)
+    assert checks["executable_attempts"]==1 and checks["verified_executable_successes"]==0
+    if condition=="state_mismatch":
+        assert receipt["behavior"]["functional_pass"] and not receipt["state_preserved"]
+
+
+def test_declined_typed_edit_counts_as_failure_even_when_initial_value_matches(tmp_path,records):
+    from binding.runtime import COMMIT,DECLINE,Packet
+    from edit_control import Edit,READ,PREFIX
+    from workbench.demo import play
+    row=next(r for r in records if r["id"]=="wb.calculator.product.0")
+    engine=FixtureConstructor({row["prompt"]:row["native"],PREFIX+"Read A.":Edit(READ,0).words()})
+    class Declines:
+        def generate(self,scope):
+            return Packet(scope.nonce,(DECLINE,COMMIT))
+    desk=Workbench(tmp_path/"desk")
+    folder=tmp_path/"app"
+    app=desk.create(engine,row["prompt"],folder,a=137,b=7)
+    with patch("workbench.demo.example_inputs",return_value=(137,7)):
+        obs=play(desk,row,app,folder,Declines(),engine)
+    receipt=obs["model_edits"][0]["receipt"]
+    assert receipt["ok"] and not receipt["applied"] and obs["modification_success"] is False
