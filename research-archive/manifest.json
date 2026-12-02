@@ -1,0 +1,1265 @@
+{
+  "assets": {
+    "native_modality_v1": {
+      "name": "native_modality_v1.tar.gz",
+      "sha256": "9b2c4460e504de49831cd16183a277d8a99d9e38550f9a8c464baf1f5c11358a"
+    },
+    "native_modality_v2": {
+      "name": "native_modality_v2.tar.gz",
+      "sha256": "8cadd1642eb5b3b29478ffb5cb87bc385dc7a6da405162d8c7e7a03ef6848897"
+    },
+    "neural_dataflow_execution": {
+      "name": "neural_dataflow_execution.tar.gz",
+      "sha256": "64e4f07a0aa825ac5073769a7436f29ad02769686910af64f1b2327771497fcc"
+    }
+  },
+  "paths": {
+    "experiments/native_modality_v1/dataset/blind.jsonl": {
+      "bytes": 12969,
+      "group": "native_modality_v1",
+      "oid": "1da6be3cf81eeb8977ababdaf4387bef53cefa9b",
+      "private": false,
+      "sha256": "35bab39757a359cd41e6a31f23d1ec2b43b616a60427fc886d6d64cc057b1a4b"
+    },
+    "experiments/native_modality_v1/dataset/challenge.jsonl": {
+      "bytes": 9252,
+      "group": "native_modality_v1",
+      "oid": "b2a69e3ca29244b7bedd3f056a4ca9e5ac17fc3d",
+      "private": false,
+      "sha256": "74e5f56bb20a25a38f58b041d9ed1a52ffa9c9d6e718b0f63ba6d4f91001e5df"
+    },
+    "experiments/native_modality_v1/dataset/edits.jsonl": {
+      "bytes": 171600,
+      "group": "native_modality_v1",
+      "oid": "865b7bbf3f26c38075a21b59b96394cfc47c0e2f",
+      "private": false,
+      "sha256": "4803023817d0a4e20f3800a213af4318c5f4633d6db66292ed27d4a72e8253ec"
+    },
+    "experiments/native_modality_v1/dataset/expansion.jsonl": {
+      "bytes": 161227,
+      "group": "native_modality_v1",
+      "oid": "76518eb5715ff3b9daff1fb66f39fddb82d8b505",
+      "private": false,
+      "sha256": "ecc89c00ee62ddf051148b2ab2ed341cf7f1eb9728e13a1aa38ce2973f2168d7"
+    },
+    "experiments/native_modality_v1/dataset/paraphrases.jsonl": {
+      "bytes": 320776,
+      "group": "native_modality_v1",
+      "oid": "5ef4525b46ecdaab06a0f20777d4073d28ef4349",
+      "private": false,
+      "sha256": "363076e818cc3ccdda1312a3d5ab68df0c3058fc6af93279956994cc51649323"
+    },
+    "experiments/native_modality_v1/dataset/verified.jsonl": {
+      "bytes": 663538,
+      "group": "native_modality_v1",
+      "oid": "3d691d73178867ae750fd8cc1d535c2dcc5e69cb",
+      "private": false,
+      "sha256": "9e398d5cc4f7f24097fe9f1ed4d115757d66dd9d11508831cc7058a29248596b"
+    },
+    "experiments/native_modality_v1/results/blind-plain700-assembly.jsonl": {
+      "bytes": 12135,
+      "group": "native_modality_v1",
+      "oid": "a4793d110a2fcda8eb442139b2e385536fbe64eb",
+      "private": false,
+      "sha256": "4cefe2baf630d9051b72d9ac8ce9a3dff4c5f0195844224d0453798b8e679fa8"
+    },
+    "experiments/native_modality_v1/results/blind-plain700-native.jsonl": {
+      "bytes": 9881,
+      "group": "native_modality_v1",
+      "oid": "fe73989093f74427b8c099ec3bb0d88d9c60c202",
+      "private": false,
+      "sha256": "d28ce7570af4d5d78081294f3c49e73834f001901938f138b4620fb4eaa02ffb"
+    },
+    "experiments/native_modality_v1/results/blind-step400-assembly.jsonl": {
+      "bytes": 12579,
+      "group": "native_modality_v1",
+      "oid": "3e3d94494a8d6f1059f606cce92259b7b6ac70c1",
+      "private": false,
+      "sha256": "156b78cc03b09fd90fde260a96517f424125fada0869761df060ab7438b285c1"
+    },
+    "experiments/native_modality_v1/results/blind-step400-native.jsonl": {
+      "bytes": 10336,
+      "group": "native_modality_v1",
+      "oid": "6eb50300fdc17cb17d0179483b1b52c16ce3dd1a",
+      "private": false,
+      "sha256": "09886224ee6808f8ca0d154e66b3021157a1fe356c85d45555494fe5793000fe"
+    },
+    "experiments/native_modality_v1/results/blind-views700-assembly.jsonl": {
+      "bytes": 15790,
+      "group": "native_modality_v1",
+      "oid": "846b969daf9919a27615d3e84a75328440ad7a9e",
+      "private": false,
+      "sha256": "89543cc198b2599b7f660cd125f2ea5d95678dfaf5242d1c820c4a9351176a20"
+    },
+    "experiments/native_modality_v1/results/blind-views700-native.jsonl": {
+      "bytes": 9984,
+      "group": "native_modality_v1",
+      "oid": "0ecf8e38ef16d4e6c490c7424f571d09ff920ab9",
+      "private": false,
+      "sha256": "b6e19d1cef74507a8f489ad65d7cf6661c0501af1440a3ad44fa7a11f84ccaf2"
+    },
+    "experiments/native_modality_v1/results/challenge-assembly.jsonl": {
+      "bytes": 11167,
+      "group": "native_modality_v1",
+      "oid": "812e772560e91ba6738d89e6506c8e619caba6eb",
+      "private": false,
+      "sha256": "cf2880ceba949350368b51615ad390169e059fc7a556480d24d8c88017ac2a11"
+    },
+    "experiments/native_modality_v1/results/challenge-native.jsonl": {
+      "bytes": 9088,
+      "group": "native_modality_v1",
+      "oid": "a0098c095f8f483e7300c3ff0b452024e28722e2",
+      "private": false,
+      "sha256": "978c0050cc6c1288ad02225846c6c18294eec2e5c6e0755fc04627dd96715072"
+    },
+    "experiments/native_modality_v1/results/challenge-plain700-assembly.jsonl": {
+      "bytes": 11572,
+      "group": "native_modality_v1",
+      "oid": "fc0697945ea3286ef81726a9644753e157862f94",
+      "private": false,
+      "sha256": "feb2e4df31e856aa2d3348e0e2e33dc0893ec77b6a5633b17a3af45f56e0a442"
+    },
+    "experiments/native_modality_v1/results/challenge-plain700-native.jsonl": {
+      "bytes": 8972,
+      "group": "native_modality_v1",
+      "oid": "9adbfe4797bd95ff52f8d355741189038e0e45e2",
+      "private": false,
+      "sha256": "c120a015ae841e56ef951b020f7e330cd0b30b833f7ede67b5e48108b721d3a6"
+    },
+    "experiments/native_modality_v1/results/challenge-views700-assembly.jsonl": {
+      "bytes": 11125,
+      "group": "native_modality_v1",
+      "oid": "208913e38d33c064c9427615bf811ef98c66abc7",
+      "private": false,
+      "sha256": "57dd5a29331b30531a81d52237cbd2c134f922c1e48dbfa6f60fc46f6996011f"
+    },
+    "experiments/native_modality_v1/results/challenge-views700-native.jsonl": {
+      "bytes": 8789,
+      "group": "native_modality_v1",
+      "oid": "abab637e091762ba1a56d5da11e5a3b04a2a968e",
+      "private": false,
+      "sha256": "7f53e79fe367da4fea4b599e1cf96f281bffb07e21b5275a5283c29555b7dd6e"
+    },
+    "experiments/native_modality_v1/results/edit-heldout.jsonl": {
+      "bytes": 23581,
+      "group": "native_modality_v1",
+      "oid": "18668f67d8041aa5093271e50ebd3d29c6ce48c5",
+      "private": false,
+      "sha256": "b223dab62bb0b859cee3b37f618c4c8060e723c35925cff526ae0484cdcfc277"
+    },
+    "experiments/native_modality_v1/results/expanded-assembly.jsonl": {
+      "bytes": 187213,
+      "group": "native_modality_v1",
+      "oid": "fa0e6e3328c8901165e3461e98de00dfd2a7b950",
+      "private": false,
+      "sha256": "432cef3915f18dd6eda49c8e2d86f74f415e1c71a87cbaf00c02be6c3b6560cb"
+    },
+    "experiments/native_modality_v1/results/expanded-challenge-assembly.jsonl": {
+      "bytes": 11296,
+      "group": "native_modality_v1",
+      "oid": "7c9fe3af3b13a408a9ad8f8bb2851bc6dd688613",
+      "private": false,
+      "sha256": "8ff4ecefb244255c7df5a1b258d4e7b3fb8f07346b02f59f3b93c6900f57623f"
+    },
+    "experiments/native_modality_v1/results/expanded-challenge-native.jsonl": {
+      "bytes": 8997,
+      "group": "native_modality_v1",
+      "oid": "6958b11ec21371d8856a27b0673efdb363104d58",
+      "private": false,
+      "sha256": "0fb16cc768250ebc3ce5160f7846930410b32a0914904f80e79a7160b28ef54c"
+    },
+    "experiments/native_modality_v1/results/expanded-native.jsonl": {
+      "bytes": 142793,
+      "group": "native_modality_v1",
+      "oid": "36e8c0ae9c6166c9b89ab3415d70f4b5de3a5910",
+      "private": false,
+      "sha256": "5810e9d0f4efdb72c0f97f1dd1c710ea387f110296d36e46342629fe4554c96a"
+    },
+    "experiments/native_modality_v1/results/feedback-replay.jsonl": {
+      "bytes": 117522,
+      "group": "native_modality_v1",
+      "oid": "67ead776892b5cfa85b59ca3dfc2b73a0670b99b",
+      "private": false,
+      "sha256": "8501d20287cb4af2b16319e7f9ac3034cd7b421616429c91a20d28da5ce5324e"
+    },
+    "experiments/native_modality_v1/results/latency.jsonl": {
+      "bytes": 29544,
+      "group": "native_modality_v1",
+      "oid": "ca8cd0a79b66f96ae0ed3cd9587e7907969afc3c",
+      "private": false,
+      "sha256": "1ce37f821998378d2ff7029de385c3397a5aab5b68e076110cfb1c44e6ced920"
+    },
+    "experiments/native_modality_v1/results/pilot-assembly.jsonl": {
+      "bytes": 55642,
+      "group": "native_modality_v1",
+      "oid": "e83d2dcef3f50f8f8908197fdb045e3bea5b2462",
+      "private": false,
+      "sha256": "79a5a10f65f1e68861e6e684278c6ce0417fbcea938cd427327750996c386775"
+    },
+    "experiments/native_modality_v1/results/pilot-native.jsonl": {
+      "bytes": 39793,
+      "group": "native_modality_v1",
+      "oid": "1418d93e6056dc3b26dc9d8e8b298f6ba2bddf2d",
+      "private": false,
+      "sha256": "c3ff77065989fe68703d2f64d580e55194db64e0bc124f78cd8e10a2beab08fe"
+    },
+    "experiments/native_modality_v1/results/plain700-assembly.jsonl": {
+      "bytes": 195031,
+      "group": "native_modality_v1",
+      "oid": "12a93509b15e5095e0dc0de7ad6dd11e9c63cd09",
+      "private": false,
+      "sha256": "77ed415c45f39ab2ceb520ba73f6abef8e41b0e5277a67a3aad576d5893f6e31"
+    },
+    "experiments/native_modality_v1/results/plain700-native.jsonl": {
+      "bytes": 139271,
+      "group": "native_modality_v1",
+      "oid": "76b81957284a45d910f8c69646bc214eab6be0c6",
+      "private": false,
+      "sha256": "4acbccd3c155ac1f0916104316d100f9e75c2d1674199af56145c09fc9861384"
+    },
+    "experiments/native_modality_v1/results/preference-eval.jsonl": {
+      "bytes": 144678,
+      "group": "native_modality_v1",
+      "oid": "86cb2dd39a9ebdda033d3a30264fc0548ce48ff4",
+      "private": false,
+      "sha256": "a7f942279967ce9290a78a07ebb0f60b0e95c48f96b2a50bf437db8b504bc0e3"
+    },
+    "experiments/native_modality_v1/results/preference/candidates.jsonl": {
+      "bytes": 125699,
+      "group": "native_modality_v1",
+      "oid": "0237e8cf6de8319dc4b8b08e19659e46cdcd3401",
+      "private": false,
+      "sha256": "4c486ea962d98b2678ed4b29bcddf19cebf29e9c8d4760773ba3aa98b1863993"
+    },
+    "experiments/native_modality_v1/results/preference/pairs.jsonl": {
+      "bytes": 24061,
+      "group": "native_modality_v1",
+      "oid": "b92fa5bbff9a280c23a5706d97f9ba810ccd5c52",
+      "private": false,
+      "sha256": "34e41cb4e233e8d6423bb4282c7484db5e8e5a364f75c0a31d4f560f878dfd36"
+    },
+    "experiments/native_modality_v1/results/random100.jsonl": {
+      "bytes": 40175,
+      "group": "native_modality_v1",
+      "oid": "7118227f07b87645761282e6f810c8ccf711d591",
+      "private": false,
+      "sha256": "d3106be2cf61773a2844c1cce32e2c6b95bd299fd654fa1b132358f57168eca0"
+    },
+    "experiments/native_modality_v1/results/reproduction/deterministic/reference-assembly.jsonl": {
+      "bytes": 55429,
+      "group": "native_modality_v1",
+      "oid": "7e8a74513e19c04b4ae52f8c9410b39b0cc0b1c2",
+      "private": false,
+      "sha256": "5a05141f58acea9e0d0857167d6fd11107b341815c33386dd379900fdf16aaea"
+    },
+    "experiments/native_modality_v1/results/reproduction/deterministic/reference-native.jsonl": {
+      "bytes": 40197,
+      "group": "native_modality_v1",
+      "oid": "7ce37875b927a42336d30569902a883282afae8b",
+      "private": false,
+      "sha256": "dec8f068941ce84d25661b5cb3a90092e97d02ef0b8bd9ebc402a7a8d2a110ca"
+    },
+    "experiments/native_modality_v1/results/reproduction/deterministic/repeat-assembly.jsonl": {
+      "bytes": 55431,
+      "group": "native_modality_v1",
+      "oid": "2410aea283ce2c52c1926a53ed670a74d41bc1d0",
+      "private": false,
+      "sha256": "5642533cea6a8b440840623c28e7dce8b60ba76cc15a5b1fe03d5b0ac130d5f2"
+    },
+    "experiments/native_modality_v1/results/reproduction/deterministic/repeat-native.jsonl": {
+      "bytes": 40171,
+      "group": "native_modality_v1",
+      "oid": "bccde414e90938a9af953baea38a19cf99800b1e",
+      "private": false,
+      "sha256": "ca0bd40eabfbeca23e4d6d843f276708931ac8a7a6c5902f7464b8bfc8e2a65f"
+    },
+    "experiments/native_modality_v1/results/step250-assembly.jsonl": {
+      "bytes": 27740,
+      "group": "native_modality_v1",
+      "oid": "46abd4a6ecca10ac90047cceeb5e2468a113c9ab",
+      "private": false,
+      "sha256": "5539ff689aa8749d03677905afe4cb74656af156ac5f26cdb211a8b00df5120b"
+    },
+    "experiments/native_modality_v1/results/step250-native.jsonl": {
+      "bytes": 19747,
+      "group": "native_modality_v1",
+      "oid": "38dbe33a5362dd71ea294eee5de0316cc442f5a4",
+      "private": false,
+      "sha256": "a2a1ecdebd1dcafc626aa899ce859c651ff0e99acb0db506ec96750ccf5c7e7b"
+    },
+    "experiments/native_modality_v1/results/step400-assembly.jsonl": {
+      "bytes": 193252,
+      "group": "native_modality_v1",
+      "oid": "ac2c03798eca78f4a982380879e87069a8c5f62f",
+      "private": false,
+      "sha256": "789608782bb21ed6582754b73ea4d131b665e757f7d4a39713f19b3c09c4fc2d"
+    },
+    "experiments/native_modality_v1/results/step400-native.jsonl": {
+      "bytes": 143613,
+      "group": "native_modality_v1",
+      "oid": "05a222caa59881ba81e3eacfa00175bacf4c18ba",
+      "private": false,
+      "sha256": "54a7e912346998ec0fb1615ca67d195be949494c16d1dd92fa4d311553cc604b"
+    },
+    "experiments/native_modality_v1/results/step400-unconstrained.jsonl": {
+      "bytes": 132831,
+      "group": "native_modality_v1",
+      "oid": "695dbf2304ff9c70559291c1219745b4cf581f85",
+      "private": false,
+      "sha256": "760b97e7b004a95ccffc3f4f363195ce2df568da22c2059fc9c335bd8336b34f"
+    },
+    "experiments/native_modality_v1/results/step500-control.jsonl": {
+      "bytes": 140711,
+      "group": "native_modality_v1",
+      "oid": "3bf3f9a342499be6e1ecc1c0d48e7b360ffacf10",
+      "private": false,
+      "sha256": "2e89ada8104c35712847f27306d7b5f1cc41e8ad6f50dd185849e1e16532bd1c"
+    },
+    "experiments/native_modality_v1/results/step500-replay.jsonl": {
+      "bytes": 140954,
+      "group": "native_modality_v1",
+      "oid": "744e75c253517fc19671f2f0fd922233494df6de",
+      "private": false,
+      "sha256": "72d73506f7756eb62f719e1d49769f1f6875165aa7a928d43f92c53a5b84764d"
+    },
+    "experiments/native_modality_v1/results/train-sample-11.jsonl": {
+      "bytes": 118046,
+      "group": "native_modality_v1",
+      "oid": "b4a0490bb55bb8b5d8ceb5e7a59ae0030894dfd4",
+      "private": false,
+      "sha256": "9bc04bd3b62019f961f7eb3935b105b3bcd93f6133328ffd3a0086c321cc0719"
+    },
+    "experiments/native_modality_v1/results/train-sample-37.jsonl": {
+      "bytes": 118386,
+      "group": "native_modality_v1",
+      "oid": "5f8199988fbf0fe737fa0266bbe12fcf4d50661c",
+      "private": false,
+      "sha256": "9f00b09791de4d6e68c40ba68ad550434e98ae896fb463843da73965d1f481fc"
+    },
+    "experiments/native_modality_v1/results/train-sample-83.jsonl": {
+      "bytes": 117756,
+      "group": "native_modality_v1",
+      "oid": "6dee3c9cb934b4b2340af83933d07ae076d6da25",
+      "private": false,
+      "sha256": "9e65a1eaa3087f60af246ffd1c46c4867e58248ca13c5ca389368e78ef8ea26a"
+    },
+    "experiments/native_modality_v1/results/views700-assembly.jsonl": {
+      "bytes": 192191,
+      "group": "native_modality_v1",
+      "oid": "0d6600640e63da93a696d211334779080c452ce2",
+      "private": false,
+      "sha256": "4bd6ed8c0d9685415f8aa593754a56e08510b90a2073003e21458d51689b7073"
+    },
+    "experiments/native_modality_v1/results/views700-native.jsonl": {
+      "bytes": 142466,
+      "group": "native_modality_v1",
+      "oid": "8334f259aa153c6bb2c6994aa246810b461f4361",
+      "private": false,
+      "sha256": "fb34b7c2299631bb9f2397751bce8b70120db08c966af3d88b00c138a6979006"
+    },
+    "experiments/native_modality_v1/results/zero-shot-chat.jsonl": {
+      "bytes": 203316,
+      "group": "native_modality_v1",
+      "oid": "149ef17ebe26342fc6947b85c5be412374a709bf",
+      "private": false,
+      "sha256": "0c39c5ccbeec39fc2032ddf1bb04a196be16b9a069d2233d124f8b7c2dafb294"
+    },
+    "experiments/native_modality_v1/results/zero-shot.jsonl": {
+      "bytes": 304015,
+      "group": "native_modality_v1",
+      "oid": "3322c83f6e4b86627de8dd8aca2e5e422c450323",
+      "private": false,
+      "sha256": "a78634204727d186511d654418b9344573999f8dd980f9e44e4bb27a238c6be5"
+    },
+    "experiments/neural_dataflow_execution/checkpoints/benchmark_cpu.history.json": {
+      "bytes": 980,
+      "group": "neural_dataflow_execution",
+      "oid": "cadbe6b3751e288d7b8b46508c1d033e2796e905",
+      "private": false,
+      "sha256": "529c779883632bb6f5636ebf00b60d5d5a2a21ed181040035b381c6c39ee89be"
+    },
+    "experiments/neural_dataflow_execution/checkpoints/benchmark_cpu.pt": {
+      "bytes": 1159958,
+      "group": "neural_dataflow_execution",
+      "oid": "a6a9eff22198a8886d5d257627395a369fa2d1ef",
+      "private": true,
+      "sha256": "72062378b6a6843e91432fa21534cbbc1004842e53abb81943b941690e9876ef"
+    },
+    "experiments/neural_dataflow_execution/checkpoints/benchmark_cpu.train.json": {
+      "bytes": 1041,
+      "group": "neural_dataflow_execution",
+      "oid": "bf8b36d1fc5854028b15937ebd51acd8dfcbb20d",
+      "private": false,
+      "sha256": "7e8514cda4acf21cdac0533b313fbcc20a0987b25315422f34ecc976480585c8"
+    },
+    "experiments/neural_dataflow_execution/checkpoints/benchmark_mps.history.json": {
+      "bytes": 980,
+      "group": "neural_dataflow_execution",
+      "oid": "e3e938bdb2e154a3f07ab8a2627aad4f7c21f5ab",
+      "private": false,
+      "sha256": "8ada3481542c68560b303d359530767e06d78039a7563a4ab1ba1feb09cbc536"
+    },
+    "experiments/neural_dataflow_execution/checkpoints/benchmark_mps.pt": {
+      "bytes": 1159958,
+      "group": "neural_dataflow_execution",
+      "oid": "2b3385b622584ef1b79d0493331e852981eea775",
+      "private": true,
+      "sha256": "8e96a3512baed2f306c8a96b6c6e4556fc9908e83fac4e37e22b4ef1b3d786d8"
+    },
+    "experiments/neural_dataflow_execution/checkpoints/benchmark_mps.train.json": {
+      "bytes": 1043,
+      "group": "neural_dataflow_execution",
+      "oid": "ef99c730cbc44bfe16ee1e16f2f85b845d99c934",
+      "private": false,
+      "sha256": "ad2eaddc868eb046975725098596cd7583f863db0927e7540587717ae270bf39"
+    },
+    "experiments/neural_dataflow_execution/checkpoints/df_categorical_n256_seed0.history.json": {
+      "bytes": 4143,
+      "group": "neural_dataflow_execution",
+      "oid": "0a5f60e56223ee43bc6b6744d9c0cf1d8f3880a0",
+      "private": false,
+      "sha256": "897d0731acd435f550f5f26720266b217defc23b4f633be10f83eb1576328ec9"
+    },
+    "experiments/neural_dataflow_execution/checkpoints/df_categorical_n256_seed0.pt": {
+      "bytes": 1382186,
+      "group": "neural_dataflow_execution",
+      "oid": "f1db1591aa40a93663a394420a819e7af40f0355",
+      "private": true,
+      "sha256": "45985d632db4e55a0d0ad30d26cdc6d53519f10163f5bec0ef56e94cba6464cb"
+    },
+    "experiments/neural_dataflow_execution/checkpoints/df_categorical_n256_seed0.train.json": {
+      "bytes": 1069,
+      "group": "neural_dataflow_execution",
+      "oid": "0249daf0e2afbb3dcfa2608445a3b7d9cbed23d7",
+      "private": false,
+      "sha256": "6fb6f65e8c5031ab40cddf7e690624cae8135de52b1962920be5102ed555fe09"
+    },
+    "experiments/neural_dataflow_execution/checkpoints/df_categorical_seed0.history.json": {
+      "bytes": 4183,
+      "group": "neural_dataflow_execution",
+      "oid": "6cdbc36e4b4a015b0fdbceba213d911bd9d43324",
+      "private": false,
+      "sha256": "f4bdbeb5188f0c042af8565f715ee27369dc3b64d61eaff7dc25f5231eedc336"
+    },
+    "experiments/neural_dataflow_execution/checkpoints/df_categorical_seed0.pt": {
+      "bytes": 1381842,
+      "group": "neural_dataflow_execution",
+      "oid": "ee3ab54086eb48318c7d5c10a091353750ea46ad",
+      "private": true,
+      "sha256": "f86b62f82ff4838e76707b0475dba7816b33d43f4bb529c15e7891fc52d0e714"
+    },
+    "experiments/neural_dataflow_execution/checkpoints/df_categorical_seed0.train.json": {
+      "bytes": 1073,
+      "group": "neural_dataflow_execution",
+      "oid": "d6f41c1b771005c915bafa6f0d4dde5afb116729",
+      "private": false,
+      "sha256": "4cad7e9802c9513d53f7e4c8a9495cc99e16122b632a28f0d94e9676c8f2f158"
+    },
+    "experiments/neural_dataflow_execution/checkpoints/df_categorical_seed1.history.json": {
+      "bytes": 4199,
+      "group": "neural_dataflow_execution",
+      "oid": "3a0692f11df35c00bf90c5d088f88201847e6203",
+      "private": false,
+      "sha256": "36f0d55c083409a042ce90dd3ab6cc6c03fa5d6ae6bbb0ee02435b827c68da0e"
+    },
+    "experiments/neural_dataflow_execution/checkpoints/df_categorical_seed1.pt": {
+      "bytes": 1381842,
+      "group": "neural_dataflow_execution",
+      "oid": "803c3ee7d875d69db15478988dcc5f5b928b4c49",
+      "private": true,
+      "sha256": "aa577395d6e89672f9c43b0ffb0117a784f91cd05c133c9b49e071f121bb4c97"
+    },
+    "experiments/neural_dataflow_execution/checkpoints/df_categorical_seed1.train.json": {
+      "bytes": 1075,
+      "group": "neural_dataflow_execution",
+      "oid": "d351a8f2abfd4a67426b0c4357be6e6df2921733",
+      "private": false,
+      "sha256": "8583c7b88815574af2e2fe806352adce33072ed6bdd212280f023b399960e5b7"
+    },
+    "experiments/neural_dataflow_execution/checkpoints/df_categorical_seed2.history.json": {
+      "bytes": 4161,
+      "group": "neural_dataflow_execution",
+      "oid": "d3e79e30feab0f1b1f457ad2b38c7a692eb8ed52",
+      "private": false,
+      "sha256": "462201e481199befb5e417caefd7a46dcf3acae8a8a07cb9c96847370538a556"
+    },
+    "experiments/neural_dataflow_execution/checkpoints/df_categorical_seed2.pt": {
+      "bytes": 1381842,
+      "group": "neural_dataflow_execution",
+      "oid": "89aeed890b0de3cca60ec49d5693a89c0b131531",
+      "private": true,
+      "sha256": "f12ccf0bd88b2486ed701d3bad261f5294c53b975dec4721770365e80f55386e"
+    },
+    "experiments/neural_dataflow_execution/checkpoints/df_categorical_seed2.train.json": {
+      "bytes": 1079,
+      "group": "neural_dataflow_execution",
+      "oid": "89f1d1932db40a49ffa9ae4e595d154d4b720ccf",
+      "private": false,
+      "sha256": "51de6100359c68989ee20188f6a195823d143eb3262901dee1d07d7466f8a36f"
+    },
+    "experiments/neural_dataflow_execution/checkpoints/df_pointer_bitwise_seed0.history.json": {
+      "bytes": 4220,
+      "group": "neural_dataflow_execution",
+      "oid": "bb3bb2107ba7ed0ceacbf6afc2a6eb1f07fb62e1",
+      "private": false,
+      "sha256": "68b92458f941413abd48dac81bc2639270ef2a4dbbfd7819a42ca8b651643881"
+    },
+    "experiments/neural_dataflow_execution/checkpoints/df_pointer_bitwise_seed0.pt": {
+      "bytes": 1534072,
+      "group": "neural_dataflow_execution",
+      "oid": "3e2d347c528345ac2db96c8463030ab23b31be75",
+      "private": true,
+      "sha256": "06f3daaf504c6d01b84256b00aa10c4df24accf86c81ba6c1be639935cc28fe9"
+    },
+    "experiments/neural_dataflow_execution/checkpoints/df_pointer_bitwise_seed0.train.json": {
+      "bytes": 1072,
+      "group": "neural_dataflow_execution",
+      "oid": "411dc3470347f65e7969d99641effbb6f1c302e0",
+      "private": false,
+      "sha256": "149c9bd174cc2ae555b9b9954057596b8d3d7a9f152b120325e8c805fb0641be"
+    },
+    "experiments/neural_dataflow_execution/checkpoints/df_pointer_chunk_seed0.history.json": {
+      "bytes": 4197,
+      "group": "neural_dataflow_execution",
+      "oid": "1d8f28a02abfc83b0f5f912c093b074fced5b833",
+      "private": false,
+      "sha256": "64f2f0d603b621ab620554e973127f86248924e3b50361e9dabb551c41eba82f"
+    },
+    "experiments/neural_dataflow_execution/checkpoints/df_pointer_chunk_seed0.pt": {
+      "bytes": 1160562,
+      "group": "neural_dataflow_execution",
+      "oid": "cff7346b763864dc29adeafb9007641e669e48fa",
+      "private": true,
+      "sha256": "8ff730d81483a033235fa28c89f7e8cfb918be21313e6cf639d69425016221f7"
+    },
+    "experiments/neural_dataflow_execution/checkpoints/df_pointer_chunk_seed0.train.json": {
+      "bytes": 1053,
+      "group": "neural_dataflow_execution",
+      "oid": "1e2109ddd1517f147c283e5512077c5009c6fc1f",
+      "private": false,
+      "sha256": "ad4d405546e50868d67e9709bafdf56d8ab117adc4791670e5805b51f3560e1d"
+    },
+    "experiments/neural_dataflow_execution/checkpoints/df_pointer_feedforward_seed0.history.json": {
+      "bytes": 4201,
+      "group": "neural_dataflow_execution",
+      "oid": "ce530f24310e90379da93440d493c6be6b9d82dd",
+      "private": false,
+      "sha256": "ff8d1844a412e159e5d7821335a5ed0236a69c990f3f5d69f4cfd5b31b23a31c"
+    },
+    "experiments/neural_dataflow_execution/checkpoints/df_pointer_feedforward_seed0.pt": {
+      "bytes": 1160922,
+      "group": "neural_dataflow_execution",
+      "oid": "287e1e047cbc711af4a99ce6cbc66c07c82ace13",
+      "private": true,
+      "sha256": "3de839fac2dec25abe6bbf136c4e9993fc83faf6daa115c54387e3dc77717d6f"
+    },
+    "experiments/neural_dataflow_execution/checkpoints/df_pointer_feedforward_seed0.train.json": {
+      "bytes": 1075,
+      "group": "neural_dataflow_execution",
+      "oid": "119f49740441c2651a13f7bad4f38dc7d341c149",
+      "private": false,
+      "sha256": "aa5af38646469f4911dd8a532ea654cd11ccd772f8416cdcfc51bbfd037a10be"
+    },
+    "experiments/neural_dataflow_execution/checkpoints/df_pointer_legacy_seed0.history.json": {
+      "bytes": 4163,
+      "group": "neural_dataflow_execution",
+      "oid": "3a01fdaa23821080fd631934389e38b29764b53e",
+      "private": false,
+      "sha256": "d3cf3286294dbcc6fa81e8c01ae81f93019f3e12c9afbbdfe3951fa60f27f6d9"
+    },
+    "experiments/neural_dataflow_execution/checkpoints/df_pointer_legacy_seed0.pt": {
+      "bytes": 1140730,
+      "group": "neural_dataflow_execution",
+      "oid": "bacc3af8f6b59a8075d82d829ce00f501be2adec",
+      "private": true,
+      "sha256": "f60c43b0200c0f28c17dd94babee48a39454c3fecccffd9eecd88769b5c44fed"
+    },
+    "experiments/neural_dataflow_execution/checkpoints/df_pointer_legacy_seed0.train.json": {
+      "bytes": 1049,
+      "group": "neural_dataflow_execution",
+      "oid": "be4e5a74e2680adeb28a4bd7197e7263926b4d83",
+      "private": false,
+      "sha256": "289b3d251f8fa34f0106f75b27e3ce4f74e5e47e62b42796e47a6c1d30516122"
+    },
+    "experiments/neural_dataflow_execution/checkpoints/df_pointer_n256_seed0.history.json": {
+      "bytes": 4186,
+      "group": "neural_dataflow_execution",
+      "oid": "293129928024f26ee449c240e7c3e0ef9ffd844b",
+      "private": false,
+      "sha256": "d4b35aae02ea4900b25e00a71836312812b3934bb6c1565f3fe3125225b6e284"
+    },
+    "experiments/neural_dataflow_execution/checkpoints/df_pointer_n256_seed0.pt": {
+      "bytes": 1160438,
+      "group": "neural_dataflow_execution",
+      "oid": "552c6191aa752c11d78b2b8ab3edf32c9344f9fd",
+      "private": true,
+      "sha256": "6dff18a7d1f3bc09903714ea406a00e0727e0dfbf4b361b562f228ce65f0cbf8"
+    },
+    "experiments/neural_dataflow_execution/checkpoints/df_pointer_n256_seed0.train.json": {
+      "bytes": 1073,
+      "group": "neural_dataflow_execution",
+      "oid": "b5eb2b92e1bb2fb12b0e987e749c6dd245d7993d",
+      "private": false,
+      "sha256": "383ba5b29c9ab579d9d18d0ed1ec05a4ad1b7c45b61dab6cfc5cae3c65f6cf22"
+    },
+    "experiments/neural_dataflow_execution/checkpoints/df_pointer_n64_seed0.history.json": {
+      "bytes": 4176,
+      "group": "neural_dataflow_execution",
+      "oid": "5f38c62f421e12d99a70340378c9a9059c57948d",
+      "private": false,
+      "sha256": "20c2470215bce8190823e6d553b8acd3976f9504c452a7ea9c420bf973fa200b"
+    },
+    "experiments/neural_dataflow_execution/checkpoints/df_pointer_n64_seed0.pt": {
+      "bytes": 1160378,
+      "group": "neural_dataflow_execution",
+      "oid": "dcf4ba1db204f8d295d9d2d916fdd38da7f243eb",
+      "private": true,
+      "sha256": "b318081cc60604b733880eb5898b63c323a526591e264def72d79dfbe4ac43c1"
+    },
+    "experiments/neural_dataflow_execution/checkpoints/df_pointer_n64_seed0.train.json": {
+      "bytes": 1062,
+      "group": "neural_dataflow_execution",
+      "oid": "dd1982266e213b15f1ed7db757dbf79c32d577dc",
+      "private": false,
+      "sha256": "a02e8e58fa34e2471b38935f86bb151cb0b3b4934d6bb4b5bdebc6b4ec001775"
+    },
+    "experiments/neural_dataflow_execution/checkpoints/df_pointer_no_provenance_seed0.history.json": {
+      "bytes": 4219,
+      "group": "neural_dataflow_execution",
+      "oid": "87dd5eeae547f13aa8c4eb61b47e4ebf795b1701",
+      "private": false,
+      "sha256": "a4f78eca93e1656b5f111ab46ff59db96afd4755402692a34ac02fc6dec35b0f"
+    },
+    "experiments/neural_dataflow_execution/checkpoints/df_pointer_no_provenance_seed0.pt": {
+      "bytes": 1161042,
+      "group": "neural_dataflow_execution",
+      "oid": "1e6b15b369e97c2bab75ee5a32feb089c9314a1c",
+      "private": true,
+      "sha256": "6db18490acdc23955df4b6aea7ee3081178950fb8860ff3e2fe296272d0a5b6c"
+    },
+    "experiments/neural_dataflow_execution/checkpoints/df_pointer_no_provenance_seed0.train.json": {
+      "bytes": 1080,
+      "group": "neural_dataflow_execution",
+      "oid": "235b51f4a7c6bf6ee7944a8d69f7368aaa346ba9",
+      "private": false,
+      "sha256": "7812d14b7804c4bc32d6c54511fa3bffa30e20f8e5456ee50a96e62fca7211d0"
+    },
+    "experiments/neural_dataflow_execution/checkpoints/df_pointer_seed0.history.json": {
+      "bytes": 4212,
+      "group": "neural_dataflow_execution",
+      "oid": "5c48ec69bdec3c668755940cb91241d7c6634032",
+      "private": false,
+      "sha256": "f20f4d84ee8de7963cfeb85cca93b793c9fdb7a0d9a6fdc522ac7a0b93a1a03e"
+    },
+    "experiments/neural_dataflow_execution/checkpoints/df_pointer_seed0.pt": {
+      "bytes": 1160074,
+      "group": "neural_dataflow_execution",
+      "oid": "dd053869c672b9114b7615dd54d973755b099ff5",
+      "private": true,
+      "sha256": "cda821936e3387d1d7b405a207a1b00aa5b6c551e974bd594b81d4d8b17df361"
+    },
+    "experiments/neural_dataflow_execution/checkpoints/df_pointer_seed0.train.json": {
+      "bytes": 1024,
+      "group": "neural_dataflow_execution",
+      "oid": "2b450ffe7a25d3a0becd40f90d88413552cf114b",
+      "private": false,
+      "sha256": "e4c9cd44dec4a56b8404e09d0208eb8834b06c36d077834c76c5c153f1ea5cd5"
+    },
+    "experiments/neural_dataflow_execution/checkpoints/df_pointer_seed1.history.json": {
+      "bytes": 4157,
+      "group": "neural_dataflow_execution",
+      "oid": "5a00d751a7bfb394dc51d1a0ffcad5d13a96029e",
+      "private": false,
+      "sha256": "90d3ab6d9eee96dc85add22e8d4f4247ed4a183a9d88deaa85da6cd72d74fad6"
+    },
+    "experiments/neural_dataflow_execution/checkpoints/df_pointer_seed1.pt": {
+      "bytes": 1160138,
+      "group": "neural_dataflow_execution",
+      "oid": "2bd88224180a8e459284b11315c75d8906dc1252",
+      "private": true,
+      "sha256": "8071e580ba021cdf2615013f8ff584df866999a8fb64ebc61fc66e32c4c896cf"
+    },
+    "experiments/neural_dataflow_execution/checkpoints/df_pointer_seed1.train.json": {
+      "bytes": 1071,
+      "group": "neural_dataflow_execution",
+      "oid": "10397de1203626af8e9276b873a6c1e3c5fcf485",
+      "private": false,
+      "sha256": "b631b64870adfb36c416d120ea30eabc2effffb4474cd23f9c42c3d041821c5f"
+    },
+    "experiments/neural_dataflow_execution/checkpoints/df_pointer_seed2.history.json": {
+      "bytes": 4175,
+      "group": "neural_dataflow_execution",
+      "oid": "1b1d17e7128946158eb40096cb569696b44b8f54",
+      "private": false,
+      "sha256": "0366c8933c3956f5db662a3403a9c94f00c1107837ad0cf61c75e8438b5cfcbf"
+    },
+    "experiments/neural_dataflow_execution/checkpoints/df_pointer_seed2.pt": {
+      "bytes": 1160138,
+      "group": "neural_dataflow_execution",
+      "oid": "b5898fcf2bdf455fbc9fce17ab3069b8f6836cf4",
+      "private": true,
+      "sha256": "c4220c96ef49ae6d6d6f13d1d1383868dc3ac64a97d790a577f6ee4f8ee87057"
+    },
+    "experiments/neural_dataflow_execution/checkpoints/df_pointer_seed2.train.json": {
+      "bytes": 1073,
+      "group": "neural_dataflow_execution",
+      "oid": "2ca97a95c79432807f350c59f3824673af358935",
+      "private": false,
+      "sha256": "d3377f1d17200a15398f138e3025700ed2fb32f23a436221bcc3f03ae2d08524"
+    },
+    "experiments/neural_dataflow_execution/checkpoints/smoke.history.json": {
+      "bytes": 1012,
+      "group": "neural_dataflow_execution",
+      "oid": "c073141891ced6307acea2fd2a18ce7a6efc53fd",
+      "private": false,
+      "sha256": "75f01e77140e37c3931680a8716821a8a2afd896efa9cb53b2722ed508cd7f16"
+    },
+    "experiments/neural_dataflow_execution/checkpoints/smoke.pt": {
+      "bytes": 1155958,
+      "group": "neural_dataflow_execution",
+      "oid": "7405bbf561a64e8fe15d113dd1fdf18aae804e87",
+      "private": true,
+      "sha256": "c67e0fe7a2b91a6b6c13ada0bbd69fe17a18f20e5e05fe3bcc74b060a67e6c6e"
+    },
+    "experiments/neural_dataflow_execution/checkpoints/smoke.train.json": {
+      "bytes": 978,
+      "group": "neural_dataflow_execution",
+      "oid": "19a85a4058fe10511f976a859f3b6cbbb1e33f88",
+      "private": false,
+      "sha256": "d29a642e4aabd2fb2a957a606ee6465aeb9781eb84c7b7d9e2b5d8a7f95ec86c"
+    },
+    "experiments/neural_dataflow_execution/results/chunk_critical.log": {
+      "bytes": 12790,
+      "group": "neural_dataflow_execution",
+      "oid": "7e8e58f096cf9c0ddcab009897d4ee8be8e58b96",
+      "private": true,
+      "sha256": "ff8707011ed1b0925e159b0c2b0132d3ff87ef84a18ee88d50a1ef686e3b9a8f"
+    },
+    "experiments/neural_dataflow_execution/results/chunk_test.log": {
+      "bytes": 28089,
+      "group": "neural_dataflow_execution",
+      "oid": "2f859f792e2b784e0d1d39538576ea1024732c1d",
+      "private": true,
+      "sha256": "2162fe783176b552cb01a6f5c1be60c9eb9fa89c59b107fb97ddf4cdec5d8363"
+    },
+    "experiments/neural_dataflow_execution/results/data/critical.json.gz": {
+      "bytes": 19728,
+      "group": "neural_dataflow_execution",
+      "oid": "cd9a70eebb417a380ac5b2e4ea7380001b03af78",
+      "private": false,
+      "sha256": "6eaf5d05e15191ad2f32d614cfdaa8d596305a35779b7451fa2118dd21749fd1"
+    },
+    "experiments/neural_dataflow_execution/results/data/ood.json.gz": {
+      "bytes": 89115,
+      "group": "neural_dataflow_execution",
+      "oid": "48819f88f5ce69931fc53a4993bb89815bfa9fbc",
+      "private": false,
+      "sha256": "aff7266f1bf4e885250475e79196f1cde39b62bb287c20a81281f0a0d7605fef"
+    },
+    "experiments/neural_dataflow_execution/results/data/test.json.gz": {
+      "bytes": 53085,
+      "group": "neural_dataflow_execution",
+      "oid": "da072546febf7c3111846ec14a32ee96b53bc7c9",
+      "private": false,
+      "sha256": "cfd2cecd06594114cce615a45082d9fbce66757df3f4e533b5b24ed6631b4c72"
+    },
+    "experiments/neural_dataflow_execution/results/data/train.json.gz": {
+      "bytes": 280703,
+      "group": "neural_dataflow_execution",
+      "oid": "57519487c5c07535ee55aa31e2b2aee6b3ab07b1",
+      "private": false,
+      "sha256": "974decff75f0a6a16271c76f8d0d0f06e063c6329291231802586f69d9083192"
+    },
+    "experiments/neural_dataflow_execution/results/data/val.json.gz": {
+      "bytes": 35984,
+      "group": "neural_dataflow_execution",
+      "oid": "73e3075c43466bfb6171df0782ee66e17e9f9dfc",
+      "private": false,
+      "sha256": "3f48172e36f4a3bd1d7ad7e952c4aa53da62a62c2b264644c0c6c1c5852ac327"
+    },
+    "experiments/neural_dataflow_execution/results/deterministic.log": {
+      "bytes": 57,
+      "group": "neural_dataflow_execution",
+      "oid": "be267281db02b019ca8ed30dc38847974f6d8b75",
+      "private": true,
+      "sha256": "fb1c21ab684e8e7a8b6f3e70319bf78236962a54ec38a2b27a68f21ecb2bfa9a"
+    },
+    "experiments/neural_dataflow_execution/results/device_benchmark.log": {
+      "bytes": 6683,
+      "group": "neural_dataflow_execution",
+      "oid": "86a57ed6059290cefca91b878f5bdca2c6bc32da",
+      "private": true,
+      "sha256": "dd21e49e0810aabf47b8c301a480394955be10ba0760fcefd2e19b8c1718aab3"
+    },
+    "experiments/neural_dataflow_execution/results/df_categorical_n256_seed0.json": {
+      "bytes": 203811307,
+      "group": "neural_dataflow_execution",
+      "oid": "2ebdc1c6a23c83948ae654bc9399b95dc6b9a28a",
+      "private": false,
+      "sha256": "621306cc1bbbc76ca55f036c37b53e1bda73dd6af6ceb3c78b3c68d81d282792"
+    },
+    "experiments/neural_dataflow_execution/results/df_categorical_seed0.json": {
+      "bytes": 29715100,
+      "group": "neural_dataflow_execution",
+      "oid": "6c4178e3117ed75e839a1c1b1206c25b38e8c776",
+      "private": false,
+      "sha256": "4215f2f23b4410fb363288b100df48c793717869cf50a52e6a54735dc24d4bfb"
+    },
+    "experiments/neural_dataflow_execution/results/df_categorical_seed1.json": {
+      "bytes": 12545470,
+      "group": "neural_dataflow_execution",
+      "oid": "60d551ca016633f7085c835825e9df2ecf0389bd",
+      "private": false,
+      "sha256": "99bde95c9014c86de88550d2162c3ce5b1cefc66297536bda60bd4b8ab38b44c"
+    },
+    "experiments/neural_dataflow_execution/results/df_categorical_seed2.json": {
+      "bytes": 17152775,
+      "group": "neural_dataflow_execution",
+      "oid": "32e3291dedecf4674f43fe3ffb0b85333f92cdfb",
+      "private": false,
+      "sha256": "e9186ce8c99d9977a027473e341cbdc7d8c942f2e6d54bdeb549a27b17e7ddea"
+    },
+    "experiments/neural_dataflow_execution/results/df_pointer_bitwise_seed0.json": {
+      "bytes": 19232064,
+      "group": "neural_dataflow_execution",
+      "oid": "7b6f93328313aff19dd4f489a9b14d132bec42c9",
+      "private": false,
+      "sha256": "94d004988687e0d5cee5c06e535bd9f3f8d14584be9f3fa3d8cddff0e77c3c5f"
+    },
+    "experiments/neural_dataflow_execution/results/df_pointer_chunk_seed0.json": {
+      "bytes": 17974212,
+      "group": "neural_dataflow_execution",
+      "oid": "dab9c6d6805614214dfabb4df8fa420c84117ba7",
+      "private": false,
+      "sha256": "994c8b122e266d9f1933a7e2324f815e4b7ddea9eef9b8f53e511a55c7da933c"
+    },
+    "experiments/neural_dataflow_execution/results/df_pointer_feedforward_seed0.json": {
+      "bytes": 27953403,
+      "group": "neural_dataflow_execution",
+      "oid": "edd6bb63d7c0f3d96f292359b791bb68b8df6fb7",
+      "private": false,
+      "sha256": "25f8e34f877ff4825983a07d379eef3ac74ef54501660e766fa91391b98bc0e0"
+    },
+    "experiments/neural_dataflow_execution/results/df_pointer_legacy_seed0.json": {
+      "bytes": 19663046,
+      "group": "neural_dataflow_execution",
+      "oid": "86378e7997876e4c0cc5bcf4220034e3c91d2d0a",
+      "private": false,
+      "sha256": "efae6ee64bdf00af96057bc7a05d4ad2c9c3e3da2b84968c43bf6d3d931195a2"
+    },
+    "experiments/neural_dataflow_execution/results/df_pointer_n256_seed0.json": {
+      "bytes": 10172286,
+      "group": "neural_dataflow_execution",
+      "oid": "32f1267f062941204cbeeb7e0e1eea7d56a471e2",
+      "private": false,
+      "sha256": "038e1291b9cd69e9a047de5782f05f27a500c28f0705167cee5e9d50d09baeab"
+    },
+    "experiments/neural_dataflow_execution/results/df_pointer_n64_seed0.json": {
+      "bytes": 464708656,
+      "group": "neural_dataflow_execution",
+      "oid": "c265381015e60a1b27625f9d9e2e7dd0c0a744b6",
+      "private": false,
+      "sha256": "2ffeda1882e8771996ade92185b01678034dfdd6d829587116c445d5d5a07f0a"
+    },
+    "experiments/neural_dataflow_execution/results/df_pointer_no_provenance_seed0.json": {
+      "bytes": 14410921,
+      "group": "neural_dataflow_execution",
+      "oid": "cb8dec56e31c5fd6f5db0f3dcc4227d4225f6262",
+      "private": false,
+      "sha256": "90f8fe516708ae2381cce22d3d7e7e641bd911ba09e724e7bfe65e1f34b775b7"
+    },
+    "experiments/neural_dataflow_execution/results/df_pointer_seed0.json": {
+      "bytes": 17012141,
+      "group": "neural_dataflow_execution",
+      "oid": "4956f8e0376ea27b4edada09fac3f931cb8e9748",
+      "private": false,
+      "sha256": "3d8dbd1b524824a75b6e6509f63c7528c9584b6994322f1f5a229eb6081ffeaf"
+    },
+    "experiments/neural_dataflow_execution/results/df_pointer_seed1.json": {
+      "bytes": 14327302,
+      "group": "neural_dataflow_execution",
+      "oid": "ab705808475588aeeb0aea87c2fcc327fc06e3f2",
+      "private": false,
+      "sha256": "989f81aa0d90c9c6a19931dc297782f9e63fc3023256ae0920ab7156d777553b"
+    },
+    "experiments/neural_dataflow_execution/results/df_pointer_seed2.json": {
+      "bytes": 17258241,
+      "group": "neural_dataflow_execution",
+      "oid": "069655ef12398d269fa0de1731d25a4d90fbc238",
+      "private": false,
+      "sha256": "3f98d003147db04213f048b23951068bfc5122711331d1f6cc8136153a77e28c"
+    },
+    "experiments/neural_dataflow_execution/results/eval_df_categorical_n256_seed0.log": {
+      "bytes": 8658,
+      "group": "neural_dataflow_execution",
+      "oid": "e7a7614a6d94b163fec70c1ad3d4c8340bb49ad3",
+      "private": true,
+      "sha256": "e4cd09dd1eb403a8d4900c80c77b46f85f63aee740d64268c52380295bf0e03b"
+    },
+    "experiments/neural_dataflow_execution/results/eval_df_categorical_seed0.log": {
+      "bytes": 8885,
+      "group": "neural_dataflow_execution",
+      "oid": "a3bdcdde6cc08acb6f6d5c45ba4f9618fafb66e9",
+      "private": true,
+      "sha256": "375c2038cba05e06664c65b583b43634709cee07c00fe535149ec5148a2217fc"
+    },
+    "experiments/neural_dataflow_execution/results/eval_df_categorical_seed1.log": {
+      "bytes": 8877,
+      "group": "neural_dataflow_execution",
+      "oid": "1d7b20aba98cfafc5e15215fb286ae01007789d5",
+      "private": true,
+      "sha256": "961d065b29a50ffa91d12c9f30bcdf6e6f1969972675589bdf3aa240d6476d24"
+    },
+    "experiments/neural_dataflow_execution/results/eval_df_categorical_seed2.log": {
+      "bytes": 8771,
+      "group": "neural_dataflow_execution",
+      "oid": "3115b39b760db35446e802301d9f43fface254c9",
+      "private": true,
+      "sha256": "f0c2d922b5278386b7d3ec3589f3e3f74f357110d7c5798a9d730394bf38db1c"
+    },
+    "experiments/neural_dataflow_execution/results/eval_df_pointer_bitwise_seed0.log": {
+      "bytes": 9121,
+      "group": "neural_dataflow_execution",
+      "oid": "03e223bb356625cca608346ec2e553eace6bb93a",
+      "private": true,
+      "sha256": "bf07097507e8715d89eb72b7a5eda277ed3cb45138746c0d1869c1156588871f"
+    },
+    "experiments/neural_dataflow_execution/results/eval_df_pointer_chunk_seed0.log": {
+      "bytes": 9128,
+      "group": "neural_dataflow_execution",
+      "oid": "5807ac6fbef872c6b90b80efe87293595498258c",
+      "private": true,
+      "sha256": "03589263c5aa10a61565264b38533fbb3c9b912f8991f2bf77f8f18f08f7ccdc"
+    },
+    "experiments/neural_dataflow_execution/results/eval_df_pointer_feedforward_seed0.log": {
+      "bytes": 8968,
+      "group": "neural_dataflow_execution",
+      "oid": "69b50ff6940dc6dfb3d6afa2c97b31a7b0ab9be2",
+      "private": true,
+      "sha256": "40606705596b9139a67f63174b3a253d565d941bea220cca28d26b2f0cd91799"
+    },
+    "experiments/neural_dataflow_execution/results/eval_df_pointer_legacy_seed0.log": {
+      "bytes": 9140,
+      "group": "neural_dataflow_execution",
+      "oid": "03be0c009696b9bc5f46658bc00b4cb336d5fdf9",
+      "private": true,
+      "sha256": "120139db9285e7a83992ddaac4c1bd9be46ef6593c9f479fcc4ab3a6bcd9ec3b"
+    },
+    "experiments/neural_dataflow_execution/results/eval_df_pointer_n256_seed0.log": {
+      "bytes": 8677,
+      "group": "neural_dataflow_execution",
+      "oid": "cfd4f29186cb2a23aced58e74a6315122001a949",
+      "private": true,
+      "sha256": "f34ea788525416babe744c840b49155aa9bd230e18c5f83924e8034802aa35ec"
+    },
+    "experiments/neural_dataflow_execution/results/eval_df_pointer_n64_seed0.log": {
+      "bytes": 8431,
+      "group": "neural_dataflow_execution",
+      "oid": "e820f7390c275d6d967a77c8c44eec0f4132607d",
+      "private": true,
+      "sha256": "303cc7b51aa426d750313c9837281e83c558aeae22ed4db5d0f22d5462543b83"
+    },
+    "experiments/neural_dataflow_execution/results/eval_df_pointer_no_provenance_seed0.log": {
+      "bytes": 8979,
+      "group": "neural_dataflow_execution",
+      "oid": "fbe4417974dddf0fe3312a9c9d7c5d493a117ab9",
+      "private": true,
+      "sha256": "93cb248e5517d8dbfa52c726deabf90566e15d9329322b3d5c21c140055a2c6d"
+    },
+    "experiments/neural_dataflow_execution/results/eval_df_pointer_seed0.log": {
+      "bytes": 9180,
+      "group": "neural_dataflow_execution",
+      "oid": "dda1dd00e4441e127676c23f114132379805ddc3",
+      "private": true,
+      "sha256": "80eec4b3f27ffe3245580cc3856d5040264fca078bacc778d5317724d103c4d9"
+    },
+    "experiments/neural_dataflow_execution/results/eval_df_pointer_seed1.log": {
+      "bytes": 9034,
+      "group": "neural_dataflow_execution",
+      "oid": "fc5fa14e961c84c9907b43580f4e50dc5f4ab737",
+      "private": true,
+      "sha256": "764b3d4fa9db639808006f732fda1ed6ac38824a7c5fc7865a41592e726308c9"
+    },
+    "experiments/neural_dataflow_execution/results/eval_df_pointer_seed2.log": {
+      "bytes": 9035,
+      "group": "neural_dataflow_execution",
+      "oid": "05e308369ec6078135f4105c422cb41d941be92e",
+      "private": true,
+      "sha256": "7af30a6b2a2051e6ffeecda83df29d7ab115168b31cf0fcb0a370522f93d0041"
+    },
+    "experiments/neural_dataflow_execution/results/generate.log": {
+      "bytes": 1333,
+      "group": "neural_dataflow_execution",
+      "oid": "6f0dd0212606e18d2a0115b06f2df8248542332a",
+      "private": true,
+      "sha256": "12d0405e91c1fe25e37cd3dad823cf128be3bfe51b6b3368f21b982876134aee"
+    },
+    "experiments/neural_dataflow_execution/results/handle_relabeling.log": {
+      "bytes": 464,
+      "group": "neural_dataflow_execution",
+      "oid": "351c7056b12624c65b65f910f1cfcb8da6ccd2ce",
+      "private": true,
+      "sha256": "d08552becca67ee1467f9dcb91fadecfa863150c1cc60ec7394e65d711e3a116"
+    },
+    "experiments/neural_dataflow_execution/results/lower.log": {
+      "bytes": 582,
+      "group": "neural_dataflow_execution",
+      "oid": "9c86c0d5c2e98bb0ea38999e51237ccce5f0ba35",
+      "private": true,
+      "sha256": "5c61dfd725d7d745468bf21da955f3cc327a43d3af4c1b2f2ea8dbd7881908b9"
+    },
+    "experiments/neural_dataflow_execution/results/neural_rv32_traces.log": {
+      "bytes": 7034,
+      "group": "neural_dataflow_execution",
+      "oid": "6aaed5ca11867943777e714c126ce880524232f3",
+      "private": true,
+      "sha256": "73f4fa097656ff204f607e7b93a85b9f39a866377e7c28682964d63ce74e400d"
+    },
+    "experiments/neural_dataflow_execution/results/oracle_interventions.json": {
+      "bytes": 7691488,
+      "group": "neural_dataflow_execution",
+      "oid": "9fb84ff938a121548322f2b43cf715dc27000bc4",
+      "private": false,
+      "sha256": "a0e235d4600603d237cf961ffa08c542368f72a6701d7e03062ded52af5b73d8"
+    },
+    "experiments/neural_dataflow_execution/results/oracle_interventions.log": {
+      "bytes": 11700,
+      "group": "neural_dataflow_execution",
+      "oid": "046404525c23564e44605c459aa52efa4bcf229f",
+      "private": true,
+      "sha256": "dec97ebb86a3e9838aafe9b45554100a3504dd6943bcbe96358e12a3c6401050"
+    },
+    "experiments/neural_dataflow_execution/results/oracle_interventions_scratch_seed0_ood_traces.json": {
+      "bytes": 3765487,
+      "group": "neural_dataflow_execution",
+      "oid": "b777f94b8534bd9f09c2014e3e9e0b6b9ba02b0c",
+      "private": false,
+      "sha256": "405346a8482012c84502b77650433b936b34e156ca49ef93ef7acf0394dfa769"
+    },
+    "experiments/neural_dataflow_execution/results/oracle_interventions_scratch_seed0_test_traces.json": {
+      "bytes": 2427167,
+      "group": "neural_dataflow_execution",
+      "oid": "53bd08872e8c0ad28fde55b4d40802d0e285ce32",
+      "private": false,
+      "sha256": "935181e09f5fbab65b08f51e6090cb2c571a41236a68e08d39a225326c7c31cf"
+    },
+    "experiments/neural_dataflow_execution/results/oracle_interventions_scratch_seed1_ood_traces.json": {
+      "bytes": 3066752,
+      "group": "neural_dataflow_execution",
+      "oid": "ca68b7e342d349c49a13240498d74b5408397386",
+      "private": false,
+      "sha256": "c39df13a1fb2562ae17af94d1a67b960b9838d359c1f3e1f635796550abe5196"
+    },
+    "experiments/neural_dataflow_execution/results/oracle_interventions_scratch_seed1_test_traces.json": {
+      "bytes": 1593523,
+      "group": "neural_dataflow_execution",
+      "oid": "340fa6499be5c9ca3b55e403a54f50e5e3c29e36",
+      "private": false,
+      "sha256": "eaf95506538ff13d948144533862eb151ef7314f050b942ed9845970994da633"
+    },
+    "experiments/neural_dataflow_execution/results/oracle_interventions_scratch_seed2_ood_traces.json": {
+      "bytes": 3294571,
+      "group": "neural_dataflow_execution",
+      "oid": "60845b4db008522ff771174704af410f725006a1",
+      "private": false,
+      "sha256": "2674b3cb2705567a3656aa39e6f6b39aaa02432f57dd21ad64060ad11ed1bbd3"
+    },
+    "experiments/neural_dataflow_execution/results/oracle_interventions_scratch_seed2_test_traces.json": {
+      "bytes": 2019496,
+      "group": "neural_dataflow_execution",
+      "oid": "7ca5ad14866dc454641e8ed2afeadead1e49f3a8",
+      "private": false,
+      "sha256": "66f051a0f3c6bd4cff4a2af66f40a0dd257810ece07e2aab76165771a9bd652f"
+    },
+    "experiments/neural_dataflow_execution/results/oracle_interventions_token_seed0_ood_traces.json": {
+      "bytes": 2979308,
+      "group": "neural_dataflow_execution",
+      "oid": "78d97a90d17faa98dbac8102340c9b029a9b24d3",
+      "private": false,
+      "sha256": "cc72f22316b1dfcdfc01175bc7bee28af14b3f2fa08863e4cf7094d0505d5846"
+    },
+    "experiments/neural_dataflow_execution/results/oracle_interventions_token_seed0_test_traces.json": {
+      "bytes": 1768473,
+      "group": "neural_dataflow_execution",
+      "oid": "1f0a11d712009ff1f33625a10cfd7ee56e8216c4",
+      "private": false,
+      "sha256": "8e2cb86d5978ccd46224335abe45f0d72ffe23f0601aabbd780b611170dbc49c"
+    },
+    "experiments/neural_dataflow_execution/results/oracle_interventions_token_seed1_ood_traces.json": {
+      "bytes": 2924901,
+      "group": "neural_dataflow_execution",
+      "oid": "9bc93033efc681462b4c2bc58330c5ad52cee116",
+      "private": false,
+      "sha256": "cca512e4d8689df468c5a5e3cd75f28d777deaabd8da0921daf2a4de44123bb2"
+    },
+    "experiments/neural_dataflow_execution/results/oracle_interventions_token_seed1_test_traces.json": {
+      "bytes": 1759847,
+      "group": "neural_dataflow_execution",
+      "oid": "2554333884741536aaa5d25725d0090c64ab283a",
+      "private": false,
+      "sha256": "7e4f619e68fa563971f316bae0e1af5033a6cff0910151c9825451aada4b0294"
+    },
+    "experiments/neural_dataflow_execution/results/oracle_interventions_token_seed2_ood_traces.json": {
+      "bytes": 2816750,
+      "group": "neural_dataflow_execution",
+      "oid": "60dd50d3832913d972e0472dd9e483ebd9261c1e",
+      "private": false,
+      "sha256": "08ffbe5eedadc7d61fdabb5cc1f499f0b02faa38b8d36968ad556783391bcd7a"
+    },
+    "experiments/neural_dataflow_execution/results/oracle_interventions_token_seed2_test_traces.json": {
+      "bytes": 1601010,
+      "group": "neural_dataflow_execution",
+      "oid": "66529b3e8525bbd536bc83e789ff10a7900abbc6",
+      "private": false,
+      "sha256": "3e1fc3383d1150f3bc2cf6ce964e1bc1de58b30712d24bda87f5badfb5f6143a"
+    },
+    "experiments/neural_dataflow_execution/results/oracle_smoke.json": {
+      "bytes": 26171,
+      "group": "neural_dataflow_execution",
+      "oid": "fe2c2a5151007c6731b82e231b655ef375aa9d85",
+      "private": false,
+      "sha256": "2a5a70f005ef54b74edc4131f7ecec158050b6e8f56a26d69e8059f2ae073cbd"
+    },
+    "experiments/neural_dataflow_execution/results/oracle_smoke_scratch_seed0_test_traces.json": {
+      "bytes": 7542,
+      "group": "neural_dataflow_execution",
+      "oid": "e1bea6608913a963414ead178cb35befcce9ad04",
+      "private": false,
+      "sha256": "9a15d7cdd1f8abb35a2c5deb6edcea6a9faa71665e19a77a036d9c3514b0fe39"
+    },
+    "experiments/neural_dataflow_execution/results/register_critical.log": {
+      "bytes": 206780,
+      "group": "neural_dataflow_execution",
+      "oid": "8a2f5241af8ff8701a22e9e7f75672d55e5eb031",
+      "private": true,
+      "sha256": "49103d11976a5c25284f38d42d4c5e032bab3b30e6afb80e1cb20c2e4f12d026"
+    },
+    "experiments/neural_dataflow_execution/results/reproduce_finalize.log": {
+      "bytes": 1099,
+      "group": "neural_dataflow_execution",
+      "oid": "358ac4eb46358b90b59161769e8cce18baba1449",
+      "private": true,
+      "sha256": "fdee293af301c44f0ca4908f84484081b1e704b609e80afd44294e3f6fa239ad"
+    },
+    "experiments/neural_dataflow_execution/results/reproduce_rest.log": {
+      "bytes": 99,
+      "group": "neural_dataflow_execution",
+      "oid": "4039f67450302d3f54ed560ce631bea2f6a4f00a",
+      "private": true,
+      "sha256": "d4df0090bca40915f0eb06ea11a50ef637fe195be7e5c2c2b363c650a851fb49"
+    },
+    "experiments/neural_dataflow_execution/results/reproduce_resume.log": {
+      "bytes": 99,
+      "group": "neural_dataflow_execution",
+      "oid": "1cb0ac58c90a430fc15fa7670e3ae66be4d7a460",
+      "private": true,
+      "sha256": "54043c80fedeb3bdc4a51fcf64ec3706daa9798447880925068e0d603f559884"
+    },
+    "experiments/neural_dataflow_execution/results/test.log": {
+      "bytes": 99,
+      "group": "neural_dataflow_execution",
+      "oid": "e9ed62aace31a3c032c58b4e17ae847610a5a888",
+      "private": true,
+      "sha256": "be49edbc59215b825d3ab31fb9fac0afe76d7e19748d32e5c9356cadcf107598"
+    },
+    "experiments/neural_dataflow_execution/results/train_df_categorical_n256_seed0.log": {
+      "bytes": 4615,
+      "group": "neural_dataflow_execution",
+      "oid": "88fc2dbc1b0a85e56c5623deb926144c726cd7e6",
+      "private": true,
+      "sha256": "c226da4a82a9dff67a2177d6a51a251ecd80c76dd063974c6efcfde724cae8a8"
+    },
+    "experiments/neural_dataflow_execution/results/train_df_categorical_seed0.log": {
+      "bytes": 4627,
+      "group": "neural_dataflow_execution",
+      "oid": "7c9ceb150dfce2ca1d011bdd896c16e277bbda72",
+      "private": true,
+      "sha256": "906ee692e9cc266921f24d3d516e8dee2aa82e2ade37571b1dd1d68c48cd3676"
+    },
+    "experiments/neural_dataflow_execution/results/train_df_categorical_seed1.log": {
+      "bytes": 4680,
+      "group": "neural_dataflow_execution",
+      "oid": "e1ded0fc3bcdf987928a076926affd89a7edd140",
+      "private": true,
+      "sha256": "b7b42959de4de4692db0cb43ba3df021eac05ea74aa1ae81ded37958c2f3dff7"
+    },
+    "experiments/neural_dataflow_execution/results/train_df_categorical_seed2.log": {
+      "bytes": 4646,
+      "group": "neural_dataflow_execution",
+      "oid": "fc205eca82703176c4d26f2adde96d6933ae5fae",
+      "private": true,
+      "sha256": "9165b8a509e4a8f0f14309c8a494638a826375fcdd30ffa486891292f1cd2b7b"
+    },
+    "experiments/neural_dataflow_execution/results/train_df_pointer_bitwise_seed0.log": {
+      "bytes": 4670,
+      "group": "neural_dataflow_execution",
+      "oid": "9383cf79972a93921a0a0065ef7506178c49c415",
+      "private": true,
+      "sha256": "f4d5fab33e4a1ddc8fddc6fe0d9475f4c55a0102c6e5197ab7f3dbbcbc0da420"
+    },
+    "experiments/neural_dataflow_execution/results/train_df_pointer_chunk_seed0.log": {
+      "bytes": 4626,
+      "group": "neural_dataflow_execution",
+      "oid": "2f60c1815c58fbbdd21f004be038ed2df69b6683",
+      "private": true,
+      "sha256": "efacc0bba3447a0e8b4984d3bc426cc5d32126a07bdf35b82f3475f54ae12871"
+    },
+    "experiments/neural_dataflow_execution/results/train_df_pointer_feedforward_seed0.log": {
+      "bytes": 4658,
+      "group": "neural_dataflow_execution",
+      "oid": "69ca832d10459205fcc25b821899cbc2d50000a0",
+      "private": true,
+      "sha256": "e1845b301801590c943f12128faca0d85b71dd7bc0c2fbb32398b68055f42899"
+    },
+    "experiments/neural_dataflow_execution/results/train_df_pointer_legacy_seed0.log": {
+      "bytes": 4589,
+      "group": "neural_dataflow_execution",
+      "oid": "61ad41155ed21991dbc7046df8f3baf0f0dcac39",
+      "private": true,
+      "sha256": "01a9ef6c345c7a406c780584d52c8038d9c9c16a05eed1e08cdb9e379b5e0d3d"
+    },
+    "experiments/neural_dataflow_execution/results/train_df_pointer_n256_seed0.log": {
+      "bytes": 4626,
+      "group": "neural_dataflow_execution",
+      "oid": "0b2b85ba7f86b275ff52abe570192e3aa29520ae",
+      "private": true,
+      "sha256": "84d0bc48bb206f35b7d901b72e7e7554ce4e2b0bc6185d3fbcd7aa2335064002"
+    },
+    "experiments/neural_dataflow_execution/results/train_df_pointer_n64_seed0.log": {
+      "bytes": 4596,
+      "group": "neural_dataflow_execution",
+      "oid": "b3e4e42951d493c213b6c4bcad8f2ab63021535c",
+      "private": true,
+      "sha256": "5ef204a4fa90949423a9df9597cf8e78c3cae55561298cd4d887ac65076186c0"
+    },
+    "experiments/neural_dataflow_execution/results/train_df_pointer_no_provenance_seed0.log": {
+      "bytes": 4683,
+      "group": "neural_dataflow_execution",
+      "oid": "cca656bf6d082486a0ab07bf42fa58c88fede6b6",
+      "private": true,
+      "sha256": "cc92d0650da726d125adf316f0a4e5a0c6dce70d3a120c09392799cf8fddc943"
+    },
+    "experiments/neural_dataflow_execution/results/train_df_pointer_seed0.log": {
+      "bytes": 4575,
+      "group": "neural_dataflow_execution",
+      "oid": "ab2e4a2b558b46c208f609f55f81f7f9be141a90",
+      "private": true,
+      "sha256": "87c9ea51a0803c679085bc65f25100ed11832807166bc41ef7ffcbd55b5a2824"
+    },
+    "experiments/neural_dataflow_execution/results/train_df_pointer_seed1.log": {
+      "bytes": 4598,
+      "group": "neural_dataflow_execution",
+      "oid": "dc717a58031077d26539a2ce789d944ad4f80a7a",
+      "private": true,
+      "sha256": "15b0d44fd2be5513ed76e18d8dcf0679b36931914123935d502c789f3e31b242"
+    },
+    "experiments/neural_dataflow_execution/results/train_df_pointer_seed2.log": {
+      "bytes": 4618,
+      "group": "neural_dataflow_execution",
+      "oid": "292a56d66c7afb32552331954003fbf5c7084e2b",
+      "private": true,
+      "sha256": "b97e78962403ce30eee83bc5784b1c95844fb07a5feeb22c67462ff99b675dfc"
+    }
+  },
+  "release": "https://github.com/ilbertt/reflex/releases/download/research-artifacts-2026-12-02"
+}
