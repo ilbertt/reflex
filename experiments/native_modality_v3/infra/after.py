@@ -25,6 +25,13 @@ def main(args):
             run("workbench/demo.py","--backbone",args.backbone,"--binder",binder,"--adapter",V3/"adapters"/(selection[key]+".safetensors"),
                 "--corpus",corpus,"--out",output)
         run("workbench/replay.py","--corpus",corpus,"--out",output)
+    wording=V3/".runs/workbench-wording.jsonl"
+    run("workbench/requests.py","--corpus",corpus,"--out",wording)
+    output=result/"wording-demo"
+    if not (output/"summary.json").exists():
+        run("workbench/demo.py","--backbone",args.backbone,"--binder",binder,"--adapter",V3/"adapters"/(selection["live_model"]+".safetensors"),
+            "--corpus",wording,"--out",output,"--ids","wb.user.calculator","wb.user.drawing","wb.user.files")
+    run("workbench/replay.py","--corpus",wording,"--out",output)
     run("coverage/experiment.py","run","--source",corpus,"--work",args.work/"coverage","--backbone",args.backbone)
     run("infra/collect.py","--work",args.work)
 if __name__=="__main__":

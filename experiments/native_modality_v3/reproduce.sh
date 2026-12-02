@@ -25,6 +25,8 @@ shopt -s nullglob
 "$py" -m binding.challenge replay --records results/binding-challenge
 "$py" coverage/experiment.py replay --source .runs/combined.jsonl --work .runs/coverage-replay
 for folder in results/demos/*; do "$py" workbench/replay.py --corpus .runs/combined.jsonl --out "$folder"; done
+"$py" workbench/requests.py --corpus .runs/combined.jsonl --out .runs/workbench-wording.jsonl
+"$py" workbench/replay.py --corpus .runs/workbench-wording.jsonl --out results/wording-demo
 "$py" infra/generalization.py --corpus .runs/combined.jsonl --check
 "$py" metrics.py --check
 echo "Verified Reflex v3"
