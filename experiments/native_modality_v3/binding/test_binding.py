@@ -111,3 +111,19 @@ def test_neural_output_is_numeric_and_batch_padding_invariant():
     first=model.infer([a,b])[0]
     assert first==model.infer([a])[0] and first[-1]==COMMIT
     assert all(type(w) is int for w in first)
+
+def test_hand_authored_challenge_and_literal_identity(tmp_path):
+    from binding.challenge import PANEL,execute
+    assert len({q.name for q in PANEL})==len(PANEL)==24
+    session=Fixture(tmp_path/"handwritten.sqlite")
+    import random
+    for case in PANEL:
+        order=list(range(4));random.Random(case.name+"/challenge").shuffle(order)
+        words=[i for op,field,handle in case.actions for i in (op,FIELD+order.index(field),INTEGER+handle)]
+        raw=dict(ids=(words or [DECLINE])+[COMMIT],stop_reason="commit",passes=1,generation_s=0.0)
+        result=execute(session,case,"pointer",None,raw)
+        assert result["exact"] and result["role_exact"],case.name
+        if case.name=="repeat-second":
+            raw["ids"][2]=INTEGER
+            wrong=execute(session,case,"pointer",None,raw)
+            assert wrong["exact"] and not wrong["role_exact"]
