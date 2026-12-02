@@ -1,0 +1,42 @@
+{
+  "source": "fresh_native_generation",
+  "initial_apps": 0,
+  "attempts": [
+    {
+      "id": "wb.user.calculator",
+      "split": "fresh_wording",
+      "category": "calculator",
+      "creation": false,
+      "personalization": null,
+      "personalization_attempted": false,
+      "model_free": false,
+      "executable_attempted": false,
+      "executable": null
+    },
+    {
+      "id": "wb.user.drawing",
+      "split": "fresh_wording",
+      "category": "drawing",
+      "creation": false,
+      "personalization": null,
+      "personalization_attempted": false,
+      "model_free": false,
+      "executable_attempted": false,
+      "executable": null
+    },
+    {
+      "id": "wb.user.files",
+      "split": "fresh_wording",
+      "category": "files",
+      "creation": false,
+      "personalization": null,
+      "personalization_attempted": false,
+      "model_free": false,
+      "executable_attempted": false,
+      "executable": null
+    }
+  ],
+  "backbone": "/tmp/reflex-v1/qwen",
+  "adapter": "/workspace/reflex/experiments/native_modality_v3/adapters/direct-42.safetensors",
+  "binder": "/workspace/reflex/experiments/native_modality_v3/.runs/binding/binder.safetensors"
+}

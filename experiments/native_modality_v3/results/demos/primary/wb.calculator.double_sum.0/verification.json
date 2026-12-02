@@ -1,0 +1,14 @@
+{
+  "id": "wb.calculator.double_sum.0",
+  "split": "test",
+  "prompt": "Build a personalized word calculator. Recompute twice A plus B on every frame. Save the result at arena byte 16 and display it as pixel (0,0). A and B are u32 words at arena offsets 0 and 4. The pointer's linear 160x120 pixel index is at byte 8. Keys are Left=1 Right=2 Up=4 Down=8 Action=16. Preserve all unmentioned pixels and arena bytes. Wrap arithmetic to u32 and present every frame.",
+  "fresh_generation": true,
+  "category": "calculator",
+  "creation_success": false,
+  "behavior": {
+    "functional_pass": false,
+    "functional": false,
+    "frames": 1,
+    "error": "state, pixels or frame status differs"
+  }
+}

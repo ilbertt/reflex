@@ -1,0 +1,136 @@
+{
+  "panel_sha256": "5a448420d2d4f9280cfdb56542049f7e8f5714565bc97510e93ea9ac5438d1ee",
+  "model_sha256": "ff4eb4d1e8900468dcb66de027703ac19335a249ff480f85dfc1f8db56e37c47",
+  "arms": {
+    "pointer": {
+      "all": {
+        "n": 24,
+        "exact": 13,
+        "role_n": 24,
+        "role_exact": 13,
+        "unchanged": 7
+      },
+      "ambiguous": {
+        "n": 2,
+        "exact": 0,
+        "role_n": 2,
+        "role_exact": 0,
+        "unchanged": 1
+      },
+      "boundaries": {
+        "n": 3,
+        "exact": 3,
+        "role_n": 3,
+        "role_exact": 3,
+        "unchanged": 0
+      },
+      "distractors": {
+        "n": 5,
+        "exact": 1,
+        "role_n": 5,
+        "role_exact": 1,
+        "unchanged": 2
+      },
+      "fresh_copy": {
+        "n": 3,
+        "exact": 2,
+        "role_n": 3,
+        "role_exact": 2,
+        "unchanged": 1
+      },
+      "multi_field": {
+        "n": 2,
+        "exact": 0,
+        "role_n": 2,
+        "role_exact": 0,
+        "unchanged": 0
+      },
+      "range_refusal": {
+        "n": 2,
+        "exact": 2,
+        "role_n": 2,
+        "role_exact": 2,
+        "unchanged": 2
+      },
+      "repeated_literals": {
+        "n": 3,
+        "exact": 1,
+        "role_n": 3,
+        "role_exact": 1,
+        "unchanged": 1
+      },
+      "set_vs_compute": {
+        "n": 4,
+        "exact": 4,
+        "role_n": 4,
+        "role_exact": 4,
+        "unchanged": 0
+      }
+    },
+    "v1_direct": {
+      "all": {
+        "n": 24,
+        "exact": 1,
+        "role_n": 0,
+        "role_exact": 0,
+        "unchanged": 6
+      },
+      "ambiguous": {
+        "n": 2,
+        "exact": 0,
+        "role_n": 0,
+        "role_exact": 0,
+        "unchanged": 1
+      },
+      "boundaries": {
+        "n": 3,
+        "exact": 0,
+        "role_n": 0,
+        "role_exact": 0,
+        "unchanged": 2
+      },
+      "distractors": {
+        "n": 5,
+        "exact": 0,
+        "role_n": 0,
+        "role_exact": 0,
+        "unchanged": 0
+      },
+      "fresh_copy": {
+        "n": 3,
+        "exact": 0,
+        "role_n": 0,
+        "role_exact": 0,
+        "unchanged": 1
+      },
+      "multi_field": {
+        "n": 2,
+        "exact": 0,
+        "role_n": 0,
+        "role_exact": 0,
+        "unchanged": 0
+      },
+      "range_refusal": {
+        "n": 2,
+        "exact": 1,
+        "role_n": 0,
+        "role_exact": 0,
+        "unchanged": 1
+      },
+      "repeated_literals": {
+        "n": 3,
+        "exact": 0,
+        "role_n": 0,
+        "role_exact": 0,
+        "unchanged": 1
+      },
+      "set_vs_compute": {
+        "n": 4,
+        "exact": 0,
+        "role_n": 0,
+        "role_exact": 0,
+        "unchanged": 0
+      }
+    }
+  }
+}

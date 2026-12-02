@@ -23,7 +23,7 @@ py=/tmp/reflex-v1/venv/bin/python
 model=/tmp/reflex-v1/qwen
 name=$("$py" -c 'import json; print(json.load(open("results/selection.json"))["live_model"])')
 "$py" workbench/console.py --root .runs/my-empty-workbench --backbone "$model" \
-    --adapter "adapters/$name.safetensors" --binder adapters/binder.safetensors
+    --adapter "adapters/$name.safetensors" --binder adapters/binder.safetensors --patch-adapter adapters/observed-block-42.safetensors
 ```
 
 Choose a fresh workbench directory to begin with zero applications. Its console accepts free-form application requests, keyboard/pointer events, structured inspection, native state edits, block replacement, rollback and export of observed pixels. Private word-file volumes can be mounted using capabilities. A new process can resume an existing application from that directory without a model. [Workbench commands and storage contract](workbench/README.md)

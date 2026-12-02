@@ -310,7 +310,142 @@
       "sha256": "49db0613f2c19785f8dfd550234ad67965bcd2d8aa33d087c3e50f865098e13d"
     }
   },
-  "binding_handwritten": null,
+  "binding_handwritten": {
+    "arms": {
+      "pointer": {
+        "all": {
+          "exact": 13,
+          "n": 24,
+          "role_exact": 13,
+          "role_n": 24,
+          "unchanged": 7
+        },
+        "ambiguous": {
+          "exact": 0,
+          "n": 2,
+          "role_exact": 0,
+          "role_n": 2,
+          "unchanged": 1
+        },
+        "boundaries": {
+          "exact": 3,
+          "n": 3,
+          "role_exact": 3,
+          "role_n": 3,
+          "unchanged": 0
+        },
+        "distractors": {
+          "exact": 1,
+          "n": 5,
+          "role_exact": 1,
+          "role_n": 5,
+          "unchanged": 2
+        },
+        "fresh_copy": {
+          "exact": 2,
+          "n": 3,
+          "role_exact": 2,
+          "role_n": 3,
+          "unchanged": 1
+        },
+        "multi_field": {
+          "exact": 0,
+          "n": 2,
+          "role_exact": 0,
+          "role_n": 2,
+          "unchanged": 0
+        },
+        "range_refusal": {
+          "exact": 2,
+          "n": 2,
+          "role_exact": 2,
+          "role_n": 2,
+          "unchanged": 2
+        },
+        "repeated_literals": {
+          "exact": 1,
+          "n": 3,
+          "role_exact": 1,
+          "role_n": 3,
+          "unchanged": 1
+        },
+        "set_vs_compute": {
+          "exact": 4,
+          "n": 4,
+          "role_exact": 4,
+          "role_n": 4,
+          "unchanged": 0
+        }
+      },
+      "v1_direct": {
+        "all": {
+          "exact": 1,
+          "n": 24,
+          "role_exact": 0,
+          "role_n": 0,
+          "unchanged": 6
+        },
+        "ambiguous": {
+          "exact": 0,
+          "n": 2,
+          "role_exact": 0,
+          "role_n": 0,
+          "unchanged": 1
+        },
+        "boundaries": {
+          "exact": 0,
+          "n": 3,
+          "role_exact": 0,
+          "role_n": 0,
+          "unchanged": 2
+        },
+        "distractors": {
+          "exact": 0,
+          "n": 5,
+          "role_exact": 0,
+          "role_n": 0,
+          "unchanged": 0
+        },
+        "fresh_copy": {
+          "exact": 0,
+          "n": 3,
+          "role_exact": 0,
+          "role_n": 0,
+          "unchanged": 1
+        },
+        "multi_field": {
+          "exact": 0,
+          "n": 2,
+          "role_exact": 0,
+          "role_n": 0,
+          "unchanged": 0
+        },
+        "range_refusal": {
+          "exact": 1,
+          "n": 2,
+          "role_exact": 0,
+          "role_n": 0,
+          "unchanged": 1
+        },
+        "repeated_literals": {
+          "exact": 0,
+          "n": 3,
+          "role_exact": 0,
+          "role_n": 0,
+          "unchanged": 1
+        },
+        "set_vs_compute": {
+          "exact": 0,
+          "n": 4,
+          "role_exact": 0,
+          "role_n": 0,
+          "unchanged": 0
+        }
+      }
+    },
+    "model_sha256": "ff4eb4d1e8900468dcb66de027703ac19335a249ff480f85dfc1f8db56e37c47",
+    "panel_sha256": "5a448420d2d4f9280cfdb56542049f7e8f5714565bc97510e93ea9ac5438d1ee"
+  },
   "binding_target": {
     "legacy_destination": {
       "fraction": 0.8106060606060606,
@@ -382,11 +517,1106 @@
     "validation_rows": 128,
     "validation_sha256": "e716adc5a540498d8279b4520d43056aae29672686d8fd7f7f0a1bf9cc3b1761"
   },
-  "block_edit_study": null,
+  "block_edit_study": {
+    "adapted": {
+      "attempted": 8,
+      "passed": 8,
+      "same_request_different_sources": [
+        {
+          "all_pass": true,
+          "different_complete_blocks": true,
+          "request": "Change the brush to replace the pointed pixel with ink A. Keep the existing button, pointer and canvas.",
+          "trials": [
+            4,
+            5
+          ]
+        },
+        {
+          "all_pass": true,
+          "different_complete_blocks": true,
+          "request": "Change the running calculator formula to A plus B. Keep its result word and display position.",
+          "trials": [
+            0,
+            1
+          ]
+        },
+        {
+          "all_pass": true,
+          "different_complete_blocks": true,
+          "request": "Change the running calculator formula to the bitwise OR of A and B. Keep its result word and display position.",
+          "trials": [
+            2,
+            3
+          ]
+        }
+      ],
+      "trials": [
+        {
+          "applied": true,
+          "emitted_block_sha256": "68c77e6feed3c91cfc13f0c9bd43796d471df057a335ad4e6ae879132d50c02e",
+          "error": null,
+          "forwards": 42,
+          "request": "Change the running calculator formula to A plus B. Keep its result word and display position.",
+          "rolled_back": false,
+          "source": "wb.calculator.product.0",
+          "success": true,
+          "symbols": 42,
+          "target": "wb.calculator.sum.0",
+          "trial": 0
+        },
+        {
+          "applied": true,
+          "emitted_block_sha256": "08a25cfc8d739d1d89c5d9abb10a2e9a7cc020a3a22e5e1643db9df1b4ef148e",
+          "error": null,
+          "forwards": 42,
+          "request": "Change the running calculator formula to A plus B. Keep its result word and display position.",
+          "rolled_back": false,
+          "source": "wb.calculator.product.2",
+          "success": true,
+          "symbols": 42,
+          "target": "wb.calculator.sum.2",
+          "trial": 1
+        },
+        {
+          "applied": true,
+          "emitted_block_sha256": "8dc170a75b589c9e6095d5b8dadf7b73bee38ec1036444031fbc280025b0f64b",
+          "error": null,
+          "forwards": 42,
+          "request": "Change the running calculator formula to the bitwise OR of A and B. Keep its result word and display position.",
+          "rolled_back": false,
+          "source": "wb.calculator.difference.0",
+          "success": true,
+          "symbols": 42,
+          "target": "wb.calculator.union.0",
+          "trial": 2
+        },
+        {
+          "applied": true,
+          "emitted_block_sha256": "63affe05129da175d5ce4e7d72324e99a44516987d98243763b55eba847002bf",
+          "error": null,
+          "forwards": 42,
+          "request": "Change the running calculator formula to the bitwise OR of A and B. Keep its result word and display position.",
+          "rolled_back": false,
+          "source": "wb.calculator.difference.2",
+          "success": true,
+          "symbols": 42,
+          "target": "wb.calculator.union.2",
+          "trial": 3
+        },
+        {
+          "applied": true,
+          "emitted_block_sha256": "52087d7bf57166ef8101329780f15b665ed63c9eff552e68b3bfea6551989fef",
+          "error": null,
+          "forwards": 43,
+          "request": "Change the brush to replace the pointed pixel with ink A. Keep the existing button, pointer and canvas.",
+          "rolled_back": false,
+          "source": "wb.drawing.toggle.0",
+          "success": true,
+          "symbols": 43,
+          "target": "wb.drawing.paint.0",
+          "trial": 4
+        },
+        {
+          "applied": true,
+          "emitted_block_sha256": "50a9ec0b956626235e3bb6b70e195691fe4baa44b0e48d418ec7c55c0bd7211c",
+          "error": null,
+          "forwards": 43,
+          "request": "Change the brush to replace the pointed pixel with ink A. Keep the existing button, pointer and canvas.",
+          "rolled_back": false,
+          "source": "wb.drawing.toggle.1",
+          "success": true,
+          "symbols": 43,
+          "target": "wb.drawing.paint.1",
+          "trial": 5
+        },
+        {
+          "applied": true,
+          "emitted_block_sha256": "e443c7eae4374d7dd0b720d65dd6915045b147534331c950535e76e783128f81",
+          "error": null,
+          "forwards": 131,
+          "request": "Use Right as the rename key for this file manager. Keep its directory, current contents and other controls.",
+          "rolled_back": false,
+          "source": "wb.files.rename.1",
+          "success": true,
+          "symbols": 131,
+          "target": "wb.files.rename.3",
+          "trial": 6
+        },
+        {
+          "applied": true,
+          "emitted_block_sha256": "896c9135a7b09be2aa88f763cda5fc7c2888ddd9585f463e2f2a2579dc37f73a",
+          "error": null,
+          "forwards": 131,
+          "request": "Use Left as the rename key for this file manager. Keep its directory, current contents and other controls.",
+          "rolled_back": false,
+          "source": "wb.files.rename.3",
+          "success": true,
+          "symbols": 131,
+          "target": "wb.files.rename.1",
+          "trial": 7
+        }
+      ]
+    },
+    "baseline": {
+      "attempted": 8,
+      "passed": 5,
+      "same_request_different_sources": [
+        {
+          "all_pass": false,
+          "different_complete_blocks": false,
+          "request": "Change the brush to replace the pointed pixel with ink A. Keep the existing button, pointer and canvas.",
+          "trials": [
+            4,
+            5
+          ]
+        },
+        {
+          "all_pass": true,
+          "different_complete_blocks": true,
+          "request": "Change the running calculator formula to A plus B. Keep its result word and display position.",
+          "trials": [
+            0,
+            1
+          ]
+        },
+        {
+          "all_pass": true,
+          "different_complete_blocks": true,
+          "request": "Change the running calculator formula to the bitwise OR of A and B. Keep its result word and display position.",
+          "trials": [
+            2,
+            3
+          ]
+        }
+      ],
+      "trials": [
+        {
+          "applied": true,
+          "emitted_block_sha256": "68c77e6feed3c91cfc13f0c9bd43796d471df057a335ad4e6ae879132d50c02e",
+          "error": null,
+          "forwards": 42,
+          "request": "Change the running calculator formula to A plus B. Keep its result word and display position.",
+          "rolled_back": false,
+          "source": "wb.calculator.product.0",
+          "success": true,
+          "symbols": 42,
+          "target": "wb.calculator.sum.0",
+          "trial": 0
+        },
+        {
+          "applied": true,
+          "emitted_block_sha256": "08a25cfc8d739d1d89c5d9abb10a2e9a7cc020a3a22e5e1643db9df1b4ef148e",
+          "error": null,
+          "forwards": 42,
+          "request": "Change the running calculator formula to A plus B. Keep its result word and display position.",
+          "rolled_back": false,
+          "source": "wb.calculator.product.2",
+          "success": true,
+          "symbols": 42,
+          "target": "wb.calculator.sum.2",
+          "trial": 1
+        },
+        {
+          "applied": true,
+          "emitted_block_sha256": "8dc170a75b589c9e6095d5b8dadf7b73bee38ec1036444031fbc280025b0f64b",
+          "error": null,
+          "forwards": 42,
+          "request": "Change the running calculator formula to the bitwise OR of A and B. Keep its result word and display position.",
+          "rolled_back": false,
+          "source": "wb.calculator.difference.0",
+          "success": true,
+          "symbols": 42,
+          "target": "wb.calculator.union.0",
+          "trial": 2
+        },
+        {
+          "applied": true,
+          "emitted_block_sha256": "63affe05129da175d5ce4e7d72324e99a44516987d98243763b55eba847002bf",
+          "error": null,
+          "forwards": 42,
+          "request": "Change the running calculator formula to the bitwise OR of A and B. Keep its result word and display position.",
+          "rolled_back": false,
+          "source": "wb.calculator.difference.2",
+          "success": true,
+          "symbols": 42,
+          "target": "wb.calculator.union.2",
+          "trial": 3
+        },
+        {
+          "applied": true,
+          "emitted_block_sha256": "50a9ec0b956626235e3bb6b70e195691fe4baa44b0e48d418ec7c55c0bd7211c",
+          "error": "patch failed state preservation or independent behavior verification",
+          "forwards": 43,
+          "request": "Change the brush to replace the pointed pixel with ink A. Keep the existing button, pointer and canvas.",
+          "rolled_back": true,
+          "source": "wb.drawing.toggle.0",
+          "success": false,
+          "symbols": 43,
+          "target": "wb.drawing.paint.0",
+          "trial": 4
+        },
+        {
+          "applied": true,
+          "emitted_block_sha256": "50a9ec0b956626235e3bb6b70e195691fe4baa44b0e48d418ec7c55c0bd7211c",
+          "error": null,
+          "forwards": 43,
+          "request": "Change the brush to replace the pointed pixel with ink A. Keep the existing button, pointer and canvas.",
+          "rolled_back": false,
+          "source": "wb.drawing.toggle.1",
+          "success": true,
+          "symbols": 43,
+          "target": "wb.drawing.paint.1",
+          "trial": 5
+        },
+        {
+          "applied": true,
+          "emitted_block_sha256": "d52432390f2aa1fb1de7d9748d9595f5ef67e269a0704bdcbce5c9c49040b56b",
+          "error": "patch failed state preservation or independent behavior verification",
+          "forwards": 50,
+          "request": "Use Right as the rename key for this file manager. Keep its directory, current contents and other controls.",
+          "rolled_back": true,
+          "source": "wb.files.rename.1",
+          "success": false,
+          "symbols": 50,
+          "target": "wb.files.rename.3",
+          "trial": 6
+        },
+        {
+          "applied": true,
+          "emitted_block_sha256": "832a1d90965b0ed6d95268308a6d24f7df7d578ffa1038ac0878100dc4fe5cc0",
+          "error": "patch failed state preservation or independent behavior verification",
+          "forwards": 44,
+          "request": "Use Left as the rename key for this file manager. Keep its directory, current contents and other controls.",
+          "rolled_back": true,
+          "source": "wb.files.rename.3",
+          "success": false,
+          "symbols": 44,
+          "target": "wb.files.rename.1",
+          "trial": 7
+        }
+      ]
+    },
+    "live": {
+      "creation": true,
+      "patch_attempted": true,
+      "patched": true,
+      "resumed_model_free": true
+    },
+    "paired_outcomes": {
+      "adapted_only": 3,
+      "baseline_only": 0,
+      "both": 5,
+      "neither": 0
+    },
+    "protocol_sha256": "f81f7e9c669ba0e4a48bf0b34d535698dfa7c453d568520bf27b8f08daac72ed"
+  },
   "corpus_sha256": "5a54e2b09003d9cb056e4608fe82d2a8055b2af883a256cb880912ec0b0684da",
   "coverage_diagnostic": null,
   "coverage_eligibility": null,
-  "demos": {},
+  "demos": {
+    "enriched": {
+      "attempts": [
+        {
+          "category": "calculator",
+          "creation": false,
+          "executable": null,
+          "executable_attempted": false,
+          "forward_calls": 42,
+          "generation_sha256": "343ed423e733455d00eedde7bb9b604439ea774689094df8f20c45ecf544b37f",
+          "generation_wall_ns": 1053759600,
+          "id": "wb.calculator.double_sum.0",
+          "indexed_executable": null,
+          "install_ns": 5078370,
+          "model_free": false,
+          "personalization": null,
+          "personalization_attempted": false,
+          "split": "test",
+          "verification_sha256": "3d63dce9a2dbfb2853b71acd690f27dc9e17a00409d433e1087a4212725df77f"
+        },
+        {
+          "canvas_preserved": true,
+          "category": "drawing",
+          "creation": true,
+          "executable": null,
+          "executable_attempted": false,
+          "final_frame_verified": true,
+          "forward_calls": 43,
+          "generation_sha256": "020da0b663d8774574b1bba67f030db514889424898330c3ea4b860af0376194",
+          "generation_wall_ns": 768060091,
+          "id": "wb.drawing.subtract.0",
+          "indexed_executable": null,
+          "install_ns": 1870828,
+          "measured_frame_events": 48,
+          "median_bounded_frame_ms": 86.8581975,
+          "model_free": true,
+          "personalization": true,
+          "personalization_attempted": true,
+          "resumed_model_free": true,
+          "split": "test",
+          "stale_retry": {
+            "applied": false,
+            "before": [
+              2197964,
+              7
+            ],
+            "error": "expired request scope",
+            "expected_version": 25,
+            "ok": false,
+            "program": 2,
+            "status": "refused",
+            "words": [
+              1800,
+              2000,
+              3000,
+              1804
+            ]
+          },
+          "unchanged_outside_word": true,
+          "verification_sha256": "352f3542de08e8fd06ffcf59cdd938d8ca07949b7a836f13e513f6b1247f169e"
+        },
+        {
+          "category": "files",
+          "creation": false,
+          "executable": null,
+          "executable_attempted": false,
+          "forward_calls": 143,
+          "generation_sha256": "c40ceb869a04eac60d219b93688207b83c064949eb654db460ee12c313e5ba63",
+          "generation_wall_ns": 2648684257,
+          "id": "wb.files.exchange.0",
+          "indexed_executable": null,
+          "install_ns": 1774389,
+          "model_free": false,
+          "personalization": null,
+          "personalization_attempted": false,
+          "split": "test",
+          "verification_sha256": "6884ddd7767343cc9c2d0a3aab1a4a66fc33f7cc2a9ea0df9bb1fca5709401b8"
+        },
+        {
+          "canvas_preserved": true,
+          "category": "calculator",
+          "creation": true,
+          "executable": false,
+          "executable_attempted": true,
+          "executable_modification": {
+            "applied": false,
+            "attempted": true,
+            "behavior": null,
+            "error": "kernel VALIDATE_BLOCK returned FAULT",
+            "forward_calls": 39,
+            "generation": {
+              "batch_generation_s": 0.8965036819863599,
+              "batch_passes": 39,
+              "first_token_s": 0.07904242997756228,
+              "generation_s": 0.8964911309885792,
+              "ids": [
+                64,
+                513,
+                1,
+                80,
+                112,
+                133,
+                160,
+                161,
+                256,
+                2,
+                80,
+                112,
+                133,
+                160,
+                161,
+                264,
+                1,
+                112,
+                133,
+                160,
+                161,
+                288,
+                80,
+                1,
+                112,
+                143,
+                160,
+                161,
+                256,
+                80,
+                6,
+                80,
+                80,
+                23,
+                514,
+                64,
+                514,
+                37,
+                65
+              ],
+              "passes": 39,
+              "prompt_tokens": 284,
+              "stop_reason": "commit"
+            },
+            "handle": 1,
+            "kind": "fresh_native_model_block",
+            "observed_block_ids": [
+              64,
+              513,
+              1,
+              101,
+              801,
+              1,
+              80,
+              112,
+              133,
+              160,
+              161,
+              256,
+              10,
+              80,
+              112,
+              133,
+              160,
+              161,
+              264,
+              1,
+              112,
+              133,
+              160,
+              161,
+              288,
+              80,
+              1,
+              112,
+              143,
+              160,
+              161,
+              256,
+              80,
+              6,
+              80,
+              80,
+              23,
+              514
+            ],
+            "prior_version": 7,
+            "request": "Build a personalized word calculator. Recompute A plus B on every frame. Save the result at arena byte 16 and display it as pixel (0,0). A and B are u32 words at arena offsets 0 and 4. The pointer's linear 160x120 pixel index is at byte 8. Keys are Left=1 Right=2 Up=4 Down=8 Action=16. Preserve all unmentioned pixels and arena bytes. Wrap arithmetic to u32 and present every frame.",
+            "rolled_back": false,
+            "state_preserved": null,
+            "success": false,
+            "target_id": "wb.calculator.sum.0"
+          },
+          "final_frame_verified": true,
+          "forward_calls": 42,
+          "generation_sha256": "ea80d9948af9c7746e1e5b9ae0f887d459ee33ef0747e1000387d7e5c83650eb",
+          "generation_wall_ns": 758020050,
+          "id": "wb.calculator.product.0",
+          "indexed_executable": false,
+          "install_ns": 2127353,
+          "measured_frame_events": 5,
+          "median_bounded_frame_ms": 91.300895,
+          "model_free": true,
+          "personalization": true,
+          "personalization_attempted": true,
+          "resumed_model_free": true,
+          "split": "train",
+          "stale_retry": {
+            "applied": false,
+            "before": [
+              5,
+              7
+            ],
+            "error": "expired request scope",
+            "expected_version": 4,
+            "ok": false,
+            "program": 4,
+            "status": "refused",
+            "words": [
+              1800,
+              2000,
+              3000,
+              1804
+            ]
+          },
+          "unchanged_outside_word": true,
+          "verification_sha256": "4bdfeee83537520121ec9a007083155665f751c3b152d51528aabddf249f8dfd"
+        },
+        {
+          "canvas_preserved": true,
+          "category": "drawing",
+          "creation": true,
+          "executable": null,
+          "executable_attempted": false,
+          "final_frame_verified": true,
+          "forward_calls": 43,
+          "generation_sha256": "033ac5384f1b6ed858f09fae5cd5edbcd8500b93d7a56b2996f192c9abe1830c",
+          "generation_wall_ns": 781391714,
+          "id": "wb.drawing.paint.0",
+          "indexed_executable": null,
+          "install_ns": 2054418,
+          "measured_frame_events": 48,
+          "median_bounded_frame_ms": 88.049288,
+          "model_free": true,
+          "personalization": true,
+          "personalization_attempted": true,
+          "resumed_model_free": true,
+          "split": "train",
+          "stale_retry": {
+            "applied": false,
+            "before": [
+              2197964,
+              7
+            ],
+            "error": "expired request scope",
+            "expected_version": 25,
+            "ok": false,
+            "program": 5,
+            "status": "refused",
+            "words": [
+              1800,
+              2000,
+              3000,
+              1804
+            ]
+          },
+          "unchanged_outside_word": true,
+          "verification_sha256": "9ddf17ddabec1f8a0b39980c9594fd1e8a0ff94e2b7df54fa9e3453e470bd21b"
+        },
+        {
+          "canvas_preserved": true,
+          "category": "files",
+          "creation": true,
+          "executable": null,
+          "executable_attempted": false,
+          "final_frame_verified": true,
+          "forward_calls": 131,
+          "generation_sha256": "8709457bb919e7f0534c5b878e02095cbe717bfd8b3379d5e521e19d3839ab2f",
+          "generation_wall_ns": 2411413512,
+          "id": "wb.files.rename.1",
+          "indexed_executable": null,
+          "install_ns": 2266266,
+          "measured_frame_events": 5,
+          "median_bounded_frame_ms": 87.399385,
+          "model_free": true,
+          "personalization": true,
+          "personalization_attempted": true,
+          "resumed_model_free": true,
+          "split": "train",
+          "stale_retry": {
+            "applied": false,
+            "before": [
+              1414744396,
+              34
+            ],
+            "error": "expired request scope",
+            "expected_version": 7,
+            "ok": false,
+            "program": 6,
+            "status": "refused",
+            "words": [
+              1800,
+              2000,
+              3000,
+              1804
+            ]
+          },
+          "unchanged_outside_word": true,
+          "verification_sha256": "6e25ece8ce0cd81af293e10eb9f47c0346ce6a90e2b60836150277c153681ace",
+          "volume_persisted_after_restart": true
+        }
+      ],
+      "denominator_note": "totals excludes unmeasured stages; executable counts every attempted patch, including refusals and rollbacks. end_to_end_per_requested_app includes every original creation request.",
+      "end_to_end_per_requested_app": {
+        "creation": {
+          "fraction": 0.6666666666666666,
+          "passed": 4,
+          "tasks": 6
+        },
+        "executable": {
+          "fraction": 0.0,
+          "passed": 0,
+          "tasks": 6
+        },
+        "model_free": {
+          "fraction": 0.6666666666666666,
+          "passed": 4,
+          "tasks": 6
+        },
+        "personalization": {
+          "fraction": 0.6666666666666666,
+          "passed": 4,
+          "tasks": 6
+        }
+      },
+      "initial_apps": 0,
+      "source": "fresh_native_generation",
+      "summary_sha256": "a6e6b586b234bc00666852adc256db9a19c116b56054041bd0724575c862fc5a",
+      "totals": {
+        "creation": {
+          "fraction": 0.6666666666666666,
+          "passed": 4,
+          "tasks": 6,
+          "unmeasured": 0
+        },
+        "executable": {
+          "fraction": 0.0,
+          "passed": 0,
+          "tasks": 1,
+          "unmeasured": 5
+        },
+        "model_free": {
+          "fraction": 0.6666666666666666,
+          "passed": 4,
+          "tasks": 6,
+          "unmeasured": 0
+        },
+        "personalization": {
+          "fraction": 1.0,
+          "passed": 4,
+          "tasks": 4,
+          "unmeasured": 2
+        }
+      }
+    },
+    "fresh_wording": {
+      "attempts": [
+        {
+          "category": "calculator",
+          "creation": false,
+          "executable": null,
+          "executable_attempted": false,
+          "forward_calls": 35,
+          "generation_sha256": "a6f877067f1f0e387e689951cdeed51009058021f7dcf3f3c868e45edbb8eaba",
+          "generation_wall_ns": 984055569,
+          "id": "wb.user.calculator",
+          "indexed_executable": null,
+          "install_ns": 5212601,
+          "model_free": false,
+          "personalization": null,
+          "personalization_attempted": false,
+          "split": "fresh_wording",
+          "verification_sha256": "9c08c2dab6386cf3fd0febfe0f3b17d234a0c5c41f1aee9701ab850569cba13b"
+        },
+        {
+          "category": "drawing",
+          "creation": false,
+          "executable": null,
+          "executable_attempted": false,
+          "forward_calls": 70,
+          "generation_sha256": "87771b4d4b9233c0bd0b6600f2d4165c49071471883ea7a70230d9fc2b9ecc8f",
+          "generation_wall_ns": 1278319149,
+          "id": "wb.user.drawing",
+          "indexed_executable": null,
+          "install_ns": 1863587,
+          "model_free": false,
+          "personalization": null,
+          "personalization_attempted": false,
+          "split": "fresh_wording",
+          "verification_sha256": "1830b6777d55eae7a1a4732074ec3b1e8585c2d290b366c69d61d05eab597f32"
+        },
+        {
+          "category": "files",
+          "creation": false,
+          "executable": null,
+          "executable_attempted": false,
+          "forward_calls": 122,
+          "generation_sha256": "2c3a60aa0f88fcd63f99fed43215985db7a3404f43f1ff65be6fab4874b20ef5",
+          "generation_wall_ns": 2269401685,
+          "id": "wb.user.files",
+          "indexed_executable": null,
+          "install_ns": 2376690,
+          "model_free": false,
+          "personalization": null,
+          "personalization_attempted": false,
+          "split": "fresh_wording",
+          "verification_sha256": "7617952c3849cff85a8b114439eac8eba87eb128a223696d425db5fb68f6f9b3"
+        }
+      ],
+      "denominator_note": "totals excludes unmeasured stages; executable counts every attempted patch, including refusals and rollbacks. end_to_end_per_requested_app includes every original creation request.",
+      "end_to_end_per_requested_app": {
+        "creation": {
+          "fraction": 0.0,
+          "passed": 0,
+          "tasks": 3
+        },
+        "executable": {
+          "fraction": 0.0,
+          "passed": 0,
+          "tasks": 3
+        },
+        "model_free": {
+          "fraction": 0.0,
+          "passed": 0,
+          "tasks": 3
+        },
+        "personalization": {
+          "fraction": 0.0,
+          "passed": 0,
+          "tasks": 3
+        }
+      },
+      "initial_apps": 0,
+      "source": "fresh_native_generation",
+      "summary_sha256": "2dad932d7094d6039f36b12099509152c56b727f72ec141ca224e15d90f67d67",
+      "totals": {
+        "creation": {
+          "fraction": 0.0,
+          "passed": 0,
+          "tasks": 3,
+          "unmeasured": 0
+        },
+        "executable": {
+          "fraction": null,
+          "passed": 0,
+          "tasks": 0,
+          "unmeasured": 3
+        },
+        "model_free": {
+          "fraction": 0.0,
+          "passed": 0,
+          "tasks": 3,
+          "unmeasured": 0
+        },
+        "personalization": {
+          "fraction": null,
+          "passed": 0,
+          "tasks": 0,
+          "unmeasured": 3
+        }
+      }
+    },
+    "primary": {
+      "attempts": [
+        {
+          "category": "calculator",
+          "creation": false,
+          "executable": null,
+          "executable_attempted": false,
+          "forward_calls": 42,
+          "generation_sha256": "be683aa2bc7866f15d794f7e6a6f8c110735b855847921881d95cefb29ddbd6e",
+          "generation_wall_ns": 1104729666,
+          "id": "wb.calculator.double_sum.0",
+          "indexed_executable": null,
+          "install_ns": 4549242,
+          "model_free": false,
+          "personalization": null,
+          "personalization_attempted": false,
+          "split": "test",
+          "verification_sha256": "3d63dce9a2dbfb2853b71acd690f27dc9e17a00409d433e1087a4212725df77f"
+        },
+        {
+          "canvas_preserved": true,
+          "category": "drawing",
+          "creation": true,
+          "executable": null,
+          "executable_attempted": false,
+          "final_frame_verified": true,
+          "forward_calls": 43,
+          "generation_sha256": "ec4ccf5ea755b63d9407dcbdc45225fe330bba7d53f82de8abc3d1f805e0f6d1",
+          "generation_wall_ns": 822192674,
+          "id": "wb.drawing.subtract.0",
+          "indexed_executable": null,
+          "install_ns": 1833918,
+          "measured_frame_events": 48,
+          "median_bounded_frame_ms": 88.85529349999999,
+          "model_free": true,
+          "personalization": true,
+          "personalization_attempted": true,
+          "resumed_model_free": true,
+          "split": "test",
+          "stale_retry": {
+            "applied": false,
+            "before": [
+              2197964,
+              7
+            ],
+            "error": "expired request scope",
+            "expected_version": 25,
+            "ok": false,
+            "program": 2,
+            "status": "refused",
+            "words": [
+              1800,
+              2000,
+              3000,
+              1804
+            ]
+          },
+          "unchanged_outside_word": true,
+          "verification_sha256": "a3423be096e198bb7615985e394668bafba130b0a925160f0555ff13805396fb"
+        },
+        {
+          "category": "files",
+          "creation": false,
+          "executable": null,
+          "executable_attempted": false,
+          "forward_calls": 125,
+          "generation_sha256": "07e07b9ea411b142ca73ec8035a30f7d1e56d4242fe6ad1cbf17617c41ed8e34",
+          "generation_wall_ns": 2214961707,
+          "id": "wb.files.exchange.0",
+          "indexed_executable": null,
+          "install_ns": 1700124,
+          "model_free": false,
+          "personalization": null,
+          "personalization_attempted": false,
+          "split": "test",
+          "verification_sha256": "2ccfbba7f95ac177236560d1c8d1a7f24074bb2f7c77841c15bc7a8566263330"
+        },
+        {
+          "canvas_preserved": true,
+          "category": "calculator",
+          "creation": true,
+          "executable": false,
+          "executable_attempted": true,
+          "executable_modification": {
+            "applied": false,
+            "attempted": true,
+            "behavior": null,
+            "error": "kernel VALIDATE_BLOCK returned FAULT",
+            "forward_calls": 39,
+            "generation": {
+              "batch_generation_s": 0.7191978359769564,
+              "batch_passes": 39,
+              "first_token_s": 0.03617127999314107,
+              "generation_s": 0.7191896979929879,
+              "ids": [
+                64,
+                513,
+                1,
+                80,
+                112,
+                133,
+                160,
+                161,
+                256,
+                2,
+                80,
+                112,
+                133,
+                160,
+                161,
+                264,
+                1,
+                112,
+                133,
+                160,
+                161,
+                288,
+                80,
+                1,
+                112,
+                143,
+                160,
+                161,
+                256,
+                80,
+                6,
+                80,
+                80,
+                23,
+                514,
+                64,
+                514,
+                37,
+                65
+              ],
+              "passes": 39,
+              "prompt_tokens": 284,
+              "stop_reason": "commit"
+            },
+            "handle": 1,
+            "kind": "fresh_native_model_block",
+            "observed_block_ids": [
+              64,
+              513,
+              1,
+              101,
+              801,
+              1,
+              80,
+              112,
+              133,
+              160,
+              161,
+              256,
+              10,
+              80,
+              112,
+              133,
+              160,
+              161,
+              264,
+              1,
+              112,
+              133,
+              160,
+              161,
+              288,
+              80,
+              1,
+              112,
+              143,
+              160,
+              161,
+              256,
+              80,
+              6,
+              80,
+              80,
+              23,
+              514
+            ],
+            "prior_version": 7,
+            "request": "Build a personalized word calculator. Recompute A plus B on every frame. Save the result at arena byte 16 and display it as pixel (0,0). A and B are u32 words at arena offsets 0 and 4. The pointer's linear 160x120 pixel index is at byte 8. Keys are Left=1 Right=2 Up=4 Down=8 Action=16. Preserve all unmentioned pixels and arena bytes. Wrap arithmetic to u32 and present every frame.",
+            "rolled_back": false,
+            "state_preserved": null,
+            "success": false,
+            "target_id": "wb.calculator.sum.0"
+          },
+          "final_frame_verified": true,
+          "forward_calls": 42,
+          "generation_sha256": "28a0d56687a441bfdfa98e8ad526f3940571b7f63a06747bcaa4402c24c4c5fb",
+          "generation_wall_ns": 755745057,
+          "id": "wb.calculator.product.0",
+          "indexed_executable": false,
+          "install_ns": 1946325,
+          "measured_frame_events": 5,
+          "median_bounded_frame_ms": 90.620754,
+          "model_free": true,
+          "personalization": true,
+          "personalization_attempted": true,
+          "resumed_model_free": true,
+          "split": "train",
+          "stale_retry": {
+            "applied": false,
+            "before": [
+              5,
+              7
+            ],
+            "error": "expired request scope",
+            "expected_version": 4,
+            "ok": false,
+            "program": 4,
+            "status": "refused",
+            "words": [
+              1800,
+              2000,
+              3000,
+              1804
+            ]
+          },
+          "unchanged_outside_word": true,
+          "verification_sha256": "d5c2dac2784587ac66ca9e1c99c7218690ae875e92a6b32ae223c7a1961f343b"
+        },
+        {
+          "canvas_preserved": true,
+          "category": "drawing",
+          "creation": true,
+          "executable": null,
+          "executable_attempted": false,
+          "final_frame_verified": true,
+          "forward_calls": 43,
+          "generation_sha256": "6b85901ac20ba233f69d77644f45c75cd09fa6217a7a4a5a6bf2bc0337bc9ffa",
+          "generation_wall_ns": 781476317,
+          "id": "wb.drawing.paint.0",
+          "indexed_executable": null,
+          "install_ns": 1742530,
+          "measured_frame_events": 48,
+          "median_bounded_frame_ms": 88.532408,
+          "model_free": true,
+          "personalization": true,
+          "personalization_attempted": true,
+          "resumed_model_free": true,
+          "split": "train",
+          "stale_retry": {
+            "applied": false,
+            "before": [
+              2197964,
+              7
+            ],
+            "error": "expired request scope",
+            "expected_version": 25,
+            "ok": false,
+            "program": 5,
+            "status": "refused",
+            "words": [
+              1800,
+              2000,
+              3000,
+              1804
+            ]
+          },
+          "unchanged_outside_word": true,
+          "verification_sha256": "fbea6b256dc89510c044522d0a78ed2356377db2eb44935e9b775ab4cb0d93c5"
+        },
+        {
+          "category": "files",
+          "creation": false,
+          "executable": null,
+          "executable_attempted": false,
+          "forward_calls": 145,
+          "generation_sha256": "ecd7f3d0e3fb8de2904099debf08ddf44c1e7ad4f0fa11c1e12a071e6de295bd",
+          "generation_wall_ns": 2661258157,
+          "id": "wb.files.rename.1",
+          "indexed_executable": null,
+          "install_ns": 2444048,
+          "model_free": false,
+          "personalization": null,
+          "personalization_attempted": false,
+          "split": "train",
+          "verification_sha256": "717543f2e3c18570eebe213cec90471fa40a6dcd3b4ddca7cd4ab7d2109e4be7"
+        }
+      ],
+      "denominator_note": "totals excludes unmeasured stages; executable counts every attempted patch, including refusals and rollbacks. end_to_end_per_requested_app includes every original creation request.",
+      "end_to_end_per_requested_app": {
+        "creation": {
+          "fraction": 0.5,
+          "passed": 3,
+          "tasks": 6
+        },
+        "executable": {
+          "fraction": 0.0,
+          "passed": 0,
+          "tasks": 6
+        },
+        "model_free": {
+          "fraction": 0.5,
+          "passed": 3,
+          "tasks": 6
+        },
+        "personalization": {
+          "fraction": 0.5,
+          "passed": 3,
+          "tasks": 6
+        }
+      },
+      "initial_apps": 0,
+      "source": "fresh_native_generation",
+      "summary_sha256": "155710beca4b48e88fa32d73cad8226f59483f763e46af00952e53811fd8bf5f",
+      "totals": {
+        "creation": {
+          "fraction": 0.5,
+          "passed": 3,
+          "tasks": 6,
+          "unmeasured": 0
+        },
+        "executable": {
+          "fraction": 0.0,
+          "passed": 0,
+          "tasks": 1,
+          "unmeasured": 5
+        },
+        "model_free": {
+          "fraction": 0.5,
+          "passed": 3,
+          "tasks": 6,
+          "unmeasured": 0
+        },
+        "personalization": {
+          "fraction": 1.0,
+          "passed": 3,
+          "tasks": 3,
+          "unmeasured": 3
+        }
+      }
+    }
+  },
   "deterministic_repeat": null,
   "export_verification": null,
   "final": {

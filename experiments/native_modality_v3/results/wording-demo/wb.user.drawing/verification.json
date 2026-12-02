@@ -1,0 +1,14 @@
+{
+  "id": "wb.user.drawing",
+  "split": "fresh_wording",
+  "prompt": "I want to sketch persistent one-pixel marks. While I hold Action, paint under the pointer using the ink color in A. Moving the pointer or letting go must leave my old marks alone. A and B are u32 inputs at bytes 0 and 4. The pointer's linear pixel index is at byte 8. Left=1, Right=2, Up=4, Down=8, Action=16. Use wrapping arithmetic; present each frame and preserve unrelated memory and pixels.",
+  "fresh_generation": true,
+  "category": "drawing",
+  "creation_success": false,
+  "behavior": {
+    "functional_pass": false,
+    "functional": false,
+    "frames": 1,
+    "error": "state, pixels or frame status differs"
+  }
+}

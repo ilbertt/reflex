@@ -1,0 +1,435 @@
+{
+  "id": "wb.calculator.product.0",
+  "split": "train",
+  "prompt": "Build a personalized word calculator. Recompute A times B on every frame. Save the result at arena byte 16 and display it as pixel (0,0). A and B are u32 words at arena offsets 0 and 4. The pointer's linear 160x120 pixel index is at byte 8. Keys are Left=1 Right=2 Up=4 Down=8 Action=16. Preserve all unmentioned pixels and arena bytes. Wrap arithmetic to u32 and present every frame.",
+  "fresh_generation": true,
+  "category": "calculator",
+  "creation_success": true,
+  "behavior": {
+    "functional_pass": true,
+    "functional": true,
+    "frames": 24,
+    "error": null
+  },
+  "frames": [
+    {
+      "frame": 0,
+      "keys": 16,
+      "x": 12,
+      "y": 10,
+      "char": 0,
+      "ended": 0,
+      "version": 2,
+      "step_ns": 91300895,
+      "state_sha256": "79d3154b7df7f8dec54a8855c240922a680f18cc1eac2a35f0572422b0de883a",
+      "pixel_sha256": "78d2b69f9e339043e09887cdf753fa9c644881be3095d7c11d5ff49fc2e8ac3f"
+    },
+    {
+      "frame": 1,
+      "keys": 16,
+      "x": 13,
+      "y": 10,
+      "char": 0,
+      "ended": 0,
+      "version": 3,
+      "step_ns": 96981847,
+      "state_sha256": "429e364aae83136956571eed8b470c17867bfb49cb4045293d7c823905061beb",
+      "pixel_sha256": "78d2b69f9e339043e09887cdf753fa9c644881be3095d7c11d5ff49fc2e8ac3f"
+    },
+    {
+      "frame": 2,
+      "keys": 16,
+      "x": 14,
+      "y": 10,
+      "char": 0,
+      "ended": 0,
+      "version": 4,
+      "step_ns": 93058150,
+      "state_sha256": "a5e5be001bfb574a213bb1fcd313a60f76d14d6080362491d6474d3f9e5fb185",
+      "pixel_sha256": "78d2b69f9e339043e09887cdf753fa9c644881be3095d7c11d5ff49fc2e8ac3f"
+    },
+    {
+      "frame": 3,
+      "keys": 16,
+      "x": 15,
+      "y": 10,
+      "char": 0,
+      "ended": 0,
+      "version": 6,
+      "step_ns": 89090838,
+      "state_sha256": "2633a2a4e900b4e6bb7d90f49ebbf76d7e1d4782d9cf898b7fc7efacc59b3c2c",
+      "pixel_sha256": "ca011ebe4ceed31eeec03a0a4e3a2cebaaf1df9cfa1dd68aa1c7ae61b1f8936a"
+    },
+    {
+      "frame": 4,
+      "keys": 16,
+      "x": 16,
+      "y": 10,
+      "char": 0,
+      "ended": 0,
+      "version": 7,
+      "step_ns": 89184714,
+      "state_sha256": "ab9a621c6654e55c1952d067647ab3db2de799db5793102e38f952e2171c2637",
+      "pixel_sha256": "ca011ebe4ceed31eeec03a0a4e3a2cebaaf1df9cfa1dd68aa1c7ae61b1f8936a"
+    }
+  ],
+  "journal": [
+    {
+      "op": "event",
+      "observation": {
+        "frame": 0,
+        "keys": 16,
+        "x": 12,
+        "y": 10,
+        "char": 0,
+        "ended": 0,
+        "version": 2,
+        "step_ns": 91300895,
+        "state_sha256": "79d3154b7df7f8dec54a8855c240922a680f18cc1eac2a35f0572422b0de883a",
+        "pixel_sha256": "78d2b69f9e339043e09887cdf753fa9c644881be3095d7c11d5ff49fc2e8ac3f"
+      }
+    },
+    {
+      "op": "event",
+      "observation": {
+        "frame": 1,
+        "keys": 16,
+        "x": 13,
+        "y": 10,
+        "char": 0,
+        "ended": 0,
+        "version": 3,
+        "step_ns": 96981847,
+        "state_sha256": "429e364aae83136956571eed8b470c17867bfb49cb4045293d7c823905061beb",
+        "pixel_sha256": "78d2b69f9e339043e09887cdf753fa9c644881be3095d7c11d5ff49fc2e8ac3f"
+      }
+    },
+    {
+      "op": "event",
+      "observation": {
+        "frame": 2,
+        "keys": 16,
+        "x": 14,
+        "y": 10,
+        "char": 0,
+        "ended": 0,
+        "version": 4,
+        "step_ns": 93058150,
+        "state_sha256": "a5e5be001bfb574a213bb1fcd313a60f76d14d6080362491d6474d3f9e5fb185",
+        "pixel_sha256": "78d2b69f9e339043e09887cdf753fa9c644881be3095d7c11d5ff49fc2e8ac3f"
+      }
+    },
+    {
+      "op": "snapshot",
+      "file": "before.png"
+    },
+    {
+      "op": "read_model",
+      "receipt": {
+        "request": "Read A.",
+        "operation": "read",
+        "generated_ids": [
+          66,
+          801,
+          112,
+          114,
+          256,
+          65
+        ],
+        "observation_input_ids": [],
+        "ok": true,
+        "applied": false,
+        "status": "read",
+        "expected_version": 4,
+        "stop_reason": "commit",
+        "generation_s": 0.12970056899939664,
+        "model_passes": 6,
+        "decoded": {
+          "operation": "read",
+          "region": 1,
+          "offset": 0,
+          "width": 4,
+          "value": null
+        },
+        "before": 5,
+        "after": 5,
+        "version": 4,
+        "program": 4
+      }
+    },
+    {
+      "op": "bind",
+      "request": "Set A to 137.",
+      "receipt": {
+        "ok": true,
+        "applied": true,
+        "status": "written",
+        "program": 4,
+        "expected_version": 4,
+        "words": [
+          1800,
+          2000,
+          3000,
+          1804
+        ],
+        "before": [
+          5,
+          7
+        ],
+        "version": 5,
+        "after": [
+          137,
+          7
+        ]
+      }
+    },
+    {
+      "op": "stale_retry",
+      "receipt": {
+        "ok": false,
+        "applied": false,
+        "status": "refused",
+        "program": 4,
+        "expected_version": 4,
+        "words": [
+          1800,
+          2000,
+          3000,
+          1804
+        ],
+        "before": [
+          5,
+          7
+        ],
+        "error": "expired request scope"
+      }
+    },
+    {
+      "op": "event",
+      "observation": {
+        "frame": 3,
+        "keys": 16,
+        "x": 15,
+        "y": 10,
+        "char": 0,
+        "ended": 0,
+        "version": 6,
+        "step_ns": 89090838,
+        "state_sha256": "2633a2a4e900b4e6bb7d90f49ebbf76d7e1d4782d9cf898b7fc7efacc59b3c2c",
+        "pixel_sha256": "ca011ebe4ceed31eeec03a0a4e3a2cebaaf1df9cfa1dd68aa1c7ae61b1f8936a"
+      }
+    },
+    {
+      "op": "event",
+      "observation": {
+        "frame": 4,
+        "keys": 16,
+        "x": 16,
+        "y": 10,
+        "char": 0,
+        "ended": 0,
+        "version": 7,
+        "step_ns": 89184714,
+        "state_sha256": "ab9a621c6654e55c1952d067647ab3db2de799db5793102e38f952e2171c2637",
+        "pixel_sha256": "ca011ebe4ceed31eeec03a0a4e3a2cebaaf1df9cfa1dd68aa1c7ae61b1f8936a"
+      }
+    },
+    {
+      "op": "snapshot",
+      "file": "after.png"
+    }
+  ],
+  "model_edits": [
+    {
+      "request": "Set A to 137.",
+      "attempted": true,
+      "receipt": {
+        "ok": true,
+        "applied": true,
+        "status": "written",
+        "program": 4,
+        "expected_version": 4,
+        "words": [
+          1800,
+          2000,
+          3000,
+          1804
+        ],
+        "before": [
+          5,
+          7
+        ],
+        "version": 5,
+        "after": [
+          137,
+          7
+        ]
+      }
+    }
+  ],
+  "resumed_model_free": true,
+  "personalization_attempted": true,
+  "modification_success": true,
+  "inspection": {
+    "request": "Read A.",
+    "operation": "read",
+    "generated_ids": [
+      66,
+      801,
+      112,
+      114,
+      256,
+      65
+    ],
+    "observation_input_ids": [],
+    "ok": true,
+    "applied": false,
+    "status": "read",
+    "expected_version": 4,
+    "stop_reason": "commit",
+    "generation_s": 0.12970056899939664,
+    "model_passes": 6,
+    "decoded": {
+      "operation": "read",
+      "region": 1,
+      "offset": 0,
+      "width": 4,
+      "value": null
+    },
+    "before": 5,
+    "after": 5,
+    "version": 4,
+    "program": 4
+  },
+  "requested_write_selected": true,
+  "unchanged_outside_word": true,
+  "canvas_preserved": true,
+  "stale_retry": {
+    "ok": false,
+    "applied": false,
+    "status": "refused",
+    "program": 4,
+    "expected_version": 4,
+    "words": [
+      1800,
+      2000,
+      3000,
+      1804
+    ],
+    "before": [
+      5,
+      7
+    ],
+    "error": "expired request scope"
+  },
+  "personalization_status": "edited",
+  "resume_neural_modules": [],
+  "final_frame_verified": true,
+  "final_word_a": 137,
+  "final_word_b": 7,
+  "executable_modification": {
+    "attempted": true,
+    "applied": false,
+    "rolled_back": false,
+    "success": false,
+    "state_preserved": null,
+    "behavior": null,
+    "handle": 1,
+    "target_id": "wb.calculator.sum.0",
+    "request": "Build a personalized word calculator. Recompute A plus B on every frame. Save the result at arena byte 16 and display it as pixel (0,0). A and B are u32 words at arena offsets 0 and 4. The pointer's linear 160x120 pixel index is at byte 8. Keys are Left=1 Right=2 Up=4 Down=8 Action=16. Preserve all unmentioned pixels and arena bytes. Wrap arithmetic to u32 and present every frame.",
+    "kind": "fresh_native_model_block",
+    "prior_version": 7,
+    "observed_block_ids": [
+      64,
+      513,
+      1,
+      101,
+      801,
+      1,
+      80,
+      112,
+      133,
+      160,
+      161,
+      256,
+      10,
+      80,
+      112,
+      133,
+      160,
+      161,
+      264,
+      1,
+      112,
+      133,
+      160,
+      161,
+      288,
+      80,
+      1,
+      112,
+      143,
+      160,
+      161,
+      256,
+      80,
+      6,
+      80,
+      80,
+      23,
+      514
+    ],
+    "generation": {
+      "ids": [
+        64,
+        513,
+        1,
+        80,
+        112,
+        133,
+        160,
+        161,
+        256,
+        2,
+        80,
+        112,
+        133,
+        160,
+        161,
+        264,
+        1,
+        112,
+        133,
+        160,
+        161,
+        288,
+        80,
+        1,
+        112,
+        143,
+        160,
+        161,
+        256,
+        80,
+        6,
+        80,
+        80,
+        23,
+        514,
+        64,
+        514,
+        37,
+        65
+      ],
+      "passes": 39,
+      "generation_s": 0.8964911309885792,
+      "stop_reason": "commit",
+      "first_token_s": 0.07904242997756228,
+      "batch_generation_s": 0.8965036819863599,
+      "batch_passes": 39,
+      "prompt_tokens": 284
+    },
+    "forward_calls": 39,
+    "error": "kernel VALIDATE_BLOCK returned FAULT"
+  }
+}

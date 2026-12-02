@@ -1,0 +1,14 @@
+{
+  "id": "wb.files.rename.1",
+  "split": "train",
+  "prompt": "Build a file manager for 4 private word files beginning at arena byte 256. Each eight-byte record holds a u32 name then u32 contents. Select pointer index modulo 4. Action creates or replaces that record using name A and contents B; otherwise Left renames the selected record to A. Read the selected contents into byte 32 and list all 4 names left-to-right on the top row every frame. A and B are u32 words at arena offsets 0 and 4. The pointer's linear 160x120 pixel index is at byte 8. Keys are Left=1 Right=2 Up=4 Down=8 Action=16. Preserve all unmentioned pixels and arena bytes. Wrap arithmetic to u32 and present every frame.",
+  "fresh_generation": true,
+  "category": "files",
+  "creation_success": false,
+  "behavior": {
+    "functional_pass": false,
+    "functional": false,
+    "frames": 0,
+    "error": "guest fault at 0x1001001d: Invalid memory write (UC_ERR_WRITE_UNMAPPED)"
+  }
+}

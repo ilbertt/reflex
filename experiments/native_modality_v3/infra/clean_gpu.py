@@ -28,36 +28,48 @@ def main(a):
     selection=obj(V3/"results/selection.json")
     variants=[("primary",selection["live_model"])]
     if selection.get("enriched_model"):variants.append(("enriched",selection["enriched_model"]))
-    eligible=[]
+    demo_root=a.out/"demo"
+    demo_root.mkdir()
+    repeats={}
     for phase,model in variants:
-        directory=V3/"results/demos"/phase
-        for line in obj(directory/"summary.json")["attempts"]:
-            if line["creation"] and line["personalization"] and line["model_free"]:
-                eligible.append((not bool(line.get("executable")),line["split"]=="train",phase!="primary",line["id"],phase,model))
-    if eligible:
-        _,_,_,case,phase,model=min(eligible)
-    else:
-        phase,model=variants[0]
-        case=obj(V3/"results/demos"/phase/"summary.json")["attempts"][0]["id"]
-    # Deterministic reconstruction uses the original complete request tape; patch eligibility
-    # can depend on which earlier creation in the same demo first passed.
-    run("workbench/demo.py","--corpus",corpus,"--backbone",a.backbone,"--adapter",V3/"adapters"/(model+".safetensors"),
-        "--binder",V3/"adapters/binder.safetensors","--out",a.out/"demo")
-    run("workbench/replay.py","--corpus",corpus,"--out",a.out/"demo")
-    prior=V3/"results/demos"/phase
-    old,new=obj(prior/"summary.json"),obj(a.out/"demo/summary.json")
-    if old["attempts"]!=new["attempts"]:raise ValueError("fresh workbench behavioral outcomes differ")
-    for item in old["attempts"]:
-        first,last=prior/item["id"],a.out/"demo"/item["id"]
-        left,right=obj(first/"generation.json"),obj(last/"generation.json")
-        generated=left.get("generation",{}).get("ids")
-        if generated is None or generated!=right.get("generation",{}).get("ids"):
-            raise ValueError(f"{item['id']}: missing or different clean output IDs")
-        for filename in ("program.rabi","program.bin","patched.rabi","before.png","after.png"):
-            if (first/filename).is_file() or (last/filename).is_file():
-                if (first/filename).read_bytes()!=(last/filename).read_bytes():raise ValueError(f"{item['id']}: {filename} differs")
-    (a.out/"repeat.json").write_text(json.dumps(dict(phase=phase,anchor_case=case,model=model,attempts=old["attempts"]),indent=2)+"\n")
-    print("Clean generation and workbench replay matched",len(old["attempts"]),"cases.")
+        dest=demo_root/phase
+        run("workbench/demo.py","--corpus",corpus,"--backbone",a.backbone,"--adapter",V3/"adapters"/(model+".safetensors"),
+            "--binder",V3/"adapters/binder.safetensors","--out",dest)
+        run("workbench/replay.py","--corpus",corpus,"--out",dest)
+        prior=V3/"results/demos"/phase
+        old,new=obj(prior/"summary.json"),obj(dest/"summary.json")
+        if old["attempts"]!=new["attempts"]:raise ValueError("fresh workbench behavioral outcomes differ")
+        for item in old["attempts"]:
+            first,last=prior/item["id"],dest/item["id"]
+            left,right=obj(first/"generation.json"),obj(last/"generation.json")
+            generated=left.get("generation",{}).get("ids")
+            if generated is None or generated!=right.get("generation",{}).get("ids"):
+                raise ValueError(f"{item['id']}: missing or different clean output IDs")
+            for filename in ("program.rabi","program.bin","patched.rabi","before.png","after.png","drawing.gif"):
+                if (first/filename).is_file() or (last/filename).is_file():
+                    if (first/filename).read_bytes()!=(last/filename).read_bytes():raise ValueError(f"{item['id']}: {filename} differs")
+        repeats[phase]=dict(model=model,attempts=old["attempts"])
+    # The patch training process originally generated its final live proof under deterministic CUDA.
+    sys.path.insert(0,str(V3))
+    from workbench.patch_study import deterministic_cuda, live, load_pairs
+    from workbench.runtime import load_engine
+    from types import SimpleNamespace
+    deterministic_cuda()
+    creator=V3/"adapters"/(variants[-1][1]+".safetensors")
+    editor=V3/"adapters/observed-block-42.safetensors"
+    target=demo_root/"formula"
+    target.mkdir()
+    mapping,_,tests,_=load_pairs(corpus)
+    args=SimpleNamespace(out=target,creator=creator,adapter=creator,export=editor)
+    observed=live(args,load_engine(a.backbone,creator),load_engine(a.backbone,editor),mapping,tests[0])
+    original=V3/"results/patch-study/live"
+    if observed!=obj(V3/"results/patch-study/summary.json")["live"]:raise ValueError("live formula outcome differs")
+    for filename in ("program.rabi","patched.rabi","before.png","after.png"):
+        if (original/filename).exists() and (original/filename).read_bytes()!=(target/"live"/filename).read_bytes():
+            raise ValueError("clean formula output differs: "+filename)
+    repeats["formula"]=observed
+    (a.out/"repeat.json").write_text(json.dumps(repeats,indent=2)+"\n")
+    print("Clean generation and workbench replay matched both constructors and the observed-block editor.")
 if __name__=="__main__":
     p=argparse.ArgumentParser(description=__doc__)
     for name in ("work","binder","out"):p.add_argument("--"+name,type=Path,required=True)

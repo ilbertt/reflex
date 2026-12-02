@@ -1,0 +1,293 @@
+{
+  "baseline": {
+    "attempted": 8,
+    "passed": 5,
+    "trials": [
+      {
+        "trial": 0,
+        "source": "wb.calculator.product.0",
+        "target": "wb.calculator.sum.0",
+        "applied": true,
+        "rolled_back": false,
+        "success": true,
+        "error": null,
+        "symbols": 42,
+        "forwards": 42,
+        "request": "Change the running calculator formula to A plus B. Keep its result word and display position.",
+        "emitted_block_sha256": "68c77e6feed3c91cfc13f0c9bd43796d471df057a335ad4e6ae879132d50c02e"
+      },
+      {
+        "trial": 1,
+        "source": "wb.calculator.product.2",
+        "target": "wb.calculator.sum.2",
+        "applied": true,
+        "rolled_back": false,
+        "success": true,
+        "error": null,
+        "symbols": 42,
+        "forwards": 42,
+        "request": "Change the running calculator formula to A plus B. Keep its result word and display position.",
+        "emitted_block_sha256": "08a25cfc8d739d1d89c5d9abb10a2e9a7cc020a3a22e5e1643db9df1b4ef148e"
+      },
+      {
+        "trial": 2,
+        "source": "wb.calculator.difference.0",
+        "target": "wb.calculator.union.0",
+        "applied": true,
+        "rolled_back": false,
+        "success": true,
+        "error": null,
+        "symbols": 42,
+        "forwards": 42,
+        "request": "Change the running calculator formula to the bitwise OR of A and B. Keep its result word and display position.",
+        "emitted_block_sha256": "8dc170a75b589c9e6095d5b8dadf7b73bee38ec1036444031fbc280025b0f64b"
+      },
+      {
+        "trial": 3,
+        "source": "wb.calculator.difference.2",
+        "target": "wb.calculator.union.2",
+        "applied": true,
+        "rolled_back": false,
+        "success": true,
+        "error": null,
+        "symbols": 42,
+        "forwards": 42,
+        "request": "Change the running calculator formula to the bitwise OR of A and B. Keep its result word and display position.",
+        "emitted_block_sha256": "63affe05129da175d5ce4e7d72324e99a44516987d98243763b55eba847002bf"
+      },
+      {
+        "trial": 4,
+        "source": "wb.drawing.toggle.0",
+        "target": "wb.drawing.paint.0",
+        "applied": true,
+        "rolled_back": true,
+        "success": false,
+        "error": "patch failed state preservation or independent behavior verification",
+        "symbols": 43,
+        "forwards": 43,
+        "request": "Change the brush to replace the pointed pixel with ink A. Keep the existing button, pointer and canvas.",
+        "emitted_block_sha256": "50a9ec0b956626235e3bb6b70e195691fe4baa44b0e48d418ec7c55c0bd7211c"
+      },
+      {
+        "trial": 5,
+        "source": "wb.drawing.toggle.1",
+        "target": "wb.drawing.paint.1",
+        "applied": true,
+        "rolled_back": false,
+        "success": true,
+        "error": null,
+        "symbols": 43,
+        "forwards": 43,
+        "request": "Change the brush to replace the pointed pixel with ink A. Keep the existing button, pointer and canvas.",
+        "emitted_block_sha256": "50a9ec0b956626235e3bb6b70e195691fe4baa44b0e48d418ec7c55c0bd7211c"
+      },
+      {
+        "trial": 6,
+        "source": "wb.files.rename.1",
+        "target": "wb.files.rename.3",
+        "applied": true,
+        "rolled_back": true,
+        "success": false,
+        "error": "patch failed state preservation or independent behavior verification",
+        "symbols": 50,
+        "forwards": 50,
+        "request": "Use Right as the rename key for this file manager. Keep its directory, current contents and other controls.",
+        "emitted_block_sha256": "d52432390f2aa1fb1de7d9748d9595f5ef67e269a0704bdcbce5c9c49040b56b"
+      },
+      {
+        "trial": 7,
+        "source": "wb.files.rename.3",
+        "target": "wb.files.rename.1",
+        "applied": true,
+        "rolled_back": true,
+        "success": false,
+        "error": "patch failed state preservation or independent behavior verification",
+        "symbols": 44,
+        "forwards": 44,
+        "request": "Use Left as the rename key for this file manager. Keep its directory, current contents and other controls.",
+        "emitted_block_sha256": "832a1d90965b0ed6d95268308a6d24f7df7d578ffa1038ac0878100dc4fe5cc0"
+      }
+    ],
+    "same_request_different_sources": [
+      {
+        "request": "Change the brush to replace the pointed pixel with ink A. Keep the existing button, pointer and canvas.",
+        "trials": [
+          4,
+          5
+        ],
+        "all_pass": false,
+        "different_complete_blocks": false
+      },
+      {
+        "request": "Change the running calculator formula to A plus B. Keep its result word and display position.",
+        "trials": [
+          0,
+          1
+        ],
+        "all_pass": true,
+        "different_complete_blocks": true
+      },
+      {
+        "request": "Change the running calculator formula to the bitwise OR of A and B. Keep its result word and display position.",
+        "trials": [
+          2,
+          3
+        ],
+        "all_pass": true,
+        "different_complete_blocks": true
+      }
+    ]
+  },
+  "adapted": {
+    "attempted": 8,
+    "passed": 8,
+    "trials": [
+      {
+        "trial": 0,
+        "source": "wb.calculator.product.0",
+        "target": "wb.calculator.sum.0",
+        "applied": true,
+        "rolled_back": false,
+        "success": true,
+        "error": null,
+        "symbols": 42,
+        "forwards": 42,
+        "request": "Change the running calculator formula to A plus B. Keep its result word and display position.",
+        "emitted_block_sha256": "68c77e6feed3c91cfc13f0c9bd43796d471df057a335ad4e6ae879132d50c02e"
+      },
+      {
+        "trial": 1,
+        "source": "wb.calculator.product.2",
+        "target": "wb.calculator.sum.2",
+        "applied": true,
+        "rolled_back": false,
+        "success": true,
+        "error": null,
+        "symbols": 42,
+        "forwards": 42,
+        "request": "Change the running calculator formula to A plus B. Keep its result word and display position.",
+        "emitted_block_sha256": "08a25cfc8d739d1d89c5d9abb10a2e9a7cc020a3a22e5e1643db9df1b4ef148e"
+      },
+      {
+        "trial": 2,
+        "source": "wb.calculator.difference.0",
+        "target": "wb.calculator.union.0",
+        "applied": true,
+        "rolled_back": false,
+        "success": true,
+        "error": null,
+        "symbols": 42,
+        "forwards": 42,
+        "request": "Change the running calculator formula to the bitwise OR of A and B. Keep its result word and display position.",
+        "emitted_block_sha256": "8dc170a75b589c9e6095d5b8dadf7b73bee38ec1036444031fbc280025b0f64b"
+      },
+      {
+        "trial": 3,
+        "source": "wb.calculator.difference.2",
+        "target": "wb.calculator.union.2",
+        "applied": true,
+        "rolled_back": false,
+        "success": true,
+        "error": null,
+        "symbols": 42,
+        "forwards": 42,
+        "request": "Change the running calculator formula to the bitwise OR of A and B. Keep its result word and display position.",
+        "emitted_block_sha256": "63affe05129da175d5ce4e7d72324e99a44516987d98243763b55eba847002bf"
+      },
+      {
+        "trial": 4,
+        "source": "wb.drawing.toggle.0",
+        "target": "wb.drawing.paint.0",
+        "applied": true,
+        "rolled_back": false,
+        "success": true,
+        "error": null,
+        "symbols": 43,
+        "forwards": 43,
+        "request": "Change the brush to replace the pointed pixel with ink A. Keep the existing button, pointer and canvas.",
+        "emitted_block_sha256": "52087d7bf57166ef8101329780f15b665ed63c9eff552e68b3bfea6551989fef"
+      },
+      {
+        "trial": 5,
+        "source": "wb.drawing.toggle.1",
+        "target": "wb.drawing.paint.1",
+        "applied": true,
+        "rolled_back": false,
+        "success": true,
+        "error": null,
+        "symbols": 43,
+        "forwards": 43,
+        "request": "Change the brush to replace the pointed pixel with ink A. Keep the existing button, pointer and canvas.",
+        "emitted_block_sha256": "50a9ec0b956626235e3bb6b70e195691fe4baa44b0e48d418ec7c55c0bd7211c"
+      },
+      {
+        "trial": 6,
+        "source": "wb.files.rename.1",
+        "target": "wb.files.rename.3",
+        "applied": true,
+        "rolled_back": false,
+        "success": true,
+        "error": null,
+        "symbols": 131,
+        "forwards": 131,
+        "request": "Use Right as the rename key for this file manager. Keep its directory, current contents and other controls.",
+        "emitted_block_sha256": "e443c7eae4374d7dd0b720d65dd6915045b147534331c950535e76e783128f81"
+      },
+      {
+        "trial": 7,
+        "source": "wb.files.rename.3",
+        "target": "wb.files.rename.1",
+        "applied": true,
+        "rolled_back": false,
+        "success": true,
+        "error": null,
+        "symbols": 131,
+        "forwards": 131,
+        "request": "Use Left as the rename key for this file manager. Keep its directory, current contents and other controls.",
+        "emitted_block_sha256": "896c9135a7b09be2aa88f763cda5fc7c2888ddd9585f463e2f2a2579dc37f73a"
+      }
+    ],
+    "same_request_different_sources": [
+      {
+        "request": "Change the brush to replace the pointed pixel with ink A. Keep the existing button, pointer and canvas.",
+        "trials": [
+          4,
+          5
+        ],
+        "all_pass": true,
+        "different_complete_blocks": true
+      },
+      {
+        "request": "Change the running calculator formula to A plus B. Keep its result word and display position.",
+        "trials": [
+          0,
+          1
+        ],
+        "all_pass": true,
+        "different_complete_blocks": true
+      },
+      {
+        "request": "Change the running calculator formula to the bitwise OR of A and B. Keep its result word and display position.",
+        "trials": [
+          2,
+          3
+        ],
+        "all_pass": true,
+        "different_complete_blocks": true
+      }
+    ]
+  },
+  "paired_outcomes": {
+    "both": 5,
+    "baseline_only": 0,
+    "adapted_only": 3,
+    "neither": 0
+  },
+  "live": {
+    "creation": true,
+    "patch_attempted": true,
+    "patched": true,
+    "resumed_model_free": true
+  },
+  "protocol_sha256": "f81f7e9c669ba0e4a48bf0b34d535698dfa7c453d568520bf27b8f08daac72ed"
+}

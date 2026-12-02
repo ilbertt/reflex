@@ -1,0 +1,385 @@
+{
+  "id": "wb.files.rename.1",
+  "split": "train",
+  "prompt": "Build a file manager for 4 private word files beginning at arena byte 256. Each eight-byte record holds a u32 name then u32 contents. Select pointer index modulo 4. Action creates or replaces that record using name A and contents B; otherwise Left renames the selected record to A. Read the selected contents into byte 32 and list all 4 names left-to-right on the top row every frame. A and B are u32 words at arena offsets 0 and 4. The pointer's linear 160x120 pixel index is at byte 8. Keys are Left=1 Right=2 Up=4 Down=8 Action=16. Preserve all unmentioned pixels and arena bytes. Wrap arithmetic to u32 and present every frame.",
+  "fresh_generation": true,
+  "category": "files",
+  "creation_success": true,
+  "behavior": {
+    "functional_pass": true,
+    "functional": true,
+    "frames": 24,
+    "error": null
+  },
+  "frames": [
+    {
+      "frame": 0,
+      "keys": 16,
+      "x": 0,
+      "y": 0,
+      "char": 0,
+      "ended": 0,
+      "version": 4,
+      "step_ns": 87926610,
+      "state_sha256": "929bc78c254a8b034b4c89042d9da19992aa911f89388114f44da9227fc1c45d",
+      "pixel_sha256": "922acd918f78775b17809efbb25aff026e402b8b7d9c3c65be1a423f3c691b1e",
+      "volume_revision": 2,
+      "volume_sha256": "765f39f40bf1676e5bbae112bbde78ec522dd867316f219ace4fc1e8375716b5"
+    },
+    {
+      "frame": 1,
+      "keys": 16,
+      "x": 1,
+      "y": 0,
+      "char": 0,
+      "ended": 0,
+      "version": 6,
+      "step_ns": 83750089,
+      "state_sha256": "c019299a6e6d8050f760f306c51202eb0da5052086f6117f5f0411e00939c5f4",
+      "pixel_sha256": "928990b95bbdc2da71e75c9621a6a8775df9ca6df58e9f990e5e3e93163be2c3",
+      "volume_revision": 3,
+      "volume_sha256": "dab55328b518b618d7bb5dbc7d180d5b423f5b05821104a966d921913e8bbaaa"
+    },
+    {
+      "frame": 2,
+      "keys": 0,
+      "x": 0,
+      "y": 0,
+      "char": 0,
+      "ended": 0,
+      "version": 7,
+      "step_ns": 93929016,
+      "state_sha256": "3706ba53ccc6aa7931b756a1ee94a768af47954fdcf4aba13188d16ddae02c49",
+      "pixel_sha256": "928990b95bbdc2da71e75c9621a6a8775df9ca6df58e9f990e5e3e93163be2c3",
+      "volume_revision": 3,
+      "volume_sha256": "dab55328b518b618d7bb5dbc7d180d5b423f5b05821104a966d921913e8bbaaa"
+    },
+    {
+      "frame": 3,
+      "keys": 1,
+      "x": 0,
+      "y": 0,
+      "char": 0,
+      "ended": 0,
+      "version": 9,
+      "step_ns": 87399385,
+      "state_sha256": "182c0a8515888590cd8ae2ba2fcc9e144b4aca154f24aef8dc678db7f62d8867",
+      "pixel_sha256": "a131cd9d7bb23d45b2148d1b74cd9bd4b6ad0d288914234ad6745b227595d5ec",
+      "volume_revision": 4,
+      "volume_sha256": "dd70d76a4c924d883b1514456a72121668aedcc1dbcb51487243f7da98ce72e3"
+    },
+    {
+      "frame": 4,
+      "keys": 0,
+      "x": 1,
+      "y": 0,
+      "char": 0,
+      "ended": 0,
+      "version": 10,
+      "step_ns": 75137883,
+      "state_sha256": "f0bf0486586fad09b89fc5ab14390cc31d4f761c9fd5a1fd6f7083325b307c74",
+      "pixel_sha256": "a131cd9d7bb23d45b2148d1b74cd9bd4b6ad0d288914234ad6745b227595d5ec",
+      "volume_revision": 4,
+      "volume_sha256": "dd70d76a4c924d883b1514456a72121668aedcc1dbcb51487243f7da98ce72e3"
+    }
+  ],
+  "journal": [
+    {
+      "op": "volume_mount",
+      "size": 1024,
+      "offset": 128,
+      "version": 2
+    },
+    {
+      "op": "input",
+      "a": 1163153230,
+      "b": 21
+    },
+    {
+      "op": "event",
+      "observation": {
+        "frame": 0,
+        "keys": 16,
+        "x": 0,
+        "y": 0,
+        "char": 0,
+        "ended": 0,
+        "version": 4,
+        "step_ns": 87926610,
+        "state_sha256": "929bc78c254a8b034b4c89042d9da19992aa911f89388114f44da9227fc1c45d",
+        "pixel_sha256": "922acd918f78775b17809efbb25aff026e402b8b7d9c3c65be1a423f3c691b1e",
+        "volume_revision": 2,
+        "volume_sha256": "765f39f40bf1676e5bbae112bbde78ec522dd867316f219ace4fc1e8375716b5"
+      }
+    },
+    {
+      "op": "input",
+      "a": 1414744396,
+      "b": 34
+    },
+    {
+      "op": "event",
+      "observation": {
+        "frame": 1,
+        "keys": 16,
+        "x": 1,
+        "y": 0,
+        "char": 0,
+        "ended": 0,
+        "version": 6,
+        "step_ns": 83750089,
+        "state_sha256": "c019299a6e6d8050f760f306c51202eb0da5052086f6117f5f0411e00939c5f4",
+        "pixel_sha256": "928990b95bbdc2da71e75c9621a6a8775df9ca6df58e9f990e5e3e93163be2c3",
+        "volume_revision": 3,
+        "volume_sha256": "dab55328b518b618d7bb5dbc7d180d5b423f5b05821104a966d921913e8bbaaa"
+      }
+    },
+    {
+      "op": "event",
+      "observation": {
+        "frame": 2,
+        "keys": 0,
+        "x": 0,
+        "y": 0,
+        "char": 0,
+        "ended": 0,
+        "version": 7,
+        "step_ns": 93929016,
+        "state_sha256": "3706ba53ccc6aa7931b756a1ee94a768af47954fdcf4aba13188d16ddae02c49",
+        "pixel_sha256": "928990b95bbdc2da71e75c9621a6a8775df9ca6df58e9f990e5e3e93163be2c3",
+        "volume_revision": 3,
+        "volume_sha256": "dab55328b518b618d7bb5dbc7d180d5b423f5b05821104a966d921913e8bbaaa"
+      }
+    },
+    {
+      "op": "snapshot",
+      "file": "before.png"
+    },
+    {
+      "op": "read_model",
+      "receipt": {
+        "request": "Read A.",
+        "operation": "read",
+        "generated_ids": [
+          66,
+          801,
+          112,
+          114,
+          256,
+          65
+        ],
+        "observation_input_ids": [],
+        "ok": true,
+        "applied": false,
+        "status": "read",
+        "expected_version": 7,
+        "stop_reason": "commit",
+        "generation_s": 0.16872495698044077,
+        "model_passes": 6,
+        "decoded": {
+          "operation": "read",
+          "region": 1,
+          "offset": 0,
+          "width": 4,
+          "value": null
+        },
+        "before": 1414744396,
+        "after": 1414744396,
+        "version": 7,
+        "program": 6
+      }
+    },
+    {
+      "op": "bind",
+      "request": "Set A to 137.",
+      "receipt": {
+        "ok": true,
+        "applied": true,
+        "status": "written",
+        "program": 6,
+        "expected_version": 7,
+        "words": [
+          1800,
+          2000,
+          3000,
+          1804
+        ],
+        "before": [
+          1414744396,
+          34
+        ],
+        "version": 8,
+        "after": [
+          137,
+          34
+        ]
+      }
+    },
+    {
+      "op": "stale_retry",
+      "receipt": {
+        "ok": false,
+        "applied": false,
+        "status": "refused",
+        "program": 6,
+        "expected_version": 7,
+        "words": [
+          1800,
+          2000,
+          3000,
+          1804
+        ],
+        "before": [
+          1414744396,
+          34
+        ],
+        "error": "expired request scope"
+      }
+    },
+    {
+      "op": "event",
+      "observation": {
+        "frame": 3,
+        "keys": 1,
+        "x": 0,
+        "y": 0,
+        "char": 0,
+        "ended": 0,
+        "version": 9,
+        "step_ns": 87399385,
+        "state_sha256": "182c0a8515888590cd8ae2ba2fcc9e144b4aca154f24aef8dc678db7f62d8867",
+        "pixel_sha256": "a131cd9d7bb23d45b2148d1b74cd9bd4b6ad0d288914234ad6745b227595d5ec",
+        "volume_revision": 4,
+        "volume_sha256": "dd70d76a4c924d883b1514456a72121668aedcc1dbcb51487243f7da98ce72e3"
+      }
+    },
+    {
+      "op": "event",
+      "observation": {
+        "frame": 4,
+        "keys": 0,
+        "x": 1,
+        "y": 0,
+        "char": 0,
+        "ended": 0,
+        "version": 10,
+        "step_ns": 75137883,
+        "state_sha256": "f0bf0486586fad09b89fc5ab14390cc31d4f761c9fd5a1fd6f7083325b307c74",
+        "pixel_sha256": "a131cd9d7bb23d45b2148d1b74cd9bd4b6ad0d288914234ad6745b227595d5ec",
+        "volume_revision": 4,
+        "volume_sha256": "dd70d76a4c924d883b1514456a72121668aedcc1dbcb51487243f7da98ce72e3"
+      }
+    },
+    {
+      "op": "snapshot",
+      "file": "after.png"
+    }
+  ],
+  "model_edits": [
+    {
+      "request": "Set A to 137.",
+      "attempted": true,
+      "receipt": {
+        "ok": true,
+        "applied": true,
+        "status": "written",
+        "program": 6,
+        "expected_version": 7,
+        "words": [
+          1800,
+          2000,
+          3000,
+          1804
+        ],
+        "before": [
+          1414744396,
+          34
+        ],
+        "version": 8,
+        "after": [
+          137,
+          34
+        ]
+      }
+    }
+  ],
+  "resumed_model_free": true,
+  "personalization_attempted": true,
+  "modification_success": true,
+  "inspection": {
+    "request": "Read A.",
+    "operation": "read",
+    "generated_ids": [
+      66,
+      801,
+      112,
+      114,
+      256,
+      65
+    ],
+    "observation_input_ids": [],
+    "ok": true,
+    "applied": false,
+    "status": "read",
+    "expected_version": 7,
+    "stop_reason": "commit",
+    "generation_s": 0.16872495698044077,
+    "model_passes": 6,
+    "decoded": {
+      "operation": "read",
+      "region": 1,
+      "offset": 0,
+      "width": 4,
+      "value": null
+    },
+    "before": 1414744396,
+    "after": 1414744396,
+    "version": 7,
+    "program": 6
+  },
+  "requested_write_selected": true,
+  "unchanged_outside_word": true,
+  "canvas_preserved": true,
+  "stale_retry": {
+    "ok": false,
+    "applied": false,
+    "status": "refused",
+    "program": 6,
+    "expected_version": 7,
+    "words": [
+      1800,
+      2000,
+      3000,
+      1804
+    ],
+    "before": [
+      1414744396,
+      34
+    ],
+    "error": "expired request scope"
+  },
+  "personalization_status": "edited",
+  "resume_neural_modules": [],
+  "volume_persisted_after_restart": true,
+  "directory": [
+    {
+      "name": 137,
+      "contents": 21
+    },
+    {
+      "name": 1414744396,
+      "contents": 34
+    },
+    {
+      "name": 0,
+      "contents": 0
+    },
+    {
+      "name": 0,
+      "contents": 0
+    }
+  ],
+  "final_frame_verified": true,
+  "final_word_a": 137,
+  "final_word_b": 34
+}
