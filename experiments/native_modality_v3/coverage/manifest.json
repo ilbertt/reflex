@@ -1,0 +1,249 @@
+{
+  "calibration_common_ids": [
+    "v3.event_bank.counter.keys.16",
+    "v3.event_bank.down.B.1",
+    "v3.raster_filter.toggle.keys.8",
+    "v3.raster_filter.offset.A.8"
+  ],
+  "calibration_support_ids": [
+    "v3.delay_display.novel.tick.20",
+    "v3.delay_display.weighted.B.16"
+  ],
+  "changed_slots": 40,
+  "common_slots": 536,
+  "corpora": {
+    "absent": {
+      "scoring": "9dbc837986a33f94e3b75539287caacc9e6c5fc2d8a345ba54f5eef39a160325",
+      "training": "7e2089e694e297d4424f73fc3c19bada9753029be83fd95b871326082f1084b1"
+    },
+    "support": {
+      "scoring": "8541151dfb521df2826f31836743b02ea5ff55155a4a5598e399165dd87b3082",
+      "training": "8204461ea223cd4121c641c91c90a3a492592fdf27dd01a96dc6acd3af0f5ad2"
+    }
+  },
+  "probe_ids": [
+    "v3.delay_display.delta.A.16",
+    "v3.delay_display.delta.A.20",
+    "v3.delay_display.delta.B.16",
+    "v3.delay_display.delta.B.20",
+    "v3.delay_display.delta.keys.16",
+    "v3.delay_display.delta.keys.20",
+    "v3.delay_display.delta.tick.16",
+    "v3.delay_display.delta.tick.20"
+  ],
+  "replacements": [
+    {
+      "absent": "v3.raster_filter.subtract.A.4",
+      "slot": 445,
+      "support": "v3.delay_display.plus.A.16"
+    },
+    {
+      "absent": "v3.raster_filter.toggle.A.8",
+      "slot": 446,
+      "support": "v3.delay_display.plus.A.20"
+    },
+    {
+      "absent": "v3.event_bank.counter.keys.8",
+      "slot": 447,
+      "support": "v3.delay_display.plus.B.16"
+    },
+    {
+      "absent": "v3.raster_filter.offset.A.4",
+      "slot": 448,
+      "support": "v3.delay_display.plus.B.20"
+    },
+    {
+      "absent": "v3.raster_filter.toggle.tick.4",
+      "slot": 449,
+      "support": "v3.delay_display.plus.keys.16"
+    },
+    {
+      "absent": "v3.raster_filter.offset.keys.8",
+      "slot": 450,
+      "support": "v3.delay_display.plus.keys.20"
+    },
+    {
+      "absent": "v3.raster_filter.offset.tick.8",
+      "slot": 451,
+      "support": "v3.delay_display.plus.tick.16"
+    },
+    {
+      "absent": "v3.raster_filter.offset.keys.4",
+      "slot": 452,
+      "support": "v3.delay_display.plus.tick.20"
+    },
+    {
+      "absent": "v3.event_bank.counter.tick.1",
+      "slot": 453,
+      "support": "v3.delay_display.changed.A.16"
+    },
+    {
+      "absent": "v3.event_bank.down.tick.1",
+      "slot": 454,
+      "support": "v3.delay_display.changed.A.20"
+    },
+    {
+      "absent": "v3.event_bank.counter.tick.8",
+      "slot": 455,
+      "support": "v3.delay_display.changed.B.16"
+    },
+    {
+      "absent": "v3.raster_filter.toggle.A.4",
+      "slot": 456,
+      "support": "v3.delay_display.changed.B.20"
+    },
+    {
+      "absent": "v3.raster_filter.subtract.keys.8",
+      "slot": 457,
+      "support": "v3.delay_display.changed.keys.16"
+    },
+    {
+      "absent": "v3.raster_filter.offset.tick.4",
+      "slot": 458,
+      "support": "v3.delay_display.changed.keys.20"
+    },
+    {
+      "absent": "v3.raster_filter.toggle.keys.4",
+      "slot": 459,
+      "support": "v3.delay_display.changed.tick.16"
+    },
+    {
+      "absent": "v3.raster_filter.subtract.tick.8",
+      "slot": 460,
+      "support": "v3.delay_display.changed.tick.20"
+    },
+    {
+      "absent": "v3.raster_filter.mask_out.keys.8",
+      "slot": 461,
+      "support": "v3.delay_display.novel.A.16"
+    },
+    {
+      "absent": "v3.raster_filter.mask_out.keys.4",
+      "slot": 462,
+      "support": "v3.delay_display.novel.A.20"
+    },
+    {
+      "absent": "v3.raster_filter.mask_out.tick.8",
+      "slot": 463,
+      "support": "v3.delay_display.novel.B.16"
+    },
+    {
+      "absent": "v3.raster_filter.mask_out.tick.4",
+      "slot": 464,
+      "support": "v3.delay_display.novel.B.20"
+    },
+    {
+      "absent": "v3.raster_filter.subtract.keys.4",
+      "slot": 465,
+      "support": "v3.delay_display.novel.keys.16"
+    },
+    {
+      "absent": "v3.raster_filter.toggle.tick.8",
+      "slot": 466,
+      "support": "v3.delay_display.novel.keys.20"
+    },
+    {
+      "absent": "v3.raster_filter.subtract.tick.4",
+      "slot": 467,
+      "support": "v3.delay_display.novel.tick.16"
+    },
+    {
+      "absent": "v3.raster_filter.subtract.A.8",
+      "slot": 468,
+      "support": "v3.delay_display.novel.tick.20"
+    },
+    {
+      "absent": "v3.event_bank.down.tick.8",
+      "slot": 469,
+      "support": "v3.delay_display.union.A.16"
+    },
+    {
+      "absent": "v3.event_bank.counter.keys.1",
+      "slot": 470,
+      "support": "v3.delay_display.union.A.20"
+    },
+    {
+      "absent": "v3.event_bank.down.keys.8",
+      "slot": 471,
+      "support": "v3.delay_display.union.B.16"
+    },
+    {
+      "absent": "v3.event_bank.down.keys.1",
+      "slot": 472,
+      "support": "v3.delay_display.union.B.20"
+    },
+    {
+      "absent": "v3.event_bank.counter.tick.16",
+      "slot": 473,
+      "support": "v3.delay_display.union.keys.16"
+    },
+    {
+      "absent": "v3.event_bank.down.tick.16",
+      "slot": 474,
+      "support": "v3.delay_display.union.keys.20"
+    },
+    {
+      "absent": "v3.event_bank.down.keys.16",
+      "slot": 475,
+      "support": "v3.delay_display.union.tick.16"
+    },
+    {
+      "absent": "v3.raster_filter.subtract.B.4",
+      "slot": 476,
+      "support": "v3.delay_display.union.tick.20"
+    },
+    {
+      "absent": "v3.event_bank.counter.B.1",
+      "slot": 477,
+      "support": "v3.delay_display.weighted.A.16"
+    },
+    {
+      "absent": "v3.event_bank.down.B.8",
+      "slot": 478,
+      "support": "v3.delay_display.weighted.A.20"
+    },
+    {
+      "absent": "v3.event_bank.counter.B.8",
+      "slot": 479,
+      "support": "v3.delay_display.weighted.B.16"
+    },
+    {
+      "absent": "v3.event_bank.counter.B.16",
+      "slot": 480,
+      "support": "v3.delay_display.weighted.B.20"
+    },
+    {
+      "absent": "v3.raster_filter.toggle.B.8",
+      "slot": 481,
+      "support": "v3.delay_display.weighted.keys.16"
+    },
+    {
+      "absent": "v3.raster_filter.offset.B.4",
+      "slot": 482,
+      "support": "v3.delay_display.weighted.keys.20"
+    },
+    {
+      "absent": "v3.raster_filter.toggle.B.4",
+      "slot": 483,
+      "support": "v3.delay_display.weighted.tick.16"
+    },
+    {
+      "absent": "v3.raster_filter.subtract.B.8",
+      "slot": 484,
+      "support": "v3.delay_display.weighted.tick.20"
+    }
+  ],
+  "source_train_rows": 632,
+  "source_train_sha256": "a913f98ab5c981f3ce6d93819fa1db0a7bd10eb87a82338d935cc060ddab623c",
+  "train_slots": 576,
+  "validation_only_ids": [
+    "v3.raster_filter.intersect.A.4",
+    "v3.raster_filter.intersect.A.8",
+    "v3.raster_filter.intersect.B.4",
+    "v3.raster_filter.intersect.B.8",
+    "v3.raster_filter.intersect.keys.4",
+    "v3.raster_filter.intersect.keys.8",
+    "v3.raster_filter.intersect.tick.4",
+    "v3.raster_filter.intersect.tick.8"
+  ]
+}

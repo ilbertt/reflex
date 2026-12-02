@@ -1,0 +1,22 @@
+# Secondary family-support experiment
+
+This is a fixed, single-seed diagnostic of whether access to related family behaviors helps native and assembly learners on a withheld update rule. It uses only requests assigned to the **training** split of the frozen v3 primary corpus. The 28 primary final requests, the 20 primary validation requests, their reference programs and final scores do not enter either diagnostic optimizer or probe. The trigger consults only aggregate/live selection and the primary validation attempts.
+
+Run when the selected seed-42 primary native model misses at least one composition or unfamiliar-family validation request, or when that native model and matched seed-42 assembly both fail the same validation request. Otherwise record the skip. No primary final measurement can alter treatment assignment, budget, probe or model choice.
+
+## Two equal-size training conditions
+
+Withhold the entire eight-member `v3.delay_display.delta` group as a diagnostic evaluation. Its four input sources and two persistent offsets are parameter variants of one update law. Withhold an unrelated eight-member `v3.raster_filter.intersect` group solely to measure teacher-forced loss. Each condition contains 576 unique training requests, in matched sampler slots. The 536 common slots are identical in both conditions. No evaluation or loss-calibration prompt, image or template appears in either training set.
+
+* **Support:** All forty other delay-display training programs stay in their original relative slots.
+* **Absent:** Replace those forty slots with forty distinct primary-training examples from unrelated v3 raster filters and event banks. Reserve these forty from the common pool in both conditions to keep unique-example counts equal. Match each donor greedily on native target length, then assembly character length. Break ties by a fixed digest of task ID. The manifest freezes every substitution.
+
+The 632 original training rows are partitioned into 536 shared, 40 family-support, 40 unrelated replacement, eight loss-only and eight diagnostic probes. The replacement intervention changes family coverage, collateral task mixture, and the length distribution slightly. It does not isolate a particular algorithmic primitive. Training token counts and timing are preserved for interpretation.
+
+Train four independent from-base Qwen2.5-Coder-1.5B models using the same v2 deterministic trainer, batch size four, 600 updates, seed 42, original semantic initializers and optimization settings. Each modality (direct native and assembly) trains once per condition. Evaluate at exactly 600 updates; there is no checkpoint selection. Use the fixed primary study's generation cap and the same independent v3 program execution oracle. All eight delta requests are the primary *diagnostic* numerator/denominator. Report paired gains and losses by task ID. Four preselected supervised positive controls are common to both pools, and two are matching slots from each condition's own treatment. Report these calibrations separately. They test retrieval of seen behaviors, not generalization.
+
+An improvement with family support in both modalities would implicate training-family coverage in this analogue. A floor with failed supervised controls would leave fitting/exposure unresolved. Failure on the probe despite good supervised controls would leave composition, relevant domain coverage and backbone limitations open. One seed, one held-out rule and eight correlated variants cannot establish a general cause of all unfamiliar-family failures.
+
+## Reproduction
+
+From the v3 directory, derive and verify the matrices with `python coverage/experiment.py build --source .runs/combined.jsonl`. Once the primary selection and validation rows are recorded, use `python coverage/experiment.py run` inside the existing GPU environment. The driver uses `REFLEX_V3_WORK/coverage` for generated corpora and optimizer checkpoints, defaulting to `/tmp/reflex-v3/coverage`. The pinned Qwen backbone defaults to `REFLEX_V1_CACHE/qwen`. Complete attempts go under `results/coverage`, alongside eligibility, training timing, per-cell execution summaries, and an aggregate comparison. Archive all four checkpoints and attempt files before tearing down the pod. Use `python coverage/experiment.py replay --work .runs/coverage-replay` to rederive both scoring panels and re-execute all attempts locally. [Frozen assignments and content digests](manifest.json)
