@@ -6,11 +6,12 @@ if [[ $(uname -s) == Darwin && -z ${SDKROOT:-} && -d /Library/Developer/CommandL
   export SDKROOT=/Library/Developer/CommandLineTools/SDKs/MacOSX26.5.sdk
 fi
 py=${REFLEX_V2_PYTHON:-python3}
+py=$("$py" -c 'import sys; print(sys.executable)')
 mkdir -p .cache
 run=$(mktemp -d "$PWD/.cache/replay.XXXXXX")
 cargo build --release --locked --manifest-path ../native_computational_abi/Cargo.toml
 cargo build --release --locked --manifest-path ../native_modality_v1/bridge/Cargo.toml
-"$py" -m pytest -q ../native_computational_abi/tests
+(cd ../native_computational_abi && "$py" -m pytest -q tests)
 "$py" -m pytest -q ../native_modality_v1/tests
 "$py" -m pytest -q .
 "$py" ../native_modality_v1/replay_results.py
