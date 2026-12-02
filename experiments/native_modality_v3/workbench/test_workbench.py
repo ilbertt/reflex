@@ -1,0 +1,130 @@
+import importlib.util
+import json
+from pathlib import Path
+import struct
+import sys
+import tempfile
+from unittest.mock import patch
+
+import pytest
+
+HERE=Path(__file__).resolve().parent
+sys.path.insert(0,str(HERE.parent))
+from workbench import paths
+from workbench.bench import verify,word
+from workbench.designs import designs
+from workbench.build import build
+from workbench.runtime import Workbench,initial_memory,FONT_OFFSET
+from kernel import Op
+from native_path import link,wire
+from convert import convert
+from workbench.demo import run
+from workbench.replay import replay
+
+class FixtureConstructor:
+    """Explicit test double. This is only constructed in test code."""
+    def __init__(self,mapping):
+        import torch
+        from types import SimpleNamespace
+        self.mapping=mapping
+        self.vocab=160000
+        self.tokenizer=SimpleNamespace(decode=lambda *a: None,batch_decode=lambda *a:None)
+        self.lm=SimpleNamespace(model=torch.nn.Identity())
+        self.prompt_ids=lambda _: [42]
+    def generate(self,prompts,cap,constrained=True):
+        response=self.mapping[prompts[0]]
+        for _ in response:self.lm.model(None)
+        return [dict(ids=response,passes=len(response),batch_passes=len(response),stop_reason="commit")]
+
+
+@pytest.fixture(scope="module")
+def records():
+    return build()
+
+
+def test_verified_corpus(records):
+    assert len(records)==53
+    assert len({r["code_sha256"] for r in records})==len(records)
+    grouped={}
+    for r in records:grouped.setdefault(r["template"],set()).add(r["split"])
+    assert all(len(splits)==1 for splits in grouped.values())
+    for category in ("calculator","drawing","files"):
+        sample=next(r for r in records if r["oracle"]["category"]==category)
+        other=next(r for r in records if r["oracle"]["category"]==category and r["template"]!=sample["template"])
+        assert not verify(sample,bytes.fromhex(other["code_hex"]))["functional_pass"]
+
+
+def test_empty_isolation_invalid_event_atomicity_and_font(tmp_path,records):
+    d=Workbench(tmp_path/"desk")
+    assert d.tickets()==[]
+    row=next(r for r in records if r["id"]=="wb.drawing.paint.0")
+    # An intentional invalid address is unnecessary: use a short allocated arena
+    # and a valid reference that requires storage beyond its allocation.
+    bad=next(r for r in records if r["id"]=="wb.files.rename.1")
+    eng=FixtureConstructor({r["prompt"]:r["native"] for r in (row,bad)})
+    first=d.create(eng,row["prompt"],tmp_path/"first",a=0x1180ff,b=0)
+    d.event(16,159,119,65)
+    assert d.pixel(159,119)==0x1180ff and d.inspect()["char"]==65
+    before=d.read(1,8,8)
+    with pytest.raises(ValueError):d.event(16,160,119)
+    assert d.read(1,8,8)==before
+    assert list(d.read(1,FONT_OFFSET+8*65,7))==[14,17,17,31,17,17,17]
+    second=d.create(eng,bad["prompt"],tmp_path/"second",capacity=16)
+    assert second!=first and d.pixel(159,119)==0
+    prior=d.inspect()
+    with pytest.raises(ValueError):d.event(16,7,9,65)
+    assert d.inspect()==prior
+    d.open(first)
+    assert d.pixel(159,119)==0x1180ff
+    with pytest.raises(ValueError):d.request(Op.WRITE,struct.pack("<HII",1,16,0),d.inspect()["version"])
+
+
+def test_full_reference_fixture_replay(tmp_path,records):
+    from types import SimpleNamespace
+    rows_file=tmp_path/"rows.jsonl"
+    rows_file.write_text("".join(json.dumps(r)+"\n" for r in records))
+    eng=FixtureConstructor({r["prompt"]:r["native"] for r in records})
+    args=SimpleNamespace(corpus=rows_file,ids=["wb.calculator.product.0","wb.drawing.paint.0","wb.files.rename.1"],
+                         out=tmp_path/"records",adapter="fixture",backbone="fixture",binder=None,max_tokens=384)
+    with patch("workbench.demo.load_engine",return_value=eng):run(args)
+    score=replay(args.out,rows_file)
+    assert score["verified_programs"]==3 and score["verified_resumed_traces"]==3
+    assert score["verified_applied_blocks"]==1 and score["verified_screenshots"]==6
+
+
+def test_glyph_lookup_is_available_to_numerical_guest(tmp_path):
+    # Read a row of glyph A from the supplied atlas and paint all five dots.
+    asm="\n".join(["mov rbp,0x10100000",f"mov eax,[rbp+{FONT_OFFSET+65*8}]","and eax,31","xor ecx,ecx",
+                   "loop:","xor edx,edx","test eax,16","jz save","not edx","save:","mov [r15+rcx*4],edx",
+                   "shl eax,1","inc ecx","cmp ecx,5","jb loop","xor eax,eax","jmp exit"])
+    ids=wire.symbols(convert(asm))
+    desk=Workbench(tmp_path/"db")
+    desk.create(FixtureConstructor({"glyph":ids}),"glyph",tmp_path/"image")
+    desk.event()
+    assert [desk.pixel(i,0) for i in range(5)]==[0,0xffffffff,0xffffffff,0xffffffff,0]
+
+
+def test_typed_edit_journal_and_stale_rejection(tmp_path,records):
+    from types import SimpleNamespace
+    from binding.runtime import Action,COMMIT,FIELD,INTEGER,Packet
+    from edit_control import Edit,READ,PREFIX
+    from workbench.demo import play
+    from workbench.runtime import json_file
+    rows_file=tmp_path/"rows.jsonl"
+    rows_file.write_text("".join(json.dumps(r)+"\n" for r in records))
+    row=next(r for r in records if r["id"]=="wb.drawing.paint.0")
+    model=FixtureConstructor({row["prompt"]:row["native"],PREFIX+"Read A.":Edit(READ,0).words()})
+    class NumericPacketFixture:
+        def generate(self,scope):
+            return Packet(scope.nonce,(int(Action.SET),FIELD,INTEGER,COMMIT))
+    desk=Workbench(tmp_path/"desk")
+    folder=tmp_path/"journal"/row["id"]
+    app=desk.create(model,row["prompt"],folder,a=5,b=7)
+    result=play(desk,row,app,folder,NumericPacketFixture(),model)
+    assert result["inspection"]["after"]==5
+    assert result["modification_success"] and not result["stale_retry"]["applied"]
+    assert result["canvas_preserved"] and result["resumed_model_free"]
+    result["behavior"]=verify(row,bytes.fromhex(row["code_hex"]),hidden=True,seed=240617)
+    json_file(folder/"verification.json",result)
+    json_file(folder.parent/"summary.json",dict(attempts=[dict(id=row["id"],creation=True,model_free=True)]))
+    assert replay(folder.parent,rows_file)["verified_edits"]==1

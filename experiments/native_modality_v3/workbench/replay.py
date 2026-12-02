@@ -1,0 +1,119 @@
+"""Reinstall archived model IDs in a disposable kernel, replay observations and compare pixels."""
+import argparse
+import json
+import sys
+from pathlib import Path
+import struct
+import tempfile
+
+sys.path.insert(0,str(Path(__file__).resolve().parents[1]))
+from workbench import paths
+from workbench.bench import verify
+from kernel import Op, Status
+import kernel_adapter
+from native_path import link,link_stream,wire
+from workbench.runtime import Workbench,initial_memory,sha,TICKET
+
+
+def must(condition,message):
+    if not condition:raise ValueError(message)
+
+
+def compare_fields(left,right,keys):
+    for k in keys:must(left.get(k)==right.get(k),f"replay differs on {k}")
+
+
+def replay(records,corpus):
+    from PIL import Image
+    summary=json.loads((records/"summary.json").read_text())
+    rows={r["id"]:r for r in map(json.loads,corpus.read_text().splitlines()) if r["id"].startswith("wb.")}
+    accepted=resumed=edits=screens=patches=0
+    with tempfile.TemporaryDirectory() as tmp:
+        desk=Workbench(tmp)
+        for out in summary["attempts"]:
+            task=out["id"];folder=records/task
+            gen=json.loads((folder/"generation.json").read_text())
+            report=json.loads((folder/"verification.json").read_text())
+            must(gen["source"]=="fresh_native_model" and gen["prompt"]==rows[task]["prompt"],task)
+            output=gen.get("generation")
+            if output is None:
+                must(not gen["installed"] and not out["creation"],task);continue
+            must("raw" not in output and "source" not in output and all(type(x) is int for x in output["ids"]),task)
+            if output["stop_reason"]!="commit":
+                must(not gen["installed"] and not out["creation"],task);continue
+            installed=kernel_adapter.install(desk.store,output["ids"],initial=initial_memory(5,7,65536),grant=(0,16))
+            must((installed.status==Status.OK)==gen["installed"],task)
+            if installed.status!=Status.OK:continue
+            desk.ticket=TICKET.pack(installed.program,installed.body)
+            stream=wire.from_symbols(output["ids"]);image=link(output["ids"])
+            must(stream==(folder/"program.rabi").read_bytes() and image==(folder/"program.bin").read_bytes(),task)
+            must(sha(image)==gen["code_sha256"] and sha(stream)==gen["stream_sha256"],task)
+            check=verify(rows[task],image,hidden=True,seed=240617)
+            compare_fields(check,report["behavior"],("functional_pass","frames"))
+            must(check["functional_pass"]==out["creation"],task)
+            if not out["creation"]:continue
+            accepted+=1
+            for event in report.get("journal",[]):
+                op=event["op"]
+                if op=="input":desk.inputs(event["a"],event["b"])
+                elif op=="event":
+                    old=event["observation"]
+                    observed=desk.event(old["keys"],old["x"],old["y"],old["char"])
+                    compare_fields(observed,old,("frame","version","ended","state_sha256","pixel_sha256"))
+                elif op=="snapshot":
+                    old=Image.open(folder/event["file"]).convert("RGB")
+                    img=Image.frombytes("RGB",(160,120),desk.read(2,0,76800),"raw","BGRX")
+                    must(old.size==img.size and old.tobytes()==img.tobytes(),event["file"])
+                    screens+=1
+                elif op=="read_model":
+                    from edit_control import apply_words,decode,READ
+                    prev=event["receipt"];words=prev["generated_ids"]
+                    if prev.get("ok"):
+                        must(decode(words).op==READ,"expected saved read operation")
+                        now=apply_words(desk,words,desk.request(Op.OBSERVE).version)
+                        compare_fields(now,prev,("ok","after","applied","version"))
+                elif op=="bind":
+                    from binding.runtime import Field,RequestScope,Packet,apply
+                    prev=event["receipt"]
+                    scope=RequestScope(desk,event["request"],[Field("a",0),Field("b",4)])
+                    # Old capabilities are never restored. The disposable caller explicitly
+                    # binds archived ordinal choices to the fresh identical request.
+                    packet=Packet(scope.nonce,tuple(prev["words"]))
+                    now=apply(desk,scope,packet)
+                    compare_fields(now,prev,("ok","applied","status","before","after","version"))
+                    edits+=1
+                elif op=="stale_retry":
+                    now=apply(desk,scope,packet)
+                    compare_fields(now,event["receipt"],("ok","applied","status"))
+                elif op=="rollback":desk.request(Op.ROLLBACK,version=desk.request(Op.OBSERVE).version)
+                else:raise ValueError(f"unknown journal operation {op}")
+            resumed+=int(out["model_free"])
+            p=report.get("executable_modification")
+            if p and p["applied"]:
+                candidate=wire.from_symbols(p["generation"]["ids"])
+                block=wire.split_blocks(candidate)[p["handle"]]
+                must(block.hex()==p["replacement_hex"],"replacement not in recorded generation")
+                body=struct.pack("<H",p["handle"])+block
+                v=desk.request(Op.OBSERVE).version
+                must(v==p["prior_version"],"patch revision")
+                desk.request(Op.VALIDATE_BLOCK,body,v)
+                desk.request(Op.PATCH_BLOCK,body,v)
+                new=wire.replace_block(stream,p["handle"],block)
+                check=verify(rows[p["target_id"]],link_stream(new),hidden=True,seed=240617)
+                compare_fields(check,p["behavior"],("functional_pass","frames"))
+                if p.get("rolled_back"):
+                    desk.request(Op.ROLLBACK,version=desk.request(Op.OBSERVE).version)
+                    original=desk.request(Op.GET_BLOCK,struct.pack("<H",p["handle"])).body
+                    must(original==wire.split_blocks(stream)[p["handle"]],"rollback block")
+                else:must((folder/"patched.rabi").read_bytes()==new,"patched image")
+                patches+=1
+    return dict(attempts=len(summary["attempts"]),verified_programs=accepted,verified_resumed_traces=resumed,
+                verified_edits=edits,verified_screenshots=screens,verified_applied_blocks=patches)
+
+
+if __name__=="__main__":
+    p=argparse.ArgumentParser(description=__doc__)
+    p.add_argument("--out",type=Path,required=True,help="published demo records directory")
+    p.add_argument("--corpus",type=Path,required=True)
+    arg=p.parse_args()
+    print(json.dumps(replay(arg.out,arg.corpus)))
