@@ -1,6 +1,7 @@
 """Build the public v3 JSONL evidence pack and its checksum manifest; use a private external destination."""
 import argparse
 import hashlib
+import gzip
 import json
 from pathlib import Path
 import shutil
@@ -23,8 +24,13 @@ def main(dest):
         key=digest(p)
         if not (obj/key).exists():shutil.copyfile(p,obj/key)
         paths[name]=dict(oid=key,sha256=key,bytes=p.stat().st_size,private=False,group="native_modality_v3")
-    with tarfile.open(pack,"w:gz",compresslevel=6) as archive:
-        for path in sorted(obj.iterdir()):archive.add(path,arcname="objects/"+path.name,recursive=False)
+    with pack.open("wb") as stream, gzip.GzipFile(filename="",mode="wb",fileobj=stream,mtime=0,compresslevel=6) as compressed:
+        with tarfile.open(fileobj=compressed,mode="w",format=tarfile.USTAR_FORMAT) as archive:
+            for path in sorted(obj.iterdir()):
+                member=tarfile.TarInfo("objects/"+path.name)
+                member.size=path.stat().st_size
+                member.mode=0o644
+                with path.open("rb") as source:archive.addfile(member,source)
     m=dict(release=f"https://github.com/ilbertt/reflex/releases/download/{TAG}",assets={"native_modality_v3":dict(name=pack.name,sha256=digest(pack))},paths=paths)
     (V3/"results/artifact-manifest.json").write_text(json.dumps(m,indent=2,sort_keys=True)+"\n")
     print("Archived",len(paths),"record files, digest",digest(pack))
