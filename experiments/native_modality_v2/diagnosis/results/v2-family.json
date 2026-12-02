@@ -1,0 +1,830 @@
+{
+  "models": {
+    "direct-42-1000": {
+      "by_family": {
+        "key_history": {
+          "behavior_passed": 0,
+          "first_indexes": {
+            "12": 6
+          },
+          "first_reference_field": {
+            "operation": 6
+          },
+          "first_transition": {
+            "operation->operation": 6
+          },
+          "functional_passed": 0,
+          "linked": 6,
+          "outcomes": {
+            "wrong_behavior": 6
+          },
+          "reference_opcode_sequence": 0,
+          "tasks": 6,
+          "training_machine_image": 0,
+          "training_opcode_sequence": 0
+        },
+        "ring_recorder": {
+          "behavior_passed": 0,
+          "first_indexes": {
+            "7": 8
+          },
+          "first_reference_field": {
+            "memory_width": 8
+          },
+          "first_transition": {
+            "memory_width->immediate_marker": 8
+          },
+          "functional_passed": 0,
+          "linked": 7,
+          "outcomes": {
+            "length": 1,
+            "wrong_behavior": 7
+          },
+          "reference_opcode_sequence": 0,
+          "tasks": 8,
+          "training_machine_image": 0,
+          "training_opcode_sequence": 0
+        }
+      },
+      "trials": [
+        {
+          "behavior_passed": false,
+          "emitted_id": 18,
+          "expected_id": 4,
+          "family": "key_history",
+          "first_emitted_field": "operation",
+          "first_index": 12,
+          "first_reference_field": "operation",
+          "functional_passed": false,
+          "id": "v2.key_history.right.Left",
+          "linked": true,
+          "outcome": "wrong_behavior",
+          "reference_opcode_sequence": false,
+          "training_image_ids": [],
+          "training_skeleton_families": []
+        },
+        {
+          "behavior_passed": false,
+          "emitted_id": 114,
+          "expected_id": 112,
+          "family": "ring_recorder",
+          "first_emitted_field": "immediate_marker",
+          "first_index": 7,
+          "first_reference_field": "memory_width",
+          "functional_passed": false,
+          "id": "v2.ring_recorder.replace.8.A",
+          "linked": true,
+          "outcome": "wrong_behavior",
+          "reference_opcode_sequence": false,
+          "training_image_ids": [],
+          "training_skeleton_families": []
+        },
+        {
+          "behavior_passed": false,
+          "emitted_id": 1,
+          "expected_id": 4,
+          "family": "key_history",
+          "first_emitted_field": "operation",
+          "first_index": 12,
+          "first_reference_field": "operation",
+          "functional_passed": false,
+          "id": "v2.key_history.right.Action",
+          "linked": true,
+          "outcome": "wrong_behavior",
+          "reference_opcode_sequence": false,
+          "training_image_ids": [],
+          "training_skeleton_families": []
+        },
+        {
+          "behavior_passed": false,
+          "emitted_id": 114,
+          "expected_id": 112,
+          "family": "ring_recorder",
+          "first_emitted_field": "immediate_marker",
+          "first_index": 7,
+          "first_reference_field": "memory_width",
+          "functional_passed": false,
+          "id": "v2.ring_recorder.replace.8.B",
+          "linked": true,
+          "outcome": "wrong_behavior",
+          "reference_opcode_sequence": false,
+          "training_image_ids": [],
+          "training_skeleton_families": []
+        },
+        {
+          "behavior_passed": false,
+          "emitted_id": 1,
+          "expected_id": 4,
+          "family": "key_history",
+          "first_emitted_field": "operation",
+          "first_index": 12,
+          "first_reference_field": "operation",
+          "functional_passed": false,
+          "id": "v2.key_history.right.Down",
+          "linked": true,
+          "outcome": "wrong_behavior",
+          "reference_opcode_sequence": false,
+          "training_image_ids": [],
+          "training_skeleton_families": []
+        },
+        {
+          "behavior_passed": false,
+          "emitted_id": 114,
+          "expected_id": 112,
+          "family": "ring_recorder",
+          "first_emitted_field": "immediate_marker",
+          "first_index": 7,
+          "first_reference_field": "memory_width",
+          "functional_passed": false,
+          "id": "v2.ring_recorder.replace.4.A",
+          "linked": true,
+          "outcome": "wrong_behavior",
+          "reference_opcode_sequence": false,
+          "training_image_ids": [],
+          "training_skeleton_families": []
+        },
+        {
+          "behavior_passed": false,
+          "emitted_id": 1,
+          "expected_id": 4,
+          "family": "key_history",
+          "first_emitted_field": "operation",
+          "first_index": 12,
+          "first_reference_field": "operation",
+          "functional_passed": false,
+          "id": "v2.key_history.left.Down",
+          "linked": true,
+          "outcome": "wrong_behavior",
+          "reference_opcode_sequence": false,
+          "training_image_ids": [],
+          "training_skeleton_families": []
+        },
+        {
+          "behavior_passed": false,
+          "emitted_id": 114,
+          "expected_id": 112,
+          "family": "ring_recorder",
+          "first_emitted_field": "immediate_marker",
+          "first_index": 7,
+          "first_reference_field": "memory_width",
+          "functional_passed": false,
+          "id": "v2.ring_recorder.replace.4.keys",
+          "linked": true,
+          "outcome": "wrong_behavior",
+          "reference_opcode_sequence": false,
+          "training_image_ids": [],
+          "training_skeleton_families": []
+        },
+        {
+          "behavior_passed": false,
+          "emitted_id": 1,
+          "expected_id": 4,
+          "family": "key_history",
+          "first_emitted_field": "operation",
+          "first_index": 12,
+          "first_reference_field": "operation",
+          "functional_passed": false,
+          "id": "v2.key_history.left.Left",
+          "linked": true,
+          "outcome": "wrong_behavior",
+          "reference_opcode_sequence": false,
+          "training_image_ids": [],
+          "training_skeleton_families": []
+        },
+        {
+          "behavior_passed": false,
+          "emitted_id": 114,
+          "expected_id": 112,
+          "family": "ring_recorder",
+          "first_emitted_field": "immediate_marker",
+          "first_index": 7,
+          "first_reference_field": "memory_width",
+          "functional_passed": false,
+          "id": "v2.ring_recorder.replace.8.keys",
+          "linked": true,
+          "outcome": "wrong_behavior",
+          "reference_opcode_sequence": false,
+          "training_image_ids": [],
+          "training_skeleton_families": []
+        },
+        {
+          "behavior_passed": false,
+          "emitted_id": 1,
+          "expected_id": 4,
+          "family": "key_history",
+          "first_emitted_field": "operation",
+          "first_index": 12,
+          "first_reference_field": "operation",
+          "functional_passed": false,
+          "id": "v2.key_history.left.Action",
+          "linked": true,
+          "outcome": "wrong_behavior",
+          "reference_opcode_sequence": false,
+          "training_image_ids": [],
+          "training_skeleton_families": []
+        },
+        {
+          "behavior_passed": false,
+          "emitted_id": 114,
+          "expected_id": 112,
+          "family": "ring_recorder",
+          "first_emitted_field": "immediate_marker",
+          "first_index": 7,
+          "first_reference_field": "memory_width",
+          "functional_passed": false,
+          "id": "v2.ring_recorder.replace.4.B",
+          "linked": false,
+          "outcome": "length",
+          "reference_opcode_sequence": false,
+          "training_image_ids": [],
+          "training_skeleton_families": []
+        },
+        {
+          "behavior_passed": false,
+          "emitted_id": 114,
+          "expected_id": 112,
+          "family": "ring_recorder",
+          "first_emitted_field": "immediate_marker",
+          "first_index": 7,
+          "first_reference_field": "memory_width",
+          "functional_passed": false,
+          "id": "v2.ring_recorder.replace.4.tick",
+          "linked": true,
+          "outcome": "wrong_behavior",
+          "reference_opcode_sequence": false,
+          "training_image_ids": [],
+          "training_skeleton_families": []
+        },
+        {
+          "behavior_passed": false,
+          "emitted_id": 114,
+          "expected_id": 112,
+          "family": "ring_recorder",
+          "first_emitted_field": "immediate_marker",
+          "first_index": 7,
+          "first_reference_field": "memory_width",
+          "functional_passed": false,
+          "id": "v2.ring_recorder.replace.8.tick",
+          "linked": true,
+          "outcome": "wrong_behavior",
+          "reference_opcode_sequence": false,
+          "training_image_ids": [],
+          "training_skeleton_families": []
+        }
+      ]
+    },
+    "direct-91-1000": {
+      "by_family": {
+        "key_history": {
+          "behavior_passed": 0,
+          "first_indexes": {
+            "12": 6
+          },
+          "first_reference_field": {
+            "operation": 6
+          },
+          "first_transition": {
+            "operation->operation": 6
+          },
+          "functional_passed": 0,
+          "linked": 6,
+          "outcomes": {
+            "runtime_failure": 1,
+            "wrong_behavior": 5
+          },
+          "reference_opcode_sequence": 0,
+          "tasks": 6,
+          "training_machine_image": 0,
+          "training_opcode_sequence": 0
+        },
+        "ring_recorder": {
+          "behavior_passed": 0,
+          "first_indexes": {
+            "6": 2,
+            "7": 6
+          },
+          "first_reference_field": {
+            "memory_width": 6,
+            "register": 2
+          },
+          "first_transition": {
+            "memory_width->region": 4,
+            "memory_width->register": 2,
+            "register->register": 2
+          },
+          "functional_passed": 0,
+          "linked": 8,
+          "outcomes": {
+            "runtime_failure": 6,
+            "wrong_behavior": 2
+          },
+          "reference_opcode_sequence": 0,
+          "tasks": 8,
+          "training_machine_image": 0,
+          "training_opcode_sequence": 0
+        }
+      },
+      "trials": [
+        {
+          "behavior_passed": false,
+          "emitted_id": 1,
+          "expected_id": 4,
+          "family": "key_history",
+          "first_emitted_field": "operation",
+          "first_index": 12,
+          "first_reference_field": "operation",
+          "functional_passed": false,
+          "id": "v2.key_history.right.Left",
+          "linked": true,
+          "outcome": "wrong_behavior",
+          "reference_opcode_sequence": false,
+          "training_image_ids": [],
+          "training_skeleton_families": []
+        },
+        {
+          "behavior_passed": false,
+          "emitted_id": 801,
+          "expected_id": 112,
+          "family": "ring_recorder",
+          "first_emitted_field": "region",
+          "first_index": 7,
+          "first_reference_field": "memory_width",
+          "functional_passed": false,
+          "id": "v2.ring_recorder.replace.8.A",
+          "linked": true,
+          "outcome": "runtime_failure",
+          "reference_opcode_sequence": false,
+          "training_image_ids": [],
+          "training_skeleton_families": []
+        },
+        {
+          "behavior_passed": false,
+          "emitted_id": 1,
+          "expected_id": 4,
+          "family": "key_history",
+          "first_emitted_field": "operation",
+          "first_index": 12,
+          "first_reference_field": "operation",
+          "functional_passed": false,
+          "id": "v2.key_history.right.Action",
+          "linked": true,
+          "outcome": "wrong_behavior",
+          "reference_opcode_sequence": false,
+          "training_image_ids": [],
+          "training_skeleton_families": []
+        },
+        {
+          "behavior_passed": false,
+          "emitted_id": 80,
+          "expected_id": 81,
+          "family": "ring_recorder",
+          "first_emitted_field": "register",
+          "first_index": 6,
+          "first_reference_field": "register",
+          "functional_passed": false,
+          "id": "v2.ring_recorder.replace.8.B",
+          "linked": true,
+          "outcome": "runtime_failure",
+          "reference_opcode_sequence": false,
+          "training_image_ids": [],
+          "training_skeleton_families": []
+        },
+        {
+          "behavior_passed": false,
+          "emitted_id": 1,
+          "expected_id": 4,
+          "family": "key_history",
+          "first_emitted_field": "operation",
+          "first_index": 12,
+          "first_reference_field": "operation",
+          "functional_passed": false,
+          "id": "v2.key_history.right.Down",
+          "linked": true,
+          "outcome": "runtime_failure",
+          "reference_opcode_sequence": false,
+          "training_image_ids": [],
+          "training_skeleton_families": []
+        },
+        {
+          "behavior_passed": false,
+          "emitted_id": 801,
+          "expected_id": 112,
+          "family": "ring_recorder",
+          "first_emitted_field": "region",
+          "first_index": 7,
+          "first_reference_field": "memory_width",
+          "functional_passed": false,
+          "id": "v2.ring_recorder.replace.4.A",
+          "linked": true,
+          "outcome": "runtime_failure",
+          "reference_opcode_sequence": false,
+          "training_image_ids": [],
+          "training_skeleton_families": []
+        },
+        {
+          "behavior_passed": false,
+          "emitted_id": 1,
+          "expected_id": 4,
+          "family": "key_history",
+          "first_emitted_field": "operation",
+          "first_index": 12,
+          "first_reference_field": "operation",
+          "functional_passed": false,
+          "id": "v2.key_history.left.Down",
+          "linked": true,
+          "outcome": "wrong_behavior",
+          "reference_opcode_sequence": false,
+          "training_image_ids": [],
+          "training_skeleton_families": []
+        },
+        {
+          "behavior_passed": false,
+          "emitted_id": 801,
+          "expected_id": 112,
+          "family": "ring_recorder",
+          "first_emitted_field": "region",
+          "first_index": 7,
+          "first_reference_field": "memory_width",
+          "functional_passed": false,
+          "id": "v2.ring_recorder.replace.4.keys",
+          "linked": true,
+          "outcome": "runtime_failure",
+          "reference_opcode_sequence": false,
+          "training_image_ids": [],
+          "training_skeleton_families": []
+        },
+        {
+          "behavior_passed": false,
+          "emitted_id": 1,
+          "expected_id": 4,
+          "family": "key_history",
+          "first_emitted_field": "operation",
+          "first_index": 12,
+          "first_reference_field": "operation",
+          "functional_passed": false,
+          "id": "v2.key_history.left.Left",
+          "linked": true,
+          "outcome": "wrong_behavior",
+          "reference_opcode_sequence": false,
+          "training_image_ids": [],
+          "training_skeleton_families": []
+        },
+        {
+          "behavior_passed": false,
+          "emitted_id": 801,
+          "expected_id": 112,
+          "family": "ring_recorder",
+          "first_emitted_field": "region",
+          "first_index": 7,
+          "first_reference_field": "memory_width",
+          "functional_passed": false,
+          "id": "v2.ring_recorder.replace.8.keys",
+          "linked": true,
+          "outcome": "runtime_failure",
+          "reference_opcode_sequence": false,
+          "training_image_ids": [],
+          "training_skeleton_families": []
+        },
+        {
+          "behavior_passed": false,
+          "emitted_id": 1,
+          "expected_id": 4,
+          "family": "key_history",
+          "first_emitted_field": "operation",
+          "first_index": 12,
+          "first_reference_field": "operation",
+          "functional_passed": false,
+          "id": "v2.key_history.left.Action",
+          "linked": true,
+          "outcome": "wrong_behavior",
+          "reference_opcode_sequence": false,
+          "training_image_ids": [],
+          "training_skeleton_families": []
+        },
+        {
+          "behavior_passed": false,
+          "emitted_id": 80,
+          "expected_id": 81,
+          "family": "ring_recorder",
+          "first_emitted_field": "register",
+          "first_index": 6,
+          "first_reference_field": "register",
+          "functional_passed": false,
+          "id": "v2.ring_recorder.replace.4.B",
+          "linked": true,
+          "outcome": "runtime_failure",
+          "reference_opcode_sequence": false,
+          "training_image_ids": [],
+          "training_skeleton_families": []
+        },
+        {
+          "behavior_passed": false,
+          "emitted_id": 92,
+          "expected_id": 112,
+          "family": "ring_recorder",
+          "first_emitted_field": "register",
+          "first_index": 7,
+          "first_reference_field": "memory_width",
+          "functional_passed": false,
+          "id": "v2.ring_recorder.replace.4.tick",
+          "linked": true,
+          "outcome": "wrong_behavior",
+          "reference_opcode_sequence": false,
+          "training_image_ids": [],
+          "training_skeleton_families": []
+        },
+        {
+          "behavior_passed": false,
+          "emitted_id": 92,
+          "expected_id": 112,
+          "family": "ring_recorder",
+          "first_emitted_field": "register",
+          "first_index": 7,
+          "first_reference_field": "memory_width",
+          "functional_passed": false,
+          "id": "v2.ring_recorder.replace.8.tick",
+          "linked": true,
+          "outcome": "wrong_behavior",
+          "reference_opcode_sequence": false,
+          "training_image_ids": [],
+          "training_skeleton_families": []
+        }
+      ]
+    },
+    "progressive-42-1000": {
+      "by_family": {
+        "key_history": {
+          "behavior_passed": 0,
+          "first_indexes": {
+            "12": 6
+          },
+          "first_reference_field": {
+            "operation": 6
+          },
+          "first_transition": {
+            "operation->operation": 6
+          },
+          "functional_passed": 0,
+          "linked": 6,
+          "outcomes": {
+            "wrong_behavior": 6
+          },
+          "reference_opcode_sequence": 0,
+          "tasks": 6,
+          "training_machine_image": 0,
+          "training_opcode_sequence": 0
+        },
+        "ring_recorder": {
+          "behavior_passed": 0,
+          "first_indexes": {
+            "6": 8
+          },
+          "first_reference_field": {
+            "register": 8
+          },
+          "first_transition": {
+            "register->register": 8
+          },
+          "functional_passed": 0,
+          "linked": 8,
+          "outcomes": {
+            "runtime_failure": 5,
+            "wrong_behavior": 3
+          },
+          "reference_opcode_sequence": 0,
+          "tasks": 8,
+          "training_machine_image": 0,
+          "training_opcode_sequence": 0
+        }
+      },
+      "trials": [
+        {
+          "behavior_passed": false,
+          "emitted_id": 18,
+          "expected_id": 4,
+          "family": "key_history",
+          "first_emitted_field": "operation",
+          "first_index": 12,
+          "first_reference_field": "operation",
+          "functional_passed": false,
+          "id": "v2.key_history.right.Left",
+          "linked": true,
+          "outcome": "wrong_behavior",
+          "reference_opcode_sequence": false,
+          "training_image_ids": [],
+          "training_skeleton_families": []
+        },
+        {
+          "behavior_passed": false,
+          "emitted_id": 80,
+          "expected_id": 81,
+          "family": "ring_recorder",
+          "first_emitted_field": "register",
+          "first_index": 6,
+          "first_reference_field": "register",
+          "functional_passed": false,
+          "id": "v2.ring_recorder.replace.8.A",
+          "linked": true,
+          "outcome": "runtime_failure",
+          "reference_opcode_sequence": false,
+          "training_image_ids": [],
+          "training_skeleton_families": []
+        },
+        {
+          "behavior_passed": false,
+          "emitted_id": 18,
+          "expected_id": 4,
+          "family": "key_history",
+          "first_emitted_field": "operation",
+          "first_index": 12,
+          "first_reference_field": "operation",
+          "functional_passed": false,
+          "id": "v2.key_history.right.Action",
+          "linked": true,
+          "outcome": "wrong_behavior",
+          "reference_opcode_sequence": false,
+          "training_image_ids": [],
+          "training_skeleton_families": []
+        },
+        {
+          "behavior_passed": false,
+          "emitted_id": 80,
+          "expected_id": 81,
+          "family": "ring_recorder",
+          "first_emitted_field": "register",
+          "first_index": 6,
+          "first_reference_field": "register",
+          "functional_passed": false,
+          "id": "v2.ring_recorder.replace.8.B",
+          "linked": true,
+          "outcome": "runtime_failure",
+          "reference_opcode_sequence": false,
+          "training_image_ids": [],
+          "training_skeleton_families": []
+        },
+        {
+          "behavior_passed": false,
+          "emitted_id": 18,
+          "expected_id": 4,
+          "family": "key_history",
+          "first_emitted_field": "operation",
+          "first_index": 12,
+          "first_reference_field": "operation",
+          "functional_passed": false,
+          "id": "v2.key_history.right.Down",
+          "linked": true,
+          "outcome": "wrong_behavior",
+          "reference_opcode_sequence": false,
+          "training_image_ids": [],
+          "training_skeleton_families": []
+        },
+        {
+          "behavior_passed": false,
+          "emitted_id": 80,
+          "expected_id": 81,
+          "family": "ring_recorder",
+          "first_emitted_field": "register",
+          "first_index": 6,
+          "first_reference_field": "register",
+          "functional_passed": false,
+          "id": "v2.ring_recorder.replace.4.A",
+          "linked": true,
+          "outcome": "runtime_failure",
+          "reference_opcode_sequence": false,
+          "training_image_ids": [],
+          "training_skeleton_families": []
+        },
+        {
+          "behavior_passed": false,
+          "emitted_id": 18,
+          "expected_id": 4,
+          "family": "key_history",
+          "first_emitted_field": "operation",
+          "first_index": 12,
+          "first_reference_field": "operation",
+          "functional_passed": false,
+          "id": "v2.key_history.left.Down",
+          "linked": true,
+          "outcome": "wrong_behavior",
+          "reference_opcode_sequence": false,
+          "training_image_ids": [],
+          "training_skeleton_families": []
+        },
+        {
+          "behavior_passed": false,
+          "emitted_id": 80,
+          "expected_id": 81,
+          "family": "ring_recorder",
+          "first_emitted_field": "register",
+          "first_index": 6,
+          "first_reference_field": "register",
+          "functional_passed": false,
+          "id": "v2.ring_recorder.replace.4.keys",
+          "linked": true,
+          "outcome": "wrong_behavior",
+          "reference_opcode_sequence": false,
+          "training_image_ids": [],
+          "training_skeleton_families": []
+        },
+        {
+          "behavior_passed": false,
+          "emitted_id": 18,
+          "expected_id": 4,
+          "family": "key_history",
+          "first_emitted_field": "operation",
+          "first_index": 12,
+          "first_reference_field": "operation",
+          "functional_passed": false,
+          "id": "v2.key_history.left.Left",
+          "linked": true,
+          "outcome": "wrong_behavior",
+          "reference_opcode_sequence": false,
+          "training_image_ids": [],
+          "training_skeleton_families": []
+        },
+        {
+          "behavior_passed": false,
+          "emitted_id": 80,
+          "expected_id": 81,
+          "family": "ring_recorder",
+          "first_emitted_field": "register",
+          "first_index": 6,
+          "first_reference_field": "register",
+          "functional_passed": false,
+          "id": "v2.ring_recorder.replace.8.keys",
+          "linked": true,
+          "outcome": "wrong_behavior",
+          "reference_opcode_sequence": false,
+          "training_image_ids": [],
+          "training_skeleton_families": []
+        },
+        {
+          "behavior_passed": false,
+          "emitted_id": 18,
+          "expected_id": 4,
+          "family": "key_history",
+          "first_emitted_field": "operation",
+          "first_index": 12,
+          "first_reference_field": "operation",
+          "functional_passed": false,
+          "id": "v2.key_history.left.Action",
+          "linked": true,
+          "outcome": "wrong_behavior",
+          "reference_opcode_sequence": false,
+          "training_image_ids": [],
+          "training_skeleton_families": []
+        },
+        {
+          "behavior_passed": false,
+          "emitted_id": 80,
+          "expected_id": 81,
+          "family": "ring_recorder",
+          "first_emitted_field": "register",
+          "first_index": 6,
+          "first_reference_field": "register",
+          "functional_passed": false,
+          "id": "v2.ring_recorder.replace.4.B",
+          "linked": true,
+          "outcome": "wrong_behavior",
+          "reference_opcode_sequence": false,
+          "training_image_ids": [],
+          "training_skeleton_families": []
+        },
+        {
+          "behavior_passed": false,
+          "emitted_id": 80,
+          "expected_id": 81,
+          "family": "ring_recorder",
+          "first_emitted_field": "register",
+          "first_index": 6,
+          "first_reference_field": "register",
+          "functional_passed": false,
+          "id": "v2.ring_recorder.replace.4.tick",
+          "linked": true,
+          "outcome": "runtime_failure",
+          "reference_opcode_sequence": false,
+          "training_image_ids": [],
+          "training_skeleton_families": []
+        },
+        {
+          "behavior_passed": false,
+          "emitted_id": 80,
+          "expected_id": 81,
+          "family": "ring_recorder",
+          "first_emitted_field": "register",
+          "first_index": 6,
+          "first_reference_field": "register",
+          "functional_passed": false,
+          "id": "v2.ring_recorder.replace.8.tick",
+          "linked": true,
+          "outcome": "runtime_failure",
+          "reference_opcode_sequence": false,
+          "training_image_ids": [],
+          "training_skeleton_families": []
+        }
+      ]
+    }
+  },
+  "training_programs": 445,
+  "unique_training_opcode_sequences": 100
+}

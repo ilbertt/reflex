@@ -1,13 +1,14 @@
-   Compiling reflex-encode v0.1.0 (/private/tmp/reflex-v2-published-clean/experiments/native_computational_abi)
-    Finished `release` profile [optimized] target(s) in 1.21s
-   Compiling reflex-encode v0.1.0 (/private/tmp/reflex-v2-published-clean/experiments/native_computational_abi)
-   Compiling reflex-native-path v0.1.0 (/private/tmp/reflex-v2-published-clean/experiments/native_modality_v1/bridge)
-    Finished `release` profile [optimized] target(s) in 0.30s
+Verification of 30e8153725f4 in a detached checkout
+    Finished `release` profile [optimized] target(s) in 0.00s
+    Finished `release` profile [optimized] target(s) in 0.00s
+......................................... [ 45%]
+.................................................                        [100%]
+90 passed, 31 subtests passed in 10.77s
 ........................................................................ [ 90%]
 ........                                                                 [100%]
-80 passed in 5.52s
+80 passed in 4.92s
 ..........................                                               [100%]
-26 passed in 3.71s
+26 passed in 3.53s
 1722 program generations in 40 evaluation cohorts, 36 edits, 10 calibration and 16 latency trials, live numeric dispatch and two terminal apps reproduced
 497 programs, 144 new; {'train': 445, 'validation': 19, 'test': 19, 'held_out_family': 14}
 {"rows": 96, "families": {"practice_channels": 24, "practice_accumulate": 24, "practice_sample_change": 24, "practice_compare": 24}, "unique_machine_images": 96, "unique_finite_behavior_signatures": 96, "verified_frames_per_encoder": 1248, "blank_control_false_positives": 0, "dataset_sha256": "21813cd3d761b9f3a1b9997c13775e5e2697095e9d817dd24604754f9f08d31c", "groups": ["practice.accumulate", "practice.channels", "practice.compare", "practice.sample_change"], "split": "train"}
@@ -96,4 +97,4 @@ frame 4  keys 2  pixel(0,0) 0x00000000  version 7  status 0
 Verified 10 adapters and 1 archived application demonstrations.
 Independently re-executed 43 distinct successful task/image pairs.
 35 validation, 32 final and 3 latency cohorts; 0 missing artifact categories
-Verified tracked v2 evidence in /private/tmp/reflex-v2-published-clean/experiments/native_modality_v2/.cache/replay.wNF3hN
+Verified tracked v2 evidence in /private/tmp/reflex-v2-published-clean/experiments/native_modality_v2/.cache/replay.LlJDVP

@@ -45,3 +45,15 @@ python experiments/native_modality_v2/diagnosis/teacher_forced.py \
 The first command reads all v1 program cohorts used in the original replay, all training traces and the two exported numerical program adapters. Each per-attempt row identifies its original full output by cohort name and task ID. Assembly output is converted offline for canonical field comparisons where possible. Original execution scores are preserved even when the offline conversion fails. The script writes per-attempt records and cohort/split summaries. [All attempts](results/v1-attempts.jsonl) · [Cohorts, split results, training traces and anchor measurements](results/v1-summary.json)
 
 The last command performs a separate neural evaluation on the 39 v1 validation tasks with both 400-update adapters. It operates on every gold prefix. It saves raw top-1 predictions, per-position negative log likelihood, the first mismatched field and aggregate correct/total counts by field. It also computes native top-1 after the task-independent grammar mask, excluding the model-only EOS after COMMIT. Assembly uses character offsets from the original tokenizer and reports mixed-role pieces separately. BPE pieces and numerical wire fields have different denominators. Functional execution is the primary comparison.
+
+## What the frozen v2 models emitted for unfamiliar families
+
+After selection and final evaluation, we compared the three 1,000-update native models' greedy outputs on the same six key-history and eight ring-recorder tasks. Every model passed 0/14. All 18 key-history outputs linked. Every one first diverged at symbol index 12, where the reference masks the saved history using AND. Eleven emitted MOV and seven emitted a logical right shift. On the ring recorder, the first divergence concerned the destination register at index 6 in ten outputs and the memory operand at index 7 in fourteen. A different register assignment can implement the same algorithm. These first differences describe where a sequence departed from the reference; the behavioral tests establish the failure.
+
+| Model | Key-history linked / tasks | Ring-recorder linked / tasks | Linked programs with incorrect observations | Linked programs with runtime failure |
+|---|---:|---:|---:|---:|
+| Direct, seed 42 | 6/6 | 7/8 | 13 | 0 |
+| Direct, seed 91 | 6/6 | 8/8 | 7 | 7 |
+| Progressive, seed 42 | 6/6 | 8/8 | 9 | 5 |
+
+Across 42 attempts on 14 tasks, none emitted an opcode sequence identical to one of the 100 distinct sequences among the 445 training programs. No linked image exactly matched a training executable. None emitted its reference's full opcode sequence either. The observed failures therefore include novel combinations of familiar operations. The models could link most such combinations, but none implemented the requested behavior on the scoring tapes. Replay the analysis with `python experiments/native_modality_v2/diagnosis/v2_family.py --check`. [Per-attempt evidence](results/v2-family.json)
