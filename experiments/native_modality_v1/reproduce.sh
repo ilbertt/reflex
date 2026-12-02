@@ -2,6 +2,7 @@
 # Full corpus reconstruction, test suite and saved model-output replay in a clean checkout.
 set -euo pipefail
 cd "$(dirname "$0")"
+python3 ../../scripts/restore_research_artifacts.py native_modality_v1
 if [[ ${1:-} == --train ]]; then
   # Recompute in a fresh directory, keeping the published measurements and adapters intact.
   work=$(mktemp -d "${TMPDIR:-/tmp}/reflex-v1-retrain.XXXXXX")

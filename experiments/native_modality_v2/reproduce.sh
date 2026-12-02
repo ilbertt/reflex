@@ -2,6 +2,7 @@
 # Rebuild strictly from tracked data in this checkout.
 set -euo pipefail
 cd "$(dirname "$0")"
+python3 ../../scripts/restore_research_artifacts.py native_modality_v1 native_modality_v2
 if [[ $(uname -s) == Darwin && -z ${SDKROOT:-} && -d /Library/Developer/CommandLineTools/SDKs/MacOSX26.5.sdk ]]; then
   export SDKROOT=/Library/Developer/CommandLineTools/SDKs/MacOSX26.5.sdk
 fi
