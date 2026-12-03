@@ -10,7 +10,7 @@ from unittest.mock import patch
 from . import suite
 from .device import World
 from .event_abi import A
-from .model_codec import MEMORY, Assembly
+from .model_codec import MEMORY, Assembly, decode
 from .model_run import metrics, operands
 
 
@@ -43,6 +43,12 @@ def replay(world,r):
     else:
         same(r["parsed_lines"],0,"native parser count")
         if any(any(type(n)!=int for n in p) for p in r["packets"]):raise ValueError("nonnumeric control action")
+        if "native_decisions" in r:
+            same(len(r["native_decisions"]),r["forward_passes"],"native head decision count")
+            proposed=[decode(f) for f in r["native_decisions"][:len(r["packets"])]]
+            for i,original,applied in r["oracle_edits"]:
+                same(proposed[i],tuple(original),"original native proposal");proposed[i]=tuple(applied)
+            same([list(p) for p in proposed],r["packets"],"numerical model-output transport")
     for p,result in zip(r["packets"],r["receipts"],strict=True):same(list(world.step(p)),result,"device receipt")
     same(sha(world),r["after_sha256"],"resulting image")
     return r
@@ -111,7 +117,9 @@ def verify_weights(folder,device="cpu"):
     raw=read(folder/"records.json.gz")
     same((arm,cfg["seed"],cfg["coverage"]),(raw["arm"],raw["seed"],raw["coverage"]),"source adapter")
     def equal(predicted,observed):
-        return {k:v for k,v in predicted.items() if k!="seconds"}=={k:v for k,v in observed.items() if k!="seconds"}
+        omitted={"seconds"}
+        if "native_decisions" not in observed:omitted.add("native_decisions")
+        return {k:v for k,v in predicted.items() if k not in omitted}=={k:v for k,v in observed.items() if k not in omitted}
     bank,helpers=learned_bank(model,arm)
     changed=[];different_outcome=[]
     for h,o in zip(helpers,raw["helpers"],strict=True):

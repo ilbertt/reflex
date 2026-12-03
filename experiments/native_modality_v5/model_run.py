@@ -38,6 +38,7 @@ def generate(model,prompt,world,arm,*,condition="primary",reference=(),max_packe
     rec=dict(packets=[],receipts=[],at_pass=[],oracle_edits=[],forward_passes=0,
              parsed_lines=0,stopped=False,error=None)
     if lexical:rec["tokens"]=[]
+    else:rec["native_decisions"]=[]
     prev=torch.zeros((1,1,WIDTH),dtype=torch.long,device=device)
     hidden=None
     sync(device)
@@ -67,6 +68,7 @@ def generate(model,prompt,world,arm,*,condition="primary",reference=(),max_packe
             bank=torch.from_numpy(obs.bank).to(device)[None,None] if arm in MEMORY else None
             nodes=torch.from_numpy(obs.nodes).to(device)[None,None] if arm in TYPED else None
             ids=model.output(state,bank,nodes,arm)[0,0].argmax(-1).tolist()
+            rec["native_decisions"].append(ids)
             packet=decode(ids)
             if packet is None:rec["stopped"]=True;break
             if not packet:rec["error"]="invalid numerical field";break
