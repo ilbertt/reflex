@@ -113,6 +113,25 @@ class RealPool:
                 math.ceil(rss/(1<<20)),sum(s.cpu_ns for s in samples)//1_000_000,
                 max(0,(time.monotonic_ns()-j.submitted)//1_000_000),j.retries,int(event))
 
+    def observe(self, packet):
+        """Read-only numerical resource interface. Job IDs have meaning only inside this pool."""
+        if type(packet) not in (list,tuple) or not all(type(v) is int for v in packet):
+            return (1,)
+        if tuple(packet)==(8,):
+            samples=[s for _,s in self.active.values() if s is not None]
+            return (0,self.slots,len(self.active),sum(j.state=="pending" for j in self.jobs.values()),
+                    sum(s.cpu_ns for s in samples),sum(s.rss_bytes for s in samples),
+                    sum(j.state=="done" for j in self.jobs.values()),sum(j.state=="failed" for j in self.jobs.values()))
+        if len(packet)==2 and packet[0]==9 and packet[1] in self.jobs:
+            j=self.jobs[packet[1]]
+            state=("pending","running","done","failed","cancelled").index(j.state)+1
+            sampled=self.active.get(j.id,(0,None))[1]
+            return (0,j.id,state,j.kind,j.retries,sum(a["cpu_ns"] for a in j.attempts)+(sampled.cpu_ns if sampled else 0),
+                    sampled.rss_bytes if sampled else 0,
+                    max([a["peak_rss_bytes"] for a in j.attempts]+[sampled.peak_rss_bytes if sampled else 0]),
+                    len(j.output),len(j.attempts))
+        return (4,)
+
     def choice(self,fields):
         if self.baseline=="manual":
             from .suite import reference

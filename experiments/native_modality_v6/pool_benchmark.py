@@ -189,7 +189,8 @@ def execute(case,seed,baseline,packets,*,emit=None,new_case=None,fault=False,ima
                         jobs=raw,elapsed_s=elapsed,peak_simultaneous=pool.max_observed,peak_sampled_pool_rss=pool.max_rss,
                         counts=summarize_rows(raw,elapsed),expected_inputs_intact=all(first_sigs[j.id]==sha(j.payload) for j in pool.jobs.values()),
                         observation_audit=None if new_case else behavior(pool,case),invalid_edit=invalid,
-                        committed_revision=pool.device.program.revision)
+                        committed_revision=pool.device.program.revision,terminal_observations=[list(pool.observe((9,jid))) for jid in pool.jobs],
+                        pool_observation=list(pool.observe((8,))))
         finally:pool.close()
 
 
@@ -248,18 +249,20 @@ def measured_probe(case,packets):
         expected=(14695981039346656037*pow(1099511628211,len(payload)*4096,1<<64))%(1<<64)
         outputs=marker.output==expected.to_bytes(8,"little") and second.output==bytes(x^3 for x in b"reflex")
         return dict(installed=installation["ok"],reached=True,threshold_cpu_ms=limit,hot=hot_fields,cold=cold_fields,
+                    inspect_final=list(pool.observe((9,second.id))),pool_final=list(pool.observe((8,))),
                     deferred_hot=was_deferred,admitted_cold=started_after,outputs_correct=outputs,
                     success=bool(was_deferred and started_after and outputs),rounds=pool.rounds[before:])
     finally:pool.close()
 
 
-def run(out,emit,trials=5,image_factory=None):
+def run(out,emit,trials=5,image_factory=None,image_receipt=None):
     out=Path(out);out.mkdir(parents=True,exist_ok=True)
     prepare()
     A,B,C,D=suite.cases("live")
     canonical=replace(A,id="live.canonical.background",prompt=suite.wording(A.law))
     revised=replace(B,id="live.canonical.revision",prompt="Change the installed rule. "+suite.wording(B.law))
-    report=dict(platform=platform.platform(),cpu_count=os.cpu_count(),slots=2,trials=trials,live={},comparisons=[])
+    report=dict(platform=platform.platform(),cpu_count=os.cpu_count(),slots=2,trials=trials,live={},comparisons=[],
+                image_source=image_receipt or {"source":"bounded SAMPLE reference operation","stride":2})
     can_c=replace(C,id="live.canonical.unseen",prompt=suite.wording(C.law))
     can_d=replace(D,id="live.canonical.recovery",prompt=suite.wording(D.law))
     for c,other,fault in ((A,B,False),(canonical,revised,False),(C,None,False),(D,None,True),
@@ -313,7 +316,11 @@ def run(out,emit,trials=5,image_factory=None):
 
 if __name__=="__main__":
     p=argparse.ArgumentParser();p.add_argument("--out",type=Path,required=True);p.add_argument("--adapter",type=Path,required=True)
-    p.add_argument("--device",default="cpu");p.add_argument("--trials",type=int,default=5)
+    p.add_argument("--v5-evidence",type=Path);p.add_argument("--device",default="cpu");p.add_argument("--trials",type=int,default=5)
     a=p.parse_args()
     from .scheduler import load_emitter
-    print(json.dumps(run(a.out,load_emitter(a.adapter,device=a.device),a.trials),indent=2))
+    image=receipt=None
+    if a.v5_evidence:
+        from .legacy_image import image_factory
+        image,receipt=image_factory(a.v5_evidence)
+    print(json.dumps(run(a.out,load_emitter(a.adapter,device=a.device),a.trials,image,receipt),indent=2))
