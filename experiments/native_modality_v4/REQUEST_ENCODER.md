@@ -22,3 +22,15 @@ done
 ```
 
 Each stage loads the source model once. The root manifests record source file checksums, projection checksum, software versions and encoder calls. Every generation records its feature digest and whether an actual encoder call occurred. The five subdirectories have the same adapter, evaluation record and summary formats as the baseline controller. Use the existing deterministic storage replay on their archived packet records. Evaluating a conditioned adapter requires the same encoder specification recorded at fit time.
+
+## Independent cold repeat
+
+For every exported controller, repeat all four helper requests, the lexicographically first independently worded test request, and both live requests. This seven-request subset per adapter was fixed before examining any storage score. The independent job reloads the 7B weights, controller exports and original records, recreates the filesystems, disables feature reuse, and checks raw numerical actions, receipts, feature digests, model-free arrivals and the resulting state. The original pass and failure records remain the source of the primary scores. Cold means the request embedding is recomputed while weights are resident. Model load time is outside request latency.
+
+```bash
+"$cache/venv/bin/python" -m experiments.native_modality_v4.encoder_cold \
+  --model "$cache/qwen7" --output "$out"
+python3 -m experiments.native_modality_v4.encoder_metrics "${REFLEX_V4_OUT:-/workspace/v4-out}"
+```
+
+The paired summary checks matching request, law, layout and controller configuration, reports both directions of disagreement, and separates the time for pretrained encoding from control on the complete panel.

@@ -68,6 +68,29 @@ class RequestFeatures(unittest.TestCase):
         self.assertEqual(enc.network_calls,4)
         self.assertEqual(enc.statistics["input_tokens_computed"],8)
 
+    def test_cold_encoder_is_used_for_both_persistent_demo_requests(self):
+        from experiments.native_modality_v4.controller_model import Controller
+        from experiments.native_modality_v4.controller_run import live_demo
+        from experiments.native_modality_v4.controller_codec import STOP
+        from experiments.native_modality_v4.encoder_cold import compare
+        enc = fixture()
+        enc.new_stage("evaluation", None)
+        policy = Controller(hidden=8).eval()
+        with torch.no_grad():
+            for parameter in policy.parameters():
+                parameter.zero_()
+            policy.verb.bias[STOP]=1
+        policy.request_encoder = enc
+        with enc.fresh_requests():
+            demo=live_demo(policy,dict(arm="direct",memory=False,feedback=False),{})
+            repeat=live_demo(policy,dict(arm="direct",memory=False,feedback=False),{})
+        for step in ("first","second"):
+            receipt=compare(repeat[step]["generation"],demo[step]["generation"])
+            self.assertTrue(receipt["matched"] and receipt["cold"])
+        self.assertEqual(enc.network_calls,4)
+        self.assertEqual(demo["independent_event_processes"],2)
+        self.assertFalse(demo["event_worker_neural_modules"])
+
 
 if __name__ == "__main__":
     unittest.main()
