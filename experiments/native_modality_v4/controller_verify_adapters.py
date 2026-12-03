@@ -15,7 +15,7 @@ def verify(root, device):
     with gzip.open(root/"evaluation.json.gz", "rt") as source:
         recorded = json.load(source)
     model, config = Controller.load(root/"adapter.safetensors", device)
-    if config.get("input_encoder") not in (None, "hashed", "hashed_lexical"):
+    if config.get("request_encoder") is not None:
         raise ValueError("This verifier requires the standalone lexical-feature controller.")
     if config != recorded["config"]:
         raise ValueError("adapter configuration differs from the evaluation record")
