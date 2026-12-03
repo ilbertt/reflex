@@ -10,9 +10,9 @@ Use Python 3.12 with the [v1 dependencies](../native_modality_v1/requirements.tx
 git clone --branch experiment/native-modality-v4 --single-branch https://github.com/ilbertt/reflex
 cd reflex
 git config core.hooksPath .githooks
-python3.12 -m venv .venv-v4
-.venv-v4/bin/pip install -r experiments/native_modality_v1/requirements.txt numpy
-REFLEX_V4_PYTHON="$PWD/.venv-v4/bin/python" tmux new-session -s reflex-v4-replay 'bash experiments/native_modality_v4/reproduce.sh'
+python3.12 -m venv .venv
+.venv/bin/pip install -r experiments/native_modality_v1/requirements.txt numpy
+tmux new-session -s reflex-v4-replay -e "REFLEX_V4_PYTHON=$PWD/.venv/bin/python" 'bash experiments/native_modality_v4/reproduce.sh'
 ```
 
 The public pack restores into `experiments/native_modality_v4/.runs/evidence`. Its 143 paths contain the frozen v3 input corpus, v4 synthetic teacher trajectories, raw screen and transfer answers, every storage rollout, cold verification receipts and 34 inference exports. For example, `storage/interactive_memory-42/adapter.safetensors` is the standalone recurrent controller for the successful live demonstration, and `transfer/progressive.safetensors` is a LoRA adapter requiring the pinned 7B base. The runtime can reopen a saved synthetic volume without either model. [Manifest with paths and per-file SHA-256](results/artifact-manifest.json) · [Research release](https://github.com/ilbertt/reflex/releases/tag/native-modality-v4-evidence)
