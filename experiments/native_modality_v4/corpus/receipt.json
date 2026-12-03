@@ -1,0 +1,85 @@
+{
+  "coverage_note": "Familiar, layout, and some edit cases intentionally reuse training request wording and executable laws. The independent panel has ten new requests covering five seen laws.",
+  "cross_case_identical_layouts": 0,
+  "cross_case_identical_payloads": 0,
+  "forms": [
+    "expanded",
+    "discovered-memory"
+  ],
+  "independent_wording_author": "Kimi K3.1 Pro, tools disabled; two texts per law",
+  "raw_sha256": "dd04018449456b31c7b81fe2c54999c67c9e1a169f3be1875c99001afea232a4",
+  "splits": {
+    "test": {
+      "cases": 40,
+      "cohorts": {
+        "composition": 8,
+        "familiar": 5,
+        "independent_wording": 10,
+        "modification": 4,
+        "unfamiliar": 8,
+        "unseen_layout": 5
+      },
+      "law_counts": {
+        "date": 4,
+        "duplicates": 8,
+        "group_rename": 4,
+        "nested_project_date": 4,
+        "project": 6,
+        "rename": 4,
+        "type": 6,
+        "versions": 4
+      },
+      "layout_count": 40,
+      "prompt_count": 32,
+      "row_ids_sha256": "069487e20b09d2892c37fe4d1285e0780f1eae5fd400b66087a01c6410aebf06"
+    },
+    "train": {
+      "cases": 120,
+      "cohorts": {
+        "support": 120
+      },
+      "law_counts": {
+        "date": 24,
+        "project": 24,
+        "rename": 24,
+        "type": 24,
+        "versions": 24
+      },
+      "layout_count": 120,
+      "prompt_count": 20,
+      "row_ids_sha256": "58dee9b5db3fe5e3c97e544dab9ae7d38a592c69566a2600b04f74c85b5d5ec2"
+    },
+    "validation": {
+      "cases": 20,
+      "cohorts": {
+        "support": 20
+      },
+      "law_counts": {
+        "date": 4,
+        "project": 4,
+        "rename": 4,
+        "type": 4,
+        "versions": 4
+      },
+      "layout_count": 20,
+      "prompt_count": 20,
+      "row_ids_sha256": "ccdf9b3a0f250d60369c63991a5516513f6526dbe205ed71702d63b98eb66ec6"
+    }
+  },
+  "successful_teacher_trajectories": 360,
+  "train_laws": [
+    "date",
+    "project",
+    "rename",
+    "type",
+    "versions"
+  ],
+  "train_test_shared_independent_wordings": 0,
+  "training_test_shared_prompt_count": 10,
+  "untrained_laws": [
+    "duplicates",
+    "group_rename",
+    "nested_project_date"
+  ],
+  "verified_stale_revision_corrections": 360
+}
