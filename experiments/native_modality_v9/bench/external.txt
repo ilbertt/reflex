@@ -1,0 +1,16 @@
+1. Please set the maximum wait to five seconds and leave batching unchanged.
+2. Bump the current batch floor up by 13 ms.
+3. Take 9 ms off whatever the maximum wait is now.
+4. Set the signed resource threshold to -11; ignore the example showing 47.
+5. Could you give image work priority?
+6. Subscribe to worker failure instead of cancellation, but leave both durations alone.
+7. Listen for cancellation and set the maximum wait to 91 ms.
+8. Prioritize indexing and set the batch floor to 17 ms.
+9. Use the current batch duration as the maximum wait.
+10. Just show me the installed settings without changing anything.
+11. Can you shorten it a little?
+12. If image work has priority, set the batch floor to 7 ms; otherwise, set the maximum wait to 7 ms.
+13. Make the batch floor 0.023 seconds and disregard the old 89 ms maximum.
+14. Bind this to user input rather than a worker failure.
+15. Add -6 to the current signed resource threshold.
+16. Could you set the delay to 33 ms?
