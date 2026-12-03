@@ -1,0 +1,94 @@
+{
+  "cold": true,
+  "comparison": {
+    "class_rr": {
+      "actual_cpu_ns": 551892000,
+      "checks": 103,
+      "dispatches": 59,
+      "jobs": 59,
+      "outputs": 59
+    },
+    "fifo": {
+      "actual_cpu_ns": 564260000,
+      "checks": 101,
+      "dispatches": 59,
+      "jobs": 59,
+      "outputs": 59
+    },
+    "fixed_priority": {
+      "actual_cpu_ns": 576532000,
+      "checks": 97,
+      "dispatches": 59,
+      "jobs": 59,
+      "outputs": 59
+    },
+    "manual": {
+      "actual_cpu_ns": 535339000,
+      "checks": 264,
+      "dispatches": 59,
+      "jobs": 59,
+      "outputs": 59
+    },
+    "native": {
+      "actual_cpu_ns": 543458000,
+      "checks": 360,
+      "dispatches": 59,
+      "jobs": 59,
+      "outputs": 59
+    },
+    "native_canonical": {
+      "actual_cpu_ns": 540875000,
+      "checks": 268,
+      "dispatches": 59,
+      "jobs": 59,
+      "outputs": 59
+    }
+  },
+  "live": {
+    "live.background.000": {
+      "actual_cpu_ns": 129059000,
+      "checks": 93,
+      "dispatches": 13,
+      "jobs": 13,
+      "outputs": 13
+    },
+    "live.canonical.background": {
+      "actual_cpu_ns": 126330000,
+      "checks": 66,
+      "dispatches": 13,
+      "jobs": 13,
+      "outputs": 13
+    },
+    "live.canonical.recovery": {
+      "actual_cpu_ns": 111245000,
+      "checks": 27,
+      "dispatches": 14,
+      "jobs": 13,
+      "outputs": 13
+    },
+    "live.canonical.unseen": {
+      "actual_cpu_ns": 114713000,
+      "checks": 20,
+      "dispatches": 13,
+      "jobs": 13,
+      "outputs": 13
+    },
+    "live.recovery.003": {
+      "actual_cpu_ns": 115384000,
+      "checks": 27,
+      "dispatches": 13,
+      "jobs": 13,
+      "outputs": 12
+    },
+    "live.unseen.002": {
+      "actual_cpu_ns": 115961000,
+      "checks": 23,
+      "dispatches": 13,
+      "jobs": 13,
+      "outputs": 13
+    }
+  },
+  "methods": 6,
+  "trials_per_method": 5,
+  "verified": true
+}

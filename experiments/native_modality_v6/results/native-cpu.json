@@ -1,0 +1,138 @@
+{
+  "linux": {
+    "arch": "x86_64",
+    "correct_policy_count": 3,
+    "dispatch": {
+      "-pool": [
+        {
+          "candidate_decisions": 191,
+          "checked": {
+            "actual_cpu_ns": 178650000,
+            "checks": 51,
+            "dispatches": 13,
+            "jobs": 13,
+            "outputs": 13
+          },
+          "form": "literal",
+          "initial": false,
+          "revised": false,
+          "revisions": 2
+        },
+        {
+          "candidate_decisions": 156,
+          "checked": {
+            "actual_cpu_ns": 209237000,
+            "checks": 39,
+            "dispatches": 13,
+            "jobs": 13,
+            "outputs": 13
+          },
+          "form": "specified",
+          "initial": true,
+          "revised": true,
+          "revisions": 2
+        }
+      ],
+      "-pool-pilot": [
+        {
+          "candidate_decisions": 171,
+          "checked": {
+            "actual_cpu_ns": 226961000,
+            "checks": 47,
+            "dispatches": 13,
+            "jobs": 13,
+            "outputs": 13
+          },
+          "form": "literal",
+          "initial": false,
+          "revised": false,
+          "revisions": 2
+        },
+        {
+          "candidate_decisions": 156,
+          "checked": {
+            "actual_cpu_ns": 234961000,
+            "checks": 39,
+            "dispatches": 13,
+            "jobs": 13,
+            "outputs": 13
+          },
+          "form": "specified",
+          "initial": true,
+          "revised": true,
+          "revisions": 2
+        }
+      ]
+    },
+    "installed": 8,
+    "native_comparisons": 4096
+  },
+  "mac": {
+    "arch": "arm64",
+    "correct_policy_count": 3,
+    "dispatch": {
+      "-pool": [
+        {
+          "candidate_decisions": 295,
+          "checked": {
+            "actual_cpu_ns": 136060000,
+            "checks": 71,
+            "dispatches": 13,
+            "jobs": 13,
+            "outputs": 13
+          },
+          "form": "literal",
+          "initial": false,
+          "revised": false,
+          "revisions": 2
+        },
+        {
+          "candidate_decisions": 226,
+          "checked": {
+            "actual_cpu_ns": 123089000,
+            "checks": 60,
+            "dispatches": 13,
+            "jobs": 13,
+            "outputs": 13
+          },
+          "form": "specified",
+          "initial": true,
+          "revised": true,
+          "revisions": 2
+        }
+      ],
+      "-pool-pilot": [
+        {
+          "candidate_decisions": 317,
+          "checked": {
+            "actual_cpu_ns": 121510000,
+            "checks": 77,
+            "dispatches": 13,
+            "jobs": 13,
+            "outputs": 13
+          },
+          "form": "literal",
+          "initial": false,
+          "revised": false,
+          "revisions": 2
+        },
+        {
+          "candidate_decisions": 253,
+          "checked": {
+            "actual_cpu_ns": 118053000,
+            "checks": 65,
+            "dispatches": 13,
+            "jobs": 13,
+            "outputs": 13
+          },
+          "form": "specified",
+          "initial": true,
+          "revised": true,
+          "revisions": 2
+        }
+      ]
+    },
+    "installed": 8,
+    "native_comparisons": 4096
+  }
+}

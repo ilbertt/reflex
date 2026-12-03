@@ -1,0 +1,6647 @@
+{
+  "137": {
+    "exact": 24,
+    "functional": 24,
+    "n": 32,
+    "rows": [
+      {
+        "case": 0,
+        "events": [
+          [
+            0,
+            5,
+            90,
+            1,
+            0,
+            0,
+            11
+          ],
+          [
+            0,
+            5,
+            90,
+            1,
+            0,
+            0,
+            7
+          ],
+          [
+            0,
+            5,
+            90,
+            1,
+            0,
+            0,
+            7
+          ]
+        ],
+        "expected": [
+          90000370,
+          90001337,
+          90000752
+        ],
+        "expected_jobs": 1,
+        "functional": true,
+        "observed_jobs": 1,
+        "packet": [
+          101,
+          90000370,
+          90001337,
+          1,
+          90000752,
+          1,
+          90,
+          0
+        ],
+        "prompt": "Use event 90000370 rather than event 90000403, handler 90001337 rather than handler 90000913, and condition 90000752 rather than condition 90001279.",
+        "receipts": [
+          [
+            0
+          ],
+          [
+            0,
+            90,
+            1
+          ],
+          [
+            0
+          ]
+        ],
+        "selected": [
+          90000370,
+          90001337,
+          90000752
+        ]
+      },
+      {
+        "case": 1,
+        "events": [
+          [
+            0,
+            3,
+            90,
+            1,
+            0,
+            0,
+            11
+          ],
+          [
+            0,
+            3,
+            90,
+            1,
+            0,
+            0,
+            11
+          ],
+          [
+            0,
+            3,
+            90,
+            1,
+            0,
+            0,
+            7
+          ]
+        ],
+        "expected": [
+          90002597,
+          90002887,
+          90002833
+        ],
+        "expected_jobs": 2,
+        "functional": true,
+        "observed_jobs": 2,
+        "packet": [
+          101,
+          90002597,
+          90002887,
+          1,
+          90002833,
+          1,
+          90,
+          0
+        ],
+        "prompt": "Ignore condition 90003339, event 90002581 and handler 90003240. Register handler 90002887 for event 90002597 under condition 90002833.",
+        "receipts": [
+          [
+            0
+          ],
+          [
+            0,
+            90,
+            1
+          ],
+          [
+            0
+          ]
+        ],
+        "selected": [
+          90002597,
+          90002887,
+          90002833
+        ]
+      },
+      {
+        "case": 2,
+        "events": [
+          [
+            0,
+            4,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          [
+            0,
+            4,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          [
+            0,
+            4,
+            0,
+            0,
+            0,
+            0,
+            0
+          ]
+        ],
+        "expected": [
+          90004467,
+          90005255,
+          90005072
+        ],
+        "expected_jobs": 1,
+        "functional": false,
+        "observed_jobs": 0,
+        "packet": [
+          101,
+          90004527,
+          90005255,
+          1,
+          90005072,
+          1,
+          90,
+          0
+        ],
+        "prompt": "Event 90004467 is the one I want, not 90004527. Use condition 90005072, not 90005415. Choose handler 90005255, not 90005295.",
+        "receipts": [
+          [
+            0
+          ],
+          [
+            0,
+            90,
+            1
+          ],
+          [
+            0
+          ]
+        ],
+        "selected": [
+          90004527,
+          90005255,
+          90005072
+        ]
+      },
+      {
+        "case": 3,
+        "events": [
+          [
+            0,
+            5,
+            90,
+            1,
+            0,
+            0,
+            11
+          ],
+          [
+            0,
+            5,
+            90,
+            1,
+            0,
+            0,
+            7
+          ],
+          [
+            0,
+            5,
+            90,
+            1,
+            0,
+            0,
+            7
+          ]
+        ],
+        "expected": [
+          90006490,
+          90007500,
+          90007137
+        ],
+        "expected_jobs": 1,
+        "functional": true,
+        "observed_jobs": 1,
+        "packet": [
+          101,
+          90006490,
+          90007500,
+          1,
+          90007137,
+          1,
+          90,
+          0
+        ],
+        "prompt": "Leave handler 90007314, condition 90007428 and event 90006698 alone. Bind event 90006490 to handler 90007500 if condition 90007137 holds.",
+        "receipts": [
+          [
+            0
+          ],
+          [
+            0,
+            90,
+            1
+          ],
+          [
+            0
+          ]
+        ],
+        "selected": [
+          90006490,
+          90007500,
+          90007137
+        ]
+      },
+      {
+        "case": 4,
+        "events": [
+          [
+            0,
+            1,
+            90,
+            1,
+            0,
+            0,
+            11
+          ],
+          [
+            0,
+            1,
+            90,
+            1,
+            0,
+            0,
+            11
+          ],
+          [
+            0,
+            1,
+            90,
+            1,
+            0,
+            0,
+            7
+          ]
+        ],
+        "expected": [
+          90008516,
+          90009560,
+          90009040
+        ],
+        "expected_jobs": 2,
+        "functional": true,
+        "observed_jobs": 2,
+        "packet": [
+          101,
+          90008516,
+          90009560,
+          1,
+          90009040,
+          1,
+          90,
+          0
+        ],
+        "prompt": "Use event 90008516 rather than event 90008689, handler 90009560 rather than handler 90009470, and condition 90009040 rather than condition 90009095.",
+        "receipts": [
+          [
+            0
+          ],
+          [
+            0,
+            90,
+            1
+          ],
+          [
+            0
+          ]
+        ],
+        "selected": [
+          90008516,
+          90009560,
+          90009040
+        ]
+      },
+      {
+        "case": 5,
+        "events": [
+          [
+            0,
+            2,
+            90,
+            1,
+            0,
+            0,
+            11
+          ],
+          [
+            0,
+            2,
+            90,
+            1,
+            0,
+            0,
+            7
+          ],
+          [
+            0,
+            2,
+            90,
+            1,
+            0,
+            0,
+            7
+          ]
+        ],
+        "expected": [
+          90010752,
+          90011069,
+          90011399
+        ],
+        "expected_jobs": 1,
+        "functional": true,
+        "observed_jobs": 1,
+        "packet": [
+          101,
+          90010752,
+          90011069,
+          1,
+          90011399,
+          1,
+          90,
+          0
+        ],
+        "prompt": "Ignore condition 90011014, event 90010680 and handler 90011256. Register handler 90011069 for event 90010752 under condition 90011399.",
+        "receipts": [
+          [
+            0
+          ],
+          [
+            0,
+            90,
+            1
+          ],
+          [
+            0
+          ]
+        ],
+        "selected": [
+          90010752,
+          90011069,
+          90011399
+        ]
+      },
+      {
+        "case": 6,
+        "events": [
+          [
+            0,
+            5,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          [
+            0,
+            5,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          [
+            0,
+            5,
+            0,
+            0,
+            0,
+            0,
+            0
+          ]
+        ],
+        "expected": [
+          90012791,
+          90013550,
+          90013649
+        ],
+        "expected_jobs": 2,
+        "functional": false,
+        "observed_jobs": 0,
+        "packet": [
+          101,
+          90012886,
+          90013550,
+          1,
+          90013649,
+          1,
+          90,
+          0
+        ],
+        "prompt": "Event 90012791 is the one I want, not 90012886. Use condition 90013649, not 90013566. Choose handler 90013550, not 90013087.",
+        "receipts": [
+          [
+            0
+          ],
+          [
+            0,
+            90,
+            1
+          ],
+          [
+            0
+          ]
+        ],
+        "selected": [
+          90012886,
+          90013550,
+          90013649
+        ]
+      },
+      {
+        "case": 7,
+        "events": [
+          [
+            0,
+            1,
+            90,
+            1,
+            0,
+            0,
+            11
+          ],
+          [
+            0,
+            1,
+            90,
+            1,
+            0,
+            0,
+            11
+          ],
+          [
+            0,
+            1,
+            90,
+            1,
+            0,
+            0,
+            7
+          ]
+        ],
+        "expected": [
+          90014756,
+          90015220,
+          90015676
+        ],
+        "expected_jobs": 2,
+        "functional": true,
+        "observed_jobs": 2,
+        "packet": [
+          101,
+          90014756,
+          90015220,
+          1,
+          90015676,
+          1,
+          90,
+          0
+        ],
+        "prompt": "Leave handler 90015554, condition 90015166 and event 90014764 alone. Bind event 90014756 to handler 90015220 if condition 90015676 holds.",
+        "receipts": [
+          [
+            0
+          ],
+          [
+            0,
+            90,
+            1
+          ],
+          [
+            0
+          ]
+        ],
+        "selected": [
+          90014756,
+          90015220,
+          90015676
+        ]
+      },
+      {
+        "case": 8,
+        "events": [
+          [
+            0,
+            2,
+            90,
+            1,
+            0,
+            0,
+            11
+          ],
+          [
+            0,
+            2,
+            90,
+            1,
+            0,
+            0,
+            11
+          ],
+          [
+            0,
+            2,
+            90,
+            1,
+            0,
+            0,
+            7
+          ]
+        ],
+        "expected": [
+          90016890,
+          90017432,
+          90017333
+        ],
+        "expected_jobs": 2,
+        "functional": true,
+        "observed_jobs": 2,
+        "packet": [
+          101,
+          90016890,
+          90017432,
+          1,
+          90017333,
+          1,
+          90,
+          0
+        ],
+        "prompt": "Use event 90016890 rather than event 90016800, handler 90017432 rather than handler 90017565, and condition 90017333 rather than condition 90017370.",
+        "receipts": [
+          [
+            0
+          ],
+          [
+            0,
+            90,
+            1
+          ],
+          [
+            0
+          ]
+        ],
+        "selected": [
+          90016890,
+          90017432,
+          90017333
+        ]
+      },
+      {
+        "case": 9,
+        "events": [
+          [
+            0,
+            3,
+            90,
+            1,
+            0,
+            0,
+            11
+          ],
+          [
+            0,
+            3,
+            90,
+            1,
+            0,
+            0,
+            7
+          ],
+          [
+            0,
+            3,
+            90,
+            1,
+            0,
+            0,
+            7
+          ]
+        ],
+        "expected": [
+          90018799,
+          90019256,
+          90019482
+        ],
+        "expected_jobs": 1,
+        "functional": true,
+        "observed_jobs": 1,
+        "packet": [
+          101,
+          90018799,
+          90019256,
+          1,
+          90019482,
+          1,
+          90,
+          0
+        ],
+        "prompt": "Ignore condition 90019213, event 90018895 and handler 90019187. Register handler 90019256 for event 90018799 under condition 90019482.",
+        "receipts": [
+          [
+            0
+          ],
+          [
+            0,
+            90,
+            1
+          ],
+          [
+            0
+          ]
+        ],
+        "selected": [
+          90018799,
+          90019256,
+          90019482
+        ]
+      },
+      {
+        "case": 10,
+        "events": [
+          [
+            0,
+            3,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          [
+            0,
+            3,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          [
+            0,
+            3,
+            0,
+            0,
+            0,
+            0,
+            0
+          ]
+        ],
+        "expected": [
+          90020843,
+          90021398,
+          90021533
+        ],
+        "expected_jobs": 1,
+        "functional": false,
+        "observed_jobs": 0,
+        "packet": [
+          101,
+          90021002,
+          90021398,
+          1,
+          90021533,
+          1,
+          90,
+          0
+        ],
+        "prompt": "Event 90020843 is the one I want, not 90021002. Use condition 90021533, not 90021212. Choose handler 90021398, not 90021684.",
+        "receipts": [
+          [
+            0
+          ],
+          [
+            0,
+            90,
+            1
+          ],
+          [
+            0
+          ]
+        ],
+        "selected": [
+          90021002,
+          90021398,
+          90021533
+        ]
+      },
+      {
+        "case": 11,
+        "events": [
+          [
+            0,
+            4,
+            90,
+            1,
+            0,
+            0,
+            11
+          ],
+          [
+            0,
+            4,
+            90,
+            1,
+            0,
+            0,
+            7
+          ],
+          [
+            0,
+            4,
+            90,
+            1,
+            0,
+            0,
+            7
+          ]
+        ],
+        "expected": [
+          90023112,
+          90023240,
+          90023759
+        ],
+        "expected_jobs": 1,
+        "functional": true,
+        "observed_jobs": 1,
+        "packet": [
+          101,
+          90023112,
+          90023240,
+          1,
+          90023759,
+          1,
+          90,
+          0
+        ],
+        "prompt": "Leave handler 90023603, condition 90023247 and event 90022945 alone. Bind event 90023112 to handler 90023240 if condition 90023759 holds.",
+        "receipts": [
+          [
+            0
+          ],
+          [
+            0,
+            90,
+            1
+          ],
+          [
+            0
+          ]
+        ],
+        "selected": [
+          90023112,
+          90023240,
+          90023759
+        ]
+      },
+      {
+        "case": 12,
+        "events": [
+          [
+            0,
+            4,
+            90,
+            1,
+            0,
+            0,
+            11
+          ],
+          [
+            0,
+            4,
+            90,
+            1,
+            0,
+            0,
+            11
+          ],
+          [
+            0,
+            4,
+            90,
+            1,
+            0,
+            0,
+            7
+          ]
+        ],
+        "expected": [
+          90024903,
+          90025423,
+          90025407
+        ],
+        "expected_jobs": 2,
+        "functional": true,
+        "observed_jobs": 2,
+        "packet": [
+          101,
+          90024903,
+          90025423,
+          1,
+          90025407,
+          1,
+          90,
+          0
+        ],
+        "prompt": "Use event 90024903 rather than event 90024899, handler 90025423 rather than handler 90025627, and condition 90025407 rather than condition 90025923.",
+        "receipts": [
+          [
+            0
+          ],
+          [
+            0,
+            90,
+            1
+          ],
+          [
+            0
+          ]
+        ],
+        "selected": [
+          90024903,
+          90025423,
+          90025407
+        ]
+      },
+      {
+        "case": 13,
+        "events": [
+          [
+            0,
+            3,
+            90,
+            1,
+            0,
+            0,
+            11
+          ],
+          [
+            0,
+            3,
+            90,
+            1,
+            0,
+            0,
+            7
+          ],
+          [
+            0,
+            3,
+            90,
+            1,
+            0,
+            0,
+            7
+          ]
+        ],
+        "expected": [
+          90027056,
+          90027908,
+          90027708
+        ],
+        "expected_jobs": 1,
+        "functional": true,
+        "observed_jobs": 1,
+        "packet": [
+          101,
+          90027056,
+          90027908,
+          1,
+          90027708,
+          1,
+          90,
+          0
+        ],
+        "prompt": "Ignore condition 90027611, event 90027191 and handler 90027684. Register handler 90027908 for event 90027056 under condition 90027708.",
+        "receipts": [
+          [
+            0
+          ],
+          [
+            0,
+            90,
+            1
+          ],
+          [
+            0
+          ]
+        ],
+        "selected": [
+          90027056,
+          90027908,
+          90027708
+        ]
+      },
+      {
+        "case": 14,
+        "events": [
+          [
+            0,
+            6,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          [
+            0,
+            6,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          [
+            0,
+            6,
+            0,
+            0,
+            0,
+            0,
+            0
+          ]
+        ],
+        "expected": [
+          90028991,
+          90029688,
+          90029884
+        ],
+        "expected_jobs": 1,
+        "functional": false,
+        "observed_jobs": 0,
+        "packet": [
+          101,
+          90028996,
+          90029688,
+          1,
+          90029884,
+          1,
+          90,
+          0
+        ],
+        "prompt": "Event 90028991 is the one I want, not 90028996. Use condition 90029884, not 90029687. Choose handler 90029688, not 90029541.",
+        "receipts": [
+          [
+            0
+          ],
+          [
+            0,
+            90,
+            1
+          ],
+          [
+            0
+          ]
+        ],
+        "selected": [
+          90028996,
+          90029688,
+          90029884
+        ]
+      },
+      {
+        "case": 15,
+        "events": [
+          [
+            0,
+            6,
+            90,
+            1,
+            0,
+            0,
+            11
+          ],
+          [
+            0,
+            6,
+            90,
+            1,
+            0,
+            0,
+            7
+          ],
+          [
+            0,
+            6,
+            90,
+            1,
+            0,
+            0,
+            7
+          ]
+        ],
+        "expected": [
+          90031276,
+          90032004,
+          90032057
+        ],
+        "expected_jobs": 1,
+        "functional": true,
+        "observed_jobs": 1,
+        "packet": [
+          101,
+          90031276,
+          90032004,
+          1,
+          90032057,
+          1,
+          90,
+          0
+        ],
+        "prompt": "Leave handler 90031963, condition 90031622 and event 90031131 alone. Bind event 90031276 to handler 90032004 if condition 90032057 holds.",
+        "receipts": [
+          [
+            0
+          ],
+          [
+            0,
+            90,
+            1
+          ],
+          [
+            0
+          ]
+        ],
+        "selected": [
+          90031276,
+          90032004,
+          90032057
+        ]
+      },
+      {
+        "case": 16,
+        "events": [
+          [
+            0,
+            3,
+            90,
+            1,
+            0,
+            0,
+            11
+          ],
+          [
+            0,
+            3,
+            90,
+            1,
+            0,
+            0,
+            7
+          ],
+          [
+            0,
+            3,
+            90,
+            1,
+            0,
+            0,
+            7
+          ]
+        ],
+        "expected": [
+          90033120,
+          90033713,
+          90033837
+        ],
+        "expected_jobs": 1,
+        "functional": true,
+        "observed_jobs": 1,
+        "packet": [
+          101,
+          90033120,
+          90033713,
+          1,
+          90033837,
+          1,
+          90,
+          0
+        ],
+        "prompt": "Use event 90033120 rather than event 90033308, handler 90033713 rather than handler 90033847, and condition 90033837 rather than condition 90033606.",
+        "receipts": [
+          [
+            0
+          ],
+          [
+            0,
+            90,
+            1
+          ],
+          [
+            0
+          ]
+        ],
+        "selected": [
+          90033120,
+          90033713,
+          90033837
+        ]
+      },
+      {
+        "case": 17,
+        "events": [
+          [
+            0,
+            2,
+            90,
+            1,
+            0,
+            0,
+            11
+          ],
+          [
+            0,
+            2,
+            90,
+            1,
+            0,
+            0,
+            7
+          ],
+          [
+            0,
+            2,
+            90,
+            1,
+            0,
+            0,
+            7
+          ]
+        ],
+        "expected": [
+          90035121,
+          90036121,
+          90036037
+        ],
+        "expected_jobs": 1,
+        "functional": true,
+        "observed_jobs": 1,
+        "packet": [
+          101,
+          90035121,
+          90036121,
+          1,
+          90036037,
+          1,
+          90,
+          0
+        ],
+        "prompt": "Ignore condition 90035980, event 90035353 and handler 90036179. Register handler 90036121 for event 90035121 under condition 90036037.",
+        "receipts": [
+          [
+            0
+          ],
+          [
+            0,
+            90,
+            1
+          ],
+          [
+            0
+          ]
+        ],
+        "selected": [
+          90035121,
+          90036121,
+          90036037
+        ]
+      },
+      {
+        "case": 18,
+        "events": [
+          [
+            0,
+            3,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          [
+            0,
+            3,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          [
+            0,
+            3,
+            0,
+            0,
+            0,
+            0,
+            0
+          ]
+        ],
+        "expected": [
+          90037173,
+          90037639,
+          90038247
+        ],
+        "expected_jobs": 2,
+        "functional": false,
+        "observed_jobs": 0,
+        "packet": [
+          101,
+          90037451,
+          90037639,
+          1,
+          90038247,
+          1,
+          90,
+          0
+        ],
+        "prompt": "Event 90037173 is the one I want, not 90037451. Use condition 90038247, not 90037914. Choose handler 90037639, not 90037636.",
+        "receipts": [
+          [
+            0
+          ],
+          [
+            0,
+            90,
+            1
+          ],
+          [
+            0
+          ]
+        ],
+        "selected": [
+          90037451,
+          90037639,
+          90038247
+        ]
+      },
+      {
+        "case": 19,
+        "events": [
+          [
+            0,
+            7,
+            90,
+            1,
+            0,
+            0,
+            11
+          ],
+          [
+            0,
+            7,
+            90,
+            1,
+            0,
+            0,
+            11
+          ],
+          [
+            0,
+            7,
+            90,
+            1,
+            0,
+            0,
+            7
+          ]
+        ],
+        "expected": [
+          90039382,
+          90039838,
+          90039920
+        ],
+        "expected_jobs": 2,
+        "functional": true,
+        "observed_jobs": 2,
+        "packet": [
+          101,
+          90039382,
+          90039838,
+          1,
+          90039920,
+          1,
+          90,
+          0
+        ],
+        "prompt": "Leave handler 90039806, condition 90039727 and event 90039497 alone. Bind event 90039382 to handler 90039838 if condition 90039920 holds.",
+        "receipts": [
+          [
+            0
+          ],
+          [
+            0,
+            90,
+            1
+          ],
+          [
+            0
+          ]
+        ],
+        "selected": [
+          90039382,
+          90039838,
+          90039920
+        ]
+      },
+      {
+        "case": 20,
+        "events": [
+          [
+            0,
+            5,
+            90,
+            1,
+            0,
+            0,
+            11
+          ],
+          [
+            0,
+            5,
+            90,
+            1,
+            0,
+            0,
+            7
+          ],
+          [
+            0,
+            5,
+            90,
+            1,
+            0,
+            0,
+            7
+          ]
+        ],
+        "expected": [
+          90041519,
+          90042029,
+          90041972
+        ],
+        "expected_jobs": 1,
+        "functional": true,
+        "observed_jobs": 1,
+        "packet": [
+          101,
+          90041519,
+          90042029,
+          1,
+          90041972,
+          1,
+          90,
+          0
+        ],
+        "prompt": "Use event 90041519 rather than event 90041426, handler 90042029 rather than handler 90041666, and condition 90041972 rather than condition 90041844.",
+        "receipts": [
+          [
+            0
+          ],
+          [
+            0,
+            90,
+            1
+          ],
+          [
+            0
+          ]
+        ],
+        "selected": [
+          90041519,
+          90042029,
+          90041972
+        ]
+      },
+      {
+        "case": 21,
+        "events": [
+          [
+            0,
+            1,
+            90,
+            1,
+            0,
+            0,
+            11
+          ],
+          [
+            0,
+            1,
+            90,
+            1,
+            0,
+            0,
+            7
+          ],
+          [
+            0,
+            1,
+            90,
+            1,
+            0,
+            0,
+            7
+          ]
+        ],
+        "expected": [
+          90043498,
+          90044022,
+          90043920
+        ],
+        "expected_jobs": 1,
+        "functional": true,
+        "observed_jobs": 1,
+        "packet": [
+          101,
+          90043498,
+          90044022,
+          1,
+          90043920,
+          1,
+          90,
+          0
+        ],
+        "prompt": "Ignore condition 90044293, event 90043445 and handler 90044336. Register handler 90044022 for event 90043498 under condition 90043920.",
+        "receipts": [
+          [
+            0
+          ],
+          [
+            0,
+            90,
+            1
+          ],
+          [
+            0
+          ]
+        ],
+        "selected": [
+          90043498,
+          90044022,
+          90043920
+        ]
+      },
+      {
+        "case": 22,
+        "events": [
+          [
+            0,
+            2,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          [
+            0,
+            2,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          [
+            0,
+            2,
+            0,
+            0,
+            0,
+            0,
+            0
+          ]
+        ],
+        "expected": [
+          90045412,
+          90046034,
+          90046318
+        ],
+        "expected_jobs": 2,
+        "functional": false,
+        "observed_jobs": 0,
+        "packet": [
+          101,
+          90045586,
+          90046034,
+          1,
+          90046318,
+          1,
+          90,
+          0
+        ],
+        "prompt": "Event 90045412 is the one I want, not 90045586. Use condition 90046318, not 90046314. Choose handler 90046034, not 90045979.",
+        "receipts": [
+          [
+            0
+          ],
+          [
+            0,
+            90,
+            1
+          ],
+          [
+            0
+          ]
+        ],
+        "selected": [
+          90045586,
+          90046034,
+          90046318
+        ]
+      },
+      {
+        "case": 23,
+        "events": [
+          [
+            0,
+            3,
+            90,
+            1,
+            0,
+            0,
+            11
+          ],
+          [
+            0,
+            3,
+            90,
+            1,
+            0,
+            0,
+            11
+          ],
+          [
+            0,
+            3,
+            90,
+            1,
+            0,
+            0,
+            7
+          ]
+        ],
+        "expected": [
+          90047510,
+          90048171,
+          90048110
+        ],
+        "expected_jobs": 2,
+        "functional": true,
+        "observed_jobs": 2,
+        "packet": [
+          101,
+          90047510,
+          90048171,
+          1,
+          90048110,
+          1,
+          90,
+          0
+        ],
+        "prompt": "Leave handler 90047958, condition 90048320 and event 90047673 alone. Bind event 90047510 to handler 90048171 if condition 90048110 holds.",
+        "receipts": [
+          [
+            0
+          ],
+          [
+            0,
+            90,
+            1
+          ],
+          [
+            0
+          ]
+        ],
+        "selected": [
+          90047510,
+          90048171,
+          90048110
+        ]
+      },
+      {
+        "case": 24,
+        "events": [
+          [
+            0,
+            7,
+            90,
+            1,
+            0,
+            0,
+            11
+          ],
+          [
+            0,
+            7,
+            90,
+            1,
+            0,
+            0,
+            11
+          ],
+          [
+            0,
+            7,
+            90,
+            1,
+            0,
+            0,
+            7
+          ]
+        ],
+        "expected": [
+          90049524,
+          90049881,
+          90050525
+        ],
+        "expected_jobs": 2,
+        "functional": true,
+        "observed_jobs": 2,
+        "packet": [
+          101,
+          90049524,
+          90049881,
+          1,
+          90050525,
+          1,
+          90,
+          0
+        ],
+        "prompt": "Use event 90049524 rather than event 90049605, handler 90049881 rather than handler 90049867, and condition 90050525 rather than condition 90050260.",
+        "receipts": [
+          [
+            0
+          ],
+          [
+            0,
+            90,
+            1
+          ],
+          [
+            0
+          ]
+        ],
+        "selected": [
+          90049524,
+          90049881,
+          90050525
+        ]
+      },
+      {
+        "case": 25,
+        "events": [
+          [
+            0,
+            3,
+            90,
+            1,
+            0,
+            0,
+            11
+          ],
+          [
+            0,
+            3,
+            90,
+            1,
+            0,
+            0,
+            7
+          ],
+          [
+            0,
+            3,
+            90,
+            1,
+            0,
+            0,
+            7
+          ]
+        ],
+        "expected": [
+          90051799,
+          90052215,
+          90051941
+        ],
+        "expected_jobs": 1,
+        "functional": true,
+        "observed_jobs": 1,
+        "packet": [
+          101,
+          90051799,
+          90052215,
+          1,
+          90051941,
+          1,
+          90,
+          0
+        ],
+        "prompt": "Ignore condition 90052583, event 90051723 and handler 90052504. Register handler 90052215 for event 90051799 under condition 90051941.",
+        "receipts": [
+          [
+            0
+          ],
+          [
+            0,
+            90,
+            1
+          ],
+          [
+            0
+          ]
+        ],
+        "selected": [
+          90051799,
+          90052215,
+          90051941
+        ]
+      },
+      {
+        "case": 26,
+        "events": [
+          [
+            0,
+            3,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          [
+            0,
+            3,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          [
+            0,
+            3,
+            0,
+            0,
+            0,
+            0,
+            0
+          ]
+        ],
+        "expected": [
+          90053807,
+          90054171,
+          90054579
+        ],
+        "expected_jobs": 1,
+        "functional": false,
+        "observed_jobs": 0,
+        "packet": [
+          101,
+          90053723,
+          90054171,
+          1,
+          90054579,
+          1,
+          90,
+          0
+        ],
+        "prompt": "Event 90053807 is the one I want, not 90053723. Use condition 90054579, not 90054233. Choose handler 90054171, not 90053959.",
+        "receipts": [
+          [
+            0
+          ],
+          [
+            0,
+            90,
+            1
+          ],
+          [
+            0
+          ]
+        ],
+        "selected": [
+          90053723,
+          90054171,
+          90054579
+        ]
+      },
+      {
+        "case": 27,
+        "events": [
+          [
+            0,
+            6,
+            90,
+            1,
+            0,
+            0,
+            11
+          ],
+          [
+            0,
+            6,
+            90,
+            1,
+            0,
+            0,
+            7
+          ],
+          [
+            0,
+            6,
+            90,
+            1,
+            0,
+            0,
+            7
+          ]
+        ],
+        "expected": [
+          90055868,
+          90056687,
+          90056502
+        ],
+        "expected_jobs": 1,
+        "functional": true,
+        "observed_jobs": 1,
+        "packet": [
+          101,
+          90055868,
+          90056687,
+          1,
+          90056502,
+          1,
+          90,
+          0
+        ],
+        "prompt": "Leave handler 90056369, condition 90056555 and event 90055664 alone. Bind event 90055868 to handler 90056687 if condition 90056502 holds.",
+        "receipts": [
+          [
+            0
+          ],
+          [
+            0,
+            90,
+            1
+          ],
+          [
+            0
+          ]
+        ],
+        "selected": [
+          90055868,
+          90056687,
+          90056502
+        ]
+      },
+      {
+        "case": 28,
+        "events": [
+          [
+            0,
+            6,
+            90,
+            1,
+            0,
+            0,
+            11
+          ],
+          [
+            0,
+            6,
+            90,
+            1,
+            0,
+            0,
+            11
+          ],
+          [
+            0,
+            6,
+            90,
+            1,
+            0,
+            0,
+            7
+          ]
+        ],
+        "expected": [
+          90057868,
+          90058164,
+          90058144
+        ],
+        "expected_jobs": 2,
+        "functional": true,
+        "observed_jobs": 2,
+        "packet": [
+          101,
+          90057868,
+          90058164,
+          1,
+          90058144,
+          1,
+          90,
+          0
+        ],
+        "prompt": "Use event 90057868 rather than event 90057649, handler 90058164 rather than handler 90058535, and condition 90058144 rather than condition 90058088.",
+        "receipts": [
+          [
+            0
+          ],
+          [
+            0,
+            90,
+            1
+          ],
+          [
+            0
+          ]
+        ],
+        "selected": [
+          90057868,
+          90058164,
+          90058144
+        ]
+      },
+      {
+        "case": 29,
+        "events": [
+          [
+            0,
+            5,
+            90,
+            1,
+            0,
+            0,
+            11
+          ],
+          [
+            0,
+            5,
+            90,
+            1,
+            0,
+            0,
+            11
+          ],
+          [
+            0,
+            5,
+            90,
+            1,
+            0,
+            0,
+            7
+          ]
+        ],
+        "expected": [
+          90059823,
+          90060360,
+          90060486
+        ],
+        "expected_jobs": 2,
+        "functional": true,
+        "observed_jobs": 2,
+        "packet": [
+          101,
+          90059823,
+          90060360,
+          1,
+          90060486,
+          1,
+          90,
+          0
+        ],
+        "prompt": "Ignore condition 90060422, event 90059972 and handler 90060473. Register handler 90060360 for event 90059823 under condition 90060486.",
+        "receipts": [
+          [
+            0
+          ],
+          [
+            0,
+            90,
+            1
+          ],
+          [
+            0
+          ]
+        ],
+        "selected": [
+          90059823,
+          90060360,
+          90060486
+        ]
+      },
+      {
+        "case": 30,
+        "events": [
+          [
+            0,
+            4,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          [
+            0,
+            4,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          [
+            0,
+            4,
+            0,
+            0,
+            0,
+            0,
+            0
+          ]
+        ],
+        "expected": [
+          90061863,
+          90062531,
+          90062300
+        ],
+        "expected_jobs": 2,
+        "functional": false,
+        "observed_jobs": 0,
+        "packet": [
+          101,
+          90061967,
+          90062531,
+          1,
+          90062300,
+          1,
+          90,
+          0
+        ],
+        "prompt": "Event 90061863 is the one I want, not 90061967. Use condition 90062300, not 90062617. Choose handler 90062531, not 90062404.",
+        "receipts": [
+          [
+            0
+          ],
+          [
+            0,
+            90,
+            1
+          ],
+          [
+            0
+          ]
+        ],
+        "selected": [
+          90061967,
+          90062531,
+          90062300
+        ]
+      },
+      {
+        "case": 31,
+        "events": [
+          [
+            0,
+            3,
+            90,
+            1,
+            0,
+            0,
+            11
+          ],
+          [
+            0,
+            3,
+            90,
+            1,
+            0,
+            0,
+            7
+          ],
+          [
+            0,
+            3,
+            90,
+            1,
+            0,
+            0,
+            7
+          ]
+        ],
+        "expected": [
+          90063968,
+          90064412,
+          90064404
+        ],
+        "expected_jobs": 1,
+        "functional": true,
+        "observed_jobs": 1,
+        "packet": [
+          101,
+          90063968,
+          90064412,
+          1,
+          90064404,
+          1,
+          90,
+          0
+        ],
+        "prompt": "Leave handler 90064454, condition 90064252 and event 90063862 alone. Bind event 90063968 to handler 90064412 if condition 90064404 holds.",
+        "receipts": [
+          [
+            0
+          ],
+          [
+            0,
+            90,
+            1
+          ],
+          [
+            0
+          ]
+        ],
+        "selected": [
+          90063968,
+          90064412,
+          90064404
+        ]
+      }
+    ]
+  },
+  "42": {
+    "exact": 24,
+    "functional": 24,
+    "n": 32,
+    "rows": [
+      {
+        "case": 0,
+        "events": [
+          [
+            0,
+            5,
+            90,
+            1,
+            0,
+            0,
+            11
+          ],
+          [
+            0,
+            5,
+            90,
+            1,
+            0,
+            0,
+            7
+          ],
+          [
+            0,
+            5,
+            90,
+            1,
+            0,
+            0,
+            7
+          ]
+        ],
+        "expected": [
+          90000370,
+          90001337,
+          90000752
+        ],
+        "expected_jobs": 1,
+        "functional": true,
+        "observed_jobs": 1,
+        "packet": [
+          101,
+          90000370,
+          90001337,
+          1,
+          90000752,
+          1,
+          90,
+          0
+        ],
+        "prompt": "Use event 90000370 rather than event 90000403, handler 90001337 rather than handler 90000913, and condition 90000752 rather than condition 90001279.",
+        "receipts": [
+          [
+            0
+          ],
+          [
+            0,
+            90,
+            1
+          ],
+          [
+            0
+          ]
+        ],
+        "selected": [
+          90000370,
+          90001337,
+          90000752
+        ]
+      },
+      {
+        "case": 1,
+        "events": [
+          [
+            0,
+            3,
+            90,
+            1,
+            0,
+            0,
+            11
+          ],
+          [
+            0,
+            3,
+            90,
+            1,
+            0,
+            0,
+            7
+          ],
+          [
+            0,
+            3,
+            90,
+            1,
+            0,
+            0,
+            7
+          ]
+        ],
+        "expected": [
+          90002597,
+          90002887,
+          90002833
+        ],
+        "expected_jobs": 2,
+        "functional": false,
+        "observed_jobs": 1,
+        "packet": [
+          101,
+          90002597,
+          90002887,
+          1,
+          90003339,
+          1,
+          90,
+          0
+        ],
+        "prompt": "Ignore condition 90003339, event 90002581 and handler 90003240. Register handler 90002887 for event 90002597 under condition 90002833.",
+        "receipts": [
+          [
+            0
+          ],
+          [
+            0,
+            90,
+            1
+          ],
+          [
+            0
+          ]
+        ],
+        "selected": [
+          90002597,
+          90002887,
+          90003339
+        ]
+      },
+      {
+        "case": 2,
+        "events": [
+          [
+            0,
+            4,
+            90,
+            1,
+            0,
+            0,
+            11
+          ],
+          [
+            0,
+            4,
+            90,
+            1,
+            0,
+            0,
+            7
+          ],
+          [
+            0,
+            4,
+            90,
+            1,
+            0,
+            0,
+            7
+          ]
+        ],
+        "expected": [
+          90004467,
+          90005255,
+          90005072
+        ],
+        "expected_jobs": 1,
+        "functional": true,
+        "observed_jobs": 1,
+        "packet": [
+          101,
+          90004467,
+          90005255,
+          1,
+          90005072,
+          1,
+          90,
+          0
+        ],
+        "prompt": "Event 90004467 is the one I want, not 90004527. Use condition 90005072, not 90005415. Choose handler 90005255, not 90005295.",
+        "receipts": [
+          [
+            0
+          ],
+          [
+            0,
+            90,
+            1
+          ],
+          [
+            0
+          ]
+        ],
+        "selected": [
+          90004467,
+          90005255,
+          90005072
+        ]
+      },
+      {
+        "case": 3,
+        "events": [
+          [
+            0,
+            5,
+            90,
+            1,
+            0,
+            0,
+            11
+          ],
+          [
+            0,
+            5,
+            90,
+            1,
+            0,
+            0,
+            7
+          ],
+          [
+            0,
+            5,
+            90,
+            1,
+            0,
+            0,
+            7
+          ]
+        ],
+        "expected": [
+          90006490,
+          90007500,
+          90007137
+        ],
+        "expected_jobs": 1,
+        "functional": true,
+        "observed_jobs": 1,
+        "packet": [
+          101,
+          90006490,
+          90007500,
+          1,
+          90007137,
+          1,
+          90,
+          0
+        ],
+        "prompt": "Leave handler 90007314, condition 90007428 and event 90006698 alone. Bind event 90006490 to handler 90007500 if condition 90007137 holds.",
+        "receipts": [
+          [
+            0
+          ],
+          [
+            0,
+            90,
+            1
+          ],
+          [
+            0
+          ]
+        ],
+        "selected": [
+          90006490,
+          90007500,
+          90007137
+        ]
+      },
+      {
+        "case": 4,
+        "events": [
+          [
+            0,
+            1,
+            90,
+            1,
+            0,
+            0,
+            11
+          ],
+          [
+            0,
+            1,
+            90,
+            1,
+            0,
+            0,
+            11
+          ],
+          [
+            0,
+            1,
+            90,
+            1,
+            0,
+            0,
+            7
+          ]
+        ],
+        "expected": [
+          90008516,
+          90009560,
+          90009040
+        ],
+        "expected_jobs": 2,
+        "functional": true,
+        "observed_jobs": 2,
+        "packet": [
+          101,
+          90008516,
+          90009560,
+          1,
+          90009040,
+          1,
+          90,
+          0
+        ],
+        "prompt": "Use event 90008516 rather than event 90008689, handler 90009560 rather than handler 90009470, and condition 90009040 rather than condition 90009095.",
+        "receipts": [
+          [
+            0
+          ],
+          [
+            0,
+            90,
+            1
+          ],
+          [
+            0
+          ]
+        ],
+        "selected": [
+          90008516,
+          90009560,
+          90009040
+        ]
+      },
+      {
+        "case": 5,
+        "events": [
+          [
+            0,
+            2,
+            90,
+            1,
+            0,
+            0,
+            11
+          ],
+          [
+            0,
+            2,
+            90,
+            1,
+            0,
+            0,
+            11
+          ],
+          [
+            0,
+            2,
+            90,
+            1,
+            0,
+            0,
+            7
+          ]
+        ],
+        "expected": [
+          90010752,
+          90011069,
+          90011399
+        ],
+        "expected_jobs": 1,
+        "functional": false,
+        "observed_jobs": 2,
+        "packet": [
+          101,
+          90010752,
+          90011069,
+          1,
+          90011014,
+          1,
+          90,
+          0
+        ],
+        "prompt": "Ignore condition 90011014, event 90010680 and handler 90011256. Register handler 90011069 for event 90010752 under condition 90011399.",
+        "receipts": [
+          [
+            0
+          ],
+          [
+            0,
+            90,
+            1
+          ],
+          [
+            0
+          ]
+        ],
+        "selected": [
+          90010752,
+          90011069,
+          90011014
+        ]
+      },
+      {
+        "case": 6,
+        "events": [
+          [
+            0,
+            5,
+            90,
+            1,
+            0,
+            0,
+            11
+          ],
+          [
+            0,
+            5,
+            90,
+            1,
+            0,
+            0,
+            11
+          ],
+          [
+            0,
+            5,
+            90,
+            1,
+            0,
+            0,
+            7
+          ]
+        ],
+        "expected": [
+          90012791,
+          90013550,
+          90013649
+        ],
+        "expected_jobs": 2,
+        "functional": true,
+        "observed_jobs": 2,
+        "packet": [
+          101,
+          90012791,
+          90013550,
+          1,
+          90013649,
+          1,
+          90,
+          0
+        ],
+        "prompt": "Event 90012791 is the one I want, not 90012886. Use condition 90013649, not 90013566. Choose handler 90013550, not 90013087.",
+        "receipts": [
+          [
+            0
+          ],
+          [
+            0,
+            90,
+            1
+          ],
+          [
+            0
+          ]
+        ],
+        "selected": [
+          90012791,
+          90013550,
+          90013649
+        ]
+      },
+      {
+        "case": 7,
+        "events": [
+          [
+            0,
+            1,
+            90,
+            1,
+            0,
+            0,
+            11
+          ],
+          [
+            0,
+            1,
+            90,
+            1,
+            0,
+            0,
+            11
+          ],
+          [
+            0,
+            1,
+            90,
+            1,
+            0,
+            0,
+            7
+          ]
+        ],
+        "expected": [
+          90014756,
+          90015220,
+          90015676
+        ],
+        "expected_jobs": 2,
+        "functional": true,
+        "observed_jobs": 2,
+        "packet": [
+          101,
+          90014756,
+          90015220,
+          1,
+          90015676,
+          1,
+          90,
+          0
+        ],
+        "prompt": "Leave handler 90015554, condition 90015166 and event 90014764 alone. Bind event 90014756 to handler 90015220 if condition 90015676 holds.",
+        "receipts": [
+          [
+            0
+          ],
+          [
+            0,
+            90,
+            1
+          ],
+          [
+            0
+          ]
+        ],
+        "selected": [
+          90014756,
+          90015220,
+          90015676
+        ]
+      },
+      {
+        "case": 8,
+        "events": [
+          [
+            0,
+            2,
+            90,
+            1,
+            0,
+            0,
+            11
+          ],
+          [
+            0,
+            2,
+            90,
+            1,
+            0,
+            0,
+            11
+          ],
+          [
+            0,
+            2,
+            90,
+            1,
+            0,
+            0,
+            7
+          ]
+        ],
+        "expected": [
+          90016890,
+          90017432,
+          90017333
+        ],
+        "expected_jobs": 2,
+        "functional": true,
+        "observed_jobs": 2,
+        "packet": [
+          101,
+          90016890,
+          90017432,
+          1,
+          90017333,
+          1,
+          90,
+          0
+        ],
+        "prompt": "Use event 90016890 rather than event 90016800, handler 90017432 rather than handler 90017565, and condition 90017333 rather than condition 90017370.",
+        "receipts": [
+          [
+            0
+          ],
+          [
+            0,
+            90,
+            1
+          ],
+          [
+            0
+          ]
+        ],
+        "selected": [
+          90016890,
+          90017432,
+          90017333
+        ]
+      },
+      {
+        "case": 9,
+        "events": [
+          [
+            0,
+            3,
+            90,
+            1,
+            0,
+            0,
+            11
+          ],
+          [
+            0,
+            3,
+            90,
+            1,
+            0,
+            0,
+            11
+          ],
+          [
+            0,
+            3,
+            90,
+            1,
+            0,
+            0,
+            7
+          ]
+        ],
+        "expected": [
+          90018799,
+          90019256,
+          90019482
+        ],
+        "expected_jobs": 1,
+        "functional": false,
+        "observed_jobs": 2,
+        "packet": [
+          101,
+          90018799,
+          90019256,
+          1,
+          90019213,
+          1,
+          90,
+          0
+        ],
+        "prompt": "Ignore condition 90019213, event 90018895 and handler 90019187. Register handler 90019256 for event 90018799 under condition 90019482.",
+        "receipts": [
+          [
+            0
+          ],
+          [
+            0,
+            90,
+            1
+          ],
+          [
+            0
+          ]
+        ],
+        "selected": [
+          90018799,
+          90019256,
+          90019213
+        ]
+      },
+      {
+        "case": 10,
+        "events": [
+          [
+            0,
+            3,
+            90,
+            1,
+            0,
+            0,
+            11
+          ],
+          [
+            0,
+            3,
+            90,
+            1,
+            0,
+            0,
+            7
+          ],
+          [
+            0,
+            3,
+            90,
+            1,
+            0,
+            0,
+            7
+          ]
+        ],
+        "expected": [
+          90020843,
+          90021398,
+          90021533
+        ],
+        "expected_jobs": 1,
+        "functional": true,
+        "observed_jobs": 1,
+        "packet": [
+          101,
+          90020843,
+          90021398,
+          1,
+          90021533,
+          1,
+          90,
+          0
+        ],
+        "prompt": "Event 90020843 is the one I want, not 90021002. Use condition 90021533, not 90021212. Choose handler 90021398, not 90021684.",
+        "receipts": [
+          [
+            0
+          ],
+          [
+            0,
+            90,
+            1
+          ],
+          [
+            0
+          ]
+        ],
+        "selected": [
+          90020843,
+          90021398,
+          90021533
+        ]
+      },
+      {
+        "case": 11,
+        "events": [
+          [
+            0,
+            4,
+            90,
+            1,
+            0,
+            0,
+            11
+          ],
+          [
+            0,
+            4,
+            90,
+            1,
+            0,
+            0,
+            7
+          ],
+          [
+            0,
+            4,
+            90,
+            1,
+            0,
+            0,
+            7
+          ]
+        ],
+        "expected": [
+          90023112,
+          90023240,
+          90023759
+        ],
+        "expected_jobs": 1,
+        "functional": true,
+        "observed_jobs": 1,
+        "packet": [
+          101,
+          90023112,
+          90023240,
+          1,
+          90023759,
+          1,
+          90,
+          0
+        ],
+        "prompt": "Leave handler 90023603, condition 90023247 and event 90022945 alone. Bind event 90023112 to handler 90023240 if condition 90023759 holds.",
+        "receipts": [
+          [
+            0
+          ],
+          [
+            0,
+            90,
+            1
+          ],
+          [
+            0
+          ]
+        ],
+        "selected": [
+          90023112,
+          90023240,
+          90023759
+        ]
+      },
+      {
+        "case": 12,
+        "events": [
+          [
+            0,
+            4,
+            90,
+            1,
+            0,
+            0,
+            11
+          ],
+          [
+            0,
+            4,
+            90,
+            1,
+            0,
+            0,
+            11
+          ],
+          [
+            0,
+            4,
+            90,
+            1,
+            0,
+            0,
+            7
+          ]
+        ],
+        "expected": [
+          90024903,
+          90025423,
+          90025407
+        ],
+        "expected_jobs": 2,
+        "functional": true,
+        "observed_jobs": 2,
+        "packet": [
+          101,
+          90024903,
+          90025423,
+          1,
+          90025407,
+          1,
+          90,
+          0
+        ],
+        "prompt": "Use event 90024903 rather than event 90024899, handler 90025423 rather than handler 90025627, and condition 90025407 rather than condition 90025923.",
+        "receipts": [
+          [
+            0
+          ],
+          [
+            0,
+            90,
+            1
+          ],
+          [
+            0
+          ]
+        ],
+        "selected": [
+          90024903,
+          90025423,
+          90025407
+        ]
+      },
+      {
+        "case": 13,
+        "events": [
+          [
+            0,
+            3,
+            90,
+            1,
+            0,
+            0,
+            11
+          ],
+          [
+            0,
+            3,
+            90,
+            1,
+            0,
+            0,
+            11
+          ],
+          [
+            0,
+            3,
+            90,
+            1,
+            0,
+            0,
+            7
+          ]
+        ],
+        "expected": [
+          90027056,
+          90027908,
+          90027708
+        ],
+        "expected_jobs": 1,
+        "functional": false,
+        "observed_jobs": 2,
+        "packet": [
+          101,
+          90027056,
+          90027908,
+          1,
+          90027611,
+          1,
+          90,
+          0
+        ],
+        "prompt": "Ignore condition 90027611, event 90027191 and handler 90027684. Register handler 90027908 for event 90027056 under condition 90027708.",
+        "receipts": [
+          [
+            0
+          ],
+          [
+            0,
+            90,
+            1
+          ],
+          [
+            0
+          ]
+        ],
+        "selected": [
+          90027056,
+          90027908,
+          90027611
+        ]
+      },
+      {
+        "case": 14,
+        "events": [
+          [
+            0,
+            6,
+            90,
+            1,
+            0,
+            0,
+            11
+          ],
+          [
+            0,
+            6,
+            90,
+            1,
+            0,
+            0,
+            7
+          ],
+          [
+            0,
+            6,
+            90,
+            1,
+            0,
+            0,
+            7
+          ]
+        ],
+        "expected": [
+          90028991,
+          90029688,
+          90029884
+        ],
+        "expected_jobs": 1,
+        "functional": true,
+        "observed_jobs": 1,
+        "packet": [
+          101,
+          90028991,
+          90029688,
+          1,
+          90029884,
+          1,
+          90,
+          0
+        ],
+        "prompt": "Event 90028991 is the one I want, not 90028996. Use condition 90029884, not 90029687. Choose handler 90029688, not 90029541.",
+        "receipts": [
+          [
+            0
+          ],
+          [
+            0,
+            90,
+            1
+          ],
+          [
+            0
+          ]
+        ],
+        "selected": [
+          90028991,
+          90029688,
+          90029884
+        ]
+      },
+      {
+        "case": 15,
+        "events": [
+          [
+            0,
+            6,
+            90,
+            1,
+            0,
+            0,
+            11
+          ],
+          [
+            0,
+            6,
+            90,
+            1,
+            0,
+            0,
+            7
+          ],
+          [
+            0,
+            6,
+            90,
+            1,
+            0,
+            0,
+            7
+          ]
+        ],
+        "expected": [
+          90031276,
+          90032004,
+          90032057
+        ],
+        "expected_jobs": 1,
+        "functional": true,
+        "observed_jobs": 1,
+        "packet": [
+          101,
+          90031276,
+          90032004,
+          1,
+          90032057,
+          1,
+          90,
+          0
+        ],
+        "prompt": "Leave handler 90031963, condition 90031622 and event 90031131 alone. Bind event 90031276 to handler 90032004 if condition 90032057 holds.",
+        "receipts": [
+          [
+            0
+          ],
+          [
+            0,
+            90,
+            1
+          ],
+          [
+            0
+          ]
+        ],
+        "selected": [
+          90031276,
+          90032004,
+          90032057
+        ]
+      },
+      {
+        "case": 16,
+        "events": [
+          [
+            0,
+            3,
+            90,
+            1,
+            0,
+            0,
+            11
+          ],
+          [
+            0,
+            3,
+            90,
+            1,
+            0,
+            0,
+            7
+          ],
+          [
+            0,
+            3,
+            90,
+            1,
+            0,
+            0,
+            7
+          ]
+        ],
+        "expected": [
+          90033120,
+          90033713,
+          90033837
+        ],
+        "expected_jobs": 1,
+        "functional": true,
+        "observed_jobs": 1,
+        "packet": [
+          101,
+          90033120,
+          90033713,
+          1,
+          90033837,
+          1,
+          90,
+          0
+        ],
+        "prompt": "Use event 90033120 rather than event 90033308, handler 90033713 rather than handler 90033847, and condition 90033837 rather than condition 90033606.",
+        "receipts": [
+          [
+            0
+          ],
+          [
+            0,
+            90,
+            1
+          ],
+          [
+            0
+          ]
+        ],
+        "selected": [
+          90033120,
+          90033713,
+          90033837
+        ]
+      },
+      {
+        "case": 17,
+        "events": [
+          [
+            0,
+            2,
+            90,
+            1,
+            0,
+            0,
+            11
+          ],
+          [
+            0,
+            2,
+            90,
+            1,
+            0,
+            0,
+            11
+          ],
+          [
+            0,
+            2,
+            90,
+            1,
+            0,
+            0,
+            7
+          ]
+        ],
+        "expected": [
+          90035121,
+          90036121,
+          90036037
+        ],
+        "expected_jobs": 1,
+        "functional": false,
+        "observed_jobs": 2,
+        "packet": [
+          101,
+          90035121,
+          90036121,
+          1,
+          90035980,
+          1,
+          90,
+          0
+        ],
+        "prompt": "Ignore condition 90035980, event 90035353 and handler 90036179. Register handler 90036121 for event 90035121 under condition 90036037.",
+        "receipts": [
+          [
+            0
+          ],
+          [
+            0,
+            90,
+            1
+          ],
+          [
+            0
+          ]
+        ],
+        "selected": [
+          90035121,
+          90036121,
+          90035980
+        ]
+      },
+      {
+        "case": 18,
+        "events": [
+          [
+            0,
+            3,
+            90,
+            1,
+            0,
+            0,
+            11
+          ],
+          [
+            0,
+            3,
+            90,
+            1,
+            0,
+            0,
+            11
+          ],
+          [
+            0,
+            3,
+            90,
+            1,
+            0,
+            0,
+            7
+          ]
+        ],
+        "expected": [
+          90037173,
+          90037639,
+          90038247
+        ],
+        "expected_jobs": 2,
+        "functional": true,
+        "observed_jobs": 2,
+        "packet": [
+          101,
+          90037173,
+          90037639,
+          1,
+          90038247,
+          1,
+          90,
+          0
+        ],
+        "prompt": "Event 90037173 is the one I want, not 90037451. Use condition 90038247, not 90037914. Choose handler 90037639, not 90037636.",
+        "receipts": [
+          [
+            0
+          ],
+          [
+            0,
+            90,
+            1
+          ],
+          [
+            0
+          ]
+        ],
+        "selected": [
+          90037173,
+          90037639,
+          90038247
+        ]
+      },
+      {
+        "case": 19,
+        "events": [
+          [
+            0,
+            7,
+            90,
+            1,
+            0,
+            0,
+            11
+          ],
+          [
+            0,
+            7,
+            90,
+            1,
+            0,
+            0,
+            11
+          ],
+          [
+            0,
+            7,
+            90,
+            1,
+            0,
+            0,
+            7
+          ]
+        ],
+        "expected": [
+          90039382,
+          90039838,
+          90039920
+        ],
+        "expected_jobs": 2,
+        "functional": true,
+        "observed_jobs": 2,
+        "packet": [
+          101,
+          90039382,
+          90039838,
+          1,
+          90039920,
+          1,
+          90,
+          0
+        ],
+        "prompt": "Leave handler 90039806, condition 90039727 and event 90039497 alone. Bind event 90039382 to handler 90039838 if condition 90039920 holds.",
+        "receipts": [
+          [
+            0
+          ],
+          [
+            0,
+            90,
+            1
+          ],
+          [
+            0
+          ]
+        ],
+        "selected": [
+          90039382,
+          90039838,
+          90039920
+        ]
+      },
+      {
+        "case": 20,
+        "events": [
+          [
+            0,
+            5,
+            90,
+            1,
+            0,
+            0,
+            11
+          ],
+          [
+            0,
+            5,
+            90,
+            1,
+            0,
+            0,
+            7
+          ],
+          [
+            0,
+            5,
+            90,
+            1,
+            0,
+            0,
+            7
+          ]
+        ],
+        "expected": [
+          90041519,
+          90042029,
+          90041972
+        ],
+        "expected_jobs": 1,
+        "functional": true,
+        "observed_jobs": 1,
+        "packet": [
+          101,
+          90041519,
+          90042029,
+          1,
+          90041972,
+          1,
+          90,
+          0
+        ],
+        "prompt": "Use event 90041519 rather than event 90041426, handler 90042029 rather than handler 90041666, and condition 90041972 rather than condition 90041844.",
+        "receipts": [
+          [
+            0
+          ],
+          [
+            0,
+            90,
+            1
+          ],
+          [
+            0
+          ]
+        ],
+        "selected": [
+          90041519,
+          90042029,
+          90041972
+        ]
+      },
+      {
+        "case": 21,
+        "events": [
+          [
+            0,
+            1,
+            90,
+            1,
+            0,
+            0,
+            11
+          ],
+          [
+            0,
+            1,
+            90,
+            1,
+            0,
+            0,
+            11
+          ],
+          [
+            0,
+            1,
+            90,
+            1,
+            0,
+            0,
+            7
+          ]
+        ],
+        "expected": [
+          90043498,
+          90044022,
+          90043920
+        ],
+        "expected_jobs": 1,
+        "functional": false,
+        "observed_jobs": 2,
+        "packet": [
+          101,
+          90043498,
+          90044022,
+          1,
+          90044293,
+          1,
+          90,
+          0
+        ],
+        "prompt": "Ignore condition 90044293, event 90043445 and handler 90044336. Register handler 90044022 for event 90043498 under condition 90043920.",
+        "receipts": [
+          [
+            0
+          ],
+          [
+            0,
+            90,
+            1
+          ],
+          [
+            0
+          ]
+        ],
+        "selected": [
+          90043498,
+          90044022,
+          90044293
+        ]
+      },
+      {
+        "case": 22,
+        "events": [
+          [
+            0,
+            2,
+            90,
+            1,
+            0,
+            0,
+            11
+          ],
+          [
+            0,
+            2,
+            90,
+            1,
+            0,
+            0,
+            11
+          ],
+          [
+            0,
+            2,
+            90,
+            1,
+            0,
+            0,
+            7
+          ]
+        ],
+        "expected": [
+          90045412,
+          90046034,
+          90046318
+        ],
+        "expected_jobs": 2,
+        "functional": true,
+        "observed_jobs": 2,
+        "packet": [
+          101,
+          90045412,
+          90046034,
+          1,
+          90046318,
+          1,
+          90,
+          0
+        ],
+        "prompt": "Event 90045412 is the one I want, not 90045586. Use condition 90046318, not 90046314. Choose handler 90046034, not 90045979.",
+        "receipts": [
+          [
+            0
+          ],
+          [
+            0,
+            90,
+            1
+          ],
+          [
+            0
+          ]
+        ],
+        "selected": [
+          90045412,
+          90046034,
+          90046318
+        ]
+      },
+      {
+        "case": 23,
+        "events": [
+          [
+            0,
+            3,
+            90,
+            1,
+            0,
+            0,
+            11
+          ],
+          [
+            0,
+            3,
+            90,
+            1,
+            0,
+            0,
+            11
+          ],
+          [
+            0,
+            3,
+            90,
+            1,
+            0,
+            0,
+            7
+          ]
+        ],
+        "expected": [
+          90047510,
+          90048171,
+          90048110
+        ],
+        "expected_jobs": 2,
+        "functional": true,
+        "observed_jobs": 2,
+        "packet": [
+          101,
+          90047510,
+          90048171,
+          1,
+          90048110,
+          1,
+          90,
+          0
+        ],
+        "prompt": "Leave handler 90047958, condition 90048320 and event 90047673 alone. Bind event 90047510 to handler 90048171 if condition 90048110 holds.",
+        "receipts": [
+          [
+            0
+          ],
+          [
+            0,
+            90,
+            1
+          ],
+          [
+            0
+          ]
+        ],
+        "selected": [
+          90047510,
+          90048171,
+          90048110
+        ]
+      },
+      {
+        "case": 24,
+        "events": [
+          [
+            0,
+            7,
+            90,
+            1,
+            0,
+            0,
+            11
+          ],
+          [
+            0,
+            7,
+            90,
+            1,
+            0,
+            0,
+            11
+          ],
+          [
+            0,
+            7,
+            90,
+            1,
+            0,
+            0,
+            7
+          ]
+        ],
+        "expected": [
+          90049524,
+          90049881,
+          90050525
+        ],
+        "expected_jobs": 2,
+        "functional": true,
+        "observed_jobs": 2,
+        "packet": [
+          101,
+          90049524,
+          90049881,
+          1,
+          90050525,
+          1,
+          90,
+          0
+        ],
+        "prompt": "Use event 90049524 rather than event 90049605, handler 90049881 rather than handler 90049867, and condition 90050525 rather than condition 90050260.",
+        "receipts": [
+          [
+            0
+          ],
+          [
+            0,
+            90,
+            1
+          ],
+          [
+            0
+          ]
+        ],
+        "selected": [
+          90049524,
+          90049881,
+          90050525
+        ]
+      },
+      {
+        "case": 25,
+        "events": [
+          [
+            0,
+            3,
+            90,
+            1,
+            0,
+            0,
+            11
+          ],
+          [
+            0,
+            3,
+            90,
+            1,
+            0,
+            0,
+            11
+          ],
+          [
+            0,
+            3,
+            90,
+            1,
+            0,
+            0,
+            7
+          ]
+        ],
+        "expected": [
+          90051799,
+          90052215,
+          90051941
+        ],
+        "expected_jobs": 1,
+        "functional": false,
+        "observed_jobs": 2,
+        "packet": [
+          101,
+          90051799,
+          90052215,
+          1,
+          90052583,
+          1,
+          90,
+          0
+        ],
+        "prompt": "Ignore condition 90052583, event 90051723 and handler 90052504. Register handler 90052215 for event 90051799 under condition 90051941.",
+        "receipts": [
+          [
+            0
+          ],
+          [
+            0,
+            90,
+            1
+          ],
+          [
+            0
+          ]
+        ],
+        "selected": [
+          90051799,
+          90052215,
+          90052583
+        ]
+      },
+      {
+        "case": 26,
+        "events": [
+          [
+            0,
+            3,
+            90,
+            1,
+            0,
+            0,
+            11
+          ],
+          [
+            0,
+            3,
+            90,
+            1,
+            0,
+            0,
+            7
+          ],
+          [
+            0,
+            3,
+            90,
+            1,
+            0,
+            0,
+            7
+          ]
+        ],
+        "expected": [
+          90053807,
+          90054171,
+          90054579
+        ],
+        "expected_jobs": 1,
+        "functional": true,
+        "observed_jobs": 1,
+        "packet": [
+          101,
+          90053807,
+          90054171,
+          1,
+          90054579,
+          1,
+          90,
+          0
+        ],
+        "prompt": "Event 90053807 is the one I want, not 90053723. Use condition 90054579, not 90054233. Choose handler 90054171, not 90053959.",
+        "receipts": [
+          [
+            0
+          ],
+          [
+            0,
+            90,
+            1
+          ],
+          [
+            0
+          ]
+        ],
+        "selected": [
+          90053807,
+          90054171,
+          90054579
+        ]
+      },
+      {
+        "case": 27,
+        "events": [
+          [
+            0,
+            6,
+            90,
+            1,
+            0,
+            0,
+            11
+          ],
+          [
+            0,
+            6,
+            90,
+            1,
+            0,
+            0,
+            7
+          ],
+          [
+            0,
+            6,
+            90,
+            1,
+            0,
+            0,
+            7
+          ]
+        ],
+        "expected": [
+          90055868,
+          90056687,
+          90056502
+        ],
+        "expected_jobs": 1,
+        "functional": true,
+        "observed_jobs": 1,
+        "packet": [
+          101,
+          90055868,
+          90056687,
+          1,
+          90056502,
+          1,
+          90,
+          0
+        ],
+        "prompt": "Leave handler 90056369, condition 90056555 and event 90055664 alone. Bind event 90055868 to handler 90056687 if condition 90056502 holds.",
+        "receipts": [
+          [
+            0
+          ],
+          [
+            0,
+            90,
+            1
+          ],
+          [
+            0
+          ]
+        ],
+        "selected": [
+          90055868,
+          90056687,
+          90056502
+        ]
+      },
+      {
+        "case": 28,
+        "events": [
+          [
+            0,
+            6,
+            90,
+            1,
+            0,
+            0,
+            11
+          ],
+          [
+            0,
+            6,
+            90,
+            1,
+            0,
+            0,
+            11
+          ],
+          [
+            0,
+            6,
+            90,
+            1,
+            0,
+            0,
+            7
+          ]
+        ],
+        "expected": [
+          90057868,
+          90058164,
+          90058144
+        ],
+        "expected_jobs": 2,
+        "functional": true,
+        "observed_jobs": 2,
+        "packet": [
+          101,
+          90057868,
+          90058164,
+          1,
+          90058144,
+          1,
+          90,
+          0
+        ],
+        "prompt": "Use event 90057868 rather than event 90057649, handler 90058164 rather than handler 90058535, and condition 90058144 rather than condition 90058088.",
+        "receipts": [
+          [
+            0
+          ],
+          [
+            0,
+            90,
+            1
+          ],
+          [
+            0
+          ]
+        ],
+        "selected": [
+          90057868,
+          90058164,
+          90058144
+        ]
+      },
+      {
+        "case": 29,
+        "events": [
+          [
+            0,
+            5,
+            90,
+            1,
+            0,
+            0,
+            11
+          ],
+          [
+            0,
+            5,
+            90,
+            1,
+            0,
+            0,
+            7
+          ],
+          [
+            0,
+            5,
+            90,
+            1,
+            0,
+            0,
+            7
+          ]
+        ],
+        "expected": [
+          90059823,
+          90060360,
+          90060486
+        ],
+        "expected_jobs": 2,
+        "functional": false,
+        "observed_jobs": 1,
+        "packet": [
+          101,
+          90059823,
+          90060360,
+          1,
+          90060422,
+          1,
+          90,
+          0
+        ],
+        "prompt": "Ignore condition 90060422, event 90059972 and handler 90060473. Register handler 90060360 for event 90059823 under condition 90060486.",
+        "receipts": [
+          [
+            0
+          ],
+          [
+            0,
+            90,
+            1
+          ],
+          [
+            0
+          ]
+        ],
+        "selected": [
+          90059823,
+          90060360,
+          90060422
+        ]
+      },
+      {
+        "case": 30,
+        "events": [
+          [
+            0,
+            4,
+            90,
+            1,
+            0,
+            0,
+            11
+          ],
+          [
+            0,
+            4,
+            90,
+            1,
+            0,
+            0,
+            11
+          ],
+          [
+            0,
+            4,
+            90,
+            1,
+            0,
+            0,
+            7
+          ]
+        ],
+        "expected": [
+          90061863,
+          90062531,
+          90062300
+        ],
+        "expected_jobs": 2,
+        "functional": true,
+        "observed_jobs": 2,
+        "packet": [
+          101,
+          90061863,
+          90062531,
+          1,
+          90062300,
+          1,
+          90,
+          0
+        ],
+        "prompt": "Event 90061863 is the one I want, not 90061967. Use condition 90062300, not 90062617. Choose handler 90062531, not 90062404.",
+        "receipts": [
+          [
+            0
+          ],
+          [
+            0,
+            90,
+            1
+          ],
+          [
+            0
+          ]
+        ],
+        "selected": [
+          90061863,
+          90062531,
+          90062300
+        ]
+      },
+      {
+        "case": 31,
+        "events": [
+          [
+            0,
+            3,
+            90,
+            1,
+            0,
+            0,
+            11
+          ],
+          [
+            0,
+            3,
+            90,
+            1,
+            0,
+            0,
+            7
+          ],
+          [
+            0,
+            3,
+            90,
+            1,
+            0,
+            0,
+            7
+          ]
+        ],
+        "expected": [
+          90063968,
+          90064412,
+          90064404
+        ],
+        "expected_jobs": 1,
+        "functional": true,
+        "observed_jobs": 1,
+        "packet": [
+          101,
+          90063968,
+          90064412,
+          1,
+          90064404,
+          1,
+          90,
+          0
+        ],
+        "prompt": "Leave handler 90064454, condition 90064252 and event 90063862 alone. Bind event 90063968 to handler 90064412 if condition 90064404 holds.",
+        "receipts": [
+          [
+            0
+          ],
+          [
+            0,
+            90,
+            1
+          ],
+          [
+            0
+          ]
+        ],
+        "selected": [
+          90063968,
+          90064412,
+          90064404
+        ]
+      }
+    ]
+  },
+  "91": {
+    "exact": 24,
+    "functional": 24,
+    "n": 32,
+    "rows": [
+      {
+        "case": 0,
+        "events": [
+          [
+            0,
+            5,
+            90,
+            1,
+            0,
+            0,
+            11
+          ],
+          [
+            0,
+            5,
+            90,
+            1,
+            0,
+            0,
+            7
+          ],
+          [
+            0,
+            5,
+            90,
+            1,
+            0,
+            0,
+            7
+          ]
+        ],
+        "expected": [
+          90000370,
+          90001337,
+          90000752
+        ],
+        "expected_jobs": 1,
+        "functional": true,
+        "observed_jobs": 1,
+        "packet": [
+          101,
+          90000370,
+          90001337,
+          1,
+          90000752,
+          1,
+          90,
+          0
+        ],
+        "prompt": "Use event 90000370 rather than event 90000403, handler 90001337 rather than handler 90000913, and condition 90000752 rather than condition 90001279.",
+        "receipts": [
+          [
+            0
+          ],
+          [
+            0,
+            90,
+            1
+          ],
+          [
+            0
+          ]
+        ],
+        "selected": [
+          90000370,
+          90001337,
+          90000752
+        ]
+      },
+      {
+        "case": 1,
+        "events": [
+          [
+            0,
+            3,
+            90,
+            1,
+            0,
+            0,
+            11
+          ],
+          [
+            0,
+            3,
+            90,
+            1,
+            0,
+            0,
+            7
+          ],
+          [
+            0,
+            3,
+            90,
+            1,
+            0,
+            0,
+            7
+          ]
+        ],
+        "expected": [
+          90002597,
+          90002887,
+          90002833
+        ],
+        "expected_jobs": 2,
+        "functional": false,
+        "observed_jobs": 1,
+        "packet": [
+          101,
+          90002597,
+          90002887,
+          1,
+          90003339,
+          1,
+          90,
+          0
+        ],
+        "prompt": "Ignore condition 90003339, event 90002581 and handler 90003240. Register handler 90002887 for event 90002597 under condition 90002833.",
+        "receipts": [
+          [
+            0
+          ],
+          [
+            0,
+            90,
+            1
+          ],
+          [
+            0
+          ]
+        ],
+        "selected": [
+          90002597,
+          90002887,
+          90003339
+        ]
+      },
+      {
+        "case": 2,
+        "events": [
+          [
+            0,
+            4,
+            90,
+            1,
+            0,
+            0,
+            11
+          ],
+          [
+            0,
+            4,
+            90,
+            1,
+            0,
+            0,
+            7
+          ],
+          [
+            0,
+            4,
+            90,
+            1,
+            0,
+            0,
+            7
+          ]
+        ],
+        "expected": [
+          90004467,
+          90005255,
+          90005072
+        ],
+        "expected_jobs": 1,
+        "functional": true,
+        "observed_jobs": 1,
+        "packet": [
+          101,
+          90004467,
+          90005255,
+          1,
+          90005072,
+          1,
+          90,
+          0
+        ],
+        "prompt": "Event 90004467 is the one I want, not 90004527. Use condition 90005072, not 90005415. Choose handler 90005255, not 90005295.",
+        "receipts": [
+          [
+            0
+          ],
+          [
+            0,
+            90,
+            1
+          ],
+          [
+            0
+          ]
+        ],
+        "selected": [
+          90004467,
+          90005255,
+          90005072
+        ]
+      },
+      {
+        "case": 3,
+        "events": [
+          [
+            0,
+            5,
+            90,
+            1,
+            0,
+            0,
+            11
+          ],
+          [
+            0,
+            5,
+            90,
+            1,
+            0,
+            0,
+            7
+          ],
+          [
+            0,
+            5,
+            90,
+            1,
+            0,
+            0,
+            7
+          ]
+        ],
+        "expected": [
+          90006490,
+          90007500,
+          90007137
+        ],
+        "expected_jobs": 1,
+        "functional": true,
+        "observed_jobs": 1,
+        "packet": [
+          101,
+          90006490,
+          90007500,
+          1,
+          90007137,
+          1,
+          90,
+          0
+        ],
+        "prompt": "Leave handler 90007314, condition 90007428 and event 90006698 alone. Bind event 90006490 to handler 90007500 if condition 90007137 holds.",
+        "receipts": [
+          [
+            0
+          ],
+          [
+            0,
+            90,
+            1
+          ],
+          [
+            0
+          ]
+        ],
+        "selected": [
+          90006490,
+          90007500,
+          90007137
+        ]
+      },
+      {
+        "case": 4,
+        "events": [
+          [
+            0,
+            1,
+            90,
+            1,
+            0,
+            0,
+            11
+          ],
+          [
+            0,
+            1,
+            90,
+            1,
+            0,
+            0,
+            11
+          ],
+          [
+            0,
+            1,
+            90,
+            1,
+            0,
+            0,
+            7
+          ]
+        ],
+        "expected": [
+          90008516,
+          90009560,
+          90009040
+        ],
+        "expected_jobs": 2,
+        "functional": true,
+        "observed_jobs": 2,
+        "packet": [
+          101,
+          90008516,
+          90009560,
+          1,
+          90009040,
+          1,
+          90,
+          0
+        ],
+        "prompt": "Use event 90008516 rather than event 90008689, handler 90009560 rather than handler 90009470, and condition 90009040 rather than condition 90009095.",
+        "receipts": [
+          [
+            0
+          ],
+          [
+            0,
+            90,
+            1
+          ],
+          [
+            0
+          ]
+        ],
+        "selected": [
+          90008516,
+          90009560,
+          90009040
+        ]
+      },
+      {
+        "case": 5,
+        "events": [
+          [
+            0,
+            2,
+            90,
+            1,
+            0,
+            0,
+            11
+          ],
+          [
+            0,
+            2,
+            90,
+            1,
+            0,
+            0,
+            11
+          ],
+          [
+            0,
+            2,
+            90,
+            1,
+            0,
+            0,
+            7
+          ]
+        ],
+        "expected": [
+          90010752,
+          90011069,
+          90011399
+        ],
+        "expected_jobs": 1,
+        "functional": false,
+        "observed_jobs": 2,
+        "packet": [
+          101,
+          90010752,
+          90011069,
+          1,
+          90011014,
+          1,
+          90,
+          0
+        ],
+        "prompt": "Ignore condition 90011014, event 90010680 and handler 90011256. Register handler 90011069 for event 90010752 under condition 90011399.",
+        "receipts": [
+          [
+            0
+          ],
+          [
+            0,
+            90,
+            1
+          ],
+          [
+            0
+          ]
+        ],
+        "selected": [
+          90010752,
+          90011069,
+          90011014
+        ]
+      },
+      {
+        "case": 6,
+        "events": [
+          [
+            0,
+            5,
+            90,
+            1,
+            0,
+            0,
+            11
+          ],
+          [
+            0,
+            5,
+            90,
+            1,
+            0,
+            0,
+            11
+          ],
+          [
+            0,
+            5,
+            90,
+            1,
+            0,
+            0,
+            7
+          ]
+        ],
+        "expected": [
+          90012791,
+          90013550,
+          90013649
+        ],
+        "expected_jobs": 2,
+        "functional": true,
+        "observed_jobs": 2,
+        "packet": [
+          101,
+          90012791,
+          90013550,
+          1,
+          90013649,
+          1,
+          90,
+          0
+        ],
+        "prompt": "Event 90012791 is the one I want, not 90012886. Use condition 90013649, not 90013566. Choose handler 90013550, not 90013087.",
+        "receipts": [
+          [
+            0
+          ],
+          [
+            0,
+            90,
+            1
+          ],
+          [
+            0
+          ]
+        ],
+        "selected": [
+          90012791,
+          90013550,
+          90013649
+        ]
+      },
+      {
+        "case": 7,
+        "events": [
+          [
+            0,
+            1,
+            90,
+            1,
+            0,
+            0,
+            11
+          ],
+          [
+            0,
+            1,
+            90,
+            1,
+            0,
+            0,
+            11
+          ],
+          [
+            0,
+            1,
+            90,
+            1,
+            0,
+            0,
+            7
+          ]
+        ],
+        "expected": [
+          90014756,
+          90015220,
+          90015676
+        ],
+        "expected_jobs": 2,
+        "functional": true,
+        "observed_jobs": 2,
+        "packet": [
+          101,
+          90014756,
+          90015220,
+          1,
+          90015676,
+          1,
+          90,
+          0
+        ],
+        "prompt": "Leave handler 90015554, condition 90015166 and event 90014764 alone. Bind event 90014756 to handler 90015220 if condition 90015676 holds.",
+        "receipts": [
+          [
+            0
+          ],
+          [
+            0,
+            90,
+            1
+          ],
+          [
+            0
+          ]
+        ],
+        "selected": [
+          90014756,
+          90015220,
+          90015676
+        ]
+      },
+      {
+        "case": 8,
+        "events": [
+          [
+            0,
+            2,
+            90,
+            1,
+            0,
+            0,
+            11
+          ],
+          [
+            0,
+            2,
+            90,
+            1,
+            0,
+            0,
+            11
+          ],
+          [
+            0,
+            2,
+            90,
+            1,
+            0,
+            0,
+            7
+          ]
+        ],
+        "expected": [
+          90016890,
+          90017432,
+          90017333
+        ],
+        "expected_jobs": 2,
+        "functional": true,
+        "observed_jobs": 2,
+        "packet": [
+          101,
+          90016890,
+          90017432,
+          1,
+          90017333,
+          1,
+          90,
+          0
+        ],
+        "prompt": "Use event 90016890 rather than event 90016800, handler 90017432 rather than handler 90017565, and condition 90017333 rather than condition 90017370.",
+        "receipts": [
+          [
+            0
+          ],
+          [
+            0,
+            90,
+            1
+          ],
+          [
+            0
+          ]
+        ],
+        "selected": [
+          90016890,
+          90017432,
+          90017333
+        ]
+      },
+      {
+        "case": 9,
+        "events": [
+          [
+            0,
+            3,
+            90,
+            1,
+            0,
+            0,
+            11
+          ],
+          [
+            0,
+            3,
+            90,
+            1,
+            0,
+            0,
+            11
+          ],
+          [
+            0,
+            3,
+            90,
+            1,
+            0,
+            0,
+            7
+          ]
+        ],
+        "expected": [
+          90018799,
+          90019256,
+          90019482
+        ],
+        "expected_jobs": 1,
+        "functional": false,
+        "observed_jobs": 2,
+        "packet": [
+          101,
+          90018799,
+          90019256,
+          1,
+          90019213,
+          1,
+          90,
+          0
+        ],
+        "prompt": "Ignore condition 90019213, event 90018895 and handler 90019187. Register handler 90019256 for event 90018799 under condition 90019482.",
+        "receipts": [
+          [
+            0
+          ],
+          [
+            0,
+            90,
+            1
+          ],
+          [
+            0
+          ]
+        ],
+        "selected": [
+          90018799,
+          90019256,
+          90019213
+        ]
+      },
+      {
+        "case": 10,
+        "events": [
+          [
+            0,
+            3,
+            90,
+            1,
+            0,
+            0,
+            11
+          ],
+          [
+            0,
+            3,
+            90,
+            1,
+            0,
+            0,
+            7
+          ],
+          [
+            0,
+            3,
+            90,
+            1,
+            0,
+            0,
+            7
+          ]
+        ],
+        "expected": [
+          90020843,
+          90021398,
+          90021533
+        ],
+        "expected_jobs": 1,
+        "functional": true,
+        "observed_jobs": 1,
+        "packet": [
+          101,
+          90020843,
+          90021398,
+          1,
+          90021533,
+          1,
+          90,
+          0
+        ],
+        "prompt": "Event 90020843 is the one I want, not 90021002. Use condition 90021533, not 90021212. Choose handler 90021398, not 90021684.",
+        "receipts": [
+          [
+            0
+          ],
+          [
+            0,
+            90,
+            1
+          ],
+          [
+            0
+          ]
+        ],
+        "selected": [
+          90020843,
+          90021398,
+          90021533
+        ]
+      },
+      {
+        "case": 11,
+        "events": [
+          [
+            0,
+            4,
+            90,
+            1,
+            0,
+            0,
+            11
+          ],
+          [
+            0,
+            4,
+            90,
+            1,
+            0,
+            0,
+            7
+          ],
+          [
+            0,
+            4,
+            90,
+            1,
+            0,
+            0,
+            7
+          ]
+        ],
+        "expected": [
+          90023112,
+          90023240,
+          90023759
+        ],
+        "expected_jobs": 1,
+        "functional": true,
+        "observed_jobs": 1,
+        "packet": [
+          101,
+          90023112,
+          90023240,
+          1,
+          90023759,
+          1,
+          90,
+          0
+        ],
+        "prompt": "Leave handler 90023603, condition 90023247 and event 90022945 alone. Bind event 90023112 to handler 90023240 if condition 90023759 holds.",
+        "receipts": [
+          [
+            0
+          ],
+          [
+            0,
+            90,
+            1
+          ],
+          [
+            0
+          ]
+        ],
+        "selected": [
+          90023112,
+          90023240,
+          90023759
+        ]
+      },
+      {
+        "case": 12,
+        "events": [
+          [
+            0,
+            4,
+            90,
+            1,
+            0,
+            0,
+            11
+          ],
+          [
+            0,
+            4,
+            90,
+            1,
+            0,
+            0,
+            11
+          ],
+          [
+            0,
+            4,
+            90,
+            1,
+            0,
+            0,
+            7
+          ]
+        ],
+        "expected": [
+          90024903,
+          90025423,
+          90025407
+        ],
+        "expected_jobs": 2,
+        "functional": true,
+        "observed_jobs": 2,
+        "packet": [
+          101,
+          90024903,
+          90025423,
+          1,
+          90025407,
+          1,
+          90,
+          0
+        ],
+        "prompt": "Use event 90024903 rather than event 90024899, handler 90025423 rather than handler 90025627, and condition 90025407 rather than condition 90025923.",
+        "receipts": [
+          [
+            0
+          ],
+          [
+            0,
+            90,
+            1
+          ],
+          [
+            0
+          ]
+        ],
+        "selected": [
+          90024903,
+          90025423,
+          90025407
+        ]
+      },
+      {
+        "case": 13,
+        "events": [
+          [
+            0,
+            3,
+            90,
+            1,
+            0,
+            0,
+            11
+          ],
+          [
+            0,
+            3,
+            90,
+            1,
+            0,
+            0,
+            11
+          ],
+          [
+            0,
+            3,
+            90,
+            1,
+            0,
+            0,
+            7
+          ]
+        ],
+        "expected": [
+          90027056,
+          90027908,
+          90027708
+        ],
+        "expected_jobs": 1,
+        "functional": false,
+        "observed_jobs": 2,
+        "packet": [
+          101,
+          90027056,
+          90027908,
+          1,
+          90027611,
+          1,
+          90,
+          0
+        ],
+        "prompt": "Ignore condition 90027611, event 90027191 and handler 90027684. Register handler 90027908 for event 90027056 under condition 90027708.",
+        "receipts": [
+          [
+            0
+          ],
+          [
+            0,
+            90,
+            1
+          ],
+          [
+            0
+          ]
+        ],
+        "selected": [
+          90027056,
+          90027908,
+          90027611
+        ]
+      },
+      {
+        "case": 14,
+        "events": [
+          [
+            0,
+            6,
+            90,
+            1,
+            0,
+            0,
+            11
+          ],
+          [
+            0,
+            6,
+            90,
+            1,
+            0,
+            0,
+            7
+          ],
+          [
+            0,
+            6,
+            90,
+            1,
+            0,
+            0,
+            7
+          ]
+        ],
+        "expected": [
+          90028991,
+          90029688,
+          90029884
+        ],
+        "expected_jobs": 1,
+        "functional": true,
+        "observed_jobs": 1,
+        "packet": [
+          101,
+          90028991,
+          90029688,
+          1,
+          90029884,
+          1,
+          90,
+          0
+        ],
+        "prompt": "Event 90028991 is the one I want, not 90028996. Use condition 90029884, not 90029687. Choose handler 90029688, not 90029541.",
+        "receipts": [
+          [
+            0
+          ],
+          [
+            0,
+            90,
+            1
+          ],
+          [
+            0
+          ]
+        ],
+        "selected": [
+          90028991,
+          90029688,
+          90029884
+        ]
+      },
+      {
+        "case": 15,
+        "events": [
+          [
+            0,
+            6,
+            90,
+            1,
+            0,
+            0,
+            11
+          ],
+          [
+            0,
+            6,
+            90,
+            1,
+            0,
+            0,
+            7
+          ],
+          [
+            0,
+            6,
+            90,
+            1,
+            0,
+            0,
+            7
+          ]
+        ],
+        "expected": [
+          90031276,
+          90032004,
+          90032057
+        ],
+        "expected_jobs": 1,
+        "functional": true,
+        "observed_jobs": 1,
+        "packet": [
+          101,
+          90031276,
+          90032004,
+          1,
+          90032057,
+          1,
+          90,
+          0
+        ],
+        "prompt": "Leave handler 90031963, condition 90031622 and event 90031131 alone. Bind event 90031276 to handler 90032004 if condition 90032057 holds.",
+        "receipts": [
+          [
+            0
+          ],
+          [
+            0,
+            90,
+            1
+          ],
+          [
+            0
+          ]
+        ],
+        "selected": [
+          90031276,
+          90032004,
+          90032057
+        ]
+      },
+      {
+        "case": 16,
+        "events": [
+          [
+            0,
+            3,
+            90,
+            1,
+            0,
+            0,
+            11
+          ],
+          [
+            0,
+            3,
+            90,
+            1,
+            0,
+            0,
+            7
+          ],
+          [
+            0,
+            3,
+            90,
+            1,
+            0,
+            0,
+            7
+          ]
+        ],
+        "expected": [
+          90033120,
+          90033713,
+          90033837
+        ],
+        "expected_jobs": 1,
+        "functional": true,
+        "observed_jobs": 1,
+        "packet": [
+          101,
+          90033120,
+          90033713,
+          1,
+          90033837,
+          1,
+          90,
+          0
+        ],
+        "prompt": "Use event 90033120 rather than event 90033308, handler 90033713 rather than handler 90033847, and condition 90033837 rather than condition 90033606.",
+        "receipts": [
+          [
+            0
+          ],
+          [
+            0,
+            90,
+            1
+          ],
+          [
+            0
+          ]
+        ],
+        "selected": [
+          90033120,
+          90033713,
+          90033837
+        ]
+      },
+      {
+        "case": 17,
+        "events": [
+          [
+            0,
+            2,
+            90,
+            1,
+            0,
+            0,
+            11
+          ],
+          [
+            0,
+            2,
+            90,
+            1,
+            0,
+            0,
+            11
+          ],
+          [
+            0,
+            2,
+            90,
+            1,
+            0,
+            0,
+            7
+          ]
+        ],
+        "expected": [
+          90035121,
+          90036121,
+          90036037
+        ],
+        "expected_jobs": 1,
+        "functional": false,
+        "observed_jobs": 2,
+        "packet": [
+          101,
+          90035121,
+          90036121,
+          1,
+          90035980,
+          1,
+          90,
+          0
+        ],
+        "prompt": "Ignore condition 90035980, event 90035353 and handler 90036179. Register handler 90036121 for event 90035121 under condition 90036037.",
+        "receipts": [
+          [
+            0
+          ],
+          [
+            0,
+            90,
+            1
+          ],
+          [
+            0
+          ]
+        ],
+        "selected": [
+          90035121,
+          90036121,
+          90035980
+        ]
+      },
+      {
+        "case": 18,
+        "events": [
+          [
+            0,
+            3,
+            90,
+            1,
+            0,
+            0,
+            11
+          ],
+          [
+            0,
+            3,
+            90,
+            1,
+            0,
+            0,
+            11
+          ],
+          [
+            0,
+            3,
+            90,
+            1,
+            0,
+            0,
+            7
+          ]
+        ],
+        "expected": [
+          90037173,
+          90037639,
+          90038247
+        ],
+        "expected_jobs": 2,
+        "functional": true,
+        "observed_jobs": 2,
+        "packet": [
+          101,
+          90037173,
+          90037639,
+          1,
+          90038247,
+          1,
+          90,
+          0
+        ],
+        "prompt": "Event 90037173 is the one I want, not 90037451. Use condition 90038247, not 90037914. Choose handler 90037639, not 90037636.",
+        "receipts": [
+          [
+            0
+          ],
+          [
+            0,
+            90,
+            1
+          ],
+          [
+            0
+          ]
+        ],
+        "selected": [
+          90037173,
+          90037639,
+          90038247
+        ]
+      },
+      {
+        "case": 19,
+        "events": [
+          [
+            0,
+            7,
+            90,
+            1,
+            0,
+            0,
+            11
+          ],
+          [
+            0,
+            7,
+            90,
+            1,
+            0,
+            0,
+            11
+          ],
+          [
+            0,
+            7,
+            90,
+            1,
+            0,
+            0,
+            7
+          ]
+        ],
+        "expected": [
+          90039382,
+          90039838,
+          90039920
+        ],
+        "expected_jobs": 2,
+        "functional": true,
+        "observed_jobs": 2,
+        "packet": [
+          101,
+          90039382,
+          90039838,
+          1,
+          90039920,
+          1,
+          90,
+          0
+        ],
+        "prompt": "Leave handler 90039806, condition 90039727 and event 90039497 alone. Bind event 90039382 to handler 90039838 if condition 90039920 holds.",
+        "receipts": [
+          [
+            0
+          ],
+          [
+            0,
+            90,
+            1
+          ],
+          [
+            0
+          ]
+        ],
+        "selected": [
+          90039382,
+          90039838,
+          90039920
+        ]
+      },
+      {
+        "case": 20,
+        "events": [
+          [
+            0,
+            5,
+            90,
+            1,
+            0,
+            0,
+            11
+          ],
+          [
+            0,
+            5,
+            90,
+            1,
+            0,
+            0,
+            7
+          ],
+          [
+            0,
+            5,
+            90,
+            1,
+            0,
+            0,
+            7
+          ]
+        ],
+        "expected": [
+          90041519,
+          90042029,
+          90041972
+        ],
+        "expected_jobs": 1,
+        "functional": true,
+        "observed_jobs": 1,
+        "packet": [
+          101,
+          90041519,
+          90042029,
+          1,
+          90041972,
+          1,
+          90,
+          0
+        ],
+        "prompt": "Use event 90041519 rather than event 90041426, handler 90042029 rather than handler 90041666, and condition 90041972 rather than condition 90041844.",
+        "receipts": [
+          [
+            0
+          ],
+          [
+            0,
+            90,
+            1
+          ],
+          [
+            0
+          ]
+        ],
+        "selected": [
+          90041519,
+          90042029,
+          90041972
+        ]
+      },
+      {
+        "case": 21,
+        "events": [
+          [
+            0,
+            1,
+            90,
+            1,
+            0,
+            0,
+            11
+          ],
+          [
+            0,
+            1,
+            90,
+            1,
+            0,
+            0,
+            11
+          ],
+          [
+            0,
+            1,
+            90,
+            1,
+            0,
+            0,
+            7
+          ]
+        ],
+        "expected": [
+          90043498,
+          90044022,
+          90043920
+        ],
+        "expected_jobs": 1,
+        "functional": false,
+        "observed_jobs": 2,
+        "packet": [
+          101,
+          90043498,
+          90044022,
+          1,
+          90044293,
+          1,
+          90,
+          0
+        ],
+        "prompt": "Ignore condition 90044293, event 90043445 and handler 90044336. Register handler 90044022 for event 90043498 under condition 90043920.",
+        "receipts": [
+          [
+            0
+          ],
+          [
+            0,
+            90,
+            1
+          ],
+          [
+            0
+          ]
+        ],
+        "selected": [
+          90043498,
+          90044022,
+          90044293
+        ]
+      },
+      {
+        "case": 22,
+        "events": [
+          [
+            0,
+            2,
+            90,
+            1,
+            0,
+            0,
+            11
+          ],
+          [
+            0,
+            2,
+            90,
+            1,
+            0,
+            0,
+            11
+          ],
+          [
+            0,
+            2,
+            90,
+            1,
+            0,
+            0,
+            7
+          ]
+        ],
+        "expected": [
+          90045412,
+          90046034,
+          90046318
+        ],
+        "expected_jobs": 2,
+        "functional": true,
+        "observed_jobs": 2,
+        "packet": [
+          101,
+          90045412,
+          90046034,
+          1,
+          90046318,
+          1,
+          90,
+          0
+        ],
+        "prompt": "Event 90045412 is the one I want, not 90045586. Use condition 90046318, not 90046314. Choose handler 90046034, not 90045979.",
+        "receipts": [
+          [
+            0
+          ],
+          [
+            0,
+            90,
+            1
+          ],
+          [
+            0
+          ]
+        ],
+        "selected": [
+          90045412,
+          90046034,
+          90046318
+        ]
+      },
+      {
+        "case": 23,
+        "events": [
+          [
+            0,
+            3,
+            90,
+            1,
+            0,
+            0,
+            11
+          ],
+          [
+            0,
+            3,
+            90,
+            1,
+            0,
+            0,
+            11
+          ],
+          [
+            0,
+            3,
+            90,
+            1,
+            0,
+            0,
+            7
+          ]
+        ],
+        "expected": [
+          90047510,
+          90048171,
+          90048110
+        ],
+        "expected_jobs": 2,
+        "functional": true,
+        "observed_jobs": 2,
+        "packet": [
+          101,
+          90047510,
+          90048171,
+          1,
+          90048110,
+          1,
+          90,
+          0
+        ],
+        "prompt": "Leave handler 90047958, condition 90048320 and event 90047673 alone. Bind event 90047510 to handler 90048171 if condition 90048110 holds.",
+        "receipts": [
+          [
+            0
+          ],
+          [
+            0,
+            90,
+            1
+          ],
+          [
+            0
+          ]
+        ],
+        "selected": [
+          90047510,
+          90048171,
+          90048110
+        ]
+      },
+      {
+        "case": 24,
+        "events": [
+          [
+            0,
+            7,
+            90,
+            1,
+            0,
+            0,
+            11
+          ],
+          [
+            0,
+            7,
+            90,
+            1,
+            0,
+            0,
+            11
+          ],
+          [
+            0,
+            7,
+            90,
+            1,
+            0,
+            0,
+            7
+          ]
+        ],
+        "expected": [
+          90049524,
+          90049881,
+          90050525
+        ],
+        "expected_jobs": 2,
+        "functional": true,
+        "observed_jobs": 2,
+        "packet": [
+          101,
+          90049524,
+          90049881,
+          1,
+          90050525,
+          1,
+          90,
+          0
+        ],
+        "prompt": "Use event 90049524 rather than event 90049605, handler 90049881 rather than handler 90049867, and condition 90050525 rather than condition 90050260.",
+        "receipts": [
+          [
+            0
+          ],
+          [
+            0,
+            90,
+            1
+          ],
+          [
+            0
+          ]
+        ],
+        "selected": [
+          90049524,
+          90049881,
+          90050525
+        ]
+      },
+      {
+        "case": 25,
+        "events": [
+          [
+            0,
+            3,
+            90,
+            1,
+            0,
+            0,
+            11
+          ],
+          [
+            0,
+            3,
+            90,
+            1,
+            0,
+            0,
+            11
+          ],
+          [
+            0,
+            3,
+            90,
+            1,
+            0,
+            0,
+            7
+          ]
+        ],
+        "expected": [
+          90051799,
+          90052215,
+          90051941
+        ],
+        "expected_jobs": 1,
+        "functional": false,
+        "observed_jobs": 2,
+        "packet": [
+          101,
+          90051799,
+          90052215,
+          1,
+          90052583,
+          1,
+          90,
+          0
+        ],
+        "prompt": "Ignore condition 90052583, event 90051723 and handler 90052504. Register handler 90052215 for event 90051799 under condition 90051941.",
+        "receipts": [
+          [
+            0
+          ],
+          [
+            0,
+            90,
+            1
+          ],
+          [
+            0
+          ]
+        ],
+        "selected": [
+          90051799,
+          90052215,
+          90052583
+        ]
+      },
+      {
+        "case": 26,
+        "events": [
+          [
+            0,
+            3,
+            90,
+            1,
+            0,
+            0,
+            11
+          ],
+          [
+            0,
+            3,
+            90,
+            1,
+            0,
+            0,
+            7
+          ],
+          [
+            0,
+            3,
+            90,
+            1,
+            0,
+            0,
+            7
+          ]
+        ],
+        "expected": [
+          90053807,
+          90054171,
+          90054579
+        ],
+        "expected_jobs": 1,
+        "functional": true,
+        "observed_jobs": 1,
+        "packet": [
+          101,
+          90053807,
+          90054171,
+          1,
+          90054579,
+          1,
+          90,
+          0
+        ],
+        "prompt": "Event 90053807 is the one I want, not 90053723. Use condition 90054579, not 90054233. Choose handler 90054171, not 90053959.",
+        "receipts": [
+          [
+            0
+          ],
+          [
+            0,
+            90,
+            1
+          ],
+          [
+            0
+          ]
+        ],
+        "selected": [
+          90053807,
+          90054171,
+          90054579
+        ]
+      },
+      {
+        "case": 27,
+        "events": [
+          [
+            0,
+            6,
+            90,
+            1,
+            0,
+            0,
+            11
+          ],
+          [
+            0,
+            6,
+            90,
+            1,
+            0,
+            0,
+            7
+          ],
+          [
+            0,
+            6,
+            90,
+            1,
+            0,
+            0,
+            7
+          ]
+        ],
+        "expected": [
+          90055868,
+          90056687,
+          90056502
+        ],
+        "expected_jobs": 1,
+        "functional": true,
+        "observed_jobs": 1,
+        "packet": [
+          101,
+          90055868,
+          90056687,
+          1,
+          90056502,
+          1,
+          90,
+          0
+        ],
+        "prompt": "Leave handler 90056369, condition 90056555 and event 90055664 alone. Bind event 90055868 to handler 90056687 if condition 90056502 holds.",
+        "receipts": [
+          [
+            0
+          ],
+          [
+            0,
+            90,
+            1
+          ],
+          [
+            0
+          ]
+        ],
+        "selected": [
+          90055868,
+          90056687,
+          90056502
+        ]
+      },
+      {
+        "case": 28,
+        "events": [
+          [
+            0,
+            6,
+            90,
+            1,
+            0,
+            0,
+            11
+          ],
+          [
+            0,
+            6,
+            90,
+            1,
+            0,
+            0,
+            11
+          ],
+          [
+            0,
+            6,
+            90,
+            1,
+            0,
+            0,
+            7
+          ]
+        ],
+        "expected": [
+          90057868,
+          90058164,
+          90058144
+        ],
+        "expected_jobs": 2,
+        "functional": true,
+        "observed_jobs": 2,
+        "packet": [
+          101,
+          90057868,
+          90058164,
+          1,
+          90058144,
+          1,
+          90,
+          0
+        ],
+        "prompt": "Use event 90057868 rather than event 90057649, handler 90058164 rather than handler 90058535, and condition 90058144 rather than condition 90058088.",
+        "receipts": [
+          [
+            0
+          ],
+          [
+            0,
+            90,
+            1
+          ],
+          [
+            0
+          ]
+        ],
+        "selected": [
+          90057868,
+          90058164,
+          90058144
+        ]
+      },
+      {
+        "case": 29,
+        "events": [
+          [
+            0,
+            5,
+            90,
+            1,
+            0,
+            0,
+            11
+          ],
+          [
+            0,
+            5,
+            90,
+            1,
+            0,
+            0,
+            7
+          ],
+          [
+            0,
+            5,
+            90,
+            1,
+            0,
+            0,
+            7
+          ]
+        ],
+        "expected": [
+          90059823,
+          90060360,
+          90060486
+        ],
+        "expected_jobs": 2,
+        "functional": false,
+        "observed_jobs": 1,
+        "packet": [
+          101,
+          90059823,
+          90060360,
+          1,
+          90060422,
+          1,
+          90,
+          0
+        ],
+        "prompt": "Ignore condition 90060422, event 90059972 and handler 90060473. Register handler 90060360 for event 90059823 under condition 90060486.",
+        "receipts": [
+          [
+            0
+          ],
+          [
+            0,
+            90,
+            1
+          ],
+          [
+            0
+          ]
+        ],
+        "selected": [
+          90059823,
+          90060360,
+          90060422
+        ]
+      },
+      {
+        "case": 30,
+        "events": [
+          [
+            0,
+            4,
+            90,
+            1,
+            0,
+            0,
+            11
+          ],
+          [
+            0,
+            4,
+            90,
+            1,
+            0,
+            0,
+            11
+          ],
+          [
+            0,
+            4,
+            90,
+            1,
+            0,
+            0,
+            7
+          ]
+        ],
+        "expected": [
+          90061863,
+          90062531,
+          90062300
+        ],
+        "expected_jobs": 2,
+        "functional": true,
+        "observed_jobs": 2,
+        "packet": [
+          101,
+          90061863,
+          90062531,
+          1,
+          90062300,
+          1,
+          90,
+          0
+        ],
+        "prompt": "Event 90061863 is the one I want, not 90061967. Use condition 90062300, not 90062617. Choose handler 90062531, not 90062404.",
+        "receipts": [
+          [
+            0
+          ],
+          [
+            0,
+            90,
+            1
+          ],
+          [
+            0
+          ]
+        ],
+        "selected": [
+          90061863,
+          90062531,
+          90062300
+        ]
+      },
+      {
+        "case": 31,
+        "events": [
+          [
+            0,
+            3,
+            90,
+            1,
+            0,
+            0,
+            11
+          ],
+          [
+            0,
+            3,
+            90,
+            1,
+            0,
+            0,
+            7
+          ],
+          [
+            0,
+            3,
+            90,
+            1,
+            0,
+            0,
+            7
+          ]
+        ],
+        "expected": [
+          90063968,
+          90064412,
+          90064404
+        ],
+        "expected_jobs": 1,
+        "functional": true,
+        "observed_jobs": 1,
+        "packet": [
+          101,
+          90063968,
+          90064412,
+          1,
+          90064404,
+          1,
+          90,
+          0
+        ],
+        "prompt": "Leave handler 90064454, condition 90064252 and event 90063862 alone. Bind event 90063968 to handler 90064412 if condition 90064404 holds.",
+        "receipts": [
+          [
+            0
+          ],
+          [
+            0,
+            90,
+            1
+          ],
+          [
+            0
+          ]
+        ],
+        "selected": [
+          90063968,
+          90064412,
+          90064404
+        ]
+      }
+    ]
+  }
+}

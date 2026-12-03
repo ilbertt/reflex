@@ -1,0 +1,818 @@
+{
+  "assembly-137": {
+    "live.background.000": {
+      "changed_behavior": true,
+      "decision_rounds": 78,
+      "hot_deferred_cold_started": null,
+      "offered": 13,
+      "policy_semantics": false,
+      "reached_measured_threshold": null,
+      "retries": 0,
+      "success": false,
+      "verified_outputs": 13
+    },
+    "live.canonical.background": {
+      "changed_behavior": true,
+      "decision_rounds": 79,
+      "hot_deferred_cold_started": null,
+      "offered": 13,
+      "policy_semantics": true,
+      "reached_measured_threshold": null,
+      "retries": 0,
+      "success": true,
+      "verified_outputs": 13
+    },
+    "live.canonical.recovery": {
+      "changed_behavior": null,
+      "decision_rounds": 36,
+      "hot_deferred_cold_started": true,
+      "offered": 13,
+      "policy_semantics": true,
+      "reached_measured_threshold": true,
+      "retries": 1,
+      "success": true,
+      "verified_outputs": 13
+    },
+    "live.canonical.unseen": {
+      "changed_behavior": null,
+      "decision_rounds": 28,
+      "hot_deferred_cold_started": true,
+      "offered": 13,
+      "policy_semantics": true,
+      "reached_measured_threshold": true,
+      "retries": 0,
+      "success": true,
+      "verified_outputs": 13
+    },
+    "live.recovery.003": {
+      "changed_behavior": null,
+      "decision_rounds": 34,
+      "hot_deferred_cold_started": true,
+      "offered": 13,
+      "policy_semantics": true,
+      "reached_measured_threshold": true,
+      "retries": 1,
+      "success": true,
+      "verified_outputs": 13
+    },
+    "live.unseen.002": {
+      "changed_behavior": null,
+      "decision_rounds": 29,
+      "hot_deferred_cold_started": false,
+      "offered": 13,
+      "policy_semantics": false,
+      "reached_measured_threshold": true,
+      "retries": 0,
+      "success": false,
+      "verified_outputs": 13
+    }
+  },
+  "assembly-42": {
+    "live.background.000": {
+      "changed_behavior": false,
+      "decision_rounds": 96,
+      "hot_deferred_cold_started": null,
+      "offered": 13,
+      "policy_semantics": true,
+      "reached_measured_threshold": null,
+      "retries": 0,
+      "success": false,
+      "verified_outputs": 13
+    },
+    "live.canonical.background": {
+      "changed_behavior": true,
+      "decision_rounds": 79,
+      "hot_deferred_cold_started": null,
+      "offered": 13,
+      "policy_semantics": true,
+      "reached_measured_threshold": null,
+      "retries": 0,
+      "success": true,
+      "verified_outputs": 13
+    },
+    "live.canonical.recovery": {
+      "changed_behavior": null,
+      "decision_rounds": 34,
+      "hot_deferred_cold_started": true,
+      "offered": 13,
+      "policy_semantics": true,
+      "reached_measured_threshold": true,
+      "retries": 1,
+      "success": true,
+      "verified_outputs": 13
+    },
+    "live.canonical.unseen": {
+      "changed_behavior": null,
+      "decision_rounds": 28,
+      "hot_deferred_cold_started": true,
+      "offered": 13,
+      "policy_semantics": true,
+      "reached_measured_threshold": true,
+      "retries": 0,
+      "success": true,
+      "verified_outputs": 13
+    },
+    "live.recovery.003": {
+      "changed_behavior": null,
+      "decision_rounds": 38,
+      "hot_deferred_cold_started": true,
+      "offered": 13,
+      "policy_semantics": true,
+      "reached_measured_threshold": true,
+      "retries": 1,
+      "success": true,
+      "verified_outputs": 13
+    },
+    "live.unseen.002": {
+      "changed_behavior": null,
+      "decision_rounds": 26,
+      "hot_deferred_cold_started": true,
+      "offered": 13,
+      "policy_semantics": true,
+      "reached_measured_threshold": true,
+      "retries": 0,
+      "success": true,
+      "verified_outputs": 13
+    }
+  },
+  "assembly-91": {
+    "live.background.000": {
+      "changed_behavior": false,
+      "decision_rounds": 95,
+      "hot_deferred_cold_started": null,
+      "offered": 13,
+      "policy_semantics": true,
+      "reached_measured_threshold": null,
+      "retries": 0,
+      "success": false,
+      "verified_outputs": 13
+    },
+    "live.canonical.background": {
+      "changed_behavior": true,
+      "decision_rounds": 77,
+      "hot_deferred_cold_started": null,
+      "offered": 13,
+      "policy_semantics": true,
+      "reached_measured_threshold": null,
+      "retries": 0,
+      "success": true,
+      "verified_outputs": 13
+    },
+    "live.canonical.recovery": {
+      "changed_behavior": null,
+      "decision_rounds": 37,
+      "hot_deferred_cold_started": true,
+      "offered": 13,
+      "policy_semantics": true,
+      "reached_measured_threshold": true,
+      "retries": 1,
+      "success": true,
+      "verified_outputs": 13
+    },
+    "live.canonical.unseen": {
+      "changed_behavior": null,
+      "decision_rounds": 27,
+      "hot_deferred_cold_started": true,
+      "offered": 13,
+      "policy_semantics": true,
+      "reached_measured_threshold": true,
+      "retries": 0,
+      "success": true,
+      "verified_outputs": 13
+    },
+    "live.recovery.003": {
+      "changed_behavior": null,
+      "decision_rounds": 38,
+      "hot_deferred_cold_started": true,
+      "offered": 13,
+      "policy_semantics": true,
+      "reached_measured_threshold": true,
+      "retries": 1,
+      "success": true,
+      "verified_outputs": 13
+    },
+    "live.unseen.002": {
+      "changed_behavior": null,
+      "decision_rounds": 54,
+      "hot_deferred_cold_started": false,
+      "offered": 13,
+      "policy_semantics": false,
+      "reached_measured_threshold": true,
+      "retries": 0,
+      "success": false,
+      "verified_outputs": 13
+    }
+  },
+  "joint-137": {
+    "live.background.000": {
+      "changed_behavior": false,
+      "decision_rounds": 21,
+      "hot_deferred_cold_started": null,
+      "offered": 13,
+      "policy_semantics": true,
+      "reached_measured_threshold": null,
+      "retries": 0,
+      "success": false,
+      "verified_outputs": 13
+    },
+    "live.canonical.background": {
+      "changed_behavior": true,
+      "decision_rounds": 81,
+      "hot_deferred_cold_started": null,
+      "offered": 13,
+      "policy_semantics": true,
+      "reached_measured_threshold": null,
+      "retries": 0,
+      "success": true,
+      "verified_outputs": 13
+    },
+    "live.canonical.recovery": {
+      "changed_behavior": null,
+      "decision_rounds": 38,
+      "hot_deferred_cold_started": true,
+      "offered": 13,
+      "policy_semantics": true,
+      "reached_measured_threshold": true,
+      "retries": 1,
+      "success": true,
+      "verified_outputs": 13
+    },
+    "live.canonical.unseen": {
+      "changed_behavior": null,
+      "decision_rounds": 22,
+      "hot_deferred_cold_started": true,
+      "offered": 13,
+      "policy_semantics": false,
+      "reached_measured_threshold": true,
+      "retries": 0,
+      "success": false,
+      "verified_outputs": 13
+    },
+    "live.recovery.003": {
+      "changed_behavior": null,
+      "decision_rounds": 37,
+      "hot_deferred_cold_started": true,
+      "offered": 13,
+      "policy_semantics": true,
+      "reached_measured_threshold": true,
+      "retries": 1,
+      "success": true,
+      "verified_outputs": 13
+    },
+    "live.unseen.002": {
+      "changed_behavior": null,
+      "decision_rounds": 28,
+      "hot_deferred_cold_started": true,
+      "offered": 13,
+      "policy_semantics": true,
+      "reached_measured_threshold": true,
+      "retries": 0,
+      "success": true,
+      "verified_outputs": 13
+    }
+  },
+  "joint-42": {
+    "live.background.000": {
+      "changed_behavior": false,
+      "decision_rounds": 19,
+      "hot_deferred_cold_started": null,
+      "offered": 13,
+      "policy_semantics": false,
+      "reached_measured_threshold": null,
+      "retries": 0,
+      "success": false,
+      "verified_outputs": 13
+    },
+    "live.canonical.background": {
+      "changed_behavior": true,
+      "decision_rounds": 77,
+      "hot_deferred_cold_started": null,
+      "offered": 13,
+      "policy_semantics": true,
+      "reached_measured_threshold": null,
+      "retries": 0,
+      "success": true,
+      "verified_outputs": 13
+    },
+    "live.canonical.recovery": {
+      "changed_behavior": null,
+      "decision_rounds": 38,
+      "hot_deferred_cold_started": true,
+      "offered": 13,
+      "policy_semantics": true,
+      "reached_measured_threshold": true,
+      "retries": 1,
+      "success": true,
+      "verified_outputs": 13
+    },
+    "live.canonical.unseen": {
+      "changed_behavior": null,
+      "decision_rounds": 21,
+      "hot_deferred_cold_started": true,
+      "offered": 13,
+      "policy_semantics": false,
+      "reached_measured_threshold": true,
+      "retries": 0,
+      "success": false,
+      "verified_outputs": 13
+    },
+    "live.recovery.003": {
+      "changed_behavior": null,
+      "decision_rounds": 38,
+      "hot_deferred_cold_started": true,
+      "offered": 13,
+      "policy_semantics": true,
+      "reached_measured_threshold": true,
+      "retries": 1,
+      "success": true,
+      "verified_outputs": 13
+    },
+    "live.unseen.002": {
+      "changed_behavior": null,
+      "decision_rounds": 24,
+      "hot_deferred_cold_started": true,
+      "offered": 13,
+      "policy_semantics": false,
+      "reached_measured_threshold": true,
+      "retries": 0,
+      "success": false,
+      "verified_outputs": 13
+    }
+  },
+  "joint-91": {
+    "live.background.000": {
+      "changed_behavior": false,
+      "decision_rounds": 65,
+      "hot_deferred_cold_started": null,
+      "offered": 13,
+      "policy_semantics": true,
+      "reached_measured_threshold": null,
+      "retries": 0,
+      "success": false,
+      "verified_outputs": 13
+    },
+    "live.canonical.background": {
+      "changed_behavior": true,
+      "decision_rounds": 82,
+      "hot_deferred_cold_started": null,
+      "offered": 13,
+      "policy_semantics": true,
+      "reached_measured_threshold": null,
+      "retries": 0,
+      "success": true,
+      "verified_outputs": 13
+    },
+    "live.canonical.recovery": {
+      "changed_behavior": null,
+      "decision_rounds": 37,
+      "hot_deferred_cold_started": true,
+      "offered": 13,
+      "policy_semantics": true,
+      "reached_measured_threshold": true,
+      "retries": 1,
+      "success": true,
+      "verified_outputs": 13
+    },
+    "live.canonical.unseen": {
+      "changed_behavior": null,
+      "decision_rounds": 30,
+      "hot_deferred_cold_started": true,
+      "offered": 13,
+      "policy_semantics": true,
+      "reached_measured_threshold": true,
+      "retries": 0,
+      "success": true,
+      "verified_outputs": 13
+    },
+    "live.recovery.003": {
+      "changed_behavior": null,
+      "decision_rounds": 0,
+      "hot_deferred_cold_started": null,
+      "offered": 13,
+      "policy_semantics": false,
+      "reached_measured_threshold": false,
+      "retries": 0,
+      "success": false,
+      "verified_outputs": 0
+    },
+    "live.unseen.002": {
+      "changed_behavior": null,
+      "decision_rounds": 29,
+      "hot_deferred_cold_started": true,
+      "offered": 13,
+      "policy_semantics": true,
+      "reached_measured_threshold": true,
+      "retries": 0,
+      "success": true,
+      "verified_outputs": 13
+    }
+  },
+  "separate-137": {
+    "live.background.000": {
+      "changed_behavior": false,
+      "decision_rounds": 17,
+      "hot_deferred_cold_started": null,
+      "offered": 13,
+      "policy_semantics": false,
+      "reached_measured_threshold": null,
+      "retries": 0,
+      "success": false,
+      "verified_outputs": 13
+    },
+    "live.canonical.background": {
+      "changed_behavior": true,
+      "decision_rounds": 70,
+      "hot_deferred_cold_started": null,
+      "offered": 13,
+      "policy_semantics": true,
+      "reached_measured_threshold": null,
+      "retries": 0,
+      "success": true,
+      "verified_outputs": 13
+    },
+    "live.canonical.recovery": {
+      "changed_behavior": null,
+      "decision_rounds": 36,
+      "hot_deferred_cold_started": true,
+      "offered": 13,
+      "policy_semantics": true,
+      "reached_measured_threshold": true,
+      "retries": 1,
+      "success": true,
+      "verified_outputs": 13
+    },
+    "live.canonical.unseen": {
+      "changed_behavior": null,
+      "decision_rounds": 21,
+      "hot_deferred_cold_started": true,
+      "offered": 13,
+      "policy_semantics": false,
+      "reached_measured_threshold": true,
+      "retries": 0,
+      "success": false,
+      "verified_outputs": 13
+    },
+    "live.recovery.003": {
+      "changed_behavior": null,
+      "decision_rounds": 36,
+      "hot_deferred_cold_started": true,
+      "offered": 13,
+      "policy_semantics": true,
+      "reached_measured_threshold": true,
+      "retries": 1,
+      "success": true,
+      "verified_outputs": 13
+    },
+    "live.unseen.002": {
+      "changed_behavior": null,
+      "decision_rounds": 22,
+      "hot_deferred_cold_started": true,
+      "offered": 13,
+      "policy_semantics": false,
+      "reached_measured_threshold": true,
+      "retries": 0,
+      "success": false,
+      "verified_outputs": 13
+    }
+  },
+  "separate-42": {
+    "live.background.000": {
+      "changed_behavior": false,
+      "decision_rounds": 16,
+      "hot_deferred_cold_started": null,
+      "offered": 13,
+      "policy_semantics": false,
+      "reached_measured_threshold": null,
+      "retries": 0,
+      "success": false,
+      "verified_outputs": 13
+    },
+    "live.canonical.background": {
+      "changed_behavior": true,
+      "decision_rounds": 79,
+      "hot_deferred_cold_started": null,
+      "offered": 13,
+      "policy_semantics": true,
+      "reached_measured_threshold": null,
+      "retries": 0,
+      "success": true,
+      "verified_outputs": 13
+    },
+    "live.canonical.recovery": {
+      "changed_behavior": null,
+      "decision_rounds": 37,
+      "hot_deferred_cold_started": true,
+      "offered": 13,
+      "policy_semantics": true,
+      "reached_measured_threshold": true,
+      "retries": 1,
+      "success": true,
+      "verified_outputs": 13
+    },
+    "live.canonical.unseen": {
+      "changed_behavior": null,
+      "decision_rounds": 22,
+      "hot_deferred_cold_started": true,
+      "offered": 13,
+      "policy_semantics": false,
+      "reached_measured_threshold": true,
+      "retries": 0,
+      "success": false,
+      "verified_outputs": 13
+    },
+    "live.recovery.003": {
+      "changed_behavior": null,
+      "decision_rounds": 34,
+      "hot_deferred_cold_started": false,
+      "offered": 13,
+      "policy_semantics": false,
+      "reached_measured_threshold": true,
+      "retries": 1,
+      "success": false,
+      "verified_outputs": 13
+    },
+    "live.unseen.002": {
+      "changed_behavior": null,
+      "decision_rounds": 22,
+      "hot_deferred_cold_started": true,
+      "offered": 13,
+      "policy_semantics": false,
+      "reached_measured_threshold": true,
+      "retries": 0,
+      "success": false,
+      "verified_outputs": 13
+    }
+  },
+  "separate-91": {
+    "live.background.000": {
+      "changed_behavior": false,
+      "decision_rounds": 72,
+      "hot_deferred_cold_started": null,
+      "offered": 13,
+      "policy_semantics": false,
+      "reached_measured_threshold": null,
+      "retries": 0,
+      "success": false,
+      "verified_outputs": 13
+    },
+    "live.canonical.background": {
+      "changed_behavior": true,
+      "decision_rounds": 75,
+      "hot_deferred_cold_started": null,
+      "offered": 13,
+      "policy_semantics": true,
+      "reached_measured_threshold": null,
+      "retries": 0,
+      "success": true,
+      "verified_outputs": 13
+    },
+    "live.canonical.recovery": {
+      "changed_behavior": null,
+      "decision_rounds": 34,
+      "hot_deferred_cold_started": true,
+      "offered": 13,
+      "policy_semantics": true,
+      "reached_measured_threshold": true,
+      "retries": 1,
+      "success": true,
+      "verified_outputs": 13
+    },
+    "live.canonical.unseen": {
+      "changed_behavior": null,
+      "decision_rounds": 28,
+      "hot_deferred_cold_started": true,
+      "offered": 13,
+      "policy_semantics": true,
+      "reached_measured_threshold": true,
+      "retries": 0,
+      "success": true,
+      "verified_outputs": 13
+    },
+    "live.recovery.003": {
+      "changed_behavior": null,
+      "decision_rounds": 36,
+      "hot_deferred_cold_started": true,
+      "offered": 13,
+      "policy_semantics": true,
+      "reached_measured_threshold": true,
+      "retries": 1,
+      "success": true,
+      "verified_outputs": 13
+    },
+    "live.unseen.002": {
+      "changed_behavior": null,
+      "decision_rounds": 23,
+      "hot_deferred_cold_started": false,
+      "offered": 13,
+      "policy_semantics": false,
+      "reached_measured_threshold": true,
+      "retries": 0,
+      "success": false,
+      "verified_outputs": 13
+    }
+  },
+  "typed-137": {
+    "live.background.000": {
+      "changed_behavior": false,
+      "decision_rounds": 20,
+      "hot_deferred_cold_started": null,
+      "offered": 13,
+      "policy_semantics": false,
+      "reached_measured_threshold": null,
+      "retries": 0,
+      "success": false,
+      "verified_outputs": 13
+    },
+    "live.canonical.background": {
+      "changed_behavior": true,
+      "decision_rounds": 81,
+      "hot_deferred_cold_started": null,
+      "offered": 13,
+      "policy_semantics": true,
+      "reached_measured_threshold": null,
+      "retries": 0,
+      "success": true,
+      "verified_outputs": 13
+    },
+    "live.canonical.recovery": {
+      "changed_behavior": null,
+      "decision_rounds": 35,
+      "hot_deferred_cold_started": true,
+      "offered": 13,
+      "policy_semantics": true,
+      "reached_measured_threshold": true,
+      "retries": 1,
+      "success": true,
+      "verified_outputs": 13
+    },
+    "live.canonical.unseen": {
+      "changed_behavior": null,
+      "decision_rounds": 25,
+      "hot_deferred_cold_started": true,
+      "offered": 13,
+      "policy_semantics": true,
+      "reached_measured_threshold": true,
+      "retries": 0,
+      "success": true,
+      "verified_outputs": 13
+    },
+    "live.recovery.003": {
+      "changed_behavior": null,
+      "decision_rounds": 36,
+      "hot_deferred_cold_started": true,
+      "offered": 13,
+      "policy_semantics": true,
+      "reached_measured_threshold": true,
+      "retries": 1,
+      "success": true,
+      "verified_outputs": 13
+    },
+    "live.unseen.002": {
+      "changed_behavior": null,
+      "decision_rounds": 29,
+      "hot_deferred_cold_started": true,
+      "offered": 13,
+      "policy_semantics": true,
+      "reached_measured_threshold": true,
+      "retries": 0,
+      "success": true,
+      "verified_outputs": 13
+    }
+  },
+  "typed-42": {
+    "live.background.000": {
+      "changed_behavior": false,
+      "decision_rounds": 103,
+      "hot_deferred_cold_started": null,
+      "offered": 13,
+      "policy_semantics": false,
+      "reached_measured_threshold": null,
+      "retries": 0,
+      "success": false,
+      "verified_outputs": 13
+    },
+    "live.canonical.background": {
+      "changed_behavior": true,
+      "decision_rounds": 78,
+      "hot_deferred_cold_started": null,
+      "offered": 13,
+      "policy_semantics": true,
+      "reached_measured_threshold": null,
+      "retries": 0,
+      "success": true,
+      "verified_outputs": 13
+    },
+    "live.canonical.recovery": {
+      "changed_behavior": null,
+      "decision_rounds": 37,
+      "hot_deferred_cold_started": true,
+      "offered": 13,
+      "policy_semantics": true,
+      "reached_measured_threshold": true,
+      "retries": 1,
+      "success": true,
+      "verified_outputs": 13
+    },
+    "live.canonical.unseen": {
+      "changed_behavior": null,
+      "decision_rounds": 22,
+      "hot_deferred_cold_started": true,
+      "offered": 13,
+      "policy_semantics": false,
+      "reached_measured_threshold": true,
+      "retries": 0,
+      "success": false,
+      "verified_outputs": 13
+    },
+    "live.recovery.003": {
+      "changed_behavior": null,
+      "decision_rounds": 33,
+      "hot_deferred_cold_started": false,
+      "offered": 13,
+      "policy_semantics": false,
+      "reached_measured_threshold": true,
+      "retries": 0,
+      "success": false,
+      "verified_outputs": 12
+    },
+    "live.unseen.002": {
+      "changed_behavior": null,
+      "decision_rounds": 26,
+      "hot_deferred_cold_started": true,
+      "offered": 13,
+      "policy_semantics": false,
+      "reached_measured_threshold": true,
+      "retries": 0,
+      "success": false,
+      "verified_outputs": 13
+    }
+  },
+  "typed-91": {
+    "live.background.000": {
+      "changed_behavior": false,
+      "decision_rounds": 48,
+      "hot_deferred_cold_started": null,
+      "offered": 13,
+      "policy_semantics": false,
+      "reached_measured_threshold": null,
+      "retries": 0,
+      "success": false,
+      "verified_outputs": 13
+    },
+    "live.canonical.background": {
+      "changed_behavior": true,
+      "decision_rounds": 82,
+      "hot_deferred_cold_started": null,
+      "offered": 13,
+      "policy_semantics": true,
+      "reached_measured_threshold": null,
+      "retries": 0,
+      "success": true,
+      "verified_outputs": 13
+    },
+    "live.canonical.recovery": {
+      "changed_behavior": null,
+      "decision_rounds": 37,
+      "hot_deferred_cold_started": true,
+      "offered": 13,
+      "policy_semantics": true,
+      "reached_measured_threshold": true,
+      "retries": 1,
+      "success": true,
+      "verified_outputs": 13
+    },
+    "live.canonical.unseen": {
+      "changed_behavior": null,
+      "decision_rounds": 27,
+      "hot_deferred_cold_started": true,
+      "offered": 13,
+      "policy_semantics": true,
+      "reached_measured_threshold": true,
+      "retries": 0,
+      "success": true,
+      "verified_outputs": 13
+    },
+    "live.recovery.003": {
+      "changed_behavior": null,
+      "decision_rounds": 38,
+      "hot_deferred_cold_started": true,
+      "offered": 13,
+      "policy_semantics": true,
+      "reached_measured_threshold": true,
+      "retries": 1,
+      "success": true,
+      "verified_outputs": 13
+    },
+    "live.unseen.002": {
+      "changed_behavior": null,
+      "decision_rounds": 20,
+      "hot_deferred_cold_started": true,
+      "offered": 13,
+      "policy_semantics": false,
+      "reached_measured_threshold": true,
+      "retries": 0,
+      "success": false,
+      "verified_outputs": 13
+    }
+  }
+}

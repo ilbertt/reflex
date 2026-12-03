@@ -1,0 +1,654 @@
+{
+  "corpus": {
+    "expanded_train": {
+      "digest": "30ab293480e50b32389398cf58e33cf1cd51b4b02a6adf92d02a1efcb0b4bbda",
+      "n": 288,
+      "unique_prompts": 84,
+      "verified_decisions": 145152
+    },
+    "live": {
+      "digest": "dec3a358f3310a8158f1a9fd816cb870eef8bdad8091d3ad168a11d04948c2bf",
+      "n": 4,
+      "unique_prompts": 4,
+      "verified_decisions": 2016
+    },
+    "test": {
+      "digest": "94673f819c54b193cefddcfea9842916e028901cc6e1f70a8b9605eda057cbc3",
+      "n": 41,
+      "unique_prompts": 32,
+      "verified_decisions": 20664
+    },
+    "validation": {
+      "digest": "bacd66402b355f0d24b378e8c9ebfb88567213d7f6d5ca776e0120f9b8383b52",
+      "n": 48,
+      "unique_prompts": 48,
+      "verified_decisions": 24192
+    }
+  },
+  "models": {
+    "assembly-137": {
+      "cohorts": {
+        "event_pair": [
+          0,
+          4
+        ],
+        "familiar": [
+          8,
+          8
+        ],
+        "independent": [
+          2,
+          8
+        ],
+        "literal": [
+          0,
+          1
+        ],
+        "new_class": [
+          0,
+          4
+        ],
+        "preference": [
+          4,
+          4
+        ],
+        "threshold": [
+          0,
+          4
+        ],
+        "unseen_combination": [
+          2,
+          8
+        ]
+      },
+      "oracle": {
+        "actual": 16,
+        "body_only": 30,
+        "both": 41,
+        "event_only": 27,
+        "rewrapped": 16
+      },
+      "replayed": {
+        "live": 4,
+        "test": 41,
+        "validation": 48
+      }
+    },
+    "assembly-42": {
+      "cohorts": {
+        "event_pair": [
+          0,
+          4
+        ],
+        "familiar": [
+          8,
+          8
+        ],
+        "independent": [
+          4,
+          8
+        ],
+        "literal": [
+          1,
+          1
+        ],
+        "new_class": [
+          0,
+          4
+        ],
+        "preference": [
+          4,
+          4
+        ],
+        "threshold": [
+          0,
+          4
+        ],
+        "unseen_combination": [
+          8,
+          8
+        ]
+      },
+      "oracle": {
+        "actual": 25,
+        "body_only": 35,
+        "both": 41,
+        "event_only": 31,
+        "rewrapped": 25
+      },
+      "replayed": {
+        "live": 4,
+        "test": 41,
+        "validation": 48
+      }
+    },
+    "assembly-91": {
+      "cohorts": {
+        "event_pair": [
+          0,
+          4
+        ],
+        "familiar": [
+          8,
+          8
+        ],
+        "independent": [
+          4,
+          8
+        ],
+        "literal": [
+          1,
+          1
+        ],
+        "new_class": [
+          0,
+          4
+        ],
+        "preference": [
+          4,
+          4
+        ],
+        "threshold": [
+          0,
+          4
+        ],
+        "unseen_combination": [
+          3,
+          8
+        ]
+      },
+      "oracle": {
+        "actual": 20,
+        "body_only": 31,
+        "both": 41,
+        "event_only": 28,
+        "rewrapped": 20
+      },
+      "replayed": {
+        "live": 4,
+        "test": 41,
+        "validation": 48
+      }
+    },
+    "joint-137": {
+      "cohorts": {
+        "event_pair": [
+          0,
+          4
+        ],
+        "familiar": [
+          8,
+          8
+        ],
+        "independent": [
+          4,
+          8
+        ],
+        "literal": [
+          1,
+          1
+        ],
+        "new_class": [
+          0,
+          4
+        ],
+        "preference": [
+          4,
+          4
+        ],
+        "threshold": [
+          4,
+          4
+        ],
+        "unseen_combination": [
+          6,
+          8
+        ]
+      },
+      "oracle": {
+        "actual": 27,
+        "body_only": 33,
+        "both": 41,
+        "event_only": 33,
+        "rewrapped": 27
+      },
+      "replayed": {
+        "live": 4,
+        "test": 41,
+        "validation": 48
+      }
+    },
+    "joint-42": {
+      "cohorts": {
+        "event_pair": [
+          0,
+          4
+        ],
+        "familiar": [
+          8,
+          8
+        ],
+        "independent": [
+          2,
+          8
+        ],
+        "literal": [
+          0,
+          1
+        ],
+        "new_class": [
+          0,
+          4
+        ],
+        "preference": [
+          4,
+          4
+        ],
+        "threshold": [
+          4,
+          4
+        ],
+        "unseen_combination": [
+          0,
+          8
+        ]
+      },
+      "oracle": {
+        "actual": 18,
+        "body_only": 36,
+        "both": 41,
+        "event_only": 22,
+        "rewrapped": 18
+      },
+      "replayed": {
+        "live": 4,
+        "test": 41,
+        "validation": 48
+      }
+    },
+    "joint-91": {
+      "cohorts": {
+        "event_pair": [
+          0,
+          4
+        ],
+        "familiar": [
+          8,
+          8
+        ],
+        "independent": [
+          2,
+          8
+        ],
+        "literal": [
+          1,
+          1
+        ],
+        "new_class": [
+          0,
+          4
+        ],
+        "preference": [
+          4,
+          4
+        ],
+        "threshold": [
+          4,
+          4
+        ],
+        "unseen_combination": [
+          8,
+          8
+        ]
+      },
+      "oracle": {
+        "actual": 27,
+        "body_only": 31,
+        "both": 41,
+        "event_only": 33,
+        "rewrapped": 27
+      },
+      "replayed": {
+        "live": 4,
+        "test": 41,
+        "validation": 48
+      }
+    },
+    "separate-137": {
+      "cohorts": {
+        "event_pair": [
+          0,
+          4
+        ],
+        "familiar": [
+          8,
+          8
+        ],
+        "independent": [
+          6,
+          8
+        ],
+        "literal": [
+          0,
+          1
+        ],
+        "new_class": [
+          0,
+          4
+        ],
+        "preference": [
+          4,
+          4
+        ],
+        "threshold": [
+          4,
+          4
+        ],
+        "unseen_combination": [
+          4,
+          8
+        ]
+      },
+      "oracle": {
+        "actual": 26,
+        "body_only": 34,
+        "both": 41,
+        "event_only": 29,
+        "rewrapped": 26
+      },
+      "replayed": {
+        "live": 4,
+        "test": 41,
+        "validation": 48
+      }
+    },
+    "separate-42": {
+      "cohorts": {
+        "event_pair": [
+          0,
+          4
+        ],
+        "familiar": [
+          8,
+          8
+        ],
+        "independent": [
+          2,
+          8
+        ],
+        "literal": [
+          0,
+          1
+        ],
+        "new_class": [
+          0,
+          4
+        ],
+        "preference": [
+          4,
+          4
+        ],
+        "threshold": [
+          4,
+          4
+        ],
+        "unseen_combination": [
+          2,
+          8
+        ]
+      },
+      "oracle": {
+        "actual": 20,
+        "body_only": 36,
+        "both": 41,
+        "event_only": 23,
+        "rewrapped": 20
+      },
+      "replayed": {
+        "live": 4,
+        "test": 41,
+        "validation": 48
+      }
+    },
+    "separate-91": {
+      "cohorts": {
+        "event_pair": [
+          0,
+          4
+        ],
+        "familiar": [
+          8,
+          8
+        ],
+        "independent": [
+          4,
+          8
+        ],
+        "literal": [
+          0,
+          1
+        ],
+        "new_class": [
+          0,
+          4
+        ],
+        "preference": [
+          4,
+          4
+        ],
+        "threshold": [
+          4,
+          4
+        ],
+        "unseen_combination": [
+          2,
+          8
+        ]
+      },
+      "oracle": {
+        "actual": 22,
+        "body_only": 33,
+        "both": 41,
+        "event_only": 30,
+        "rewrapped": 22
+      },
+      "replayed": {
+        "live": 4,
+        "test": 41,
+        "validation": 48
+      }
+    },
+    "typed-137": {
+      "cohorts": {
+        "event_pair": [
+          0,
+          4
+        ],
+        "familiar": [
+          8,
+          8
+        ],
+        "independent": [
+          6,
+          8
+        ],
+        "literal": [
+          0,
+          1
+        ],
+        "new_class": [
+          0,
+          4
+        ],
+        "preference": [
+          4,
+          4
+        ],
+        "threshold": [
+          4,
+          4
+        ],
+        "unseen_combination": [
+          8,
+          8
+        ]
+      },
+      "oracle": {
+        "actual": 30,
+        "body_only": 36,
+        "both": 41,
+        "event_only": 34,
+        "rewrapped": 30
+      },
+      "replayed": {
+        "live": 4,
+        "test": 41,
+        "validation": 48
+      }
+    },
+    "typed-42": {
+      "cohorts": {
+        "event_pair": [
+          0,
+          4
+        ],
+        "familiar": [
+          8,
+          8
+        ],
+        "independent": [
+          2,
+          8
+        ],
+        "literal": [
+          0,
+          1
+        ],
+        "new_class": [
+          0,
+          4
+        ],
+        "preference": [
+          4,
+          4
+        ],
+        "threshold": [
+          2,
+          4
+        ],
+        "unseen_combination": [
+          3,
+          8
+        ]
+      },
+      "oracle": {
+        "actual": 19,
+        "body_only": 30,
+        "both": 41,
+        "event_only": 24,
+        "rewrapped": 19
+      },
+      "replayed": {
+        "live": 4,
+        "test": 41,
+        "validation": 48
+      }
+    },
+    "typed-42-reduced": {
+      "cohorts": {
+        "event_pair": [
+          0,
+          4
+        ],
+        "familiar": [
+          8,
+          8
+        ],
+        "independent": [
+          0,
+          8
+        ],
+        "literal": [
+          0,
+          1
+        ],
+        "new_class": [
+          0,
+          4
+        ],
+        "preference": [
+          4,
+          4
+        ],
+        "threshold": [
+          4,
+          4
+        ],
+        "unseen_combination": [
+          2,
+          8
+        ]
+      },
+      "oracle": {
+        "actual": 18,
+        "body_only": 30,
+        "both": 41,
+        "event_only": 20,
+        "rewrapped": 18
+      },
+      "replayed": {
+        "live": 4,
+        "test": 41,
+        "validation": 48
+      }
+    },
+    "typed-91": {
+      "cohorts": {
+        "event_pair": [
+          0,
+          4
+        ],
+        "familiar": [
+          8,
+          8
+        ],
+        "independent": [
+          4,
+          8
+        ],
+        "literal": [
+          0,
+          1
+        ],
+        "new_class": [
+          0,
+          4
+        ],
+        "preference": [
+          4,
+          4
+        ],
+        "threshold": [
+          4,
+          4
+        ],
+        "unseen_combination": [
+          6,
+          8
+        ]
+      },
+      "oracle": {
+        "actual": 26,
+        "body_only": 32,
+        "both": 41,
+        "event_only": 35,
+        "rewrapped": 26
+      },
+      "replayed": {
+        "live": 4,
+        "test": 41,
+        "validation": 48
+      }
+    }
+  }
+}

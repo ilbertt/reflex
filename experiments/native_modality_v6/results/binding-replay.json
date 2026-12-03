@@ -1,0 +1,221 @@
+{
+  "corpus": {
+    "fresh": 48,
+    "fresh_base_wordings": 8,
+    "fresh_distinct_prompts": 16,
+    "fresh_laws": 4,
+    "fresh_layouts": 48,
+    "held_pairs": [
+      [
+        1,
+        4
+      ],
+      [
+        2,
+        3
+      ]
+    ],
+    "original_test": 43,
+    "seed_order": [
+      42,
+      91,
+      137
+    ],
+    "single_subscription": 112,
+    "train": 280,
+    "validation": 28
+  },
+  "prior": {
+    "assembly-137": {
+      "exact_association": 9,
+      "exact_events": 9,
+      "n": 48,
+      "passed": 0
+    },
+    "assembly-42": {
+      "exact_association": 0,
+      "exact_events": 0,
+      "n": 48,
+      "passed": 0
+    },
+    "assembly-91": {
+      "exact_association": 3,
+      "exact_events": 6,
+      "n": 48,
+      "passed": 3
+    },
+    "direct-137": {
+      "exact_association": 0,
+      "exact_events": 0,
+      "n": 48,
+      "passed": 0
+    },
+    "direct-42": {
+      "exact_association": 0,
+      "exact_events": 0,
+      "n": 48,
+      "passed": 0
+    },
+    "direct-91": {
+      "exact_association": 0,
+      "exact_events": 0,
+      "n": 48,
+      "passed": 0
+    },
+    "factored_inline-137": {
+      "exact_association": 0,
+      "exact_events": 0,
+      "n": 48,
+      "passed": 0
+    },
+    "factored_inline-42": {
+      "exact_association": 0,
+      "exact_events": 0,
+      "n": 48,
+      "passed": 0
+    },
+    "factored_inline-91": {
+      "exact_association": 0,
+      "exact_events": 0,
+      "n": 48,
+      "passed": 0
+    },
+    "typed-137": {
+      "exact_association": 0,
+      "exact_events": 0,
+      "n": 48,
+      "passed": 0
+    },
+    "typed-42": {
+      "exact_association": 0,
+      "exact_events": 0,
+      "n": 48,
+      "passed": 0
+    },
+    "typed-91": {
+      "exact_association": 0,
+      "exact_events": 0,
+      "n": 48,
+      "passed": 0
+    }
+  },
+  "runs": {
+    "joint-137": {
+      "changed": [],
+      "counts": {
+        "cpu_exact_actions": 91,
+        "cpu_same_outcomes": 91,
+        "oracle_functional_correct": 91,
+        "recorded_cases": 91,
+        "recorded_functional_correct": 18,
+        "recorded_packets": 2743,
+        "relocated_canonical_actions_match": 91,
+        "relocated_outcomes_match": 91
+      }
+    },
+    "joint-42": {
+      "changed": [],
+      "counts": {
+        "cpu_exact_actions": 91,
+        "cpu_same_outcomes": 91,
+        "oracle_functional_correct": 91,
+        "recorded_cases": 91,
+        "recorded_functional_correct": 18,
+        "recorded_packets": 2415,
+        "relocated_canonical_actions_match": 91,
+        "relocated_outcomes_match": 91
+      }
+    },
+    "joint-91": {
+      "changed": [],
+      "counts": {
+        "cpu_exact_actions": 91,
+        "cpu_same_outcomes": 91,
+        "oracle_functional_correct": 91,
+        "recorded_cases": 91,
+        "recorded_functional_correct": 13,
+        "recorded_packets": 2762,
+        "relocated_canonical_actions_match": 91,
+        "relocated_outcomes_match": 91
+      }
+    },
+    "separate-137": {
+      "changed": [],
+      "counts": {
+        "cpu_exact_actions": 91,
+        "cpu_same_outcomes": 91,
+        "oracle_functional_correct": 91,
+        "recorded_cases": 91,
+        "recorded_functional_correct": 17,
+        "recorded_packets": 2671,
+        "relocated_canonical_actions_match": 91,
+        "relocated_outcomes_match": 91
+      }
+    },
+    "separate-42": {
+      "changed": [],
+      "counts": {
+        "cpu_exact_actions": 91,
+        "cpu_same_outcomes": 91,
+        "oracle_functional_correct": 91,
+        "recorded_cases": 91,
+        "recorded_functional_correct": 14,
+        "recorded_packets": 2499,
+        "relocated_canonical_actions_match": 91,
+        "relocated_outcomes_match": 91
+      }
+    },
+    "separate-91": {
+      "changed": [],
+      "counts": {
+        "cpu_exact_actions": 91,
+        "cpu_same_outcomes": 91,
+        "oracle_functional_correct": 91,
+        "recorded_cases": 91,
+        "recorded_functional_correct": 15,
+        "recorded_packets": 2717,
+        "relocated_canonical_actions_match": 91,
+        "relocated_outcomes_match": 91
+      }
+    },
+    "typed-137": {
+      "changed": [],
+      "counts": {
+        "cpu_exact_actions": 91,
+        "cpu_same_outcomes": 91,
+        "oracle_functional_correct": 91,
+        "recorded_cases": 91,
+        "recorded_functional_correct": 20,
+        "recorded_packets": 2741,
+        "relocated_canonical_actions_match": 91,
+        "relocated_outcomes_match": 91
+      }
+    },
+    "typed-42": {
+      "changed": [],
+      "counts": {
+        "cpu_exact_actions": 91,
+        "cpu_same_outcomes": 91,
+        "oracle_functional_correct": 91,
+        "recorded_cases": 91,
+        "recorded_functional_correct": 15,
+        "recorded_packets": 2613,
+        "relocated_canonical_actions_match": 91,
+        "relocated_outcomes_match": 91
+      }
+    },
+    "typed-91": {
+      "changed": [],
+      "counts": {
+        "cpu_exact_actions": 91,
+        "cpu_same_outcomes": 91,
+        "oracle_functional_correct": 91,
+        "recorded_cases": 91,
+        "recorded_functional_correct": 17,
+        "recorded_packets": 2720,
+        "relocated_canonical_actions_match": 91,
+        "relocated_outcomes_match": 91
+      }
+    }
+  }
+}
