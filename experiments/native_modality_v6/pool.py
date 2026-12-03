@@ -158,8 +158,9 @@ class RealPool:
             j=self.jobs[packet[1]]
             state=("pending","running","done","failed","cancelled").index(j.state)+1
             sampled=self.active.get(j.id,(0,None))[1]
-            return (0,j.id,state,j.kind,j.retries,sum(a["cpu_ns"] for a in j.attempts)+(sampled.cpu_ns if sampled else 0),
-                    sampled.rss_bytes if sampled else 0,
+            known=j.state!="running" or (sampled is not None and sampled.rss_bytes>0)
+            return (0,j.id,state,j.kind,j.retries,(sum(a["cpu_ns"] for a in j.attempts)+(sampled.cpu_ns if sampled else 0)) if known else -1,
+                    (sampled.rss_bytes if sampled else 0) if known else -1,
                     max([a["peak_rss_bytes"] for a in j.attempts]+[sampled.peak_rss_bytes if sampled else 0]),
                     len(j.output),len(j.attempts))
         return (4,)
