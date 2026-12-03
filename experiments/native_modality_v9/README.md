@@ -31,7 +31,7 @@ The recorded demo allows only a single QEMU launch, blocks sockets and host mode
 
 ## Reproduction
 
-Use Python 3.12, a host C compiler, LLVM Clang/lld/llvm-objcopy with x86-64 support, and QEMU. Reference compiler/linker version was 23.1.5. Packaging the UEFI variant also requires mtools; firmware verification uses OVMF. Start from the v9 checkout:
+Use Python 3.12, a host C compiler, LLVM Clang/lld/llvm-objcopy with x86-64 support, and QEMU. The reference direct ELF used Homebrew Clang/lld 23.1.5. The published UEFI ELF used Apple Clang 21.0.0 (clang-2100.1.1.101) with lld 23.1.5. Packaging the UEFI variant also requires mtools; firmware verification uses OVMF. Start from the v9 checkout:
 
 ```bash
 python3.12 -m venv .venv
@@ -70,6 +70,12 @@ zstd -d reflex-v9-uefi.img.zst -o /tmp/reflex-v9-uefi.img
 python3 -S -m experiments.native_modality_v9.guest.firmware_verify \
   --image /tmp/reflex-v9-uefi.img --firmware-dir /opt/homebrew/share/qemu \
   --prompt 'Set the batch floor to 23 ms.' --out /tmp/reflex9-uefi-run.json
+```
+
+To reproduce the published firmware disk bytes on the reference Mac, use Apple Clang for the firmware build, LLVM lld 23.1.5, and mtools 4.0.50. The resulting raw disk SHA-256 is `b589796abbd67be874d875f1c72eb546d6b6a76d1df1c39fd12f970164c4dfb2`.
+
+```bash
+CLANG=/usr/bin/clang bash experiments/native_modality_v9/reproduce.sh firmware
 ```
 
 See the [guest protocol, board requirements and migration plan](guest/README.md) for CPU extensions, loader, RAM, UART and interrupt assumptions.

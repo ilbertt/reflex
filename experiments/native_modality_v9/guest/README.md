@@ -66,7 +66,7 @@ To reproduce packaging, install GNU mtools 4.0.50 (mformat, mmd, mcopy), QEMU x8
 
 ```bash
 v=experiments/native_modality_v9
-bash "$v/build.sh" /tmp/reflex9-fw-build firmware
+CLANG=/usr/bin/clang bash "$v/build.sh" /tmp/reflex9-fw-build firmware
 python3 -S -m experiments.native_modality_v9.guest.firmware \
   --kernel /tmp/reflex9-fw-build/reflex-v9.elf \
   --out /tmp/reflex-v9-uefi.img --loader-dir /tmp/reflex9-limine
@@ -76,3 +76,5 @@ python3 -S -m experiments.native_modality_v9.guest.firmware_verify \
 ```
 
 A fresh OVMF process booted the read-only virtual USB without QEMU's direct `-kernel` loader. The guest reached serial inspection in 7.169 s and returned a fresh Qwen response at 13.488 s from process start. It saw the 23 ms input object, emitted `[1,1,1]`, committed revision 1 and returned a 23 ms wake target under ring 3. Physical hardware was not tested. Before attempting a physical boot, identify a separately authorized board, verify its E820 layout, UART header, CPU features, boot policy and PIC/PIT compatibility, and preserve its normal boot media. Capture serial output from the first lab boot and run the same inspection, protection and timer checks before interpreting throughput.
+
+The released direct ELF used Homebrew Clang 23.1.5. The separately linked firmware ELF used Apple Clang 21.0.0 (clang-2100.1.1.101). Both used lld 23.1.5. A clean public checkout reproduced the 534,773,760-byte raw disk byte-for-byte with the original firmware compiler and mtools 4.0.50. A Homebrew Clang firmware rebuild has the same trained data but different executable bytes and image identity.
