@@ -1,0 +1,17 @@
+# Reflex v7 progress
+
+V7 branches from published v6 commit `3adae3b67425dbca7e1a08e963c469d0ad2b610c`. The host pool and bootable guest use separate worktrees. A third worktree owns learning. The lead owns cloud resources, the v6 diagnostic, cross-track integration and publication.
+
+## Interfaces frozen before implementation
+
+Track A extends the v6 transaction with a fourth SAVE result. An integer specifies the job age in milliseconds at which the policy wants another timer event, with −1 disabling the request. The first three results keep their v6 meanings. Interactive outstanding work and job cost occupy observation fields 10 and 11. Event handles are 101 through 107, in v6 kind order. The worker supervisor owns the monotonic clock, job handles and operation limits. User preferences belong in numerical programs.
+
+Track B initially accepts the original v6 nine-field score ABI over a framed local virtual serial channel. It will consume fresh v6 checkpoint output and independently check results against both the existing device and the requested behavior. This narrower shared ABI permits testing guest execution independently of Track A training.
+
+## Diagnostics fixed before measurement
+
+Use the validation-selected v6 typed-42 adapter on all 41 published test requests and all four live prompts. Contrast original and canonical language for each case with identical catalogs and revisions. Intervene separately on subscription, preferred class, measurement field, threshold, retry and revision. Only patch a body operand if its structural position has the expected opcode. Report combined interventions, invalid emissions and denominators. Measure prediction differences separately from changes caused by oracle replacement. V6 has no next-wake output, so its score alone cannot identify deadline-management ability.
+
+## Resources
+
+RunPod returned zero pods (including cluster pods), network volumes and global volumes at entry. The final v6 itemization was $0.245998041 GPU and $0.002256945 disk. The v7 authorized ceiling is $2.365810. Local CPU training and QEMU are available. No v7 resource has been provisioned.
