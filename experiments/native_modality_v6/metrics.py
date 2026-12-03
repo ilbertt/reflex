@@ -35,7 +35,12 @@ def build(data):
         pool[host]=dict(live=live["live"],cold=live["cold"],measured=read(results/"pool-comparison.json")[host],
             crossover={f:{name:d[f]["success"] for name,d in cross.items()} for f in ("canonical","independent")},
             multi_export_panel=panel)
-    return dict(selected=read(data/"scheduler/selection.json"),scheduler=sched,worker=workers,pool=pool,native_execution=native,
+    perf={}
+    for section,pattern in (("binding","*/fit.json"),("exact-binding","*/fit.json"),("grounding","*/fit.json"),("scheduler","*/training.json")):
+        fits=[read(q) for q in sorted((data/section).glob(pattern))]
+        perf[section]=dict(fits=len(fits),optimization_s=sum(q.get("optimization_s",q.get("seconds",0)) for q in fits),
+                           max_peak_gpu_bytes=max((q.get("peak_cuda_bytes",q.get("peak_bytes",0)) for q in fits),default=0) or None)
+    return dict(training_resources=perf,selected=read(data/"scheduler/selection.json"),scheduler=sched,worker=workers,pool=pool,native_execution=native,
                 binding={k:v["conditions"]["fresh"] for k,v in binding.items()},grounding=grounded,
                 explicitly_named_event={str(s):read(data/"exact-binding"/str(s)/"summary.json") for s in (42,91,137)},
                 legacy=read(data/"binding-legacy/summary.json"),

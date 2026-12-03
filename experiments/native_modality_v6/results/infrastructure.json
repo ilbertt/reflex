@@ -1,0 +1,39 @@
+{
+  "provider": "RunPod",
+  "pod_id": "0fozcq7tq1cb89",
+  "currency": "USD",
+  "gpu": "NVIDIA A40",
+  "cloud": "SECURE",
+  "gpu_count": 1,
+  "compute_rate_per_hour_usd": 0.59,
+  "container_disk_gb": 25,
+  "temporary_volume_gb": 10,
+  "preflight_inventory": {
+    "pods": 0,
+    "clusters": 0,
+    "endpoints": 0,
+    "network_volumes": 0,
+    "global_volumes": 0
+  },
+  "created_utc": "2026-12-03T13:30:21Z",
+  "deleted_utc": "2026-12-03T13:55:22Z",
+  "lifetime_seconds": 1501,
+  "termination_http_status": 204,
+  "post_teardown_inventory": {
+    "pods": 0,
+    "network_volumes": 0,
+    "global_volumes": 0
+  },
+  "files_verified_before_delete": 183,
+  "starting_allowance_usd": 2.614065,
+  "previous_v5_finalized_usd": 0.3176246831426397,
+  "actual_v6_usd": 0.248254986,
+  "actual_cost_basis": "settled prepaid balance debit; only billable resource in the audited interval",
+  "observed_prepaid_debit_usd": 0.248254986,
+  "compute_runtime_estimate_usd": 0.2459972222222222,
+  "remaining_authorized_usd": 2.365810014,
+  "fully_itemized": false,
+  "provider_records": [],
+  "posted_total_usd": 0,
+  "billing_checked_utc": "2026-12-03 14:05:22 UTC"
+}
