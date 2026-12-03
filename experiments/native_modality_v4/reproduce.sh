@@ -2,6 +2,10 @@
 # Run from a clone using the v1 Python requirements and a current Rust toolchain.
 set -euo pipefail
 cd "$(dirname "$0")/../.."
+# Match the inherited v3 build on Macs with the pre-27 linker.
+if [[ $(uname -s) == Darwin && -z ${SDKROOT:-} && -d /Library/Developer/CommandLineTools/SDKs/MacOSX26.5.sdk ]]; then
+  export SDKROOT=/Library/Developer/CommandLineTools/SDKs/MacOSX26.5.sdk
+fi
 v4=experiments/native_modality_v4
 py=${REFLEX_V4_PYTHON:-python3}
 py=$("$py" -c 'import sys;print(sys.executable)')
