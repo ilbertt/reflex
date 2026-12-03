@@ -162,39 +162,6 @@ def panel(policy, config, cases, condition, library):
 
 
 def live_demo(policy, config, library):
-    from . import corpus
-    from .storage import Storage
-    a, b = corpus.demo_pair()
-    session = corpus.build(a, memory=config["memory"], learned_library=library)
-    first = result(a, session, generate(policy, a.prompt, session, config["arm"] == "assembly",
-                                        config["feedback"]))
-    arrivals = corpus.layout(a)[1]
-    before_events = []
-    for i, entry in enumerate(arrivals[:2], 1):
-        status = session.arrive(entry)
-        before_events.append(dict(status=list(status), state=corpus.audit_state(a, session, i)))
-    initial_files = {node["id"]: hashlib.sha256(node["content"]).hexdigest()
-                     for node in session.snapshot() if node["kind"] == "file"}
-    # This is the same persisted store. The second model call receives only its
-    # natural-language preference and the ordinary device responses.
-    session = Storage.load(session.dump())
-    updated = generate(policy, b.prompt, session, config["arm"] == "assembly", config["feedback"])
-    second = dict(case=b.key, prompt=b.prompt, generation=updated,
-                  execution=corpus.verify(b, session, previous=a, previous_arrivals=2))
-    final = {node["id"]: hashlib.sha256(node["content"]).hexdigest()
-             for node in session.snapshot() if node["kind"] == "file"}
-    after_events = []
-    for i, entry in enumerate(arrivals[2:], 3):
-        status = session.arrive(entry)
-        after_events.append(dict(status=list(status), state=corpus.audit_state(
-            b, session, i, previous=a, previous_arrivals=2)))
-    # Deliberately submit an invalid candidate after the learned replacement.
-    # The receipt and before/after byte digests make rollback independently checkable.
-    before = hashlib.sha256(session.dump()).hexdigest()
-    invalid = [(3,1,0), (4,5), (6,16,2)]
-    refusals = [list(session.step(p)) for p in invalid]
-    after = hashlib.sha256(session.dump()).hexdigest()
-    return dict(first=first, second=second, preserved=initial_files == final,
-                first_arrivals=before_events, second_arrivals=after_events,
-                invalid_candidate=dict(packets=invalid, receipts=refusals,
-                                       before=before, after=after, rejected=refusals[-1][0]!=0 and before==after))
+    from .controller_demo import live
+    return live(config["memory"], library, lambda case, store: generate(
+        policy, case.prompt, store, lexical=config["arm"] == "assembly", feedback=config["feedback"]))
