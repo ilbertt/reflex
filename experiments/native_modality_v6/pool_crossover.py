@@ -90,8 +90,12 @@ def execute_pair(emit,image,canonical):
             preserved=signature==pool.state_signature()
             after=snapshot_queue(pool)
             poll();event(E.TIMER)
-            post=pool.fields(items[3][0],E.TIMER)
-            started_hot=items[3][0].state=="running" and 2 in pool.active and post[5]>12
+            # At admission the pool still contains just the sampled marker. After
+            # start the interactive child has no OS measurement yet, so using a
+            # post-spawn sum would incorrectly report the decision input as -1.
+            choice=next((r for r in pool.rounds[cut:] if r["selected"]==3),None)
+            post=next((f for j,f,_,_ in choice["candidates"] if j==3),()) if choice else ()
+            started_hot=bool(post and post[3]==1 and post[5]>12 and items[3][0].state=="running" and 2 in pool.active)
             transform_waited=items[5][0].state=="pending"
             until(lambda:all(j.state in ("done","failed","cancelled") for j in pool.jobs.values()),.65,True)
             for jid,(h,_) in list(pool.active.items()):
@@ -156,7 +160,7 @@ def audit_one(row,image):
               and row["reached"] and row["hot_before"][5]>12 and row["initial_interactive_deferred"] and row["started_interactive_hot"]
               and row["nonpreferred_waited"] and cold and old_disagrees and first_choices and second_choices and recovered)
     return dict(success=bool(complete),initial_semantics=first_ok,new_semantics=second_ok,all_outputs=data_ok,
-                pending_at_change=row["pending"],retained_outputs=kept_completed,hot_cpu_ms=row["hot_before"][5],after_cpu_ms=row["hot_after"][5],
+                pending_at_change=row["pending"],retained_outputs=kept_completed,hot_cpu_ms=row["hot_before"][5],after_cpu_ms=row["hot_after"][5] if row["hot_after"] else None,
                 actual_hot_change=row["started_interactive_hot"],subsequent_cold_admission=cold,recovery=recovered,
                 old_policy_mismatched_choices=row["old_after"]["observed_rounds"]-row["old_after"]["correct_choices"],
                 changed_was_distinguished=old_disagrees,first_choices_exact=first_choices,new_choices_exact=second_choices,invalid_rejected=row["invalid_rejected"])
