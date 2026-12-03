@@ -1,0 +1,45 @@
+{
+  "all_six_subgraph_saved_streams_replayed": true,
+  "clean_worktree_after_replay": true,
+  "cpu_audit": {
+    "autonomous_handler_invocations": 11126,
+    "differing_actions": 0,
+    "differing_outcomes": 0,
+    "dispatched_packets": 111535,
+    "model_live_trials": 88,
+    "panel_attempts": 3067,
+    "regenerated_helpers": 132,
+    "regenerated_primary": 1562
+  },
+  "demonstration_cli": {
+    "arm": "direct",
+    "changed_events": [
+      8,
+      8
+    ],
+    "initial_events": [
+      7,
+      7
+    ],
+    "invalid_edit_rejected": true,
+    "pending_at_change": 2,
+    "seed": 42
+  },
+  "empty_local_artifact_store": true,
+  "flat_subgraph_cpu_live_action_disagreements": 10,
+  "flat_subgraph_cpu_live_success_disagreements": 0,
+  "flat_subgraph_cpu_test_action_disagreements": 18,
+  "flat_subgraph_cpu_test_functional_success_disagreements": 10,
+  "github_tip_matched_after_replay": true,
+  "inherited_branches_and_main_match": true,
+  "public_unauthenticated_clone": true,
+  "release_files": 184,
+  "release_sha256": "4ad54a7ec2278381cc16e6d4b1d9170bbcbd362da005399dda87192649a8d7cb",
+  "replayed_commit": "8bdc9837ed1b5650d1b9857ddc9a1224cc09a1e4",
+  "restored_release_groups": [
+    "native_modality_v4",
+    "native_modality_v5"
+  ],
+  "signed_off_gpu_files": 178,
+  "tests_passed": 24
+}
