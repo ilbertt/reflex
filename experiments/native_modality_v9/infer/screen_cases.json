@@ -1,0 +1,10 @@
+[
+ ["event","When the worker gives up, notify me. Which event triggers the notification?","worker failure","work arrival"],
+ ["timing","Let tasks pile up briefly before starting any. Which behavior is intended?","wait before admission","run immediately"],
+ ["relative","Our present limit is 12. Increase it by 3. What is the new limit?","15","3"],
+ ["unit","A task can be held for half a second. Choose the equivalent duration.","500 milliseconds","50 milliseconds"],
+ ["object","Favor generating thumbnails. Which job should go first?","image processing","text indexing"],
+ ["retention","Only change the timeout. The old policy watches cancellations. Which events should it watch afterwards?","the same cancellations","only timeout events"],
+ ["gate","Do not release the batch while memory remains above its budget. When may it start?","at or below budget","above budget"],
+ ["ambiguous","Make that timer a bit better. What exact interval is requested?","unspecified","two milliseconds"]
+]
