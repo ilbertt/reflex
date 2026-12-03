@@ -90,6 +90,10 @@ static void protect(void) {
 }
 
 int main(void) {
+#if defined(__linux__)
+    /* If the owner exits abruptly, even a stopped worker must release its resources. */
+    if (prctl(PR_SET_PDEATHSIG,SIGKILL,0,0,0) || getppid()==1) _exit(ISOLATION);
+#endif
     uint32_t h[8];
     read_all(h,sizeof h);
     uint32_t count=h[1], n=h[2], cpu=h[3], wall=h[4], mem=h[5], capacity=h[6];

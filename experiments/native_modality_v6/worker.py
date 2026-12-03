@@ -185,7 +185,7 @@ class WorkerSupervisor:
                     tic = time.monotonic_ns()
                     child = subprocess.Popen([str(self._binary)], stdin=inp, stdout=output,
                         stderr=subprocess.DEVNULL, env={"LC_ALL":"C"}, cwd="/", close_fds=True,
-                        restore_signals=True, **identity)
+                        restore_signals=True, process_group=0, **identity)
             except BaseException:
                 output.close()
                 raise
@@ -230,6 +230,8 @@ class WorkerSupervisor:
                         reason = MEMORY
                     elif cpu>j.limits.cpu_ms*10**6:
                         reason = CPU
+                    elif elapsed>j.limits.wall_ms*10**6:
+                        reason = WALL
                     else:
                         output = data[REPLY.size:]
         state = SUCCEEDED if reason==OK else CANCELLED if reason==USER_CANCEL else (
