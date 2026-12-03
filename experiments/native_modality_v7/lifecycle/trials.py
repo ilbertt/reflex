@@ -1,6 +1,4 @@
 """Controlled arrivals, repeated worker programs, completion deadlines and blocking measurement."""
-from collections import Counter
-import dataclasses
 from functools import lru_cache
 import math
 import random
@@ -11,7 +9,6 @@ import time
 
 from experiments.native_modality_v6 import worker as w
 from experiments.native_modality_v6.schedule_abi import E
-from .device import NO_ACTION
 from .mechanisms import NS, Control, clock
 from .policies import Conventional, Legacy, manual
 from .runtime import Runtime, Work, sha
@@ -141,7 +138,6 @@ def run(policies, method, seed, *, legacy=None, demo=False, generate=None):
                 ready=rt.mail.wait(min(timers))
             wakes+=1
             rt.record("host_wake",ready=ready)
-            changes=[]
             for kind,data,posted in rt.mail.drain():
                 seen=clock()
                 if kind=="done":

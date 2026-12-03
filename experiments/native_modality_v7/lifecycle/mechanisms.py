@@ -16,7 +16,7 @@ NS = 1_000_000
 clock = time.monotonic_ns
 
 class Control(IntEnum):
-    CLOCK, WAIT, ARM, DISARM, INSPECT, CANCEL = range(16, 22)
+    CLOCK, WAIT, ARM, DISARM, INSPECT, CANCEL, POLICY, SLEEP, WAKE = range(16, 25)
 
 class Mailbox:
     """Bounded messages, one level-triggered readiness byte for a nonempty queue."""
@@ -124,24 +124,30 @@ class Slot:
         started = clock()
         self.job = w._Job(self.child, self.result, started, limits, w.Sample(w.RUNNING, 0, 0, 0, 0))
         def run():
-            # Submit outside the event loop: a legal large payload may fill the pipe.
+            # A stopped worker may never drain its pipe. Keep all parent watchdogs
+            # active during submission, including the legal 1 MiB maximum input.
+            pending=memoryview(wire)
+            stream=self.child.stdin
+            fd=stream.fileno()
+            os.set_blocking(fd,False)
             try:
-                try:
-                    self.child.stdin.write(wire)
-                except BrokenPipeError:
-                    pass
-                finally:
-                    try:
-                        self.child.stdin.close()
-                    except BrokenPipeError:
-                        pass
                 while True:
+                    if pending:
+                        try:
+                            pending=pending[os.write(fd,pending):]
+                        except BlockingIOError:
+                            pass
+                        except BrokenPipeError:
+                            pending=pending[len(pending):]
+                        if not pending:
+                            stream.close()
                     with self.lock:
                         w.WorkerSupervisor._advance(self, self.job)
-                        if self.job.sample.state != w.RUNNING:
+                        if self.job.sample.state not in (w.RUNNING, w.PAUSED):
                             break
                     time.sleep(.002)  # Resource watchdog exists only while a job is active.
             finally:
+                stream.close()
                 self.mailbox.send("done", (self.number, number))
         self.thread = threading.Thread(target=run, name=f"reflex-active-{self.number}")
         self.thread.start()
@@ -152,13 +158,33 @@ class Slot:
 
     def usage(self):
         with self.lock:
-            if self.job is None or self.job.sample.state != w.RUNNING:
+            if self.job is None or self.job.sample.state not in (w.RUNNING, w.PAUSED):
                 return 0, 0
             return w._live(self.child.pid)[:2]
 
+    def sleep_or_wake(self, sleep):
+        with self.lock:
+            if self.job is None:
+                return False
+            w.WorkerSupervisor._advance(self, self.job)
+            sample=self.job.sample
+            if sleep and sample.state == w.RUNNING:
+                os.kill(self.child.pid, signal.SIGSTOP)
+                _, status, usage = os.wait4(self.child.pid, os.WUNTRACED)
+                if not os.WIFSTOPPED(status):
+                    self._finish(self.job,status,usage)
+                    return False
+                self.job.sample=w.Sample(w.PAUSED,sample.cpu_ns,sample.wall_ns,sample.rss_bytes,sample.peak_rss_bytes)
+                return True
+            if not sleep and sample.state == w.PAUSED:
+                os.kill(self.child.pid,signal.SIGCONT)
+                self.job.sample=w.Sample(w.RUNNING,sample.cpu_ns,sample.wall_ns,sample.rss_bytes,sample.peak_rss_bytes)
+                return True
+            return False
+
     def cancel(self):
         with self.lock:
-            if self.job is not None and self.job.sample.state == w.RUNNING:
+            if self.job is not None and self.job.sample.state in (w.RUNNING, w.PAUSED):
                 self.job.requested_reason = w.USER_CANCEL
                 os.kill(self.child.pid, signal.SIGKILL)
 

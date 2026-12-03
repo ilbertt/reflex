@@ -29,7 +29,8 @@ def sha(blob):
     return hashlib.sha256(blob).hexdigest()
 
 class Runtime:
-    def __init__(self, base=None):
+    def __init__(self, base=None, *, policy_image=None):
+        self.device = LifecycleDevice() if policy_image is None else LifecycleDevice.load(policy_image)
         self.mail = Mailbox()
         self.timers = Timers()
         self.slots = []
@@ -39,9 +40,8 @@ class Runtime:
         except BaseException:
             self.close()
             raise
-        self.device = LifecycleDevice()
         self.base = base
-        self.generation = 0
+        self.generation = self.device.program.revision
         self.jobs = {}
         self.running = {}
         self.trace = []
@@ -92,6 +92,13 @@ class Runtime:
             end = min(now + args[0]*NS, self.timers.nearest() or (now + args[0]*NS))
             ready = self.mail.wait(end)
             return OK, int(ready), clock()
+        if op == Control.POLICY and len(args)==1:
+            graph=self.device.program
+            if args[0]==0:
+                return OK, graph.revision, len(graph.nodes), len(graph.events), *graph.events, *graph.returns
+            if 1 <= args[0] <= len(graph.nodes):
+                return OK, *graph.nodes[args[0]-1]
+            return (HANDLE,)
         if not args or args[0] not in self.jobs:
             return (HANDLE,)
         job = self.jobs[args[0]]
@@ -117,6 +124,12 @@ class Runtime:
                 return (STALE,)
             self.disarm(job.id)
             return (OK,)
+        if op in (Control.SLEEP,Control.WAKE) and len(args)==1:
+            if job.id not in self.running:
+                return (STALE,)
+            changed=self.slots[self.running[job.id]].sleep_or_wake(op==Control.SLEEP)
+            self.record("suspend" if op==Control.SLEEP else "resume",id=job.id,changed=changed)
+            return (OK if changed else STALE,)
         if op == Control.CANCEL and len(args)==1:
             if job.state not in ("queued","running"):
                 return (STALE,)
@@ -151,6 +164,19 @@ class Runtime:
     def decision(self, fields):
         return (self.device if self.base is None else self.base).decide(fields)
 
+    def arm_from_decision(self, job, age, sampled_age):
+        reply=self.control((Control.ARM,job.id,self.generation,age))
+        if reply[0]==OK:
+            return
+        if reply[0]==STALE and sampled_age<age<=60000 and job.state=="queued":
+            # The target was future at observation but passed while evaluating.
+            # Deliver one immediate expiry; a repeated age is then past at sampling.
+            token=self.timers.arm(job.id,self.generation,job.submitted+age*NS)
+            self.record("arm_due",id=job.id,age_ms=age,token=token)
+        else:
+            self.disarm(job.id)
+            self.record("timer_refusal",id=job.id,age_ms=age,status=reply[0])
+
     def dispatch(self, event, allow_timers=True, failed=None):
         self.record("event", event=int(event))
         if self.base is None and int(event) not in self.device.program.events:
@@ -175,10 +201,7 @@ class Runtime:
                     if age < 0:
                         self.disarm(j.id)
                     else:
-                        reply=self.control((Control.ARM,j.id,self.generation,age))
-                        if reply[0]!=OK:
-                            self.disarm(j.id)
-                            self.record("timer_refusal",id=j.id,age_ms=age,status=reply[0])
+                        self.arm_from_decision(j,age,fields[6])
                 if allow:
                     options.append((rank,-j.submitted,-j.id,j,fields))
             if not options or len(self.running)==len(self.slots):

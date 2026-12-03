@@ -1,6 +1,9 @@
 """Transactional finite score graphs with a fourth result naming a job-relative wake age."""
 from copy import deepcopy
+from dataclasses import replace
 from enum import IntEnum
+import hashlib
+import struct
 from experiments.native_modality_v6.schedule_abi import (
     A, BOOL, E, Field, HANDLE, INT, MALFORMED, MAX_NODES, OK, Op, PolicyDevice,
     QUOTA, TYPE, require,
@@ -14,6 +17,43 @@ NO_ACTION = (False, 0, False, -1)
 class LifecycleDevice(PolicyDevice):
     def __init__(self):
         super().__init__(CATALOG)
+
+    def dump(self):
+        program = self.program
+        packets = []
+        if program.revision:
+            handles = {kind: handle for handle, kind, _ in self.catalog()}
+            packets = [(A.BEGIN, 0), *((A.ADD, *n) for n in program.nodes),
+                       (A.SAVE, *program.returns), *((A.BIND, handles[e]) for e in program.events),
+                       (A.COMMIT,)]
+        body = bytearray(struct.pack("<II", program.revision, len(packets)))
+        for packet in packets:
+            body.extend(struct.pack(f"<B{len(packet)}i", len(packet), *packet))
+        return b"V7LC" + hashlib.sha256(body).digest() + body
+
+    @classmethod
+    def load(cls, image):
+        require(type(image) is bytes and 44 <= len(image) <= 2048 and image[:4] == b"V7LC")
+        body = image[36:]
+        require(hashlib.sha256(body).digest() == image[4:36])
+        revision, count = struct.unpack_from("<II", body)
+        require(revision < 1 << 31 and count <= MAX_NODES + 10 and bool(revision) == bool(count))
+        pos = 8
+        packets = []
+        for _ in range(count):
+            require(pos < len(body))
+            size = body[pos]
+            pos += 1
+            require(1 <= size <= 6 and pos + 4 * size <= len(body))
+            packets.append(struct.unpack_from(f"<{size}i", body, pos))
+            pos += 4 * size
+        require(pos == len(body))
+        device = cls()
+        if revision:
+            device, _ = device.transaction(packets)
+            require(device is not None)
+            device.program = replace(device.program, revision=revision)
+        return device
 
     def _step(self, packet):
         require(type(packet) in (tuple, list) and 1 <= len(packet) <= 6)

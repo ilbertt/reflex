@@ -1,6 +1,6 @@
 """Fit, execute, select and replay lifecycle programs with a separate behavioral oracle."""
 import argparse
-from collections import Counter
+import base64
 import gzip
 import hashlib
 import json
@@ -65,13 +65,14 @@ def fit(root, base_path):
             print("trained",mode,seed,flush=True)
 
 
-def reference(law, obs):
+def reference(law, obs, shape=0):
     kind, _, _, _, _, _, age, _, event, _, _ = obs
     if event not in law.events:
         return False,0,False,-1
     preferred = kind==law.preferred
     gate = obs[law.gate-1]<=law.threshold
-    eligible = preferred or age>=law.deadline or (gate and age>=law.batch)
+    eligible = ((shape==0 and preferred) or age>=law.deadline or
+                (gate and (age>=law.batch or (shape==1 and preferred))))
     wake = -1 if eligible else law.batch if gate else law.deadline
     return eligible,int(preferred),False,wake
 
@@ -97,9 +98,15 @@ def score(row, packets):
     # In a refused replacement the old installed policy continues to execute.
     per = [True]*4
     first = [None]*4
+    path=bytearray()
+    table={}
     for obs in probes(law):
-        want = reference(law,obs)
+        want = reference(law,obs,row.get("shape",0))
         got = dev.decide(obs)
+        pair=(*want,*got)
+        if pair not in table:
+            table[pair]=len(table)
+        path.append(table[pair])
         for i in range(4):
             if got[i]!=want[i] and per[i]:
                 per[i]=False
@@ -109,7 +116,8 @@ def score(row, packets):
     operands = [len(packets)>j and packets[j]==gold[j] for j in (5,8,11)]
     return dict(valid=bool(fresh),events=event,eligible=per[0],rank=per[1],retry=per[2],wake=per[3],
                 literal=all(operands),correct_literals_wrong_semantics=all(operands) and not (all(per) and event and fresh is not None),
-                exact=bool(fresh and event and all(per)), first_errors=first, receipts=receipts)
+                exact=bool(fresh and event and all(per)), observations=len(path), first_errors=first, receipts=receipts,
+                decisions=dict(table=list(table),indices=base64.b64encode(path).decode("ascii")))
 
 
 def totals(rows):

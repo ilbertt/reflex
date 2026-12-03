@@ -148,7 +148,7 @@ class Emitter:
         packets, err = [], None
         try:
             if self.mode == "assembly":
-                tape = " ".join(pred)
+                tape = " ".join(pred[:pred.index("<stop>")] if "<stop>" in pred else pred)
                 for line in tape.strip().split("\n"):
                     tokens = line.split()
                     op = A[tokens.pop(0)]
@@ -164,6 +164,8 @@ class Emitter:
                 # The output codec carries the pointer readout associated with each
                 # output cell, trained using the operand at that particular position.
                 for i in range(0,len(pred),5):
+                    if pred[i] == PAD:
+                        break
                     row = []
                     for col, value in enumerate(pred[i:i+5]):
                         if value == PAD:
