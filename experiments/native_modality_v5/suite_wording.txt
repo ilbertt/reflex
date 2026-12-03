@@ -1,0 +1,9 @@
+1. When a new image arrives, create a sibling using every second row and column, attempting it immediately if CPU load is at most 40 and retrying whenever capacity changes at a load of at most 40.
+
+2. When input or capacity notifications arrive, serve interactive jobs with priority 1 first even while busy, and process the remaining queued jobs only when load is at most 40.
+
+3. On timer and capacity notifications, move superseded document versions into the archive only when load is at most 40, while keeping the newest version accessible.
+
+4. For each image edit, queue a sibling preview using every second row and column, but never begin queued work on the edit itself and start it only on subsequent timer ticks when load is at most 40.
+
+5. For each newly arrived image, queue a sibling preview using every third row and column, but never start queued work on arrival and start it only on later input notifications when load is at most 40.
