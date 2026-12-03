@@ -92,7 +92,10 @@ def prove():
         # IO can add time. Compare against wait4 with an explicit OS-accounting tolerance.
         discrepancy=abs(result.cpu_ns-result.child_cpu_ns)
         assert discrepancy<=max(15_000_000,result.cpu_ns//5),(result,discrepancy)
-        assert abs(result.peak_rss_bytes-result.child_peak_rss_bytes)<=max(2<<20,result.peak_rss_bytes//4),result
+        assert abs(result.wait4_peak_rss_bytes-result.child_peak_rss_bytes)<=max(2<<20,result.peak_rss_bytes//4),result
+        assert result.peak_rss_bytes>=paused.rss_bytes and result.child_image_peak_rss_bytes>=paused.rss_bytes
+        if sys.platform=="linux":
+            assert paused.rss_bytes==probe["rss_bytes"],(probe,paused)
         terminal={}
         def finished(name,program,limits,expected_state,expected_reason):
             final=sup.wait(sup.start(program,payload,limits),timeout=10)
@@ -113,6 +116,7 @@ def prove():
         # may charge delayed RSS pages on Linux; do not silently relabel unsupported limits.
         h=sup.start(((w.FNV64,224),),payload,w.Limits(memory_bytes=1<<20))
         mem=sup.wait(h)
+        assert mem.state==w.LIMITED and mem.reason==w.MEMORY and not mem.output,mem
         terminal["one_mib_memory_cap"]=receipt(mem)
         after=sup.wait(sup.start(((w.XOR,0),),b"stable"))
         assert after.output==b"stable" and after.state==w.SUCCEEDED
@@ -121,7 +125,7 @@ def prove():
                 independently_expected_hash_hex=expected.to_bytes(8,"little").hex(),
                 external_ps=probe,at_pause=receipt(paused),after_pause=receipt(later),
                 final_cpu_discrepancy_ns=discrepancy,
-                final_peak_discrepancy_bytes=abs(result.peak_rss_bytes-result.child_peak_rss_bytes),
+                final_peak_discrepancy_bytes=abs(result.wait4_peak_rss_bytes-result.child_peak_rss_bytes),
                 limits_and_failure=terminal,recovery=receipt(after))
 
 

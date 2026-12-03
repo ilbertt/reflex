@@ -1,6 +1,7 @@
 /* Trusted standalone interpreter for bounded byte-buffer instructions. All input is data. */
 #define _GNU_SOURCE
 #include <errno.h>
+#include <fcntl.h>
 #include <stdint.h>
 #include <signal.h>
 #include <string.h>
@@ -59,7 +60,7 @@ static uint64_t now_ns(void) {
     if (clock_gettime(CLOCK_MONOTONIC, &t)) _exit(IO);
     return (uint64_t)t.tv_sec*1000000000+t.tv_nsec;
 }
-static void protect(void) {
+static void protect(int stats_fd) {
 #if defined(__linux__)
 #if defined(__x86_64__)
 #define HOST_ARCH AUDIT_ARCH_X86_64
@@ -75,6 +76,12 @@ static void protect(void) {
         BPF_JUMP(BPF_JMP|BPF_JEQ|BPF_K,HOST_ARCH,1,0),
         BPF_STMT(BPF_RET|BPF_K,SECCOMP_RET_KILL_PROCESS),
         BPF_STMT(BPF_LD|BPF_W|BPF_ABS,offsetof(struct seccomp_data,nr)),
+        /* The only permitted read is the already-open self-accounting descriptor. */
+        BPF_JUMP(BPF_JMP|BPF_JEQ|BPF_K,SYS_read,0,4),
+        BPF_STMT(BPF_LD|BPF_W|BPF_ABS,offsetof(struct seccomp_data,args[0])),
+        BPF_JUMP(BPF_JMP|BPF_JEQ|BPF_K,(uint32_t)stats_fd,0,1),
+        BPF_STMT(BPF_RET|BPF_K,SECCOMP_RET_ALLOW),
+        BPF_STMT(BPF_RET|BPF_K,SECCOMP_RET_KILL_PROCESS),
         ALLOW_NR(SYS_write), ALLOW_NR(SYS_getrusage), ALLOW_NR(SYS_clock_gettime),
         ALLOW_NR(SYS_rt_sigreturn), ALLOW_NR(SYS_exit), ALLOW_NR(SYS_exit_group),
         BPF_STMT(BPF_RET|BPF_K,SECCOMP_RET_KILL_PROCESS)
@@ -82,6 +89,7 @@ static void protect(void) {
     struct sock_fprog f = { (unsigned short)(sizeof allow / sizeof *allow), allow };
     if (prctl(PR_SET_NO_NEW_PRIVS,1,0,0,0) || prctl(PR_SET_SECCOMP,SECCOMP_MODE_FILTER,&f)) _exit(ISOLATION);
 #elif defined(__APPLE__)
+    (void)stats_fd;
     /* Fixed Apple sandbox profile. Output goes to the preopened anonymous descriptor. */
     if (sandbox_init(kSBXProfilePureComputation,SANDBOX_NAMED,NULL) != 0) _exit(ISOLATION);
 #else
@@ -102,7 +110,7 @@ int main(void) {
         mem>536870912 || capacity>MAX_BYTES || h[7]!=0) _exit(INVALID);
     limit(RLIMIT_CORE,0);
     limit(RLIMIT_CPU,(cpu+999)/1000+1);
-    limit(RLIMIT_FSIZE,(rlim_t)capacity+40);
+    limit(RLIMIT_FSIZE,(rlim_t)capacity+48);
 #if defined(__linux__)
     limit(RLIMIT_AS,mem);
 #else
@@ -117,7 +125,12 @@ int main(void) {
     timer.it_value.tv_sec=wall/1000; timer.it_value.tv_usec=(wall%1000)*1000;
     if (setitimer(ITIMER_REAL,&timer,NULL)) _exit(ISOLATION);
     uint64_t start=now_ns();
-    protect();
+    int stats_fd=-1;
+#if defined(__linux__)
+    stats_fd=open("/proc/self/status",O_RDONLY|O_CLOEXEC);
+    if (stats_fd<0) _exit(IO);
+#endif
+    protect(stats_fd);
     uint64_t work=0;
     for (uint32_t pc=0; pc<count; pc++) {
         uint32_t *ins=ops[pc], code=ins[0], a=ins[1], b=ins[2], c=ins[3];
@@ -146,9 +159,22 @@ int main(void) {
     struct rusage usage;
     if (getrusage(RUSAGE_SELF,&usage)) _exit(IO);
     uint32_t meta[4]={0x36524f57,n,uid,1};
-    uint64_t times[3]={1000*(micros(usage.ru_utime)+micros(usage.ru_stime)),(uint64_t)usage.ru_maxrss,now_ns()-start};
+    uint64_t times[4]={1000*(micros(usage.ru_utime)+micros(usage.ru_stime)),(uint64_t)usage.ru_maxrss,now_ns()-start,(uint64_t)usage.ru_maxrss};
 #ifdef __linux__
     times[1]*=1024;
+    /* getrusage.ru_maxrss is a process-lifetime value. VmHWM belongs to this
+       particular exec image (and excludes the launcher's fork-before-exec mm). */
+    char info[8192];
+    ssize_t nread=read(stats_fd,info,sizeof info-1);
+    if (nread<=0) _exit(IO);
+    info[nread]='\0';
+    char *val=strstr(info,"\nVmHWM:");
+    if (val==NULL) _exit(IO);
+    val+=7;
+    while (*val==' ' || *val=='\t') val++;
+    uint64_t kib=0;
+    while (*val>='0' && *val<='9') kib=kib*10+(unsigned)(*val++-'0');
+    times[3]=kib*1024;
 #endif
     write_all(meta,sizeof meta);write_all(times,sizeof times);write_all(bytes,n);
     _exit(0);

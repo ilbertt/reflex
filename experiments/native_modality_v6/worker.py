@@ -22,7 +22,7 @@ OK, INVALID, FUEL, OUTPUT, ISOLATION, IO, CPU, WALL, MEMORY, USER_CANCEL, EXIT =
 MAX_BYTES = 1 << 20
 MAX_RECORDS = 256
 HEADER = struct.Struct("<8I")
-REPLY = struct.Struct("<4I3Q")
+REPLY = struct.Struct("<4I4Q")
 IN_MAGIC, OUT_MAGIC = 0x36574652, 0x36524f57
 ARITY = {SAMPLE: 4, XOR: 2, FNV64: 2, AFFINE: 3}
 _BUILD_LOCK = threading.Lock()
@@ -63,6 +63,8 @@ class Sample:
     child_elapsed_ns: int = 0
     child_uid: int = -1
     filter_enabled: bool = False
+    wait4_peak_rss_bytes: int = 0
+    child_image_peak_rss_bytes: int = 0
 
 
 def prepare():
@@ -127,15 +129,27 @@ def _live(pid):
     if sys.platform == "darwin":
         data = ctypes.create_string_buffer(96)
         if _PROC_INFO(pid, 4, 0, data, len(data)) != len(data):
-            return 0, 0
+            return 0, 0, 0
         _, rss, user, system = struct.unpack_from("=4Q", data)
-        return (user + system) * _TIMEBASE[0] // _TIMEBASE[1], rss
+        return (user + system) * _TIMEBASE[0] // _TIMEBASE[1], rss, rss
+    base=Path(f"/proc/{pid}")
     try:
-        # The comm field can contain spaces. Fields after its last ')' begin at state (3).
-        stat = Path(f"/proc/{pid}/stat").read_text().rsplit(")", 1)[1].split()
-        return (int(stat[11]) + int(stat[12])) * 10**9 // _HZ, int(stat[21]) * _PAGE
-    except (FileNotFoundError, ProcessLookupError, PermissionError):
-        return 0, 0
+        # status VmRSS/statm agree with ps on the measured host. stat's faster
+        # RSS counter can lag by hundreds of KiB even for an OS-stopped task.
+        fields={}
+        for line in (base/"status").read_text().splitlines():
+            if line.startswith(("VmRSS:","VmHWM:")):
+                key, value, unit=line.split()
+                if unit!="kB":raise ValueError("unexpected procfs memory unit")
+                fields[key]=int(value)*1024
+        try:
+            cpu=int((base/"schedstat").read_text().split()[0])
+        except (FileNotFoundError,PermissionError):
+            stat=(base/"stat").read_text().rsplit(")",1)[1].split()
+            cpu=(int(stat[11])+int(stat[12]))*10**9//_HZ
+        return cpu,fields.get("VmRSS:",0),fields.get("VmHWM:",0)
+    except (FileNotFoundError,ProcessLookupError,PermissionError):
+        return 0,0,0
 
 
 @dataclass
@@ -204,11 +218,12 @@ class WorkerSupervisor:
         code = os.waitstatus_to_exitcode(status)
         j.child.returncode = code  # wait4 collected both the PID and its final per-process usage.
         cpu = round((usage.ru_utime+usage.ru_stime)*10**9)
-        peak = int(usage.ru_maxrss)*(1 if sys.platform=="darwin" else 1024)
+        life_peak = int(usage.ru_maxrss)*(1 if sys.platform=="darwin" else 1024)
+        peak = max(j.sample.peak_rss_bytes,life_peak) if sys.platform=="darwin" else j.sample.peak_rss_bytes
         elapsed = time.monotonic_ns()-j.started
         reason = j.requested_reason
         output = b""
-        child_cpu = child_peak = child_time = 0
+        child_cpu = child_peak = child_time = image_peak = 0
         uid = -1
         protected = False
         with j.result as result:
@@ -222,7 +237,8 @@ class WorkerSupervisor:
                 if len(data)<REPLY.size:
                     reason = IO
                 else:
-                    magic,n,uid,flags,child_cpu,child_peak,child_time = REPLY.unpack_from(data)
+                    magic,n,uid,flags,child_cpu,child_peak,child_time,image_peak = REPLY.unpack_from(data)
+                    peak=max(peak,image_peak)
                     protected = flags == 1
                     if magic!=OUT_MAGIC or n!=len(data)-REPLY.size or n>j.limits.output_bytes or uid==0 or not protected:
                         reason = IO
@@ -236,7 +252,7 @@ class WorkerSupervisor:
                         output = data[REPLY.size:]
         state = SUCCEEDED if reason==OK else CANCELLED if reason==USER_CANCEL else (
             LIMITED if reason in (CPU, WALL, MEMORY, FUEL, OUTPUT) else FAILED)
-        j.sample = Sample(state,cpu,elapsed,0,peak,reason,output,child_cpu,child_peak,child_time,uid,protected)
+        j.sample = Sample(state,cpu,elapsed,0,peak,reason,output,child_cpu,child_peak,child_time,uid,protected,life_peak,image_peak)
 
     def _advance(self, j):
         if j.sample.state not in (RUNNING, PAUSED):
@@ -246,8 +262,8 @@ class WorkerSupervisor:
             self._finish(j,status,usage)
             return
         now = time.monotonic_ns()-j.started
-        cpu,rss = _live(j.child.pid)
-        j.sample = Sample(j.sample.state,max(cpu,j.sample.cpu_ns),now,rss,max(rss,j.sample.peak_rss_bytes))
+        cpu,rss,hwm = _live(j.child.pid)
+        j.sample = Sample(j.sample.state,max(cpu,j.sample.cpu_ns),now,rss,max(hwm,rss,j.sample.peak_rss_bytes))
         if not j.requested_reason:
             reason = WALL if now>j.limits.wall_ms*10**6 else MEMORY if rss>j.limits.memory_bytes else OK
             if reason:
@@ -283,9 +299,9 @@ class WorkerSupervisor:
                 os.kill(j.child.pid,signal.SIGSTOP)
                 _,status,usage=os.wait4(j.child.pid,os.WUNTRACED)
                 if os.WIFSTOPPED(status):
-                    cpu,rss=_live(j.child.pid)
+                    cpu,rss,hwm=_live(j.child.pid)
                     j.sample=Sample(PAUSED,max(cpu,j.sample.cpu_ns),time.monotonic_ns()-j.started,
-                                    rss,max(rss,j.sample.peak_rss_bytes))
+                                    rss,max(hwm,rss,j.sample.peak_rss_bytes))
                 else:self._finish(j,status,usage)
             return j.sample
 
