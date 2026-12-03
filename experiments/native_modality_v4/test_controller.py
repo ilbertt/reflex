@@ -33,7 +33,7 @@ class ControllerTest(unittest.TestCase):
             policy.operand.bias[EMPTY] = 1.
         with patch.object(StorageAssembly, "parse", side_effect=AssertionError), \
              patch.object(StorageAssembly, "line", side_effect=AssertionError), \
-             patch("experiments.native_modality_v4.controller_run.MAX_PACKETS", 3):
+             patch(generate.__module__ + ".MAX_PACKETS", 3):
             emitted = generate(policy, "Inspect my files.", Storage([]))
         self.assertEqual(emitted["packets"], [[1]]*3)
         self.assertEqual(emitted["parser_calls"], 0)

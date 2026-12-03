@@ -1,5 +1,7 @@
 """Fresh neural predictions from exported compact controllers, compared to recorded outputs."""
 import argparse
+from contextlib import ExitStack
+from unittest.mock import patch
 import gzip
 import json
 from pathlib import Path
@@ -7,6 +9,7 @@ from pathlib import Path
 import torch
 
 from . import corpus
+from .controller_codec import StorageAssembly
 from .controller_model import Controller
 from .controller_run import learned_library, panel
 
@@ -19,6 +22,16 @@ def verify(root, device):
         raise ValueError("This verifier requires the standalone lexical-feature controller.")
     if config != recorded["config"]:
         raise ValueError("adapter configuration differs from the evaluation record")
+    with ExitStack() as guard:
+        blocked = []
+        if config["arm"] != "assembly":
+            for name in ("__init__", "parse", "line"):
+                guard.enter_context(patch.object(StorageAssembly, name, side_effect=AssertionError("textual storage program on numerical path")))
+                blocked.append(name)
+        return regenerate(root, recorded, model, config, blocked)
+
+
+def regenerate(root, recorded, model, config, blocked):
     bank, helpers = learned_library(model, config)
     differences = []
     def compare(key, old, new, fields):
@@ -42,7 +55,7 @@ def verify(root, device):
             matched += compare(row["case"], old["generation"], row["generation"], fields)
             functional += compare(row["case"], old, row, ("execution",))
             total += 1
-    return dict(model=root.name, examples=total, exact_predictions=matched,
+    return dict(model=root.name, blocked_text_interfaces=blocked, examples=total, exact_predictions=matched,
                 identical_functional_records=functional, exact_helper_predictions=matching_helpers,
                 exported_helper_count=len(bank), differences=differences)
 
