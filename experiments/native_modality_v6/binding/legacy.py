@@ -1,5 +1,6 @@
 """Reaudit fixed v5 outputs on the original final panel with one intervention at a time."""
 import argparse
+from itertools import permutations
 from collections import Counter,defaultdict
 from pathlib import Path
 from statistics import median
@@ -23,6 +24,20 @@ def grouped(packets):
             draft.append(p);blocks[p[1]]=draft;draft=None
         elif p[0]==A.REGISTER and len(p)==4:register.append(p)
     return blocks,register
+
+def align(regs, gold, field):
+    """Align the unordered registrations by the operands an oracle cannot change.
+
+    A producer may legally emit subscriptions in either order. Prefer already correct
+    values after the fixed fields, then original gold order to make ties reproducible.
+    """
+    if len(regs)!=len(gold) or len(gold)>3:
+        return gold
+    def agreement(order):
+        fixed=sum(p[k]==q[k] for p,q in zip(regs,order) for k in (1,2,3) if k!=field and k<len(p))
+        unchanged=sum(field<len(p) and p[field]==q[field] for p,q in zip(regs,order))
+        return fixed,unchanged
+    return max(permutations(gold),key=agreement)
 
 def changed_nodes(mode,candidate,reference,gate):
     patched={}
@@ -77,7 +92,7 @@ def measure(v5):
                     if intervention in ("all_registrations","reference"):regs=correct
                     if intervention in ("event","handler","revision"):
                         field={"event":1,"handler":2,"revision":3}[intervention]
-                        for p,q in zip(regs,correct):p[field]=q[field]
+                        for p,q in zip(regs,align(regs,correct,field)):p[field]=q[field]
                     stream=[[A.TX_BEGIN],*[p for body in blocks.values() for p in body],*regs,[A.TX_COMMIT]]
                     for p in stream:env.step(p)
                     scores[intervention]=score(Row(c),env)["success"]
