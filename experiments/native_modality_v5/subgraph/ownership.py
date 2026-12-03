@@ -9,6 +9,25 @@ from .library import descriptor,world_for
 from .study import read,write
 
 
+def substitutions(case, emitted, memory, object_pair, *, events=False, graphs=False):
+    """Replace fields in emitted packets only. Never supply a missing wrapper or registration."""
+    from ..discriminate import boundary_fixture
+    from ..suite_oracle import verify
+    w,addr=world_for(case,memory)
+    event_index=call_index=0
+    for p in emitted:
+        p=list(p)
+        if p[0]==A.REGISTER and len(p)==4:
+            if events and event_index<2:p[1]=(case.spec.source,case.spec.wake)[event_index]
+            event_index+=1
+        if p[:2]==[A.ADD,Op.CALL] and len(p)==4:
+            if graphs and call_index<2:p[2]=addr[object_pair[call_index]]
+            call_index+=1
+        w.step(p)
+    return dict(nominal=suite.verify(case,w)["success"],
+                boundary=verify(case,w,fixture=boundary_fixture(case))["success"])
+
+
 def run(folder):
     lib=read(folder/"library.json.gz")
     sources=defaultdict(list)
@@ -19,6 +38,17 @@ def run(folder):
         subscriptions.add(tuple(k for k,_ in regs))
         bodies.add(tuple(sorted(v for _,v in regs)))
         for _,v in regs:sources[v].append(rec["case"])
+    # Choose the already preregistered first success on one layout only, and independently
+    # challenge its transferable body identities on the other layouts and decision boundaries.
+    capacity=read(folder/"summary.json")["oracle_capacity"]
+    pair={}
+    for law,receipt in capacity.items():
+        valid=next((x for x in receipt["trials"] if x[-1]),None)
+        if valid is not None:
+            c=next(c for c in suite.cases("test") if c.key==receipt["case"])
+            _,mapping=world_for(c,lib["objects"])
+            reverse={v:k for k,v in mapping.items()}
+            pair[law]=[reverse[valid[0]],reverse[valid[1]]]
     result={}
     for arm in ("flat","typed"):
         path=folder/(arm+".records.json.gz")
@@ -59,7 +89,16 @@ def run(folder):
                 two_distinct=sum(r["strict_wrapper_success"] and r["distinct_graphs"]==2 for r in group),
                 previously_unseen_event_pair=sum(r["association_absent_in_harvest"] for r in group),
                 previously_unseen_body_pair=sum(r["body_pair_absent_in_harvest"] for r in group))
-        result[arm]=dict(cohorts=grouped,cross_rows=[r for r in rows if r["cohort"]=="cross_capability"])
+        analysis={}
+        held=[(c,r) for c,r in zip(suite.cases("test"),data["rows"],strict=True) if c.cohort=="cross_capability"]
+        for condition,evt,obj in (("unchanged",False,False),("event_ids",True,False),("graph_targets",False,True),("both",True,True)):
+            outcomes={}
+            for c,r in held:
+                if obj and c.law not in pair:continue
+                outcomes[c.key]=substitutions(c,r["generation"]["packets"],lib["objects"],pair.get(c.law),events=evt,graphs=obj)
+            analysis[condition]=dict(n=len(outcomes),nominal=sum(v["nominal"] for v in outcomes.values()),
+                                     boundary=sum(v["boundary"] for v in outcomes.values()),rows=outcomes)
+        result[arm]=dict(cohorts=grouped,field_interventions=analysis,cross_rows=[r for r in rows if r["cohort"]=="cross_capability"])
     return dict(training_event_pairs=sorted(subscriptions),distinct_training_body_pairs=len(bodies),arms=result)
 
 
