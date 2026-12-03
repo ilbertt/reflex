@@ -139,9 +139,10 @@ def phase(world, truth, law, tape):
     return rows
 
 
-def verify(c,world):
+def verify(c,world, *, fixture=None):
     from .device import World
-    initial,tape=scenario(c);truth=Truth(initial)
+    initial,tape=scenario(c) if fixture is None else fixture
+    truth=Truth(initial)
     # A model cannot gain credit simply because earlier reference setup already implements its request.
     before=world.snapshot()
     w=World.load(world.dump()); rows=phase(w,truth,c.spec,tape)
