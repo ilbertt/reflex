@@ -46,3 +46,21 @@ class BindingTests(unittest.TestCase):
         self.assertEqual(data.audit()["fresh"],48)
         corpus=exact.cases()
         self.assertFalse({x for r in corpus["train"] for x in r.refs}&{x for r in corpus["new_values"] for x in r.refs})
+
+class GuardTests(unittest.TestCase):
+    def test_guard_type_and_version_faults_are_atomic(self):
+        from .guard_probe import mk
+        w=mk();d=BindingDevice(w,"Observe.",42);e=d.event_ids[1]
+        handler=d.handler_ids[20];pred=d.handler_ids[30]
+        action=[BIND,e,handler,1,pred,1,90,0]
+        self.assertEqual(d.step(action)[0],CONFLICT)
+        before=w.dump()
+        for bad,code in (([BIND,e,handler,1,handler,1,90,0],TYPE),([BIND,e,handler,1,pred,2,90,0],STALE)):
+            d.step([int(A.TX_BEGIN)]);self.assertEqual(d.step(bad)[0],code)
+            self.assertEqual(d.step([int(A.TX_COMMIT)])[0],CONFLICT);self.assertEqual(before,w.dump())
+        d.step([int(A.TX_BEGIN)]);self.assertEqual(d.step(action)[0],0);self.assertEqual(d.step([int(A.TX_COMMIT)])[0],0)
+        # Replacing the condition object does not retarget an already pinned dependency.
+        suite.apply(w,[(A.BEGIN,T.EVENT,T.BOOL),(A.ADD,Op.TRUE),(A.SAVE,30,1)])
+        self.assertEqual(w.deliver((2,1,10,0,50,4,0))[0],0)
+        self.assertEqual(w.snapshot()["jobs"],[])
+        w.deliver((2,2,10,0,0,4,0));self.assertEqual(len(w.snapshot()["jobs"]),1)

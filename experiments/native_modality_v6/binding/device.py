@@ -12,6 +12,7 @@ PAYLOAD=(0,T.FILE,T.FILE,T.INT,T.INT,T.JOB,T.INT,T.INT)
 class BindingDevice:
     def __init__(self,world,prompt,seed,*,handle_base=0):
         self.world=world; self.seed=seed; self.poisoned=False
+        self.in_transaction=False;self.drafting=False
         rng=random.Random(seed ^ 0x65f312)
         self.event_ids=[handle_base+x for x in rng.sample(range(300,600),MAX_EVENTS)]
         self.handler_ids=[handle_base+x for x in rng.sample(range(700,1400),256)]
@@ -45,17 +46,17 @@ class BindingDevice:
                          for v in (group,len(rows),*(x for row in rows for x in (len(row),*row)))])
         if p[0]==A.TX_BEGIN:
             result=self.world.step(p)
-            if result[0]==OK:self.poisoned=False
+            if result[0]==OK:self.poisoned=False;self.in_transaction=True;self.drafting=False
             return result
         if p[0]==A.TX_COMMIT and self.poisoned:
-            self.world.step((int(A.TX_ABORT),));return (CONFLICT,)
+            self.world.step((int(A.TX_ABORT),));self.in_transaction=False;self.drafting=False;return (CONFLICT,)
         if p[0]==ADD_LITERAL:
             if len(p)!=2:return self._refuse(BAD)
             lit=next((x for x in self.literals if x[0]==p[1]),None)
             if lit is None:return self._refuse(HANDLE)
             return self.world.step((int(A.ADD),int(Op.CONST),lit[1]))
         if p[0]==BIND:
-            if len(p)!=4:return self._refuse(BAD)
+            if len(p) not in (4,8):return self._refuse(BAD)
             ev=next((x for x in self.events if x[0]==p[1]),None)
             if ev is None:return self._refuse(HANDLE)
             if not ev[4]:return self._refuse(DENIED)
@@ -63,8 +64,29 @@ class BindingDevice:
             if obj is None:return self._refuse(HANDLE)
             if obj[2]!=p[3]:return self._refuse(STALE)
             if (obj[3],obj[4])!=(T.EVENT,T.VOID):return self._refuse(TYPE)
+            if len(p)==8:
+                # The caller selects the condition, handler, version, fresh wrapper address
+                # and event. Only an explicit outer transaction may install the compound bind.
+                if not self.in_transaction or self.drafting:return self._refuse(CONFLICT)
+                pred=next((x for x in self.catalog()[1] if x[0]==p[4]),None)
+                if pred is None:return self._refuse(HANDLE)
+                if pred[2]!=p[5]:return self._refuse(STALE)
+                if (pred[3],pred[4])!=(T.EVENT,T.BOOL):return self._refuse(TYPE)
+                if p[7]!=0:return self._refuse(STALE)
+                operations=((A.BEGIN,T.EVENT,T.VOID),(A.ADD,Op.CALL,pred[1],0),
+                            (A.ADD,Op.CALL_IF,1,obj[1],0),(A.SAVE,p[6],0),
+                            (A.REGISTER,ev[1],p[6],1))
+                for op in operations:
+                    rc=self.world.step(tuple(map(int,op)))
+                    if rc[0]!=OK:return self._refuse(rc[0])
+                return (OK,p[6],1)
             return self.world.step((int(A.REGISTER),ev[1],obj[1],p[3]))
-        return self.world.step(p)
+        rc=self.world.step(p)
+        if rc[0]==OK:
+            if p[0]==A.BEGIN:self.drafting=True
+            if p[0] in (A.ABORT,A.SAVE):self.drafting=False
+            if p[0] in (A.TX_COMMIT,A.TX_ABORT):self.in_transaction=False;self.drafting=False
+        return rc
 
 def unpack(receipt):
     if not receipt or receipt[0]!=0:raise ValueError("unsuccessful catalog discovery")
