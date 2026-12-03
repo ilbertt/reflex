@@ -1,0 +1,7 @@
+# Secondary native predicate construction
+
+The primary transactions combine or update five verified scheduling capabilities. This additional study asks whether a frozen foundation transformer can construct the underlying operations and references of a new executable predicate. Use Qwen's complete pretrained representation after the capability screen. Fit slot-wise native projections on finite SSA programs with variable length. Compare actual truth tables, valid programs and complete answers. No fixed policy lookup at deployment.
+
+Use four atom families: age at least a supplied duration, resource at or below a supplied limit, job class equality and event kind equality. Programs may express an atom, its negation or two atoms combined by conjunction or disjunction. Example native instructions include FIELD, signed IMM, EQ, LE, LT, AND, OR and NOT. Branches may refer only to earlier values. The last node must be Boolean. Each output cell learns labels from the training set; a number operand can copy an exact typed mention. The compiler does not read the prompt.
+
+Use two training phrasings per atom and two supervised combination joiners; balance atom families and connective. Keep primary values and independent complete requests separate from fitting. Report three seeds, validation selection (highest functional pass count, ties by 42/91/137), strict executable behavior on all probes per request, and the number of fixed versus varying output sites. A successful demonstration of an isomorphic training layout does not establish general program synthesis.
