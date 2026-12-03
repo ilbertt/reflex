@@ -29,6 +29,7 @@ def make(data, billing):
         cap_scores=Counter({c:0 for c in (16,32,64,96)})
         files=Counter()
         invalid=Counter()
+        binding=Counter()
         complete=0
         output_flags={}
         for r in primary:
@@ -44,6 +45,14 @@ def make(data, billing):
                 if rc[0]:invalid[rc[0]]+=1
             env=corpus.build(case,memory=config["memory"],learned_library=library)
             packets=g["packets"]
+            for packet,receipt in zip(packets,g["receipts"],strict=True):
+                if packet and packet[0]==5 and len(packet)==2:
+                    kind=next((node["kind"] for node in env.snapshot() if node["id"]==packet[1]),"absent")
+                    binding["probe_count"]+=1
+                    binding["probe_target_"+kind]+=1
+                    binding["successful_probe"]+=int(receipt[0]==0)
+                assert list(env.step(tuple(packet)))==receipt
+            env=corpus.build(case,memory=config["memory"],learned_library=library)
             if "lexical_tokens" in g:
                 # The lexical control dispatches one completed line for each newline (ID 2).
                 costs=[i+1 for i,tok in enumerate(g["lexical_tokens"]) if tok==2][:len(packets)]
@@ -61,7 +70,7 @@ def make(data, billing):
                counts={k:v for k,v in total.items() if k not in ("cohorts","selection")},
                selection=total["selection"],panels={k:[v["passed"],v["n"]] for k,v in panels.items()},
                panel_selections={k:v["selection"] for k,v in panels.items()},
-               status_errors=invalid, file_path_observations=files, by_recurrent_pass_budget=cap_scores,
+               status_errors=invalid, probe_binding=binding, file_path_observations=files, by_recurrent_pass_budget=cap_scores,
                latency_median_ms=round(1000*statistics.median(r["generation"]["seconds"] for r in primary),3),
                pass_median=statistics.median(r["generation"]["forward_passes"] for r in primary),
                trained_objects=summary["helper_slots"],demo=summary["demo"],outcomes=output_flags,
