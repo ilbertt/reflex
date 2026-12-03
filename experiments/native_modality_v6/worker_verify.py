@@ -129,9 +129,53 @@ def prove():
                 limits_and_failure=terminal,recovery=receipt(after))
 
 
+def verify_receipt(d):
+    """Check all published status, byte and telemetry relationships without reusing timings."""
+    def checksum(data):
+        return hashlib.sha256(data).hexdigest()
+    def positive(row,data):
+        assert (row["state"],row["reason"],row["output_len"],row["output_sha256"]) == (
+            w.SUCCEEDED,w.OK,len(data),checksum(data))
+        assert row["filter_enabled"] and row["child_uid"]>0
+        assert row["wall_ns"]>0 and row["cpu_ns"]>0 and row["peak_rss_bytes"]>0
+    positive(d["thumb"],b"ac")
+    positive(d["transform"],bytes(((b^7)*3+2)&255 for b in b"reflex"))
+    expected=(OFFSET*pow(PRIME,224*(1<<20),1<<64))%(1<<64)
+    assert d["independently_expected_hash_hex"]==expected.to_bytes(8,"little").hex()
+    result=d["hash"]
+    positive(result,expected.to_bytes(8,"little"))
+    positive(d["recovery"],b"stable")
+    assert result["wait4_peak_rss_bytes"]>0 and result["child_image_peak_rss_bytes"]>0
+    assert abs(result["cpu_ns"]-result["child_cpu_ns"])==d["final_cpu_discrepancy_ns"]
+    assert abs(result["wait4_peak_rss_bytes"]-result["child_peak_rss_bytes"])==d["final_peak_discrepancy_bytes"]
+    assert d["final_cpu_discrepancy_ns"]<=max(15_000_000,result["cpu_ns"]//5)
+    assert d["final_peak_discrepancy_bytes"]<=max(2<<20,result["peak_rss_bytes"]//4)
+    stopped,later,ps=d["at_pause"],d["after_pause"],d["external_ps"]
+    assert stopped["state"]==later["state"]==w.PAUSED and "T" in ps["state"]
+    assert later["wall_ns"]-stopped["wall_ns"]>=20_000_000
+    assert 0<=later["cpu_ns"]-stopped["cpu_ns"]<2_000_000
+    assert result["peak_rss_bytes"]>=stopped["rss_bytes"]>0
+    linux=d["host"]["os"]=="Linux"
+    assert d["host"]["os"] in ("Darwin","Linux")
+    assert abs(ps["cpu_ns"]-stopped["cpu_ns"])<=(1_000_000_000 if linux else 10_000_000)+5_000_000
+    assert abs(ps["rss_bytes"]-stopped["rss_bytes"])<=(0 if linux else max(256*1024,ps["rss_bytes"]//5))
+    for name,state,reason in (("bad_shape",w.FAILED,w.INVALID),("instruction_fuel",w.LIMITED,w.FUEL),
+            ("result_cap",w.LIMITED,w.OUTPUT),("cpu",w.LIMITED,w.CPU),("paused_wall",w.LIMITED,w.WALL),
+            ("one_mib_memory_cap",w.LIMITED,w.MEMORY),("cancel",w.CANCELLED,w.USER_CANCEL)):
+        row=d["limits_and_failure"][name]
+        assert (row["state"],row["reason"],row["output_len"],row["output_sha256"])==(state,reason,0,checksum(b""))
+
+
 if __name__=="__main__":
-    p=argparse.ArgumentParser();p.add_argument("--out",type=Path,required=True)
-    a=p.parse_args();d=prove();a.out.parent.mkdir(parents=True,exist_ok=True)
-    a.out.write_text(json.dumps(d,sort_keys=True,indent=2)+"\n")
+    p=argparse.ArgumentParser()
+    mode=p.add_mutually_exclusive_group(required=True)
+    mode.add_argument("--out",type=Path)
+    mode.add_argument("--check",type=Path)
+    a=p.parse_args()
+    d=json.loads(a.check.read_text()) if a.check else prove()
+    verify_receipt(d)
+    if a.out:
+        a.out.parent.mkdir(parents=True,exist_ok=True)
+        a.out.write_text(json.dumps(d,sort_keys=True,indent=2)+"\n")
     print("Real worker proof",d["host"],"CPU ns",d["hash"]["cpu_ns"],"peak bytes",d["hash"]["peak_rss_bytes"],
           "memory probe state",d["limits_and_failure"]["one_mib_memory_cap"]["state"])
