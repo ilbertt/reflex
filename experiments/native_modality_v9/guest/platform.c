@@ -113,7 +113,30 @@ void platform_init(void) {
     if(boot_magic!=0x2badb002 || !boot_info) {say("BOOT invalid multiboot information\n");fatal_trap();}
     const u32 *mb=(const u32 *)(uptr)boot_info;
     usable_upper_kib=mb[2];
+#ifdef V9_FIRMWARE_LAYOUT
+    /* EFI can place ACPI NVS between low RAM extents. A single mem_upper field
+       therefore cannot certify a displaced, contiguous half-gigabyte model. */
+    if(!(mb[0]&(1u<<6)) || mb[11]>65536 || mb[12]>=0x7fff0000u) {
+        say("BOOT missing supported firmware memory map\n");fatal_trap();
+    }
+    const u8 *record=(const u8 *)(uptr)mb[12];
+    unsigned rem=mb[11],cover=0,conflict=0;
+    const u64 low=(uptr)text_start,high=(uptr)image_end;
+    while(rem>=24){
+        u32 size,type;u64 base,len;
+        memcpy(&size,record,4);
+        if(size<20 || size>rem-4){conflict=1;break;}
+        memcpy(&base,record+4,8);memcpy(&len,record+12,8);memcpy(&type,record+20,4);
+        if(len && base+len>=base){
+            if(type==1 && base<=low && base+len>=high) cover=1;
+            if(type!=1 && base<high && base+len>low)conflict=1;
+        }
+        record+=size+4;rem-=size+4;
+    }
+    if(!cover||conflict||rem){say("BOOT firmware map cannot cover image safely\n");fatal_trap();}
+#else
     if(!(mb[0]&1) || (u64)usable_upper_kib*1024+1048576<(uptr)image_end) {say("BOOT insufficient low RAM\n");fatal_trap();}
+#endif
     map();traps();
     tsc_ms=calibrate();if(!tsc_ms){say("BOOT clock failure\n");fatal_trap();}
     out(0x20,0x11);out(0xa0,0x11);out(0x21,0x20);out(0xa1,0x28);

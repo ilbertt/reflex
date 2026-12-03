@@ -1,6 +1,6 @@
 ENTRY(_start)
 SECTIONS {
-  . = 0x100000;
+  . = DEFINED(V9_LOAD_BASE) ? V9_LOAD_BASE : 0x100000;
   text_start = .;
   .text : { KEEP(*(.multiboot)) KEEP(*(.text.boot)) *(.text*) }
   text_end = .;

@@ -9,7 +9,7 @@ import subprocess
 
 HERE=Path(__file__).resolve().parent
 
-def build(out,sources=(),includes=(),assets=(),fixture=False,extra_flags=()):
+def build(out,sources=(),includes=(),assets=(),fixture=False,extra_flags=(),firmware_layout=False):
     out=Path(out).resolve()
     out.mkdir(parents=True,exist_ok=True)
     compiler=os.environ.get("CLANG","clang")
@@ -19,6 +19,7 @@ def build(out,sources=(),includes=(),assets=(),fixture=False,extra_flags=()):
     flags=["--target=x86_64-unknown-none","-march=x86-64","-msse2","-mno-red-zone","-mcmodel=small",
            "-ffp-contract=off","-O2","-ffreestanding","-fno-builtin","-fno-pic","-fno-stack-protector",
            "-fno-asynchronous-unwind-tables","-ffunction-sections","-fdata-sections",*extra_flags,"-I",HERE]
+    if firmware_layout:flags.append("-DV9_FIRMWARE_LAYOUT")
     for folder in includes: flags+=["-I",folder]
     files=[(HERE/name,name.split(".")[0]+".o") for name in ("entry.S","platform.c","score.c","verify_blocks.c","terminal.c")]
     if fixture: files.append((HERE/"mechanism_fixture.c","model_fixture.o"))
@@ -46,7 +47,8 @@ def build(out,sources=(),includes=(),assets=(),fixture=False,extra_flags=()):
         subprocess.run([compiler,*flags,"-c",src,"-o",obj],cwd=out,check=True)
         objects.append(obj)
     kernel=out/"kernel64.elf"
-    subprocess.run([linker,"-m","elf_x86_64","--build-id=none","--gc-sections","-T",HERE/"layout.ld",
+    load_flags=["--defsym=V9_LOAD_BASE=0x1000000"] if firmware_layout else []
+    subprocess.run([linker,"-m","elf_x86_64",*load_flags,"--build-id=none","--gc-sections","-T",HERE/"layout.ld",
                     "-Map",out/"kernel.map","-o",kernel,*objects],check=True)
     image=out/("reflex-v9-mechanism.elf" if fixture else "reflex-v9.elf")
     subprocess.run([objcopy,"-O","elf32-i386","--strip-all",kernel,image],check=True)
@@ -59,8 +61,9 @@ if __name__=="__main__":
     p.add_argument("--include",action="append",default=[])
     p.add_argument("--asset",action="append",default=[])
     p.add_argument("--flag",action="append",default=[])
+    p.add_argument("--firmware-layout",action="store_true",help="link at 16 MiB and require full E820 coverage")
     p.add_argument("--fixture",action="store_true",help="build a conformance-only image with no neural inference")
     a=p.parse_args()
-    image=build(a.out_dir,a.source,a.include,a.asset,a.fixture,a.flag)
+    image=build(a.out_dir,a.source,a.include,a.asset,a.fixture,a.flag,a.firmware_layout)
     with image.open("rb") as f: sha=hashlib.file_digest(f,"sha256").hexdigest()
     print(image,image.stat().st_size,sha)

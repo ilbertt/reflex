@@ -19,6 +19,7 @@ case "$mode" in
     diagnostic) args+=(--flag=-DV9_LAB_FIXTURE);;
     grammar) args+=(--flag=-DV9_LEGAL);;
     diagnostic-grammar) args+=(--flag=-DV9_LEGAL --flag=-DV9_LAB_FIXTURE);;
+    firmware) args+=(--firmware-layout);;
     *) exit 2;;
 esac
 "$py" -m experiments.native_modality_v9.guest.build --out-dir "$out" "${args[@]}"

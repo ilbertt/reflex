@@ -2,6 +2,7 @@
 import ctypes as C
 from functools import lru_cache
 import os
+import platform
 from pathlib import Path
 import subprocess
 import tempfile
@@ -20,7 +21,8 @@ class Action(C.Structure):
 def library():
     with tempfile.TemporaryDirectory() as tmp:
         path=Path(tmp)/"abi.so"
-        subprocess.run([os.environ.get("CC","cc"),"-O2","-shared","-fPIC",str(HERE/"objects.c"),str(HERE/"apply.c"),"-o",str(path)],check=True)
+        linker=["-dynamiclib","-fuse-ld=lld"] if platform.system()=="Darwin" else ["-shared"]
+        subprocess.run([os.environ.get("CC","clang"),"-O2",*linker,"-fPIC",str(HERE/"objects.c"),str(HERE/"apply.c"),"-o",str(path)],check=True)
         dll=C.CDLL(str(path))
     dll.v9_objects.argtypes=[C.c_char_p,C.POINTER(Quad),C.c_int]
     dll.v9_apply.argtypes=[C.POINTER(State),C.POINTER(Action),C.POINTER(State)]

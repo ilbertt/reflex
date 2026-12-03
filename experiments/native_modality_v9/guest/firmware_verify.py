@@ -9,7 +9,7 @@ import subprocess
 import tempfile
 import time
 
-def verify(image,firmware):
+def verify(image,firmware,prompt=None):
     code=firmware/"edk2-x86_64-code.fd"
     nvram=firmware/"edk2-i386-vars.fd"
     with tempfile.TemporaryDirectory() as d:
@@ -26,6 +26,9 @@ def verify(image,firmware):
         proc=subprocess.Popen(argv,stdin=subprocess.PIPE,stdout=subprocess.PIPE,stderr=subprocess.STDOUT,bufsize=0)
         data=bytearray()
         sent=False
+        completed=False
+        inspected=False
+        boot_ms=None
         try:
             with selectors.DefaultSelector() as sel:
                 sel.register(proc.stdout,selectors.EVENT_READ)
@@ -37,16 +40,23 @@ def verify(image,firmware):
                     if not sent and b"REFLEX9 READY " in data:
                         proc.stdin.write(b"/inspect\n")
                         sent=True
-                    if sent and b"DONE 0 0 0" in data:break
+                    if sent and not inspected and b"DONE 0 0 0" in data:
+                        inspected=True
+                        boot_ms=(time.monotonic()-start)*1000
+                        if not prompt:completed=True;break
+                        proc.stdin.write(("/one "+prompt+"\n").encode("ascii"))
+                    if inspected and prompt and b"INFERENCE 0 " in data and data.splitlines()[-1].startswith(b"DONE ") and data.splitlines()[-1].endswith(b" 1"):
+                        completed=True
+                        break
             transcript=data.decode("ascii",errors="backslashreplace")
-            if not sent or "MEMORY 64 9 11 1" not in transcript or "DONE 0 0 0" not in transcript:
+            if not completed or not inspected or "MEMORY 64 9 11 1" not in transcript or (prompt and "INFERENCE 0 " not in transcript):
                 raise RuntimeError("firmware boot failed: "+repr(transcript[-3500:]))
         finally:
             proc.terminate()
             try:proc.wait(timeout=5)
             except subprocess.TimeoutExpired:proc.kill();proc.wait()
         normalized=[str(x).replace(str(image),"<media>").replace(str(firmware),"<firmware>").replace(str(vars_file),"<temporary-vars>") for x in argv]
-        return dict(image=image.name,boot_to_inspection_ms=(time.monotonic()-start)*1000,argv=normalized,
+        return dict(image=image.name,boot_to_inspection_ms=boot_ms,through_final_response_ms=(time.monotonic()-start)*1000,argv=normalized,prompt=prompt,
                     boot_via_uefi=True,physical_hardware=False,transcript=transcript)
 
 if __name__=="__main__":
@@ -54,7 +64,8 @@ if __name__=="__main__":
     p.add_argument("--image",type=Path,required=True)
     p.add_argument("--firmware-dir",type=Path,required=True)
     p.add_argument("--out",type=Path,required=True)
+    p.add_argument("--prompt",help="Optional ordinary human request to infer after boot")
     a=p.parse_args()
-    result=verify(a.image,a.firmware_dir)
+    result=verify(a.image,a.firmware_dir,a.prompt)
     a.out.write_text(json.dumps(result,indent=2,sort_keys=True)+"\n")
     print("OVMF loaded the removable read-only image, entered long mode and responded on serial.")

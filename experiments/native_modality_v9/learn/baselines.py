@@ -62,7 +62,7 @@ def historical(case,editor,tiny,head,model_name,constructor):
     modifying=case["target"][0][0] not in (0,4)
     return dict(id=case["id"],group=case["group"],author=case["author"],prompt=case["prompt"],
                 prior=prior,active=active,emitted=edits,committed=bool(changed),target=case["target"],
-                receipts=receipts,executable_probes=len(observations),behavior_mismatches=bad,
+                receipts=[list(r) for r in receipts],executable_probes=len(observations),behavior_mismatches=bad,
                 exact=bool(modifying and changed and not bad),first_error=first)
 
 def v8_rows(v7,v8):
