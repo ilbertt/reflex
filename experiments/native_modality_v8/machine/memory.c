@@ -14,7 +14,7 @@ extern u8 text_start[],text_end[],ro_start[],ro_end[];
 extern u8 weights_start[],weights_end[],scratch_start[],scratch_end[];
 extern u8 image_end[],user_stack[];
 static u8 backup[PAGE];
-volatile u32 last_ring,last_pf,last_fault_address;
+volatile u32 last_ring,last_pf,last_fault_address,last_fault_vector;
 
 void copy(void *dst,const void *src,u32 n) { u8 *d=dst; const u8 *s=src; while(n--) *d++=*s++; }
 void clear(void *dst,u32 n) { u8 *d=dst; while(n--) *d++=0; }
@@ -77,6 +77,8 @@ void page_report(int *v) {
     v[12]=evaluations; v[13]=timer_events; v[14]=idle_count;
 }
 // Built-in, fixed access checks. No supplied address, instruction or test data reaches the probe.
+extern int guarded_run(void *);
+extern u8 time_fixture[],time_fixture_end[];
 int conformance(int *out) {
     u64 prior=*entry(code_page);
     copy(backup,code_page,PAGE);
@@ -89,12 +91,18 @@ int conformance(int *out) {
         copy(check+1,&address,4);
         publish_code(check,sizeof(check));
         last_pf=last_fault_address=0;
-        int denied=enter_user(i==3?(void *)target:(void *)code_page);
+        int denied=guarded_run(i==3?(void *)target:(void *)code_page);
         out[i]=(denied && last_fault_address==address && last_ring==3)?(int)last_pf:-1;
     }
+    publish_code(time_fixture,time_fixture_end-time_fixture);
+    out[6]=guarded_run(code_page);
+    const u8 fault_fixture[]={0x0f,0x0b}; // UD2, fixed diagnostic only
+    publish_code(fault_fixture,sizeof(fault_fixture));
+    out[13]=guarded_run(code_page);
+    out[14]=last_fault_vector;
     publish_code(backup,PAGE);
     *entry(code_page)=prior;
     __asm__ volatile("invlpg (%0)"::"r"(code_page):"memory");
     out[5]=code_permissions(P|W|U);
-    return 6;
+    return 15;
 }

@@ -71,7 +71,10 @@ static float neg_exp(float x) {
     return scale.f*p;
 }
 static void normalize(const float *x,const float *weight,float *out) {
-    float inv=1.0f/__builtin_sqrtf(dot(x,x,D)/D+1e-5f);
+    float mean=dot(x,x,D)/D+1e-5f;
+    float rms;
+    __asm__("sqrtss %1,%0":"=x"(rms):"x"(mean));
+    float inv=1.0f/rms;
     for(int i=0;i<D;i++) out[i]=x[i]*inv*weight[i];
 }
 static void rotate(float *vec,int n,int pos) {

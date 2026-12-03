@@ -87,10 +87,11 @@ def export(source,output,evidence,refit):
         array("merge_id","int",[v for k,v in pairs])
         array("piece_score","float",tk.scores)
     (output/"trans_head.bin").write_bytes(head.tobytes())
-    for name,path in (("trans_weights",source/"stories260K.bin"),("trans_head",output/"trans_head.bin")):
+    shutil.copyfile(source/"stories260K.bin",output/"stories260K.bin")
+    for name,path in (("trans_weights","stories260K.bin"),("trans_head","trans_head.bin")):
         dest=output/"trans_data.S"
         with dest.open("w" if name=="trans_weights" else "a") as f:
-            f.write(f'.section .rodata,"a",@progbits\n.balign 16\n.global {name}\n{name}:\n.incbin "{path.resolve()}"\n')
+            f.write(f'.section .weights.transformer,"a",@progbits\n.balign 16\n.global {name}\n{name}:\n.incbin "{path}"\n')
     print({k:sum(r["exact"] for r in v) for k,v in data.items()})
 
 

@@ -1,7 +1,9 @@
 """Cross-check compact C input-normalization code against the training transformation."""
 import ctypes
 from pathlib import Path
+import os
 import random
+import sys
 import shutil
 import subprocess
 import tempfile
@@ -36,7 +38,10 @@ def check():
         source=folder/"check.c"
         source.write_text('#include "quantity.h"\nint check(const char *s,char *d,unsigned n){return v8_normalize_quantities(s,d,n);}\n')
         lib=folder/"check.so"
-        subprocess.run([shutil.which("cc") or "clang","-Wall","-Werror","-shared","-fPIC","-O2","-I",str(Path(__file__).parent),
+        compiler=os.environ.get("CLANG") or shutil.which("clang") or "cc"
+        sdk=Path("/Library/Developer/CommandLineTools/SDKs/MacOSX26.5.sdk")
+        linker=["-isysroot",str(sdk)] if sys.platform=="darwin" and sdk.is_dir() else []
+        subprocess.run([compiler,*linker,"-Wall","-Werror","-shared","-fPIC","-O2","-I",str(Path(__file__).parent),
                         str(source),"-o",str(lib)],check=True)
         fn=ctypes.CDLL(str(lib)).check
         fn.argtypes=(ctypes.c_char_p,ctypes.c_char_p,ctypes.c_uint)

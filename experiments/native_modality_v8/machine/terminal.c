@@ -16,7 +16,7 @@ const struct v8_graph *installed_graph(void);
 static char normalized[V8_INPUT+1];
 #endif
 static char line[V8_INPUT+1];
-static int calls,transform_stage,last_constructor;
+static int calls,transform_stage,last_constructor,echo_input;
 static struct v8_output output;
 static u64 ticks_per_ms,armed_at;
 static int job_pending;
@@ -68,6 +68,39 @@ static u64 calibrate(void) {
     outb(0x61,port);
     return elapsed/20;
 }
+// Guest-generated code has no loops. An independent IRQ8 deadline additionally bounds
+// the executing ring-3 slice if a trusted lowering or hardware assumption fails.
+extern void return_guarded(void), page_guarded(void), deadline_irq(void);
+extern void invalid_guarded(void),gp_guarded(void),divide_guarded(void);
+extern int enter_guarded(void *);
+static u64 watchdog_deadline;
+static void init_watchdog(void) {
+    gate(128,return_guarded,0xee);
+    gate(14,page_guarded,0x8e);
+    gate(40,deadline_irq,0x8e);
+    gate(6,invalid_guarded,0x8e);gate(13,gp_guarded,0x8e);gate(0,divide_guarded,0x8e);
+    outb(0x70,0x0a); u8 a=inb(0x71);
+    outb(0x70,0x0a);outb(0x71,(a&0xf0)|9); // 128Hz periodic RTC
+    outb(0x70,0x0b);u8 b=inb(0x71);
+    outb(0x70,0x0b);outb(0x71,b|0x40);
+    outb(0x70,0x0c);(void)inb(0x71);
+}
+int check_deadline(void) {
+    outb(0x70,0x0c);u8 c=inb(0x71);
+    outb(0xa0,0x20);outb(0x20,0x20);
+    return (c&0x40) && ticks()>=watchdog_deadline;
+}
+int guarded_run(void *address) {
+    u8 master=inb(0x21);
+    u8 slave=inb(0xa1);
+    watchdog_deadline=ticks()+ticks_per_ms*50;
+    // Mask queue IRQs until returning to the trusted scheduler. The RTC alone can
+    // interrupt this computation. The pending UART or PIT is delivered afterwards.
+    outb(0x21,0xfb);outb(0xa1,0xfe);
+    int status=enter_guarded(address);
+    outb(0xa1,slave);outb(0x21,master);
+    return status;
+}
 static void done(int status) {
     int a[]={status,revision(),calls}; values("DONE",a,3);
 }
@@ -116,21 +149,21 @@ static void inspect(void) {
     values("MEMORY",info,15);
 }
 static void selftest(void) {
-    int checks[12],rev=revision();
+    int checks[15]={0},rev=revision();
     conformance(checks);
     struct frame f={.n=2,.a={1,rev}};
     step(&f);
     for(int i=0;i<33;i++) {
         f.n=3; f.a[0]=2;f.a[1]=1;f.a[2]=0;step(&f);
     }
-    checks[6]=f.a[0];
-    f.n=1;f.a[0]=5;step(&f);checks[7]=f.a[0];
+    checks[7]=f.a[0];
+    f.n=1;f.a[0]=5;step(&f);checks[8]=f.a[0];
     f.n=1;f.a[0]=7;step(&f);
-    f.n=2;f.a[0]=1;f.a[1]=rev+1;step(&f);checks[8]=f.a[0];
+    f.n=2;f.a[0]=1;f.a[1]=rev+1;step(&f);checks[9]=f.a[0];
     struct v8_output bad={.n=3,.packets={{2,{8,rev}},{3,{9,33,1}},{1,{10}}}};
-    checks[9]=apply_output(&bad,1);
-    checks[10]=revision()==rev;checks[11]=(int)overruns;
-    values("TEST",checks,12);
+    checks[10]=apply_output(&bad,1);
+    checks[11]=revision()==rev;checks[12]=(int)overruns;
+    values("TEST",checks,15);
 }
 static void stage(int id) {
     unsigned n=0;
@@ -148,6 +181,7 @@ static void stage(int id) {
     putc8('\n');
 }
 static void request(char *input) {
+    if(equal(input,"/echo")) {echo_input=!echo_input;values("ECHO",&echo_input,1);done(0);return;}
     if(equal(input,"/inspect")) {inspect();done(0);return;}
     if(equal(input,"/test")) {selftest();done(0);return;}
     if(equal(input,"/event")) {trigger(0);done(0);return;}
@@ -204,6 +238,7 @@ static void request(char *input) {
 void main8(void) {
     interrupts();memory_init();
     ticks_per_ms=calibrate();if(!ticks_per_ms) stop();
+    init_watchdog();
     if(open_v7()!=OK) stop();
     say("REFLEX8 READY");u64word(ticks_per_ms);putc8('\n');
     unsigned len=0;int invalid=0,cr=0;
@@ -216,12 +251,13 @@ void main8(void) {
         if(c=='\n' && cr) {cr=0;continue;}
         cr=c=='\r';
         if(c=='\n'||cr) {
+            if(echo_input) putc8('\n');
             line[len]=0;
             if(invalid) done(MALFORMED);else if(len) request(line);
             len=0;invalid=0;
         } else if((c==8||c==127) && !invalid) {
-            if(len) len--;
-        } else if(c>=32 && c<127 && len<V8_INPUT) line[len++]=c;
+            if(len) {len--;if(echo_input) say("\b \b");}
+        } else if(c>=32 && c<127 && len<V8_INPUT) {line[len++]=c;if(echo_input) putc8(c);}
         else invalid=1;
     }
 }

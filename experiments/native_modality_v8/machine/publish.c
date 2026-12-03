@@ -1,5 +1,7 @@
 #include "neural.h"
+#define decide legacy_untimed_decide
 #include "../../native_modality_v7/guest/policy.c"
+#undef decide
 
 static struct v8_graph committed;
 static struct v8_output next;
@@ -75,4 +77,22 @@ int apply_output(const struct v8_output *out, int edit) {
         committed.nodes[i-1]=(struct v8_packet){arity[n.op]+1,{n.op,n.a,n.b,n.c}};
     }
     return OK;
+}
+
+
+int guarded_run(void *address);
+unsigned execution_refusals;
+void decide(i32 *fields, i32 *results) {
+    int event=fields[8];
+    clear(results,4*sizeof(i32));
+    results[3]=-1;
+    if(event<1 || event>7 || !(active_events&(1<<event))) return;
+    copy(user_data.fields,fields,11*sizeof(i32));
+    int status=guarded_run(code_page);
+    if(status) {
+        execution_refusals++;
+        return;
+    }
+    copy(results,user_data.results,4*sizeof(i32));
+    evaluations++;
 }

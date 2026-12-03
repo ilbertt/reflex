@@ -1,6 +1,6 @@
 """Fit comparable paired semantic readouts, test actual policy executions and replay receipts."""
 import argparse
-from dataclasses import asdict, replace
+from dataclasses import asdict
 import hashlib
 import itertools
 import json
@@ -13,8 +13,7 @@ from safetensors.numpy import load_file, save_file
 from experiments.native_modality_v7.learning.corpus import Law, teacher, SEEDS
 from experiments.native_modality_v7.learning.model import Emitter, observed_numbers, language, hidden, cell_targets
 from experiments.native_modality_v7.learning.study import score, totals, write, zip_json, unz
-from experiments.native_modality_v7.edits.model import Editor, materialize
-from experiments.native_modality_v7.edits.study import initial
+from experiments.native_modality_v7.edits.model import Editor
 from experiments.native_modality_v7.edits import corpus as edit_support
 from . import corpus
 from .quantities import normalize
