@@ -1,0 +1,765 @@
+{
+  "model": "Qwen/Qwen2.5-Coder-7B-Instruct",
+  "projection_sha256": "e0180d599c7191849ce9f350a2562513d708dee79e9a25fa56591a948884db74",
+  "revision": "c03e6d358207e414f1eca0bb1891e29f1db0e242",
+  "runs": {
+    "assembly-42": {
+      "cohorts": {
+        "composition": {
+          "both": 0,
+          "hashed": 0,
+          "hashed_only": [],
+          "n": 8,
+          "neither": 8,
+          "pretrained": 0,
+          "pretrained_only": []
+        },
+        "familiar": {
+          "both": 5,
+          "hashed": 5,
+          "hashed_only": [],
+          "n": 5,
+          "neither": 0,
+          "pretrained": 5,
+          "pretrained_only": []
+        },
+        "independent_wording": {
+          "both": 2,
+          "hashed": 8,
+          "hashed_only": [
+            "test.independent_wording.project.00",
+            "test.independent_wording.project.01",
+            "test.independent_wording.date.01",
+            "test.independent_wording.type.00",
+            "test.independent_wording.type.01",
+            "test.independent_wording.rename.01"
+          ],
+          "n": 10,
+          "neither": 2,
+          "pretrained": 2,
+          "pretrained_only": []
+        },
+        "modification": {
+          "both": 0,
+          "hashed": 0,
+          "hashed_only": [],
+          "n": 4,
+          "neither": 3,
+          "pretrained": 1,
+          "pretrained_only": [
+            "test.modification.type.00"
+          ]
+        },
+        "unfamiliar": {
+          "both": 0,
+          "hashed": 0,
+          "hashed_only": [],
+          "n": 8,
+          "neither": 8,
+          "pretrained": 0,
+          "pretrained_only": []
+        },
+        "unseen_layout": {
+          "both": 5,
+          "hashed": 5,
+          "hashed_only": [],
+          "n": 5,
+          "neither": 0,
+          "pretrained": 5,
+          "pretrained_only": []
+        }
+      },
+      "cold_repeat": {
+        "actual_forwards": 7,
+        "all_matched": true,
+        "encoder_median_ms": 29.9532,
+        "n": 7,
+        "total_median_ms": 38.9807
+      },
+      "fit_cache": {
+        "cache_hits": 280,
+        "encoding_seconds": 0.00017775362357497215,
+        "forward_calls": 0,
+        "input_tokens_computed": 0,
+        "requests": 280,
+        "unique_cached_prompts": 24
+      },
+      "full_evaluation": {
+        "cache_hits": 18,
+        "encoding_seconds": 1.498330010799691,
+        "forward_calls": 48,
+        "input_tokens_computed": 793,
+        "requests": 66,
+        "unique_cached_prompts": 46
+      },
+      "live": {
+        "first": {
+          "actual_pretrained_forwards": 1,
+          "success": true,
+          "total_ms": 46.40765697695315
+        },
+        "second": {
+          "actual_pretrained_forwards": 1,
+          "success": true,
+          "total_ms": 46.97042494080961
+        }
+      },
+      "primary": {
+        "both": 12,
+        "hashed": 18,
+        "hashed_only": [
+          "test.independent_wording.project.00",
+          "test.independent_wording.project.01",
+          "test.independent_wording.date.01",
+          "test.independent_wording.type.00",
+          "test.independent_wording.type.01",
+          "test.independent_wording.rename.01"
+        ],
+        "n": 40,
+        "neither": 21,
+        "pretrained": 13,
+        "pretrained_only": [
+          "test.modification.type.00"
+        ]
+      },
+      "training": {
+        "adapter_sha256": "c5b25159cf5040cc91a37261251255593880115f7a92e1a1ffda6dadec1e47a7",
+        "optimization_seconds": 5.963409779127687,
+        "peak_allocated_bytes": 14308731392,
+        "targets": 689572,
+        "targets_per_second": 115633.84465269279,
+        "trainable": 333805
+      },
+      "warm_panel": {
+        "action_forwards": 1836,
+        "action_ms_median": 13.287,
+        "actual_cold_encoder_ms_median": 30.5674,
+        "actual_encoder_forwards": 22,
+        "actual_total_ms_median": 43.1453,
+        "hashed_action_forwards": 1612,
+        "hashed_total_ms_median": 17.5604,
+        "hits": 18
+      }
+    },
+    "direct-42": {
+      "cohorts": {
+        "composition": {
+          "both": 0,
+          "hashed": 0,
+          "hashed_only": [],
+          "n": 8,
+          "neither": 8,
+          "pretrained": 0,
+          "pretrained_only": []
+        },
+        "familiar": {
+          "both": 4,
+          "hashed": 5,
+          "hashed_only": [
+            "test.familiar.versions.00"
+          ],
+          "n": 5,
+          "neither": 0,
+          "pretrained": 4,
+          "pretrained_only": []
+        },
+        "independent_wording": {
+          "both": 2,
+          "hashed": 4,
+          "hashed_only": [
+            "test.independent_wording.project.00",
+            "test.independent_wording.date.01"
+          ],
+          "n": 10,
+          "neither": 4,
+          "pretrained": 4,
+          "pretrained_only": [
+            "test.independent_wording.date.00",
+            "test.independent_wording.type.01"
+          ]
+        },
+        "modification": {
+          "both": 3,
+          "hashed": 4,
+          "hashed_only": [
+            "test.modification.project.00"
+          ],
+          "n": 4,
+          "neither": 0,
+          "pretrained": 3,
+          "pretrained_only": []
+        },
+        "unfamiliar": {
+          "both": 0,
+          "hashed": 0,
+          "hashed_only": [],
+          "n": 8,
+          "neither": 8,
+          "pretrained": 0,
+          "pretrained_only": []
+        },
+        "unseen_layout": {
+          "both": 4,
+          "hashed": 5,
+          "hashed_only": [
+            "test.unseen_layout.versions.01"
+          ],
+          "n": 5,
+          "neither": 0,
+          "pretrained": 4,
+          "pretrained_only": []
+        }
+      },
+      "cold_repeat": {
+        "actual_forwards": 7,
+        "all_matched": true,
+        "encoder_median_ms": 29.8331,
+        "n": 7,
+        "total_median_ms": 39.8632
+      },
+      "fit_cache": {
+        "cache_hits": 280,
+        "encoding_seconds": 0.00010819151066243649,
+        "forward_calls": 0,
+        "input_tokens_computed": 0,
+        "requests": 280,
+        "unique_cached_prompts": 24
+      },
+      "full_evaluation": {
+        "cache_hits": 18,
+        "encoding_seconds": 1.474963223328814,
+        "forward_calls": 48,
+        "input_tokens_computed": 793,
+        "requests": 66,
+        "unique_cached_prompts": 46
+      },
+      "live": {
+        "first": {
+          "actual_pretrained_forwards": 1,
+          "success": true,
+          "total_ms": 48.3536699321121
+        },
+        "second": {
+          "actual_pretrained_forwards": 1,
+          "success": true,
+          "total_ms": 49.36226992867887
+        }
+      },
+      "primary": {
+        "both": 13,
+        "hashed": 18,
+        "hashed_only": [
+          "test.independent_wording.project.00",
+          "test.independent_wording.date.01",
+          "test.familiar.versions.00",
+          "test.unseen_layout.versions.01",
+          "test.modification.project.00"
+        ],
+        "n": 40,
+        "neither": 20,
+        "pretrained": 15,
+        "pretrained_only": [
+          "test.independent_wording.date.00",
+          "test.independent_wording.type.01"
+        ]
+      },
+      "training": {
+        "adapter_sha256": "e929ed7572c1c8875534f57f77aa53f865a2f384a3fa1bfece97a680f6012671",
+        "optimization_seconds": 10.604633044917136,
+        "peak_allocated_bytes": 14253807104,
+        "targets": 207812,
+        "targets_per_second": 19596.340497572004,
+        "trainable": 333805
+      },
+      "warm_panel": {
+        "action_forwards": 1465,
+        "action_ms_median": 13.3987,
+        "actual_cold_encoder_ms_median": 31.1081,
+        "actual_encoder_forwards": 22,
+        "actual_total_ms_median": 43.9426,
+        "hashed_action_forwards": 498,
+        "hashed_total_ms_median": 14.284,
+        "hits": 18
+      }
+    },
+    "interactive_memory-137": {
+      "cohorts": {
+        "composition": {
+          "both": 0,
+          "hashed": 0,
+          "hashed_only": [],
+          "n": 8,
+          "neither": 8,
+          "pretrained": 0,
+          "pretrained_only": []
+        },
+        "familiar": {
+          "both": 5,
+          "hashed": 5,
+          "hashed_only": [],
+          "n": 5,
+          "neither": 0,
+          "pretrained": 5,
+          "pretrained_only": []
+        },
+        "independent_wording": {
+          "both": 3,
+          "hashed": 5,
+          "hashed_only": [
+            "test.independent_wording.project.01",
+            "test.independent_wording.rename.01"
+          ],
+          "n": 10,
+          "neither": 0,
+          "pretrained": 8,
+          "pretrained_only": [
+            "test.independent_wording.project.00",
+            "test.independent_wording.date.00",
+            "test.independent_wording.date.01",
+            "test.independent_wording.versions.00",
+            "test.independent_wording.versions.01"
+          ]
+        },
+        "modification": {
+          "both": 4,
+          "hashed": 4,
+          "hashed_only": [],
+          "n": 4,
+          "neither": 0,
+          "pretrained": 4,
+          "pretrained_only": []
+        },
+        "unfamiliar": {
+          "both": 0,
+          "hashed": 0,
+          "hashed_only": [],
+          "n": 8,
+          "neither": 8,
+          "pretrained": 0,
+          "pretrained_only": []
+        },
+        "unseen_layout": {
+          "both": 5,
+          "hashed": 5,
+          "hashed_only": [],
+          "n": 5,
+          "neither": 0,
+          "pretrained": 5,
+          "pretrained_only": []
+        }
+      },
+      "cold_repeat": {
+        "actual_forwards": 7,
+        "all_matched": true,
+        "encoder_median_ms": 29.7156,
+        "n": 7,
+        "total_median_ms": 35.192
+      },
+      "fit_cache": {
+        "cache_hits": 280,
+        "encoding_seconds": 0.00014076987281441689,
+        "forward_calls": 0,
+        "input_tokens_computed": 0,
+        "requests": 280,
+        "unique_cached_prompts": 24
+      },
+      "full_evaluation": {
+        "cache_hits": 18,
+        "encoding_seconds": 1.4743171911686659,
+        "forward_calls": 48,
+        "input_tokens_computed": 793,
+        "requests": 66,
+        "unique_cached_prompts": 46
+      },
+      "live": {
+        "first": {
+          "actual_pretrained_forwards": 1,
+          "success": true,
+          "total_ms": 51.61558813415468
+        },
+        "second": {
+          "actual_pretrained_forwards": 1,
+          "success": true,
+          "total_ms": 49.478451954200864
+        }
+      },
+      "primary": {
+        "both": 17,
+        "hashed": 19,
+        "hashed_only": [
+          "test.independent_wording.project.01",
+          "test.independent_wording.rename.01"
+        ],
+        "n": 40,
+        "neither": 16,
+        "pretrained": 22,
+        "pretrained_only": [
+          "test.independent_wording.project.00",
+          "test.independent_wording.date.00",
+          "test.independent_wording.date.01",
+          "test.independent_wording.versions.00",
+          "test.independent_wording.versions.01"
+        ]
+      },
+      "training": {
+        "adapter_sha256": "b00b7665b8ee0bd74ddf1a68e1d44df7d075abe11985dab4cb07f36797775483",
+        "optimization_seconds": 10.808880591997877,
+        "peak_allocated_bytes": 14256121344,
+        "targets": 253773,
+        "targets_per_second": 23478.194419862073,
+        "trainable": 333805
+      },
+      "warm_panel": {
+        "action_forwards": 763,
+        "action_ms_median": 15.2948,
+        "actual_cold_encoder_ms_median": 30.5173,
+        "actual_encoder_forwards": 22,
+        "actual_total_ms_median": 45.1289,
+        "hashed_action_forwards": 649,
+        "hashed_total_ms_median": 14.138,
+        "hits": 18
+      }
+    },
+    "interactive_memory-42": {
+      "cohorts": {
+        "composition": {
+          "both": 0,
+          "hashed": 0,
+          "hashed_only": [],
+          "n": 8,
+          "neither": 8,
+          "pretrained": 0,
+          "pretrained_only": []
+        },
+        "familiar": {
+          "both": 1,
+          "hashed": 5,
+          "hashed_only": [
+            "test.familiar.project.00",
+            "test.familiar.date.00",
+            "test.familiar.type.00",
+            "test.familiar.rename.00"
+          ],
+          "n": 5,
+          "neither": 0,
+          "pretrained": 1,
+          "pretrained_only": []
+        },
+        "independent_wording": {
+          "both": 0,
+          "hashed": 7,
+          "hashed_only": [
+            "test.independent_wording.project.00",
+            "test.independent_wording.project.01",
+            "test.independent_wording.date.00",
+            "test.independent_wording.type.00",
+            "test.independent_wording.type.01",
+            "test.independent_wording.rename.00",
+            "test.independent_wording.rename.01"
+          ],
+          "n": 10,
+          "neither": 1,
+          "pretrained": 2,
+          "pretrained_only": [
+            "test.independent_wording.versions.00",
+            "test.independent_wording.versions.01"
+          ]
+        },
+        "modification": {
+          "both": 0,
+          "hashed": 4,
+          "hashed_only": [
+            "test.modification.project.00",
+            "test.modification.project.01",
+            "test.modification.type.00",
+            "test.modification.type.01"
+          ],
+          "n": 4,
+          "neither": 0,
+          "pretrained": 0,
+          "pretrained_only": []
+        },
+        "unfamiliar": {
+          "both": 0,
+          "hashed": 0,
+          "hashed_only": [],
+          "n": 8,
+          "neither": 8,
+          "pretrained": 0,
+          "pretrained_only": []
+        },
+        "unseen_layout": {
+          "both": 1,
+          "hashed": 5,
+          "hashed_only": [
+            "test.unseen_layout.project.01",
+            "test.unseen_layout.date.01",
+            "test.unseen_layout.type.01",
+            "test.unseen_layout.rename.01"
+          ],
+          "n": 5,
+          "neither": 0,
+          "pretrained": 1,
+          "pretrained_only": []
+        }
+      },
+      "cold_repeat": {
+        "actual_forwards": 7,
+        "all_matched": true,
+        "encoder_median_ms": 30.4976,
+        "n": 7,
+        "total_median_ms": 46.6703
+      },
+      "fit_cache": {
+        "cache_hits": 256,
+        "encoding_seconds": 1.2139594862237573,
+        "forward_calls": 24,
+        "input_tokens_computed": 321,
+        "requests": 280,
+        "unique_cached_prompts": 24
+      },
+      "full_evaluation": {
+        "cache_hits": 218,
+        "encoding_seconds": 2.0258135772310197,
+        "forward_calls": 48,
+        "input_tokens_computed": 793,
+        "requests": 266,
+        "unique_cached_prompts": 46
+      },
+      "live": {
+        "first": {
+          "actual_pretrained_forwards": 1,
+          "success": false,
+          "total_ms": 50.82599283196032
+        },
+        "second": {
+          "actual_pretrained_forwards": 1,
+          "success": false,
+          "total_ms": 61.12890806980431
+        }
+      },
+      "primary": {
+        "both": 2,
+        "hashed": 21,
+        "hashed_only": [
+          "test.familiar.project.00",
+          "test.unseen_layout.project.01",
+          "test.independent_wording.project.00",
+          "test.independent_wording.project.01",
+          "test.familiar.date.00",
+          "test.unseen_layout.date.01",
+          "test.independent_wording.date.00",
+          "test.familiar.type.00",
+          "test.unseen_layout.type.01",
+          "test.independent_wording.type.00",
+          "test.independent_wording.type.01",
+          "test.familiar.rename.00",
+          "test.unseen_layout.rename.01",
+          "test.independent_wording.rename.00",
+          "test.independent_wording.rename.01",
+          "test.modification.project.00",
+          "test.modification.project.01",
+          "test.modification.type.00",
+          "test.modification.type.01"
+        ],
+        "n": 40,
+        "neither": 17,
+        "pretrained": 4,
+        "pretrained_only": [
+          "test.independent_wording.versions.00",
+          "test.independent_wording.versions.01"
+        ]
+      },
+      "training": {
+        "adapter_sha256": "93ef0154c9f259c5220f4a72aa61156319678b55f9688be584c299093ebe6650",
+        "optimization_seconds": 9.774354243883863,
+        "peak_allocated_bytes": 14256121344,
+        "targets": 251214,
+        "targets_per_second": 25701.339825819483,
+        "trainable": 333805
+      },
+      "warm_panel": {
+        "action_forwards": 752,
+        "action_ms_median": 21.254,
+        "actual_cold_encoder_ms_median": 31.6567,
+        "actual_encoder_forwards": 22,
+        "actual_total_ms_median": 50.7184,
+        "hashed_action_forwards": 632,
+        "hashed_total_ms_median": 14.9671,
+        "hits": 18
+      }
+    },
+    "interactive_memory-91": {
+      "cohorts": {
+        "composition": {
+          "both": 0,
+          "hashed": 0,
+          "hashed_only": [],
+          "n": 8,
+          "neither": 8,
+          "pretrained": 0,
+          "pretrained_only": []
+        },
+        "familiar": {
+          "both": 4,
+          "hashed": 5,
+          "hashed_only": [
+            "test.familiar.rename.00"
+          ],
+          "n": 5,
+          "neither": 0,
+          "pretrained": 4,
+          "pretrained_only": []
+        },
+        "independent_wording": {
+          "both": 4,
+          "hashed": 7,
+          "hashed_only": [
+            "test.independent_wording.date.00",
+            "test.independent_wording.rename.00",
+            "test.independent_wording.rename.01"
+          ],
+          "n": 10,
+          "neither": 1,
+          "pretrained": 6,
+          "pretrained_only": [
+            "test.independent_wording.project.00",
+            "test.independent_wording.versions.00"
+          ]
+        },
+        "modification": {
+          "both": 2,
+          "hashed": 4,
+          "hashed_only": [
+            "test.modification.project.01",
+            "test.modification.type.01"
+          ],
+          "n": 4,
+          "neither": 0,
+          "pretrained": 2,
+          "pretrained_only": []
+        },
+        "unfamiliar": {
+          "both": 0,
+          "hashed": 0,
+          "hashed_only": [],
+          "n": 8,
+          "neither": 8,
+          "pretrained": 0,
+          "pretrained_only": []
+        },
+        "unseen_layout": {
+          "both": 4,
+          "hashed": 5,
+          "hashed_only": [
+            "test.unseen_layout.rename.01"
+          ],
+          "n": 5,
+          "neither": 0,
+          "pretrained": 4,
+          "pretrained_only": []
+        }
+      },
+      "cold_repeat": {
+        "actual_forwards": 7,
+        "all_matched": true,
+        "encoder_median_ms": 30.1796,
+        "n": 7,
+        "total_median_ms": 48.0205
+      },
+      "fit_cache": {
+        "cache_hits": 280,
+        "encoding_seconds": 0.00011389236897230148,
+        "forward_calls": 0,
+        "input_tokens_computed": 0,
+        "requests": 280,
+        "unique_cached_prompts": 24
+      },
+      "full_evaluation": {
+        "cache_hits": 18,
+        "encoding_seconds": 1.474738813471049,
+        "forward_calls": 48,
+        "input_tokens_computed": 793,
+        "requests": 66,
+        "unique_cached_prompts": 46
+      },
+      "live": {
+        "first": {
+          "actual_pretrained_forwards": 1,
+          "success": true,
+          "total_ms": 47.55247291177511
+        },
+        "second": {
+          "actual_pretrained_forwards": 1,
+          "success": false,
+          "total_ms": 144.98697710223496
+        }
+      },
+      "primary": {
+        "both": 14,
+        "hashed": 21,
+        "hashed_only": [
+          "test.independent_wording.date.00",
+          "test.familiar.rename.00",
+          "test.unseen_layout.rename.01",
+          "test.independent_wording.rename.00",
+          "test.independent_wording.rename.01",
+          "test.modification.project.01",
+          "test.modification.type.01"
+        ],
+        "n": 40,
+        "neither": 17,
+        "pretrained": 16,
+        "pretrained_only": [
+          "test.independent_wording.project.00",
+          "test.independent_wording.versions.00"
+        ]
+      },
+      "training": {
+        "adapter_sha256": "f84c2f1a095caa29c5a14100ee88f5f8126ec09f24afd7cfb6ca75415b5d8165",
+        "optimization_seconds": 10.19518035906367,
+        "peak_allocated_bytes": 14256121344,
+        "targets": 251299,
+        "targets_per_second": 24648.803763102766,
+        "trainable": 333805
+      },
+      "warm_panel": {
+        "action_forwards": 974,
+        "action_ms_median": 14.466,
+        "actual_cold_encoder_ms_median": 30.538,
+        "actual_encoder_forwards": 22,
+        "actual_total_ms_median": 44.9624,
+        "hashed_action_forwards": 646,
+        "hashed_total_ms_median": 18.5645,
+        "hits": 18
+      }
+    }
+  },
+  "test_wording_overlap": {
+    "composition": {
+      "familiar_exact_request": 0,
+      "n": 8
+    },
+    "familiar": {
+      "familiar_exact_request": 5,
+      "n": 5
+    },
+    "independent_wording": {
+      "familiar_exact_request": 0,
+      "n": 10
+    },
+    "modification": {
+      "familiar_exact_request": 0,
+      "n": 4
+    },
+    "unfamiliar": {
+      "familiar_exact_request": 0,
+      "n": 8
+    },
+    "unseen_layout": {
+      "familiar_exact_request": 5,
+      "n": 5
+    }
+  },
+  "training_prompt_count": 24
+}

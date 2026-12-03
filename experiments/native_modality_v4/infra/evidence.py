@@ -21,25 +21,25 @@ def allowed(name):
         rf"storage/{condition}/(?:adapter\.safetensors|training\.json|evaluation-summary\.json|evaluation\.json\.gz)",
         rf"request-encoder/{condition}/(?:adapter\.safetensors|training\.json|evaluation-summary\.json|evaluation\.json\.gz|(?:fit|evaluate)-encoder\.json)",
         r"request-encoder/(?:(?:fit|evaluate)-encoder-manifest|cold-verification)\.json",
+        r"effects/(?:42|91|137)/(?:summary\.json|records\.json\.gz|(?:inline|memory)\.safetensors)",
         r"dataset/(?:v3-combined\.jsonl|storage-teachers\.json)",
     ]
     return any(re.fullmatch(rule,name) for rule in rules)
 
-def pack(data, target, effects_manifest):
+def pack(data, target):
     index={}
     objects={}
-    effect_entries=json.loads(effects_manifest.read_text()) if effects_manifest else {}
     for p in sorted(data.rglob("*")):
         if p.is_dir():continue
         name=p.relative_to(data).as_posix()
-        if p.is_symlink() or not (allowed(name) or name in effect_entries):raise ValueError(f"unlisted evidence: {name}")
+        if p.is_symlink() or not allowed(name):raise ValueError(f"unlisted evidence: {name}")
         key=digest(p)
-        if name in effect_entries and key!=effect_entries[name]:raise ValueError(f"effect study artifact changed: {name}")
         path=f"experiments/native_modality_v4/.runs/evidence/{name}"
         index[path]=dict(oid=key,sha256=key,bytes=p.stat().st_size,private=False,group=GROUP)
         objects[key]=p
     if len(list((data/"storage").glob("*/adapter.safetensors")))!=21:raise ValueError("missing standard storage fits")
     if len(list((data/"request-encoder").glob("*/adapter.safetensors")))!=5:raise ValueError("missing pretrained feature fits")
+    if len(list((data/"effects").glob("*/*.safetensors")))!=6:raise ValueError("missing effect decoders")
     if target.exists():raise FileExistsError(target)
     with target.open("xb") as out,gzip.GzipFile(filename="",fileobj=out,mode="wb",mtime=0,compresslevel=5) as gz:
         with tarfile.open(fileobj=gz,mode="w",format=tarfile.USTAR_FORMAT) as tar:
@@ -53,4 +53,4 @@ def pack(data, target, effects_manifest):
     print("Packed",len(index),"paths;",digest(target))
 if __name__=="__main__":
     p=argparse.ArgumentParser();p.add_argument("data",type=Path);p.add_argument("target",type=Path)
-    p.add_argument("--effects-manifest",type=Path);a=p.parse_args();pack(a.data,a.target,a.effects_manifest)
+    a=p.parse_args();pack(a.data,a.target)

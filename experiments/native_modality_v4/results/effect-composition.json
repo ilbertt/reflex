@@ -1,0 +1,527 @@
+{
+  "42": {
+    "conditions": {
+      "inline": {
+        "behavioral_passed": 15,
+        "cases": 20,
+        "cells": {
+          "move_date+name_project/independent": {
+            "n": 5,
+            "passed": 0
+          },
+          "move_date+name_project/recombined": {
+            "n": 5,
+            "passed": 5
+          },
+          "move_type+name_project/independent": {
+            "n": 5,
+            "passed": 5
+          },
+          "move_type+name_project/recombined": {
+            "n": 5,
+            "passed": 5
+          }
+        },
+        "events": 40,
+        "files": 160,
+        "fully_emitted": 20,
+        "future_events_correct": 30,
+        "generation_seconds": 0.03998180432245135,
+        "locations_correct": 120,
+        "names_correct": 160,
+        "packets": 360,
+        "passed": 15,
+        "passes": 40,
+        "payloads_and_metadata_intact": 160,
+        "refusals": 0,
+        "selection_exact": null
+      },
+      "memory": {
+        "behavioral_passed": 20,
+        "cases": 20,
+        "cells": {
+          "move_date+name_project/independent": {
+            "n": 5,
+            "passed": 5
+          },
+          "move_date+name_project/recombined": {
+            "n": 5,
+            "passed": 5
+          },
+          "move_type+name_project/independent": {
+            "n": 5,
+            "passed": 5
+          },
+          "move_type+name_project/recombined": {
+            "n": 5,
+            "passed": 5
+          }
+        },
+        "events": 40,
+        "files": 160,
+        "fully_emitted": 20,
+        "future_events_correct": 40,
+        "generation_seconds": 0.05511686555109918,
+        "locations_correct": 160,
+        "names_correct": 160,
+        "packets": 160,
+        "passed": 20,
+        "passes": 60,
+        "payloads_and_metadata_intact": 160,
+        "refusals": 0,
+        "selection_exact": 20
+      },
+      "oracle": {
+        "behavioral_passed": 20,
+        "cases": 20,
+        "cells": {
+          "move_date+name_project/independent": {
+            "n": 5,
+            "passed": 5
+          },
+          "move_date+name_project/recombined": {
+            "n": 5,
+            "passed": 5
+          },
+          "move_type+name_project/independent": {
+            "n": 5,
+            "passed": 5
+          },
+          "move_type+name_project/recombined": {
+            "n": 5,
+            "passed": 5
+          }
+        },
+        "events": 40,
+        "files": 160,
+        "fully_emitted": 20,
+        "future_events_correct": 40,
+        "generation_seconds": 0.054999105632305145,
+        "locations_correct": 160,
+        "names_correct": 160,
+        "packets": 160,
+        "passed": 20,
+        "passes": 60,
+        "payloads_and_metadata_intact": 160,
+        "refusals": 0,
+        "selection_exact": 20
+      }
+    },
+    "helpers": [
+      0,
+      1,
+      2,
+      3,
+      4
+    ],
+    "records_sha256": "27de37c43b90ea30ba3d7ee092b70bf7556e13edded09e63945feaec4eea9476",
+    "training": {
+      "inline": {
+        "batch_clauses": 24,
+        "history": [
+          [
+            1,
+            4.267643928527832
+          ],
+          [
+            150,
+            0.007686140015721321
+          ],
+          [
+            300,
+            0.0008195550180971622
+          ],
+          [
+            450,
+            0.0003294356865808368
+          ]
+        ],
+        "peak_bytes": 23084544,
+        "seconds": 5.468140576034784,
+        "seed": 42,
+        "sha256": "e641c7f66e34c7b35be8f23efc222d1e9f693fbeadc12f3d497ca84e88489e5a",
+        "steps": 450,
+        "targets": 113141,
+        "targets_per_second": 20690.94574778545
+      },
+      "memory": {
+        "batch_clauses": 24,
+        "history": [
+          [
+            1,
+            5.849365711212158
+          ],
+          [
+            150,
+            0.018532246351242065
+          ],
+          [
+            300,
+            0.0006174457375891507
+          ],
+          [
+            450,
+            0.0002495146181900054
+          ]
+        ],
+        "peak_bytes": 23728640,
+        "seconds": 6.136849700007588,
+        "seed": 42,
+        "sha256": "daf7d4c8bea706fe718d8a4d6abd035d240b459e9ada16efaf1cd9f266708257",
+        "steps": 450,
+        "targets": 62358,
+        "targets_per_second": 10161.239568882207
+      }
+    }
+  },
+  "91": {
+    "conditions": {
+      "inline": {
+        "behavioral_passed": 15,
+        "cases": 20,
+        "cells": {
+          "move_date+name_project/independent": {
+            "n": 5,
+            "passed": 0
+          },
+          "move_date+name_project/recombined": {
+            "n": 5,
+            "passed": 5
+          },
+          "move_type+name_project/independent": {
+            "n": 5,
+            "passed": 5
+          },
+          "move_type+name_project/recombined": {
+            "n": 5,
+            "passed": 5
+          }
+        },
+        "events": 40,
+        "files": 160,
+        "fully_emitted": 20,
+        "future_events_correct": 30,
+        "generation_seconds": 0.050765645457431674,
+        "locations_correct": 120,
+        "names_correct": 160,
+        "packets": 360,
+        "passed": 15,
+        "passes": 40,
+        "payloads_and_metadata_intact": 160,
+        "refusals": 0,
+        "selection_exact": null
+      },
+      "memory": {
+        "behavioral_passed": 20,
+        "cases": 20,
+        "cells": {
+          "move_date+name_project/independent": {
+            "n": 5,
+            "passed": 5
+          },
+          "move_date+name_project/recombined": {
+            "n": 5,
+            "passed": 5
+          },
+          "move_type+name_project/independent": {
+            "n": 5,
+            "passed": 5
+          },
+          "move_type+name_project/recombined": {
+            "n": 5,
+            "passed": 5
+          }
+        },
+        "events": 40,
+        "files": 160,
+        "fully_emitted": 20,
+        "future_events_correct": 40,
+        "generation_seconds": 0.06779432343319058,
+        "locations_correct": 160,
+        "names_correct": 160,
+        "packets": 160,
+        "passed": 20,
+        "passes": 60,
+        "payloads_and_metadata_intact": 160,
+        "refusals": 0,
+        "selection_exact": 20
+      },
+      "oracle": {
+        "behavioral_passed": 20,
+        "cases": 20,
+        "cells": {
+          "move_date+name_project/independent": {
+            "n": 5,
+            "passed": 5
+          },
+          "move_date+name_project/recombined": {
+            "n": 5,
+            "passed": 5
+          },
+          "move_type+name_project/independent": {
+            "n": 5,
+            "passed": 5
+          },
+          "move_type+name_project/recombined": {
+            "n": 5,
+            "passed": 5
+          }
+        },
+        "events": 40,
+        "files": 160,
+        "fully_emitted": 20,
+        "future_events_correct": 40,
+        "generation_seconds": 0.06955139664933085,
+        "locations_correct": 160,
+        "names_correct": 160,
+        "packets": 160,
+        "passed": 20,
+        "passes": 60,
+        "payloads_and_metadata_intact": 160,
+        "refusals": 0,
+        "selection_exact": 20
+      }
+    },
+    "helpers": [
+      0,
+      1,
+      2,
+      3,
+      4
+    ],
+    "records_sha256": "d37ab449a84e8dcacf6f5ba5cd7a0c8f28a4db87f44bd8125a86aeef0ade3de7",
+    "training": {
+      "inline": {
+        "batch_clauses": 24,
+        "history": [
+          [
+            1,
+            4.254542350769043
+          ],
+          [
+            150,
+            0.015732264146208763
+          ],
+          [
+            300,
+            0.0007376720895990729
+          ],
+          [
+            450,
+            0.0003661101218312979
+          ]
+        ],
+        "peak_bytes": 23084544,
+        "seconds": 4.590141563909128,
+        "seed": 91,
+        "sha256": "2b21e6b38b29669bb972c824061214ec9fb4889c63ee79fb81599d498bef0db9",
+        "steps": 450,
+        "targets": 113527,
+        "targets_per_second": 24732.788394290033
+      },
+      "memory": {
+        "batch_clauses": 24,
+        "history": [
+          [
+            1,
+            5.840378761291504
+          ],
+          [
+            150,
+            0.3477711081504822
+          ],
+          [
+            300,
+            0.00034101499477401376
+          ],
+          [
+            450,
+            0.00020833090820815414
+          ]
+        ],
+        "peak_bytes": 23728640,
+        "seconds": 6.334570416947827,
+        "seed": 91,
+        "sha256": "3bb97fed0394508b718b3a066844e95c41962887a20fad516dec4eb0a67cced1",
+        "steps": 450,
+        "targets": 62570,
+        "targets_per_second": 9877.544313438697
+      }
+    }
+  },
+  "137": {
+    "conditions": {
+      "inline": {
+        "behavioral_passed": 20,
+        "cases": 20,
+        "cells": {
+          "move_date+name_project/independent": {
+            "n": 5,
+            "passed": 5
+          },
+          "move_date+name_project/recombined": {
+            "n": 5,
+            "passed": 5
+          },
+          "move_type+name_project/independent": {
+            "n": 5,
+            "passed": 5
+          },
+          "move_type+name_project/recombined": {
+            "n": 5,
+            "passed": 5
+          }
+        },
+        "events": 40,
+        "files": 160,
+        "fully_emitted": 20,
+        "future_events_correct": 40,
+        "generation_seconds": 0.050248587504029274,
+        "locations_correct": 160,
+        "names_correct": 160,
+        "packets": 360,
+        "passed": 20,
+        "passes": 40,
+        "payloads_and_metadata_intact": 160,
+        "refusals": 0,
+        "selection_exact": null
+      },
+      "memory": {
+        "behavioral_passed": 20,
+        "cases": 20,
+        "cells": {
+          "move_date+name_project/independent": {
+            "n": 5,
+            "passed": 5
+          },
+          "move_date+name_project/recombined": {
+            "n": 5,
+            "passed": 5
+          },
+          "move_type+name_project/independent": {
+            "n": 5,
+            "passed": 5
+          },
+          "move_type+name_project/recombined": {
+            "n": 5,
+            "passed": 5
+          }
+        },
+        "events": 40,
+        "files": 160,
+        "fully_emitted": 20,
+        "future_events_correct": 40,
+        "generation_seconds": 0.07021547760814428,
+        "locations_correct": 160,
+        "names_correct": 160,
+        "packets": 160,
+        "passed": 20,
+        "passes": 60,
+        "payloads_and_metadata_intact": 160,
+        "refusals": 0,
+        "selection_exact": 20
+      },
+      "oracle": {
+        "behavioral_passed": 20,
+        "cases": 20,
+        "cells": {
+          "move_date+name_project/independent": {
+            "n": 5,
+            "passed": 5
+          },
+          "move_date+name_project/recombined": {
+            "n": 5,
+            "passed": 5
+          },
+          "move_type+name_project/independent": {
+            "n": 5,
+            "passed": 5
+          },
+          "move_type+name_project/recombined": {
+            "n": 5,
+            "passed": 5
+          }
+        },
+        "events": 40,
+        "files": 160,
+        "fully_emitted": 20,
+        "future_events_correct": 40,
+        "generation_seconds": 0.06829110835678875,
+        "locations_correct": 160,
+        "names_correct": 160,
+        "packets": 160,
+        "passed": 20,
+        "passes": 60,
+        "payloads_and_metadata_intact": 160,
+        "refusals": 0,
+        "selection_exact": 20
+      }
+    },
+    "helpers": [
+      0,
+      1,
+      2,
+      3,
+      4
+    ],
+    "records_sha256": "b530a00c0ad1ca501920231300c07c09fc286e28448ae0f31d54d78cb050ce7c",
+    "training": {
+      "inline": {
+        "batch_clauses": 24,
+        "history": [
+          [
+            1,
+            4.258578300476074
+          ],
+          [
+            150,
+            0.01381184346973896
+          ],
+          [
+            300,
+            0.0008891500765457749
+          ],
+          [
+            450,
+            0.00032620629644952714
+          ]
+        ],
+        "peak_bytes": 23084544,
+        "seconds": 5.425477914046496,
+        "seed": 137,
+        "sha256": "3c415f01ac16dd6fd9538732f44bf348b5d974c27b0c925c893c3a40c4e79c92",
+        "steps": 450,
+        "targets": 112911,
+        "targets_per_second": 20811.25419526173
+      },
+      "memory": {
+        "batch_clauses": 24,
+        "history": [
+          [
+            1,
+            5.843881130218506
+          ],
+          [
+            150,
+            0.05284321308135986
+          ],
+          [
+            300,
+            0.00036774520413018763
+          ],
+          [
+            450,
+            0.00015239912318065763
+          ]
+        ],
+        "peak_bytes": 23728640,
+        "seconds": 6.599494672846049,
+        "seed": 137,
+        "sha256": "8bdb405e44faa344829a616459911dfceceb8f6de99de63abfc67d8f4221c02c",
+        "steps": 450,
+        "targets": 62196,
+        "targets_per_second": 9424.357936965773
+      }
+    }
+  }
+}

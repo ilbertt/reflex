@@ -1,0 +1,1012 @@
+{
+  "assets": {
+    "native_modality_v4": {
+      "name": "native_modality_v4.tar.gz",
+      "sha256": "d135fc43c9ca9c3ae80fd4b766c35505eee2037bb46d1afea91b5ac7437bd241"
+    }
+  },
+  "paths": {
+    "experiments/native_modality_v4/.runs/evidence/dataset/storage-teachers.json": {
+      "bytes": 821606,
+      "group": "native_modality_v4",
+      "oid": "60f3a78fd5d9127216feb4e05f5d1d099335cdf83dcef4411a707fec3b993747",
+      "private": false,
+      "sha256": "60f3a78fd5d9127216feb4e05f5d1d099335cdf83dcef4411a707fec3b993747"
+    },
+    "experiments/native_modality_v4/.runs/evidence/dataset/v3-combined.jsonl": {
+      "bytes": 1184176,
+      "group": "native_modality_v4",
+      "oid": "5a54e2b09003d9cb056e4608fe82d2a8055b2af883a256cb880912ec0b0684da",
+      "private": false,
+      "sha256": "5a54e2b09003d9cb056e4608fe82d2a8055b2af883a256cb880912ec0b0684da"
+    },
+    "experiments/native_modality_v4/.runs/evidence/effects/137/inline.safetensors": {
+      "bytes": 417600,
+      "group": "native_modality_v4",
+      "oid": "3c415f01ac16dd6fd9538732f44bf348b5d974c27b0c925c893c3a40c4e79c92",
+      "private": false,
+      "sha256": "3c415f01ac16dd6fd9538732f44bf348b5d974c27b0c925c893c3a40c4e79c92"
+    },
+    "experiments/native_modality_v4/.runs/evidence/effects/137/memory.safetensors": {
+      "bytes": 417600,
+      "group": "native_modality_v4",
+      "oid": "8bdb405e44faa344829a616459911dfceceb8f6de99de63abfc67d8f4221c02c",
+      "private": false,
+      "sha256": "8bdb405e44faa344829a616459911dfceceb8f6de99de63abfc67d8f4221c02c"
+    },
+    "experiments/native_modality_v4/.runs/evidence/effects/137/records.json.gz": {
+      "bytes": 4198,
+      "group": "native_modality_v4",
+      "oid": "b530a00c0ad1ca501920231300c07c09fc286e28448ae0f31d54d78cb050ce7c",
+      "private": false,
+      "sha256": "b530a00c0ad1ca501920231300c07c09fc286e28448ae0f31d54d78cb050ce7c"
+    },
+    "experiments/native_modality_v4/.runs/evidence/effects/137/summary.json": {
+      "bytes": 2294,
+      "group": "native_modality_v4",
+      "oid": "a6cf3a2406489c06ee0ad8dc46db7083054cb666836d1b0b786519f7895b4cff",
+      "private": false,
+      "sha256": "a6cf3a2406489c06ee0ad8dc46db7083054cb666836d1b0b786519f7895b4cff"
+    },
+    "experiments/native_modality_v4/.runs/evidence/effects/42/inline.safetensors": {
+      "bytes": 417600,
+      "group": "native_modality_v4",
+      "oid": "e641c7f66e34c7b35be8f23efc222d1e9f693fbeadc12f3d497ca84e88489e5a",
+      "private": false,
+      "sha256": "e641c7f66e34c7b35be8f23efc222d1e9f693fbeadc12f3d497ca84e88489e5a"
+    },
+    "experiments/native_modality_v4/.runs/evidence/effects/42/memory.safetensors": {
+      "bytes": 417600,
+      "group": "native_modality_v4",
+      "oid": "daf7d4c8bea706fe718d8a4d6abd035d240b459e9ada16efaf1cd9f266708257",
+      "private": false,
+      "sha256": "daf7d4c8bea706fe718d8a4d6abd035d240b459e9ada16efaf1cd9f266708257"
+    },
+    "experiments/native_modality_v4/.runs/evidence/effects/42/records.json.gz": {
+      "bytes": 4471,
+      "group": "native_modality_v4",
+      "oid": "27de37c43b90ea30ba3d7ee092b70bf7556e13edded09e63945feaec4eea9476",
+      "private": false,
+      "sha256": "27de37c43b90ea30ba3d7ee092b70bf7556e13edded09e63945feaec4eea9476"
+    },
+    "experiments/native_modality_v4/.runs/evidence/effects/42/summary.json": {
+      "bytes": 2291,
+      "group": "native_modality_v4",
+      "oid": "53b61eb928b669dc68c03f71c21546e7200fb5f19080cfc10e73707c6160ea2d",
+      "private": false,
+      "sha256": "53b61eb928b669dc68c03f71c21546e7200fb5f19080cfc10e73707c6160ea2d"
+    },
+    "experiments/native_modality_v4/.runs/evidence/effects/91/inline.safetensors": {
+      "bytes": 417600,
+      "group": "native_modality_v4",
+      "oid": "2b21e6b38b29669bb972c824061214ec9fb4889c63ee79fb81599d498bef0db9",
+      "private": false,
+      "sha256": "2b21e6b38b29669bb972c824061214ec9fb4889c63ee79fb81599d498bef0db9"
+    },
+    "experiments/native_modality_v4/.runs/evidence/effects/91/memory.safetensors": {
+      "bytes": 417600,
+      "group": "native_modality_v4",
+      "oid": "3bb97fed0394508b718b3a066844e95c41962887a20fad516dec4eb0a67cced1",
+      "private": false,
+      "sha256": "3bb97fed0394508b718b3a066844e95c41962887a20fad516dec4eb0a67cced1"
+    },
+    "experiments/native_modality_v4/.runs/evidence/effects/91/records.json.gz": {
+      "bytes": 4476,
+      "group": "native_modality_v4",
+      "oid": "d37ab449a84e8dcacf6f5ba5cd7a0c8f28a4db87f44bd8125a86aeef0ade3de7",
+      "private": false,
+      "sha256": "d37ab449a84e8dcacf6f5ba5cd7a0c8f28a4db87f44bd8125a86aeef0ade3de7"
+    },
+    "experiments/native_modality_v4/.runs/evidence/effects/91/summary.json": {
+      "bytes": 2291,
+      "group": "native_modality_v4",
+      "oid": "fbf1c7e291bf64a8ee5848d0cd4839b8580735f7338842e7cd26b2f248d54322",
+      "private": false,
+      "sha256": "fbf1c7e291bf64a8ee5848d0cd4839b8580735f7338842e7cd26b2f248d54322"
+    },
+    "experiments/native_modality_v4/.runs/evidence/request-encoder/assembly-42/adapter.safetensors": {
+      "bytes": 1338748,
+      "group": "native_modality_v4",
+      "oid": "c5b25159cf5040cc91a37261251255593880115f7a92e1a1ffda6dadec1e47a7",
+      "private": false,
+      "sha256": "c5b25159cf5040cc91a37261251255593880115f7a92e1a1ffda6dadec1e47a7"
+    },
+    "experiments/native_modality_v4/.runs/evidence/request-encoder/assembly-42/evaluate-encoder.json": {
+      "bytes": 1553,
+      "group": "native_modality_v4",
+      "oid": "4d4b5da4c35b2360f506606245fccac9ad55025fa80849a8152ba8e4d585bf5d",
+      "private": false,
+      "sha256": "4d4b5da4c35b2360f506606245fccac9ad55025fa80849a8152ba8e4d585bf5d"
+    },
+    "experiments/native_modality_v4/.runs/evidence/request-encoder/assembly-42/evaluation-summary.json": {
+      "bytes": 5281,
+      "group": "native_modality_v4",
+      "oid": "a5950ca4dc738f2085b02756c2d214733a488130128073629c9bcba6e27a7800",
+      "private": false,
+      "sha256": "a5950ca4dc738f2085b02756c2d214733a488130128073629c9bcba6e27a7800"
+    },
+    "experiments/native_modality_v4/.runs/evidence/request-encoder/assembly-42/evaluation.json.gz": {
+      "bytes": 19079,
+      "group": "native_modality_v4",
+      "oid": "f8ac1c75bc0f9f25ecdbaf8e29988d71b3361a6a165a999936da0626398867d2",
+      "private": false,
+      "sha256": "f8ac1c75bc0f9f25ecdbaf8e29988d71b3361a6a165a999936da0626398867d2"
+    },
+    "experiments/native_modality_v4/.runs/evidence/request-encoder/assembly-42/fit-encoder.json": {
+      "bytes": 1557,
+      "group": "native_modality_v4",
+      "oid": "7a4fdd94d44ab41edf53ce163a0c895b3674f16e44c3eb59d7db41f9c8264739",
+      "private": false,
+      "sha256": "7a4fdd94d44ab41edf53ce163a0c895b3674f16e44c3eb59d7db41f9c8264739"
+    },
+    "experiments/native_modality_v4/.runs/evidence/request-encoder/assembly-42/training.json": {
+      "bytes": 4561,
+      "group": "native_modality_v4",
+      "oid": "be7362bad7cbcb0e2afc596727cff42df6a6ba5c74201f02d041f233b0f4a1d4",
+      "private": false,
+      "sha256": "be7362bad7cbcb0e2afc596727cff42df6a6ba5c74201f02d041f233b0f4a1d4"
+    },
+    "experiments/native_modality_v4/.runs/evidence/request-encoder/cold-verification.json": {
+      "bytes": 51751,
+      "group": "native_modality_v4",
+      "oid": "b81b7a1612df0cb03e83cea73c4a25f413b5301d8465f6471cfd3867fef55d10",
+      "private": false,
+      "sha256": "b81b7a1612df0cb03e83cea73c4a25f413b5301d8465f6471cfd3867fef55d10"
+    },
+    "experiments/native_modality_v4/.runs/evidence/request-encoder/direct-42/adapter.safetensors": {
+      "bytes": 1338748,
+      "group": "native_modality_v4",
+      "oid": "e929ed7572c1c8875534f57f77aa53f865a2f384a3fa1bfece97a680f6012671",
+      "private": false,
+      "sha256": "e929ed7572c1c8875534f57f77aa53f865a2f384a3fa1bfece97a680f6012671"
+    },
+    "experiments/native_modality_v4/.runs/evidence/request-encoder/direct-42/evaluate-encoder.json": {
+      "bytes": 1553,
+      "group": "native_modality_v4",
+      "oid": "f83442e69078d847fa45ca802e149d28d4358265090f813067a7fc45b4882911",
+      "private": false,
+      "sha256": "f83442e69078d847fa45ca802e149d28d4358265090f813067a7fc45b4882911"
+    },
+    "experiments/native_modality_v4/.runs/evidence/request-encoder/direct-42/evaluation-summary.json": {
+      "bytes": 5280,
+      "group": "native_modality_v4",
+      "oid": "c6255f994e552ff23589754dd7dc127d0e30a4c183c39c89c6eb1f4739aabd1a",
+      "private": false,
+      "sha256": "c6255f994e552ff23589754dd7dc127d0e30a4c183c39c89c6eb1f4739aabd1a"
+    },
+    "experiments/native_modality_v4/.runs/evidence/request-encoder/direct-42/evaluation.json.gz": {
+      "bytes": 19146,
+      "group": "native_modality_v4",
+      "oid": "ce7d3b5dfb7406fa3ba844897860b3bc97b73e4c4c357e8df3ccabd10d40e1ca",
+      "private": false,
+      "sha256": "ce7d3b5dfb7406fa3ba844897860b3bc97b73e4c4c357e8df3ccabd10d40e1ca"
+    },
+    "experiments/native_modality_v4/.runs/evidence/request-encoder/direct-42/fit-encoder.json": {
+      "bytes": 1557,
+      "group": "native_modality_v4",
+      "oid": "0f426b4df12dccb8c6ffdc648400a87f6d304d5abaff79a0380409969fb58b33",
+      "private": false,
+      "sha256": "0f426b4df12dccb8c6ffdc648400a87f6d304d5abaff79a0380409969fb58b33"
+    },
+    "experiments/native_modality_v4/.runs/evidence/request-encoder/direct-42/training.json": {
+      "bytes": 4563,
+      "group": "native_modality_v4",
+      "oid": "9187d47b397ba70d83f9c95cc131153537904a77b2cbbe5ec69dce09576375f2",
+      "private": false,
+      "sha256": "9187d47b397ba70d83f9c95cc131153537904a77b2cbbe5ec69dce09576375f2"
+    },
+    "experiments/native_modality_v4/.runs/evidence/request-encoder/evaluate-encoder-manifest.json": {
+      "bytes": 2640,
+      "group": "native_modality_v4",
+      "oid": "2e711657df342941f05a5acf95e8581ab24fbdce809ef45045bc93b03423bd3b",
+      "private": false,
+      "sha256": "2e711657df342941f05a5acf95e8581ab24fbdce809ef45045bc93b03423bd3b"
+    },
+    "experiments/native_modality_v4/.runs/evidence/request-encoder/fit-encoder-manifest.json": {
+      "bytes": 4423,
+      "group": "native_modality_v4",
+      "oid": "e9077d7e58e17ba9546b7e666d371e0deabc5a3814c28dc4e02d8abffad1afab",
+      "private": false,
+      "sha256": "e9077d7e58e17ba9546b7e666d371e0deabc5a3814c28dc4e02d8abffad1afab"
+    },
+    "experiments/native_modality_v4/.runs/evidence/request-encoder/interactive_memory-137/adapter.safetensors": {
+      "bytes": 1338756,
+      "group": "native_modality_v4",
+      "oid": "b00b7665b8ee0bd74ddf1a68e1d44df7d075abe11985dab4cb07f36797775483",
+      "private": false,
+      "sha256": "b00b7665b8ee0bd74ddf1a68e1d44df7d075abe11985dab4cb07f36797775483"
+    },
+    "experiments/native_modality_v4/.runs/evidence/request-encoder/interactive_memory-137/evaluate-encoder.json": {
+      "bytes": 1554,
+      "group": "native_modality_v4",
+      "oid": "b0717e1add307d4d9ba9e2b6aee49cbf67fa4c94bda177d24b8e0fddcc81c9a3",
+      "private": false,
+      "sha256": "b0717e1add307d4d9ba9e2b6aee49cbf67fa4c94bda177d24b8e0fddcc81c9a3"
+    },
+    "experiments/native_modality_v4/.runs/evidence/request-encoder/interactive_memory-137/evaluation-summary.json": {
+      "bytes": 5290,
+      "group": "native_modality_v4",
+      "oid": "f2d2e47248e27fe6686c6462bf3487c6dd9b990d8a8cbbddf6fc3660f3754120",
+      "private": false,
+      "sha256": "f2d2e47248e27fe6686c6462bf3487c6dd9b990d8a8cbbddf6fc3660f3754120"
+    },
+    "experiments/native_modality_v4/.runs/evidence/request-encoder/interactive_memory-137/evaluation.json.gz": {
+      "bytes": 19468,
+      "group": "native_modality_v4",
+      "oid": "d026e64c1a269c3afb746ecb42a5bff8c468e4d7191d5ddb88ceff3c36648459",
+      "private": false,
+      "sha256": "d026e64c1a269c3afb746ecb42a5bff8c468e4d7191d5ddb88ceff3c36648459"
+    },
+    "experiments/native_modality_v4/.runs/evidence/request-encoder/interactive_memory-137/fit-encoder.json": {
+      "bytes": 1557,
+      "group": "native_modality_v4",
+      "oid": "18d9dff78848e4338a2794b0e792acc4277e6b1dea1939cc6993628fa1fc2fc0",
+      "private": false,
+      "sha256": "18d9dff78848e4338a2794b0e792acc4277e6b1dea1939cc6993628fa1fc2fc0"
+    },
+    "experiments/native_modality_v4/.runs/evidence/request-encoder/interactive_memory-137/training.json": {
+      "bytes": 4585,
+      "group": "native_modality_v4",
+      "oid": "32611563569b12517553996087fd3d5572e9627c921568b23fe4e0d572b12634",
+      "private": false,
+      "sha256": "32611563569b12517553996087fd3d5572e9627c921568b23fe4e0d572b12634"
+    },
+    "experiments/native_modality_v4/.runs/evidence/request-encoder/interactive_memory-42/adapter.safetensors": {
+      "bytes": 1338756,
+      "group": "native_modality_v4",
+      "oid": "93ef0154c9f259c5220f4a72aa61156319678b55f9688be584c299093ebe6650",
+      "private": false,
+      "sha256": "93ef0154c9f259c5220f4a72aa61156319678b55f9688be584c299093ebe6650"
+    },
+    "experiments/native_modality_v4/.runs/evidence/request-encoder/interactive_memory-42/evaluate-encoder.json": {
+      "bytes": 1556,
+      "group": "native_modality_v4",
+      "oid": "9d5c426367c3653e80fe70cab07680cc585d4f9f5e2020a94e0d8e436301a9e3",
+      "private": false,
+      "sha256": "9d5c426367c3653e80fe70cab07680cc585d4f9f5e2020a94e0d8e436301a9e3"
+    },
+    "experiments/native_modality_v4/.runs/evidence/request-encoder/interactive_memory-42/evaluation-summary.json": {
+      "bytes": 17928,
+      "group": "native_modality_v4",
+      "oid": "43d9a6817b093c31fa7462d41a7b571658a7dc1dd81deac90d43583e71ba820a",
+      "private": false,
+      "sha256": "43d9a6817b093c31fa7462d41a7b571658a7dc1dd81deac90d43583e71ba820a"
+    },
+    "experiments/native_modality_v4/.runs/evidence/request-encoder/interactive_memory-42/evaluation.json.gz": {
+      "bytes": 104966,
+      "group": "native_modality_v4",
+      "oid": "7408d3cf287636f57cbf99c7f1938be0f273feaae049f65fd8678d48ad7fb865",
+      "private": false,
+      "sha256": "7408d3cf287636f57cbf99c7f1938be0f273feaae049f65fd8678d48ad7fb865"
+    },
+    "experiments/native_modality_v4/.runs/evidence/request-encoder/interactive_memory-42/fit-encoder.json": {
+      "bytes": 1556,
+      "group": "native_modality_v4",
+      "oid": "2556868f69852884233b1b2e16cabbf017592e8489588997cc0ddce43619f22b",
+      "private": false,
+      "sha256": "2556868f69852884233b1b2e16cabbf017592e8489588997cc0ddce43619f22b"
+    },
+    "experiments/native_modality_v4/.runs/evidence/request-encoder/interactive_memory-42/training.json": {
+      "bytes": 4582,
+      "group": "native_modality_v4",
+      "oid": "ac15f4370d94c0ce72c0f1cbffb446a9071ff819837d79607249db7f6503e3fb",
+      "private": false,
+      "sha256": "ac15f4370d94c0ce72c0f1cbffb446a9071ff819837d79607249db7f6503e3fb"
+    },
+    "experiments/native_modality_v4/.runs/evidence/request-encoder/interactive_memory-91/adapter.safetensors": {
+      "bytes": 1338756,
+      "group": "native_modality_v4",
+      "oid": "f84c2f1a095caa29c5a14100ee88f5f8126ec09f24afd7cfb6ca75415b5d8165",
+      "private": false,
+      "sha256": "f84c2f1a095caa29c5a14100ee88f5f8126ec09f24afd7cfb6ca75415b5d8165"
+    },
+    "experiments/native_modality_v4/.runs/evidence/request-encoder/interactive_memory-91/evaluate-encoder.json": {
+      "bytes": 1553,
+      "group": "native_modality_v4",
+      "oid": "3e2e1d37785ad2431b7688b5c817757622ca97770593cd9b5410817f957c3a2c",
+      "private": false,
+      "sha256": "3e2e1d37785ad2431b7688b5c817757622ca97770593cd9b5410817f957c3a2c"
+    },
+    "experiments/native_modality_v4/.runs/evidence/request-encoder/interactive_memory-91/evaluation-summary.json": {
+      "bytes": 5282,
+      "group": "native_modality_v4",
+      "oid": "480678c83a7fbf3ffd2e6e8f369c520f250a26a10934db54e78fbaff5a173355",
+      "private": false,
+      "sha256": "480678c83a7fbf3ffd2e6e8f369c520f250a26a10934db54e78fbaff5a173355"
+    },
+    "experiments/native_modality_v4/.runs/evidence/request-encoder/interactive_memory-91/evaluation.json.gz": {
+      "bytes": 21505,
+      "group": "native_modality_v4",
+      "oid": "d49238d57f2f1ebe050c7e9fe0da2bbf9e45a85ccf14a834e4b392c38c9a5942",
+      "private": false,
+      "sha256": "d49238d57f2f1ebe050c7e9fe0da2bbf9e45a85ccf14a834e4b392c38c9a5942"
+    },
+    "experiments/native_modality_v4/.runs/evidence/request-encoder/interactive_memory-91/fit-encoder.json": {
+      "bytes": 1557,
+      "group": "native_modality_v4",
+      "oid": "ebf277f67fbe1e2748c308cb814e40403eef754a2a13a58989d9e687fdd1e757",
+      "private": false,
+      "sha256": "ebf277f67fbe1e2748c308cb814e40403eef754a2a13a58989d9e687fdd1e757"
+    },
+    "experiments/native_modality_v4/.runs/evidence/request-encoder/interactive_memory-91/training.json": {
+      "bytes": 4581,
+      "group": "native_modality_v4",
+      "oid": "8fa49f769788de837c4a90542a781e45a3937bd36f0bf77dfcb98b481f5212df",
+      "private": false,
+      "sha256": "8fa49f769788de837c4a90542a781e45a3937bd36f0bf77dfcb98b481f5212df"
+    },
+    "experiments/native_modality_v4/.runs/evidence/screen/qwen.jsonl": {
+      "bytes": 50788,
+      "group": "native_modality_v4",
+      "oid": "1a3e0560e85022516c0ebe95b825a5cad2884b9dc71810c9b4ae19bc4e2f1754",
+      "private": false,
+      "sha256": "1a3e0560e85022516c0ebe95b825a5cad2884b9dc71810c9b4ae19bc4e2f1754"
+    },
+    "experiments/native_modality_v4/.runs/evidence/screen/qwen7.jsonl": {
+      "bytes": 56413,
+      "group": "native_modality_v4",
+      "oid": "5604346b586e94b68711a562395d6d265c6c4fe2e313a6fdd9fe01e52db54432",
+      "private": false,
+      "sha256": "5604346b586e94b68711a562395d6d265c6c4fe2e313a6fdd9fe01e52db54432"
+    },
+    "experiments/native_modality_v4/.runs/evidence/storage/assembly-137/adapter.safetensors": {
+      "bytes": 1337388,
+      "group": "native_modality_v4",
+      "oid": "7bb324695267241402f3f4c977946473617b664baddbd7462112728d8e3ef9c2",
+      "private": false,
+      "sha256": "7bb324695267241402f3f4c977946473617b664baddbd7462112728d8e3ef9c2"
+    },
+    "experiments/native_modality_v4/.runs/evidence/storage/assembly-137/evaluation-summary.json": {
+      "bytes": 3841,
+      "group": "native_modality_v4",
+      "oid": "c4aada79ab92966313048bef56a2ccdcfb3e16716c1e64acda86b94e4294ecef",
+      "private": false,
+      "sha256": "c4aada79ab92966313048bef56a2ccdcfb3e16716c1e64acda86b94e4294ecef"
+    },
+    "experiments/native_modality_v4/.runs/evidence/storage/assembly-137/evaluation.json.gz": {
+      "bytes": 11819,
+      "group": "native_modality_v4",
+      "oid": "5247c9cdc8b318459d168eef6aa3e88454016de774bc2b75a299a1c93fd07270",
+      "private": false,
+      "sha256": "5247c9cdc8b318459d168eef6aa3e88454016de774bc2b75a299a1c93fd07270"
+    },
+    "experiments/native_modality_v4/.runs/evidence/storage/assembly-137/training.json": {
+      "bytes": 1725,
+      "group": "native_modality_v4",
+      "oid": "398c9e3bf2c6152164fe578feda3915fb3a1c5a239cedb60f81ce5c61e51a4c5",
+      "private": false,
+      "sha256": "398c9e3bf2c6152164fe578feda3915fb3a1c5a239cedb60f81ce5c61e51a4c5"
+    },
+    "experiments/native_modality_v4/.runs/evidence/storage/assembly-42-without_date/adapter.safetensors": {
+      "bytes": 1337396,
+      "group": "native_modality_v4",
+      "oid": "740d4e1afa9514b5b171841a1b792341cd63cb2502c4d5839f54ace1c1ecf31f",
+      "private": false,
+      "sha256": "740d4e1afa9514b5b171841a1b792341cd63cb2502c4d5839f54ace1c1ecf31f"
+    },
+    "experiments/native_modality_v4/.runs/evidence/storage/assembly-42-without_date/evaluation-summary.json": {
+      "bytes": 3851,
+      "group": "native_modality_v4",
+      "oid": "d588642e12fb9e8af163e788e52f44f077fb824a5621d869c5dd74b57cf50053",
+      "private": false,
+      "sha256": "d588642e12fb9e8af163e788e52f44f077fb824a5621d869c5dd74b57cf50053"
+    },
+    "experiments/native_modality_v4/.runs/evidence/storage/assembly-42-without_date/evaluation.json.gz": {
+      "bytes": 14103,
+      "group": "native_modality_v4",
+      "oid": "c0ea17ed1a84ce0990ba600619e2a1d100eb3d13bcb328e6914372469772e7c7",
+      "private": false,
+      "sha256": "c0ea17ed1a84ce0990ba600619e2a1d100eb3d13bcb328e6914372469772e7c7"
+    },
+    "experiments/native_modality_v4/.runs/evidence/storage/assembly-42-without_date/training.json": {
+      "bytes": 1724,
+      "group": "native_modality_v4",
+      "oid": "dba7caf587378ed32b25a206773aa79fa2f756e81e48861341bd26737d030dd3",
+      "private": false,
+      "sha256": "dba7caf587378ed32b25a206773aa79fa2f756e81e48861341bd26737d030dd3"
+    },
+    "experiments/native_modality_v4/.runs/evidence/storage/assembly-42/adapter.safetensors": {
+      "bytes": 1337388,
+      "group": "native_modality_v4",
+      "oid": "8bd91cbdb7b3035a03e70620c70f54a0be015ce1ca92d6476b30e9091ccead34",
+      "private": false,
+      "sha256": "8bd91cbdb7b3035a03e70620c70f54a0be015ce1ca92d6476b30e9091ccead34"
+    },
+    "experiments/native_modality_v4/.runs/evidence/storage/assembly-42/evaluation-summary.json": {
+      "bytes": 3844,
+      "group": "native_modality_v4",
+      "oid": "e424d783cbf53a5fdbcaea46aff787dc81519a7e21155809f8e82511d57dc3ac",
+      "private": false,
+      "sha256": "e424d783cbf53a5fdbcaea46aff787dc81519a7e21155809f8e82511d57dc3ac"
+    },
+    "experiments/native_modality_v4/.runs/evidence/storage/assembly-42/evaluation.json.gz": {
+      "bytes": 12307,
+      "group": "native_modality_v4",
+      "oid": "929861fa2195539ea16d39537402d529172c312cb7d23a19641bcc59b3ab355e",
+      "private": false,
+      "sha256": "929861fa2195539ea16d39537402d529172c312cb7d23a19641bcc59b3ab355e"
+    },
+    "experiments/native_modality_v4/.runs/evidence/storage/assembly-42/training.json": {
+      "bytes": 1722,
+      "group": "native_modality_v4",
+      "oid": "0d336dc325011b58db2f2fdf9742ced4000b0e8b73f8a02d429e63c5bd623e57",
+      "private": false,
+      "sha256": "0d336dc325011b58db2f2fdf9742ced4000b0e8b73f8a02d429e63c5bd623e57"
+    },
+    "experiments/native_modality_v4/.runs/evidence/storage/assembly-91/adapter.safetensors": {
+      "bytes": 1337388,
+      "group": "native_modality_v4",
+      "oid": "67b22ba7d26b0d87d70d93707b3491166c311f08bee071367afc27a007893019",
+      "private": false,
+      "sha256": "67b22ba7d26b0d87d70d93707b3491166c311f08bee071367afc27a007893019"
+    },
+    "experiments/native_modality_v4/.runs/evidence/storage/assembly-91/evaluation-summary.json": {
+      "bytes": 3842,
+      "group": "native_modality_v4",
+      "oid": "ff90371e525e99b2c34d56cf4af19d5fd4b55a3f92a90c5ff95c34e6da56d139",
+      "private": false,
+      "sha256": "ff90371e525e99b2c34d56cf4af19d5fd4b55a3f92a90c5ff95c34e6da56d139"
+    },
+    "experiments/native_modality_v4/.runs/evidence/storage/assembly-91/evaluation.json.gz": {
+      "bytes": 13380,
+      "group": "native_modality_v4",
+      "oid": "a25812f974560b9f515cdd6ce34f233120981439748eee7c928577bde1df3f8c",
+      "private": false,
+      "sha256": "a25812f974560b9f515cdd6ce34f233120981439748eee7c928577bde1df3f8c"
+    },
+    "experiments/native_modality_v4/.runs/evidence/storage/assembly-91/training.json": {
+      "bytes": 1722,
+      "group": "native_modality_v4",
+      "oid": "32d49ffc8744e516d3e7dc9d40b4bdd7e6cab9f71f4ab52d580f337980b1e3a8",
+      "private": false,
+      "sha256": "32d49ffc8744e516d3e7dc9d40b4bdd7e6cab9f71f4ab52d580f337980b1e3a8"
+    },
+    "experiments/native_modality_v4/.runs/evidence/storage/direct-137/adapter.safetensors": {
+      "bytes": 1337388,
+      "group": "native_modality_v4",
+      "oid": "9a59fa5c831dd6d7f6239b2c5217cc909793347182c16aaedd83501705c35653",
+      "private": false,
+      "sha256": "9a59fa5c831dd6d7f6239b2c5217cc909793347182c16aaedd83501705c35653"
+    },
+    "experiments/native_modality_v4/.runs/evidence/storage/direct-137/evaluation-summary.json": {
+      "bytes": 3834,
+      "group": "native_modality_v4",
+      "oid": "2cd0b71a143ac090211899db942647b34fd9194e10139f1887d81e5ca31a8535",
+      "private": false,
+      "sha256": "2cd0b71a143ac090211899db942647b34fd9194e10139f1887d81e5ca31a8535"
+    },
+    "experiments/native_modality_v4/.runs/evidence/storage/direct-137/evaluation.json.gz": {
+      "bytes": 12919,
+      "group": "native_modality_v4",
+      "oid": "2a2c833e9495757c8de7bc250604fb37a20263e9f8844c8e35ca93a02af59243",
+      "private": false,
+      "sha256": "2a2c833e9495757c8de7bc250604fb37a20263e9f8844c8e35ca93a02af59243"
+    },
+    "experiments/native_modality_v4/.runs/evidence/storage/direct-137/training.json": {
+      "bytes": 1725,
+      "group": "native_modality_v4",
+      "oid": "ea918b4faf0ae7f7353d0f467b63cd690ea2b2e5c08d5e4cc36807d5512b798b",
+      "private": false,
+      "sha256": "ea918b4faf0ae7f7353d0f467b63cd690ea2b2e5c08d5e4cc36807d5512b798b"
+    },
+    "experiments/native_modality_v4/.runs/evidence/storage/direct-42-without_date/adapter.safetensors": {
+      "bytes": 1337396,
+      "group": "native_modality_v4",
+      "oid": "a71fe2dc0557969a724ca9e7901c0f893c14e5311c9beb73c62d6d64608fb344",
+      "private": false,
+      "sha256": "a71fe2dc0557969a724ca9e7901c0f893c14e5311c9beb73c62d6d64608fb344"
+    },
+    "experiments/native_modality_v4/.runs/evidence/storage/direct-42-without_date/evaluation-summary.json": {
+      "bytes": 3840,
+      "group": "native_modality_v4",
+      "oid": "deac156211eb8000fed612d751b973d94d1ecdad523cd1420b7e4edfbcf013d3",
+      "private": false,
+      "sha256": "deac156211eb8000fed612d751b973d94d1ecdad523cd1420b7e4edfbcf013d3"
+    },
+    "experiments/native_modality_v4/.runs/evidence/storage/direct-42-without_date/evaluation.json.gz": {
+      "bytes": 13338,
+      "group": "native_modality_v4",
+      "oid": "b62a7c22ee2fd00fbe849e8935b56293d6a72270e0df0065057b55eb14b997df",
+      "private": false,
+      "sha256": "b62a7c22ee2fd00fbe849e8935b56293d6a72270e0df0065057b55eb14b997df"
+    },
+    "experiments/native_modality_v4/.runs/evidence/storage/direct-42-without_date/training.json": {
+      "bytes": 1724,
+      "group": "native_modality_v4",
+      "oid": "13f63aa0257921725e3f75c56d6694ea83a24beac899a643ca33f3298c4f1405",
+      "private": false,
+      "sha256": "13f63aa0257921725e3f75c56d6694ea83a24beac899a643ca33f3298c4f1405"
+    },
+    "experiments/native_modality_v4/.runs/evidence/storage/direct-42/adapter.safetensors": {
+      "bytes": 1337388,
+      "group": "native_modality_v4",
+      "oid": "fc906e988e3a5b9e642d6e3bac74b7da58bee3faa923da6baeadfdd0dc8d318f",
+      "private": false,
+      "sha256": "fc906e988e3a5b9e642d6e3bac74b7da58bee3faa923da6baeadfdd0dc8d318f"
+    },
+    "experiments/native_modality_v4/.runs/evidence/storage/direct-42/evaluation-summary.json": {
+      "bytes": 3833,
+      "group": "native_modality_v4",
+      "oid": "4fa90db273cef5fb25e5865cf303d82025ab0f000c906fbbb2d763e3df3da004",
+      "private": false,
+      "sha256": "4fa90db273cef5fb25e5865cf303d82025ab0f000c906fbbb2d763e3df3da004"
+    },
+    "experiments/native_modality_v4/.runs/evidence/storage/direct-42/evaluation.json.gz": {
+      "bytes": 12096,
+      "group": "native_modality_v4",
+      "oid": "001d2c9088b6a62ba1a6ac0585d06185c87b2eb4302feb2d148fe4669c814906",
+      "private": false,
+      "sha256": "001d2c9088b6a62ba1a6ac0585d06185c87b2eb4302feb2d148fe4669c814906"
+    },
+    "experiments/native_modality_v4/.runs/evidence/storage/direct-42/training.json": {
+      "bytes": 1724,
+      "group": "native_modality_v4",
+      "oid": "2fb7fd2cf6bdac3daf71434a028151e3972568531a258a84e2dcbee93870c2e0",
+      "private": false,
+      "sha256": "2fb7fd2cf6bdac3daf71434a028151e3972568531a258a84e2dcbee93870c2e0"
+    },
+    "experiments/native_modality_v4/.runs/evidence/storage/direct-91/adapter.safetensors": {
+      "bytes": 1337388,
+      "group": "native_modality_v4",
+      "oid": "9e15f83f4e50294a00fc2c77b6fcb8f1d598efbf0647e153e1902c695bbdecdf",
+      "private": false,
+      "sha256": "9e15f83f4e50294a00fc2c77b6fcb8f1d598efbf0647e153e1902c695bbdecdf"
+    },
+    "experiments/native_modality_v4/.runs/evidence/storage/direct-91/evaluation-summary.json": {
+      "bytes": 3834,
+      "group": "native_modality_v4",
+      "oid": "4a2c01d9c8bffb8bdb2400aae75f06e53f17cfdfab93ef5789757e27f3a77b36",
+      "private": false,
+      "sha256": "4a2c01d9c8bffb8bdb2400aae75f06e53f17cfdfab93ef5789757e27f3a77b36"
+    },
+    "experiments/native_modality_v4/.runs/evidence/storage/direct-91/evaluation.json.gz": {
+      "bytes": 13214,
+      "group": "native_modality_v4",
+      "oid": "f412fa83d61328194ea00e07b9ec9206404baed85b4e0b80c28ab568d852e908",
+      "private": false,
+      "sha256": "f412fa83d61328194ea00e07b9ec9206404baed85b4e0b80c28ab568d852e908"
+    },
+    "experiments/native_modality_v4/.runs/evidence/storage/direct-91/training.json": {
+      "bytes": 1721,
+      "group": "native_modality_v4",
+      "oid": "ab9c4639d545af5fde792bc836d194b84328628d4881e2bf28fb839f281d24f4",
+      "private": false,
+      "sha256": "ab9c4639d545af5fde792bc836d194b84328628d4881e2bf28fb839f281d24f4"
+    },
+    "experiments/native_modality_v4/.runs/evidence/storage/interactive-137/adapter.safetensors": {
+      "bytes": 1337388,
+      "group": "native_modality_v4",
+      "oid": "fc581b969ee6b30076ae5a9293a6442b407000e4d0579af9c0dacfef1e54324a",
+      "private": false,
+      "sha256": "fc581b969ee6b30076ae5a9293a6442b407000e4d0579af9c0dacfef1e54324a"
+    },
+    "experiments/native_modality_v4/.runs/evidence/storage/interactive-137/evaluation-summary.json": {
+      "bytes": 3844,
+      "group": "native_modality_v4",
+      "oid": "c703a915f60d85dcf13db3bb2859ec959a89ab5d68d938d68c87d22e055ed395",
+      "private": false,
+      "sha256": "c703a915f60d85dcf13db3bb2859ec959a89ab5d68d938d68c87d22e055ed395"
+    },
+    "experiments/native_modality_v4/.runs/evidence/storage/interactive-137/evaluation.json.gz": {
+      "bytes": 14891,
+      "group": "native_modality_v4",
+      "oid": "eb6e902093a5aef84c573ce8202a303097dd695b0a8928f8dea48c71e84a8b23",
+      "private": false,
+      "sha256": "eb6e902093a5aef84c573ce8202a303097dd695b0a8928f8dea48c71e84a8b23"
+    },
+    "experiments/native_modality_v4/.runs/evidence/storage/interactive-137/training.json": {
+      "bytes": 1731,
+      "group": "native_modality_v4",
+      "oid": "a3337e9a8851fd72fdba6c848a7232580f03c5a20bca8a4a9a52426a86548813",
+      "private": false,
+      "sha256": "a3337e9a8851fd72fdba6c848a7232580f03c5a20bca8a4a9a52426a86548813"
+    },
+    "experiments/native_modality_v4/.runs/evidence/storage/interactive-42/adapter.safetensors": {
+      "bytes": 1337388,
+      "group": "native_modality_v4",
+      "oid": "3eeeb370891fa6e3a763d7a937534f915f66277f99a57699e14a248de60a3015",
+      "private": false,
+      "sha256": "3eeeb370891fa6e3a763d7a937534f915f66277f99a57699e14a248de60a3015"
+    },
+    "experiments/native_modality_v4/.runs/evidence/storage/interactive-42/evaluation-summary.json": {
+      "bytes": 11434,
+      "group": "native_modality_v4",
+      "oid": "d9e5688f472fcfcef99e3bb789151ac112cfd6a0d13f0ed407cd7b21b6a243a6",
+      "private": false,
+      "sha256": "d9e5688f472fcfcef99e3bb789151ac112cfd6a0d13f0ed407cd7b21b6a243a6"
+    },
+    "experiments/native_modality_v4/.runs/evidence/storage/interactive-42/evaluation.json.gz": {
+      "bytes": 46851,
+      "group": "native_modality_v4",
+      "oid": "142b78b245734da00f33084f8450ddd92f683a245c6f9d8240c10b1224991d0b",
+      "private": false,
+      "sha256": "142b78b245734da00f33084f8450ddd92f683a245c6f9d8240c10b1224991d0b"
+    },
+    "experiments/native_modality_v4/.runs/evidence/storage/interactive-42/training.json": {
+      "bytes": 1731,
+      "group": "native_modality_v4",
+      "oid": "9063a72d2012c72e8d8be0348687d17dc458dd646fae8a834d369d560d7684ce",
+      "private": false,
+      "sha256": "9063a72d2012c72e8d8be0348687d17dc458dd646fae8a834d369d560d7684ce"
+    },
+    "experiments/native_modality_v4/.runs/evidence/storage/interactive-91/adapter.safetensors": {
+      "bytes": 1337388,
+      "group": "native_modality_v4",
+      "oid": "d88e2421a35271b59186685e636f05c083be8bc9a7675dceba14aac3a64b9b5f",
+      "private": false,
+      "sha256": "d88e2421a35271b59186685e636f05c083be8bc9a7675dceba14aac3a64b9b5f"
+    },
+    "experiments/native_modality_v4/.runs/evidence/storage/interactive-91/evaluation-summary.json": {
+      "bytes": 3838,
+      "group": "native_modality_v4",
+      "oid": "344902ea49dd14e1856a4cae3db9d3533ed43e28d5f7f32eb9bb75e6818df5fd",
+      "private": false,
+      "sha256": "344902ea49dd14e1856a4cae3db9d3533ed43e28d5f7f32eb9bb75e6818df5fd"
+    },
+    "experiments/native_modality_v4/.runs/evidence/storage/interactive-91/evaluation.json.gz": {
+      "bytes": 13043,
+      "group": "native_modality_v4",
+      "oid": "10fc26628c5a640a9ad52a02cc9a886444e1ddd68bd6811ef9e3424f5f14ba67",
+      "private": false,
+      "sha256": "10fc26628c5a640a9ad52a02cc9a886444e1ddd68bd6811ef9e3424f5f14ba67"
+    },
+    "experiments/native_modality_v4/.runs/evidence/storage/interactive-91/training.json": {
+      "bytes": 1729,
+      "group": "native_modality_v4",
+      "oid": "c7ada196bdcb9f4627644a3c6eae01fb2fcc2bc3530f088c71d7f4050106782a",
+      "private": false,
+      "sha256": "c7ada196bdcb9f4627644a3c6eae01fb2fcc2bc3530f088c71d7f4050106782a"
+    },
+    "experiments/native_modality_v4/.runs/evidence/storage/interactive_memory-137/adapter.safetensors": {
+      "bytes": 1337396,
+      "group": "native_modality_v4",
+      "oid": "dfc6378629457d96a26d6bf91969db6b41cebc661b2368e1e9563258406bf44f",
+      "private": false,
+      "sha256": "dfc6378629457d96a26d6bf91969db6b41cebc661b2368e1e9563258406bf44f"
+    },
+    "experiments/native_modality_v4/.runs/evidence/storage/interactive_memory-137/evaluation-summary.json": {
+      "bytes": 3852,
+      "group": "native_modality_v4",
+      "oid": "566b74b897c2c4115579a77c908b36c2638303a6f7c3b27399cd5386a5523d61",
+      "private": false,
+      "sha256": "566b74b897c2c4115579a77c908b36c2638303a6f7c3b27399cd5386a5523d61"
+    },
+    "experiments/native_modality_v4/.runs/evidence/storage/interactive_memory-137/evaluation.json.gz": {
+      "bytes": 14579,
+      "group": "native_modality_v4",
+      "oid": "de9cd261e498e019ca796ca195ef2b31b8260fedaa3dc708a398e1b8dfe0c19f",
+      "private": false,
+      "sha256": "de9cd261e498e019ca796ca195ef2b31b8260fedaa3dc708a398e1b8dfe0c19f"
+    },
+    "experiments/native_modality_v4/.runs/evidence/storage/interactive_memory-137/training.json": {
+      "bytes": 1745,
+      "group": "native_modality_v4",
+      "oid": "480224100e43a40e89f6a5b2ea7a8ac3fce92d5f06a55e540e094e368517170a",
+      "private": false,
+      "sha256": "480224100e43a40e89f6a5b2ea7a8ac3fce92d5f06a55e540e094e368517170a"
+    },
+    "experiments/native_modality_v4/.runs/evidence/storage/interactive_memory-42-without_date/adapter.safetensors": {
+      "bytes": 1337404,
+      "group": "native_modality_v4",
+      "oid": "00241acf295f694e9a1f4a1841ad6e750276619fd4671b8ce6b282be32135d03",
+      "private": false,
+      "sha256": "00241acf295f694e9a1f4a1841ad6e750276619fd4671b8ce6b282be32135d03"
+    },
+    "experiments/native_modality_v4/.runs/evidence/storage/interactive_memory-42-without_date/evaluation-summary.json": {
+      "bytes": 3857,
+      "group": "native_modality_v4",
+      "oid": "d2af7e96901b1fa01cd6ac1e63ff83cc3fad299bd65f9805f6900ce116395c3b",
+      "private": false,
+      "sha256": "d2af7e96901b1fa01cd6ac1e63ff83cc3fad299bd65f9805f6900ce116395c3b"
+    },
+    "experiments/native_modality_v4/.runs/evidence/storage/interactive_memory-42-without_date/evaluation.json.gz": {
+      "bytes": 15744,
+      "group": "native_modality_v4",
+      "oid": "43d16bc5a3004d0e98d1e92acd00e5172d38eb91311a4187076760d850ebcc8b",
+      "private": false,
+      "sha256": "43d16bc5a3004d0e98d1e92acd00e5172d38eb91311a4187076760d850ebcc8b"
+    },
+    "experiments/native_modality_v4/.runs/evidence/storage/interactive_memory-42-without_date/training.json": {
+      "bytes": 1742,
+      "group": "native_modality_v4",
+      "oid": "f643fa7330e29fff625e8a6a4f9586e08770a698c76aa99a5c3b28e949f02906",
+      "private": false,
+      "sha256": "f643fa7330e29fff625e8a6a4f9586e08770a698c76aa99a5c3b28e949f02906"
+    },
+    "experiments/native_modality_v4/.runs/evidence/storage/interactive_memory-42/adapter.safetensors": {
+      "bytes": 1337396,
+      "group": "native_modality_v4",
+      "oid": "ac5580147d20663c880b38e0534b53fddd62872b70056a266baad79737b4dbc5",
+      "private": false,
+      "sha256": "ac5580147d20663c880b38e0534b53fddd62872b70056a266baad79737b4dbc5"
+    },
+    "experiments/native_modality_v4/.runs/evidence/storage/interactive_memory-42/evaluation-summary.json": {
+      "bytes": 16531,
+      "group": "native_modality_v4",
+      "oid": "14c5023984aba7f5f1601525f1986d1297e675251f7e897fb082aec76915b6d0",
+      "private": false,
+      "sha256": "14c5023984aba7f5f1601525f1986d1297e675251f7e897fb082aec76915b6d0"
+    },
+    "experiments/native_modality_v4/.runs/evidence/storage/interactive_memory-42/evaluation.json.gz": {
+      "bytes": 69035,
+      "group": "native_modality_v4",
+      "oid": "6f22c071912c5532aeba401b4cade7919dabaa39d8476bf6f7e1d3dbecbaf7ce",
+      "private": false,
+      "sha256": "6f22c071912c5532aeba401b4cade7919dabaa39d8476bf6f7e1d3dbecbaf7ce"
+    },
+    "experiments/native_modality_v4/.runs/evidence/storage/interactive_memory-42/training.json": {
+      "bytes": 1744,
+      "group": "native_modality_v4",
+      "oid": "09e688735368d10f33e5807f8473e83f61c3b13ed7f648a72a93f5ba3d2b4f78",
+      "private": false,
+      "sha256": "09e688735368d10f33e5807f8473e83f61c3b13ed7f648a72a93f5ba3d2b4f78"
+    },
+    "experiments/native_modality_v4/.runs/evidence/storage/interactive_memory-91/adapter.safetensors": {
+      "bytes": 1337396,
+      "group": "native_modality_v4",
+      "oid": "a940198e6c11a845fd7bf4ff761fbcdae208b90d26e5ab1db45d59fb98677ef6",
+      "private": false,
+      "sha256": "a940198e6c11a845fd7bf4ff761fbcdae208b90d26e5ab1db45d59fb98677ef6"
+    },
+    "experiments/native_modality_v4/.runs/evidence/storage/interactive_memory-91/evaluation-summary.json": {
+      "bytes": 3850,
+      "group": "native_modality_v4",
+      "oid": "38f5ed5f4939fbcb9e5b8e5adfac42660760746ec04d98b4246df36e7259255c",
+      "private": false,
+      "sha256": "38f5ed5f4939fbcb9e5b8e5adfac42660760746ec04d98b4246df36e7259255c"
+    },
+    "experiments/native_modality_v4/.runs/evidence/storage/interactive_memory-91/evaluation.json.gz": {
+      "bytes": 14013,
+      "group": "native_modality_v4",
+      "oid": "41c9070768b405d3f8e39067f1026d21d13a34f6fb56a124c48eef9236ec5342",
+      "private": false,
+      "sha256": "41c9070768b405d3f8e39067f1026d21d13a34f6fb56a124c48eef9236ec5342"
+    },
+    "experiments/native_modality_v4/.runs/evidence/storage/interactive_memory-91/training.json": {
+      "bytes": 1744,
+      "group": "native_modality_v4",
+      "oid": "7df81981d090bd8f3d49acc792a9b5f4db7595f2e566564c4b2af6c7e5e2bc47",
+      "private": false,
+      "sha256": "7df81981d090bd8f3d49acc792a9b5f4db7595f2e566564c4b2af6c7e5e2bc47"
+    },
+    "experiments/native_modality_v4/.runs/evidence/storage/memory-137/adapter.safetensors": {
+      "bytes": 1337388,
+      "group": "native_modality_v4",
+      "oid": "f40f31249257c6703fe8f4e7c3af571b63b5417f24a6c3ce472ee713e8a653f4",
+      "private": false,
+      "sha256": "f40f31249257c6703fe8f4e7c3af571b63b5417f24a6c3ce472ee713e8a653f4"
+    },
+    "experiments/native_modality_v4/.runs/evidence/storage/memory-137/evaluation-summary.json": {
+      "bytes": 3838,
+      "group": "native_modality_v4",
+      "oid": "1b6fbe043c367147d25290508ef6ae535f4ed7dd1e7e75104389360981014ba0",
+      "private": false,
+      "sha256": "1b6fbe043c367147d25290508ef6ae535f4ed7dd1e7e75104389360981014ba0"
+    },
+    "experiments/native_modality_v4/.runs/evidence/storage/memory-137/evaluation.json.gz": {
+      "bytes": 13399,
+      "group": "native_modality_v4",
+      "oid": "d7db6e90709b3f28812082ce1532a21e394634bd4b560c98c7bce9b0e80f124a",
+      "private": false,
+      "sha256": "d7db6e90709b3f28812082ce1532a21e394634bd4b560c98c7bce9b0e80f124a"
+    },
+    "experiments/native_modality_v4/.runs/evidence/storage/memory-137/training.json": {
+      "bytes": 1722,
+      "group": "native_modality_v4",
+      "oid": "4e7dee62a4840812264cf8fbb56e23a352845a64da5543375ea24eb0a871b292",
+      "private": false,
+      "sha256": "4e7dee62a4840812264cf8fbb56e23a352845a64da5543375ea24eb0a871b292"
+    },
+    "experiments/native_modality_v4/.runs/evidence/storage/memory-42/adapter.safetensors": {
+      "bytes": 1337380,
+      "group": "native_modality_v4",
+      "oid": "0b91d1ea42d2e9715b5a12311324523d0eadba9b4b902e3689001cc3c2119c8a",
+      "private": false,
+      "sha256": "0b91d1ea42d2e9715b5a12311324523d0eadba9b4b902e3689001cc3c2119c8a"
+    },
+    "experiments/native_modality_v4/.runs/evidence/storage/memory-42/evaluation-summary.json": {
+      "bytes": 8911,
+      "group": "native_modality_v4",
+      "oid": "eef9543eb92be6f4bfa306850952aeb59ef3832d9efc5e227ad643cba76e8edc",
+      "private": false,
+      "sha256": "eef9543eb92be6f4bfa306850952aeb59ef3832d9efc5e227ad643cba76e8edc"
+    },
+    "experiments/native_modality_v4/.runs/evidence/storage/memory-42/evaluation.json.gz": {
+      "bytes": 28992,
+      "group": "native_modality_v4",
+      "oid": "670ecec85115184a34c2535e6559c0216e0474c4468881c91fbe6d042cdaf71d",
+      "private": false,
+      "sha256": "670ecec85115184a34c2535e6559c0216e0474c4468881c91fbe6d042cdaf71d"
+    },
+    "experiments/native_modality_v4/.runs/evidence/storage/memory-42/training.json": {
+      "bytes": 1722,
+      "group": "native_modality_v4",
+      "oid": "7b7e8b937492281d9eeeb98533a05fc0dc7890ed417b8ff4f0383207d285c966",
+      "private": false,
+      "sha256": "7b7e8b937492281d9eeeb98533a05fc0dc7890ed417b8ff4f0383207d285c966"
+    },
+    "experiments/native_modality_v4/.runs/evidence/storage/memory-91/adapter.safetensors": {
+      "bytes": 1337380,
+      "group": "native_modality_v4",
+      "oid": "e56b13613d5369d8c92ab5a63075106314857b961af29f88f680ff5fee1797af",
+      "private": false,
+      "sha256": "e56b13613d5369d8c92ab5a63075106314857b961af29f88f680ff5fee1797af"
+    },
+    "experiments/native_modality_v4/.runs/evidence/storage/memory-91/evaluation-summary.json": {
+      "bytes": 3837,
+      "group": "native_modality_v4",
+      "oid": "9273f8178b1d7c434c8f209230290a09cc3ac537ead0b197326acdddb04d79f3",
+      "private": false,
+      "sha256": "9273f8178b1d7c434c8f209230290a09cc3ac537ead0b197326acdddb04d79f3"
+    },
+    "experiments/native_modality_v4/.runs/evidence/storage/memory-91/evaluation.json.gz": {
+      "bytes": 13868,
+      "group": "native_modality_v4",
+      "oid": "6c83803ea9b971bc5e21af5650313df19c5d69bbef1329f402da91ca7466fc77",
+      "private": false,
+      "sha256": "6c83803ea9b971bc5e21af5650313df19c5d69bbef1329f402da91ca7466fc77"
+    },
+    "experiments/native_modality_v4/.runs/evidence/storage/memory-91/training.json": {
+      "bytes": 1718,
+      "group": "native_modality_v4",
+      "oid": "e5953ceae87f5e3089a052c946ccd9384f4d98a755dfbb85cb5618f6b20f568d",
+      "private": false,
+      "sha256": "e5953ceae87f5e3089a052c946ccd9384f4d98a755dfbb85cb5618f6b20f568d"
+    },
+    "experiments/native_modality_v4/.runs/evidence/storage/progressive-137/adapter.safetensors": {
+      "bytes": 1337388,
+      "group": "native_modality_v4",
+      "oid": "bc87d3168a1a27bf9d823ce969611c467e1be64322f3b7acdfd9cda0f7243555",
+      "private": false,
+      "sha256": "bc87d3168a1a27bf9d823ce969611c467e1be64322f3b7acdfd9cda0f7243555"
+    },
+    "experiments/native_modality_v4/.runs/evidence/storage/progressive-137/evaluation-summary.json": {
+      "bytes": 3838,
+      "group": "native_modality_v4",
+      "oid": "42e2bf096b5849490cc366efd1ec99c7151ade12b570346843cfaba1f6f4826f",
+      "private": false,
+      "sha256": "42e2bf096b5849490cc366efd1ec99c7151ade12b570346843cfaba1f6f4826f"
+    },
+    "experiments/native_modality_v4/.runs/evidence/storage/progressive-137/evaluation.json.gz": {
+      "bytes": 12702,
+      "group": "native_modality_v4",
+      "oid": "7a46f82c8c566a16de6fa7c880ed7e6a196885adb747525c4d64808bcf41892e",
+      "private": false,
+      "sha256": "7a46f82c8c566a16de6fa7c880ed7e6a196885adb747525c4d64808bcf41892e"
+    },
+    "experiments/native_modality_v4/.runs/evidence/storage/progressive-137/training.json": {
+      "bytes": 1735,
+      "group": "native_modality_v4",
+      "oid": "e1c6484babc1b93162b0eafff4f1db47d00d6ea5acb6a18f9e5259aba9813ab0",
+      "private": false,
+      "sha256": "e1c6484babc1b93162b0eafff4f1db47d00d6ea5acb6a18f9e5259aba9813ab0"
+    },
+    "experiments/native_modality_v4/.runs/evidence/storage/progressive-42/adapter.safetensors": {
+      "bytes": 1337388,
+      "group": "native_modality_v4",
+      "oid": "c4fd3fdbdffd1873bf57b5ae40b8935b57c443dca089c55afcc8d5baab2ba2cd",
+      "private": false,
+      "sha256": "c4fd3fdbdffd1873bf57b5ae40b8935b57c443dca089c55afcc8d5baab2ba2cd"
+    },
+    "experiments/native_modality_v4/.runs/evidence/storage/progressive-42/evaluation-summary.json": {
+      "bytes": 3838,
+      "group": "native_modality_v4",
+      "oid": "a42ad32a51abf04601de229a84bee62cfa63d9f3de6011314fd1b6f98290a372",
+      "private": false,
+      "sha256": "a42ad32a51abf04601de229a84bee62cfa63d9f3de6011314fd1b6f98290a372"
+    },
+    "experiments/native_modality_v4/.runs/evidence/storage/progressive-42/evaluation.json.gz": {
+      "bytes": 12452,
+      "group": "native_modality_v4",
+      "oid": "e97967f3119c7b119f9b9ce27444ec27e33b63cb9d51a54fdb0650cecd5e557a",
+      "private": false,
+      "sha256": "e97967f3119c7b119f9b9ce27444ec27e33b63cb9d51a54fdb0650cecd5e557a"
+    },
+    "experiments/native_modality_v4/.runs/evidence/storage/progressive-42/training.json": {
+      "bytes": 1732,
+      "group": "native_modality_v4",
+      "oid": "3a25d722546798fe573bb4815c28d2c07d4bee1e8139cff0afc91ec805db3e98",
+      "private": false,
+      "sha256": "3a25d722546798fe573bb4815c28d2c07d4bee1e8139cff0afc91ec805db3e98"
+    },
+    "experiments/native_modality_v4/.runs/evidence/storage/progressive-91/adapter.safetensors": {
+      "bytes": 1337388,
+      "group": "native_modality_v4",
+      "oid": "4ffa1ed3f046709df9b5e0a7b8a9cb8b4cf92b26db240e5a5e723712a00bac3f",
+      "private": false,
+      "sha256": "4ffa1ed3f046709df9b5e0a7b8a9cb8b4cf92b26db240e5a5e723712a00bac3f"
+    },
+    "experiments/native_modality_v4/.runs/evidence/storage/progressive-91/evaluation-summary.json": {
+      "bytes": 3837,
+      "group": "native_modality_v4",
+      "oid": "4b84b5c5956d4bc41bcacef78895e1b3896c40ac85d4d7307f35e489b9003954",
+      "private": false,
+      "sha256": "4b84b5c5956d4bc41bcacef78895e1b3896c40ac85d4d7307f35e489b9003954"
+    },
+    "experiments/native_modality_v4/.runs/evidence/storage/progressive-91/evaluation.json.gz": {
+      "bytes": 12190,
+      "group": "native_modality_v4",
+      "oid": "5e177e5d62303b4d62b62781dcd1df3da38530c1ea16d7634fdf9bc6023c803f",
+      "private": false,
+      "sha256": "5e177e5d62303b4d62b62781dcd1df3da38530c1ea16d7634fdf9bc6023c803f"
+    },
+    "experiments/native_modality_v4/.runs/evidence/storage/progressive-91/training.json": {
+      "bytes": 1733,
+      "group": "native_modality_v4",
+      "oid": "08beab5730efb5fe112ad4cfe34fb485963936e26df09fe0ac036d3344be6b06",
+      "private": false,
+      "sha256": "08beab5730efb5fe112ad4cfe34fb485963936e26df09fe0ac036d3344be6b06"
+    },
+    "experiments/native_modality_v4/.runs/evidence/transfer/assembly.jsonl": {
+      "bytes": 61268,
+      "group": "native_modality_v4",
+      "oid": "6fb3a36f168ca1ae519dad0c8368788526d80c4824792d6b3f07bb8becf387f2",
+      "private": false,
+      "sha256": "6fb3a36f168ca1ae519dad0c8368788526d80c4824792d6b3f07bb8becf387f2"
+    },
+    "experiments/native_modality_v4/.runs/evidence/transfer/assembly.retention.jsonl": {
+      "bytes": 25542,
+      "group": "native_modality_v4",
+      "oid": "03ab762ad917aa3195e4480dfaa8f74c153d1d66bb8873c5d9b9134a005887db",
+      "private": false,
+      "sha256": "03ab762ad917aa3195e4480dfaa8f74c153d1d66bb8873c5d9b9134a005887db"
+    },
+    "experiments/native_modality_v4/.runs/evidence/transfer/assembly.safetensors": {
+      "bytes": 20209264,
+      "group": "native_modality_v4",
+      "oid": "ed4d6401d90055550130d8a0a43cdf07a9e874cd286aa4efc3d2bfa16f233c77",
+      "private": false,
+      "sha256": "ed4d6401d90055550130d8a0a43cdf07a9e874cd286aa4efc3d2bfa16f233c77"
+    },
+    "experiments/native_modality_v4/.runs/evidence/transfer/assembly.summary.json": {
+      "bytes": 2674,
+      "group": "native_modality_v4",
+      "oid": "92757f21fb13bbe680ce25485a603ba9adbfd2bb277a6f7c9a316c6edbe71238",
+      "private": false,
+      "sha256": "92757f21fb13bbe680ce25485a603ba9adbfd2bb277a6f7c9a316c6edbe71238"
+    },
+    "experiments/native_modality_v4/.runs/evidence/transfer/assembly.training.json": {
+      "bytes": 47853,
+      "group": "native_modality_v4",
+      "oid": "f6ed133da384dd75df4c2ecfd9536d4e6a55ae5afa170a27f57218f8847a74ba",
+      "private": false,
+      "sha256": "f6ed133da384dd75df4c2ecfd9536d4e6a55ae5afa170a27f57218f8847a74ba"
+    },
+    "experiments/native_modality_v4/.runs/evidence/transfer/progressive.jsonl": {
+      "bytes": 53486,
+      "group": "native_modality_v4",
+      "oid": "47ab9a5e0fefeae889c1ac14748860b17402369200a3f65283a9cfac7eae4345",
+      "private": false,
+      "sha256": "47ab9a5e0fefeae889c1ac14748860b17402369200a3f65283a9cfac7eae4345"
+    },
+    "experiments/native_modality_v4/.runs/evidence/transfer/progressive.retention.jsonl": {
+      "bytes": 19435,
+      "group": "native_modality_v4",
+      "oid": "5b41da7383609687ca56b4119a37e1ba04d83f5d77e9cd46b2024a7b79f673a3",
+      "private": false,
+      "sha256": "5b41da7383609687ca56b4119a37e1ba04d83f5d77e9cd46b2024a7b79f673a3"
+    },
+    "experiments/native_modality_v4/.runs/evidence/transfer/progressive.safetensors": {
+      "bytes": 32063116,
+      "group": "native_modality_v4",
+      "oid": "6044269b90754383521f8a1339b19e06f0c9d5511cab0ea338b04ceaa2e2fbcd",
+      "private": false,
+      "sha256": "6044269b90754383521f8a1339b19e06f0c9d5511cab0ea338b04ceaa2e2fbcd"
+    },
+    "experiments/native_modality_v4/.runs/evidence/transfer/progressive.summary.json": {
+      "bytes": 2727,
+      "group": "native_modality_v4",
+      "oid": "6b03244b3b766cb0285fbfb8d0a3ab6c2c818e11dcd95e6fec48fb78ac010ece",
+      "private": false,
+      "sha256": "6b03244b3b766cb0285fbfb8d0a3ab6c2c818e11dcd95e6fec48fb78ac010ece"
+    },
+    "experiments/native_modality_v4/.runs/evidence/transfer/progressive.training.json": {
+      "bytes": 47233,
+      "group": "native_modality_v4",
+      "oid": "ac2c5d30c0f5c0cb70c42f1d79b9f059b29366d57de83815483985e01290f60e",
+      "private": false,
+      "sha256": "ac2c5d30c0f5c0cb70c42f1d79b9f059b29366d57de83815483985e01290f60e"
+    }
+  },
+  "release": "https://github.com/ilbertt/reflex/releases/download/native-modality-v4-evidence"
+}

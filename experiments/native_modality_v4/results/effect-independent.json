@@ -1,0 +1,161 @@
+{
+  "corpus": {
+    "distinct_slot_permutations": 9,
+    "full_prompt_overlap": 0,
+    "independent_clause_overlap": 0,
+    "layout_overlap": 0,
+    "pair_overlap": 0,
+    "payload_overlap": 0,
+    "slots_by_effect": {
+      "move_date": {
+        "1": 2,
+        "2": 1,
+        "3": 3,
+        "4": 1,
+        "5": 3
+      },
+      "move_project": {
+        "1": 1,
+        "2": 3,
+        "3": 1,
+        "4": 3,
+        "5": 2
+      },
+      "move_type": {
+        "1": 2,
+        "2": 2,
+        "3": 5,
+        "4": 1
+      },
+      "name_project": {
+        "1": 4,
+        "2": 1,
+        "3": 1,
+        "4": 4
+      },
+      "name_type": {
+        "1": 1,
+        "2": 3,
+        "4": 1,
+        "5": 5
+      }
+    },
+    "test": 20,
+    "test_layouts": 10,
+    "train": 162
+  },
+  "permissive_control": true,
+  "seeds": {
+    "42": {
+      "conditions": {
+        "inline": {
+          "all_payloads_preserved": 20,
+          "correct_future_events": 30,
+          "correct_move_at_every_observation": 15,
+          "correct_naming_at_every_observation": 20,
+          "events_dispatched": 40,
+          "permissive_functional": 15,
+          "requests": 20,
+          "strict": 15
+        },
+        "memory": {
+          "all_payloads_preserved": 20,
+          "correct_future_events": 40,
+          "correct_move_at_every_observation": 20,
+          "correct_naming_at_every_observation": 20,
+          "events_dispatched": 40,
+          "functional_with_all_calls_in_active_body": 20,
+          "permissive_functional": 20,
+          "requests": 20,
+          "strict": 20
+        },
+        "oracle": {
+          "all_payloads_preserved": 20,
+          "correct_future_events": 40,
+          "correct_move_at_every_observation": 20,
+          "correct_naming_at_every_observation": 20,
+          "events_dispatched": 40,
+          "functional_with_all_calls_in_active_body": 20,
+          "permissive_functional": 20,
+          "requests": 20,
+          "strict": 20
+        }
+      },
+      "helpers": 5
+    },
+    "91": {
+      "conditions": {
+        "inline": {
+          "all_payloads_preserved": 20,
+          "correct_future_events": 30,
+          "correct_move_at_every_observation": 15,
+          "correct_naming_at_every_observation": 20,
+          "events_dispatched": 40,
+          "permissive_functional": 15,
+          "requests": 20,
+          "strict": 15
+        },
+        "memory": {
+          "all_payloads_preserved": 20,
+          "correct_future_events": 40,
+          "correct_move_at_every_observation": 20,
+          "correct_naming_at_every_observation": 20,
+          "events_dispatched": 40,
+          "functional_with_all_calls_in_active_body": 20,
+          "permissive_functional": 20,
+          "requests": 20,
+          "strict": 20
+        },
+        "oracle": {
+          "all_payloads_preserved": 20,
+          "correct_future_events": 40,
+          "correct_move_at_every_observation": 20,
+          "correct_naming_at_every_observation": 20,
+          "events_dispatched": 40,
+          "functional_with_all_calls_in_active_body": 20,
+          "permissive_functional": 20,
+          "requests": 20,
+          "strict": 20
+        }
+      },
+      "helpers": 5
+    },
+    "137": {
+      "conditions": {
+        "inline": {
+          "all_payloads_preserved": 20,
+          "correct_future_events": 40,
+          "correct_move_at_every_observation": 20,
+          "correct_naming_at_every_observation": 20,
+          "events_dispatched": 40,
+          "permissive_functional": 20,
+          "requests": 20,
+          "strict": 20
+        },
+        "memory": {
+          "all_payloads_preserved": 20,
+          "correct_future_events": 40,
+          "correct_move_at_every_observation": 20,
+          "correct_naming_at_every_observation": 20,
+          "events_dispatched": 40,
+          "functional_with_all_calls_in_active_body": 20,
+          "permissive_functional": 20,
+          "requests": 20,
+          "strict": 20
+        },
+        "oracle": {
+          "all_payloads_preserved": 20,
+          "correct_future_events": 40,
+          "correct_move_at_every_observation": 20,
+          "correct_naming_at_every_observation": 20,
+          "events_dispatched": 40,
+          "functional_with_all_calls_in_active_body": 20,
+          "permissive_functional": 20,
+          "requests": 20,
+          "strict": 20
+        }
+      },
+      "helpers": 5
+    }
+  }
+}

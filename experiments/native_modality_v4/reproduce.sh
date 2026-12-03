@@ -22,5 +22,12 @@ for method in progressive assembly; do "$py" "$v4/transfer_panel.py" --replay --
 "$py" -m experiments.native_modality_v4.controller_verify_adapters "$data"/storage/* --output "$v4/.runs/cpu-predictions.json"
 "$py" -m experiments.native_modality_v4.encoder_metrics "$data" --output "$v4/.runs/encoder-comparison.json"
 cmp "$v4/.runs/encoder-comparison.json" "$v4/results/encoder-comparison.json"
+cmp "$v4/.runs/cpu-predictions.json" "$v4/results/cpu-regeneration.json"
+"$py" -m unittest experiments.native_modality_v4.effects.controls
+"$py" -m experiments.native_modality_v4.effects.replay --out "$data/effects" --metrics "$v4/.runs/effects.json"
+cmp "$v4/.runs/effects.json" "$v4/results/effect-composition.json"
+"$py" -m experiments.native_modality_v4.effects.verify_weights --out "$data/effects" --device cpu
+"$py" -m experiments.native_modality_v4.effects.independent --out "$data/effects" --metrics "$v4/.runs/effect-independent.json"
+cmp "$v4/.runs/effect-independent.json" "$v4/results/effect-independent.json"
 "$py" -m experiments.native_modality_v4.metrics "$data" --check
 echo "Verified Reflex v4"
