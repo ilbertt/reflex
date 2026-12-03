@@ -1,0 +1,618 @@
+{
+  "hosts": {
+    "linux": {
+      "after_packets": [
+        [
+          1,
+          1
+        ],
+        [
+          2,
+          2,
+          1
+        ],
+        [
+          2,
+          1,
+          1
+        ],
+        [
+          2,
+          3,
+          1,
+          2
+        ],
+        [
+          2,
+          2,
+          6
+        ],
+        [
+          2,
+          1,
+          12
+        ],
+        [
+          2,
+          5,
+          4,
+          5
+        ],
+        [
+          2,
+          7,
+          3,
+          6
+        ],
+        [
+          2,
+          1,
+          1
+        ],
+        [
+          2,
+          1,
+          0
+        ],
+        [
+          2,
+          9,
+          3,
+          8,
+          9
+        ],
+        [
+          2,
+          2,
+          8
+        ],
+        [
+          2,
+          1,
+          1
+        ],
+        [
+          2,
+          4,
+          11,
+          12
+        ],
+        [
+          3,
+          7,
+          10,
+          13
+        ],
+        [
+          4,
+          11
+        ],
+        [
+          4,
+          16
+        ],
+        [
+          4,
+          14
+        ],
+        [
+          5
+        ]
+      ],
+      "before_packets": [
+        [
+          1,
+          0
+        ],
+        [
+          2,
+          2,
+          1
+        ],
+        [
+          2,
+          1,
+          2
+        ],
+        [
+          2,
+          3,
+          1,
+          2
+        ],
+        [
+          2,
+          2,
+          6
+        ],
+        [
+          2,
+          1,
+          12
+        ],
+        [
+          2,
+          5,
+          4,
+          5
+        ],
+        [
+          2,
+          7,
+          3,
+          6
+        ],
+        [
+          2,
+          1,
+          1
+        ],
+        [
+          2,
+          1,
+          0
+        ],
+        [
+          2,
+          9,
+          3,
+          8,
+          9
+        ],
+        [
+          2,
+          2,
+          8
+        ],
+        [
+          2,
+          1,
+          1
+        ],
+        [
+          2,
+          4,
+          11,
+          12
+        ],
+        [
+          3,
+          7,
+          10,
+          13
+        ],
+        [
+          4,
+          11
+        ],
+        [
+          4,
+          16
+        ],
+        [
+          4,
+          14
+        ],
+        [
+          5
+        ]
+      ],
+      "hot_observations": [
+        [
+          1,
+          3,
+          1,
+          1,
+          2,
+          15,
+          0,
+          0,
+          1
+        ],
+        [
+          1,
+          3,
+          2,
+          1,
+          2,
+          51,
+          35,
+          0,
+          2
+        ]
+      ],
+      "new_choices": {
+        "correct_choices": 43,
+        "measured_gate_rejections": 38,
+        "mismatches_by_event": {
+          "2": 0,
+          "4": 0
+        },
+        "observed_rounds": 43,
+        "reference_choice_changes_if_gate_removed": 37
+      },
+      "old_choices": {
+        "correct_choices": 42,
+        "measured_gate_rejections": 39,
+        "mismatches_by_event": {
+          "2": 1,
+          "4": 0
+        },
+        "observed_rounds": 43,
+        "reference_choice_changes_if_gate_removed": 38
+      },
+      "outcomes": [
+        {
+          "correct": true,
+          "expected_sha256": "daee484a7396d1c5d4b348a5f9db5e3143173179b77f875651713240ac047dae",
+          "id": 1,
+          "kind": 2,
+          "retries": 0,
+          "state": "done"
+        },
+        {
+          "correct": true,
+          "expected_sha256": "60cbcd458448bb3aa94334040052e2b3f59589c0d9b005e6387c420e8669b28b",
+          "id": 2,
+          "kind": 3,
+          "retries": 0,
+          "state": "done"
+        },
+        {
+          "correct": true,
+          "expected_sha256": "4c70d62cb8f6bd9dd886912d765ec04cd1356fbddadf40e60cb08cbe3d0565c5",
+          "id": 3,
+          "kind": 1,
+          "retries": 0,
+          "state": "done"
+        },
+        {
+          "correct": true,
+          "expected_sha256": "daee484a7396d1c5d4b348a5f9db5e3143173179b77f875651713240ac047dae",
+          "id": 4,
+          "kind": 2,
+          "retries": 0,
+          "state": "done"
+        },
+        {
+          "correct": true,
+          "expected_sha256": "4aa7516673f091264419b213418dc92120a25f3f01a5b874c27a571fc064e94b",
+          "id": 5,
+          "kind": 4,
+          "retries": 1,
+          "state": "done"
+        }
+      ],
+      "requests": [
+        "Create a benchmark that favors image jobs on arrivals, timers, and failures; allow other jobs when the active pool has used at most 12 ms of CPU time, and retry each failed job once.",
+        "Change the installed rule. Put interactive requests ahead of the rest at arrivals, timers and failures. Other jobs must wait whenever active workers have used more than 12 milliseconds of CPU in total. Give a failed job one more try."
+      ],
+      "score": {
+        "actual_hot_change": true,
+        "after_cpu_ms": 51,
+        "all_outputs": true,
+        "changed_was_distinguished": true,
+        "first_choices_exact": true,
+        "hot_cpu_ms": 15,
+        "initial_semantics": true,
+        "invalid_rejected": true,
+        "new_choices_exact": true,
+        "new_semantics": true,
+        "old_policy_mismatched_choices": 1,
+        "pending_at_change": 2,
+        "recovery": true,
+        "retained_outputs": 2,
+        "subsequent_cold_admission": true,
+        "success": true
+      }
+    },
+    "mac": {
+      "after_packets": [
+        [
+          1,
+          1
+        ],
+        [
+          2,
+          2,
+          1
+        ],
+        [
+          2,
+          1,
+          1
+        ],
+        [
+          2,
+          3,
+          1,
+          2
+        ],
+        [
+          2,
+          2,
+          6
+        ],
+        [
+          2,
+          1,
+          12
+        ],
+        [
+          2,
+          5,
+          4,
+          5
+        ],
+        [
+          2,
+          7,
+          3,
+          6
+        ],
+        [
+          2,
+          1,
+          1
+        ],
+        [
+          2,
+          1,
+          0
+        ],
+        [
+          2,
+          9,
+          3,
+          8,
+          9
+        ],
+        [
+          2,
+          2,
+          8
+        ],
+        [
+          2,
+          1,
+          1
+        ],
+        [
+          2,
+          4,
+          11,
+          12
+        ],
+        [
+          3,
+          7,
+          10,
+          13
+        ],
+        [
+          4,
+          11
+        ],
+        [
+          4,
+          16
+        ],
+        [
+          4,
+          14
+        ],
+        [
+          5
+        ]
+      ],
+      "before_packets": [
+        [
+          1,
+          0
+        ],
+        [
+          2,
+          2,
+          1
+        ],
+        [
+          2,
+          1,
+          2
+        ],
+        [
+          2,
+          3,
+          1,
+          2
+        ],
+        [
+          2,
+          2,
+          6
+        ],
+        [
+          2,
+          1,
+          12
+        ],
+        [
+          2,
+          5,
+          4,
+          5
+        ],
+        [
+          2,
+          7,
+          3,
+          6
+        ],
+        [
+          2,
+          1,
+          1
+        ],
+        [
+          2,
+          1,
+          0
+        ],
+        [
+          2,
+          9,
+          3,
+          8,
+          9
+        ],
+        [
+          2,
+          2,
+          8
+        ],
+        [
+          2,
+          1,
+          1
+        ],
+        [
+          2,
+          4,
+          11,
+          12
+        ],
+        [
+          3,
+          7,
+          10,
+          13
+        ],
+        [
+          4,
+          11
+        ],
+        [
+          4,
+          16
+        ],
+        [
+          4,
+          14
+        ],
+        [
+          5
+        ]
+      ],
+      "hot_observations": [
+        [
+          1,
+          3,
+          1,
+          1,
+          2,
+          17,
+          0,
+          0,
+          1
+        ],
+        [
+          1,
+          3,
+          2,
+          1,
+          2,
+          27,
+          10,
+          0,
+          2
+        ]
+      ],
+      "new_choices": {
+        "correct_choices": 40,
+        "measured_gate_rejections": 34,
+        "mismatches_by_event": {
+          "2": 0,
+          "4": 0
+        },
+        "observed_rounds": 40,
+        "reference_choice_changes_if_gate_removed": 33
+      },
+      "old_choices": {
+        "correct_choices": 39,
+        "measured_gate_rejections": 35,
+        "mismatches_by_event": {
+          "2": 1,
+          "4": 0
+        },
+        "observed_rounds": 40,
+        "reference_choice_changes_if_gate_removed": 34
+      },
+      "outcomes": [
+        {
+          "correct": true,
+          "expected_sha256": "daee484a7396d1c5d4b348a5f9db5e3143173179b77f875651713240ac047dae",
+          "id": 1,
+          "kind": 2,
+          "retries": 0,
+          "state": "done"
+        },
+        {
+          "correct": true,
+          "expected_sha256": "60cbcd458448bb3aa94334040052e2b3f59589c0d9b005e6387c420e8669b28b",
+          "id": 2,
+          "kind": 3,
+          "retries": 0,
+          "state": "done"
+        },
+        {
+          "correct": true,
+          "expected_sha256": "4c70d62cb8f6bd9dd886912d765ec04cd1356fbddadf40e60cb08cbe3d0565c5",
+          "id": 3,
+          "kind": 1,
+          "retries": 0,
+          "state": "done"
+        },
+        {
+          "correct": true,
+          "expected_sha256": "daee484a7396d1c5d4b348a5f9db5e3143173179b77f875651713240ac047dae",
+          "id": 4,
+          "kind": 2,
+          "retries": 0,
+          "state": "done"
+        },
+        {
+          "correct": true,
+          "expected_sha256": "4aa7516673f091264419b213418dc92120a25f3f01a5b874c27a571fc064e94b",
+          "id": 5,
+          "kind": 4,
+          "retries": 1,
+          "state": "done"
+        }
+      ],
+      "requests": [
+        "Create a benchmark that favors image jobs on arrivals, timers, and failures; allow other jobs when the active pool has used at most 12 ms of CPU time, and retry each failed job once.",
+        "Change the installed rule. Put interactive requests ahead of the rest at arrivals, timers and failures. Other jobs must wait whenever active workers have used more than 12 milliseconds of CPU in total. Give a failed job one more try."
+      ],
+      "score": {
+        "actual_hot_change": true,
+        "after_cpu_ms": 27,
+        "all_outputs": true,
+        "changed_was_distinguished": true,
+        "first_choices_exact": true,
+        "hot_cpu_ms": 17,
+        "initial_semantics": true,
+        "invalid_rejected": true,
+        "new_choices_exact": true,
+        "new_semantics": true,
+        "old_policy_mismatched_choices": 1,
+        "pending_at_change": 2,
+        "recovery": true,
+        "retained_outputs": 2,
+        "subsequent_cold_admission": true,
+        "success": true
+      }
+    }
+  },
+  "model": "joint-137",
+  "selection": "retrospective illustration from all twelve frozen fits"
+}

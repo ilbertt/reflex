@@ -44,5 +44,8 @@ done
 "$py" -m "$m.worker_verify" --out "$tmp/fresh-worker.json"
 "$py" -m "$m.native_demo" --scheduler "$data/scheduler" --engine-python "$engine" --out "$tmp/fresh-native.json"
 "$py" -m "$m.demo" --adapter "$data/scheduler/typed-42/adapter.safetensors" --v5 "$v5" --scenario change --canonical --out "$tmp/fresh-live.json"
+"$py" -c 'import json,sys; v=json.load(open(sys.argv[1]))["verdict"]; assert v["jobs"]==v["correct_outputs"] and v["initial_policy"] and v["revised_policy"] and v["pending_at_change"]>0 and v["preserved"] and v["invalid_edit_rejected"]' "$tmp/fresh-live.json"
+"$py" -m "$m.illustration" "$data" --v5 "$v5" --out "$tmp/held-change.json"
+cmp "$tmp/held-change.json" "$v/results/held-change.json"
 "$py" -m "$m.metrics" "$data" --check
 echo "Verified Reflex v6"

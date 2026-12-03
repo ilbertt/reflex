@@ -1,0 +1,43 @@
+{
+  "all_gpu_files_backed_up_before_deletion": 183,
+  "all_saved_workload_policy_decisions_and_bytes_checked": true,
+  "branch": "experiment/native-modality-v6",
+  "branch_tip_equal_after_replay": true,
+  "documented_held_case": {
+    "actual_hot_change": true,
+    "after_cpu_ms": 23,
+    "all_outputs": true,
+    "changed_was_distinguished": true,
+    "first_choices_exact": true,
+    "hot_cpu_ms": 16,
+    "initial_semantics": true,
+    "invalid_rejected": true,
+    "new_choices_exact": true,
+    "new_semantics": true,
+    "old_policy_mismatched_choices": 1,
+    "pending_at_change": 2,
+    "recovery": true,
+    "retained_outputs": 2,
+    "subsequent_cold_admission": true,
+    "success": true
+  },
+  "empty_artifact_store": true,
+  "fresh_native_compiled_scores": true,
+  "fresh_two_worker_preference_change": true,
+  "fresh_worker_os_proof": true,
+  "regenerated_binding_cases": 819,
+  "regenerated_exact_reference_cases": 468,
+  "regenerated_grounding_cases": 864,
+  "regenerated_scheduler_cases": 1209,
+  "replayed_commit": "df7997293f9086ee12c662b099073ecad6babf7e",
+  "restored_public_groups": [
+    "native_modality_v5",
+    "native_modality_v6"
+  ],
+  "tests_passed": 10,
+  "tracked_tree_clean_after_replay": true,
+  "unauthenticated_clone": true,
+  "v6_paths": 217,
+  "v6_release_sha256": "f316a7cd28d77914f13838392f2c4526b8b928efea6a76e6e859d8d2eed389b2",
+  "verified_experiment_and_main_heads": 13
+}
