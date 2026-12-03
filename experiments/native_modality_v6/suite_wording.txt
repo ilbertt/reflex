@@ -1,0 +1,6 @@
+1. Create a benchmark that favors interactive work on new arrivals, worker completion, and resource changes; start other jobs only when no worker is active, and never retry failures.
+2. Create a benchmark that favors image jobs on new arrivals, worker completion, and resource changes; start other jobs only when no worker is active, and never retry failures.
+3. Create a benchmark that favors interactive jobs on arrivals, timers, and failures; allow other jobs when active workers together have used at most 4 milliseconds of CPU, and retry each failed job once.
+4. Create a benchmark that favors image jobs on user inputs, completions, and timers; allow other jobs when active workers use at most 8 MiB of resident memory, and never retry failures.
+5. Create a benchmark that favors image jobs on arrivals, timers, and failures; allow other jobs when the active pool has used at most 12 ms of CPU time, and retry each failed job once.
+6. Create a benchmark that favors interactive jobs on user input, completions, and timers; allow other jobs when the active pool uses at most 16 MiB of resident memory, and never retry failures.
