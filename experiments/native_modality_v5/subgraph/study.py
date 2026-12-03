@@ -12,7 +12,7 @@ from safetensors.torch import load_file
 from .. import suite
 from .. import suite_oracle
 from ..suite_cases import revised,wording
-from ..event_abi import A,T
+from ..event_abi import A,Op,T
 from ..model_net import Policy
 from ..model_run import guard
 from ..device import World
