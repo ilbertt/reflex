@@ -1,0 +1,16 @@
+1. On every timer tick, queue both existing preview routines for the current image handle; run them only when a sensor signal arrives, leaving idle workers waiting.
+2. A sensor signal should release the pending previews; timer ticks add work for the supplied image handle, with no processing beforehand even when resources are free.
+3. Each time the clock advances, add preview jobs for the latest image, but keep them parked until the detector trips.
+4. Add the current handle’s preview work whenever the timer fires and dispatch it solely upon a sensor alert; ignore network pings, and never run early while idle.
+5. Whenever someone submits input, enqueue both preview operations for the accompanying image handle and wait for a capacity change before executing anything, even with idle capacity.
+6. Let a capacity change start all waiting previews; human input merely queues the current image’s work, which must remain untouched by otherwise-idle workers.
+7. After the operator presses Enter, store the preview jobs against the provided handle, then hold them until the available-capacity figure changes.
+8. Queue preview work when a user clicks Submit and release it only on a capacity update; disregard mouse movement and keep idle workers from starting early.
+9. Each capacity change should add preview work for the current image handle to the queue, while an edit to the file releases it; idle workers must wait.
+10. Editing the file is the sole trigger for running queued previews; capacity changes supply new work for the delivered image handle without permitting immediate execution.
+11. When the resource allotment is adjusted, park both preview tasks for the latest image and start them only after someone saves changes to the file.
+12. Capacity updates enqueue the handle’s preview jobs and file modifications dispatch them; ignore timer ticks, with no servicing during idle periods before an edit.
+13. On a device signal, enqueue both preview routines for the current image handle and release them only when a new file arrives, regardless of idle workers.
+14. The arrival of a new file should unleash the pending previews; device signals only add work for the attached handle and cannot trigger execution while idle.
+15. Whenever the hardware raises an interrupt, queue preview processing for the latest image, then hold everything until an incoming file appears.
+16. Device alerts add the supplied handle’s preview work, and newly arrived files authorize its execution; ignore file edits and do no work early, even when idle.
