@@ -7,3 +7,18 @@ Use Qwen2.5-Coder-7B-Instruct at revision `c03e6d358207e414f1eca0bb1891e29f1db0e
 The fitting cache is restricted to training requests plus the four training helper lessons. No validation, test, layout metadata, oracle result, executable or target is an encoder input. The original design reuses familiar request strings on fresh layouts. Report this overlap as a property of the frozen corpus. Evaluation uses a distinct cache built on demand from model input only. Log actual encoder forward calls, input-token count, wall time including tokenization and synchronized encoding, action generation time, and cache hits. Reuse an embedding for identical prompts during repeated panel conditions. Start with an empty request cache for each live generation. Report cold request latency separately from the warm panel schedule. Action generation and runtime execution stay online on every trial. This compares a frozen language representation while preserving the number of trainable controller weights. The pretrained condition consumes additional inference compute.
 
 Use the existing storage preregistration, corpus split, independently checked file and value bindings, immutable adapter exports and recorded numeric replay rules.
+
+## Execute on the provisioned GPU
+
+Bootstrap and verify the existing 7B weight shards with `infra/bootstrap.sh`. From the repository root run the two stages in order.
+
+```bash
+cache=${REFLEX_V1_CACHE:-/tmp/reflex-v4-cache}
+out=${REFLEX_V4_OUT:-/workspace/v4-out}/request-encoder
+for stage in fit evaluate; do
+  "$cache/venv/bin/python" -m experiments.native_modality_v4.request_encoder "$stage" \
+    --model "$cache/qwen7" --output "$out"
+done
+```
+
+Each stage loads the source model once. The root manifests record source file checksums, projection checksum, software versions and encoder calls. Every generation records its feature digest and whether an actual encoder call occurred. The five subdirectories have the same adapter, evaluation record and summary formats as the baseline controller. Use the existing deterministic storage replay on their archived packet records. Evaluating a conditioned adapter requires the same encoder specification recorded at fit time.

@@ -1,5 +1,6 @@
 """Fit, export and evaluate bounded storage controllers. Invoke as a Python module."""
 import argparse
+from contextlib import nullcontext
 from collections import Counter
 from dataclasses import replace
 import gzip
@@ -14,6 +15,7 @@ import numpy as np
 import torch
 
 from . import corpus
+from .controller_codec import request_features
 from .controller_data import Batches, make_dataset
 from .controller_model import Controller
 from .controller_run import learned_library, live_demo, panel, synchronize
@@ -54,7 +56,7 @@ def training_cases(coverage):
             for case in cases]
 
 
-def fit(args, root):
+def fit(args, root, *, encoder=None):
     random.seed(args.seed)
     np.random.seed(args.seed)
     torch.manual_seed(args.seed)
@@ -67,11 +69,14 @@ def fit(args, root):
     feedback = args.arm in ("interactive", "interactive_memory")
     cases = training_cases(args.coverage)
     examples = make_dataset(cases, memory, feedback)
-    native = Batches(examples, False, device) if args.arm != "assembly" else None
-    lexical = Batches(examples, True, device) if args.arm in ("assembly", "progressive") else None
+    features = request_features if encoder is None else encoder.features
+    native = Batches(examples, False, device, features) if args.arm != "assembly" else None
+    lexical = Batches(examples, True, device, features) if args.arm in ("assembly", "progressive") else None
     config = dict(arm=args.arm, seed=args.seed, coverage=args.coverage,
                   hidden=args.hidden, memory=memory, feedback=feedback, steps=args.steps,
                   batch=args.batch, lr=args.lr, selection="fixed final update")
+    if encoder is not None:
+        config["request_encoder"] = encoder.spec
     model = Controller(args.hidden).to(device)
     optimizer = torch.optim.AdamW(model.parameters(), lr=args.lr, weight_decay=.001)
     rng = np.random.default_rng(args.seed)
@@ -130,8 +135,11 @@ def compact(trials):
     return summary
 
 
-def evaluate(args, root):
+def evaluate(args, root, *, encoder=None):
     model, config = Controller.load(root/"adapter.safetensors", args.device)
+    if config.get("request_encoder") != (None if encoder is None else encoder.spec):
+        raise ValueError("evaluation needs the same request encoder as fitting")
+    model.request_encoder = encoder
     library, checks = learned_library(model, config)
     conditions = ["primary"]
     if config["seed"] == 42 and config["coverage"] == "full":
@@ -148,7 +156,8 @@ def evaluate(args, root):
             trials[key] = panel(model, config, cases, condition, library)
             result = compact(trials[key])
             print(f"{key} passed={result['passed']}/{result['n']}", flush=True)
-    demo = None if args.validation_only else live_demo(model, config, library)
+    with encoder.fresh_requests() if encoder is not None else nullcontext():
+        demo = None if args.validation_only else live_demo(model, config, library)
     records = dict(config=config, library=library, helper_generation=checks, trials=trials, demo=demo)
     basename = "validation" if args.validation_only else "evaluation"
     archive = root/(basename+".json.gz")

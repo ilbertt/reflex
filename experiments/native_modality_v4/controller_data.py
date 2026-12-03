@@ -91,7 +91,7 @@ class Encoded:
     targets: np.ndarray
 
 
-def encode_trace(row, lexical):
+def encode_trace(row, lexical, features=request_features):
     assembly = StorageAssembly() if lexical else None
     previous = [(PAD,) * WIDTH]
     target, indices = [], []
@@ -109,14 +109,14 @@ def encode_trace(row, lexical):
             indices.append(idx)
     target.append((STOP, EMPTY, EMPTY))
     indices.append(len(row.packets))
-    return Encoded(request_features(row.prompt), np.asarray(previous, np.int32),
+    return Encoded(features(row.prompt), np.asarray(previous, np.int32),
                    np.asarray(row.receipts)[indices], np.asarray(row.objects)[indices],
                    np.asarray(target, np.int32))
 
 
 class Batches:
-    def __init__(self, examples, lexical, device):
-        examples = [encode_trace(row, lexical) for row in examples]
+    def __init__(self, examples, lexical, device, features=request_features):
+        examples = [encode_trace(row, lexical, features) for row in examples]
         self.lengths = np.asarray([len(row.targets) for row in examples])
         n, length = len(examples), int(self.lengths.max())
         previous = np.zeros((n, length, WIDTH), np.int32)

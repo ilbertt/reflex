@@ -32,7 +32,12 @@ def generate(policy, prompt, session, lexical=False, feedback=False, *, oracle_c
     oracle_calls = list(oracle_calls)
     synchronize(device)
     start = time.perf_counter()
-    ctx = policy.language(torch.from_numpy(request_features(prompt)).to(device).unsqueeze(0))
+    encoder = getattr(policy, "request_encoder", None)
+    features = request_features(prompt) if encoder is None else encoder.features(prompt)
+    if encoder is not None:
+        record["request_encoder"] = dict(encoder.last)
+    decode_start = time.perf_counter()
+    ctx = policy.language(torch.from_numpy(features).to(device).unsqueeze(0))
     for _ in range(MAX_TEXT if lexical else MAX_PACKETS):
         response = torch.from_numpy(observation.feedback).to(device).view(1,1,-1)
         bank = torch.from_numpy(observation.objects).to(device)[None, None, :, :]
@@ -98,7 +103,11 @@ def generate(policy, prompt, session, lexical=False, feedback=False, *, oracle_c
     if not record["completed"] and "error" not in record:
         record["error"] = "generation budget exhausted"
     synchronize(device)
-    record["seconds"] = time.perf_counter() - start
+    finished = time.perf_counter()
+    record["seconds"] = finished - start
+    if encoder is not None:
+        record["controller_seconds"] = finished - decode_start
+        record["total_neural_forward_calls"] = record["forward_passes"] + encoder.last["forward_calls"]
     record["neural_context_encodings"] = 1
     record["final_image_sha256"] = hashlib.sha256(session.dump()).hexdigest()
     return record
