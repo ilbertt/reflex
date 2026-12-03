@@ -14,3 +14,5 @@ for file in config.json generation_config.json tokenizer_config.json tokenizer.j
   fi
 done
 echo "Both pinned backbones are ready"
+checks=$(cd "$(dirname "$0")" && pwd)/weights.sha256
+(cd "$model" && sha256sum --check "$checks")
