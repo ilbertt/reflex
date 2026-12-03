@@ -1,0 +1,116 @@
+{
+  "broad": {
+    "explicit-select0-order0": {
+      "missing_at_least_one": 48,
+      "n": 48,
+      "passed": 0
+    },
+    "explicit-select0-order1": {
+      "missing_at_least_one": 48,
+      "n": 48,
+      "passed": 0
+    },
+    "explicit-select1-order0": {
+      "missing_at_least_one": 48,
+      "n": 48,
+      "passed": 0
+    },
+    "explicit-select1-order1": {
+      "missing_at_least_one": 48,
+      "n": 48,
+      "passed": 0
+    },
+    "full-reference": {
+      "n": 48,
+      "passed": 48
+    },
+    "ordinary-select0-order0": {
+      "missing_at_least_one": 48,
+      "n": 48,
+      "passed": 0
+    },
+    "ordinary-select0-order1": {
+      "missing_at_least_one": 48,
+      "n": 48,
+      "passed": 0
+    },
+    "ordinary-select1-order0": {
+      "missing_at_least_one": 48,
+      "n": 48,
+      "passed": 0
+    },
+    "ordinary-select1-order1": {
+      "missing_at_least_one": 48,
+      "n": 48,
+      "passed": 0
+    }
+  },
+  "duplicate_by_condition": {
+    "explicit-select0-order0": {
+      "missing_at_least_one": 24,
+      "n": 24,
+      "passed": 0
+    },
+    "explicit-select0-order1": {
+      "missing_at_least_one": 24,
+      "n": 24,
+      "passed": 0
+    },
+    "explicit-select1-order0": {
+      "missing_at_least_one": 24,
+      "n": 24,
+      "passed": 0
+    },
+    "explicit-select1-order1": {
+      "missing_at_least_one": 24,
+      "n": 24,
+      "passed": 0
+    },
+    "full-reference": {
+      "n": 24,
+      "passed": 24
+    },
+    "ordinary-select0-order0": {
+      "missing_at_least_one": 24,
+      "n": 24,
+      "passed": 0
+    },
+    "ordinary-select0-order1": {
+      "missing_at_least_one": 24,
+      "n": 24,
+      "passed": 0
+    },
+    "ordinary-select1-order0": {
+      "missing_at_least_one": 24,
+      "n": 24,
+      "passed": 0
+    },
+    "ordinary-select1-order1": {
+      "missing_at_least_one": 24,
+      "n": 24,
+      "passed": 0
+    }
+  },
+  "effects": {
+    "decomposed-select0": {
+      "exact_calls": 60,
+      "n": 60,
+      "passed": 60
+    },
+    "decomposed-select1": {
+      "exact_calls": 60,
+      "n": 60,
+      "passed": 60
+    },
+    "ordinary-select0": {
+      "exact_calls": 0,
+      "n": 60,
+      "passed": 0
+    },
+    "ordinary-select1": {
+      "exact_calls": 0,
+      "n": 60,
+      "passed": 0
+    }
+  }
+}
