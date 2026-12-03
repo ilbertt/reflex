@@ -28,6 +28,29 @@ def substitutions(case, emitted, memory, object_pair, *, events=False, graphs=Fa
                 boundary=verify(case,w,fixture=boundary_fixture(case))["success"])
 
 
+def validated_capacity(case,objects):
+    """Post hoc diagnostic oracle: bounded exhaustive search on one hidden layout per law."""
+    from ..device import World
+    from ..discriminate import boundary_fixture
+    from ..suite_oracle import verify
+    origin,addresses=world_for(case,objects)
+    reverse={v:k for k,v in addresses.items()}
+    choices=sorted(row[0] for row in origin.catalog() if row[0] in reverse and tuple(row[2:4])==(5,0))
+    image=origin.dump();checked=nominal=0;found=None
+    for a in choices:
+        for b in choices:
+            w=World.load(image)
+            suite.apply(w,[(A.REGISTER,case.spec.source,a,1),(A.REGISTER,case.spec.wake,b,1)])
+            checked+=1
+            if suite.verify(case,w)["success"]:
+                nominal+=1
+                if verify(case,w,fixture=boundary_fixture(case))["success"]:
+                    found=[reverse[a],reverse[b]]
+            if found or checked>=400:break
+        if found or checked>=400:break
+    return dict(case=case.key,checked=checked,max_possible=len(choices)**2,passing_nominal=nominal,boundary_pair=found)
+
+
 def run(folder):
     lib=read(folder/"library.json.gz")
     sources=defaultdict(list)
@@ -49,6 +72,10 @@ def run(folder):
             _,mapping=world_for(c,lib["objects"])
             reverse={v:k for k,v in mapping.items()}
             pair[law]=[reverse[valid[0]],reverse[valid[1]]]
+    boundary_capacity={}
+    for c in suite.cases("test"):
+        if c.cohort=="cross_capability" and c.law not in boundary_capacity:
+            boundary_capacity[c.law]=validated_capacity(c,lib["objects"])
     result={}
     for arm in ("flat","typed"):
         path=folder/(arm+".records.json.gz")
@@ -98,8 +125,15 @@ def run(folder):
                 outcomes[c.key]=substitutions(c,r["generation"]["packets"],lib["objects"],pair.get(c.law),events=evt,graphs=obj)
             analysis[condition]=dict(n=len(outcomes),nominal=sum(v["nominal"] for v in outcomes.values()),
                                      boundary=sum(v["boundary"] for v in outcomes.values()),rows=outcomes)
+        validated={}
+        for c,r in held:
+            robust=boundary_capacity[c.law]["boundary_pair"]
+            if robust is not None:
+                validated[c.key]=substitutions(c,r["generation"]["packets"],lib["objects"],robust,events=True,graphs=True)
+        analysis["boundary_validated_both"]=dict(n=len(validated),nominal=sum(v["nominal"] for v in validated.values()),
+            boundary=sum(v["boundary"] for v in validated.values()),rows=validated)
         result[arm]=dict(cohorts=grouped,field_interventions=analysis,cross_rows=[r for r in rows if r["cohort"]=="cross_capability"])
-    return dict(training_event_pairs=sorted(subscriptions),distinct_training_body_pairs=len(bodies),arms=result)
+    return dict(training_event_pairs=sorted(subscriptions),distinct_training_body_pairs=len(bodies),boundary_capacity=boundary_capacity,arms=result)
 
 
 if __name__=="__main__":
