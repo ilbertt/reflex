@@ -15,3 +15,9 @@ Use the validation-selected v6 typed-42 adapter on all 41 published test request
 ## Resources
 
 RunPod returned zero pods (including cluster pods), network volumes and global volumes at entry. The final v6 itemization was $0.245998041 GPU and $0.002256945 disk. The v7 authorized ceiling is $2.365810. Local CPU training and QEMU are available. No v7 resource has been provisioned.
+
+## First execution results
+
+The selected v6 model regenerated all 45 original archived streams. On its 41 test requests, correcting only preferred class increased exact behavior from 19 to 26, event subscriptions to 24 and retry count to 21. Correcting only threshold, resource field or revision left 19 passes. Correcting all eligible body operands plus subscriptions recovered 41. Canonicalizing the same laws improved nine cases and broke three. In all four live cases the original emissions published successfully but missed full requested behavior.
+
+The v6-compatible guest booted in QEMU and received fresh model packets. With lexical codecs and process launches disabled after boot, nine native adapters each attempted an original and canonical two-revision change. All 2,268 guest decision probes agreed with the Python ABI, including decisions from semantically incorrect programs. The controller also received 36 one-shot virtual PIT interrupts. The preregistered host and learning experiments continue independently. Kimi reviewed the distinction between timer delivery and intent, target versus observed wake time, and QEMU versus physical execution.
