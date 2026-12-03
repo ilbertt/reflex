@@ -29,5 +29,7 @@ cmp "$v4/.runs/effects.json" "$v4/results/effect-composition.json"
 "$py" -m experiments.native_modality_v4.effects.verify_weights --out "$data/effects" --device cpu
 "$py" -m experiments.native_modality_v4.effects.independent --out "$data/effects" --metrics "$v4/.runs/effect-independent.json"
 cmp "$v4/.runs/effect-independent.json" "$v4/results/effect-independent.json"
+"$py" -m experiments.native_modality_v4.examples "$data" --out "$v4/.runs/live-and-failure.json"
+cmp "$v4/.runs/live-and-failure.json" "$v4/results/live-and-failure.json"
 "$py" -m experiments.native_modality_v4.metrics "$data" --check
 echo "Verified Reflex v4"

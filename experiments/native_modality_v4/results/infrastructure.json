@@ -1,0 +1,19 @@
+{
+  "provider": "RunPod",
+  "pod_id": "lc7iiphi7fkpgw",
+  "provider_create_utc": "2026-12-03T08:55:38Z",
+  "provider_delete_utc": "2026-12-03T09:39:05Z",
+  "compute_rate_usd_per_hour": 0.59,
+  "gpu": "NVIDIA A40",
+  "vram_mib": 46068,
+  "driver": "595.112.07",
+  "disk_gb": 55,
+  "temporary_volume_gb": 10,
+  "lifetime_seconds": 2607,
+  "gpu_files_verified": 145,
+  "termination_status": 204,
+  "post_teardown_inventory": {"pods": 0, "network_volumes": 0, "global_volumes": 0},
+  "starting_allowance_usd": 3.365187,
+  "before_v4_shared_spend_usd": 1.6348128297831863,
+  "billing_fully_posted": false
+}

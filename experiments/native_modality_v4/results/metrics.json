@@ -1,0 +1,3665 @@
+{
+  "after_empty_controller": 0,
+  "backbone": {
+    "models": {
+      "qwen": {
+        "after_feedback": 0,
+        "failures": {
+          "assembly": 7,
+          "runtime_or_wrong_state": 12
+        },
+        "first": 0,
+        "first_batch_time_s": 42.77505860803649,
+        "first_batched_forwards": 566,
+        "groups": {
+          "composition": {
+            "after_feedback": 0,
+            "first": 0,
+            "n": 1
+          },
+          "familiar": {
+            "after_feedback": 0,
+            "first": 0,
+            "n": 2
+          },
+          "long": {
+            "after_feedback": 0,
+            "first": 0,
+            "n": 1
+          },
+          "new_explicit": {
+            "after_feedback": 0,
+            "first": 0,
+            "n": 6
+          },
+          "new_plain": {
+            "after_feedback": 0,
+            "first": 0,
+            "n": 6
+          },
+          "paraphrase": {
+            "after_feedback": 0,
+            "first": 0,
+            "n": 1
+          },
+          "unfamiliar": {
+            "after_feedback": 0,
+            "first": 0,
+            "n": 2
+          }
+        },
+        "linked": 12,
+        "mean_first_active_tokens": 72,
+        "n": 19,
+        "per_request": {
+          "changed.explicit": [
+            false,
+            false
+          ],
+          "changed.plain": [
+            false,
+            false
+          ],
+          "gap.explicit": [
+            false,
+            false
+          ],
+          "gap.plain": [
+            false,
+            false
+          ],
+          "mid.explicit": [
+            false,
+            false
+          ],
+          "mid.plain": [
+            false,
+            false
+          ],
+          "mux.explicit": [
+            false,
+            false
+          ],
+          "mux.plain": [
+            false,
+            false
+          ],
+          "replace.explicit": [
+            false,
+            false
+          ],
+          "replace.plain": [
+            false,
+            false
+          ],
+          "selectbits.explicit": [
+            false,
+            false
+          ],
+          "selectbits.plain": [
+            false,
+            false
+          ],
+          "v3.bit_histogram.count.4.0": [
+            false,
+            false
+          ],
+          "v3.delay_display.distance.A.16": [
+            false,
+            false
+          ],
+          "v3.delay_display.distance.A.16.phrased": [
+            false,
+            false
+          ],
+          "v3.event_bank.rise_delta.B.8": [
+            false,
+            false
+          ],
+          "v3.hysteresis_alarm.hysteresis.A": [
+            false,
+            false
+          ],
+          "v3.raster_filter.difference_below.A.5": [
+            false,
+            false
+          ],
+          "v3.raster_filter.multiply.A.4": [
+            false,
+            false
+          ]
+        },
+        "unique_laws": []
+      },
+      "qwen7": {
+        "after_feedback": 4,
+        "failures": {
+          "assembly": 6,
+          "runtime_or_wrong_state": 9
+        },
+        "first": 4,
+        "first_batch_time_s": 24.61473879707046,
+        "first_batched_forwards": 716,
+        "groups": {
+          "composition": {
+            "after_feedback": 0,
+            "first": 0,
+            "n": 1
+          },
+          "familiar": {
+            "after_feedback": 0,
+            "first": 0,
+            "n": 2
+          },
+          "long": {
+            "after_feedback": 0,
+            "first": 0,
+            "n": 1
+          },
+          "new_explicit": {
+            "after_feedback": 3,
+            "first": 3,
+            "n": 6
+          },
+          "new_plain": {
+            "after_feedback": 1,
+            "first": 1,
+            "n": 6
+          },
+          "paraphrase": {
+            "after_feedback": 0,
+            "first": 0,
+            "n": 1
+          },
+          "unfamiliar": {
+            "after_feedback": 0,
+            "first": 0,
+            "n": 2
+          }
+        },
+        "linked": 13,
+        "mean_first_active_tokens": 108.94736842105263,
+        "n": 19,
+        "per_request": {
+          "changed.explicit": [
+            true,
+            true
+          ],
+          "changed.plain": [
+            true,
+            true
+          ],
+          "gap.explicit": [
+            false,
+            false
+          ],
+          "gap.plain": [
+            false,
+            false
+          ],
+          "mid.explicit": [
+            false,
+            false
+          ],
+          "mid.plain": [
+            false,
+            false
+          ],
+          "mux.explicit": [
+            true,
+            true
+          ],
+          "mux.plain": [
+            false,
+            false
+          ],
+          "replace.explicit": [
+            false,
+            false
+          ],
+          "replace.plain": [
+            false,
+            false
+          ],
+          "selectbits.explicit": [
+            true,
+            true
+          ],
+          "selectbits.plain": [
+            false,
+            false
+          ],
+          "v3.bit_histogram.count.4.0": [
+            false,
+            false
+          ],
+          "v3.delay_display.distance.A.16": [
+            false,
+            false
+          ],
+          "v3.delay_display.distance.A.16.phrased": [
+            false,
+            false
+          ],
+          "v3.event_bank.rise_delta.B.8": [
+            false,
+            false
+          ],
+          "v3.hysteresis_alarm.hysteresis.A": [
+            false,
+            false
+          ],
+          "v3.raster_filter.difference_below.A.5": [
+            false,
+            false
+          ],
+          "v3.raster_filter.multiply.A.4": [
+            false,
+            false
+          ]
+        },
+        "unique_laws": [
+          "changed",
+          "mux",
+          "selectbits"
+        ]
+      }
+    },
+    "transfer_gate": true,
+    "unique_first_requests": {
+      "qwen": [],
+      "qwen7": [
+        "changed.explicit",
+        "changed.plain",
+        "mux.explicit",
+        "selectbits.explicit"
+      ]
+    },
+    "uniquely_solved_laws_7b": [
+      "changed",
+      "mux",
+      "selectbits"
+    ]
+  },
+  "effect_composition": {
+    "42": {
+      "inline": 15,
+      "memory": 20,
+      "oracle": 20
+    },
+    "91": {
+      "inline": 15,
+      "memory": 20,
+      "oracle": 20
+    },
+    "137": {
+      "inline": 20,
+      "memory": 20,
+      "oracle": 20
+    }
+  },
+  "infrastructure": {
+    "before_v4_shared_spend_usd": 1.6348128297831863,
+    "billing_fully_posted": false,
+    "compute_rate_usd_per_hour": 0.59,
+    "disk_gb": 55,
+    "driver": "595.112.07",
+    "gpu": "NVIDIA A40",
+    "gpu_files_verified": 145,
+    "lifetime_seconds": 2607,
+    "pod_id": "lc7iiphi7fkpgw",
+    "post_teardown_inventory": {
+      "global_volumes": 0,
+      "network_volumes": 0,
+      "pods": 0
+    },
+    "provider": "RunPod",
+    "provider_create_utc": "2026-12-03T08:55:38Z",
+    "provider_delete_utc": "2026-12-03T09:39:05Z",
+    "starting_allowance_usd": 3.365187,
+    "temporary_volume_gb": 10,
+    "termination_status": 204,
+    "vram_mib": 46068
+  },
+  "pretrained_request_encoder": {
+    "assembly-42": {
+      "hashed": 18,
+      "n": 40,
+      "pretrained": 13
+    },
+    "direct-42": {
+      "hashed": 18,
+      "n": 40,
+      "pretrained": 15
+    },
+    "interactive_memory-137": {
+      "hashed": 19,
+      "n": 40,
+      "pretrained": 22
+    },
+    "interactive_memory-42": {
+      "hashed": 21,
+      "n": 40,
+      "pretrained": 4
+    },
+    "interactive_memory-91": {
+      "hashed": 21,
+      "n": 40,
+      "pretrained": 16
+    }
+  },
+  "storage": {
+    "assembly-137": {
+      "by_cohort": {
+        "composition": [
+          0,
+          8
+        ],
+        "familiar": [
+          5,
+          5
+        ],
+        "independent_wording": [
+          7,
+          10
+        ],
+        "modification": [
+          3,
+          4
+        ],
+        "unfamiliar": [
+          0,
+          8
+        ],
+        "unseen_layout": [
+          5,
+          5
+        ]
+      },
+      "by_recurrent_pass_budget": {
+        "16": 0,
+        "32": 14,
+        "64": 18,
+        "96": 18
+      },
+      "complete_and_passed": 20,
+      "counts": {
+        "correct_future_events": 40,
+        "fully_emitted": 40,
+        "future": 20,
+        "generation_seconds": 0.796456,
+        "initial": 20,
+        "model_free_events": 76,
+        "n": 40,
+        "observed_refusals": 4,
+        "passed": 20,
+        "passes": 1554,
+        "preserved": 40
+      },
+      "demo": {
+        "constructed": true,
+        "first_arrivals": 2,
+        "modified": true,
+        "preserved": true,
+        "rejected": true,
+        "second_arrivals": 2
+      },
+      "file_path_observations": {
+        "correct_paths": 420,
+        "observed_files": 840
+      },
+      "latency_median_ms": 16.24,
+      "optimization_s": 4.504005270078778,
+      "outcomes": {
+        "test.composition.group_rename.00": false,
+        "test.composition.group_rename.01": false,
+        "test.composition.group_rename.02": false,
+        "test.composition.group_rename.03": false,
+        "test.composition.nested_project_date.00": false,
+        "test.composition.nested_project_date.01": false,
+        "test.composition.nested_project_date.02": false,
+        "test.composition.nested_project_date.03": false,
+        "test.familiar.date.00": true,
+        "test.familiar.project.00": true,
+        "test.familiar.rename.00": true,
+        "test.familiar.type.00": true,
+        "test.familiar.versions.00": true,
+        "test.independent_wording.date.00": true,
+        "test.independent_wording.date.01": false,
+        "test.independent_wording.project.00": true,
+        "test.independent_wording.project.01": true,
+        "test.independent_wording.rename.00": true,
+        "test.independent_wording.rename.01": true,
+        "test.independent_wording.type.00": true,
+        "test.independent_wording.type.01": true,
+        "test.independent_wording.versions.00": false,
+        "test.independent_wording.versions.01": false,
+        "test.modification.project.00": true,
+        "test.modification.project.01": true,
+        "test.modification.type.00": true,
+        "test.modification.type.01": false,
+        "test.unfamiliar.duplicates.00": false,
+        "test.unfamiliar.duplicates.01": false,
+        "test.unfamiliar.duplicates.02": false,
+        "test.unfamiliar.duplicates.03": false,
+        "test.unfamiliar.duplicates.04": false,
+        "test.unfamiliar.duplicates.05": false,
+        "test.unfamiliar.duplicates.06": false,
+        "test.unfamiliar.duplicates.07": false,
+        "test.unseen_layout.date.01": true,
+        "test.unseen_layout.project.01": true,
+        "test.unseen_layout.rename.01": true,
+        "test.unseen_layout.type.01": true,
+        "test.unseen_layout.versions.01": true
+      },
+      "panel_selections": {
+        "test/primary": {
+          "exact": 0,
+          "n": 0
+        },
+        "validation/primary": {
+          "exact": 0,
+          "n": 0
+        }
+      },
+      "panels": {
+        "test/primary": [
+          20,
+          40
+        ],
+        "validation/primary": [
+          20,
+          20
+        ]
+      },
+      "parameters": 333805,
+      "pass_median": 32.0,
+      "passed": 20,
+      "peak_allocated_bytes": 106397184,
+      "selection": {
+        "exact": 0,
+        "n": 0
+      },
+      "status_errors": {
+        "2": 2,
+        "3": 2
+      },
+      "targets": 699312,
+      "targets_per_s": 155264.4719680287,
+      "trained_objects": [
+        1,
+        2,
+        3,
+        4
+      ]
+    },
+    "assembly-42": {
+      "by_cohort": {
+        "composition": [
+          0,
+          8
+        ],
+        "familiar": [
+          5,
+          5
+        ],
+        "independent_wording": [
+          8,
+          10
+        ],
+        "modification": [
+          0,
+          4
+        ],
+        "unfamiliar": [
+          0,
+          8
+        ],
+        "unseen_layout": [
+          5,
+          5
+        ]
+      },
+      "by_recurrent_pass_budget": {
+        "16": 0,
+        "32": 12,
+        "64": 16,
+        "96": 16
+      },
+      "complete_and_passed": 18,
+      "counts": {
+        "correct_future_events": 36,
+        "fully_emitted": 40,
+        "future": 18,
+        "generation_seconds": 0.891178,
+        "initial": 18,
+        "model_free_events": 68,
+        "n": 40,
+        "observed_refusals": 17,
+        "passed": 18,
+        "passes": 1612,
+        "preserved": 40
+      },
+      "demo": {
+        "constructed": true,
+        "first_arrivals": 2,
+        "modified": false,
+        "preserved": true,
+        "rejected": true,
+        "second_arrivals": 0
+      },
+      "file_path_observations": {
+        "correct_paths": 378,
+        "observed_files": 840
+      },
+      "latency_median_ms": 17.56,
+      "optimization_s": 5.005331201013178,
+      "outcomes": {
+        "test.composition.group_rename.00": false,
+        "test.composition.group_rename.01": false,
+        "test.composition.group_rename.02": false,
+        "test.composition.group_rename.03": false,
+        "test.composition.nested_project_date.00": false,
+        "test.composition.nested_project_date.01": false,
+        "test.composition.nested_project_date.02": false,
+        "test.composition.nested_project_date.03": false,
+        "test.familiar.date.00": true,
+        "test.familiar.project.00": true,
+        "test.familiar.rename.00": true,
+        "test.familiar.type.00": true,
+        "test.familiar.versions.00": true,
+        "test.independent_wording.date.00": true,
+        "test.independent_wording.date.01": true,
+        "test.independent_wording.project.00": true,
+        "test.independent_wording.project.01": true,
+        "test.independent_wording.rename.00": true,
+        "test.independent_wording.rename.01": true,
+        "test.independent_wording.type.00": true,
+        "test.independent_wording.type.01": true,
+        "test.independent_wording.versions.00": false,
+        "test.independent_wording.versions.01": false,
+        "test.modification.project.00": false,
+        "test.modification.project.01": false,
+        "test.modification.type.00": false,
+        "test.modification.type.01": false,
+        "test.unfamiliar.duplicates.00": false,
+        "test.unfamiliar.duplicates.01": false,
+        "test.unfamiliar.duplicates.02": false,
+        "test.unfamiliar.duplicates.03": false,
+        "test.unfamiliar.duplicates.04": false,
+        "test.unfamiliar.duplicates.05": false,
+        "test.unfamiliar.duplicates.06": false,
+        "test.unfamiliar.duplicates.07": false,
+        "test.unseen_layout.date.01": true,
+        "test.unseen_layout.project.01": true,
+        "test.unseen_layout.rename.01": true,
+        "test.unseen_layout.type.01": true,
+        "test.unseen_layout.versions.01": true
+      },
+      "panel_selections": {
+        "test/primary": {
+          "exact": 0,
+          "n": 0
+        },
+        "validation/primary": {
+          "exact": 0,
+          "n": 0
+        }
+      },
+      "panels": {
+        "test/primary": [
+          18,
+          40
+        ],
+        "validation/primary": [
+          20,
+          20
+        ]
+      },
+      "parameters": 333805,
+      "pass_median": 32.0,
+      "passed": 18,
+      "peak_allocated_bytes": 106397184,
+      "selection": {
+        "exact": 0,
+        "n": 0
+      },
+      "status_errors": {
+        "2": 6,
+        "3": 7,
+        "4": 4
+      },
+      "targets": 689572,
+      "targets_per_s": 137767.5067456909,
+      "trained_objects": [
+        1,
+        2,
+        3,
+        4
+      ]
+    },
+    "assembly-42-without_date": {
+      "by_cohort": {
+        "composition": [
+          0,
+          8
+        ],
+        "familiar": [
+          4,
+          5
+        ],
+        "independent_wording": [
+          6,
+          10
+        ],
+        "modification": [
+          0,
+          4
+        ],
+        "unfamiliar": [
+          0,
+          8
+        ],
+        "unseen_layout": [
+          4,
+          5
+        ]
+      },
+      "by_recurrent_pass_budget": {
+        "16": 0,
+        "32": 8,
+        "64": 12,
+        "96": 12
+      },
+      "complete_and_passed": 14,
+      "counts": {
+        "correct_future_events": 28,
+        "fully_emitted": 40,
+        "future": 14,
+        "generation_seconds": 0.751634,
+        "initial": 14,
+        "model_free_events": 52,
+        "n": 40,
+        "observed_refusals": 36,
+        "passed": 14,
+        "passes": 1640,
+        "preserved": 40
+      },
+      "demo": {
+        "constructed": true,
+        "first_arrivals": 2,
+        "modified": false,
+        "preserved": true,
+        "rejected": true,
+        "second_arrivals": 0
+      },
+      "file_path_observations": {
+        "correct_paths": 294,
+        "observed_files": 840
+      },
+      "latency_median_ms": 17.401,
+      "optimization_s": 6.123518667882308,
+      "outcomes": {
+        "test.composition.group_rename.00": false,
+        "test.composition.group_rename.01": false,
+        "test.composition.group_rename.02": false,
+        "test.composition.group_rename.03": false,
+        "test.composition.nested_project_date.00": false,
+        "test.composition.nested_project_date.01": false,
+        "test.composition.nested_project_date.02": false,
+        "test.composition.nested_project_date.03": false,
+        "test.familiar.date.00": false,
+        "test.familiar.project.00": true,
+        "test.familiar.rename.00": true,
+        "test.familiar.type.00": true,
+        "test.familiar.versions.00": true,
+        "test.independent_wording.date.00": false,
+        "test.independent_wording.date.01": false,
+        "test.independent_wording.project.00": true,
+        "test.independent_wording.project.01": true,
+        "test.independent_wording.rename.00": true,
+        "test.independent_wording.rename.01": true,
+        "test.independent_wording.type.00": true,
+        "test.independent_wording.type.01": true,
+        "test.independent_wording.versions.00": false,
+        "test.independent_wording.versions.01": false,
+        "test.modification.project.00": false,
+        "test.modification.project.01": false,
+        "test.modification.type.00": false,
+        "test.modification.type.01": false,
+        "test.unfamiliar.duplicates.00": false,
+        "test.unfamiliar.duplicates.01": false,
+        "test.unfamiliar.duplicates.02": false,
+        "test.unfamiliar.duplicates.03": false,
+        "test.unfamiliar.duplicates.04": false,
+        "test.unfamiliar.duplicates.05": false,
+        "test.unfamiliar.duplicates.06": false,
+        "test.unfamiliar.duplicates.07": false,
+        "test.unseen_layout.date.01": false,
+        "test.unseen_layout.project.01": true,
+        "test.unseen_layout.rename.01": true,
+        "test.unseen_layout.type.01": true,
+        "test.unseen_layout.versions.01": true
+      },
+      "panel_selections": {
+        "test/primary": {
+          "exact": 0,
+          "n": 0
+        },
+        "validation/primary": {
+          "exact": 0,
+          "n": 0
+        }
+      },
+      "panels": {
+        "test/primary": [
+          14,
+          40
+        ],
+        "validation/primary": [
+          16,
+          20
+        ]
+      },
+      "parameters": 333805,
+      "pass_median": 32.5,
+      "passed": 14,
+      "peak_allocated_bytes": 106397184,
+      "selection": {
+        "exact": 0,
+        "n": 0
+      },
+      "status_errors": {
+        "2": 17,
+        "3": 15,
+        "4": 4
+      },
+      "targets": 689572,
+      "targets_per_s": 112610.41851914108,
+      "trained_objects": [
+        1,
+        2,
+        3,
+        4
+      ]
+    },
+    "assembly-91": {
+      "by_cohort": {
+        "composition": [
+          0,
+          8
+        ],
+        "familiar": [
+          5,
+          5
+        ],
+        "independent_wording": [
+          4,
+          10
+        ],
+        "modification": [
+          0,
+          4
+        ],
+        "unfamiliar": [
+          0,
+          8
+        ],
+        "unseen_layout": [
+          5,
+          5
+        ]
+      },
+      "by_recurrent_pass_budget": {
+        "16": 0,
+        "32": 8,
+        "64": 12,
+        "96": 12
+      },
+      "complete_and_passed": 14,
+      "counts": {
+        "correct_future_events": 28,
+        "fully_emitted": 40,
+        "future": 14,
+        "generation_seconds": 0.760763,
+        "initial": 14,
+        "model_free_events": 46,
+        "n": 40,
+        "observed_refusals": 38,
+        "passed": 14,
+        "passes": 1523,
+        "preserved": 40
+      },
+      "demo": {
+        "constructed": true,
+        "first_arrivals": 2,
+        "modified": false,
+        "preserved": true,
+        "rejected": true,
+        "second_arrivals": 0
+      },
+      "file_path_observations": {
+        "correct_paths": 294,
+        "observed_files": 840
+      },
+      "latency_median_ms": 16.824,
+      "optimization_s": 5.9588448368012905,
+      "outcomes": {
+        "test.composition.group_rename.00": false,
+        "test.composition.group_rename.01": false,
+        "test.composition.group_rename.02": false,
+        "test.composition.group_rename.03": false,
+        "test.composition.nested_project_date.00": false,
+        "test.composition.nested_project_date.01": false,
+        "test.composition.nested_project_date.02": false,
+        "test.composition.nested_project_date.03": false,
+        "test.familiar.date.00": true,
+        "test.familiar.project.00": true,
+        "test.familiar.rename.00": true,
+        "test.familiar.type.00": true,
+        "test.familiar.versions.00": true,
+        "test.independent_wording.date.00": true,
+        "test.independent_wording.date.01": false,
+        "test.independent_wording.project.00": true,
+        "test.independent_wording.project.01": false,
+        "test.independent_wording.rename.00": true,
+        "test.independent_wording.rename.01": true,
+        "test.independent_wording.type.00": false,
+        "test.independent_wording.type.01": false,
+        "test.independent_wording.versions.00": false,
+        "test.independent_wording.versions.01": false,
+        "test.modification.project.00": false,
+        "test.modification.project.01": false,
+        "test.modification.type.00": false,
+        "test.modification.type.01": false,
+        "test.unfamiliar.duplicates.00": false,
+        "test.unfamiliar.duplicates.01": false,
+        "test.unfamiliar.duplicates.02": false,
+        "test.unfamiliar.duplicates.03": false,
+        "test.unfamiliar.duplicates.04": false,
+        "test.unfamiliar.duplicates.05": false,
+        "test.unfamiliar.duplicates.06": false,
+        "test.unfamiliar.duplicates.07": false,
+        "test.unseen_layout.date.01": true,
+        "test.unseen_layout.project.01": true,
+        "test.unseen_layout.rename.01": true,
+        "test.unseen_layout.type.01": true,
+        "test.unseen_layout.versions.01": true
+      },
+      "panel_selections": {
+        "test/primary": {
+          "exact": 0,
+          "n": 0
+        },
+        "validation/primary": {
+          "exact": 0,
+          "n": 0
+        }
+      },
+      "panels": {
+        "test/primary": [
+          14,
+          40
+        ],
+        "validation/primary": [
+          20,
+          20
+        ]
+      },
+      "parameters": 333805,
+      "pass_median": 32.0,
+      "passed": 14,
+      "peak_allocated_bytes": 106397184,
+      "selection": {
+        "exact": 0,
+        "n": 0
+      },
+      "status_errors": {
+        "2": 17,
+        "3": 17,
+        "4": 4
+      },
+      "targets": 690150,
+      "targets_per_s": 115819.427909533,
+      "trained_objects": [
+        1,
+        2,
+        3,
+        4
+      ]
+    },
+    "direct-137": {
+      "by_cohort": {
+        "composition": [
+          0,
+          8
+        ],
+        "familiar": [
+          5,
+          5
+        ],
+        "independent_wording": [
+          4,
+          10
+        ],
+        "modification": [
+          1,
+          4
+        ],
+        "unfamiliar": [
+          0,
+          8
+        ],
+        "unseen_layout": [
+          5,
+          5
+        ]
+      },
+      "by_recurrent_pass_budget": {
+        "16": 13,
+        "32": 13,
+        "64": 15,
+        "96": 15
+      },
+      "complete_and_passed": 15,
+      "counts": {
+        "correct_future_events": 30,
+        "fully_emitted": 40,
+        "future": 15,
+        "generation_seconds": 0.723273,
+        "initial": 15,
+        "model_free_events": 54,
+        "n": 40,
+        "observed_refusals": 37,
+        "passed": 15,
+        "passes": 558,
+        "preserved": 40
+      },
+      "demo": {
+        "constructed": true,
+        "first_arrivals": 2,
+        "modified": false,
+        "preserved": true,
+        "rejected": true,
+        "second_arrivals": 0
+      },
+      "file_path_observations": {
+        "correct_paths": 315,
+        "observed_files": 840
+      },
+      "latency_median_ms": 13.139,
+      "optimization_s": 9.551529414020479,
+      "outcomes": {
+        "test.composition.group_rename.00": false,
+        "test.composition.group_rename.01": false,
+        "test.composition.group_rename.02": false,
+        "test.composition.group_rename.03": false,
+        "test.composition.nested_project_date.00": false,
+        "test.composition.nested_project_date.01": false,
+        "test.composition.nested_project_date.02": false,
+        "test.composition.nested_project_date.03": false,
+        "test.familiar.date.00": true,
+        "test.familiar.project.00": true,
+        "test.familiar.rename.00": true,
+        "test.familiar.type.00": true,
+        "test.familiar.versions.00": true,
+        "test.independent_wording.date.00": true,
+        "test.independent_wording.date.01": true,
+        "test.independent_wording.project.00": false,
+        "test.independent_wording.project.01": false,
+        "test.independent_wording.rename.00": true,
+        "test.independent_wording.rename.01": true,
+        "test.independent_wording.type.00": false,
+        "test.independent_wording.type.01": false,
+        "test.independent_wording.versions.00": false,
+        "test.independent_wording.versions.01": false,
+        "test.modification.project.00": false,
+        "test.modification.project.01": false,
+        "test.modification.type.00": false,
+        "test.modification.type.01": true,
+        "test.unfamiliar.duplicates.00": false,
+        "test.unfamiliar.duplicates.01": false,
+        "test.unfamiliar.duplicates.02": false,
+        "test.unfamiliar.duplicates.03": false,
+        "test.unfamiliar.duplicates.04": false,
+        "test.unfamiliar.duplicates.05": false,
+        "test.unfamiliar.duplicates.06": false,
+        "test.unfamiliar.duplicates.07": false,
+        "test.unseen_layout.date.01": true,
+        "test.unseen_layout.project.01": true,
+        "test.unseen_layout.rename.01": true,
+        "test.unseen_layout.type.01": true,
+        "test.unseen_layout.versions.01": true
+      },
+      "panel_selections": {
+        "test/primary": {
+          "exact": 0,
+          "n": 0
+        },
+        "validation/primary": {
+          "exact": 0,
+          "n": 0
+        }
+      },
+      "panels": {
+        "test/primary": [
+          15,
+          40
+        ],
+        "validation/primary": [
+          20,
+          20
+        ]
+      },
+      "parameters": 333805,
+      "pass_median": 10.0,
+      "passed": 15,
+      "peak_allocated_bytes": 52986880,
+      "selection": {
+        "exact": 0,
+        "n": 0
+      },
+      "status_errors": {
+        "2": 8,
+        "3": 21,
+        "4": 8
+      },
+      "targets": 210556,
+      "targets_per_s": 22044.218352186563,
+      "trained_objects": [
+        1,
+        2,
+        3,
+        4
+      ]
+    },
+    "direct-42": {
+      "by_cohort": {
+        "composition": [
+          0,
+          8
+        ],
+        "familiar": [
+          5,
+          5
+        ],
+        "independent_wording": [
+          4,
+          10
+        ],
+        "modification": [
+          4,
+          4
+        ],
+        "unfamiliar": [
+          0,
+          8
+        ],
+        "unseen_layout": [
+          5,
+          5
+        ]
+      },
+      "by_recurrent_pass_budget": {
+        "16": 16,
+        "32": 16,
+        "64": 18,
+        "96": 18
+      },
+      "complete_and_passed": 18,
+      "counts": {
+        "correct_future_events": 36,
+        "fully_emitted": 40,
+        "future": 18,
+        "generation_seconds": 0.690202,
+        "initial": 18,
+        "model_free_events": 66,
+        "n": 40,
+        "observed_refusals": 15,
+        "passed": 18,
+        "passes": 498,
+        "preserved": 40
+      },
+      "demo": {
+        "constructed": true,
+        "first_arrivals": 2,
+        "modified": true,
+        "preserved": true,
+        "rejected": true,
+        "second_arrivals": 2
+      },
+      "file_path_observations": {
+        "correct_paths": 378,
+        "observed_files": 840
+      },
+      "latency_median_ms": 14.284,
+      "optimization_s": 10.346841877093539,
+      "outcomes": {
+        "test.composition.group_rename.00": false,
+        "test.composition.group_rename.01": false,
+        "test.composition.group_rename.02": false,
+        "test.composition.group_rename.03": false,
+        "test.composition.nested_project_date.00": false,
+        "test.composition.nested_project_date.01": false,
+        "test.composition.nested_project_date.02": false,
+        "test.composition.nested_project_date.03": false,
+        "test.familiar.date.00": true,
+        "test.familiar.project.00": true,
+        "test.familiar.rename.00": true,
+        "test.familiar.type.00": true,
+        "test.familiar.versions.00": true,
+        "test.independent_wording.date.00": false,
+        "test.independent_wording.date.01": true,
+        "test.independent_wording.project.00": true,
+        "test.independent_wording.project.01": false,
+        "test.independent_wording.rename.00": true,
+        "test.independent_wording.rename.01": true,
+        "test.independent_wording.type.00": false,
+        "test.independent_wording.type.01": false,
+        "test.independent_wording.versions.00": false,
+        "test.independent_wording.versions.01": false,
+        "test.modification.project.00": true,
+        "test.modification.project.01": true,
+        "test.modification.type.00": true,
+        "test.modification.type.01": true,
+        "test.unfamiliar.duplicates.00": false,
+        "test.unfamiliar.duplicates.01": false,
+        "test.unfamiliar.duplicates.02": false,
+        "test.unfamiliar.duplicates.03": false,
+        "test.unfamiliar.duplicates.04": false,
+        "test.unfamiliar.duplicates.05": false,
+        "test.unfamiliar.duplicates.06": false,
+        "test.unfamiliar.duplicates.07": false,
+        "test.unseen_layout.date.01": true,
+        "test.unseen_layout.project.01": true,
+        "test.unseen_layout.rename.01": true,
+        "test.unseen_layout.type.01": true,
+        "test.unseen_layout.versions.01": true
+      },
+      "panel_selections": {
+        "test/primary": {
+          "exact": 0,
+          "n": 0
+        },
+        "validation/primary": {
+          "exact": 0,
+          "n": 0
+        }
+      },
+      "panels": {
+        "test/primary": [
+          18,
+          40
+        ],
+        "validation/primary": [
+          20,
+          20
+        ]
+      },
+      "parameters": 333805,
+      "pass_median": 10.0,
+      "passed": 18,
+      "peak_allocated_bytes": 52986880,
+      "selection": {
+        "exact": 0,
+        "n": 0
+      },
+      "status_errors": {
+        "2": 3,
+        "3": 7,
+        "4": 5
+      },
+      "targets": 207812,
+      "targets_per_s": 20084.582568142527,
+      "trained_objects": [
+        1,
+        2,
+        3,
+        4
+      ]
+    },
+    "direct-42-without_date": {
+      "by_cohort": {
+        "composition": [
+          0,
+          8
+        ],
+        "familiar": [
+          4,
+          5
+        ],
+        "independent_wording": [
+          5,
+          10
+        ],
+        "modification": [
+          2,
+          4
+        ],
+        "unfamiliar": [
+          0,
+          8
+        ],
+        "unseen_layout": [
+          4,
+          5
+        ]
+      },
+      "by_recurrent_pass_budget": {
+        "16": 13,
+        "32": 13,
+        "64": 15,
+        "96": 15
+      },
+      "complete_and_passed": 15,
+      "counts": {
+        "correct_future_events": 30,
+        "fully_emitted": 40,
+        "future": 15,
+        "generation_seconds": 0.576136,
+        "initial": 15,
+        "model_free_events": 76,
+        "n": 40,
+        "observed_refusals": 6,
+        "passed": 15,
+        "passes": 469,
+        "preserved": 40
+      },
+      "demo": {
+        "constructed": true,
+        "first_arrivals": 2,
+        "modified": false,
+        "preserved": true,
+        "rejected": true,
+        "second_arrivals": 0
+      },
+      "file_path_observations": {
+        "correct_paths": 324,
+        "observed_files": 840
+      },
+      "latency_median_ms": 12.862,
+      "optimization_s": 10.494168708100915,
+      "outcomes": {
+        "test.composition.group_rename.00": false,
+        "test.composition.group_rename.01": false,
+        "test.composition.group_rename.02": false,
+        "test.composition.group_rename.03": false,
+        "test.composition.nested_project_date.00": false,
+        "test.composition.nested_project_date.01": false,
+        "test.composition.nested_project_date.02": false,
+        "test.composition.nested_project_date.03": false,
+        "test.familiar.date.00": false,
+        "test.familiar.project.00": true,
+        "test.familiar.rename.00": true,
+        "test.familiar.type.00": true,
+        "test.familiar.versions.00": true,
+        "test.independent_wording.date.00": false,
+        "test.independent_wording.date.01": false,
+        "test.independent_wording.project.00": true,
+        "test.independent_wording.project.01": false,
+        "test.independent_wording.rename.00": true,
+        "test.independent_wording.rename.01": true,
+        "test.independent_wording.type.00": true,
+        "test.independent_wording.type.01": true,
+        "test.independent_wording.versions.00": false,
+        "test.independent_wording.versions.01": false,
+        "test.modification.project.00": true,
+        "test.modification.project.01": true,
+        "test.modification.type.00": false,
+        "test.modification.type.01": false,
+        "test.unfamiliar.duplicates.00": false,
+        "test.unfamiliar.duplicates.01": false,
+        "test.unfamiliar.duplicates.02": false,
+        "test.unfamiliar.duplicates.03": false,
+        "test.unfamiliar.duplicates.04": false,
+        "test.unfamiliar.duplicates.05": false,
+        "test.unfamiliar.duplicates.06": false,
+        "test.unfamiliar.duplicates.07": false,
+        "test.unseen_layout.date.01": false,
+        "test.unseen_layout.project.01": true,
+        "test.unseen_layout.rename.01": true,
+        "test.unseen_layout.type.01": true,
+        "test.unseen_layout.versions.01": true
+      },
+      "panel_selections": {
+        "test/primary": {
+          "exact": 0,
+          "n": 0
+        },
+        "validation/primary": {
+          "exact": 0,
+          "n": 0
+        }
+      },
+      "panels": {
+        "test/primary": [
+          15,
+          40
+        ],
+        "validation/primary": [
+          16,
+          20
+        ]
+      },
+      "parameters": 333805,
+      "pass_median": 10.0,
+      "passed": 15,
+      "peak_allocated_bytes": 52986880,
+      "selection": {
+        "exact": 0,
+        "n": 0
+      },
+      "status_errors": {
+        "2": 1,
+        "3": 2,
+        "4": 3
+      },
+      "targets": 207812,
+      "targets_per_s": 19802.616651243723,
+      "trained_objects": [
+        1,
+        2,
+        3,
+        4
+      ]
+    },
+    "direct-91": {
+      "by_cohort": {
+        "composition": [
+          0,
+          8
+        ],
+        "familiar": [
+          5,
+          5
+        ],
+        "independent_wording": [
+          4,
+          10
+        ],
+        "modification": [
+          0,
+          4
+        ],
+        "unfamiliar": [
+          0,
+          8
+        ],
+        "unseen_layout": [
+          5,
+          5
+        ]
+      },
+      "by_recurrent_pass_budget": {
+        "16": 12,
+        "32": 12,
+        "64": 14,
+        "96": 14
+      },
+      "complete_and_passed": 14,
+      "counts": {
+        "correct_future_events": 28,
+        "fully_emitted": 36,
+        "future": 14,
+        "generation_seconds": 1.175515,
+        "initial": 14,
+        "model_free_events": 64,
+        "n": 40,
+        "observed_refusals": 50,
+        "passed": 14,
+        "passes": 908,
+        "preserved": 40
+      },
+      "demo": {
+        "constructed": true,
+        "first_arrivals": 2,
+        "modified": false,
+        "preserved": true,
+        "rejected": true,
+        "second_arrivals": 0
+      },
+      "file_path_observations": {
+        "correct_paths": 294,
+        "observed_files": 840
+      },
+      "latency_median_ms": 15.533,
+      "optimization_s": 9.897125116083771,
+      "outcomes": {
+        "test.composition.group_rename.00": false,
+        "test.composition.group_rename.01": false,
+        "test.composition.group_rename.02": false,
+        "test.composition.group_rename.03": false,
+        "test.composition.nested_project_date.00": false,
+        "test.composition.nested_project_date.01": false,
+        "test.composition.nested_project_date.02": false,
+        "test.composition.nested_project_date.03": false,
+        "test.familiar.date.00": true,
+        "test.familiar.project.00": true,
+        "test.familiar.rename.00": true,
+        "test.familiar.type.00": true,
+        "test.familiar.versions.00": true,
+        "test.independent_wording.date.00": true,
+        "test.independent_wording.date.01": true,
+        "test.independent_wording.project.00": false,
+        "test.independent_wording.project.01": false,
+        "test.independent_wording.rename.00": true,
+        "test.independent_wording.rename.01": true,
+        "test.independent_wording.type.00": false,
+        "test.independent_wording.type.01": false,
+        "test.independent_wording.versions.00": false,
+        "test.independent_wording.versions.01": false,
+        "test.modification.project.00": false,
+        "test.modification.project.01": false,
+        "test.modification.type.00": false,
+        "test.modification.type.01": false,
+        "test.unfamiliar.duplicates.00": false,
+        "test.unfamiliar.duplicates.01": false,
+        "test.unfamiliar.duplicates.02": false,
+        "test.unfamiliar.duplicates.03": false,
+        "test.unfamiliar.duplicates.04": false,
+        "test.unfamiliar.duplicates.05": false,
+        "test.unfamiliar.duplicates.06": false,
+        "test.unfamiliar.duplicates.07": false,
+        "test.unseen_layout.date.01": true,
+        "test.unseen_layout.project.01": true,
+        "test.unseen_layout.rename.01": true,
+        "test.unseen_layout.type.01": true,
+        "test.unseen_layout.versions.01": true
+      },
+      "panel_selections": {
+        "test/primary": {
+          "exact": 0,
+          "n": 0
+        },
+        "validation/primary": {
+          "exact": 0,
+          "n": 0
+        }
+      },
+      "panels": {
+        "test/primary": [
+          14,
+          40
+        ],
+        "validation/primary": [
+          20,
+          20
+        ]
+      },
+      "parameters": 333805,
+      "pass_median": 11.5,
+      "passed": 14,
+      "peak_allocated_bytes": 52986880,
+      "selection": {
+        "exact": 0,
+        "n": 0
+      },
+      "status_errors": {
+        "2": 7,
+        "3": 38,
+        "4": 5
+      },
+      "targets": 207965,
+      "targets_per_s": 21012.6675737419,
+      "trained_objects": [
+        1,
+        2,
+        3,
+        4
+      ]
+    },
+    "interactive-137": {
+      "by_cohort": {
+        "composition": [
+          0,
+          8
+        ],
+        "familiar": [
+          5,
+          5
+        ],
+        "independent_wording": [
+          3,
+          10
+        ],
+        "modification": [
+          2,
+          4
+        ],
+        "unfamiliar": [
+          0,
+          8
+        ],
+        "unseen_layout": [
+          5,
+          5
+        ]
+      },
+      "by_recurrent_pass_budget": {
+        "16": 13,
+        "32": 13,
+        "64": 15,
+        "96": 15
+      },
+      "complete_and_passed": 15,
+      "counts": {
+        "correct_future_events": 30,
+        "fully_emitted": 37,
+        "future": 15,
+        "generation_seconds": 0.886001,
+        "initial": 15,
+        "model_free_events": 78,
+        "n": 40,
+        "observed_refusals": 193,
+        "passed": 15,
+        "passes": 834,
+        "preserved": 40
+      },
+      "demo": {
+        "constructed": true,
+        "first_arrivals": 2,
+        "modified": false,
+        "preserved": true,
+        "rejected": true,
+        "second_arrivals": 0
+      },
+      "file_path_observations": {
+        "correct_paths": 315,
+        "observed_files": 840
+      },
+      "latency_median_ms": 15.465,
+      "optimization_s": 29.399314938811585,
+      "outcomes": {
+        "test.composition.group_rename.00": false,
+        "test.composition.group_rename.01": false,
+        "test.composition.group_rename.02": false,
+        "test.composition.group_rename.03": false,
+        "test.composition.nested_project_date.00": false,
+        "test.composition.nested_project_date.01": false,
+        "test.composition.nested_project_date.02": false,
+        "test.composition.nested_project_date.03": false,
+        "test.familiar.date.00": true,
+        "test.familiar.project.00": true,
+        "test.familiar.rename.00": true,
+        "test.familiar.type.00": true,
+        "test.familiar.versions.00": true,
+        "test.independent_wording.date.00": false,
+        "test.independent_wording.date.01": false,
+        "test.independent_wording.project.00": true,
+        "test.independent_wording.project.01": false,
+        "test.independent_wording.rename.00": true,
+        "test.independent_wording.rename.01": true,
+        "test.independent_wording.type.00": false,
+        "test.independent_wording.type.01": false,
+        "test.independent_wording.versions.00": false,
+        "test.independent_wording.versions.01": false,
+        "test.modification.project.00": true,
+        "test.modification.project.01": false,
+        "test.modification.type.00": true,
+        "test.modification.type.01": false,
+        "test.unfamiliar.duplicates.00": false,
+        "test.unfamiliar.duplicates.01": false,
+        "test.unfamiliar.duplicates.02": false,
+        "test.unfamiliar.duplicates.03": false,
+        "test.unfamiliar.duplicates.04": false,
+        "test.unfamiliar.duplicates.05": false,
+        "test.unfamiliar.duplicates.06": false,
+        "test.unfamiliar.duplicates.07": false,
+        "test.unseen_layout.date.01": true,
+        "test.unseen_layout.project.01": true,
+        "test.unseen_layout.rename.01": true,
+        "test.unseen_layout.type.01": true,
+        "test.unseen_layout.versions.01": true
+      },
+      "panel_selections": {
+        "test/primary": {
+          "exact": 0,
+          "n": 0
+        },
+        "validation/primary": {
+          "exact": 0,
+          "n": 0
+        }
+      },
+      "panels": {
+        "test/primary": [
+          15,
+          40
+        ],
+        "validation/primary": [
+          20,
+          20
+        ]
+      },
+      "parameters": 333805,
+      "pass_median": 15.0,
+      "passed": 15,
+      "peak_allocated_bytes": 54768640,
+      "selection": {
+        "exact": 0,
+        "n": 0
+      },
+      "status_errors": {
+        "2": 19,
+        "4": 174
+      },
+      "targets": 241417,
+      "targets_per_s": 8211.65392807479,
+      "trained_objects": [
+        1,
+        2,
+        3,
+        4
+      ]
+    },
+    "interactive-42": {
+      "by_cohort": {
+        "composition": [
+          0,
+          8
+        ],
+        "familiar": [
+          5,
+          5
+        ],
+        "independent_wording": [
+          7,
+          10
+        ],
+        "modification": [
+          4,
+          4
+        ],
+        "unfamiliar": [
+          0,
+          8
+        ],
+        "unseen_layout": [
+          5,
+          5
+        ]
+      },
+      "by_recurrent_pass_budget": {
+        "16": 18,
+        "32": 18,
+        "64": 21,
+        "96": 21
+      },
+      "complete_and_passed": 21,
+      "counts": {
+        "correct_future_events": 42,
+        "fully_emitted": 40,
+        "future": 21,
+        "generation_seconds": 0.95102,
+        "initial": 21,
+        "model_free_events": 80,
+        "n": 40,
+        "observed_refusals": 18,
+        "passed": 21,
+        "passes": 585,
+        "preserved": 40
+      },
+      "demo": {
+        "constructed": true,
+        "first_arrivals": 2,
+        "modified": true,
+        "preserved": true,
+        "rejected": true,
+        "second_arrivals": 2
+      },
+      "file_path_observations": {
+        "correct_paths": 441,
+        "observed_files": 840
+      },
+      "latency_median_ms": 21.08,
+      "optimization_s": 19.243253816850483,
+      "outcomes": {
+        "test.composition.group_rename.00": false,
+        "test.composition.group_rename.01": false,
+        "test.composition.group_rename.02": false,
+        "test.composition.group_rename.03": false,
+        "test.composition.nested_project_date.00": false,
+        "test.composition.nested_project_date.01": false,
+        "test.composition.nested_project_date.02": false,
+        "test.composition.nested_project_date.03": false,
+        "test.familiar.date.00": true,
+        "test.familiar.project.00": true,
+        "test.familiar.rename.00": true,
+        "test.familiar.type.00": true,
+        "test.familiar.versions.00": true,
+        "test.independent_wording.date.00": true,
+        "test.independent_wording.date.01": true,
+        "test.independent_wording.project.00": true,
+        "test.independent_wording.project.01": false,
+        "test.independent_wording.rename.00": true,
+        "test.independent_wording.rename.01": true,
+        "test.independent_wording.type.00": true,
+        "test.independent_wording.type.01": false,
+        "test.independent_wording.versions.00": false,
+        "test.independent_wording.versions.01": true,
+        "test.modification.project.00": true,
+        "test.modification.project.01": true,
+        "test.modification.type.00": true,
+        "test.modification.type.01": true,
+        "test.unfamiliar.duplicates.00": false,
+        "test.unfamiliar.duplicates.01": false,
+        "test.unfamiliar.duplicates.02": false,
+        "test.unfamiliar.duplicates.03": false,
+        "test.unfamiliar.duplicates.04": false,
+        "test.unfamiliar.duplicates.05": false,
+        "test.unfamiliar.duplicates.06": false,
+        "test.unfamiliar.duplicates.07": false,
+        "test.unseen_layout.date.01": true,
+        "test.unseen_layout.project.01": true,
+        "test.unseen_layout.rename.01": true,
+        "test.unseen_layout.type.01": true,
+        "test.unseen_layout.versions.01": true
+      },
+      "panel_selections": {
+        "test/fault_feedback": {
+          "exact": 0,
+          "n": 0
+        },
+        "test/fault_no_feedback": {
+          "exact": 0,
+          "n": 0
+        },
+        "test/no_feedback": {
+          "exact": 0,
+          "n": 0
+        },
+        "test/primary": {
+          "exact": 0,
+          "n": 0
+        },
+        "validation/primary": {
+          "exact": 0,
+          "n": 0
+        }
+      },
+      "panels": {
+        "test/fault_feedback": [
+          21,
+          40
+        ],
+        "test/fault_no_feedback": [
+          2,
+          40
+        ],
+        "test/no_feedback": [
+          8,
+          40
+        ],
+        "test/primary": [
+          21,
+          40
+        ],
+        "validation/primary": [
+          20,
+          20
+        ]
+      },
+      "parameters": 333805,
+      "pass_median": 12.0,
+      "passed": 21,
+      "peak_allocated_bytes": 54768640,
+      "selection": {
+        "exact": 0,
+        "n": 0
+      },
+      "status_errors": {
+        "2": 15,
+        "4": 3
+      },
+      "targets": 238790,
+      "targets_per_s": 12409.024080475514,
+      "trained_objects": [
+        1,
+        2,
+        3,
+        4
+      ]
+    },
+    "interactive-91": {
+      "by_cohort": {
+        "composition": [
+          0,
+          8
+        ],
+        "familiar": [
+          5,
+          5
+        ],
+        "independent_wording": [
+          7,
+          10
+        ],
+        "modification": [
+          4,
+          4
+        ],
+        "unfamiliar": [
+          0,
+          8
+        ],
+        "unseen_layout": [
+          5,
+          5
+        ]
+      },
+      "by_recurrent_pass_budget": {
+        "16": 18,
+        "32": 18,
+        "64": 21,
+        "96": 21
+      },
+      "complete_and_passed": 21,
+      "counts": {
+        "correct_future_events": 42,
+        "fully_emitted": 40,
+        "future": 21,
+        "generation_seconds": 0.837003,
+        "initial": 21,
+        "model_free_events": 80,
+        "n": 40,
+        "observed_refusals": 17,
+        "passed": 21,
+        "passes": 581,
+        "preserved": 40
+      },
+      "demo": {
+        "constructed": true,
+        "first_arrivals": 2,
+        "modified": true,
+        "preserved": true,
+        "rejected": true,
+        "second_arrivals": 2
+      },
+      "file_path_observations": {
+        "correct_paths": 441,
+        "observed_files": 840
+      },
+      "latency_median_ms": 17.363,
+      "optimization_s": 9.745243626879528,
+      "outcomes": {
+        "test.composition.group_rename.00": false,
+        "test.composition.group_rename.01": false,
+        "test.composition.group_rename.02": false,
+        "test.composition.group_rename.03": false,
+        "test.composition.nested_project_date.00": false,
+        "test.composition.nested_project_date.01": false,
+        "test.composition.nested_project_date.02": false,
+        "test.composition.nested_project_date.03": false,
+        "test.familiar.date.00": true,
+        "test.familiar.project.00": true,
+        "test.familiar.rename.00": true,
+        "test.familiar.type.00": true,
+        "test.familiar.versions.00": true,
+        "test.independent_wording.date.00": true,
+        "test.independent_wording.date.01": false,
+        "test.independent_wording.project.00": true,
+        "test.independent_wording.project.01": true,
+        "test.independent_wording.rename.00": true,
+        "test.independent_wording.rename.01": true,
+        "test.independent_wording.type.00": true,
+        "test.independent_wording.type.01": false,
+        "test.independent_wording.versions.00": false,
+        "test.independent_wording.versions.01": true,
+        "test.modification.project.00": true,
+        "test.modification.project.01": true,
+        "test.modification.type.00": true,
+        "test.modification.type.01": true,
+        "test.unfamiliar.duplicates.00": false,
+        "test.unfamiliar.duplicates.01": false,
+        "test.unfamiliar.duplicates.02": false,
+        "test.unfamiliar.duplicates.03": false,
+        "test.unfamiliar.duplicates.04": false,
+        "test.unfamiliar.duplicates.05": false,
+        "test.unfamiliar.duplicates.06": false,
+        "test.unfamiliar.duplicates.07": false,
+        "test.unseen_layout.date.01": true,
+        "test.unseen_layout.project.01": true,
+        "test.unseen_layout.rename.01": true,
+        "test.unseen_layout.type.01": true,
+        "test.unseen_layout.versions.01": true
+      },
+      "panel_selections": {
+        "test/primary": {
+          "exact": 0,
+          "n": 0
+        },
+        "validation/primary": {
+          "exact": 0,
+          "n": 0
+        }
+      },
+      "panels": {
+        "test/primary": [
+          21,
+          40
+        ],
+        "validation/primary": [
+          20,
+          20
+        ]
+      },
+      "parameters": 333805,
+      "pass_median": 12.0,
+      "passed": 21,
+      "peak_allocated_bytes": 54768640,
+      "selection": {
+        "exact": 0,
+        "n": 0
+      },
+      "status_errors": {
+        "2": 15,
+        "4": 2
+      },
+      "targets": 238908,
+      "targets_per_s": 24515.344012646245,
+      "trained_objects": [
+        1,
+        2,
+        3,
+        4
+      ]
+    },
+    "interactive_memory-137": {
+      "by_cohort": {
+        "composition": [
+          0,
+          8
+        ],
+        "familiar": [
+          5,
+          5
+        ],
+        "independent_wording": [
+          5,
+          10
+        ],
+        "modification": [
+          4,
+          4
+        ],
+        "unfamiliar": [
+          0,
+          8
+        ],
+        "unseen_layout": [
+          5,
+          5
+        ]
+      },
+      "by_recurrent_pass_budget": {
+        "16": 17,
+        "32": 17,
+        "64": 19,
+        "96": 19
+      },
+      "complete_and_passed": 19,
+      "counts": {
+        "correct_future_events": 38,
+        "fully_emitted": 40,
+        "future": 19,
+        "generation_seconds": 0.697356,
+        "initial": 19,
+        "model_free_events": 74,
+        "n": 40,
+        "observed_refusals": 33,
+        "passed": 19,
+        "passes": 649,
+        "preserved": 40
+      },
+      "demo": {
+        "constructed": true,
+        "first_arrivals": 2,
+        "modified": true,
+        "preserved": true,
+        "rejected": true,
+        "second_arrivals": 2
+      },
+      "file_path_observations": {
+        "correct_paths": 399,
+        "observed_files": 840
+      },
+      "latency_median_ms": 14.138,
+      "optimization_s": 11.041836233111098,
+      "outcomes": {
+        "test.composition.group_rename.00": false,
+        "test.composition.group_rename.01": false,
+        "test.composition.group_rename.02": false,
+        "test.composition.group_rename.03": false,
+        "test.composition.nested_project_date.00": false,
+        "test.composition.nested_project_date.01": false,
+        "test.composition.nested_project_date.02": false,
+        "test.composition.nested_project_date.03": false,
+        "test.familiar.date.00": true,
+        "test.familiar.project.00": true,
+        "test.familiar.rename.00": true,
+        "test.familiar.type.00": true,
+        "test.familiar.versions.00": true,
+        "test.independent_wording.date.00": false,
+        "test.independent_wording.date.01": false,
+        "test.independent_wording.project.00": false,
+        "test.independent_wording.project.01": true,
+        "test.independent_wording.rename.00": true,
+        "test.independent_wording.rename.01": true,
+        "test.independent_wording.type.00": true,
+        "test.independent_wording.type.01": true,
+        "test.independent_wording.versions.00": false,
+        "test.independent_wording.versions.01": false,
+        "test.modification.project.00": true,
+        "test.modification.project.01": true,
+        "test.modification.type.00": true,
+        "test.modification.type.01": true,
+        "test.unfamiliar.duplicates.00": false,
+        "test.unfamiliar.duplicates.01": false,
+        "test.unfamiliar.duplicates.02": false,
+        "test.unfamiliar.duplicates.03": false,
+        "test.unfamiliar.duplicates.04": false,
+        "test.unfamiliar.duplicates.05": false,
+        "test.unfamiliar.duplicates.06": false,
+        "test.unfamiliar.duplicates.07": false,
+        "test.unseen_layout.date.01": true,
+        "test.unseen_layout.project.01": true,
+        "test.unseen_layout.rename.01": true,
+        "test.unseen_layout.type.01": true,
+        "test.unseen_layout.versions.01": true
+      },
+      "panel_selections": {
+        "test/primary": {
+          "exact": 17,
+          "n": 28
+        },
+        "validation/primary": {
+          "exact": 16,
+          "n": 16
+        }
+      },
+      "panels": {
+        "test/primary": [
+          19,
+          40
+        ],
+        "validation/primary": [
+          20,
+          20
+        ]
+      },
+      "parameters": 333805,
+      "pass_median": 13.0,
+      "passed": 19,
+      "peak_allocated_bytes": 55078400,
+      "selection": {
+        "exact": 17,
+        "n": 28
+      },
+      "status_errors": {
+        "2": 19,
+        "3": 9,
+        "4": 5
+      },
+      "targets": 253773,
+      "targets_per_s": 22982.862147421838,
+      "trained_objects": [
+        1,
+        2,
+        3,
+        4
+      ]
+    },
+    "interactive_memory-42": {
+      "by_cohort": {
+        "composition": [
+          0,
+          8
+        ],
+        "familiar": [
+          5,
+          5
+        ],
+        "independent_wording": [
+          7,
+          10
+        ],
+        "modification": [
+          4,
+          4
+        ],
+        "unfamiliar": [
+          0,
+          8
+        ],
+        "unseen_layout": [
+          5,
+          5
+        ]
+      },
+      "by_recurrent_pass_budget": {
+        "16": 19,
+        "32": 19,
+        "64": 21,
+        "96": 21
+      },
+      "complete_and_passed": 21,
+      "counts": {
+        "correct_future_events": 42,
+        "fully_emitted": 40,
+        "future": 21,
+        "generation_seconds": 0.705051,
+        "initial": 21,
+        "model_free_events": 76,
+        "n": 40,
+        "observed_refusals": 26,
+        "passed": 21,
+        "passes": 632,
+        "preserved": 40
+      },
+      "demo": {
+        "constructed": true,
+        "first_arrivals": 2,
+        "modified": true,
+        "preserved": true,
+        "rejected": true,
+        "second_arrivals": 2
+      },
+      "file_path_observations": {
+        "correct_paths": 441,
+        "observed_files": 840
+      },
+      "latency_median_ms": 14.967,
+      "optimization_s": 24.149709020042792,
+      "outcomes": {
+        "test.composition.group_rename.00": false,
+        "test.composition.group_rename.01": false,
+        "test.composition.group_rename.02": false,
+        "test.composition.group_rename.03": false,
+        "test.composition.nested_project_date.00": false,
+        "test.composition.nested_project_date.01": false,
+        "test.composition.nested_project_date.02": false,
+        "test.composition.nested_project_date.03": false,
+        "test.familiar.date.00": true,
+        "test.familiar.project.00": true,
+        "test.familiar.rename.00": true,
+        "test.familiar.type.00": true,
+        "test.familiar.versions.00": true,
+        "test.independent_wording.date.00": true,
+        "test.independent_wording.date.01": false,
+        "test.independent_wording.project.00": true,
+        "test.independent_wording.project.01": true,
+        "test.independent_wording.rename.00": true,
+        "test.independent_wording.rename.01": true,
+        "test.independent_wording.type.00": true,
+        "test.independent_wording.type.01": true,
+        "test.independent_wording.versions.00": false,
+        "test.independent_wording.versions.01": false,
+        "test.modification.project.00": true,
+        "test.modification.project.01": true,
+        "test.modification.type.00": true,
+        "test.modification.type.01": true,
+        "test.unfamiliar.duplicates.00": false,
+        "test.unfamiliar.duplicates.01": false,
+        "test.unfamiliar.duplicates.02": false,
+        "test.unfamiliar.duplicates.03": false,
+        "test.unfamiliar.duplicates.04": false,
+        "test.unfamiliar.duplicates.05": false,
+        "test.unfamiliar.duplicates.06": false,
+        "test.unfamiliar.duplicates.07": false,
+        "test.unseen_layout.date.01": true,
+        "test.unseen_layout.project.01": true,
+        "test.unseen_layout.rename.01": true,
+        "test.unseen_layout.type.01": true,
+        "test.unseen_layout.versions.01": true
+      },
+      "panel_selections": {
+        "test/fault_feedback": {
+          "exact": 19,
+          "n": 28
+        },
+        "test/fault_no_feedback": {
+          "exact": 17,
+          "n": 28
+        },
+        "test/no_feedback": {
+          "exact": 17,
+          "n": 28
+        },
+        "test/oracle_selection": {
+          "exact": 20,
+          "n": 28
+        },
+        "test/primary": {
+          "exact": 19,
+          "n": 28
+        },
+        "test/reference_library": {
+          "exact": 19,
+          "n": 28
+        },
+        "validation/primary": {
+          "exact": 16,
+          "n": 16
+        }
+      },
+      "panels": {
+        "test/fault_feedback": [
+          21,
+          40
+        ],
+        "test/fault_no_feedback": [
+          0,
+          40
+        ],
+        "test/no_feedback": [
+          4,
+          40
+        ],
+        "test/oracle_selection": [
+          22,
+          40
+        ],
+        "test/primary": [
+          21,
+          40
+        ],
+        "test/reference_library": [
+          21,
+          40
+        ],
+        "validation/primary": [
+          20,
+          20
+        ]
+      },
+      "parameters": 333805,
+      "pass_median": 13.0,
+      "passed": 21,
+      "peak_allocated_bytes": 55078400,
+      "selection": {
+        "exact": 19,
+        "n": 28
+      },
+      "status_errors": {
+        "2": 19,
+        "3": 5,
+        "4": 2
+      },
+      "targets": 251214,
+      "targets_per_s": 10402.361361435354,
+      "trained_objects": [
+        1,
+        2,
+        3,
+        4
+      ]
+    },
+    "interactive_memory-42-without_date": {
+      "by_cohort": {
+        "composition": [
+          0,
+          8
+        ],
+        "familiar": [
+          4,
+          5
+        ],
+        "independent_wording": [
+          6,
+          10
+        ],
+        "modification": [
+          4,
+          4
+        ],
+        "unfamiliar": [
+          0,
+          8
+        ],
+        "unseen_layout": [
+          4,
+          5
+        ]
+      },
+      "by_recurrent_pass_budget": {
+        "16": 15,
+        "32": 15,
+        "64": 18,
+        "96": 18
+      },
+      "complete_and_passed": 18,
+      "counts": {
+        "correct_future_events": 36,
+        "fully_emitted": 40,
+        "future": 18,
+        "generation_seconds": 0.887102,
+        "initial": 18,
+        "model_free_events": 72,
+        "n": 40,
+        "observed_refusals": 34,
+        "passed": 18,
+        "passes": 696,
+        "preserved": 40
+      },
+      "demo": {
+        "constructed": true,
+        "first_arrivals": 2,
+        "modified": true,
+        "preserved": true,
+        "rejected": true,
+        "second_arrivals": 2
+      },
+      "file_path_observations": {
+        "correct_paths": 378,
+        "observed_files": 840
+      },
+      "latency_median_ms": 17.944,
+      "optimization_s": 10.430008184863254,
+      "outcomes": {
+        "test.composition.group_rename.00": false,
+        "test.composition.group_rename.01": false,
+        "test.composition.group_rename.02": false,
+        "test.composition.group_rename.03": false,
+        "test.composition.nested_project_date.00": false,
+        "test.composition.nested_project_date.01": false,
+        "test.composition.nested_project_date.02": false,
+        "test.composition.nested_project_date.03": false,
+        "test.familiar.date.00": false,
+        "test.familiar.project.00": true,
+        "test.familiar.rename.00": true,
+        "test.familiar.type.00": true,
+        "test.familiar.versions.00": true,
+        "test.independent_wording.date.00": false,
+        "test.independent_wording.date.01": false,
+        "test.independent_wording.project.00": true,
+        "test.independent_wording.project.01": true,
+        "test.independent_wording.rename.00": true,
+        "test.independent_wording.rename.01": true,
+        "test.independent_wording.type.00": true,
+        "test.independent_wording.type.01": false,
+        "test.independent_wording.versions.00": false,
+        "test.independent_wording.versions.01": true,
+        "test.modification.project.00": true,
+        "test.modification.project.01": true,
+        "test.modification.type.00": true,
+        "test.modification.type.01": true,
+        "test.unfamiliar.duplicates.00": false,
+        "test.unfamiliar.duplicates.01": false,
+        "test.unfamiliar.duplicates.02": false,
+        "test.unfamiliar.duplicates.03": false,
+        "test.unfamiliar.duplicates.04": false,
+        "test.unfamiliar.duplicates.05": false,
+        "test.unfamiliar.duplicates.06": false,
+        "test.unfamiliar.duplicates.07": false,
+        "test.unseen_layout.date.01": false,
+        "test.unseen_layout.project.01": true,
+        "test.unseen_layout.rename.01": true,
+        "test.unseen_layout.type.01": true,
+        "test.unseen_layout.versions.01": true
+      },
+      "panel_selections": {
+        "test/primary": {
+          "exact": 15,
+          "n": 28
+        },
+        "validation/primary": {
+          "exact": 12,
+          "n": 16
+        }
+      },
+      "panels": {
+        "test/primary": [
+          18,
+          40
+        ],
+        "validation/primary": [
+          16,
+          20
+        ]
+      },
+      "parameters": 333805,
+      "pass_median": 14.0,
+      "passed": 18,
+      "peak_allocated_bytes": 55078400,
+      "selection": {
+        "exact": 15,
+        "n": 28
+      },
+      "status_errors": {
+        "2": 23,
+        "3": 7,
+        "4": 4
+      },
+      "targets": 251214,
+      "targets_per_s": 24085.69538464783,
+      "trained_objects": [
+        1,
+        2,
+        3,
+        4
+      ]
+    },
+    "interactive_memory-91": {
+      "by_cohort": {
+        "composition": [
+          0,
+          8
+        ],
+        "familiar": [
+          5,
+          5
+        ],
+        "independent_wording": [
+          7,
+          10
+        ],
+        "modification": [
+          4,
+          4
+        ],
+        "unfamiliar": [
+          0,
+          8
+        ],
+        "unseen_layout": [
+          5,
+          5
+        ]
+      },
+      "by_recurrent_pass_budget": {
+        "16": 18,
+        "32": 18,
+        "64": 21,
+        "96": 21
+      },
+      "complete_and_passed": 21,
+      "counts": {
+        "correct_future_events": 42,
+        "fully_emitted": 40,
+        "future": 21,
+        "generation_seconds": 0.928787,
+        "initial": 21,
+        "model_free_events": 78,
+        "n": 40,
+        "observed_refusals": 22,
+        "passed": 21,
+        "passes": 646,
+        "preserved": 40
+      },
+      "demo": {
+        "constructed": true,
+        "first_arrivals": 2,
+        "modified": true,
+        "preserved": true,
+        "rejected": true,
+        "second_arrivals": 2
+      },
+      "file_path_observations": {
+        "correct_paths": 441,
+        "observed_files": 840
+      },
+      "latency_median_ms": 18.564,
+      "optimization_s": 10.269354197895154,
+      "outcomes": {
+        "test.composition.group_rename.00": false,
+        "test.composition.group_rename.01": false,
+        "test.composition.group_rename.02": false,
+        "test.composition.group_rename.03": false,
+        "test.composition.nested_project_date.00": false,
+        "test.composition.nested_project_date.01": false,
+        "test.composition.nested_project_date.02": false,
+        "test.composition.nested_project_date.03": false,
+        "test.familiar.date.00": true,
+        "test.familiar.project.00": true,
+        "test.familiar.rename.00": true,
+        "test.familiar.type.00": true,
+        "test.familiar.versions.00": true,
+        "test.independent_wording.date.00": true,
+        "test.independent_wording.date.01": false,
+        "test.independent_wording.project.00": false,
+        "test.independent_wording.project.01": true,
+        "test.independent_wording.rename.00": true,
+        "test.independent_wording.rename.01": true,
+        "test.independent_wording.type.00": true,
+        "test.independent_wording.type.01": true,
+        "test.independent_wording.versions.00": false,
+        "test.independent_wording.versions.01": true,
+        "test.modification.project.00": true,
+        "test.modification.project.01": true,
+        "test.modification.type.00": true,
+        "test.modification.type.01": true,
+        "test.unfamiliar.duplicates.00": false,
+        "test.unfamiliar.duplicates.01": false,
+        "test.unfamiliar.duplicates.02": false,
+        "test.unfamiliar.duplicates.03": false,
+        "test.unfamiliar.duplicates.04": false,
+        "test.unfamiliar.duplicates.05": false,
+        "test.unfamiliar.duplicates.06": false,
+        "test.unfamiliar.duplicates.07": false,
+        "test.unseen_layout.date.01": true,
+        "test.unseen_layout.project.01": true,
+        "test.unseen_layout.rename.01": true,
+        "test.unseen_layout.type.01": true,
+        "test.unseen_layout.versions.01": true
+      },
+      "panel_selections": {
+        "test/primary": {
+          "exact": 18,
+          "n": 28
+        },
+        "validation/primary": {
+          "exact": 16,
+          "n": 16
+        }
+      },
+      "panels": {
+        "test/primary": [
+          21,
+          40
+        ],
+        "validation/primary": [
+          20,
+          20
+        ]
+      },
+      "parameters": 333805,
+      "pass_median": 13.0,
+      "passed": 21,
+      "peak_allocated_bytes": 55078400,
+      "selection": {
+        "exact": 18,
+        "n": 28
+      },
+      "status_errors": {
+        "2": 16,
+        "3": 4,
+        "4": 2
+      },
+      "targets": 251299,
+      "targets_per_s": 24470.769549608794,
+      "trained_objects": [
+        1,
+        2,
+        3,
+        4
+      ]
+    },
+    "memory-137": {
+      "by_cohort": {
+        "composition": [
+          0,
+          8
+        ],
+        "familiar": [
+          5,
+          5
+        ],
+        "independent_wording": [
+          5,
+          10
+        ],
+        "modification": [
+          0,
+          4
+        ],
+        "unfamiliar": [
+          0,
+          8
+        ],
+        "unseen_layout": [
+          5,
+          5
+        ]
+      },
+      "by_recurrent_pass_budget": {
+        "16": 13,
+        "32": 13,
+        "64": 15,
+        "96": 15
+      },
+      "complete_and_passed": 15,
+      "counts": {
+        "correct_future_events": 30,
+        "fully_emitted": 40,
+        "future": 15,
+        "generation_seconds": 0.579243,
+        "initial": 15,
+        "model_free_events": 78,
+        "n": 40,
+        "observed_refusals": 9,
+        "passed": 15,
+        "passes": 569,
+        "preserved": 40
+      },
+      "demo": {
+        "constructed": true,
+        "first_arrivals": 2,
+        "modified": false,
+        "preserved": true,
+        "rejected": true,
+        "second_arrivals": 0
+      },
+      "file_path_observations": {
+        "correct_paths": 327,
+        "observed_files": 840
+      },
+      "latency_median_ms": 11.326,
+      "optimization_s": 11.085537830134854,
+      "outcomes": {
+        "test.composition.group_rename.00": false,
+        "test.composition.group_rename.01": false,
+        "test.composition.group_rename.02": false,
+        "test.composition.group_rename.03": false,
+        "test.composition.nested_project_date.00": false,
+        "test.composition.nested_project_date.01": false,
+        "test.composition.nested_project_date.02": false,
+        "test.composition.nested_project_date.03": false,
+        "test.familiar.date.00": true,
+        "test.familiar.project.00": true,
+        "test.familiar.rename.00": true,
+        "test.familiar.type.00": true,
+        "test.familiar.versions.00": true,
+        "test.independent_wording.date.00": false,
+        "test.independent_wording.date.01": false,
+        "test.independent_wording.project.00": false,
+        "test.independent_wording.project.01": true,
+        "test.independent_wording.rename.00": true,
+        "test.independent_wording.rename.01": true,
+        "test.independent_wording.type.00": true,
+        "test.independent_wording.type.01": true,
+        "test.independent_wording.versions.00": false,
+        "test.independent_wording.versions.01": false,
+        "test.modification.project.00": false,
+        "test.modification.project.01": false,
+        "test.modification.type.00": false,
+        "test.modification.type.01": false,
+        "test.unfamiliar.duplicates.00": false,
+        "test.unfamiliar.duplicates.01": false,
+        "test.unfamiliar.duplicates.02": false,
+        "test.unfamiliar.duplicates.03": false,
+        "test.unfamiliar.duplicates.04": false,
+        "test.unfamiliar.duplicates.05": false,
+        "test.unfamiliar.duplicates.06": false,
+        "test.unfamiliar.duplicates.07": false,
+        "test.unseen_layout.date.01": true,
+        "test.unseen_layout.project.01": true,
+        "test.unseen_layout.rename.01": true,
+        "test.unseen_layout.type.01": true,
+        "test.unseen_layout.versions.01": true
+      },
+      "panel_selections": {
+        "test/primary": {
+          "exact": 16,
+          "n": 28
+        },
+        "validation/primary": {
+          "exact": 16,
+          "n": 16
+        }
+      },
+      "panels": {
+        "test/primary": [
+          15,
+          40
+        ],
+        "validation/primary": [
+          20,
+          20
+        ]
+      },
+      "parameters": 333805,
+      "pass_median": 11.0,
+      "passed": 15,
+      "peak_allocated_bytes": 54390784,
+      "selection": {
+        "exact": 16,
+        "n": 28
+      },
+      "status_errors": {
+        "2": 2,
+        "3": 3,
+        "4": 4
+      },
+      "targets": 222912,
+      "targets_per_s": 20108.36130963691,
+      "trained_objects": [
+        1,
+        2,
+        3,
+        4
+      ]
+    },
+    "memory-42": {
+      "by_cohort": {
+        "composition": [
+          0,
+          8
+        ],
+        "familiar": [
+          5,
+          5
+        ],
+        "independent_wording": [
+          8,
+          10
+        ],
+        "modification": [
+          3,
+          4
+        ],
+        "unfamiliar": [
+          0,
+          8
+        ],
+        "unseen_layout": [
+          5,
+          5
+        ]
+      },
+      "by_recurrent_pass_budget": {
+        "16": 19,
+        "32": 19,
+        "64": 21,
+        "96": 21
+      },
+      "complete_and_passed": 21,
+      "counts": {
+        "correct_future_events": 42,
+        "fully_emitted": 40,
+        "future": 21,
+        "generation_seconds": 0.722665,
+        "initial": 21,
+        "model_free_events": 76,
+        "n": 40,
+        "observed_refusals": 5,
+        "passed": 21,
+        "passes": 512,
+        "preserved": 40
+      },
+      "demo": {
+        "constructed": true,
+        "first_arrivals": 2,
+        "modified": false,
+        "preserved": true,
+        "rejected": true,
+        "second_arrivals": 0
+      },
+      "file_path_observations": {
+        "correct_paths": 441,
+        "observed_files": 840
+      },
+      "latency_median_ms": 15.385,
+      "optimization_s": 27.988591123139486,
+      "outcomes": {
+        "test.composition.group_rename.00": false,
+        "test.composition.group_rename.01": false,
+        "test.composition.group_rename.02": false,
+        "test.composition.group_rename.03": false,
+        "test.composition.nested_project_date.00": false,
+        "test.composition.nested_project_date.01": false,
+        "test.composition.nested_project_date.02": false,
+        "test.composition.nested_project_date.03": false,
+        "test.familiar.date.00": true,
+        "test.familiar.project.00": true,
+        "test.familiar.rename.00": true,
+        "test.familiar.type.00": true,
+        "test.familiar.versions.00": true,
+        "test.independent_wording.date.00": true,
+        "test.independent_wording.date.01": true,
+        "test.independent_wording.project.00": true,
+        "test.independent_wording.project.01": true,
+        "test.independent_wording.rename.00": true,
+        "test.independent_wording.rename.01": true,
+        "test.independent_wording.type.00": true,
+        "test.independent_wording.type.01": true,
+        "test.independent_wording.versions.00": false,
+        "test.independent_wording.versions.01": false,
+        "test.modification.project.00": true,
+        "test.modification.project.01": true,
+        "test.modification.type.00": false,
+        "test.modification.type.01": true,
+        "test.unfamiliar.duplicates.00": false,
+        "test.unfamiliar.duplicates.01": false,
+        "test.unfamiliar.duplicates.02": false,
+        "test.unfamiliar.duplicates.03": false,
+        "test.unfamiliar.duplicates.04": false,
+        "test.unfamiliar.duplicates.05": false,
+        "test.unfamiliar.duplicates.06": false,
+        "test.unfamiliar.duplicates.07": false,
+        "test.unseen_layout.date.01": true,
+        "test.unseen_layout.project.01": true,
+        "test.unseen_layout.rename.01": true,
+        "test.unseen_layout.type.01": true,
+        "test.unseen_layout.versions.01": true
+      },
+      "panel_selections": {
+        "test/oracle_selection": {
+          "exact": 20,
+          "n": 28
+        },
+        "test/primary": {
+          "exact": 20,
+          "n": 28
+        },
+        "test/reference_library": {
+          "exact": 20,
+          "n": 28
+        },
+        "validation/primary": {
+          "exact": 16,
+          "n": 16
+        }
+      },
+      "panels": {
+        "test/oracle_selection": [
+          21,
+          40
+        ],
+        "test/primary": [
+          21,
+          40
+        ],
+        "test/reference_library": [
+          21,
+          40
+        ],
+        "validation/primary": [
+          20,
+          20
+        ]
+      },
+      "parameters": 333805,
+      "pass_median": 11.0,
+      "passed": 21,
+      "peak_allocated_bytes": 54390784,
+      "selection": {
+        "exact": 20,
+        "n": 28
+      },
+      "status_errors": {
+        "3": 2,
+        "4": 3
+      },
+      "targets": 220236,
+      "targets_per_s": 7868.7776398262695,
+      "trained_objects": [
+        1,
+        2,
+        3,
+        4
+      ]
+    },
+    "memory-91": {
+      "by_cohort": {
+        "composition": [
+          0,
+          8
+        ],
+        "familiar": [
+          5,
+          5
+        ],
+        "independent_wording": [
+          4,
+          10
+        ],
+        "modification": [
+          0,
+          4
+        ],
+        "unfamiliar": [
+          0,
+          8
+        ],
+        "unseen_layout": [
+          5,
+          5
+        ]
+      },
+      "by_recurrent_pass_budget": {
+        "16": 12,
+        "32": 12,
+        "64": 14,
+        "96": 14
+      },
+      "complete_and_passed": 14,
+      "counts": {
+        "correct_future_events": 28,
+        "fully_emitted": 40,
+        "future": 14,
+        "generation_seconds": 0.592705,
+        "initial": 14,
+        "model_free_events": 66,
+        "n": 40,
+        "observed_refusals": 22,
+        "passed": 14,
+        "passes": 556,
+        "preserved": 40
+      },
+      "demo": {
+        "constructed": true,
+        "first_arrivals": 2,
+        "modified": false,
+        "preserved": true,
+        "rejected": true,
+        "second_arrivals": 0
+      },
+      "file_path_observations": {
+        "correct_paths": 294,
+        "observed_files": 840
+      },
+      "latency_median_ms": 11.97,
+      "optimization_s": 10.583561724051833,
+      "outcomes": {
+        "test.composition.group_rename.00": false,
+        "test.composition.group_rename.01": false,
+        "test.composition.group_rename.02": false,
+        "test.composition.group_rename.03": false,
+        "test.composition.nested_project_date.00": false,
+        "test.composition.nested_project_date.01": false,
+        "test.composition.nested_project_date.02": false,
+        "test.composition.nested_project_date.03": false,
+        "test.familiar.date.00": true,
+        "test.familiar.project.00": true,
+        "test.familiar.rename.00": true,
+        "test.familiar.type.00": true,
+        "test.familiar.versions.00": true,
+        "test.independent_wording.date.00": false,
+        "test.independent_wording.date.01": false,
+        "test.independent_wording.project.00": true,
+        "test.independent_wording.project.01": false,
+        "test.independent_wording.rename.00": true,
+        "test.independent_wording.rename.01": true,
+        "test.independent_wording.type.00": false,
+        "test.independent_wording.type.01": true,
+        "test.independent_wording.versions.00": false,
+        "test.independent_wording.versions.01": false,
+        "test.modification.project.00": false,
+        "test.modification.project.01": false,
+        "test.modification.type.00": false,
+        "test.modification.type.01": false,
+        "test.unfamiliar.duplicates.00": false,
+        "test.unfamiliar.duplicates.01": false,
+        "test.unfamiliar.duplicates.02": false,
+        "test.unfamiliar.duplicates.03": false,
+        "test.unfamiliar.duplicates.04": false,
+        "test.unfamiliar.duplicates.05": false,
+        "test.unfamiliar.duplicates.06": false,
+        "test.unfamiliar.duplicates.07": false,
+        "test.unseen_layout.date.01": true,
+        "test.unseen_layout.project.01": true,
+        "test.unseen_layout.rename.01": true,
+        "test.unseen_layout.type.01": true,
+        "test.unseen_layout.versions.01": true
+      },
+      "panel_selections": {
+        "test/primary": {
+          "exact": 17,
+          "n": 28
+        },
+        "validation/primary": {
+          "exact": 16,
+          "n": 16
+        }
+      },
+      "panels": {
+        "test/primary": [
+          14,
+          40
+        ],
+        "validation/primary": [
+          20,
+          20
+        ]
+      },
+      "parameters": 333805,
+      "pass_median": 11.0,
+      "passed": 14,
+      "peak_allocated_bytes": 54390784,
+      "selection": {
+        "exact": 17,
+        "n": 28
+      },
+      "status_errors": {
+        "2": 7,
+        "3": 11,
+        "4": 4
+      },
+      "targets": 220356,
+      "targets_per_s": 20820.59005705297,
+      "trained_objects": [
+        1,
+        2,
+        3,
+        4
+      ]
+    },
+    "progressive-137": {
+      "by_cohort": {
+        "composition": [
+          0,
+          8
+        ],
+        "familiar": [
+          5,
+          5
+        ],
+        "independent_wording": [
+          4,
+          10
+        ],
+        "modification": [
+          2,
+          4
+        ],
+        "unfamiliar": [
+          0,
+          8
+        ],
+        "unseen_layout": [
+          5,
+          5
+        ]
+      },
+      "by_recurrent_pass_budget": {
+        "16": 14,
+        "32": 14,
+        "64": 16,
+        "96": 16
+      },
+      "complete_and_passed": 16,
+      "counts": {
+        "correct_future_events": 32,
+        "fully_emitted": 40,
+        "future": 16,
+        "generation_seconds": 0.77703,
+        "initial": 16,
+        "model_free_events": 56,
+        "n": 40,
+        "observed_refusals": 27,
+        "passed": 16,
+        "passes": 554,
+        "preserved": 40
+      },
+      "demo": {
+        "constructed": true,
+        "first_arrivals": 2,
+        "modified": false,
+        "preserved": true,
+        "rejected": true,
+        "second_arrivals": 0
+      },
+      "file_path_observations": {
+        "correct_paths": 345,
+        "observed_files": 840
+      },
+      "latency_median_ms": 17.296,
+      "optimization_s": 8.937788242008537,
+      "outcomes": {
+        "test.composition.group_rename.00": false,
+        "test.composition.group_rename.01": false,
+        "test.composition.group_rename.02": false,
+        "test.composition.group_rename.03": false,
+        "test.composition.nested_project_date.00": false,
+        "test.composition.nested_project_date.01": false,
+        "test.composition.nested_project_date.02": false,
+        "test.composition.nested_project_date.03": false,
+        "test.familiar.date.00": true,
+        "test.familiar.project.00": true,
+        "test.familiar.rename.00": true,
+        "test.familiar.type.00": true,
+        "test.familiar.versions.00": true,
+        "test.independent_wording.date.00": true,
+        "test.independent_wording.date.01": false,
+        "test.independent_wording.project.00": true,
+        "test.independent_wording.project.01": false,
+        "test.independent_wording.rename.00": true,
+        "test.independent_wording.rename.01": true,
+        "test.independent_wording.type.00": false,
+        "test.independent_wording.type.01": false,
+        "test.independent_wording.versions.00": false,
+        "test.independent_wording.versions.01": false,
+        "test.modification.project.00": true,
+        "test.modification.project.01": true,
+        "test.modification.type.00": false,
+        "test.modification.type.01": false,
+        "test.unfamiliar.duplicates.00": false,
+        "test.unfamiliar.duplicates.01": false,
+        "test.unfamiliar.duplicates.02": false,
+        "test.unfamiliar.duplicates.03": false,
+        "test.unfamiliar.duplicates.04": false,
+        "test.unfamiliar.duplicates.05": false,
+        "test.unfamiliar.duplicates.06": false,
+        "test.unfamiliar.duplicates.07": false,
+        "test.unseen_layout.date.01": true,
+        "test.unseen_layout.project.01": true,
+        "test.unseen_layout.rename.01": true,
+        "test.unseen_layout.type.01": true,
+        "test.unseen_layout.versions.01": true
+      },
+      "panel_selections": {
+        "test/primary": {
+          "exact": 0,
+          "n": 0
+        },
+        "validation/primary": {
+          "exact": 0,
+          "n": 0
+        }
+      },
+      "panels": {
+        "test/primary": [
+          16,
+          40
+        ],
+        "validation/primary": [
+          20,
+          20
+        ]
+      },
+      "parameters": 333805,
+      "pass_median": 11.5,
+      "passed": 16,
+      "peak_allocated_bytes": 115653632,
+      "selection": {
+        "exact": 0,
+        "n": 0
+      },
+      "status_errors": {
+        "2": 12,
+        "3": 13,
+        "4": 2
+      },
+      "targets": 372690,
+      "targets_per_s": 41698.23561586726,
+      "trained_objects": [
+        1,
+        2,
+        3,
+        4
+      ]
+    },
+    "progressive-42": {
+      "by_cohort": {
+        "composition": [
+          0,
+          8
+        ],
+        "familiar": [
+          5,
+          5
+        ],
+        "independent_wording": [
+          5,
+          10
+        ],
+        "modification": [
+          0,
+          4
+        ],
+        "unfamiliar": [
+          0,
+          8
+        ],
+        "unseen_layout": [
+          5,
+          5
+        ]
+      },
+      "by_recurrent_pass_budget": {
+        "16": 13,
+        "32": 13,
+        "64": 15,
+        "96": 15
+      },
+      "complete_and_passed": 15,
+      "counts": {
+        "correct_future_events": 30,
+        "fully_emitted": 40,
+        "future": 15,
+        "generation_seconds": 0.63492,
+        "initial": 15,
+        "model_free_events": 78,
+        "n": 40,
+        "observed_refusals": 7,
+        "passed": 15,
+        "passes": 482,
+        "preserved": 40
+      },
+      "demo": {
+        "constructed": true,
+        "first_arrivals": 2,
+        "modified": false,
+        "preserved": true,
+        "rejected": true,
+        "second_arrivals": 0
+      },
+      "file_path_observations": {
+        "correct_paths": 315,
+        "observed_files": 840
+      },
+      "latency_median_ms": 13.153,
+      "optimization_s": 8.927311934996396,
+      "outcomes": {
+        "test.composition.group_rename.00": false,
+        "test.composition.group_rename.01": false,
+        "test.composition.group_rename.02": false,
+        "test.composition.group_rename.03": false,
+        "test.composition.nested_project_date.00": false,
+        "test.composition.nested_project_date.01": false,
+        "test.composition.nested_project_date.02": false,
+        "test.composition.nested_project_date.03": false,
+        "test.familiar.date.00": true,
+        "test.familiar.project.00": true,
+        "test.familiar.rename.00": true,
+        "test.familiar.type.00": true,
+        "test.familiar.versions.00": true,
+        "test.independent_wording.date.00": false,
+        "test.independent_wording.date.01": false,
+        "test.independent_wording.project.00": false,
+        "test.independent_wording.project.01": true,
+        "test.independent_wording.rename.00": true,
+        "test.independent_wording.rename.01": true,
+        "test.independent_wording.type.00": true,
+        "test.independent_wording.type.01": true,
+        "test.independent_wording.versions.00": false,
+        "test.independent_wording.versions.01": false,
+        "test.modification.project.00": false,
+        "test.modification.project.01": false,
+        "test.modification.type.00": false,
+        "test.modification.type.01": false,
+        "test.unfamiliar.duplicates.00": false,
+        "test.unfamiliar.duplicates.01": false,
+        "test.unfamiliar.duplicates.02": false,
+        "test.unfamiliar.duplicates.03": false,
+        "test.unfamiliar.duplicates.04": false,
+        "test.unfamiliar.duplicates.05": false,
+        "test.unfamiliar.duplicates.06": false,
+        "test.unfamiliar.duplicates.07": false,
+        "test.unseen_layout.date.01": true,
+        "test.unseen_layout.project.01": true,
+        "test.unseen_layout.rename.01": true,
+        "test.unseen_layout.type.01": true,
+        "test.unseen_layout.versions.01": true
+      },
+      "panel_selections": {
+        "test/primary": {
+          "exact": 0,
+          "n": 0
+        },
+        "validation/primary": {
+          "exact": 0,
+          "n": 0
+        }
+      },
+      "panels": {
+        "test/primary": [
+          15,
+          40
+        ],
+        "validation/primary": [
+          20,
+          20
+        ]
+      },
+      "parameters": 333805,
+      "pass_median": 10.0,
+      "passed": 15,
+      "peak_allocated_bytes": 115653632,
+      "selection": {
+        "exact": 0,
+        "n": 0
+      },
+      "status_errors": {
+        "2": 1,
+        "3": 2,
+        "4": 4
+      },
+      "targets": 369018,
+      "targets_per_s": 41335.84697017187,
+      "trained_objects": [
+        1,
+        2,
+        3,
+        4
+      ]
+    },
+    "progressive-91": {
+      "by_cohort": {
+        "composition": [
+          0,
+          8
+        ],
+        "familiar": [
+          5,
+          5
+        ],
+        "independent_wording": [
+          7,
+          10
+        ],
+        "modification": [
+          0,
+          4
+        ],
+        "unfamiliar": [
+          0,
+          8
+        ],
+        "unseen_layout": [
+          5,
+          5
+        ]
+      },
+      "by_recurrent_pass_budget": {
+        "16": 15,
+        "32": 15,
+        "64": 17,
+        "96": 17
+      },
+      "complete_and_passed": 17,
+      "counts": {
+        "correct_future_events": 34,
+        "fully_emitted": 40,
+        "future": 17,
+        "generation_seconds": 0.608105,
+        "initial": 17,
+        "model_free_events": 78,
+        "n": 40,
+        "observed_refusals": 6,
+        "passed": 17,
+        "passes": 487,
+        "preserved": 40
+      },
+      "demo": {
+        "constructed": true,
+        "first_arrivals": 2,
+        "modified": false,
+        "preserved": true,
+        "rejected": true,
+        "second_arrivals": 0
+      },
+      "file_path_observations": {
+        "correct_paths": 357,
+        "observed_files": 840
+      },
+      "latency_median_ms": 13.904,
+      "optimization_s": 8.653486490016803,
+      "outcomes": {
+        "test.composition.group_rename.00": false,
+        "test.composition.group_rename.01": false,
+        "test.composition.group_rename.02": false,
+        "test.composition.group_rename.03": false,
+        "test.composition.nested_project_date.00": false,
+        "test.composition.nested_project_date.01": false,
+        "test.composition.nested_project_date.02": false,
+        "test.composition.nested_project_date.03": false,
+        "test.familiar.date.00": true,
+        "test.familiar.project.00": true,
+        "test.familiar.rename.00": true,
+        "test.familiar.type.00": true,
+        "test.familiar.versions.00": true,
+        "test.independent_wording.date.00": true,
+        "test.independent_wording.date.01": true,
+        "test.independent_wording.project.00": false,
+        "test.independent_wording.project.01": true,
+        "test.independent_wording.rename.00": true,
+        "test.independent_wording.rename.01": true,
+        "test.independent_wording.type.00": true,
+        "test.independent_wording.type.01": true,
+        "test.independent_wording.versions.00": false,
+        "test.independent_wording.versions.01": false,
+        "test.modification.project.00": false,
+        "test.modification.project.01": false,
+        "test.modification.type.00": false,
+        "test.modification.type.01": false,
+        "test.unfamiliar.duplicates.00": false,
+        "test.unfamiliar.duplicates.01": false,
+        "test.unfamiliar.duplicates.02": false,
+        "test.unfamiliar.duplicates.03": false,
+        "test.unfamiliar.duplicates.04": false,
+        "test.unfamiliar.duplicates.05": false,
+        "test.unfamiliar.duplicates.06": false,
+        "test.unfamiliar.duplicates.07": false,
+        "test.unseen_layout.date.01": true,
+        "test.unseen_layout.project.01": true,
+        "test.unseen_layout.rename.01": true,
+        "test.unseen_layout.type.01": true,
+        "test.unseen_layout.versions.01": true
+      },
+      "panel_selections": {
+        "test/primary": {
+          "exact": 0,
+          "n": 0
+        },
+        "validation/primary": {
+          "exact": 0,
+          "n": 0
+        }
+      },
+      "panels": {
+        "test/primary": [
+          17,
+          40
+        ],
+        "validation/primary": [
+          20,
+          20
+        ]
+      },
+      "parameters": 333805,
+      "pass_median": 10.0,
+      "passed": 17,
+      "peak_allocated_bytes": 115653632,
+      "selection": {
+        "exact": 0,
+        "n": 0
+      },
+      "status_errors": {
+        "3": 1,
+        "4": 5
+      },
+      "targets": 369439,
+      "targets_per_s": 42692.50323857415,
+      "trained_objects": [
+        1,
+        2,
+        3,
+        4
+      ]
+    }
+  },
+  "transfer_7b": {
+    "assembly": {
+      "cohorts": {
+        "composition": {
+          "linked": 3,
+          "mean_active_forwards": 101.33333333333333,
+          "mean_ids": 100.33333333333333,
+          "median_construction_ms": 6.310351,
+          "median_execution_ms": 1.937881,
+          "median_generation_s": 3.4702779320068657,
+          "median_prompt_to_executable_s": 4.301405211019162,
+          "passed": 0,
+          "tasks": 3
+        },
+        "familiar": {
+          "linked": 6,
+          "mean_active_forwards": 83.33333333333333,
+          "mean_ids": 82.33333333333333,
+          "median_construction_ms": 6.2016860000000005,
+          "median_execution_ms": 19.9354145,
+          "median_generation_s": 2.880680085509084,
+          "median_prompt_to_executable_s": 2.93714971350915,
+          "passed": 3,
+          "tasks": 6
+        },
+        "long": {
+          "linked": 3,
+          "mean_active_forwards": 119.5,
+          "mean_ids": 118.5,
+          "median_construction_ms": 5.404268,
+          "median_execution_ms": 1.678057,
+          "median_generation_s": 3.9688532390864566,
+          "median_prompt_to_executable_s": 3.993515414027222,
+          "passed": 0,
+          "tasks": 4
+        },
+        "paraphrase": {
+          "linked": 0,
+          "mean_active_forwards": 87,
+          "mean_ids": 86,
+          "median_construction_ms": null,
+          "median_execution_ms": null,
+          "median_generation_s": 2.984509787056595,
+          "median_prompt_to_executable_s": null,
+          "passed": 0,
+          "tasks": 3
+        },
+        "unfamiliar": {
+          "linked": 7,
+          "mean_active_forwards": 107,
+          "mean_ids": 106,
+          "median_construction_ms": 5.627541,
+          "median_execution_ms": 1.608939,
+          "median_generation_s": 3.5749464391265064,
+          "median_prompt_to_executable_s": 4.008357544053206,
+          "passed": 1,
+          "tasks": 8
+        },
+        "workbench": {
+          "linked": 4,
+          "mean_active_forwards": 109.5,
+          "mean_ids": 108.5,
+          "median_construction_ms": 5.1295485,
+          "median_execution_ms": 17.0831425,
+          "median_generation_s": 2.2835073489695787,
+          "median_prompt_to_executable_s": 8.160301195469394,
+          "passed": 2,
+          "tasks": 4
+        }
+      },
+      "overall": {
+        "linked": 23,
+        "mean_active_forwards": 101.32142857142857,
+        "mean_ids": 100.32142857142857,
+        "median_construction_ms": 5.671676,
+        "median_execution_ms": 1.928494,
+        "median_generation_s": 3.1204207084374502,
+        "median_prompt_to_executable_s": 4.08022550193565,
+        "passed": 6,
+        "tasks": 28,
+        "transformer_calls": 950
+      },
+      "same_screen_n": 19,
+      "same_screen_passes": [
+        "gap.explicit",
+        "replace.explicit",
+        "changed.plain",
+        "v3.raster_filter.multiply.A.4"
+      ],
+      "training": {
+        "peak_cuda_bytes": 31113356800,
+        "steps": 200,
+        "target_tokens_per_s": 465.8707809240766,
+        "target_tokens_total": 77287,
+        "trainable_parameters": 5046272,
+        "training_s": 165.89793385774828
+      }
+    },
+    "progressive": {
+      "cohorts": {
+        "composition": {
+          "linked": 3,
+          "mean_active_forwards": 70.33333333333333,
+          "mean_ids": 70.33333333333333,
+          "median_construction_ms": 0.029164,
+          "median_execution_ms": 2.308746,
+          "median_generation_s": 2.5561292350757867,
+          "median_prompt_to_executable_s": 12.252988635894429,
+          "passed": 0,
+          "tasks": 3
+        },
+        "familiar": {
+          "linked": 3,
+          "mean_active_forwards": 217.33333333333334,
+          "mean_ids": 217.33333333333334,
+          "median_construction_ms": 0.067837,
+          "median_execution_ms": 40.466408,
+          "median_generation_s": 11.341239375062287,
+          "median_prompt_to_executable_s": 20.761107949956564,
+          "passed": 3,
+          "tasks": 6
+        },
+        "long": {
+          "linked": 4,
+          "mean_active_forwards": 78,
+          "mean_ids": 78,
+          "median_construction_ms": 0.0628195,
+          "median_execution_ms": 1.973028,
+          "median_generation_s": 2.525919587118551,
+          "median_prompt_to_executable_s": 2.6583708666027643,
+          "passed": 0,
+          "tasks": 4
+        },
+        "paraphrase": {
+          "linked": 2,
+          "mean_active_forwards": 170.33333333333334,
+          "mean_ids": 170.33333333333334,
+          "median_construction_ms": 0.0299115,
+          "median_execution_ms": 29.629388000000002,
+          "median_generation_s": 2.221106323879212,
+          "median_prompt_to_executable_s": 11.952027305475035,
+          "passed": 0,
+          "tasks": 3
+        },
+        "unfamiliar": {
+          "linked": 7,
+          "mean_active_forwards": 103.125,
+          "mean_ids": 103.125,
+          "median_construction_ms": 0.028572,
+          "median_execution_ms": 3.18468,
+          "median_generation_s": 2.157150561455637,
+          "median_prompt_to_executable_s": 2.2625137351108275,
+          "passed": 0,
+          "tasks": 8
+        },
+        "workbench": {
+          "linked": 4,
+          "mean_active_forwards": 62,
+          "mean_ids": 62,
+          "median_construction_ms": 0.052913,
+          "median_execution_ms": 3.027532,
+          "median_generation_s": 1.442734818905592,
+          "median_prompt_to_executable_s": 3.9086874680604167,
+          "passed": 0,
+          "tasks": 4
+        }
+      },
+      "overall": {
+        "linked": 23,
+        "mean_active_forwards": 121.82142857142857,
+        "mean_ids": 121.82142857142857,
+        "median_construction_ms": 0.045496,
+        "median_execution_ms": 2.98382,
+        "median_generation_s": 2.5106283565983176,
+        "median_prompt_to_executable_s": 3.9087094700604164,
+        "passed": 3,
+        "tasks": 28,
+        "transformer_calls": 1810
+      },
+      "same_screen_n": 19,
+      "same_screen_passes": [
+        "v3.raster_filter.multiply.A.4"
+      ],
+      "training": {
+        "peak_cuda_bytes": 30853304320,
+        "steps": 200,
+        "target_tokens_per_s": 406.1622447172338,
+        "target_tokens_total": 59207,
+        "trainable_parameters": 5117335,
+        "training_s": 145.771796295885
+      }
+    }
+  }
+}

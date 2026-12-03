@@ -75,7 +75,13 @@ def make(data, billing):
         transfer[arm]=dict(overall=top["overall"],cohorts=top["cohorts"],same_screen_passes=[r["id"] for r in repeat if r["passed"]],
                            same_screen_n=len(repeat),training={k:measured[k] for k in ("steps","trainable_parameters",
                              "training_s","target_tokens_total","target_tokens_per_s","peak_cuda_bytes")})
-    return dict(backbone=summarize(data/"screen"),storage=storage,transfer_7b=transfer,after_empty_controller=sum(base.values()),
+    from .effects.replay import summarize as effect_summary
+    from .encoder_metrics import compare
+    effects=effect_summary(data/"effects",(42,91,137))
+    enc=compare(data)["runs"]
+    return dict(effect_composition={s:{a:v["passed"] for a,v in r["conditions"].items()} for s,r in effects.items()},
+                pretrained_request_encoder={a:{k:r["primary"][k] for k in ("n","pretrained","hashed")} for a,r in enc.items()},
+                backbone=summarize(data/"screen"),storage=storage,transfer_7b=transfer,after_empty_controller=sum(base.values()),
                 infrastructure=read(billing))
 
 if __name__=="__main__":

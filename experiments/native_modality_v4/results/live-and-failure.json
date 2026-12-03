@@ -1,0 +1,305 @@
+{
+  "example": {
+    "file_handle": 6,
+    "first": [
+      "/Ion/folio-00024abcc047-0.bin",
+      "f91c70b2d7084f9de8d55792051c722287d07f0708680ef8b3dc859d8cdab0c5"
+    ],
+    "initial": [
+      "/mount-00024abcc047/shelf-1/tray-1/inbox/folio-00024abcc047-0.bin",
+      "f91c70b2d7084f9de8d55792051c722287d07f0708680ef8b3dc859d8cdab0c5"
+    ],
+    "second": [
+      "/drawing/folio-00024abcc047-0.bin",
+      "f91c70b2d7084f9de8d55792051c722287d07f0708680ef8b3dc859d8cdab0c5"
+    ]
+  },
+  "failure": {
+    "case": "test.composition.group_rename.00",
+    "contents_preserved": true,
+    "differing_paths": {
+      "card-51852529488e-2.bin": [
+        "/draft/card-51852529488e-2.bin",
+        "/draft/Moss-card-51852529488e-2.bin"
+      ],
+      "folio-51852529488e-0.dat": [
+        "/draft/folio-51852529488e-0.dat",
+        "/draft/Moss-folio-51852529488e-0.dat"
+      ],
+      "folio-51852529488e-1.bin": [
+        "/draft/folio-51852529488e-1.bin",
+        "/draft/Atlas-folio-51852529488e-1.bin"
+      ],
+      "folio-51852529488e-3.bin": [
+        "/note/folio-51852529488e-3.bin",
+        "/note/Hearth-folio-51852529488e-3.bin"
+      ],
+      "folio-51852529488e-4.txt": [
+        "/note/folio-51852529488e-4.txt",
+        "/note/Atlas-folio-51852529488e-4.txt"
+      ],
+      "page-51852529488e-5.txt": [
+        "/note/page-51852529488e-5.txt",
+        "/note/Moss-page-51852529488e-5.txt"
+      ]
+    },
+    "packets": [
+      [
+        1
+      ],
+      [
+        2
+      ],
+      [
+        3,
+        1,
+        0
+      ],
+      [
+        4,
+        1
+      ],
+      [
+        4,
+        3
+      ],
+      [
+        4,
+        1
+      ],
+      [
+        4,
+        7,
+        2
+      ],
+      [
+        4,
+        4
+      ],
+      [
+        4,
+        5
+      ],
+      [
+        5,
+        3
+      ],
+      [
+        6,
+        16,
+        0
+      ],
+      [
+        7,
+        16,
+        1
+      ]
+    ],
+    "prompt": "Move the files into root folders by type, and prepend the project and a hyphen to their original filenames.",
+    "statuses": [
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0
+    ]
+  },
+  "independent_workers": 2,
+  "live_policy": [
+    {
+      "execution": true,
+      "observed_file_after_arrivals": [
+        "/Ion/wire-00024abcc047-6.bin",
+        "/Moss/folio-00024abcc047-7.dat"
+      ],
+      "packets": [
+        [
+          1
+        ],
+        [
+          2
+        ],
+        [
+          3,
+          1,
+          0
+        ],
+        [
+          4,
+          1
+        ],
+        [
+          4,
+          3
+        ],
+        [
+          4,
+          1
+        ],
+        [
+          4,
+          7,
+          2
+        ],
+        [
+          4,
+          4
+        ],
+        [
+          4,
+          5
+        ],
+        [
+          5,
+          3
+        ],
+        [
+          6,
+          16,
+          0
+        ],
+        [
+          7,
+          16,
+          1
+        ]
+      ],
+      "request": "Group incoming and existing files by project.",
+      "statuses": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        2,
+        0,
+        0
+      ]
+    },
+    {
+      "execution": true,
+      "observed_file_after_arrivals": [
+        "/photo/page-00024abcc047-8.txt",
+        "/memo/wire-00024abcc047-9.txt"
+      ],
+      "packets": [
+        [
+          1
+        ],
+        [
+          2
+        ],
+        [
+          3,
+          1,
+          0
+        ],
+        [
+          4,
+          1
+        ],
+        [
+          4,
+          3
+        ],
+        [
+          4,
+          1
+        ],
+        [
+          4,
+          7,
+          4
+        ],
+        [
+          4,
+          4
+        ],
+        [
+          4,
+          5
+        ],
+        [
+          5,
+          3
+        ],
+        [
+          6,
+          16,
+          0
+        ],
+        [
+          6,
+          16,
+          1
+        ],
+        [
+          7,
+          16,
+          2
+        ]
+      ],
+      "request": "Change the installed rule. File documents under their type at the root.",
+      "statuses": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        2,
+        4,
+        0,
+        0
+      ]
+    }
+  ],
+  "preselected_controller": "interactive_memory-42",
+  "rollback": {
+    "after": "6d971f47f3a5bd4a12e528e79bcff2797f1a9f274c47dec5f50431830de89e55",
+    "before": "6d971f47f3a5bd4a12e528e79bcff2797f1a9f274c47dec5f50431830de89e55",
+    "packets": [
+      [
+        3,
+        1,
+        0
+      ],
+      [
+        4,
+        5
+      ],
+      [
+        6,
+        16,
+        2
+      ]
+    ],
+    "receipts": [
+      [
+        0
+      ],
+      [
+        0,
+        1
+      ],
+      [
+        2
+      ]
+    ],
+    "rejected": true
+  }
+}

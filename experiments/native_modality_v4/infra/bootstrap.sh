@@ -1,6 +1,7 @@
 #!/usr/bin/env bash
 set -euo pipefail
-cd "$(dirname "$0")/../../.."
+here=$(cd "$(dirname "$0")" && pwd)
+cd "$here/../../.."
 export REFLEX_V1_CACHE="${REFLEX_V1_CACHE:-/tmp/reflex-v4-cache}"
 bash experiments/native_modality_v1/infra/setup.sh
 bash experiments/native_modality_v1/infra/fetch.sh qwen
@@ -14,5 +15,5 @@ for file in config.json generation_config.json tokenizer_config.json tokenizer.j
   fi
 done
 echo "Both pinned backbones are ready"
-checks=$(cd "$(dirname "$0")" && pwd)/weights.sha256
+checks="$here/weights.sha256"
 (cd "$model" && sha256sum --check "$checks")
