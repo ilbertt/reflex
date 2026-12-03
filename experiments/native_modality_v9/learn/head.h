@@ -7,4 +7,8 @@
 int v9_score(const float *states, int n, int d, const int *token_ends,
              const int *candidates, int count, const int *state, int feedback, int out[2][3]);
 const float *v9_head_stage(int id, unsigned *n);
+/* Same raw head, optional purely grammatical decoding with kernel-supplied active mask. */
+int v9_score_legal(const float *states,int n,int d,const int *ends,const int *objects,
+                   int count,const int *state,int feedback,unsigned active,int out[2][3]);
+
 #endif

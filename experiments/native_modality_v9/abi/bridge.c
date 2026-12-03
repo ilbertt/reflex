@@ -37,7 +37,11 @@ int v9_generate(const char *text,const struct v9_state *s,int feedback,struct v9
     if(err)return err;
     int rows[2][3]={{0}};
     unsigned long long begin=clock9();
+#ifdef V9_LEGAL
+    int n=v9_score_legal(hidden,n_tokens,lm_dim(),ends,&out->objects[0][0],out->count,s->value,feedback,(unsigned)s->active,rows);
+#else
     int n=v9_score(hidden,n_tokens,lm_dim(),ends,&out->objects[0][0],out->count,s->value,feedback,rows);
+#endif
     if(n<1||n>2)return V9_MALFORMED;
     for(int i=0;i<n;i++)out->rows[i]=(struct v9_row){rows[i][0],rows[i][1],rows[i][2]};
     out->n=n;costs[3]=clock9()-begin;costs[5]=1;costs[6]=(unsigned)out->count;costs[7]=(unsigned)n;

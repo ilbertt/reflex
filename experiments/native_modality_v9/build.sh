@@ -14,5 +14,11 @@ args=(--include "$v/abi" --include "$v/infer" --include "$d/infer" --include "$v
       --asset "lm_weights=$q/weights.bin" --asset "lm_vocab=$q/vocab.bin"
       --asset "v9_head_weights=$d/learn/head.bin" --asset "v9_pred_weights=$d/predicates/predicate.bin"
       --flag=-mssse3 --flag=-fno-math-errno)
-case "$mode" in standalone) ;; diagnostic) args+=(--flag=-DV9_LAB_FIXTURE);; *) exit 2;; esac
+case "$mode" in
+    standalone) ;;
+    diagnostic) args+=(--flag=-DV9_LAB_FIXTURE);;
+    grammar) args+=(--flag=-DV9_LEGAL);;
+    diagnostic-grammar) args+=(--flag=-DV9_LEGAL --flag=-DV9_LAB_FIXTURE);;
+    *) exit 2;;
+esac
 "$py" -m experiments.native_modality_v9.guest.build --out-dir "$out" "${args[@]}"
