@@ -6,6 +6,14 @@
 static struct v8_graph committed;
 static struct v8_output next;
 static int committed_events;
+#ifdef V8_MEASURE_COMPILER
+unsigned long long compile_ticks;
+static unsigned long long compile_clock(void) {
+    unsigned lo, hi;
+    __asm__ volatile("lfence; rdtsc":"=a"(lo),"=d"(hi)::"memory");
+    return ((unsigned long long)hi << 32) | lo;
+}
+#endif
 
 const struct v8_graph *installed_graph(void) { return &committed; }
 
@@ -13,6 +21,15 @@ static int send_row(const struct v8_packet *row) {
     if (row->n < 1 || row->n > 6) return MALFORMED;
     struct frame f = {.n = row->n};
     copy(f.a, row->a, row->n * sizeof(int));
+#ifdef V8_MEASURE_COMPILER
+    // COMMIT synchronously lowers the draft SSA, publishes RX, and advances the revision.
+    if (row->a[0] == COMMIT) {
+        unsigned long long before = compile_clock();
+        step(&f);
+        compile_ticks = compile_clock() - before;
+        return f.a[0];
+    }
+#endif
     step(&f);
     return f.a[0];
 }

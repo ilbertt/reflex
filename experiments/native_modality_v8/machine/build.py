@@ -8,7 +8,7 @@ import subprocess
 HERE=Path(__file__).resolve().parent
 V7=HERE.parents[1]/"native_modality_v7/guest"
 
-def build(out, weights, neural=None, quantities=None, transform=None):
+def build(out, weights, neural=None, quantities=None, transform=None, measure_compiler=False):
     out=Path(out).resolve()
     weights=Path(weights).resolve()
     neural=Path(neural or HERE.parent/"neural").resolve()
@@ -18,6 +18,8 @@ def build(out, weights, neural=None, quantities=None, transform=None):
            "-fno-asynchronous-unwind-tables","-ffunction-sections","-fdata-sections",
            "-I",neural,"-I",weights]
     compiler=os.environ.get("CLANG","clang")
+    if measure_compiler:
+        flags.append("-DV8_MEASURE_COMPILER")
     linker=os.environ.get("LD_LLD","ld.lld")
     (out/"weights.S").write_text('.section .weights,"a"\n.balign 16\n.globl v8_weights\nv8_weights:\n.incbin "weights.bin"\n')
     sources=[(V7/"boot.S","traps.o"),(HERE/"entry.S","entry.o"),(HERE/"terminal.c","terminal.o"),
@@ -48,6 +50,7 @@ if __name__=="__main__":
     p.add_argument("--neural",type=Path)
     p.add_argument("--quantities",type=Path,help="Directory containing optional quantity.h")
     p.add_argument("--transform-dir",type=Path)
+    p.add_argument("--measure-compiler",action="store_true",help="instrument just the synchronous numerical COMMIT")
     a=p.parse_args()
-    image=build(a.out_dir,a.weights,a.neural,a.quantities,a.transform_dir)
+    image=build(a.out_dir,a.weights,a.neural,a.quantities,a.transform_dir,a.measure_compiler)
     print(image,image.stat().st_size,hashlib.sha256(image.read_bytes()).hexdigest())

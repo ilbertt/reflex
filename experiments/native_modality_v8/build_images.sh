@@ -7,7 +7,7 @@ v7=experiments/native_modality_v7/.runs/evidence
 py=${REFLEX_V8_PYTHON:-python3}
 out=${1:?pass an output directory}
 data=${2:-$v/.runs/evidence}
-storage=${REFLEX_TRANSFORMER_STORE:-$v/.runs/transformer-source}
+storage=${REFLEX_TRANSFORMER_STORE:-$data/transformer/source}
 mkdir -p "$out"
 "$py" -m "$m.neural.export" --v7 "$v7" --out "$out/params-base"
 "$py" -m "$m.neural.export" --v7 "$v7" --constructor "$data/intent/paired-42" --out "$out/params-improved"

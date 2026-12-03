@@ -222,6 +222,12 @@ static void request(char *input) {
         accepted=status==OK;
     }
     u64 installed=ticks();
+#ifdef V8_MEASURE_COMPILER
+    if(accepted) {
+        extern unsigned long long compile_ticks;
+        say("COMPILE");u64word(compile_ticks);putc8('\n');
+    }
+#endif
     for(int i=0;i<output.n && i<48;i++)
         values("PACKET",output.packets[i].a,output.packets[i].n);
     values("INFERENCE",&cost_status,1);
