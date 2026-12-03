@@ -10,11 +10,11 @@ MAX_EVENTS,MAX_HANDLERS,MAX_LITERALS=11,12,8
 PAYLOAD=(0,T.FILE,T.FILE,T.INT,T.INT,T.JOB,T.INT,T.INT)
 
 class BindingDevice:
-    def __init__(self,world,prompt,seed):
+    def __init__(self,world,prompt,seed,*,handle_base=0):
         self.world=world; self.seed=seed; self.poisoned=False
         rng=random.Random(seed ^ 0x65f312)
-        self.event_ids=rng.sample(range(300,600),MAX_EVENTS)
-        self.handler_ids=rng.sample(range(700,1400),256)
+        self.event_ids=[handle_base+x for x in rng.sample(range(300,600),MAX_EVENTS)]
+        self.handler_ids=[handle_base+x for x in rng.sample(range(700,1400),256)]
         self.literal_ids=rng.sample(range(1500,1650),MAX_LITERALS)
         self.events=[(self.event_ids[k-1],k,1,int(PAYLOAD[k]),1) for k in range(1,8)]
         for i,k in enumerate(rng.sample(range(1,8),4)):
