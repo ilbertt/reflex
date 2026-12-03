@@ -4,7 +4,7 @@ from hashlib import sha256
 from pathlib import Path
 import random
 
-from ..native_modality_v4 import corpus as v4
+from experiments.native_modality_v4 import corpus as v4
 from .event_abi import E
 
 

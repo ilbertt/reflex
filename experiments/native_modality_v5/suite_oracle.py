@@ -170,7 +170,7 @@ def live(c, generate, library=None):
     """Two model calls on a volume whose current files, job revisions and queue survive the change."""
     from .device import World
     from .suite import setup
-    from ..native_modality_v4.controller_demo import kernel_at
+    from experiments.native_modality_v4.controller_demo import kernel_at
     fixed=revised(c)
     with tempfile.TemporaryDirectory(prefix="reflex-v5-live-") as tmp:
         kernel=kernel_at(Path(tmp)/"virtual.sqlite"); world=setup(c,library)

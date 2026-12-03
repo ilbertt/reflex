@@ -6,7 +6,7 @@ import sys
 from .suite_cases import cases, scenario,revised
 from .suite_oracle import Truth, phase
 from .device import World
-from ..native_modality_v4.controller_demo import kernel_at
+from experiments.native_modality_v4.controller_demo import kernel_at
 
 
 def live_inputs(c):
