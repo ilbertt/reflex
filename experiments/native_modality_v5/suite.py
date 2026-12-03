@@ -79,10 +79,10 @@ def teacher(c,arm="inline",library=None,world=None):
     out=[(int(A.DISCOVER),)] if memory else []
     out.append((int(A.TX_BEGIN),))
     def define(slot,inp,b):
-        rev=revs.get(slot,1 if c.prior else 0)
+        rev=revs.get(slot,int(world is None and c.prior is not None))
         out.extend(b.packets(slot,inp,T.VOID,rev))
     def reg(kind,slot):
-        out.append((int(A.REGISTER),int(kind),slot,revs.get(slot,1 if c.prior else 0)+1))
+        out.append((int(A.REGISTER),int(kind),slot,revs.get(slot,int(world is None and c.prior is not None))+1))
     def access(b,key,arg=0):
         if memory:return b.add(Op.CALL,slots[key],arg)
         _,_,_,_,op,args=LESSONS[key-1]

@@ -216,5 +216,9 @@ def scenario(c):
     for event,change in events:
         k,stamp,fi,ji,load,mem,val=event
         clock+=rng.randint(1,3) if c.split=="train" else rng.randint(2,7)
-        observed.append(((k,clock,fi,ji,rng.randint(*bands[load]),mem,val),change))
+        level=rng.randint(*bands[load])
+        # A new higher revision precedes this tick. Load 48 always distinguishes
+        # the 50/60 ceiling from 40 before the eventual zero-load drain.
+        if c.spec.family=="archive" and k==E.TIMER and load==50:level=48
+        observed.append(((k,clock,fi,ji,level,mem,val),change))
     return init, observed

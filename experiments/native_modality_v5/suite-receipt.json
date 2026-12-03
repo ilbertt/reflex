@@ -1,0 +1,112 @@
+{
+  "canonical_corpus_sha256": "ec2e3c77587401ee72fa247db50cc0aac418f417a7c349268aa930156c6fdf62",
+  "demo": {
+    "cases": 4,
+    "cohorts": {
+      "live": 4
+    },
+    "counts": {
+      "correct_events": 45,
+      "deadlines": 6,
+      "deadlines_met": 1,
+      "events": 20,
+      "file_bindings_correct": 269,
+      "jobs_completed": 10,
+      "offered": 45
+    },
+    "laws": 4,
+    "negative_controls": {},
+    "reference_trajectories": 8,
+    "unique_event_tapes": 4,
+    "unique_layouts": 4,
+    "unique_prompts": 4
+  },
+  "held_source_wake_pairs": [
+    [
+      1,
+      4
+    ],
+    [
+      2,
+      3
+    ]
+  ],
+  "support_ablation": {
+    "replaced": 24,
+    "slots": 112
+  },
+  "test": {
+    "cases": 43,
+    "cohorts": {
+      "cross_capability": 8,
+      "duplicate": 8,
+      "familiar": 9,
+      "preference": 9,
+      "wording": 9
+    },
+    "counts": {
+      "correct_events": 415,
+      "deadlines": 54,
+      "deadlines_met": 12,
+      "events": 204,
+      "file_bindings_correct": 2512,
+      "jobs_completed": 88,
+      "offered": 415
+    },
+    "laws": 9,
+    "negative_controls": {
+      "empty_rejected": 43,
+      "unchanged_prior_rejected": 9,
+      "wrong_valid_program_rejected": 43,
+      "wrong_valid_program_resources_safe": 43
+    },
+    "reference_trajectories": 86,
+    "unique_event_tapes": 43,
+    "unique_layouts": 43,
+    "unique_prompts": 23
+  },
+  "train": {
+    "cases": 112,
+    "cohorts": {
+      "support": 112
+    },
+    "counts": {
+      "correct_events": 1304,
+      "deadlines": 144,
+      "deadlines_met": 118,
+      "events": 576,
+      "file_bindings_correct": 8048,
+      "jobs_completed": 272,
+      "offered": 1304
+    },
+    "laws": 14,
+    "negative_controls": {},
+    "reference_trajectories": 224,
+    "unique_event_tapes": 112,
+    "unique_layouts": 112,
+    "unique_prompts": 56
+  },
+  "train_test_exact_prompt_overlap": 6,
+  "train_test_identical_initial_payloads": 0,
+  "validation": {
+    "cases": 28,
+    "cohorts": {
+      "validation": 28
+    },
+    "counts": {
+      "correct_events": 326,
+      "deadlines": 36,
+      "deadlines_met": 7,
+      "events": 144,
+      "file_bindings_correct": 2012,
+      "jobs_completed": 68,
+      "offered": 326
+    },
+    "laws": 14,
+    "negative_controls": {},
+    "reference_trajectories": 56,
+    "unique_event_tapes": 28,
+    "unique_layouts": 28,
+    "unique_prompts": 28
+  }
+}

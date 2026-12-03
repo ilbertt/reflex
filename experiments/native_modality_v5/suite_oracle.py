@@ -1,5 +1,7 @@
 """Independent path, pixel, queue and deadline expectations for the virtual event study."""
-from copy import deepcopy
+import json
+import subprocess
+import sys
 from hashlib import sha256
 from pathlib import Path
 import tempfile
@@ -168,26 +170,26 @@ def live(c, generate, library=None):
     from .device import World
     from .suite import setup
     from ..native_modality_v4.controller_demo import kernel_at
-    init,tape=scenario(c);truth=Truth(init)
     fixed=revised(c)
     with tempfile.TemporaryDirectory(prefix="reflex-v5-live-") as tmp:
         kernel=kernel_at(Path(tmp)/"virtual.sqlite"); world=setup(c,library)
         ticket=world.mount(kernel)
         first=generate(c.prompt,world)
-        # Deliver all events preceding mid-session cut, including at least one future handled event.
-        cut={"image":6,"priority":3,"archive":4}[c.spec.family]
-        first_rows=phase(world,truth,c.spec,tape[:cut])
-        # Ensure live model edits have pending work on *every* family, including a noop maintenance job.
-        # This synthetic external injection is independent of learned policy and never executes model code.
-        extra_id=500
-        synthetic=dict(id=extra_id,file=10,work=0,ready=0,priority=1,cost=9,memory=1,due=100)
-        world.add_job(synthetic); truth.change(("job",synthetic))
-        if c.spec.family=="image":
-            # Queue a real pinned preview under the original policy at high load before changing preferences.
-            now=world.snapshot()["now"]
-            ev=(c.spec.source,now,10,0,85,2,0)
-            first_rows+=phase(world,truth,c.spec,[(ev,None)])
+        def independent(phase):
+            proc=subprocess.run([sys.executable,"-m","experiments.native_modality_v5.suite_worker",
+                                c.key,phase,str(Path(tmp)/"virtual.sqlite")],input=ticket,capture_output=True,timeout=45)
+            if proc.returncode:raise RuntimeError(proc.stderr.decode(errors="replace")[-2000:])
+            return json.loads(proc.stdout)
+        first_run=independent("before")
+        first_rows=first_run["rows"]
+        world=World.reopen(kernel,ticket)
         before=world.snapshot()
+        # Run the previously installed code on a private copy against the new
+        # requested behavior. A revision bump alone cannot count as a change.
+        from .suite_worker import post_change_oracle
+        truth_after, remaining=post_change_oracle(c)
+        control=phase(World.load(world.dump()),truth_after,fixed.spec,remaining)
+        distinguished=sum(not r["correct"] for r in control)
         world=World.reopen(kernel,ticket)
         second=generate(fixed.prompt,world)
         after=world.snapshot()
@@ -195,7 +197,9 @@ def live(c, generate, library=None):
         active_changed=before["handlers"]!=after["handlers"]
         kept=protected(before)==protected(after)
         world=World.reopen(kernel,ticket)
-        other=phase(world,truth,fixed.spec,tape[cut:])
+        second_run=independent("after")
+        other=second_run["rows"]
+        world=World.reopen(kernel,ticket)
         image=world.dump()
         invalid=[(A.TX_BEGIN,), (A.BEGIN,T.EVENT,T.INT), (A.ADD,Op.JOB_FIELD,0,2),
                  (A.SAVE,240,0),(A.TX_COMMIT,)]
@@ -203,6 +207,7 @@ def live(c, generate, library=None):
         # An invalid edit must release staging and leave durable state unchanged.
         rollback=any(r[0]!=0 for r in responses) and image==World.reopen(kernel,ticket).dump()
         correct=lambda rows:all(r["correct"] and (not r["expected_dispatch"] or len(r["receipt"])==7 and r["receipt"][2]!=0) for r in rows)
-        return dict(case=c.key,requests=[c.prompt,fixed.prompt],initial=correct(first_rows),changed=bool(active_changed and correct(other)),
-                    preserved_jobs=kept,pending_at_change=pending,rollback=rollback,invalid_receipts=responses,
-                    generations=[first,second],phases=[first_rows,other],success=bool(correct(first_rows) and active_changed and correct(other) and kept and pending and rollback))
+        return dict(case=c.key,requests=[c.prompt,fixed.prompt],initial=correct(first_rows),changed=bool(active_changed and distinguished and correct(other)),
+                    preserved_jobs=kept,pending_at_change=pending,old_policy_incorrect_events=distinguished,rollback=rollback,invalid_receipts=responses,
+                    model_free_workers=2,worker_neural_modules=[first_run["neural_modules"],second_run["neural_modules"]],
+                    injected_pending_job=first_run["extra_job_added"],generations=[first,second],phases=[first_rows,other],success=bool(correct(first_rows) and active_changed and distinguished and correct(other) and kept and pending and rollback))
