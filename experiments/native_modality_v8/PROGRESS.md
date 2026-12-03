@@ -1,0 +1,11 @@
+# Reflex v8 progress
+
+The starting point is the verified public v7 commit `2e6dd283e3e30a4f0b25af6d3765d88745e9d664`. Three isolated worktrees own the portable compact model, bootable machine and independent intent study. The lead owns cloud resources, transformer work, integration, measurements and publication. RunPod returned no pods or network/global volumes at entry. The current billing bucket contained only earlier work. The authorized remaining ceiling is $2.365810. V8 starts on the Mac.
+
+The reference constructor and editor are the actual published v7 typed-42 and editor-42. The common interface accepts a bounded ASCII request, current revision and the installed numerical graph. It returns finite numeric packets and exposes intermediate activation vectors. No process on the host may assist the guest terminal after boot. Retain all fresh emissions, including malformed and unwanted behavior. Use finite validated score graphs and the existing x86 protection boundary.
+
+## Verification fixed before collection
+
+Compare independent NumPy and C/guest results on fresh numerical values, failed independent wordings, revision and editor requests. Include the v7 five-second regression. Archive full diagnostic values on a representative panel, using exact ID agreement as primary numerical port criterion; report maximum float errors, signs and near-tied outputs. Record wall time as observed by the transport and separately the guest TSC intervals. Model semantic success is scored independently. Use a disconnected boot with serial-only input and no disks, network adapters, mounted host filesystem or inference server.
+
+The optional transformer study uses the MIT-labelled TinyStories 260K Llama checkpoint. Verify full causal attention and vocabulary projections on multiple real prompt tokens against an independent numerical host implementation. Fit a separate end-position linear numerical readout for constant edits (preferred class and timer ages) on a bounded v7 policy. Train on six supported wording families/role, hold out whole wording families and report the matched and independent results separately. Freeze one ridge regularization value (0.01) before scoring. The transformer model's natural text vocabulary is a diagnostic output only. No run of text generation is counted as native computation.
