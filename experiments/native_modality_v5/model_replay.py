@@ -11,7 +11,7 @@ from . import suite
 from .device import World
 from .event_abi import A
 from .model_codec import MEMORY, Assembly, decode
-from .model_run import metrics, operands
+from .model_score import metrics, operands
 
 
 def read(path):
