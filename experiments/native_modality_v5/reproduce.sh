@@ -34,5 +34,7 @@ cmp "$tmp/teachers.json.gz" "$data/corpus/teachers.json.gz"
 "$py" -m "$module.path_audit" "$data" --out "$tmp/numeric-boundary.json"
 "$py" -m "$module.paired_live" "$data" --out "$data/paired" --device cpu --replay --metrics "$tmp/paired-live.json"
 for f in policy-replay policy-neural policy-bindings literal stress relational-regression body-registration cross-boundary numeric-boundary paired-live; do cmp "$tmp/$f.json" "$v/results/$f.json"; done
+"$py" -m "$module.subgraph.study" --out "$data/subgraph" --replay --metrics "$tmp/subgraph.json"
+cmp "$tmp/subgraph.json" "$v/results/subgraph.json"
 "$py" -m "$module.metrics" "$data" --check
 echo "Verified Reflex v5"

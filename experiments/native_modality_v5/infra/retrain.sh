@@ -13,3 +13,4 @@ bash "$v/infra/primary.sh" fit
 bash "$v/infra/evaluate.sh"
 "$REFLEX_V5_PYTHON" -m experiments.native_modality_v5.paired_live "$REFLEX_V5_OUT" --out "$REFLEX_V5_OUT/paired" --device cuda
 "$REFLEX_V5_PYTHON" -m experiments.native_modality_v5.profile "$REFLEX_V5_OUT" --out "$REFLEX_V5_OUT/profile.json"
+"$REFLEX_V5_PYTHON" -m experiments.native_modality_v5.subgraph.study --models "$REFLEX_V5_OUT/models" --out "$REFLEX_V5_OUT/subgraph" --device cuda --seeds 42 91 137

@@ -17,6 +17,7 @@ ALLOW=[
     rf"models/{MODEL}/(?:adapter\.safetensors|training\.json|summary\.json|records\.json\.gz)",
     rf"graph/{GRAPH}/(?:adapter\.safetensors|fit\.json|records\.json\.gz)",
     rf"literal/{MODEL}\.json\.gz",rf"paired/(?:{MODEL}|{GRAPH})\.json\.gz",
+    r"subgraph/(?:42|91|137)/(?:library\.json\.gz|(?:flat|typed)\.safetensors|(?:flat|typed)\.records\.json\.gz|summary\.json)",
     r"input-ablation/(?:summary\.json|records\.json\.gz)",r"profile\.json",
 ]
 
