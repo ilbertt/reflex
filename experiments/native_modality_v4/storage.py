@@ -3,6 +3,7 @@ from __future__ import annotations
 
 import hashlib
 import plistlib
+import sqlite3
 from contextlib import closing
 from copy import deepcopy
 from dataclasses import dataclass, field
@@ -11,7 +12,7 @@ from threading import RLock
 DEPENDENCIES, STATUS, PROBE_STRINGS = 13, 14, 15
 
 VOID, FILE, DIR, STR, INT, BOOL, BYTES = range(7)
-OK, SYNTAX, TYPE, HANDLE, REVISION, PERMISSION, QUOTA, CONFLICT = range(8)
+OK, SYNTAX, TYPE, HANDLE, REVISION, PERMISSION, QUOTA, CONFLICT, UNAVAILABLE = range(9)
 CATALOG, OBJECTS, BEGIN, APPEND, PROBE, SAVE, ACTIVATE, RUN, STRINGS, DISCARD, INSPECT, READ = range(1, 13)
 (ARG, META, ROOT, CHILD_DIR, MOVE, RENAME, CALL, CONST_STR, CONCAT, EQ, IF_FALSE_SKIP,
  DUP, DROP, CONTENT, CONST_INT, LT, ANY, PEER, AND, NOT, EACH_FILE, CREATE) = range(1, 23)
@@ -417,6 +418,7 @@ class Storage:
         self._grants = grants
         self._draft = None
         self._probe_strings = ()
+        self._preview_deps = None
 
     def restrict(self, grants):
         """Trusted caller gives another guest an attenuated capability."""
@@ -438,7 +440,10 @@ class Storage:
 
     def _commit(self, m):
         if self._device.persist is not None:
-            self._device.persist(m)
+            try:
+                self._device.persist(m)
+            except sqlite3.DatabaseError as exc:
+                raise Refusal(UNAVAILABLE) from exc
         self._device.memory = m
 
     def mount(self, kernel):
@@ -448,9 +453,9 @@ class Storage:
             image = self.dump()
             require(self._device.persist is None, CONFLICT)
             volumes.initialize(kernel)
-            ticket = volumes.create(kernel, 1)
             with closing(kernel.connect()) as db, db:
                 db.execute("BEGIN IMMEDIATE")
+                ticket = volumes.allocate(db, 1)
                 row = volumes.authorized(db, ticket, True)
                 db.execute("""CREATE TABLE IF NOT EXISTS wb_storage_v4
                            (volume INTEGER PRIMARY KEY, rev INTEGER NOT NULL, image BLOB NOT NULL)""")
@@ -584,9 +589,11 @@ class Storage:
             return tuple(words)
         if action == BEGIN:
             require(FILE <= a[1] <= BYTES and VOID <= a[2] <= BYTES, TYPE)
+            self._preview_deps = None
             self._draft = (a[1], a[2], [])
             return (OK,)
         if action == DISCARD:
+            self._preview_deps = None
             self._draft = None
             return (OK,)
         if action in (APPEND, PROBE, SAVE):
@@ -595,11 +602,15 @@ class Storage:
             if action == APPEND:
                 require(len(code) < MAX_CODE, QUOTA)
                 code.append(instruction(a[1:]))
+                self._preview_deps = None
                 return (OK, len(code))
             block = verify(m, inp, out, code)
             if action == PROBE:
-                return self._run(m, block, a[1], probe=True)
+                result = self._run(m, block, a[1], probe=True)
+                self._preview_deps = block.deps
+                return result
             require(self._grants & INSTALL_GRANT, PERMISSION)
+            require(self._preview_deps is None or self._preview_deps == block.deps, REVISION)
             ident, expected = a[1:]
             require(identifier(ident, MAX_OBJECTS), HANDLE)
             old = m.objects.get(ident, ())

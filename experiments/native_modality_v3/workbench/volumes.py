@@ -19,14 +19,19 @@ def initialize(kernel):
 
 
 def create(kernel,size):
-    if type(size) is not int or not 1<=size<=MAX_SIZE:raise ValueError("volume size must be 1..4096 bytes")
-    cap=secrets.token_bytes(16)
     with closing(kernel.connect()) as db,db:
         db.execute("BEGIN IMMEDIATE")
-        if db.execute("SELECT COUNT(*) FROM wb_volumes").fetchone()[0]>=MAX_VOLUMES:
-            raise ValueError("volume quota reached")
-        key=db.execute("INSERT INTO wb_volumes (digest,version,data) VALUES (?,1,?)",
-                       (hashlib.sha256(cap).digest(),bytes(size))).lastrowid
+        return allocate(db,size)
+
+
+def allocate(db,size):
+    """Allocate within the caller's transaction so a device can publish its initial image atomically."""
+    if type(size) is not int or not 1<=size<=MAX_SIZE:raise ValueError("volume size must be 1..4096 bytes")
+    if db.execute("SELECT COUNT(*) FROM wb_volumes").fetchone()[0]>=MAX_VOLUMES:
+        raise ValueError("volume quota reached")
+    cap=secrets.token_bytes(16)
+    key=db.execute("INSERT INTO wb_volumes (digest,version,data) VALUES (?,1,?)",
+                   (hashlib.sha256(cap).digest(),bytes(size))).lastrowid
     return TOKEN.pack(key,cap)
 
 

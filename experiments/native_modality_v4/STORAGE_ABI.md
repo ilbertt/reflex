@@ -22,7 +22,7 @@ A controller receives a human request and integer observations. Its only device 
 | 14 | Active object, active version and count of successful handler-driven arrivals. Before registration both active fields are zero. |
 | 15 | String table of the last successful probe including temporary results. Uses the layout of command 9. |
 
-Statuses 1–7 respectively indicate syntax, type, unknown handle, stale revision, permission, resource limit and conflict. Failed transactions return only the status. A failed save or probe retains its draft for correction. Beginning a draft replaces it. Appending a malformed instruction leaves it untouched. Successful save clears it. Probe and run return a value word (zero for void) or byte count and bytes for a byte result, followed by changed-file count and repeated (file, parent, name). Preview-only string handles resolve in command 15. Preview-created node handles describe the sandbox copy.
+Statuses 1–7 respectively indicate syntax, type, unknown handle, stale revision, permission, resource limit and conflict. Status 8 means that durable storage was unavailable. Failed transactions return only the status. A failed save or probe retains its draft for correction. Beginning a draft replaces it. Appending a malformed instruction leaves it untouched. Successful save clears it. Probe and run return a value word (zero for void) or byte count and bytes for a byte result, followed by changed-file count and repeated (file, parent, name). Preview-only string handles resolve in command 15. Preview-created node handles describe the sandbox copy.
 
 ## Executable instructions
 
@@ -51,7 +51,7 @@ Types 0–6 are void, file, directory, string, integer, boolean and bytes. The s
 | 21 EACH_FILE, object | Invoke a file-to-void block once for every file present at the start of the scan. |
 | 22 CREATE | Parent directory, name string, bytes → new file. Collisions refuse the transaction. |
 
-The verifier checks branch target bounds and typed stacks at joins, the full return contract, referenced-object signatures and string handles. A saved block pins its dependency versions. Replacing a block requires the latest expected version and the same signature. The active policy stays on its pinned revision until explicit activation. An earlier revision can be reactivated. File identity survives renames and moves. The device preserves file contents throughout these operations.
+The verifier checks branch target bounds and typed stacks at joins, the full return contract, referenced-object signatures and string handles. A saved block pins its dependency versions. If an unchanged draft was successfully probed, save also checks that no referenced helper has changed since that probe. Replacing a block requires the latest expected version and the same signature. The active policy stays on its pinned revision until explicit activation. An earlier revision can be reactivated. File identity survives renames and moves. The device preserves file contents throughout these operations.
 
 ## Isolation and persistence
 

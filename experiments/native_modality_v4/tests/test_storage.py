@@ -1,6 +1,7 @@
 """Cross-check isolation, revision binding and model-free persistent events."""
 import hashlib
-import os
+import sqlite3
+from contextlib import closing
 from pathlib import Path
 import subprocess
 import sys
@@ -172,6 +173,36 @@ class NativeStorage(unittest.TestCase):
         self.assertEqual({n["path"] for n in files(v).values()},{"/archive/a","/archive/b","/inbox/c"})
         self.assertEqual(v.events,1)
 
+    def test_probe_binds_referenced_object_versions(self):
+        v = self.v
+        save(v, 1, [(s.ARG,), (s.META,s.PROJECT)], output=s.STR)
+        draft(v, GROUP_OBJECT)
+        file = files(v)["a"]["id"]
+        self.assertEqual(v.step((s.PROBE, file))[0], s.OK)
+        other = v.restrict(s.ALL_GRANTS)
+        save(other, 1, [(s.ARG,), (s.META,s.DATE)], output=s.STR, version=1)
+        self.assertEqual(v.step((s.SAVE,2,0)), (s.REVISION,))
+        self.assertEqual(v.step((s.PROBE,file))[0],s.OK)
+        self.assertEqual(v.step((s.SAVE,2,0)),(s.OK,2,1))
+
+    def test_numeric_guest_uses_no_host_io(self):
+        code = """
+import sys
+from experiments.native_modality_v4.storage import Storage
+v=Storage([dict(name='a',content=b'data',project='x')])
+def guard(name, args):
+    if name in ('open','compile','exec','subprocess.Popen','os.system','socket.__new__'):
+        raise AssertionError(name)
+sys.addaudithook(guard)
+for packet in ((1,),(2,),(3,1,0),(4,1),(4,3),(4,1),(4,2,2),(4,4),(4,5),
+               (5,2),(6,3,0),(7,3,1)):
+    assert v.step(packet)[0] == 0
+assert v.arrive(dict(name='b',content=b'fresh',project='z'))[0] == 0
+assert any(n['path']=='/z/b' for n in v.snapshot())
+"""
+        subprocess.run([sys.executable,"-S","-c",code],check=True,
+                       cwd=Path(__file__).resolve().parents[3])
+
     def test_same_revision_cannot_be_saved_twice(self):
         v = self.v
         other = v.restrict(s.ALL_GRANTS)
@@ -240,6 +271,21 @@ assert v.events==1 and not ({"torch","transformers","subprocess"} & sys.modules.
             self.assertEqual(stale.arrive(record("stale")), (s.REVISION,))
             with self.assertRaises(ValueError):
                 s.Storage.reopen(kernel,ticket[:-1]+bytes([ticket[-1]^255]))
+            # A failed durable update leaves both the in-memory and on-disk state untouched.
+            with closing(kernel.connect()) as db, db:
+                db.execute("CREATE TRIGGER reject_update BEFORE UPDATE ON wb_storage_v4 "
+                           "BEGIN SELECT RAISE(FAIL,'simulated disk failure'); END")
+                db.execute("CREATE TRIGGER reject_insert BEFORE INSERT ON wb_storage_v4 "
+                           "BEGIN SELECT RAISE(FAIL,'simulated disk failure'); END")
+            before = self.v.dump()
+            self.assertEqual(self.v.arrive(record("broken")), (s.UNAVAILABLE,))
+            self.assertEqual(self.v.dump(), before)
+            with self.assertRaises(sqlite3.DatabaseError):
+                s.Storage().mount(kernel)
+            with closing(kernel.connect()) as db,db:
+                self.assertEqual(db.execute("SELECT COUNT(*) FROM wb_volumes").fetchone()[0],1)
+                db.execute("DROP TRIGGER reject_update")
+                db.execute("DROP TRIGGER reject_insert")
             reopen=s.Storage.reopen(kernel,ticket)
             self.assertEqual(reopen.arrive(record("new"))[0],s.OK)
             self.assertEqual(files(s.Storage.reopen(kernel,ticket))["new"]["path"],"/mercury/new")
