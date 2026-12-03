@@ -1,0 +1,2389 @@
+{
+  "assembly-137": {
+    "test/primary": {
+      "counts": {
+        "all_decoder_forwards": 4880,
+        "block_signature_order_correct": 39,
+        "complete_numerical_action_structure": 29,
+        "complete_plan_prediction": 26,
+        "complete_program_operands": 20,
+        "emitted_event_set_correct": 31,
+        "fully_stopped": 43,
+        "native_numerical_forwards": 0,
+        "neural_context_encodings": 43,
+        "nonzero_receipts": 57,
+        "predicted_event_set_correct": 26,
+        "predicted_saves_correct": 37,
+        "succeeded": 16,
+        "tasks": 43
+      },
+      "helper_slot_ordinal": {
+        "comparable": 0,
+        "emitted": 0,
+        "exact": 0,
+        "expected": 0,
+        "full_agreement": 43
+      },
+      "median_construction_ms": 29.132603,
+      "missing_helper": {},
+      "overlapping_failure_signatures": {
+        "generated_block_signature_order_mismatch": 4,
+        "generated_event_set_mismatch": 12,
+        "generated_node_binding_or_presence_mismatch": 14,
+        "plan_prediction_mismatch": 15
+      },
+      "prior_node_ordinal": {
+        "comparable": 544,
+        "emitted": 667,
+        "exact": 538,
+        "expected": 637,
+        "full_agreement": 29
+      }
+    }
+  },
+  "assembly-42": {
+    "test/primary": {
+      "counts": {
+        "all_decoder_forwards": 11318,
+        "block_signature_order_correct": 32,
+        "complete_numerical_action_structure": 29,
+        "complete_plan_prediction": 26,
+        "complete_program_operands": 20,
+        "emitted_event_set_correct": 26,
+        "fully_stopped": 32,
+        "native_numerical_forwards": 0,
+        "neural_context_encodings": 43,
+        "nonzero_receipts": 484,
+        "predicted_event_set_correct": 26,
+        "predicted_saves_correct": 39,
+        "succeeded": 11,
+        "tasks": 43
+      },
+      "helper_slot_ordinal": {
+        "comparable": 0,
+        "emitted": 0,
+        "exact": 0,
+        "expected": 0,
+        "full_agreement": 43
+      },
+      "median_construction_ms": 44.321396,
+      "missing_helper": {},
+      "overlapping_failure_signatures": {
+        "generated_block_signature_order_mismatch": 11,
+        "generated_event_set_mismatch": 17,
+        "generated_node_binding_or_presence_mismatch": 14,
+        "plan_prediction_mismatch": 17
+      },
+      "prior_node_ordinal": {
+        "comparable": 527,
+        "emitted": 1501,
+        "exact": 521,
+        "expected": 637,
+        "full_agreement": 29
+      }
+    }
+  },
+  "assembly-42-limited": {
+    "test/primary": {
+      "counts": {
+        "all_decoder_forwards": 4594,
+        "block_signature_order_correct": 37,
+        "complete_numerical_action_structure": 24,
+        "complete_plan_prediction": 24,
+        "complete_program_operands": 20,
+        "emitted_event_set_correct": 27,
+        "fully_stopped": 43,
+        "native_numerical_forwards": 0,
+        "neural_context_encodings": 43,
+        "nonzero_receipts": 62,
+        "predicted_event_set_correct": 24,
+        "predicted_saves_correct": 39,
+        "succeeded": 15,
+        "tasks": 43
+      },
+      "helper_slot_ordinal": {
+        "comparable": 0,
+        "emitted": 0,
+        "exact": 0,
+        "expected": 0,
+        "full_agreement": 43
+      },
+      "median_construction_ms": 31.650459,
+      "missing_helper": {},
+      "overlapping_failure_signatures": {
+        "generated_block_signature_order_mismatch": 6,
+        "generated_event_set_mismatch": 16,
+        "generated_node_binding_or_presence_mismatch": 19,
+        "plan_prediction_mismatch": 19
+      },
+      "prior_node_ordinal": {
+        "comparable": 552,
+        "emitted": 650,
+        "exact": 547,
+        "expected": 637,
+        "full_agreement": 24
+      }
+    }
+  },
+  "assembly-91": {
+    "test/primary": {
+      "counts": {
+        "all_decoder_forwards": 8692,
+        "block_signature_order_correct": 34,
+        "complete_numerical_action_structure": 29,
+        "complete_plan_prediction": 26,
+        "complete_program_operands": 18,
+        "emitted_event_set_correct": 24,
+        "fully_stopped": 36,
+        "native_numerical_forwards": 0,
+        "neural_context_encodings": 43,
+        "nonzero_receipts": 243,
+        "predicted_event_set_correct": 26,
+        "predicted_saves_correct": 37,
+        "succeeded": 9,
+        "tasks": 43
+      },
+      "helper_slot_ordinal": {
+        "comparable": 0,
+        "emitted": 0,
+        "exact": 0,
+        "expected": 0,
+        "full_agreement": 43
+      },
+      "median_construction_ms": 45.555842,
+      "missing_helper": {},
+      "overlapping_failure_signatures": {
+        "generated_block_signature_order_mismatch": 9,
+        "generated_event_set_mismatch": 19,
+        "generated_node_binding_or_presence_mismatch": 14,
+        "plan_prediction_mismatch": 17
+      },
+      "prior_node_ordinal": {
+        "comparable": 537,
+        "emitted": 1109,
+        "exact": 531,
+        "expected": 637,
+        "full_agreement": 29
+      }
+    }
+  },
+  "direct-137": {
+    "test/primary": {
+      "counts": {
+        "all_decoder_forwards": 1038,
+        "block_signature_order_correct": 38,
+        "complete_numerical_action_structure": 32,
+        "complete_plan_prediction": 26,
+        "complete_program_operands": 19,
+        "emitted_event_set_correct": 24,
+        "fully_stopped": 43,
+        "native_numerical_forwards": 1038,
+        "neural_context_encodings": 43,
+        "nonzero_receipts": 30,
+        "predicted_event_set_correct": 26,
+        "predicted_saves_correct": 39,
+        "succeeded": 18,
+        "tasks": 43
+      },
+      "helper_slot_ordinal": {
+        "comparable": 0,
+        "emitted": 0,
+        "exact": 0,
+        "expected": 0,
+        "full_agreement": 43
+      },
+      "median_construction_ms": 14.155764,
+      "missing_helper": {},
+      "overlapping_failure_signatures": {
+        "generated_block_signature_order_mismatch": 5,
+        "generated_event_set_mismatch": 19,
+        "generated_node_binding_or_presence_mismatch": 11,
+        "plan_prediction_mismatch": 17
+      },
+      "prior_node_ordinal": {
+        "comparable": 544,
+        "emitted": 570,
+        "exact": 538,
+        "expected": 637,
+        "full_agreement": 32
+      }
+    }
+  },
+  "direct-42": {
+    "test/primary": {
+      "counts": {
+        "all_decoder_forwards": 1040,
+        "block_signature_order_correct": 37,
+        "complete_numerical_action_structure": 35,
+        "complete_plan_prediction": 26,
+        "complete_program_operands": 26,
+        "emitted_event_set_correct": 27,
+        "fully_stopped": 43,
+        "native_numerical_forwards": 1040,
+        "neural_context_encodings": 43,
+        "nonzero_receipts": 8,
+        "predicted_event_set_correct": 26,
+        "predicted_saves_correct": 37,
+        "succeeded": 21,
+        "tasks": 43
+      },
+      "helper_slot_ordinal": {
+        "comparable": 0,
+        "emitted": 0,
+        "exact": 0,
+        "expected": 0,
+        "full_agreement": 43
+      },
+      "median_construction_ms": 15.917029,
+      "missing_helper": {},
+      "overlapping_failure_signatures": {
+        "generated_block_signature_order_mismatch": 6,
+        "generated_event_set_mismatch": 16,
+        "generated_node_binding_or_presence_mismatch": 8,
+        "plan_prediction_mismatch": 14
+      },
+      "prior_node_ordinal": {
+        "comparable": 561,
+        "emitted": 577,
+        "exact": 555,
+        "expected": 637,
+        "full_agreement": 35
+      }
+    }
+  },
+  "direct-42-limited": {
+    "test/primary": {
+      "counts": {
+        "all_decoder_forwards": 1108,
+        "block_signature_order_correct": 35,
+        "complete_numerical_action_structure": 27,
+        "complete_plan_prediction": 24,
+        "complete_program_operands": 15,
+        "emitted_event_set_correct": 27,
+        "fully_stopped": 43,
+        "native_numerical_forwards": 1108,
+        "neural_context_encodings": 43,
+        "nonzero_receipts": 32,
+        "predicted_event_set_correct": 24,
+        "predicted_saves_correct": 39,
+        "succeeded": 15,
+        "tasks": 43
+      },
+      "helper_slot_ordinal": {
+        "comparable": 0,
+        "emitted": 0,
+        "exact": 0,
+        "expected": 0,
+        "full_agreement": 43
+      },
+      "median_construction_ms": 12.562709,
+      "missing_helper": {},
+      "overlapping_failure_signatures": {
+        "generated_block_signature_order_mismatch": 8,
+        "generated_event_set_mismatch": 16,
+        "generated_node_binding_or_presence_mismatch": 16,
+        "plan_prediction_mismatch": 16
+      },
+      "prior_node_ordinal": {
+        "comparable": 553,
+        "emitted": 643,
+        "exact": 549,
+        "expected": 637,
+        "full_agreement": 27
+      }
+    }
+  },
+  "direct-91": {
+    "test/primary": {
+      "counts": {
+        "all_decoder_forwards": 1135,
+        "block_signature_order_correct": 37,
+        "complete_numerical_action_structure": 32,
+        "complete_plan_prediction": 28,
+        "complete_program_operands": 20,
+        "emitted_event_set_correct": 26,
+        "fully_stopped": 43,
+        "native_numerical_forwards": 1135,
+        "neural_context_encodings": 43,
+        "nonzero_receipts": 42,
+        "predicted_event_set_correct": 28,
+        "predicted_saves_correct": 37,
+        "succeeded": 14,
+        "tasks": 43
+      },
+      "helper_slot_ordinal": {
+        "comparable": 0,
+        "emitted": 0,
+        "exact": 0,
+        "expected": 0,
+        "full_agreement": 43
+      },
+      "median_construction_ms": 12.431889,
+      "missing_helper": {},
+      "overlapping_failure_signatures": {
+        "generated_block_signature_order_mismatch": 6,
+        "generated_event_set_mismatch": 17,
+        "generated_node_binding_or_presence_mismatch": 11,
+        "plan_prediction_mismatch": 15
+      },
+      "prior_node_ordinal": {
+        "comparable": 561,
+        "emitted": 625,
+        "exact": 551,
+        "expected": 637,
+        "full_agreement": 32
+      }
+    }
+  },
+  "flat-137": {
+    "test/primary": {
+      "counts": {
+        "all_decoder_forwards": 1334,
+        "block_signature_order_correct": 32,
+        "complete_numerical_action_structure": 30,
+        "complete_plan_prediction": 26,
+        "complete_program_operands": 17,
+        "emitted_event_set_correct": 27,
+        "fully_stopped": 43,
+        "native_numerical_forwards": 1334,
+        "neural_context_encodings": 43,
+        "nonzero_receipts": 73,
+        "predicted_event_set_correct": 26,
+        "predicted_saves_correct": 39,
+        "succeeded": 14,
+        "tasks": 43
+      },
+      "helper_slot_ordinal": {
+        "comparable": 105,
+        "emitted": 151,
+        "exact": 100,
+        "expected": 105,
+        "full_agreement": 30
+      },
+      "median_construction_ms": 32.701637,
+      "missing_helper": {},
+      "overlapping_failure_signatures": {
+        "generated_block_signature_order_mismatch": 9,
+        "generated_event_set_mismatch": 16,
+        "generated_helper_selection_or_presence_mismatch": 11,
+        "generated_node_binding_or_presence_mismatch": 11,
+        "plan_prediction_mismatch": 15
+      },
+      "prior_node_ordinal": {
+        "comparable": 588,
+        "emitted": 757,
+        "exact": 573,
+        "expected": 672,
+        "full_agreement": 30
+      }
+    }
+  },
+  "flat-42": {
+    "test/fault": {
+      "counts": {
+        "all_decoder_forwards": 1606,
+        "block_signature_order_correct": 0,
+        "complete_numerical_action_structure": 0,
+        "complete_plan_prediction": 26,
+        "complete_program_operands": 0,
+        "emitted_event_set_correct": 28,
+        "fully_stopped": 43,
+        "native_numerical_forwards": 1606,
+        "neural_context_encodings": 43,
+        "nonzero_receipts": 103,
+        "predicted_event_set_correct": 26,
+        "predicted_saves_correct": 39,
+        "succeeded": 13,
+        "tasks": 43
+      },
+      "helper_slot_ordinal": {
+        "comparable": 105,
+        "emitted": 180,
+        "exact": 45,
+        "expected": 105,
+        "full_agreement": 0
+      },
+      "median_construction_ms": 32.370163,
+      "missing_helper": {},
+      "overlapping_failure_signatures": {
+        "generated_block_signature_order_mismatch": 30,
+        "generated_event_set_mismatch": 15,
+        "generated_helper_selection_or_presence_mismatch": 30,
+        "generated_node_binding_or_presence_mismatch": 30,
+        "plan_prediction_mismatch": 14
+      },
+      "prior_node_ordinal": {
+        "comparable": 587,
+        "emitted": 942,
+        "exact": 560,
+        "expected": 672,
+        "full_agreement": 0
+      }
+    },
+    "test/fault_masked": {
+      "counts": {
+        "all_decoder_forwards": 2709,
+        "block_signature_order_correct": 8,
+        "complete_numerical_action_structure": 2,
+        "complete_plan_prediction": 26,
+        "complete_program_operands": 2,
+        "emitted_event_set_correct": 18,
+        "fully_stopped": 32,
+        "native_numerical_forwards": 2709,
+        "neural_context_encodings": 43,
+        "nonzero_receipts": 373,
+        "predicted_event_set_correct": 26,
+        "predicted_saves_correct": 39,
+        "succeeded": 0,
+        "tasks": 43
+      },
+      "helper_slot_ordinal": {
+        "comparable": 102,
+        "emitted": 346,
+        "exact": 65,
+        "expected": 105,
+        "full_agreement": 4
+      },
+      "median_construction_ms": 26.591096,
+      "missing_helper": {},
+      "overlapping_failure_signatures": {
+        "generated_block_signature_order_mismatch": 35,
+        "generated_event_set_mismatch": 25,
+        "generated_helper_selection_or_presence_mismatch": 39,
+        "generated_node_binding_or_presence_mismatch": 41,
+        "plan_prediction_mismatch": 17
+      },
+      "prior_node_ordinal": {
+        "comparable": 442,
+        "emitted": 1506,
+        "exact": 398,
+        "expected": 672,
+        "full_agreement": 2
+      }
+    },
+    "test/masked": {
+      "counts": {
+        "all_decoder_forwards": 2577,
+        "block_signature_order_correct": 12,
+        "complete_numerical_action_structure": 2,
+        "complete_plan_prediction": 26,
+        "complete_program_operands": 2,
+        "emitted_event_set_correct": 18,
+        "fully_stopped": 32,
+        "native_numerical_forwards": 2577,
+        "neural_context_encodings": 43,
+        "nonzero_receipts": 334,
+        "predicted_event_set_correct": 26,
+        "predicted_saves_correct": 39,
+        "succeeded": 1,
+        "tasks": 43
+      },
+      "helper_slot_ordinal": {
+        "comparable": 91,
+        "emitted": 323,
+        "exact": 77,
+        "expected": 105,
+        "full_agreement": 9
+      },
+      "median_construction_ms": 22.826262,
+      "missing_helper": {},
+      "overlapping_failure_signatures": {
+        "generated_block_signature_order_mismatch": 31,
+        "generated_event_set_mismatch": 25,
+        "generated_helper_selection_or_presence_mismatch": 34,
+        "generated_node_binding_or_presence_mismatch": 41,
+        "plan_prediction_mismatch": 17
+      },
+      "prior_node_ordinal": {
+        "comparable": 420,
+        "emitted": 1410,
+        "exact": 384,
+        "expected": 672,
+        "full_agreement": 2
+      }
+    },
+    "test/missing_object": {
+      "counts": {
+        "all_decoder_forwards": 1211,
+        "block_signature_order_correct": 31,
+        "complete_numerical_action_structure": 29,
+        "complete_plan_prediction": 26,
+        "complete_program_operands": 5,
+        "emitted_event_set_correct": 24,
+        "fully_stopped": 43,
+        "native_numerical_forwards": 1211,
+        "neural_context_encodings": 43,
+        "nonzero_receipts": 142,
+        "predicted_event_set_correct": 26,
+        "predicted_saves_correct": 39,
+        "succeeded": 5,
+        "tasks": 43
+      },
+      "helper_slot_ordinal": {
+        "comparable": 104,
+        "emitted": 123,
+        "exact": 86,
+        "expected": 105,
+        "full_agreement": 16
+      },
+      "median_construction_ms": 23.768732,
+      "missing_helper": {
+        "emitted_buffer_read_instruction": 0,
+        "functionally_solved": 0,
+        "needs_removed_buffer_read_helper": 17,
+        "wrote_removed_slot": 0
+      },
+      "overlapping_failure_signatures": {
+        "generated_block_signature_order_mismatch": 12,
+        "generated_event_set_mismatch": 19,
+        "generated_helper_selection_or_presence_mismatch": 27,
+        "generated_node_binding_or_presence_mismatch": 14,
+        "plan_prediction_mismatch": 17
+      },
+      "prior_node_ordinal": {
+        "comparable": 570,
+        "emitted": 665,
+        "exact": 555,
+        "expected": 672,
+        "full_agreement": 29
+      }
+    },
+    "test/oracle_both": {
+      "counts": {
+        "all_decoder_forwards": 1247,
+        "block_signature_order_correct": 30,
+        "complete_numerical_action_structure": 29,
+        "complete_plan_prediction": 26,
+        "complete_program_operands": 20,
+        "emitted_event_set_correct": 27,
+        "fully_stopped": 43,
+        "native_numerical_forwards": 1247,
+        "neural_context_encodings": 43,
+        "nonzero_receipts": 59,
+        "predicted_event_set_correct": 26,
+        "predicted_saves_correct": 39,
+        "succeeded": 13,
+        "tasks": 43
+      },
+      "helper_slot_ordinal": {
+        "comparable": 104,
+        "emitted": 122,
+        "exact": 104,
+        "expected": 105,
+        "full_agreement": 34
+      },
+      "median_construction_ms": 23.395034,
+      "missing_helper": {},
+      "overlapping_failure_signatures": {
+        "generated_block_signature_order_mismatch": 13,
+        "generated_event_set_mismatch": 16,
+        "generated_helper_selection_or_presence_mismatch": 9,
+        "generated_node_binding_or_presence_mismatch": 11,
+        "plan_prediction_mismatch": 14
+      },
+      "prior_node_ordinal": {
+        "comparable": 578,
+        "emitted": 683,
+        "exact": 578,
+        "expected": 672,
+        "full_agreement": 32
+      }
+    },
+    "test/oracle_edge": {
+      "counts": {
+        "all_decoder_forwards": 1252,
+        "block_signature_order_correct": 32,
+        "complete_numerical_action_structure": 29,
+        "complete_plan_prediction": 26,
+        "complete_program_operands": 19,
+        "emitted_event_set_correct": 27,
+        "fully_stopped": 43,
+        "native_numerical_forwards": 1252,
+        "neural_context_encodings": 43,
+        "nonzero_receipts": 66,
+        "predicted_event_set_correct": 26,
+        "predicted_saves_correct": 39,
+        "succeeded": 13,
+        "tasks": 43
+      },
+      "helper_slot_ordinal": {
+        "comparable": 103,
+        "emitted": 127,
+        "exact": 95,
+        "expected": 105,
+        "full_agreement": 29
+      },
+      "median_construction_ms": 23.969211,
+      "missing_helper": {},
+      "overlapping_failure_signatures": {
+        "generated_block_signature_order_mismatch": 11,
+        "generated_event_set_mismatch": 16,
+        "generated_helper_selection_or_presence_mismatch": 14,
+        "generated_node_binding_or_presence_mismatch": 14,
+        "plan_prediction_mismatch": 14
+      },
+      "prior_node_ordinal": {
+        "comparable": 572,
+        "emitted": 687,
+        "exact": 572,
+        "expected": 672,
+        "full_agreement": 29
+      }
+    },
+    "test/oracle_slot": {
+      "counts": {
+        "all_decoder_forwards": 1210,
+        "block_signature_order_correct": 30,
+        "complete_numerical_action_structure": 29,
+        "complete_plan_prediction": 26,
+        "complete_program_operands": 19,
+        "emitted_event_set_correct": 27,
+        "fully_stopped": 43,
+        "native_numerical_forwards": 1210,
+        "neural_context_encodings": 43,
+        "nonzero_receipts": 50,
+        "predicted_event_set_correct": 26,
+        "predicted_saves_correct": 39,
+        "succeeded": 13,
+        "tasks": 43
+      },
+      "helper_slot_ordinal": {
+        "comparable": 104,
+        "emitted": 120,
+        "exact": 104,
+        "expected": 105,
+        "full_agreement": 34
+      },
+      "median_construction_ms": 23.954595,
+      "missing_helper": {},
+      "overlapping_failure_signatures": {
+        "generated_block_signature_order_mismatch": 13,
+        "generated_event_set_mismatch": 16,
+        "generated_helper_selection_or_presence_mismatch": 9,
+        "generated_node_binding_or_presence_mismatch": 14,
+        "plan_prediction_mismatch": 14
+      },
+      "prior_node_ordinal": {
+        "comparable": 569,
+        "emitted": 664,
+        "exact": 552,
+        "expected": 672,
+        "full_agreement": 29
+      }
+    },
+    "test/primary": {
+      "counts": {
+        "all_decoder_forwards": 1199,
+        "block_signature_order_correct": 32,
+        "complete_numerical_action_structure": 29,
+        "complete_plan_prediction": 26,
+        "complete_program_operands": 19,
+        "emitted_event_set_correct": 27,
+        "fully_stopped": 43,
+        "native_numerical_forwards": 1199,
+        "neural_context_encodings": 43,
+        "nonzero_receipts": 54,
+        "predicted_event_set_correct": 26,
+        "predicted_saves_correct": 39,
+        "succeeded": 13,
+        "tasks": 43
+      },
+      "helper_slot_ordinal": {
+        "comparable": 103,
+        "emitted": 119,
+        "exact": 95,
+        "expected": 105,
+        "full_agreement": 29
+      },
+      "median_construction_ms": 25.750549,
+      "missing_helper": {},
+      "overlapping_failure_signatures": {
+        "generated_block_signature_order_mismatch": 11,
+        "generated_event_set_mismatch": 16,
+        "generated_helper_selection_or_presence_mismatch": 14,
+        "generated_node_binding_or_presence_mismatch": 14,
+        "plan_prediction_mismatch": 14
+      },
+      "prior_node_ordinal": {
+        "comparable": 563,
+        "emitted": 655,
+        "exact": 546,
+        "expected": 672,
+        "full_agreement": 29
+      }
+    },
+    "test/teacher_library": {
+      "counts": {
+        "all_decoder_forwards": 1199,
+        "block_signature_order_correct": 32,
+        "complete_numerical_action_structure": 29,
+        "complete_plan_prediction": 26,
+        "complete_program_operands": 19,
+        "emitted_event_set_correct": 27,
+        "fully_stopped": 43,
+        "native_numerical_forwards": 1199,
+        "neural_context_encodings": 43,
+        "nonzero_receipts": 54,
+        "predicted_event_set_correct": 26,
+        "predicted_saves_correct": 39,
+        "succeeded": 13,
+        "tasks": 43
+      },
+      "helper_slot_ordinal": {
+        "comparable": 103,
+        "emitted": 119,
+        "exact": 95,
+        "expected": 105,
+        "full_agreement": 29
+      },
+      "median_construction_ms": 21.963681,
+      "missing_helper": {},
+      "overlapping_failure_signatures": {
+        "generated_block_signature_order_mismatch": 11,
+        "generated_event_set_mismatch": 16,
+        "generated_helper_selection_or_presence_mismatch": 14,
+        "generated_node_binding_or_presence_mismatch": 14,
+        "plan_prediction_mismatch": 14
+      },
+      "prior_node_ordinal": {
+        "comparable": 563,
+        "emitted": 655,
+        "exact": 546,
+        "expected": 672,
+        "full_agreement": 29
+      }
+    }
+  },
+  "flat-91": {
+    "test/primary": {
+      "counts": {
+        "all_decoder_forwards": 1381,
+        "block_signature_order_correct": 37,
+        "complete_numerical_action_structure": 32,
+        "complete_plan_prediction": 24,
+        "complete_program_operands": 18,
+        "emitted_event_set_correct": 24,
+        "fully_stopped": 42,
+        "native_numerical_forwards": 1381,
+        "neural_context_encodings": 43,
+        "nonzero_receipts": 74,
+        "predicted_event_set_correct": 24,
+        "predicted_saves_correct": 37,
+        "succeeded": 12,
+        "tasks": 43
+      },
+      "helper_slot_ordinal": {
+        "comparable": 105,
+        "emitted": 144,
+        "exact": 102,
+        "expected": 105,
+        "full_agreement": 32
+      },
+      "median_construction_ms": 25.0162,
+      "missing_helper": {},
+      "overlapping_failure_signatures": {
+        "generated_block_signature_order_mismatch": 6,
+        "generated_event_set_mismatch": 19,
+        "generated_helper_selection_or_presence_mismatch": 11,
+        "generated_node_binding_or_presence_mismatch": 11,
+        "plan_prediction_mismatch": 16
+      },
+      "prior_node_ordinal": {
+        "comparable": 575,
+        "emitted": 780,
+        "exact": 572,
+        "expected": 672,
+        "full_agreement": 32
+      }
+    }
+  },
+  "interactive-137": {
+    "test/primary": {
+      "counts": {
+        "all_decoder_forwards": 1204,
+        "block_signature_order_correct": 32,
+        "complete_numerical_action_structure": 32,
+        "complete_plan_prediction": 26,
+        "complete_program_operands": 21,
+        "emitted_event_set_correct": 24,
+        "fully_stopped": 43,
+        "native_numerical_forwards": 1204,
+        "neural_context_encodings": 43,
+        "nonzero_receipts": 51,
+        "predicted_event_set_correct": 26,
+        "predicted_saves_correct": 37,
+        "succeeded": 12,
+        "tasks": 43
+      },
+      "helper_slot_ordinal": {
+        "comparable": 0,
+        "emitted": 0,
+        "exact": 0,
+        "expected": 0,
+        "full_agreement": 43
+      },
+      "median_construction_ms": 16.248146,
+      "missing_helper": {},
+      "overlapping_failure_signatures": {
+        "generated_block_signature_order_mismatch": 11,
+        "generated_event_set_mismatch": 19,
+        "generated_node_binding_or_presence_mismatch": 11,
+        "plan_prediction_mismatch": 17
+      },
+      "prior_node_ordinal": {
+        "comparable": 573,
+        "emitted": 673,
+        "exact": 551,
+        "expected": 637,
+        "full_agreement": 32
+      }
+    }
+  },
+  "interactive-42": {
+    "test/fault": {
+      "counts": {
+        "all_decoder_forwards": 1561,
+        "block_signature_order_correct": 0,
+        "complete_numerical_action_structure": 0,
+        "complete_plan_prediction": 26,
+        "complete_program_operands": 0,
+        "emitted_event_set_correct": 29,
+        "fully_stopped": 43,
+        "native_numerical_forwards": 1561,
+        "neural_context_encodings": 43,
+        "nonzero_receipts": 72,
+        "predicted_event_set_correct": 26,
+        "predicted_saves_correct": 39,
+        "succeeded": 14,
+        "tasks": 43
+      },
+      "helper_slot_ordinal": {
+        "comparable": 0,
+        "emitted": 0,
+        "exact": 0,
+        "expected": 0,
+        "full_agreement": 43
+      },
+      "median_construction_ms": 22.478315,
+      "missing_helper": {},
+      "overlapping_failure_signatures": {
+        "generated_block_signature_order_mismatch": 29,
+        "generated_event_set_mismatch": 14,
+        "generated_node_binding_or_presence_mismatch": 29,
+        "plan_prediction_mismatch": 17
+      },
+      "prior_node_ordinal": {
+        "comparable": 567,
+        "emitted": 939,
+        "exact": 539,
+        "expected": 637,
+        "full_agreement": 0
+      }
+    },
+    "test/fault_masked": {
+      "counts": {
+        "all_decoder_forwards": 1503,
+        "block_signature_order_correct": 18,
+        "complete_numerical_action_structure": 17,
+        "complete_plan_prediction": 26,
+        "complete_program_operands": 14,
+        "emitted_event_set_correct": 26,
+        "fully_stopped": 43,
+        "native_numerical_forwards": 1503,
+        "neural_context_encodings": 43,
+        "nonzero_receipts": 283,
+        "predicted_event_set_correct": 26,
+        "predicted_saves_correct": 39,
+        "succeeded": 0,
+        "tasks": 43
+      },
+      "helper_slot_ordinal": {
+        "comparable": 0,
+        "emitted": 0,
+        "exact": 0,
+        "expected": 0,
+        "full_agreement": 43
+      },
+      "median_construction_ms": 16.20617,
+      "missing_helper": {},
+      "overlapping_failure_signatures": {
+        "generated_block_signature_order_mismatch": 25,
+        "generated_event_set_mismatch": 17,
+        "generated_node_binding_or_presence_mismatch": 26,
+        "plan_prediction_mismatch": 17
+      },
+      "prior_node_ordinal": {
+        "comparable": 536,
+        "emitted": 759,
+        "exact": 502,
+        "expected": 637,
+        "full_agreement": 17
+      }
+    },
+    "test/masked": {
+      "counts": {
+        "all_decoder_forwards": 1438,
+        "block_signature_order_correct": 26,
+        "complete_numerical_action_structure": 23,
+        "complete_plan_prediction": 26,
+        "complete_program_operands": 17,
+        "emitted_event_set_correct": 26,
+        "fully_stopped": 43,
+        "native_numerical_forwards": 1438,
+        "neural_context_encodings": 43,
+        "nonzero_receipts": 162,
+        "predicted_event_set_correct": 26,
+        "predicted_saves_correct": 39,
+        "succeeded": 7,
+        "tasks": 43
+      },
+      "helper_slot_ordinal": {
+        "comparable": 0,
+        "emitted": 0,
+        "exact": 0,
+        "expected": 0,
+        "full_agreement": 43
+      },
+      "median_construction_ms": 16.458456,
+      "missing_helper": {},
+      "overlapping_failure_signatures": {
+        "generated_block_signature_order_mismatch": 17,
+        "generated_event_set_mismatch": 17,
+        "generated_node_binding_or_presence_mismatch": 23,
+        "plan_prediction_mismatch": 17
+      },
+      "prior_node_ordinal": {
+        "comparable": 534,
+        "emitted": 717,
+        "exact": 503,
+        "expected": 637,
+        "full_agreement": 20
+      }
+    },
+    "test/primary": {
+      "counts": {
+        "all_decoder_forwards": 1496,
+        "block_signature_order_correct": 34,
+        "complete_numerical_action_structure": 32,
+        "complete_plan_prediction": 26,
+        "complete_program_operands": 20,
+        "emitted_event_set_correct": 29,
+        "fully_stopped": 41,
+        "native_numerical_forwards": 1496,
+        "neural_context_encodings": 43,
+        "nonzero_receipts": 60,
+        "predicted_event_set_correct": 26,
+        "predicted_saves_correct": 39,
+        "succeeded": 14,
+        "tasks": 43
+      },
+      "helper_slot_ordinal": {
+        "comparable": 0,
+        "emitted": 0,
+        "exact": 0,
+        "expected": 0,
+        "full_agreement": 43
+      },
+      "median_construction_ms": 19.489063,
+      "missing_helper": {},
+      "overlapping_failure_signatures": {
+        "generated_block_signature_order_mismatch": 9,
+        "generated_event_set_mismatch": 14,
+        "generated_node_binding_or_presence_mismatch": 11,
+        "plan_prediction_mismatch": 17
+      },
+      "prior_node_ordinal": {
+        "comparable": 573,
+        "emitted": 954,
+        "exact": 547,
+        "expected": 637,
+        "full_agreement": 32
+      }
+    }
+  },
+  "interactive-91": {
+    "test/primary": {
+      "counts": {
+        "all_decoder_forwards": 1665,
+        "block_signature_order_correct": 29,
+        "complete_numerical_action_structure": 32,
+        "complete_plan_prediction": 26,
+        "complete_program_operands": 14,
+        "emitted_event_set_correct": 26,
+        "fully_stopped": 40,
+        "native_numerical_forwards": 1665,
+        "neural_context_encodings": 43,
+        "nonzero_receipts": 95,
+        "predicted_event_set_correct": 26,
+        "predicted_saves_correct": 37,
+        "succeeded": 14,
+        "tasks": 43
+      },
+      "helper_slot_ordinal": {
+        "comparable": 0,
+        "emitted": 0,
+        "exact": 0,
+        "expected": 0,
+        "full_agreement": 43
+      },
+      "median_construction_ms": 17.815269,
+      "missing_helper": {},
+      "overlapping_failure_signatures": {
+        "generated_block_signature_order_mismatch": 14,
+        "generated_event_set_mismatch": 17,
+        "generated_node_binding_or_presence_mismatch": 11,
+        "plan_prediction_mismatch": 14
+      },
+      "prior_node_ordinal": {
+        "comparable": 566,
+        "emitted": 1111,
+        "exact": 554,
+        "expected": 637,
+        "full_agreement": 32
+      }
+    }
+  },
+  "progressive-137": {
+    "test/primary": {
+      "counts": {
+        "all_decoder_forwards": 2502,
+        "block_signature_order_correct": 29,
+        "complete_numerical_action_structure": 24,
+        "complete_plan_prediction": 26,
+        "complete_program_operands": 11,
+        "emitted_event_set_correct": 23,
+        "fully_stopped": 35,
+        "native_numerical_forwards": 2502,
+        "neural_context_encodings": 43,
+        "nonzero_receipts": 236,
+        "predicted_event_set_correct": 26,
+        "predicted_saves_correct": 37,
+        "succeeded": 9,
+        "tasks": 43
+      },
+      "helper_slot_ordinal": {
+        "comparable": 105,
+        "emitted": 363,
+        "exact": 94,
+        "expected": 105,
+        "full_agreement": 27
+      },
+      "median_construction_ms": 42.751312,
+      "missing_helper": {},
+      "overlapping_failure_signatures": {
+        "generated_block_signature_order_mismatch": 14,
+        "generated_event_set_mismatch": 20,
+        "generated_helper_selection_or_presence_mismatch": 16,
+        "generated_node_binding_or_presence_mismatch": 20,
+        "plan_prediction_mismatch": 17
+      },
+      "prior_node_ordinal": {
+        "comparable": 569,
+        "emitted": 1623,
+        "exact": 523,
+        "expected": 672,
+        "full_agreement": 23
+      }
+    }
+  },
+  "progressive-42": {
+    "test/fault": {
+      "counts": {
+        "all_decoder_forwards": 2531,
+        "block_signature_order_correct": 0,
+        "complete_numerical_action_structure": 0,
+        "complete_plan_prediction": 26,
+        "complete_program_operands": 0,
+        "emitted_event_set_correct": 21,
+        "fully_stopped": 38,
+        "native_numerical_forwards": 2531,
+        "neural_context_encodings": 43,
+        "nonzero_receipts": 248,
+        "predicted_event_set_correct": 26,
+        "predicted_saves_correct": 39,
+        "succeeded": 13,
+        "tasks": 43
+      },
+      "helper_slot_ordinal": {
+        "comparable": 105,
+        "emitted": 339,
+        "exact": 48,
+        "expected": 105,
+        "full_agreement": 0
+      },
+      "median_construction_ms": 51.224392,
+      "missing_helper": {},
+      "overlapping_failure_signatures": {
+        "generated_block_signature_order_mismatch": 30,
+        "generated_event_set_mismatch": 22,
+        "generated_helper_selection_or_presence_mismatch": 30,
+        "generated_node_binding_or_presence_mismatch": 30,
+        "plan_prediction_mismatch": 16
+      },
+      "prior_node_ordinal": {
+        "comparable": 591,
+        "emitted": 1522,
+        "exact": 526,
+        "expected": 672,
+        "full_agreement": 0
+      }
+    },
+    "test/fault_masked": {
+      "counts": {
+        "all_decoder_forwards": 3950,
+        "block_signature_order_correct": 15,
+        "complete_numerical_action_structure": 6,
+        "complete_plan_prediction": 26,
+        "complete_program_operands": 2,
+        "emitted_event_set_correct": 10,
+        "fully_stopped": 27,
+        "native_numerical_forwards": 3950,
+        "neural_context_encodings": 43,
+        "nonzero_receipts": 836,
+        "predicted_event_set_correct": 26,
+        "predicted_saves_correct": 39,
+        "succeeded": 0,
+        "tasks": 43
+      },
+      "helper_slot_ordinal": {
+        "comparable": 93,
+        "emitted": 471,
+        "exact": 78,
+        "expected": 105,
+        "full_agreement": 11
+      },
+      "median_construction_ms": 79.00189,
+      "missing_helper": {},
+      "overlapping_failure_signatures": {
+        "generated_block_signature_order_mismatch": 28,
+        "generated_event_set_mismatch": 33,
+        "generated_helper_selection_or_presence_mismatch": 32,
+        "generated_node_binding_or_presence_mismatch": 37,
+        "plan_prediction_mismatch": 17
+      },
+      "prior_node_ordinal": {
+        "comparable": 494,
+        "emitted": 2685,
+        "exact": 460,
+        "expected": 672,
+        "full_agreement": 6
+      }
+    },
+    "test/masked": {
+      "counts": {
+        "all_decoder_forwards": 4039,
+        "block_signature_order_correct": 15,
+        "complete_numerical_action_structure": 6,
+        "complete_plan_prediction": 26,
+        "complete_program_operands": 3,
+        "emitted_event_set_correct": 10,
+        "fully_stopped": 26,
+        "native_numerical_forwards": 4039,
+        "neural_context_encodings": 43,
+        "nonzero_receipts": 810,
+        "predicted_event_set_correct": 26,
+        "predicted_saves_correct": 39,
+        "succeeded": 0,
+        "tasks": 43
+      },
+      "helper_slot_ordinal": {
+        "comparable": 93,
+        "emitted": 484,
+        "exact": 78,
+        "expected": 105,
+        "full_agreement": 11
+      },
+      "median_construction_ms": 145.754564,
+      "missing_helper": {},
+      "overlapping_failure_signatures": {
+        "generated_block_signature_order_mismatch": 28,
+        "generated_event_set_mismatch": 33,
+        "generated_helper_selection_or_presence_mismatch": 32,
+        "generated_node_binding_or_presence_mismatch": 37,
+        "plan_prediction_mismatch": 17
+      },
+      "prior_node_ordinal": {
+        "comparable": 489,
+        "emitted": 2735,
+        "exact": 457,
+        "expected": 672,
+        "full_agreement": 6
+      }
+    },
+    "test/missing_object": {
+      "counts": {
+        "all_decoder_forwards": 2197,
+        "block_signature_order_correct": 30,
+        "complete_numerical_action_structure": 28,
+        "complete_plan_prediction": 26,
+        "complete_program_operands": 3,
+        "emitted_event_set_correct": 17,
+        "fully_stopped": 38,
+        "native_numerical_forwards": 2197,
+        "neural_context_encodings": 43,
+        "nonzero_receipts": 300,
+        "predicted_event_set_correct": 26,
+        "predicted_saves_correct": 39,
+        "succeeded": 6,
+        "tasks": 43
+      },
+      "helper_slot_ordinal": {
+        "comparable": 105,
+        "emitted": 288,
+        "exact": 85,
+        "expected": 105,
+        "full_agreement": 12
+      },
+      "median_construction_ms": 40.072196,
+      "missing_helper": {
+        "emitted_buffer_read_instruction": 0,
+        "functionally_solved": 0,
+        "needs_removed_buffer_read_helper": 17,
+        "wrote_removed_slot": 0
+      },
+      "overlapping_failure_signatures": {
+        "generated_block_signature_order_mismatch": 13,
+        "generated_event_set_mismatch": 26,
+        "generated_helper_selection_or_presence_mismatch": 31,
+        "generated_node_binding_or_presence_mismatch": 19,
+        "plan_prediction_mismatch": 17
+      },
+      "prior_node_ordinal": {
+        "comparable": 591,
+        "emitted": 1275,
+        "exact": 551,
+        "expected": 672,
+        "full_agreement": 21
+      }
+    },
+    "test/oracle_both": {
+      "counts": {
+        "all_decoder_forwards": 1777,
+        "block_signature_order_correct": 34,
+        "complete_numerical_action_structure": 29,
+        "complete_plan_prediction": 26,
+        "complete_program_operands": 22,
+        "emitted_event_set_correct": 25,
+        "fully_stopped": 41,
+        "native_numerical_forwards": 1777,
+        "neural_context_encodings": 43,
+        "nonzero_receipts": 167,
+        "predicted_event_set_correct": 26,
+        "predicted_saves_correct": 39,
+        "succeeded": 18,
+        "tasks": 43
+      },
+      "helper_slot_ordinal": {
+        "comparable": 105,
+        "emitted": 230,
+        "exact": 105,
+        "expected": 105,
+        "full_agreement": 34
+      },
+      "median_construction_ms": 41.149905,
+      "missing_helper": {},
+      "overlapping_failure_signatures": {
+        "generated_block_signature_order_mismatch": 9,
+        "generated_event_set_mismatch": 18,
+        "generated_helper_selection_or_presence_mismatch": 9,
+        "generated_node_binding_or_presence_mismatch": 14,
+        "plan_prediction_mismatch": 16
+      },
+      "prior_node_ordinal": {
+        "comparable": 591,
+        "emitted": 1053,
+        "exact": 591,
+        "expected": 672,
+        "full_agreement": 29
+      }
+    },
+    "test/oracle_edge": {
+      "counts": {
+        "all_decoder_forwards": 1809,
+        "block_signature_order_correct": 33,
+        "complete_numerical_action_structure": 28,
+        "complete_plan_prediction": 26,
+        "complete_program_operands": 20,
+        "emitted_event_set_correct": 25,
+        "fully_stopped": 41,
+        "native_numerical_forwards": 1809,
+        "neural_context_encodings": 43,
+        "nonzero_receipts": 175,
+        "predicted_event_set_correct": 26,
+        "predicted_saves_correct": 39,
+        "succeeded": 17,
+        "tasks": 43
+      },
+      "helper_slot_ordinal": {
+        "comparable": 105,
+        "emitted": 237,
+        "exact": 97,
+        "expected": 105,
+        "full_agreement": 32
+      },
+      "median_construction_ms": 40.736675,
+      "missing_helper": {},
+      "overlapping_failure_signatures": {
+        "generated_block_signature_order_mismatch": 9,
+        "generated_event_set_mismatch": 18,
+        "generated_helper_selection_or_presence_mismatch": 10,
+        "generated_node_binding_or_presence_mismatch": 14,
+        "plan_prediction_mismatch": 16
+      },
+      "prior_node_ordinal": {
+        "comparable": 591,
+        "emitted": 1082,
+        "exact": 591,
+        "expected": 672,
+        "full_agreement": 28
+      }
+    },
+    "test/oracle_slot": {
+      "counts": {
+        "all_decoder_forwards": 2247,
+        "block_signature_order_correct": 29,
+        "complete_numerical_action_structure": 27,
+        "complete_plan_prediction": 26,
+        "complete_program_operands": 17,
+        "emitted_event_set_correct": 21,
+        "fully_stopped": 38,
+        "native_numerical_forwards": 2247,
+        "neural_context_encodings": 43,
+        "nonzero_receipts": 217,
+        "predicted_event_set_correct": 26,
+        "predicted_saves_correct": 39,
+        "succeeded": 13,
+        "tasks": 43
+      },
+      "helper_slot_ordinal": {
+        "comparable": 105,
+        "emitted": 295,
+        "exact": 105,
+        "expected": 105,
+        "full_agreement": 29
+      },
+      "median_construction_ms": 42.360133,
+      "missing_helper": {},
+      "overlapping_failure_signatures": {
+        "generated_block_signature_order_mismatch": 14,
+        "generated_event_set_mismatch": 22,
+        "generated_helper_selection_or_presence_mismatch": 14,
+        "generated_node_binding_or_presence_mismatch": 19,
+        "plan_prediction_mismatch": 16
+      },
+      "prior_node_ordinal": {
+        "comparable": 591,
+        "emitted": 1311,
+        "exact": 551,
+        "expected": 672,
+        "full_agreement": 21
+      }
+    },
+    "test/primary": {
+      "counts": {
+        "all_decoder_forwards": 2266,
+        "block_signature_order_correct": 28,
+        "complete_numerical_action_structure": 26,
+        "complete_plan_prediction": 26,
+        "complete_program_operands": 17,
+        "emitted_event_set_correct": 21,
+        "fully_stopped": 38,
+        "native_numerical_forwards": 2266,
+        "neural_context_encodings": 43,
+        "nonzero_receipts": 220,
+        "predicted_event_set_correct": 26,
+        "predicted_saves_correct": 39,
+        "succeeded": 12,
+        "tasks": 43
+      },
+      "helper_slot_ordinal": {
+        "comparable": 105,
+        "emitted": 299,
+        "exact": 97,
+        "expected": 105,
+        "full_agreement": 28
+      },
+      "median_construction_ms": 48.315924,
+      "missing_helper": {},
+      "overlapping_failure_signatures": {
+        "generated_block_signature_order_mismatch": 15,
+        "generated_event_set_mismatch": 22,
+        "generated_helper_selection_or_presence_mismatch": 15,
+        "generated_node_binding_or_presence_mismatch": 20,
+        "plan_prediction_mismatch": 16
+      },
+      "prior_node_ordinal": {
+        "comparable": 591,
+        "emitted": 1328,
+        "exact": 552,
+        "expected": 672,
+        "full_agreement": 21
+      }
+    },
+    "test/teacher_library": {
+      "counts": {
+        "all_decoder_forwards": 2266,
+        "block_signature_order_correct": 28,
+        "complete_numerical_action_structure": 26,
+        "complete_plan_prediction": 26,
+        "complete_program_operands": 17,
+        "emitted_event_set_correct": 21,
+        "fully_stopped": 38,
+        "native_numerical_forwards": 2266,
+        "neural_context_encodings": 43,
+        "nonzero_receipts": 220,
+        "predicted_event_set_correct": 26,
+        "predicted_saves_correct": 39,
+        "succeeded": 12,
+        "tasks": 43
+      },
+      "helper_slot_ordinal": {
+        "comparable": 105,
+        "emitted": 299,
+        "exact": 97,
+        "expected": 105,
+        "full_agreement": 28
+      },
+      "median_construction_ms": 42.036161,
+      "missing_helper": {},
+      "overlapping_failure_signatures": {
+        "generated_block_signature_order_mismatch": 15,
+        "generated_event_set_mismatch": 22,
+        "generated_helper_selection_or_presence_mismatch": 15,
+        "generated_node_binding_or_presence_mismatch": 20,
+        "plan_prediction_mismatch": 16
+      },
+      "prior_node_ordinal": {
+        "comparable": 591,
+        "emitted": 1328,
+        "exact": 552,
+        "expected": 672,
+        "full_agreement": 21
+      }
+    }
+  },
+  "progressive-91": {
+    "test/primary": {
+      "counts": {
+        "all_decoder_forwards": 1510,
+        "block_signature_order_correct": 33,
+        "complete_numerical_action_structure": 29,
+        "complete_plan_prediction": 26,
+        "complete_program_operands": 11,
+        "emitted_event_set_correct": 21,
+        "fully_stopped": 41,
+        "native_numerical_forwards": 1510,
+        "neural_context_encodings": 43,
+        "nonzero_receipts": 97,
+        "predicted_event_set_correct": 26,
+        "predicted_saves_correct": 37,
+        "succeeded": 8,
+        "tasks": 43
+      },
+      "helper_slot_ordinal": {
+        "comparable": 105,
+        "emitted": 160,
+        "exact": 101,
+        "expected": 105,
+        "full_agreement": 32
+      },
+      "median_construction_ms": 30.837604,
+      "missing_helper": {},
+      "overlapping_failure_signatures": {
+        "generated_block_signature_order_mismatch": 10,
+        "generated_event_set_mismatch": 22,
+        "generated_helper_selection_or_presence_mismatch": 11,
+        "generated_node_binding_or_presence_mismatch": 20,
+        "plan_prediction_mismatch": 17
+      },
+      "prior_node_ordinal": {
+        "comparable": 576,
+        "emitted": 840,
+        "exact": 553,
+        "expected": 672,
+        "full_agreement": 21
+      }
+    }
+  },
+  "typed-137": {
+    "test/primary": {
+      "counts": {
+        "all_decoder_forwards": 1285,
+        "block_signature_order_correct": 29,
+        "complete_numerical_action_structure": 26,
+        "complete_plan_prediction": 26,
+        "complete_program_operands": 7,
+        "emitted_event_set_correct": 24,
+        "fully_stopped": 43,
+        "native_numerical_forwards": 1285,
+        "neural_context_encodings": 43,
+        "nonzero_receipts": 75,
+        "predicted_event_set_correct": 26,
+        "predicted_saves_correct": 39,
+        "succeeded": 7,
+        "tasks": 43
+      },
+      "helper_slot_ordinal": {
+        "comparable": 105,
+        "emitted": 135,
+        "exact": 102,
+        "expected": 105,
+        "full_agreement": 32
+      },
+      "median_construction_ms": 41.348623,
+      "missing_helper": {},
+      "overlapping_failure_signatures": {
+        "generated_block_signature_order_mismatch": 14,
+        "generated_event_set_mismatch": 19,
+        "generated_helper_selection_or_presence_mismatch": 11,
+        "generated_node_binding_or_presence_mismatch": 22,
+        "plan_prediction_mismatch": 17
+      },
+      "prior_node_ordinal": {
+        "comparable": 553,
+        "emitted": 712,
+        "exact": 529,
+        "expected": 672,
+        "full_agreement": 20
+      }
+    }
+  },
+  "typed-42": {
+    "test/fault": {
+      "counts": {
+        "all_decoder_forwards": 1586,
+        "block_signature_order_correct": 0,
+        "complete_numerical_action_structure": 0,
+        "complete_plan_prediction": 26,
+        "complete_program_operands": 0,
+        "emitted_event_set_correct": 27,
+        "fully_stopped": 43,
+        "native_numerical_forwards": 1586,
+        "neural_context_encodings": 43,
+        "nonzero_receipts": 85,
+        "predicted_event_set_correct": 26,
+        "predicted_saves_correct": 39,
+        "succeeded": 14,
+        "tasks": 43
+      },
+      "helper_slot_ordinal": {
+        "comparable": 105,
+        "emitted": 189,
+        "exact": 48,
+        "expected": 105,
+        "full_agreement": 0
+      },
+      "median_construction_ms": 44.402606,
+      "missing_helper": {},
+      "overlapping_failure_signatures": {
+        "generated_block_signature_order_mismatch": 29,
+        "generated_event_set_mismatch": 16,
+        "generated_helper_selection_or_presence_mismatch": 29,
+        "generated_node_binding_or_presence_mismatch": 29,
+        "plan_prediction_mismatch": 14
+      },
+      "prior_node_ordinal": {
+        "comparable": 610,
+        "emitted": 960,
+        "exact": 527,
+        "expected": 672,
+        "full_agreement": 0
+      }
+    },
+    "test/fault_masked": {
+      "counts": {
+        "all_decoder_forwards": 1483,
+        "block_signature_order_correct": 31,
+        "complete_numerical_action_structure": 21,
+        "complete_plan_prediction": 26,
+        "complete_program_operands": 15,
+        "emitted_event_set_correct": 23,
+        "fully_stopped": 42,
+        "native_numerical_forwards": 1483,
+        "neural_context_encodings": 43,
+        "nonzero_receipts": 264,
+        "predicted_event_set_correct": 26,
+        "predicted_saves_correct": 39,
+        "succeeded": 0,
+        "tasks": 43
+      },
+      "helper_slot_ordinal": {
+        "comparable": 104,
+        "emitted": 316,
+        "exact": 83,
+        "expected": 105,
+        "full_agreement": 24
+      },
+      "median_construction_ms": 36.945457,
+      "missing_helper": {},
+      "overlapping_failure_signatures": {
+        "generated_block_signature_order_mismatch": 12,
+        "generated_event_set_mismatch": 20,
+        "generated_helper_selection_or_presence_mismatch": 19,
+        "generated_node_binding_or_presence_mismatch": 22,
+        "plan_prediction_mismatch": 17
+      },
+      "prior_node_ordinal": {
+        "comparable": 562,
+        "emitted": 1023,
+        "exact": 482,
+        "expected": 672,
+        "full_agreement": 21
+      }
+    },
+    "test/masked": {
+      "counts": {
+        "all_decoder_forwards": 1416,
+        "block_signature_order_correct": 25,
+        "complete_numerical_action_structure": 15,
+        "complete_plan_prediction": 26,
+        "complete_program_operands": 12,
+        "emitted_event_set_correct": 23,
+        "fully_stopped": 42,
+        "native_numerical_forwards": 1416,
+        "neural_context_encodings": 43,
+        "nonzero_receipts": 173,
+        "predicted_event_set_correct": 26,
+        "predicted_saves_correct": 39,
+        "succeeded": 6,
+        "tasks": 43
+      },
+      "helper_slot_ordinal": {
+        "comparable": 101,
+        "emitted": 311,
+        "exact": 79,
+        "expected": 105,
+        "full_agreement": 21
+      },
+      "median_construction_ms": 37.090539,
+      "missing_helper": {},
+      "overlapping_failure_signatures": {
+        "generated_block_signature_order_mismatch": 18,
+        "generated_event_set_mismatch": 20,
+        "generated_helper_selection_or_presence_mismatch": 22,
+        "generated_node_binding_or_presence_mismatch": 28,
+        "plan_prediction_mismatch": 17
+      },
+      "prior_node_ordinal": {
+        "comparable": 533,
+        "emitted": 950,
+        "exact": 455,
+        "expected": 672,
+        "full_agreement": 15
+      }
+    },
+    "test/missing_object": {
+      "counts": {
+        "all_decoder_forwards": 1208,
+        "block_signature_order_correct": 34,
+        "complete_numerical_action_structure": 30,
+        "complete_plan_prediction": 26,
+        "complete_program_operands": 6,
+        "emitted_event_set_correct": 26,
+        "fully_stopped": 43,
+        "native_numerical_forwards": 1208,
+        "neural_context_encodings": 43,
+        "nonzero_receipts": 131,
+        "predicted_event_set_correct": 26,
+        "predicted_saves_correct": 39,
+        "succeeded": 9,
+        "tasks": 43
+      },
+      "helper_slot_ordinal": {
+        "comparable": 104,
+        "emitted": 126,
+        "exact": 81,
+        "expected": 105,
+        "full_agreement": 16
+      },
+      "median_construction_ms": 30.648149,
+      "missing_helper": {
+        "emitted_buffer_read_instruction": 0,
+        "functionally_solved": 0,
+        "needs_removed_buffer_read_helper": 17,
+        "wrote_removed_slot": 0
+      },
+      "overlapping_failure_signatures": {
+        "generated_block_signature_order_mismatch": 9,
+        "generated_event_set_mismatch": 17,
+        "generated_helper_selection_or_presence_mismatch": 27,
+        "generated_node_binding_or_presence_mismatch": 17,
+        "plan_prediction_mismatch": 17
+      },
+      "prior_node_ordinal": {
+        "comparable": 584,
+        "emitted": 674,
+        "exact": 550,
+        "expected": 672,
+        "full_agreement": 23
+      }
+    },
+    "test/oracle_both": {
+      "counts": {
+        "all_decoder_forwards": 1191,
+        "block_signature_order_correct": 41,
+        "complete_numerical_action_structure": 35,
+        "complete_plan_prediction": 26,
+        "complete_program_operands": 26,
+        "emitted_event_set_correct": 27,
+        "fully_stopped": 43,
+        "native_numerical_forwards": 1191,
+        "neural_context_encodings": 43,
+        "nonzero_receipts": 32,
+        "predicted_event_set_correct": 26,
+        "predicted_saves_correct": 39,
+        "succeeded": 21,
+        "tasks": 43
+      },
+      "helper_slot_ordinal": {
+        "comparable": 105,
+        "emitted": 126,
+        "exact": 105,
+        "expected": 105,
+        "full_agreement": 35
+      },
+      "median_construction_ms": 30.78889,
+      "missing_helper": {},
+      "overlapping_failure_signatures": {
+        "generated_block_signature_order_mismatch": 2,
+        "generated_event_set_mismatch": 16,
+        "generated_helper_selection_or_presence_mismatch": 8,
+        "generated_node_binding_or_presence_mismatch": 8,
+        "plan_prediction_mismatch": 14
+      },
+      "prior_node_ordinal": {
+        "comparable": 592,
+        "emitted": 663,
+        "exact": 592,
+        "expected": 672,
+        "full_agreement": 35
+      }
+    },
+    "test/oracle_edge": {
+      "counts": {
+        "all_decoder_forwards": 1191,
+        "block_signature_order_correct": 41,
+        "complete_numerical_action_structure": 35,
+        "complete_plan_prediction": 26,
+        "complete_program_operands": 23,
+        "emitted_event_set_correct": 27,
+        "fully_stopped": 43,
+        "native_numerical_forwards": 1191,
+        "neural_context_encodings": 43,
+        "nonzero_receipts": 47,
+        "predicted_event_set_correct": 26,
+        "predicted_saves_correct": 39,
+        "succeeded": 18,
+        "tasks": 43
+      },
+      "helper_slot_ordinal": {
+        "comparable": 105,
+        "emitted": 126,
+        "exact": 102,
+        "expected": 105,
+        "full_agreement": 32
+      },
+      "median_construction_ms": 31.164192,
+      "missing_helper": {},
+      "overlapping_failure_signatures": {
+        "generated_block_signature_order_mismatch": 2,
+        "generated_event_set_mismatch": 16,
+        "generated_helper_selection_or_presence_mismatch": 11,
+        "generated_node_binding_or_presence_mismatch": 8,
+        "plan_prediction_mismatch": 14
+      },
+      "prior_node_ordinal": {
+        "comparable": 592,
+        "emitted": 663,
+        "exact": 592,
+        "expected": 672,
+        "full_agreement": 35
+      }
+    },
+    "test/oracle_slot": {
+      "counts": {
+        "all_decoder_forwards": 1189,
+        "block_signature_order_correct": 39,
+        "complete_numerical_action_structure": 33,
+        "complete_plan_prediction": 26,
+        "complete_program_operands": 20,
+        "emitted_event_set_correct": 26,
+        "fully_stopped": 43,
+        "native_numerical_forwards": 1189,
+        "neural_context_encodings": 43,
+        "nonzero_receipts": 38,
+        "predicted_event_set_correct": 26,
+        "predicted_saves_correct": 39,
+        "succeeded": 15,
+        "tasks": 43
+      },
+      "helper_slot_ordinal": {
+        "comparable": 104,
+        "emitted": 126,
+        "exact": 104,
+        "expected": 105,
+        "full_agreement": 33
+      },
+      "median_construction_ms": 31.545167,
+      "missing_helper": {},
+      "overlapping_failure_signatures": {
+        "generated_block_signature_order_mismatch": 4,
+        "generated_event_set_mismatch": 17,
+        "generated_helper_selection_or_presence_mismatch": 10,
+        "generated_node_binding_or_presence_mismatch": 14,
+        "plan_prediction_mismatch": 14
+      },
+      "prior_node_ordinal": {
+        "comparable": 588,
+        "emitted": 668,
+        "exact": 554,
+        "expected": 672,
+        "full_agreement": 26
+      }
+    },
+    "test/primary": {
+      "counts": {
+        "all_decoder_forwards": 1189,
+        "block_signature_order_correct": 39,
+        "complete_numerical_action_structure": 33,
+        "complete_plan_prediction": 26,
+        "complete_program_operands": 20,
+        "emitted_event_set_correct": 26,
+        "fully_stopped": 43,
+        "native_numerical_forwards": 1189,
+        "neural_context_encodings": 43,
+        "nonzero_receipts": 43,
+        "predicted_event_set_correct": 26,
+        "predicted_saves_correct": 39,
+        "succeeded": 15,
+        "tasks": 43
+      },
+      "helper_slot_ordinal": {
+        "comparable": 104,
+        "emitted": 126,
+        "exact": 98,
+        "expected": 105,
+        "full_agreement": 31
+      },
+      "median_construction_ms": 35.680205,
+      "missing_helper": {},
+      "overlapping_failure_signatures": {
+        "generated_block_signature_order_mismatch": 3,
+        "generated_event_set_mismatch": 17,
+        "generated_helper_selection_or_presence_mismatch": 11,
+        "generated_node_binding_or_presence_mismatch": 14,
+        "plan_prediction_mismatch": 14
+      },
+      "prior_node_ordinal": {
+        "comparable": 588,
+        "emitted": 668,
+        "exact": 550,
+        "expected": 672,
+        "full_agreement": 26
+      }
+    },
+    "test/teacher_library": {
+      "counts": {
+        "all_decoder_forwards": 1189,
+        "block_signature_order_correct": 39,
+        "complete_numerical_action_structure": 33,
+        "complete_plan_prediction": 26,
+        "complete_program_operands": 20,
+        "emitted_event_set_correct": 26,
+        "fully_stopped": 43,
+        "native_numerical_forwards": 1189,
+        "neural_context_encodings": 43,
+        "nonzero_receipts": 43,
+        "predicted_event_set_correct": 26,
+        "predicted_saves_correct": 39,
+        "succeeded": 15,
+        "tasks": 43
+      },
+      "helper_slot_ordinal": {
+        "comparable": 104,
+        "emitted": 126,
+        "exact": 98,
+        "expected": 105,
+        "full_agreement": 31
+      },
+      "median_construction_ms": 31.37769,
+      "missing_helper": {},
+      "overlapping_failure_signatures": {
+        "generated_block_signature_order_mismatch": 3,
+        "generated_event_set_mismatch": 17,
+        "generated_helper_selection_or_presence_mismatch": 11,
+        "generated_node_binding_or_presence_mismatch": 14,
+        "plan_prediction_mismatch": 14
+      },
+      "prior_node_ordinal": {
+        "comparable": 588,
+        "emitted": 668,
+        "exact": 550,
+        "expected": 672,
+        "full_agreement": 26
+      }
+    }
+  },
+  "typed-42-limited": {
+    "test/primary": {
+      "counts": {
+        "all_decoder_forwards": 1585,
+        "block_signature_order_correct": 40,
+        "complete_numerical_action_structure": 24,
+        "complete_plan_prediction": 24,
+        "complete_program_operands": 7,
+        "emitted_event_set_correct": 24,
+        "fully_stopped": 40,
+        "native_numerical_forwards": 1585,
+        "neural_context_encodings": 43,
+        "nonzero_receipts": 118,
+        "predicted_event_set_correct": 24,
+        "predicted_saves_correct": 39,
+        "succeeded": 9,
+        "tasks": 43
+      },
+      "helper_slot_ordinal": {
+        "comparable": 105,
+        "emitted": 196,
+        "exact": 99,
+        "expected": 105,
+        "full_agreement": 29
+      },
+      "median_construction_ms": 29.63403,
+      "missing_helper": {},
+      "overlapping_failure_signatures": {
+        "generated_block_signature_order_mismatch": 3,
+        "generated_event_set_mismatch": 19,
+        "generated_helper_selection_or_presence_mismatch": 14,
+        "generated_node_binding_or_presence_mismatch": 26,
+        "plan_prediction_mismatch": 19
+      },
+      "prior_node_ordinal": {
+        "comparable": 560,
+        "emitted": 953,
+        "exact": 539,
+        "expected": 672,
+        "full_agreement": 15
+      }
+    }
+  },
+  "typed-42-warm": {
+    "test/fault": {
+      "counts": {
+        "all_decoder_forwards": 2058,
+        "block_signature_order_correct": 1,
+        "complete_numerical_action_structure": 0,
+        "complete_plan_prediction": 26,
+        "complete_program_operands": 0,
+        "emitted_event_set_correct": 21,
+        "fully_stopped": 42,
+        "native_numerical_forwards": 2058,
+        "neural_context_encodings": 43,
+        "nonzero_receipts": 140,
+        "predicted_event_set_correct": 26,
+        "predicted_saves_correct": 37,
+        "succeeded": 11,
+        "tasks": 43
+      },
+      "helper_slot_ordinal": {
+        "comparable": 105,
+        "emitted": 293,
+        "exact": 50,
+        "expected": 105,
+        "full_agreement": 0
+      },
+      "median_construction_ms": 48.748203,
+      "missing_helper": {},
+      "overlapping_failure_signatures": {
+        "generated_block_signature_order_mismatch": 31,
+        "generated_event_set_mismatch": 22,
+        "generated_helper_selection_or_presence_mismatch": 32,
+        "generated_node_binding_or_presence_mismatch": 32,
+        "plan_prediction_mismatch": 17
+      },
+      "prior_node_ordinal": {
+        "comparable": 603,
+        "emitted": 1366,
+        "exact": 531,
+        "expected": 672,
+        "full_agreement": 0
+      }
+    },
+    "test/fault_masked": {
+      "counts": {
+        "all_decoder_forwards": 1583,
+        "block_signature_order_correct": 16,
+        "complete_numerical_action_structure": 14,
+        "complete_plan_prediction": 26,
+        "complete_program_operands": 13,
+        "emitted_event_set_correct": 11,
+        "fully_stopped": 43,
+        "native_numerical_forwards": 1583,
+        "neural_context_encodings": 43,
+        "nonzero_receipts": 207,
+        "predicted_event_set_correct": 26,
+        "predicted_saves_correct": 37,
+        "succeeded": 3,
+        "tasks": 43
+      },
+      "helper_slot_ordinal": {
+        "comparable": 105,
+        "emitted": 191,
+        "exact": 67,
+        "expected": 105,
+        "full_agreement": 17
+      },
+      "median_construction_ms": 38.773347,
+      "missing_helper": {},
+      "overlapping_failure_signatures": {
+        "generated_block_signature_order_mismatch": 24,
+        "generated_event_set_mismatch": 32,
+        "generated_helper_selection_or_presence_mismatch": 23,
+        "generated_node_binding_or_presence_mismatch": 26,
+        "plan_prediction_mismatch": 17
+      },
+      "prior_node_ordinal": {
+        "comparable": 563,
+        "emitted": 994,
+        "exact": 484,
+        "expected": 672,
+        "full_agreement": 14
+      }
+    },
+    "test/masked": {
+      "counts": {
+        "all_decoder_forwards": 1388,
+        "block_signature_order_correct": 23,
+        "complete_numerical_action_structure": 20,
+        "complete_plan_prediction": 26,
+        "complete_program_operands": 16,
+        "emitted_event_set_correct": 12,
+        "fully_stopped": 43,
+        "native_numerical_forwards": 1388,
+        "neural_context_encodings": 43,
+        "nonzero_receipts": 110,
+        "predicted_event_set_correct": 26,
+        "predicted_saves_correct": 37,
+        "succeeded": 6,
+        "tasks": 43
+      },
+      "helper_slot_ordinal": {
+        "comparable": 100,
+        "emitted": 150,
+        "exact": 73,
+        "expected": 105,
+        "full_agreement": 20
+      },
+      "median_construction_ms": 38.626359,
+      "missing_helper": {},
+      "overlapping_failure_signatures": {
+        "generated_block_signature_order_mismatch": 20,
+        "generated_event_set_mismatch": 31,
+        "generated_helper_selection_or_presence_mismatch": 23,
+        "generated_node_binding_or_presence_mismatch": 23,
+        "plan_prediction_mismatch": 17
+      },
+      "prior_node_ordinal": {
+        "comparable": 550,
+        "emitted": 788,
+        "exact": 483,
+        "expected": 672,
+        "full_agreement": 20
+      }
+    },
+    "test/missing_object": {
+      "counts": {
+        "all_decoder_forwards": 1810,
+        "block_signature_order_correct": 29,
+        "complete_numerical_action_structure": 25,
+        "complete_plan_prediction": 26,
+        "complete_program_operands": 5,
+        "emitted_event_set_correct": 19,
+        "fully_stopped": 42,
+        "native_numerical_forwards": 1810,
+        "neural_context_encodings": 43,
+        "nonzero_receipts": 188,
+        "predicted_event_set_correct": 26,
+        "predicted_saves_correct": 37,
+        "succeeded": 8,
+        "tasks": 43
+      },
+      "helper_slot_ordinal": {
+        "comparable": 105,
+        "emitted": 258,
+        "exact": 81,
+        "expected": 105,
+        "full_agreement": 11
+      },
+      "median_construction_ms": 39.970091,
+      "missing_helper": {
+        "emitted_buffer_read_instruction": 0,
+        "functionally_solved": 0,
+        "needs_removed_buffer_read_helper": 17,
+        "wrote_removed_slot": 0
+      },
+      "overlapping_failure_signatures": {
+        "generated_block_signature_order_mismatch": 13,
+        "generated_event_set_mismatch": 24,
+        "generated_helper_selection_or_presence_mismatch": 31,
+        "generated_node_binding_or_presence_mismatch": 18,
+        "plan_prediction_mismatch": 17
+      },
+      "prior_node_ordinal": {
+        "comparable": 605,
+        "emitted": 1198,
+        "exact": 551,
+        "expected": 672,
+        "full_agreement": 23
+      }
+    },
+    "test/oracle_both": {
+      "counts": {
+        "all_decoder_forwards": 1721,
+        "block_signature_order_correct": 32,
+        "complete_numerical_action_structure": 29,
+        "complete_plan_prediction": 26,
+        "complete_program_operands": 19,
+        "emitted_event_set_correct": 22,
+        "fully_stopped": 43,
+        "native_numerical_forwards": 1721,
+        "neural_context_encodings": 43,
+        "nonzero_receipts": 97,
+        "predicted_event_set_correct": 26,
+        "predicted_saves_correct": 37,
+        "succeeded": 12,
+        "tasks": 43
+      },
+      "helper_slot_ordinal": {
+        "comparable": 105,
+        "emitted": 241,
+        "exact": 105,
+        "expected": 105,
+        "full_agreement": 32
+      },
+      "median_construction_ms": 40.502425,
+      "missing_helper": {},
+      "overlapping_failure_signatures": {
+        "generated_block_signature_order_mismatch": 11,
+        "generated_event_set_mismatch": 21,
+        "generated_helper_selection_or_presence_mismatch": 11,
+        "generated_node_binding_or_presence_mismatch": 14,
+        "plan_prediction_mismatch": 17
+      },
+      "prior_node_ordinal": {
+        "comparable": 615,
+        "emitted": 1113,
+        "exact": 615,
+        "expected": 672,
+        "full_agreement": 29
+      }
+    },
+    "test/oracle_edge": {
+      "counts": {
+        "all_decoder_forwards": 1736,
+        "block_signature_order_correct": 32,
+        "complete_numerical_action_structure": 29,
+        "complete_plan_prediction": 26,
+        "complete_program_operands": 19,
+        "emitted_event_set_correct": 22,
+        "fully_stopped": 42,
+        "native_numerical_forwards": 1736,
+        "neural_context_encodings": 43,
+        "nonzero_receipts": 95,
+        "predicted_event_set_correct": 26,
+        "predicted_saves_correct": 37,
+        "succeeded": 12,
+        "tasks": 43
+      },
+      "helper_slot_ordinal": {
+        "comparable": 105,
+        "emitted": 245,
+        "exact": 99,
+        "expected": 105,
+        "full_agreement": 32
+      },
+      "median_construction_ms": 40.215615,
+      "missing_helper": {},
+      "overlapping_failure_signatures": {
+        "generated_block_signature_order_mismatch": 11,
+        "generated_event_set_mismatch": 21,
+        "generated_helper_selection_or_presence_mismatch": 11,
+        "generated_node_binding_or_presence_mismatch": 14,
+        "plan_prediction_mismatch": 17
+      },
+      "prior_node_ordinal": {
+        "comparable": 615,
+        "emitted": 1124,
+        "exact": 615,
+        "expected": 672,
+        "full_agreement": 29
+      }
+    },
+    "test/oracle_slot": {
+      "counts": {
+        "all_decoder_forwards": 1779,
+        "block_signature_order_correct": 29,
+        "complete_numerical_action_structure": 25,
+        "complete_plan_prediction": 26,
+        "complete_program_operands": 16,
+        "emitted_event_set_correct": 18,
+        "fully_stopped": 43,
+        "native_numerical_forwards": 1779,
+        "neural_context_encodings": 43,
+        "nonzero_receipts": 111,
+        "predicted_event_set_correct": 26,
+        "predicted_saves_correct": 37,
+        "succeeded": 11,
+        "tasks": 43
+      },
+      "helper_slot_ordinal": {
+        "comparable": 105,
+        "emitted": 254,
+        "exact": 105,
+        "expected": 105,
+        "full_agreement": 28
+      },
+      "median_construction_ms": 40.252901,
+      "missing_helper": {},
+      "overlapping_failure_signatures": {
+        "generated_block_signature_order_mismatch": 13,
+        "generated_event_set_mismatch": 25,
+        "generated_helper_selection_or_presence_mismatch": 14,
+        "generated_node_binding_or_presence_mismatch": 18,
+        "plan_prediction_mismatch": 17
+      },
+      "prior_node_ordinal": {
+        "comparable": 597,
+        "emitted": 1178,
+        "exact": 549,
+        "expected": 672,
+        "full_agreement": 23
+      }
+    },
+    "test/primary": {
+      "counts": {
+        "all_decoder_forwards": 1778,
+        "block_signature_order_correct": 29,
+        "complete_numerical_action_structure": 25,
+        "complete_plan_prediction": 26,
+        "complete_program_operands": 16,
+        "emitted_event_set_correct": 19,
+        "fully_stopped": 42,
+        "native_numerical_forwards": 1778,
+        "neural_context_encodings": 43,
+        "nonzero_receipts": 110,
+        "predicted_event_set_correct": 26,
+        "predicted_saves_correct": 37,
+        "succeeded": 11,
+        "tasks": 43
+      },
+      "helper_slot_ordinal": {
+        "comparable": 105,
+        "emitted": 251,
+        "exact": 95,
+        "expected": 105,
+        "full_agreement": 28
+      },
+      "median_construction_ms": 40.483896,
+      "missing_helper": {},
+      "overlapping_failure_signatures": {
+        "generated_block_signature_order_mismatch": 13,
+        "generated_event_set_mismatch": 24,
+        "generated_helper_selection_or_presence_mismatch": 14,
+        "generated_node_binding_or_presence_mismatch": 18,
+        "plan_prediction_mismatch": 17
+      },
+      "prior_node_ordinal": {
+        "comparable": 598,
+        "emitted": 1177,
+        "exact": 554,
+        "expected": 672,
+        "full_agreement": 23
+      }
+    },
+    "test/teacher_library": {
+      "counts": {
+        "all_decoder_forwards": 1778,
+        "block_signature_order_correct": 29,
+        "complete_numerical_action_structure": 25,
+        "complete_plan_prediction": 26,
+        "complete_program_operands": 16,
+        "emitted_event_set_correct": 19,
+        "fully_stopped": 42,
+        "native_numerical_forwards": 1778,
+        "neural_context_encodings": 43,
+        "nonzero_receipts": 110,
+        "predicted_event_set_correct": 26,
+        "predicted_saves_correct": 37,
+        "succeeded": 11,
+        "tasks": 43
+      },
+      "helper_slot_ordinal": {
+        "comparable": 105,
+        "emitted": 251,
+        "exact": 95,
+        "expected": 105,
+        "full_agreement": 28
+      },
+      "median_construction_ms": 40.204995,
+      "missing_helper": {},
+      "overlapping_failure_signatures": {
+        "generated_block_signature_order_mismatch": 13,
+        "generated_event_set_mismatch": 24,
+        "generated_helper_selection_or_presence_mismatch": 14,
+        "generated_node_binding_or_presence_mismatch": 18,
+        "plan_prediction_mismatch": 17
+      },
+      "prior_node_ordinal": {
+        "comparable": 598,
+        "emitted": 1177,
+        "exact": 554,
+        "expected": 672,
+        "full_agreement": 23
+      }
+    }
+  },
+  "typed-91": {
+    "test/primary": {
+      "counts": {
+        "all_decoder_forwards": 1634,
+        "block_signature_order_correct": 35,
+        "complete_numerical_action_structure": 27,
+        "complete_plan_prediction": 26,
+        "complete_program_operands": 15,
+        "emitted_event_set_correct": 23,
+        "fully_stopped": 40,
+        "native_numerical_forwards": 1634,
+        "neural_context_encodings": 43,
+        "nonzero_receipts": 190,
+        "predicted_event_set_correct": 26,
+        "predicted_saves_correct": 37,
+        "succeeded": 12,
+        "tasks": 43
+      },
+      "helper_slot_ordinal": {
+        "comparable": 104,
+        "emitted": 203,
+        "exact": 100,
+        "expected": 105,
+        "full_agreement": 30
+      },
+      "median_construction_ms": 41.904137,
+      "missing_helper": {},
+      "overlapping_failure_signatures": {
+        "generated_block_signature_order_mismatch": 8,
+        "generated_event_set_mismatch": 20,
+        "generated_helper_selection_or_presence_mismatch": 13,
+        "generated_node_binding_or_presence_mismatch": 19,
+        "plan_prediction_mismatch": 15
+      },
+      "prior_node_ordinal": {
+        "comparable": 577,
+        "emitted": 966,
+        "exact": 555,
+        "expected": 672,
+        "full_agreement": 23
+      }
+    }
+  }
+}

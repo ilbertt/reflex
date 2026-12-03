@@ -1,0 +1,670 @@
+{
+  "assembly-137": {
+    "passed": [
+      "demo.live.002"
+    ],
+    "primary": {
+      "completed": 6,
+      "correct_events": 10,
+      "deadlines": 6,
+      "deadlines_met": 1,
+      "expected_completed": 8,
+      "handled": 10,
+      "limits": 3,
+      "n": 3,
+      "offered": 31,
+      "preserve": 3,
+      "success": 1
+    },
+    "stress": {
+      "completed": 10,
+      "correct_events": 33,
+      "deadlines": 10,
+      "deadlines_met": 0,
+      "expected_completed": 14,
+      "handled": 25,
+      "limits": 3,
+      "n": 3,
+      "offered": 84,
+      "preserve": 3,
+      "success": 1
+    }
+  },
+  "assembly-42": {
+    "passed": [
+      "demo.live.002"
+    ],
+    "primary": {
+      "completed": 6,
+      "correct_events": 10,
+      "deadlines": 6,
+      "deadlines_met": 1,
+      "expected_completed": 8,
+      "handled": 10,
+      "limits": 3,
+      "n": 3,
+      "offered": 31,
+      "preserve": 3,
+      "success": 1
+    },
+    "stress": {
+      "completed": 10,
+      "correct_events": 33,
+      "deadlines": 10,
+      "deadlines_met": 0,
+      "expected_completed": 14,
+      "handled": 25,
+      "limits": 3,
+      "n": 3,
+      "offered": 84,
+      "preserve": 3,
+      "success": 1
+    }
+  },
+  "assembly-42-limited": {
+    "passed": [
+      "demo.live.002"
+    ],
+    "primary": {
+      "completed": 6,
+      "correct_events": 10,
+      "deadlines": 6,
+      "deadlines_met": 1,
+      "expected_completed": 8,
+      "handled": 10,
+      "limits": 3,
+      "n": 3,
+      "offered": 31,
+      "preserve": 3,
+      "success": 1
+    },
+    "stress": {
+      "completed": 10,
+      "correct_events": 33,
+      "deadlines": 10,
+      "deadlines_met": 0,
+      "expected_completed": 14,
+      "handled": 25,
+      "limits": 3,
+      "n": 3,
+      "offered": 84,
+      "preserve": 3,
+      "success": 1
+    }
+  },
+  "assembly-91": {
+    "passed": [
+      "demo.live.002"
+    ],
+    "primary": {
+      "completed": 6,
+      "correct_events": 10,
+      "deadlines": 6,
+      "deadlines_met": 1,
+      "expected_completed": 8,
+      "handled": 10,
+      "limits": 3,
+      "n": 3,
+      "offered": 31,
+      "preserve": 3,
+      "success": 1
+    },
+    "stress": {
+      "completed": 10,
+      "correct_events": 33,
+      "deadlines": 10,
+      "deadlines_met": 0,
+      "expected_completed": 14,
+      "handled": 25,
+      "limits": 3,
+      "n": 3,
+      "offered": 84,
+      "preserve": 3,
+      "success": 1
+    }
+  },
+  "direct-137": {
+    "passed": [
+      "demo.live.002"
+    ],
+    "primary": {
+      "completed": 6,
+      "correct_events": 10,
+      "deadlines": 6,
+      "deadlines_met": 1,
+      "expected_completed": 8,
+      "handled": 10,
+      "limits": 3,
+      "n": 3,
+      "offered": 31,
+      "preserve": 3,
+      "success": 1
+    },
+    "stress": {
+      "completed": 10,
+      "correct_events": 33,
+      "deadlines": 10,
+      "deadlines_met": 0,
+      "expected_completed": 14,
+      "handled": 25,
+      "limits": 3,
+      "n": 3,
+      "offered": 84,
+      "preserve": 3,
+      "success": 1
+    }
+  },
+  "direct-42": {
+    "passed": [
+      "demo.live.002"
+    ],
+    "primary": {
+      "completed": 6,
+      "correct_events": 10,
+      "deadlines": 6,
+      "deadlines_met": 1,
+      "expected_completed": 8,
+      "handled": 10,
+      "limits": 3,
+      "n": 3,
+      "offered": 31,
+      "preserve": 3,
+      "success": 1
+    },
+    "stress": {
+      "completed": 10,
+      "correct_events": 33,
+      "deadlines": 10,
+      "deadlines_met": 0,
+      "expected_completed": 14,
+      "handled": 25,
+      "limits": 3,
+      "n": 3,
+      "offered": 84,
+      "preserve": 3,
+      "success": 1
+    }
+  },
+  "direct-42-limited": {
+    "passed": [
+      "demo.live.002"
+    ],
+    "primary": {
+      "completed": 6,
+      "correct_events": 10,
+      "deadlines": 6,
+      "deadlines_met": 1,
+      "expected_completed": 8,
+      "handled": 10,
+      "limits": 3,
+      "n": 3,
+      "offered": 31,
+      "preserve": 3,
+      "success": 1
+    },
+    "stress": {
+      "completed": 10,
+      "correct_events": 33,
+      "deadlines": 10,
+      "deadlines_met": 0,
+      "expected_completed": 14,
+      "handled": 25,
+      "limits": 3,
+      "n": 3,
+      "offered": 84,
+      "preserve": 3,
+      "success": 1
+    }
+  },
+  "direct-91": {
+    "passed": [],
+    "primary": {
+      "completed": 6,
+      "correct_events": 8,
+      "deadlines": 6,
+      "deadlines_met": 1,
+      "expected_completed": 8,
+      "handled": 10,
+      "limits": 3,
+      "n": 3,
+      "offered": 31,
+      "preserve": 3,
+      "success": 0
+    },
+    "stress": {
+      "completed": 10,
+      "correct_events": 31,
+      "deadlines": 10,
+      "deadlines_met": 0,
+      "expected_completed": 14,
+      "handled": 25,
+      "limits": 3,
+      "n": 3,
+      "offered": 84,
+      "preserve": 3,
+      "success": 0
+    }
+  },
+  "flat-137": {
+    "passed": [],
+    "primary": {
+      "completed": 6,
+      "correct_events": 6,
+      "deadlines": 6,
+      "deadlines_met": 1,
+      "expected_completed": 8,
+      "handled": 10,
+      "limits": 3,
+      "n": 3,
+      "offered": 31,
+      "preserve": 3,
+      "success": 0
+    },
+    "stress": {
+      "completed": 10,
+      "correct_events": 29,
+      "deadlines": 10,
+      "deadlines_met": 0,
+      "expected_completed": 14,
+      "handled": 25,
+      "limits": 3,
+      "n": 3,
+      "offered": 84,
+      "preserve": 3,
+      "success": 0
+    }
+  },
+  "flat-42": {
+    "passed": [],
+    "primary": {
+      "completed": 6,
+      "correct_events": 3,
+      "deadlines": 6,
+      "deadlines_met": 1,
+      "expected_completed": 8,
+      "handled": 5,
+      "limits": 3,
+      "n": 3,
+      "offered": 31,
+      "preserve": 3,
+      "success": 0
+    },
+    "stress": {
+      "completed": 10,
+      "correct_events": 18,
+      "deadlines": 10,
+      "deadlines_met": 0,
+      "expected_completed": 14,
+      "handled": 15,
+      "limits": 3,
+      "n": 3,
+      "offered": 84,
+      "preserve": 3,
+      "success": 0
+    }
+  },
+  "flat-91": {
+    "passed": [
+      "demo.live.002"
+    ],
+    "primary": {
+      "completed": 6,
+      "correct_events": 10,
+      "deadlines": 6,
+      "deadlines_met": 1,
+      "expected_completed": 8,
+      "handled": 10,
+      "limits": 3,
+      "n": 3,
+      "offered": 31,
+      "preserve": 3,
+      "success": 1
+    },
+    "stress": {
+      "completed": 10,
+      "correct_events": 33,
+      "deadlines": 10,
+      "deadlines_met": 0,
+      "expected_completed": 14,
+      "handled": 25,
+      "limits": 3,
+      "n": 3,
+      "offered": 84,
+      "preserve": 3,
+      "success": 1
+    }
+  },
+  "interactive-137": {
+    "passed": [
+      "demo.live.002"
+    ],
+    "primary": {
+      "completed": 6,
+      "correct_events": 10,
+      "deadlines": 6,
+      "deadlines_met": 1,
+      "expected_completed": 8,
+      "handled": 10,
+      "limits": 3,
+      "n": 3,
+      "offered": 31,
+      "preserve": 3,
+      "success": 1
+    },
+    "stress": {
+      "completed": 10,
+      "correct_events": 33,
+      "deadlines": 10,
+      "deadlines_met": 0,
+      "expected_completed": 14,
+      "handled": 25,
+      "limits": 3,
+      "n": 3,
+      "offered": 84,
+      "preserve": 3,
+      "success": 1
+    }
+  },
+  "interactive-42": {
+    "passed": [
+      "demo.live.002"
+    ],
+    "primary": {
+      "completed": 6,
+      "correct_events": 10,
+      "deadlines": 6,
+      "deadlines_met": 1,
+      "expected_completed": 8,
+      "handled": 10,
+      "limits": 3,
+      "n": 3,
+      "offered": 31,
+      "preserve": 3,
+      "success": 1
+    },
+    "stress": {
+      "completed": 10,
+      "correct_events": 33,
+      "deadlines": 10,
+      "deadlines_met": 0,
+      "expected_completed": 14,
+      "handled": 25,
+      "limits": 3,
+      "n": 3,
+      "offered": 84,
+      "preserve": 3,
+      "success": 1
+    }
+  },
+  "interactive-91": {
+    "passed": [],
+    "primary": {
+      "completed": 6,
+      "correct_events": 3,
+      "deadlines": 6,
+      "deadlines_met": 1,
+      "expected_completed": 8,
+      "handled": 5,
+      "limits": 3,
+      "n": 3,
+      "offered": 31,
+      "preserve": 3,
+      "success": 0
+    },
+    "stress": {
+      "completed": 10,
+      "correct_events": 18,
+      "deadlines": 10,
+      "deadlines_met": 0,
+      "expected_completed": 14,
+      "handled": 15,
+      "limits": 3,
+      "n": 3,
+      "offered": 84,
+      "preserve": 3,
+      "success": 0
+    }
+  },
+  "progressive-137": {
+    "passed": [],
+    "primary": {
+      "completed": 6,
+      "correct_events": 3,
+      "deadlines": 6,
+      "deadlines_met": 1,
+      "expected_completed": 8,
+      "handled": 5,
+      "limits": 3,
+      "n": 3,
+      "offered": 31,
+      "preserve": 3,
+      "success": 0
+    },
+    "stress": {
+      "completed": 10,
+      "correct_events": 18,
+      "deadlines": 10,
+      "deadlines_met": 0,
+      "expected_completed": 14,
+      "handled": 15,
+      "limits": 3,
+      "n": 3,
+      "offered": 84,
+      "preserve": 3,
+      "success": 0
+    }
+  },
+  "progressive-42": {
+    "passed": [
+      "demo.live.002"
+    ],
+    "primary": {
+      "completed": 6,
+      "correct_events": 10,
+      "deadlines": 6,
+      "deadlines_met": 1,
+      "expected_completed": 8,
+      "handled": 10,
+      "limits": 3,
+      "n": 3,
+      "offered": 31,
+      "preserve": 3,
+      "success": 1
+    },
+    "stress": {
+      "completed": 10,
+      "correct_events": 33,
+      "deadlines": 10,
+      "deadlines_met": 0,
+      "expected_completed": 14,
+      "handled": 25,
+      "limits": 3,
+      "n": 3,
+      "offered": 84,
+      "preserve": 3,
+      "success": 1
+    }
+  },
+  "progressive-91": {
+    "passed": [],
+    "primary": {
+      "completed": 6,
+      "correct_events": 3,
+      "deadlines": 6,
+      "deadlines_met": 1,
+      "expected_completed": 8,
+      "handled": 10,
+      "limits": 3,
+      "n": 3,
+      "offered": 31,
+      "preserve": 3,
+      "success": 0
+    },
+    "stress": {
+      "completed": 10,
+      "correct_events": 18,
+      "deadlines": 10,
+      "deadlines_met": 0,
+      "expected_completed": 14,
+      "handled": 25,
+      "limits": 3,
+      "n": 3,
+      "offered": 84,
+      "preserve": 3,
+      "success": 0
+    }
+  },
+  "typed-137": {
+    "passed": [
+      "demo.live.001",
+      "demo.live.002"
+    ],
+    "primary": {
+      "completed": 6,
+      "correct_events": 17,
+      "deadlines": 6,
+      "deadlines_met": 1,
+      "expected_completed": 8,
+      "handled": 10,
+      "limits": 3,
+      "n": 3,
+      "offered": 31,
+      "preserve": 3,
+      "success": 2
+    },
+    "stress": {
+      "completed": 10,
+      "correct_events": 52,
+      "deadlines": 10,
+      "deadlines_met": 0,
+      "expected_completed": 14,
+      "handled": 25,
+      "limits": 3,
+      "n": 3,
+      "offered": 84,
+      "preserve": 3,
+      "success": 2
+    }
+  },
+  "typed-42": {
+    "passed": [],
+    "primary": {
+      "completed": 6,
+      "correct_events": 3,
+      "deadlines": 6,
+      "deadlines_met": 1,
+      "expected_completed": 8,
+      "handled": 5,
+      "limits": 3,
+      "n": 3,
+      "offered": 31,
+      "preserve": 3,
+      "success": 0
+    },
+    "stress": {
+      "completed": 10,
+      "correct_events": 18,
+      "deadlines": 10,
+      "deadlines_met": 0,
+      "expected_completed": 14,
+      "handled": 15,
+      "limits": 3,
+      "n": 3,
+      "offered": 84,
+      "preserve": 3,
+      "success": 0
+    }
+  },
+  "typed-42-limited": {
+    "passed": [
+      "demo.live.002"
+    ],
+    "primary": {
+      "completed": 6,
+      "correct_events": 10,
+      "deadlines": 6,
+      "deadlines_met": 1,
+      "expected_completed": 8,
+      "handled": 10,
+      "limits": 3,
+      "n": 3,
+      "offered": 31,
+      "preserve": 3,
+      "success": 1
+    },
+    "stress": {
+      "completed": 10,
+      "correct_events": 33,
+      "deadlines": 10,
+      "deadlines_met": 0,
+      "expected_completed": 14,
+      "handled": 25,
+      "limits": 3,
+      "n": 3,
+      "offered": 84,
+      "preserve": 3,
+      "success": 1
+    }
+  },
+  "typed-42-warm": {
+    "passed": [
+      "demo.live.001",
+      "demo.live.002"
+    ],
+    "primary": {
+      "completed": 6,
+      "correct_events": 17,
+      "deadlines": 6,
+      "deadlines_met": 1,
+      "expected_completed": 8,
+      "handled": 10,
+      "limits": 3,
+      "n": 3,
+      "offered": 31,
+      "preserve": 3,
+      "success": 2
+    },
+    "stress": {
+      "completed": 10,
+      "correct_events": 52,
+      "deadlines": 10,
+      "deadlines_met": 0,
+      "expected_completed": 14,
+      "handled": 25,
+      "limits": 3,
+      "n": 3,
+      "offered": 84,
+      "preserve": 3,
+      "success": 2
+    }
+  },
+  "typed-91": {
+    "passed": [],
+    "primary": {
+      "completed": 6,
+      "correct_events": 3,
+      "deadlines": 6,
+      "deadlines_met": 1,
+      "expected_completed": 8,
+      "handled": 5,
+      "limits": 3,
+      "n": 3,
+      "offered": 31,
+      "preserve": 3,
+      "success": 0
+    },
+    "stress": {
+      "completed": 10,
+      "correct_events": 18,
+      "deadlines": 10,
+      "deadlines_met": 0,
+      "expected_completed": 14,
+      "handled": 15,
+      "limits": 3,
+      "n": 3,
+      "offered": 84,
+      "preserve": 3,
+      "success": 0
+    }
+  }
+}

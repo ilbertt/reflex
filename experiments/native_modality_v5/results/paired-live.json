@@ -1,0 +1,416 @@
+{
+  "assembly-42": [
+    {
+      "case": "demo.live.000",
+      "original_initial": false,
+      "original_success": false,
+      "paired_change": true,
+      "paired_initial": true,
+      "paired_success": true,
+      "pending": 2,
+      "preserved": true,
+      "rollback": true
+    },
+    {
+      "case": "demo.live.001",
+      "original_initial": false,
+      "original_success": false,
+      "paired_change": true,
+      "paired_initial": true,
+      "paired_success": true,
+      "pending": 4,
+      "preserved": true,
+      "rollback": true
+    },
+    {
+      "case": "demo.live.002",
+      "original_initial": false,
+      "original_success": false,
+      "paired_change": true,
+      "paired_initial": true,
+      "paired_success": true,
+      "pending": 1,
+      "preserved": true,
+      "rollback": true
+    },
+    {
+      "case": "demo.live.003",
+      "original_initial": false,
+      "original_success": false,
+      "paired_change": true,
+      "paired_initial": true,
+      "paired_success": true,
+      "pending": 2,
+      "preserved": true,
+      "rollback": true
+    }
+  ],
+  "direct-42": [
+    {
+      "case": "demo.live.000",
+      "original_initial": true,
+      "original_success": true,
+      "paired_change": true,
+      "paired_initial": true,
+      "paired_success": true,
+      "pending": 2,
+      "preserved": true,
+      "rollback": true
+    },
+    {
+      "case": "demo.live.001",
+      "original_initial": false,
+      "original_success": false,
+      "paired_change": true,
+      "paired_initial": true,
+      "paired_success": true,
+      "pending": 4,
+      "preserved": true,
+      "rollback": true
+    },
+    {
+      "case": "demo.live.002",
+      "original_initial": true,
+      "original_success": true,
+      "paired_change": true,
+      "paired_initial": true,
+      "paired_success": true,
+      "pending": 1,
+      "preserved": true,
+      "rollback": true
+    },
+    {
+      "case": "demo.live.003",
+      "original_initial": false,
+      "original_success": false,
+      "paired_change": false,
+      "paired_initial": false,
+      "paired_success": false,
+      "pending": 2,
+      "preserved": true,
+      "rollback": true
+    }
+  ],
+  "factored_inline-42": [
+    {
+      "case": "demo.live.000",
+      "original_initial": false,
+      "original_success": false,
+      "paired_change": true,
+      "paired_initial": true,
+      "paired_success": true,
+      "pending": 2,
+      "preserved": true,
+      "rollback": true
+    },
+    {
+      "case": "demo.live.001",
+      "original_initial": false,
+      "original_success": false,
+      "paired_change": false,
+      "paired_initial": false,
+      "paired_success": false,
+      "pending": 4,
+      "preserved": true,
+      "rollback": true
+    },
+    {
+      "case": "demo.live.002",
+      "original_initial": false,
+      "original_success": false,
+      "paired_change": true,
+      "paired_initial": true,
+      "paired_success": true,
+      "pending": 1,
+      "preserved": true,
+      "rollback": true
+    },
+    {
+      "case": "demo.live.003",
+      "original_initial": false,
+      "original_success": false,
+      "paired_change": false,
+      "paired_initial": true,
+      "paired_success": false,
+      "pending": 2,
+      "preserved": true,
+      "rollback": true
+    }
+  ],
+  "factored_typed-42": [
+    {
+      "case": "demo.live.000",
+      "original_initial": false,
+      "original_success": false,
+      "paired_change": true,
+      "paired_initial": true,
+      "paired_success": true,
+      "pending": 2,
+      "preserved": true,
+      "rollback": true
+    },
+    {
+      "case": "demo.live.001",
+      "original_initial": false,
+      "original_success": false,
+      "paired_change": false,
+      "paired_initial": true,
+      "paired_success": false,
+      "pending": 4,
+      "preserved": true,
+      "rollback": true
+    },
+    {
+      "case": "demo.live.002",
+      "original_initial": false,
+      "original_success": false,
+      "paired_change": false,
+      "paired_initial": false,
+      "paired_success": false,
+      "pending": 1,
+      "preserved": true,
+      "rollback": true
+    },
+    {
+      "case": "demo.live.003",
+      "original_initial": false,
+      "original_success": false,
+      "paired_change": false,
+      "paired_initial": true,
+      "paired_success": false,
+      "pending": 2,
+      "preserved": true,
+      "rollback": true
+    }
+  ],
+  "flat-42": [
+    {
+      "case": "demo.live.000",
+      "original_initial": true,
+      "original_success": false,
+      "paired_change": false,
+      "paired_initial": true,
+      "paired_success": false,
+      "pending": 2,
+      "preserved": true,
+      "rollback": true
+    },
+    {
+      "case": "demo.live.001",
+      "original_initial": false,
+      "original_success": false,
+      "paired_change": false,
+      "paired_initial": true,
+      "paired_success": false,
+      "pending": 4,
+      "preserved": true,
+      "rollback": true
+    },
+    {
+      "case": "demo.live.002",
+      "original_initial": false,
+      "original_success": false,
+      "paired_change": false,
+      "paired_initial": true,
+      "paired_success": false,
+      "pending": 1,
+      "preserved": true,
+      "rollback": true
+    },
+    {
+      "case": "demo.live.003",
+      "original_initial": false,
+      "original_success": false,
+      "paired_change": false,
+      "paired_initial": false,
+      "paired_success": false,
+      "pending": 2,
+      "preserved": true,
+      "rollback": true
+    }
+  ],
+  "flat_inline-42": [
+    {
+      "case": "demo.live.000",
+      "original_initial": false,
+      "original_success": false,
+      "paired_change": true,
+      "paired_initial": true,
+      "paired_success": true,
+      "pending": 2,
+      "preserved": true,
+      "rollback": true
+    },
+    {
+      "case": "demo.live.001",
+      "original_initial": false,
+      "original_success": false,
+      "paired_change": true,
+      "paired_initial": true,
+      "paired_success": true,
+      "pending": 4,
+      "preserved": true,
+      "rollback": true
+    },
+    {
+      "case": "demo.live.002",
+      "original_initial": false,
+      "original_success": false,
+      "paired_change": true,
+      "paired_initial": true,
+      "paired_success": true,
+      "pending": 1,
+      "preserved": true,
+      "rollback": true
+    },
+    {
+      "case": "demo.live.003",
+      "original_initial": false,
+      "original_success": false,
+      "paired_change": false,
+      "paired_initial": true,
+      "paired_success": false,
+      "pending": 2,
+      "preserved": true,
+      "rollback": true
+    }
+  ],
+  "interactive-42": [
+    {
+      "case": "demo.live.000",
+      "original_initial": false,
+      "original_success": false,
+      "paired_change": true,
+      "paired_initial": true,
+      "paired_success": true,
+      "pending": 2,
+      "preserved": true,
+      "rollback": true
+    },
+    {
+      "case": "demo.live.001",
+      "original_initial": false,
+      "original_success": false,
+      "paired_change": true,
+      "paired_initial": true,
+      "paired_success": true,
+      "pending": 4,
+      "preserved": true,
+      "rollback": true
+    },
+    {
+      "case": "demo.live.002",
+      "original_initial": true,
+      "original_success": true,
+      "paired_change": true,
+      "paired_initial": true,
+      "paired_success": true,
+      "pending": 1,
+      "preserved": true,
+      "rollback": true
+    },
+    {
+      "case": "demo.live.003",
+      "original_initial": false,
+      "original_success": false,
+      "paired_change": false,
+      "paired_initial": true,
+      "paired_success": false,
+      "pending": 2,
+      "preserved": true,
+      "rollback": true
+    }
+  ],
+  "progressive-42": [
+    {
+      "case": "demo.live.000",
+      "original_initial": false,
+      "original_success": false,
+      "paired_change": false,
+      "paired_initial": true,
+      "paired_success": false,
+      "pending": 2,
+      "preserved": true,
+      "rollback": true
+    },
+    {
+      "case": "demo.live.001",
+      "original_initial": false,
+      "original_success": false,
+      "paired_change": false,
+      "paired_initial": true,
+      "paired_success": false,
+      "pending": 4,
+      "preserved": true,
+      "rollback": true
+    },
+    {
+      "case": "demo.live.002",
+      "original_initial": true,
+      "original_success": false,
+      "paired_change": false,
+      "paired_initial": true,
+      "paired_success": false,
+      "pending": 1,
+      "preserved": true,
+      "rollback": true
+    },
+    {
+      "case": "demo.live.003",
+      "original_initial": false,
+      "original_success": false,
+      "paired_change": false,
+      "paired_initial": false,
+      "paired_success": false,
+      "pending": 2,
+      "preserved": true,
+      "rollback": true
+    }
+  ],
+  "typed-42": [
+    {
+      "case": "demo.live.000",
+      "original_initial": true,
+      "original_success": false,
+      "paired_change": false,
+      "paired_initial": true,
+      "paired_success": false,
+      "pending": 2,
+      "preserved": true,
+      "rollback": true
+    },
+    {
+      "case": "demo.live.001",
+      "original_initial": true,
+      "original_success": false,
+      "paired_change": false,
+      "paired_initial": true,
+      "paired_success": false,
+      "pending": 4,
+      "preserved": true,
+      "rollback": true
+    },
+    {
+      "case": "demo.live.002",
+      "original_initial": false,
+      "original_success": false,
+      "paired_change": false,
+      "paired_initial": false,
+      "paired_success": false,
+      "pending": 1,
+      "preserved": true,
+      "rollback": true
+    },
+    {
+      "case": "demo.live.003",
+      "original_initial": false,
+      "original_success": false,
+      "paired_change": false,
+      "paired_initial": false,
+      "paired_success": false,
+      "pending": 2,
+      "preserved": true,
+      "rollback": true
+    }
+  ]
+}
