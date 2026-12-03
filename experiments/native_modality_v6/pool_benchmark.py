@@ -122,10 +122,10 @@ def snapshot_queue(pool):
     return [(j.id,j.kind,j.state,sha(j.payload),sha(j.output),len(j.attempts),j.retries) for j in pool.jobs.values()]
 
 
-def execute(case,seed,baseline,packets,*,emit=None,new_case=None,fault=False,image_factory=None,slots=2):
+def execute(case,seed,baseline,packets,*,emit=None,new_case=None,fault=False,image_factory=None,slots=2,pool_type=RealPool):
     rows=suite.catalog(case)
     with tempfile.TemporaryDirectory(prefix="reflex-v6-real-") as tmp:
-        path=Path(tmp)/"policy.bin";pool=RealPool(rows,slots,baseline,case.law,path)
+        path=Path(tmp)/"policy.bin";pool=pool_type(rows,slots,baseline,case.law,path)
         try:
             receipt=pool.install(packets) if baseline is None else None
             checks=suite.check(case,packets) if baseline is None else None
