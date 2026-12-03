@@ -11,7 +11,7 @@ import time
 
 FRAME = struct.Struct("<32i")
 MAGIC = 0x37584652
-STEP, DECIDE, ARM, CANCEL, INSPECT, PROBE, HELLO, TIMER_RESULT = range(1, 9)
+STEP, DECIDE, ARM, CANCEL, INSPECT, PROBE, HELLO, TIMER_RESULT, OPEN_V7, OBSERVE = range(1, 11)
 HERE = Path(__file__).resolve().parent
 
 
@@ -38,7 +38,10 @@ def build(out_dir):
 
 class Guest:
     """One bounded guest, one controller and one multiplexed binary UART."""
-    def __init__(self, image, *, timeout=10):
+    def __init__(self, image, *, timeout=10, abi=6):
+        if abi not in (6, 7):
+            raise ValueError("expected ABI 6 or 7")
+        self.abi = abi
         self.image = Path(image)
         self.timeout = timeout
         self.seq = 0
@@ -56,6 +59,8 @@ class Guest:
                 stdin=subprocess.PIPE, stdout=subprocess.PIPE, stderr=self.errors, bufsize=0)
             if self._read() != (HELLO, 0, (1, 32)):
                 raise ValueError("unexpected guest hello")
+            if self.abi == 7 and self.command(OPEN_V7) != (0,):
+                raise ValueError("guest refused the lifecycle device")
             return self
         except BaseException:
             self.__exit__(None, None, None)
@@ -110,10 +115,20 @@ class Guest:
         return self.command(STEP, packet)
 
     def decide(self, fields):
-        status, eligible, rank, retry = self.command(DECIDE, fields)
+        reply = self.command(DECIDE, fields)
+        status = reply[0]
         if status:
             raise ValueError("invalid decision")
-        return bool(eligible), rank, bool(retry)
+        eligible, rank, retry, *wake = reply[1:]
+        return (bool(eligible), rank, bool(retry), *wake)
+
+    def observe(self, fields):
+        """Invoke a v7 graph and register its requested absolute wake age if deferred."""
+        result = self.command(OBSERVE, fields)
+        if result[0]:
+            raise ValueError(f"observation rejected: {result}")
+        _, eligible, rank, retry, wake, handle = result
+        return bool(eligible), rank, bool(retry), wake, handle
 
     def arm(self, milliseconds, fields):
         """Arm a one-shot PIT timer; its handle is the request sequence."""
@@ -126,7 +141,7 @@ class Guest:
         return self.command(CANCEL, (handle,))
 
     def wait_event(self, timeout=None):
-        """Return (arm handle, (counter, duration, revision, eligible, rank, retry, idle count))."""
+        """Return (arm handle, event observation), including v7 wake age and updated age."""
         if self.events:
             return self.events.popleft()
         kind, seq, result = self._read(timeout)

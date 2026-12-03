@@ -1,0 +1,132 @@
+{
+  "primary": {
+    "candidate_ceiling": 100,
+    "four": 89,
+    "n": 128,
+    "none": 67,
+    "one": 76,
+    "overlapping_feedback_probes": 0,
+    "rotated": 65,
+    "two": 81
+  },
+  "verbatim": {
+    "candidate_ceiling": 2,
+    "four": 2,
+    "n": 8,
+    "none": 2,
+    "one": 2,
+    "overlapping_feedback_probes": 0,
+    "rotated": 1,
+    "two": 2
+  },
+  "verbatim_by_fit": {
+    "assembly-137": {
+      "correct_literals_wrong_semantics": 3,
+      "eligible": 0,
+      "events": 5,
+      "exact": 0,
+      "literal": 3,
+      "n": 8,
+      "rank": 4,
+      "retry": 8,
+      "valid": 6,
+      "wake": 0
+    },
+    "assembly-42": {
+      "correct_literals_wrong_semantics": 3,
+      "eligible": 1,
+      "events": 5,
+      "exact": 1,
+      "literal": 4,
+      "n": 8,
+      "rank": 4,
+      "retry": 8,
+      "valid": 7,
+      "wake": 1
+    },
+    "assembly-91": {
+      "correct_literals_wrong_semantics": 3,
+      "eligible": 1,
+      "events": 4,
+      "exact": 1,
+      "literal": 4,
+      "n": 8,
+      "rank": 4,
+      "retry": 8,
+      "valid": 7,
+      "wake": 1
+    },
+    "native-137": {
+      "correct_literals_wrong_semantics": 3,
+      "eligible": 0,
+      "events": 5,
+      "exact": 0,
+      "literal": 3,
+      "n": 8,
+      "rank": 4,
+      "retry": 8,
+      "valid": 6,
+      "wake": 0
+    },
+    "native-42": {
+      "correct_literals_wrong_semantics": 3,
+      "eligible": 1,
+      "events": 5,
+      "exact": 1,
+      "literal": 4,
+      "n": 8,
+      "rank": 4,
+      "retry": 8,
+      "valid": 7,
+      "wake": 1
+    },
+    "native-91": {
+      "correct_literals_wrong_semantics": 3,
+      "eligible": 1,
+      "events": 4,
+      "exact": 1,
+      "literal": 4,
+      "n": 8,
+      "rank": 4,
+      "retry": 8,
+      "valid": 7,
+      "wake": 1
+    },
+    "typed-137": {
+      "correct_literals_wrong_semantics": 2,
+      "eligible": 1,
+      "events": 5,
+      "exact": 1,
+      "literal": 3,
+      "n": 8,
+      "rank": 4,
+      "retry": 8,
+      "valid": 6,
+      "wake": 1
+    },
+    "typed-42": {
+      "correct_literals_wrong_semantics": 1,
+      "eligible": 2,
+      "events": 5,
+      "exact": 2,
+      "literal": 3,
+      "n": 8,
+      "rank": 4,
+      "retry": 8,
+      "valid": 7,
+      "wake": 2
+    },
+    "typed-91": {
+      "correct_literals_wrong_semantics": 2,
+      "eligible": 0,
+      "events": 4,
+      "exact": 0,
+      "literal": 2,
+      "n": 8,
+      "rank": 4,
+      "retry": 8,
+      "valid": 7,
+      "wake": 0
+    }
+  }
+}

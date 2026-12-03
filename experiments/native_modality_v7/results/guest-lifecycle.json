@@ -1,0 +1,160 @@
+{
+  "native-137-canonical": {
+    "compiler_mismatches": 0,
+    "delays_ms": [
+      10,
+      20,
+      40,
+      80
+    ],
+    "irq_behavior": 8,
+    "model_calls": 2,
+    "model_timed_irqs": 8,
+    "observations": 12,
+    "requested_behavior": 12
+  },
+  "native-137-independent": {
+    "compiler_mismatches": 0,
+    "delays_ms": [
+      40,
+      80
+    ],
+    "irq_behavior": 6,
+    "model_calls": 2,
+    "model_timed_irqs": 8,
+    "observations": 12,
+    "requested_behavior": 5
+  },
+  "native-42-canonical": {
+    "compiler_mismatches": 0,
+    "delays_ms": [
+      10,
+      20,
+      40,
+      80
+    ],
+    "irq_behavior": 8,
+    "model_calls": 2,
+    "model_timed_irqs": 8,
+    "observations": 12,
+    "requested_behavior": 12
+  },
+  "native-42-independent": {
+    "compiler_mismatches": 0,
+    "delays_ms": [
+      40,
+      80
+    ],
+    "irq_behavior": 6,
+    "model_calls": 2,
+    "model_timed_irqs": 8,
+    "observations": 12,
+    "requested_behavior": 5
+  },
+  "native-91-canonical": {
+    "compiler_mismatches": 0,
+    "delays_ms": [
+      10,
+      20,
+      40,
+      80
+    ],
+    "irq_behavior": 8,
+    "model_calls": 2,
+    "model_timed_irqs": 8,
+    "observations": 12,
+    "requested_behavior": 12
+  },
+  "native-91-independent": {
+    "compiler_mismatches": 0,
+    "delays_ms": [
+      30,
+      40,
+      80
+    ],
+    "irq_behavior": 6,
+    "model_calls": 2,
+    "model_timed_irqs": 8,
+    "observations": 12,
+    "requested_behavior": 5
+  },
+  "typed-137-canonical": {
+    "compiler_mismatches": 0,
+    "delays_ms": [
+      10,
+      20,
+      40,
+      80
+    ],
+    "irq_behavior": 8,
+    "model_calls": 2,
+    "model_timed_irqs": 8,
+    "observations": 12,
+    "requested_behavior": 12
+  },
+  "typed-137-independent": {
+    "compiler_mismatches": 0,
+    "delays_ms": [
+      10,
+      20
+    ],
+    "irq_behavior": 3,
+    "model_calls": 2,
+    "model_timed_irqs": 8,
+    "observations": 12,
+    "requested_behavior": 5
+  },
+  "typed-42-canonical": {
+    "compiler_mismatches": 0,
+    "delays_ms": [
+      10,
+      20,
+      40,
+      80
+    ],
+    "irq_behavior": 8,
+    "model_calls": 2,
+    "model_timed_irqs": 8,
+    "observations": 12,
+    "requested_behavior": 12
+  },
+  "typed-42-independent": {
+    "compiler_mismatches": 0,
+    "delays_ms": [
+      40,
+      80
+    ],
+    "irq_behavior": 6,
+    "model_calls": 2,
+    "model_timed_irqs": 8,
+    "observations": 12,
+    "requested_behavior": 5
+  },
+  "typed-91-canonical": {
+    "compiler_mismatches": 0,
+    "delays_ms": [
+      10,
+      20,
+      40,
+      80
+    ],
+    "irq_behavior": 8,
+    "model_calls": 2,
+    "model_timed_irqs": 8,
+    "observations": 12,
+    "requested_behavior": 12
+  },
+  "typed-91-independent": {
+    "compiler_mismatches": 0,
+    "delays_ms": [
+      10,
+      20,
+      80
+    ],
+    "irq_behavior": 5,
+    "model_calls": 2,
+    "model_timed_irqs": 8,
+    "observations": 12,
+    "requested_behavior": 7
+  }
+}
