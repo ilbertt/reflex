@@ -4,7 +4,6 @@ import hashlib
 import json
 from pathlib import Path
 import re
-import statistics
 import struct
 import sys
 import time
@@ -63,6 +62,9 @@ def assess(row, source, hidden):
         code = assemble((fenced[1] if fenced else source).strip()+"\n")
     except (ValueError, UnicodeError) as err:
         return dict(passed=False, linked=False, error=str(err))
+    return assess_code(row, code, hidden)
+
+def assess_code(row, code, hidden):
     answer = dict(linked=True, image=hashlib.sha256(code).hexdigest())
     n = 0
     try:

@@ -1,0 +1,281 @@
+{
+  "models": {
+    "qwen": {
+      "after_feedback": 0,
+      "failures": {
+        "assembly": 7,
+        "runtime_or_wrong_state": 12
+      },
+      "first": 0,
+      "first_batch_time_s": 42.77505860803649,
+      "first_batched_forwards": 566,
+      "groups": {
+        "composition": {
+          "after_feedback": 0,
+          "first": 0,
+          "n": 1
+        },
+        "familiar": {
+          "after_feedback": 0,
+          "first": 0,
+          "n": 2
+        },
+        "long": {
+          "after_feedback": 0,
+          "first": 0,
+          "n": 1
+        },
+        "new_explicit": {
+          "after_feedback": 0,
+          "first": 0,
+          "n": 6
+        },
+        "new_plain": {
+          "after_feedback": 0,
+          "first": 0,
+          "n": 6
+        },
+        "paraphrase": {
+          "after_feedback": 0,
+          "first": 0,
+          "n": 1
+        },
+        "unfamiliar": {
+          "after_feedback": 0,
+          "first": 0,
+          "n": 2
+        }
+      },
+      "linked": 12,
+      "mean_first_active_tokens": 72,
+      "n": 19,
+      "per_request": {
+        "changed.explicit": [
+          false,
+          false
+        ],
+        "changed.plain": [
+          false,
+          false
+        ],
+        "gap.explicit": [
+          false,
+          false
+        ],
+        "gap.plain": [
+          false,
+          false
+        ],
+        "mid.explicit": [
+          false,
+          false
+        ],
+        "mid.plain": [
+          false,
+          false
+        ],
+        "mux.explicit": [
+          false,
+          false
+        ],
+        "mux.plain": [
+          false,
+          false
+        ],
+        "replace.explicit": [
+          false,
+          false
+        ],
+        "replace.plain": [
+          false,
+          false
+        ],
+        "selectbits.explicit": [
+          false,
+          false
+        ],
+        "selectbits.plain": [
+          false,
+          false
+        ],
+        "v3.bit_histogram.count.4.0": [
+          false,
+          false
+        ],
+        "v3.delay_display.distance.A.16": [
+          false,
+          false
+        ],
+        "v3.delay_display.distance.A.16.phrased": [
+          false,
+          false
+        ],
+        "v3.event_bank.rise_delta.B.8": [
+          false,
+          false
+        ],
+        "v3.hysteresis_alarm.hysteresis.A": [
+          false,
+          false
+        ],
+        "v3.raster_filter.difference_below.A.5": [
+          false,
+          false
+        ],
+        "v3.raster_filter.multiply.A.4": [
+          false,
+          false
+        ]
+      },
+      "unique_laws": []
+    },
+    "qwen7": {
+      "after_feedback": 4,
+      "failures": {
+        "assembly": 6,
+        "runtime_or_wrong_state": 9
+      },
+      "first": 4,
+      "first_batch_time_s": 24.61473879707046,
+      "first_batched_forwards": 716,
+      "groups": {
+        "composition": {
+          "after_feedback": 0,
+          "first": 0,
+          "n": 1
+        },
+        "familiar": {
+          "after_feedback": 0,
+          "first": 0,
+          "n": 2
+        },
+        "long": {
+          "after_feedback": 0,
+          "first": 0,
+          "n": 1
+        },
+        "new_explicit": {
+          "after_feedback": 3,
+          "first": 3,
+          "n": 6
+        },
+        "new_plain": {
+          "after_feedback": 1,
+          "first": 1,
+          "n": 6
+        },
+        "paraphrase": {
+          "after_feedback": 0,
+          "first": 0,
+          "n": 1
+        },
+        "unfamiliar": {
+          "after_feedback": 0,
+          "first": 0,
+          "n": 2
+        }
+      },
+      "linked": 13,
+      "mean_first_active_tokens": 108.94736842105263,
+      "n": 19,
+      "per_request": {
+        "changed.explicit": [
+          true,
+          true
+        ],
+        "changed.plain": [
+          true,
+          true
+        ],
+        "gap.explicit": [
+          false,
+          false
+        ],
+        "gap.plain": [
+          false,
+          false
+        ],
+        "mid.explicit": [
+          false,
+          false
+        ],
+        "mid.plain": [
+          false,
+          false
+        ],
+        "mux.explicit": [
+          true,
+          true
+        ],
+        "mux.plain": [
+          false,
+          false
+        ],
+        "replace.explicit": [
+          false,
+          false
+        ],
+        "replace.plain": [
+          false,
+          false
+        ],
+        "selectbits.explicit": [
+          true,
+          true
+        ],
+        "selectbits.plain": [
+          false,
+          false
+        ],
+        "v3.bit_histogram.count.4.0": [
+          false,
+          false
+        ],
+        "v3.delay_display.distance.A.16": [
+          false,
+          false
+        ],
+        "v3.delay_display.distance.A.16.phrased": [
+          false,
+          false
+        ],
+        "v3.event_bank.rise_delta.B.8": [
+          false,
+          false
+        ],
+        "v3.hysteresis_alarm.hysteresis.A": [
+          false,
+          false
+        ],
+        "v3.raster_filter.difference_below.A.5": [
+          false,
+          false
+        ],
+        "v3.raster_filter.multiply.A.4": [
+          false,
+          false
+        ]
+      },
+      "unique_laws": [
+        "changed",
+        "mux",
+        "selectbits"
+      ]
+    }
+  },
+  "transfer_gate": true,
+  "unique_first_requests": {
+    "qwen": [],
+    "qwen7": [
+      "changed.explicit",
+      "changed.plain",
+      "mux.explicit",
+      "selectbits.explicit"
+    ]
+  },
+  "uniquely_solved_laws_7b": [
+    "changed",
+    "mux",
+    "selectbits"
+  ]
+}
