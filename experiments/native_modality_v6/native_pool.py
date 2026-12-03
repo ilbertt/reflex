@@ -77,16 +77,28 @@ def run(root,v5,engine_python):
                 except subprocess.TimeoutExpired:self.proc.kill();self.proc.wait()
                 self.proc.stdout.close();self.proc=None
             def install(self,packets):
-                receipt=super().install(packets)
-                if receipt["ok"]:
-                    self.stop_scorer()
-                    self.proc=subprocess.Popen([engine_python,"-m","experiments.native_modality_v6.native_pool","--serve"],
-                                               stdin=subprocess.PIPE,stdout=subprocess.PIPE,bufsize=0)
-                    blob=self.device.dump();self.proc.stdin.write(struct.pack("<I",len(blob))+blob)
-                    magic,rx,wx,uid,cost=ACK.unpack(response(self.proc,ACK.size))
+                candidate=PolicyDevice.load(self.device.dump())
+                expected=self.device.program.revision+1
+                replies=[candidate.step(p) for p in packets]
+                if not all(r[0]==0 for r in replies) or candidate.program.revision!=expected or candidate.draft is not None:
+                    return super().install(packets)
+                # Compile and establish W^X before changing the active policy or external store.
+                next_proc=subprocess.Popen([engine_python,"-m","experiments.native_modality_v6.native_pool","--serve"],
+                                           stdin=subprocess.PIPE,stdout=subprocess.PIPE,bufsize=0)
+                try:
+                    blob=candidate.dump()
+                    next_proc.stdin.write(struct.pack("<I",len(blob))+blob)
+                    magic,rx,wx,uid,cost=ACK.unpack(response(next_proc,ACK.size))
                     if magic!=MAGIC or rx<1 or wx or not uid:raise RuntimeError("unverified scorer")
-                    phases.append(dict(revision=receipt["revision"],rx=rx,wx=wx,uid=uid,compile_ns=cost,queries=[]))
-                    images[receipt["revision"]]=blob
+                    receipt=super().install(packets)
+                    if not receipt["ok"]:raise RuntimeError("score installation rejected")
+                except BaseException:
+                    next_proc.kill();next_proc.wait();next_proc.stdin.close();next_proc.stdout.close()
+                    raise
+                self.stop_scorer()
+                self.proc=next_proc
+                phases.append(dict(revision=expected,rx=rx,wx=wx,uid=uid,compile_ns=cost,queries=[]))
+                images[expected]=blob
                 return receipt
             def choice(self,fields):
                 self.proc.stdin.write(QUERY.pack(*fields))
