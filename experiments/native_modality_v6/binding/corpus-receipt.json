@@ -1,0 +1,129 @@
+{
+  "archive_bytes": 641189,
+  "archive_sha256": "e334ac7c2b17c9c3710e4101a75cdb1fd743e8e3fbfe0851297ca00ac585bedd",
+  "canonical_sha256": "0a0be4d8c0298259126e5acf1a0afd5bff5b71f1fcfb966fed2dcbaecfcc211b",
+  "counts": {
+    "exact_references": {
+      "independent": 24,
+      "new_values": 132,
+      "train": 768
+    },
+    "grounding": {
+      "fresh_test": 48,
+      "train": 432,
+      "transfer": 48
+    },
+    "whole_program": {
+      "fresh_test": 48,
+      "original_test": 43,
+      "train": 280,
+      "validation": 28
+    }
+  },
+  "donor_sources": {
+    "137": {
+      "case": "train.support.032",
+      "digest": "cb1e4a81110fbac91f1370bff5c3cd121cadd83474f1b68fdff90eefaa985e44",
+      "law": "image.2.6.0.2.40",
+      "objects": 5,
+      "original_verified": true,
+      "reseed_verified": true,
+      "roots": [
+        "7c49d356efcce7eec1a498f95e6acc29a29078f29bf1291eeb04672e800f082d",
+        "a385a8e9e78ede74323fa2542890b1f67c94154931b73beb2082034b152483e0"
+      ]
+    },
+    "42": {
+      "case": "train.support.032",
+      "digest": "01e1321f942fe317360c61bb1c59d4d4915e721048522e4ce723b71f1de2785a",
+      "law": "image.2.6.0.2.40",
+      "objects": 5,
+      "original_verified": true,
+      "reseed_verified": true,
+      "roots": [
+        "7c49d356efcce7eec1a498f95e6acc29a29078f29bf1291eeb04672e800f082d",
+        "a385a8e9e78ede74323fa2542890b1f67c94154931b73beb2082034b152483e0"
+      ]
+    },
+    "91": {
+      "case": "train.support.032",
+      "digest": "2ae774be003caa95f30710d650a10c981ba855dc368103d46c54e384f0b440e2",
+      "law": "image.2.6.0.2.40",
+      "objects": 5,
+      "original_verified": true,
+      "reseed_verified": true,
+      "roots": [
+        "7c49d356efcce7eec1a498f95e6acc29a29078f29bf1291eeb04672e800f082d",
+        "a385a8e9e78ede74323fa2542890b1f67c94154931b73beb2082034b152483e0"
+      ]
+    }
+  },
+  "grounding_split_audit": {
+    "excluded_pairs": [
+      [
+        1,
+        4
+      ],
+      [
+        2,
+        3
+      ],
+      [
+        3,
+        7
+      ],
+      [
+        4,
+        6
+      ],
+      [
+        6,
+        2
+      ],
+      [
+        7,
+        1
+      ]
+    ],
+    "layout_overlap": 0,
+    "layouts": 48,
+    "new_laws": 4,
+    "new_wordings": 16,
+    "primary": 48,
+    "program_law_overlap": 0,
+    "prompt_overlap": 0,
+    "single_roles": 144,
+    "train": 432,
+    "transfer": 48
+  },
+  "numerical_catalogs": 2250,
+  "program_split_audit": {
+    "fresh": 48,
+    "fresh_base_wordings": 8,
+    "fresh_distinct_prompts": 16,
+    "fresh_laws": 4,
+    "fresh_layouts": 48,
+    "held_pairs": [
+      [
+        1,
+        4
+      ],
+      [
+        2,
+        3
+      ]
+    ],
+    "original_test": 43,
+    "seed_order": [
+      42,
+      91,
+      137
+    ],
+    "single_subscription": 112,
+    "train": 280,
+    "validation": 28
+  },
+  "verified_exact_registrations": 924,
+  "verified_neural_donor_trajectories": 1584,
+  "verified_whole_program_trajectories": 399
+}

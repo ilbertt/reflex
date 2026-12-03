@@ -36,3 +36,18 @@ python -m experiments.native_modality_v6.binding.exact --out "$OUT/exact-binding
 python -m experiments.native_modality_v6.binding.guard_probe --out "$OUT/exact-binding" --metrics /tmp/v6-guard.json
 python -m experiments.native_modality_v6.binding.ground --v5 "$v5" --out "$OUT/grounding" --device cpu --replay --metrics /tmp/v6-grounding.json
 ```
+
+## Annotated corpus
+
+The release file `corpus/event-training.json.gz` contains every binding task and split, full request, typed numerical catalog, teacher packet, role/operand annotation where available, verified execution receipt and donor dependency closure. Per-layout fixture digests reference the deterministic public v5/v6 scenario builders. This avoids repeating file buffers in each representation. It covers 399 whole-program examples, 924 explicit-reference examples and 528 counterbalanced examples; the last group was independently verified for each of the three donors. The corpus is 641,189 bytes with SHA-256 `e334ac7c2b17c9c3710e4101a75cdb1fd743e8e3fbfe0851297ca00ac585bedd`. [Full receipt and donor provenance](corpus-receipt.json)
+
+To restore and audit the published event corpus, first hydrate the v6 and v5 evidence as described in the experiment README. From the repository root:
+
+```bash
+python -m experiments.native_modality_v6.binding.corpus \
+  --v5 experiments/native_modality_v5/.runs/evidence \
+  --out experiments/native_modality_v6/.runs/evidence/corpus/event-training.json.gz \
+  --receipt experiments/native_modality_v6/binding/corpus-receipt.json --check
+```
+
+Omit `--check` and supply new output and receipt paths to build a standalone copy from source.
