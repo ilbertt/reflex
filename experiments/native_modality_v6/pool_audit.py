@@ -57,7 +57,7 @@ def inspect(group,case,packets):
         options=[]
         for jid,fields,eligible,rank in round_["candidates"]:
             assert fields[0]==jset[jid][0].kind and fields[3] in (0,1)
-            assert fields[4]>=0 and fields[5]>=0 and fields[7] in (0,1) and fields[8]==round_["event"]
+            assert fields[4]>=-1 and fields[5]>=-1 and fields[7] in (0,1) and fields[8]==round_["event"]
             if baseline=="manual":computed=suite.reference(case.law,fields)[:2]
             elif baseline=="fifo":computed=(True,0)
             elif baseline=="fixed_priority":computed=(True,int(fields[0]==1))

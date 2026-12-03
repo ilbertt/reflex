@@ -16,7 +16,7 @@ import tempfile
 import time
 
 from . import suite
-from .pool import RealPool,Job,sha,write_atomic
+from .pool import RealPool,Job,sha,write_atomic,hardware_snapshot
 from .schedule_abi import E,Field
 from .worker import SAMPLE,AFFINE,XOR,FNV64,prepare,SUCCEEDED,CANCELLED,LIMITED
 
@@ -182,6 +182,7 @@ def execute(case,seed,baseline,packets,*,emit=None,new_case=None,fault=False,ima
             invalid=pool.install([[1,pool.device.program.revision],[2,4,0,0],[5]]) if baseline is None else None
             return dict(case=case.id,prompt=case.prompt,seed=seed,baseline=baseline,first_install=receipt,semantics=checks,edit=edit,
                         events=timeline,dispatches=pool.dispatches,decisions=pool.transitions,rounds=pool.rounds,failures=pool.failures,
+                        unavailable_measurements=pool.unknown_samples,
                         before_edit_actions=action_audit(pool.rounds[:edit["round_cut"]] if edit else pool.rounds,case.law),
                         after_edit_actions=action_audit(pool.rounds[edit["round_cut"]:],new_case.law) if edit else None,
                         old_policy_after_edit=action_audit(pool.rounds[edit["round_cut"]:],case.law) if edit else None,
@@ -262,6 +263,7 @@ def run(out,emit,trials=5,image_factory=None,image_receipt=None):
     canonical=replace(A,id="live.canonical.background",prompt=suite.wording(A.law))
     revised=replace(B,id="live.canonical.revision",prompt="Change the installed rule. "+suite.wording(B.law))
     report=dict(platform=platform.platform(),cpu_count=os.cpu_count(),slots=2,trials=trials,live={},comparisons=[],
+                host_observation=list(hardware_snapshot()),
                 image_source=image_receipt or {"source":"bounded SAMPLE reference operation","stride":2})
     can_c=replace(C,id="live.canonical.unseen",prompt=suite.wording(C.law))
     can_d=replace(D,id="live.canonical.recovery",prompt=suite.wording(D.law))

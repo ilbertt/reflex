@@ -48,6 +48,35 @@ def write_atomic(path,data):
         if os.path.exists(name):os.unlink(name)
 
 
+def hardware_snapshot():
+    logical=os.cpu_count() or -1
+    available=-1;source=0
+    if hasattr(os,"sched_getaffinity"):
+        try:available=len(os.sched_getaffinity(0));source=1
+        except OSError:pass
+    elif os.uname().sysname=="Darwin":
+        import ctypes
+        lib=ctypes.CDLL(None);value=ctypes.c_int();size=ctypes.c_size_t(ctypes.sizeof(value))
+        if lib.sysctlbyname(b"hw.activecpu",ctypes.byref(value),ctypes.byref(size),None,0)==0:
+            available=value.value;source=2
+    quota=period=-1
+    paths=[Path("/sys/fs/cgroup/cpu.max")]
+    if os.uname().sysname=="Linux":
+        try:
+            group=next(line[3:] for line in Path("/proc/self/cgroup").read_text().splitlines() if line.startswith("0::"))
+            rel=Path(group.lstrip("/"))
+            if ".." not in rel.parts:paths.insert(0,Path("/sys/fs/cgroup")/rel/"cpu.max")
+        except (OSError,StopIteration):pass
+    for path in paths:
+        try:
+            a,b=path.read_text().split()
+            quota=-1 if a=="max" else int(a);period=int(b);break
+        except (OSError,ValueError):pass
+    try:loads=tuple(round(x*1000) for x in os.getloadavg())
+    except OSError:loads=(-1,-1,-1)
+    return (0,source,logical,available,quota,period,*loads)
+
+
 class RealPool:
     def __init__(self,catalog,slots=2,baseline=None,initial=None,policy_path=None):
         self.supervisor=WorkerSupervisor(max_workers=slots)
@@ -60,7 +89,7 @@ class RealPool:
         self.jobs={};self.active={};self.last_class=0
         self.transitions=[];self.rounds=[];self.dispatches=[];self.failures=[];self.events=0;self.decisions=0
         self.law=initial
-        self.max_observed=0;self.max_rss=0
+        self.max_observed=0;self.max_rss=0;self.unknown_samples=[]
 
     def close(self):
         self.supervisor.close()
@@ -107,20 +136,23 @@ class RealPool:
 
     def fields(self,j,event):
         samples=[s for _,s in self.active.values() if s is not None]
+        known=len(samples)==len(self.active) and all(s.rss_bytes>0 for s in samples)
         rss=sum(s.rss_bytes for s in samples)
         self.max_rss=max(self.max_rss,rss)
         return (j.kind,j.priority,sum(q.state=="pending" for q in self.jobs.values()),len(self.active),
-                math.ceil(rss/(1<<20)),sum(s.cpu_ns for s in samples)//1_000_000,
+                math.ceil(rss/(1<<20)) if known else -1,sum(s.cpu_ns for s in samples)//1_000_000 if known else -1,
                 max(0,(time.monotonic_ns()-j.submitted)//1_000_000),j.retries,int(event))
 
     def observe(self, packet):
         """Read-only numerical resource interface. Job IDs have meaning only inside this pool."""
         if type(packet) not in (list,tuple) or not all(type(v) is int for v in packet):
             return (1,)
+        if tuple(packet)==(10,):return hardware_snapshot()
         if tuple(packet)==(8,):
             samples=[s for _,s in self.active.values() if s is not None]
+            known=len(samples)==len(self.active) and all(s.rss_bytes>0 for s in samples)
             return (0,self.slots,len(self.active),sum(j.state=="pending" for j in self.jobs.values()),
-                    sum(s.cpu_ns for s in samples),sum(s.rss_bytes for s in samples),
+                    sum(s.cpu_ns for s in samples) if known else -1,sum(s.rss_bytes for s in samples) if known else -1,
                     sum(j.state=="done" for j in self.jobs.values()),sum(j.state=="failed" for j in self.jobs.values()))
         if len(packet)==2 and packet[0]==9 and packet[1] in self.jobs:
             j=self.jobs[packet[1]]
@@ -155,6 +187,12 @@ class RealPool:
                 j.retries+=1;j.finished=0;j.state="pending"
         while len(self.active)<self.slots:
             pending=[j for j in self.jobs.values() if j.state=="pending"]
+            known=all(s is not None and s.rss_bytes>0 for _,s in self.active.values())
+            reads_measurement=(self.baseline=="manual" and self.law.measure in (5,6)) or (
+                self.baseline is None and any(n[0]==2 and n[1] in (5,6) for n in self.device.program.nodes))
+            if pending and not known and reads_measurement:
+                self.unknown_samples.append([int(event),len(self.active),len(pending)])
+                break
             options=[];candidates=[]
             for j in pending:
                 fields=self.fields(j,event);allow,score,_=self.choice(fields);self.decisions+=1
