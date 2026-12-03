@@ -166,14 +166,14 @@ def protected(s):
     return (s["files"],s["jobs"],s["load"],s["memory"],s["now"],s["events"])
 
 
-def live(c, generate, library=None):
+def live(c, generate, library=None, *, world_factory=None):
     """Two model calls on a volume whose current files, job revisions and queue survive the change."""
     from .device import World
     from .suite import setup
     from experiments.native_modality_v4.controller_demo import kernel_at
     fixed=revised(c)
     with tempfile.TemporaryDirectory(prefix="reflex-v5-live-") as tmp:
-        kernel=kernel_at(Path(tmp)/"virtual.sqlite"); world=setup(c,library)
+        kernel=kernel_at(Path(tmp)/"virtual.sqlite"); world=setup(c,library) if world_factory is None else world_factory(c)
         ticket=world.mount(kernel)
         first=generate(c.prompt,world)
         def independent(phase):
