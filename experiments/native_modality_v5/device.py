@@ -6,7 +6,8 @@ from copy import deepcopy
 from dataclasses import dataclass, field
 import hashlib
 import plistlib
-from threading import RLock
+import sqlite3
+from threading import RLock, get_ident
 
 from .event_abi import *  # A single public numerical command and instruction table.
 
@@ -32,7 +33,7 @@ def check(ok, status=BAD):
 
 
 def word(x):
-    return isinstance(x, int) and not isinstance(x, bool) and -(1<<31) <= x < (1<<31)
+    return type(x) in (int, A, Op, T, E) and -(1<<31) <= x < (1<<31)
 
 
 def bounded(x, low, high, status=BAD):
@@ -76,6 +77,7 @@ class State:
     memory: int = 100
     now: int = 0
     events: int = 0
+    completions: int = 0
 
 
 def add_file(s, f):
@@ -230,6 +232,8 @@ class Budget:
     memory: int
     fuel: int=FUEL
     depth: int=0
+    completed_jobs: list=field(default_factory=list)
+
     def charge(self, n=1):
         self.fuel-=n
         check(self.fuel>=0,QUOTA)
@@ -272,6 +276,7 @@ def execute(s, b, arg, budget, grants):
                 if op==START_IF and job["ready"]<=s.now and job["cost"]<=budget.cpu and job["memory"]<=budget.memory:
                     budget.cpu-=job["cost"];budget.memory-=job["memory"]
                     job["state"]=1;job["finished"]=s.now
+                    budget.completed_jobs.append(job["id"])
                     if job["work"]:
                         execute(s,at_object(s,job["work"],job["work_revision"]),job["file"],budget,grants)
                 elif op==DEFER_IF:job["ready"]=bounded(vals[j],s.now,2**30)
@@ -338,6 +343,17 @@ def handle_event(s, event, grants):
     slot,rev=s.handlers.get(event[0],(0,0))
     if slot:
         execute(s,at_object(s,slot,rev),event,budget,grants)
+    callback=s.handlers.get(E.COMPLETE)
+    if callback:
+        # New completions append to this bounded FIFO. The outer event owns one
+        # shared budget, one lock and one tentative image throughout dispatch.
+        index=0
+        while index<len(budget.completed_jobs):
+            j=s.jobs[budget.completed_jobs[index]]
+            index+=1
+            ce=(int(E.COMPLETE),s.now,j["file"],j["id"],s.load,s.memory,0)
+            execute(s,at_object(s,*callback),ce,budget,grants)
+            s.completions+=1
     s.events+=1
     return (OK,event[0],slot,rev,100-s.load-budget.cpu,s.memory-budget.memory,FUEL-budget.fuel)
 
@@ -360,6 +376,7 @@ def encode(s):
                load=s.load,memory=s.memory,now=s.now,events=s.events,
                handlers=sorted((k,*v) for k,v in s.handlers.items()),
                executions=sorted((*k,v) for k,v in s.executions.items()),objects=[])
+    if s.completions:image["completions"]=s.completions
     for slot,rev in s.saves:
         b=at_object(s,slot,rev)
         image["objects"].append([slot,rev,b.inp,b.out,b.nodes])
@@ -376,6 +393,7 @@ class World:
         self._lock=RLock()
         self._db=None
         self._draft=None
+        self._draft_owner=None
         self._tx=None
         self._tx_failed=False
         self._tx_owner=None
@@ -400,7 +418,7 @@ class World:
     def catalog(self):
         with self._lock:
             self.has(OBSERVE)
-            s=self._active()
+            s=self._active() if self._tx_owner in (None,get_ident()) else self._s
             return tuple(describe(s,s.objects[k][-1]) for k in sorted(s.objects))
 
     def snapshot(self):
@@ -409,7 +427,7 @@ class World:
             s=self._s
             return dict(dirs=list(s.dirs),files=[deepcopy(s.files[k]) for k in sorted(s.files)],
                         jobs=[s.jobs[k].copy() for k in sorted(s.jobs)],
-                        load=s.load,memory=s.memory,now=s.now,events=s.events,
+                        load=s.load,memory=s.memory,now=s.now,events=s.events,completions=s.completions,
                         handlers=dict(s.handlers),revisions={k:len(v) for k,v in s.objects.items()})
 
     def dump(self):
@@ -439,6 +457,7 @@ class World:
         for slot,rev,count in data["executions"]:
             at_object(s,slot,rev);s.executions[(slot,rev)]=bounded(count,0,2**31-1)
         s.events=bounded(data["events"],0,2**31-1)
+        s.completions=bounded(data.get("completions",0),0,2**31-1)
         return obj
 
     def _commit(self, new):
@@ -521,27 +540,28 @@ class World:
                     return handle_event(s,tuple(e),self._grants)
                 return self._external(arrival,DATA|EXECUTE)
             except Refusal as e:return (int(e.status),)
+            except sqlite3.Error:return (CONFLICT,)
 
     def deliver(self,event):
         with self._lock:
             try:return self._external(lambda s:handle_event(s,signed_event(event),self._grants),EXECUTE)
             except Refusal as e:return (int(e.status),)
+            except sqlite3.Error:return (CONFLICT,)
 
     def step(self,packet):
         """Device entry for generated actions. Never accepts or parses text."""
-        import sqlite3
-        from threading import get_ident
         with self._lock:
             try:
                 check(type(packet) in (tuple,list) and 1<=len(packet)<=8 and all(word(x) for x in packet))
                 if self._tx is not None:check(self._tx_owner==get_ident(),CONFLICT)
+                if self._draft is not None and packet[0] in (BEGIN,ADD,SAVE,PROBE,ABORT):
+                    check(self._draft_owner==get_ident(),CONFLICT)
                 return tuple(map(int,self._step(tuple(map(int,packet)))))
             except (Refusal,sqlite3.Error) as e:
                 if self._tx is not None and self._tx_owner==get_ident():self._tx_failed=True
                 return (int(e.status) if isinstance(e,Refusal) else CONFLICT,)
 
     def _step(self,p):
-        from threading import get_ident
         op,*a=p
         s=self._active()
         self.has(OBSERVE)
@@ -550,7 +570,7 @@ class World:
             self._tx=deepcopy(s);self._tx_failed=False;self._tx_owner=get_ident()
         elif op==A.TX_ABORT:
             check(not a and self._tx is not None,CONFLICT)
-            self._tx=self._draft=self._tx_owner=None;self._tx_failed=False
+            self._tx=self._draft=self._tx_owner=self._draft_owner=None;self._tx_failed=False
         elif op==A.TX_COMMIT:
             check(not a and self._tx is not None and self._draft is None and not self._tx_failed,CONFLICT)
             self._publish(s);self._tx=self._tx_owner=None
@@ -561,6 +581,7 @@ class World:
         elif op==BEGIN:
             self.has(PUBLISH);check(len(a)==2 and a[0] in (INT,BOOL,FILE,JOB,EVENT,BUFFER) and a[1] in T._value2member_map_,TYPE)
             self._draft=(a[0],a[1],[])
+            self._draft_owner=get_ident()
         elif op==ADD:
             self.has(PUBLISH);check(self._draft is not None,CONFLICT)
             check(a and a[0] in ARITY and len(a)==1+ARITY[a[0]])
@@ -570,7 +591,7 @@ class World:
         elif op==SAVE:
             self.has(PUBLISH);check(len(a)==2 and self._draft is not None,CONFLICT)
             new=deepcopy(s);block=save_block(new,self._draft,*a,self._grants)
-            self._commit(new);self._draft=None
+            self._commit(new);self._draft=self._draft_owner=None
             return (OK,block.slot,block.revision)
         elif op==REGISTER:
             self.has(PUBLISH);check(len(a)==3)
@@ -603,7 +624,7 @@ class World:
             check(not a)
             return (OK,s.now,s.load,s.memory,sum(j["state"]==0 for j in s.jobs.values()),len(s.handlers),s.events)
         elif op==ABORT:
-            check(not a);self._draft=None
+            check(not a);self._draft=self._draft_owner=None
         elif op==A.HANDLERS:
             check(not a);rows=sorted(s.handlers.items())
             return (OK,len(rows),*(v for kind,pair in rows for v in (kind,*pair)))
