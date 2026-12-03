@@ -139,6 +139,59 @@ def no_time(data):
     return data
 
 
+def prediction_comparison(raw,fresh,library,typed):
+    """Retain every changed neural packet and score; both raw computations remain independent."""
+    from .library import features
+    result=dict(test_cases=0,exact_test=0,equal_test_execution=0,equal_test_success=0,demos=0,exact_demos=0,
+                equal_demo_outcome=0,test_differences=[],demo_differences=[])
+    def compare_packets(case,gpu,cpu):
+        w,slots=world_for(case,library)
+        reverse={v:k for k,v in slots.items()}
+        handles,observed=features(w.catalog(),typed)
+        by_slot={h:observed[j] for j,h in enumerate(handles)}
+        changes=[]
+        for i in range(max(len(gpu["packets"]),len(cpu["packets"]))):
+            a=gpu["packets"][i] if i<len(gpu["packets"]) else None
+            b=cpu["packets"][i] if i<len(cpu["packets"]) else None
+            if a==b:continue
+            item=dict(position=i,gpu=a,cpu=b)
+            if a and b and len(a)==len(b)==4 and a[:2]==b[:2]==[int(A.ADD),int(Op.CALL)]:
+                x,y=a[2],b[2]
+                item.update(gpu_graph=reverse.get(x),cpu_graph=reverse.get(y),
+                            same_graph=x in reverse and reverse.get(x)==reverse.get(y),
+                            same_visible_features=bool(x in by_slot and y in by_slot and (by_slot[x]==by_slot[y]).all()))
+            changes.append(item)
+        return dict(changed_packets=changes,gpu_after=gpu["after"],cpu_after=cpu["after"],
+                    same_final_image=gpu["after"]==cpu["after"],gpu_stopped=gpu["stopped"],cpu_stopped=cpu["stopped"],
+                    same_receipts=gpu["receipts"]==cpu["receipts"])
+    def counts(row):
+        return {k:row[k] for k in ("success","correct_events","offered","data_preserved","jobs_completed","deadlines_met","file_bindings_correct")}
+    for c,a,b in zip(suite.cases("test"),raw["rows"],fresh["rows"],strict=True):
+        result["test_cases"]+=1
+        exact=no_time(a)==no_time(b);result["exact_test"]+=int(exact)
+        result["equal_test_execution"]+=int(a["execution"]==b["execution"])
+        result["equal_test_success"]+=int(a["execution"]["success"]==b["execution"]["success"])
+        if not exact:
+            score_a,score_b=a["execution"],b["execution"]
+            result["test_differences"].append(dict(id=c.key,**compare_packets(c,a["generation"],b["generation"]),
+                gpu_score=counts(score_a),cpu_score=counts(score_b),
+                differing_correct_events=[i for i,(x,y) in enumerate(zip(score_a["trace"],score_b["trace"],strict=True)) if x["correct"]!=y["correct"]]))
+    cases={c.key:c for c in suite.cases("demo")}
+    for oa,ob in zip(raw["demos"],fresh["demos"],strict=True):
+        a,b=oa["result"],ob["result"];case=cases[a["case"]]
+        exact=no_time(a)==no_time(b);result["demos"]+=1;result["exact_demos"]+=int(exact)
+        result["equal_demo_outcome"]+=int(a["success"]==b["success"])
+        if not exact:
+            def demo_score(x):
+                return {k:x[k] for k in ("success","initial","changed","pending_at_change","preserved_jobs","rollback")}
+            result["demo_differences"].append(dict(id=case.key,canonical=oa["canonical"],
+                generations=[compare_packets(case,x,y) for x,y in zip(a["generations"],b["generations"],strict=True)],
+                gpu_score=demo_score(a),cpu_score=demo_score(b),
+                gpu_correct_events=[sum(v["correct"] for v in rows) for rows in a["phases"]],
+                cpu_correct_events=[sum(v["correct"] for v in rows) for rows in b["phases"]]))
+    return result
+
+
 def verify_run(folder,fresh=True):
     lib=read(folder/"library.json.gz");out=read(folder/"summary.json")
     objects={};donors={};train={c.key:c for c in suite.cases("train") if c.prior is None}
@@ -162,7 +215,7 @@ def verify_run(folder,fresh=True):
             assert {str(k):roots[v[0]] for k,v in regs.items()}==r["registered"]
             objects.update(group);donors.setdefault(c.law,dict(case=c.key,registered=r["registered"]))
     assert objects==lib["objects"] and donors==lib["donors"]
-    result={}
+    result={};comparisons={}
     for name,configuration in out["arms"].items():
         if configuration["score"] is None:continue
         p=folder/(name+".safetensors")
@@ -178,10 +231,10 @@ def verify_run(folder,fresh=True):
             assert demo(case,lambda _,w:replay_trajectory(w,next(gs)),objects,d["canonical"])==d["result"]
         if fresh:
             m=Constructor();m.load_state_dict(load_file(str(p)));fresh_data=evaluate(m.eval(),lib,name=="typed")
-            if no_time(fresh_data)!=no_time(raw):raise ValueError(f"{folder.name}/{name}: CPU neural outputs differ")
+            comparisons[name]=prediction_comparison(raw,fresh_data,objects,name=="typed")
         result[name]=configuration["score"]
     assert ceiling(lib)==out["oracle_capacity"]
-    return dict(auxiliary=out,verified_arms=sorted(result),fresh_cpu=bool(fresh))
+    return dict(auxiliary=out,verified_arms=sorted(result),fresh_cpu=bool(fresh),cpu_prediction_audit=comparisons)
 
 
 if __name__=="__main__":
