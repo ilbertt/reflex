@@ -122,8 +122,8 @@ def child():
                 compile_ns=compile_ns,calls_and_host_boundary_ns=elapsed,
                 result_sha256=hashlib.sha256(bytes(x&255 for row in native for x in row)).hexdigest())
 
-def run(image):
-    p=subprocess.run([sys.executable,"-m","experiments.native_modality_v6.native_cpu","--child"],
+def run(image,python=sys.executable):
+    p=subprocess.run([python,"-m","experiments.native_modality_v6.native_cpu","--child"],
                      input=image,capture_output=True,timeout=12,check=False)
     if p.returncode:raise RuntimeError(p.stderr.decode(errors="replace")[-2000:])
     return json.loads(p.stdout)
