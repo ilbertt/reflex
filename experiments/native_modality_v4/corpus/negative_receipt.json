@@ -1,0 +1,179 @@
+{
+  "affected_laws": {
+    "date": 4,
+    "duplicates": 8,
+    "group_rename": 4,
+    "nested_project_date": 4,
+    "project": 6,
+    "rename": 4,
+    "type": 6,
+    "versions": 4
+  },
+  "cases": 40,
+  "counts": {
+    "extraneous_empty_directory_rejected": 40,
+    "inert_future_rejected": 40,
+    "metadata_rejected": 40,
+    "one_path_rejected": 40,
+    "payload_rejected": 40,
+    "wrong_operand_files_detected": 240,
+    "wrong_operand_rejected": 40
+  },
+  "sample_failures": [
+    {
+      "files": 6,
+      "id": "test.familiar.project.00",
+      "law": "project",
+      "wrong_paths": {
+        "card-6f92b96df7f6-4.dat": [
+          "/2027-06-11/card-6f92b96df7f6-4.dat",
+          "/Ion/card-6f92b96df7f6-4.dat"
+        ],
+        "card-6f92b96df7f6-5.dat": [
+          "/2028-07-07/card-6f92b96df7f6-5.dat",
+          "/Oak/card-6f92b96df7f6-5.dat"
+        ],
+        "folio-6f92b96df7f6-3.txt": [
+          "/2031-10-18/folio-6f92b96df7f6-3.txt",
+          "/Atlas/folio-6f92b96df7f6-3.txt"
+        ],
+        "page-6f92b96df7f6-0.bin": [
+          "/2028-07-07/page-6f92b96df7f6-0.bin",
+          "/Oak/page-6f92b96df7f6-0.bin"
+        ],
+        "wire-6f92b96df7f6-1.dat": [
+          "/2031-10-18/wire-6f92b96df7f6-1.dat",
+          "/Ion/wire-6f92b96df7f6-1.dat"
+        ],
+        "wire-6f92b96df7f6-2.bin": [
+          "/2031-10-18/wire-6f92b96df7f6-2.bin",
+          "/Oak/wire-6f92b96df7f6-2.bin"
+        ]
+      }
+    },
+    {
+      "files": 6,
+      "id": "test.unseen_layout.type.01",
+      "law": "type",
+      "wrong_paths": {
+        "card-c8555300dd6b-5.dat": [
+          "/Oak/card-c8555300dd6b-5.dat",
+          "/memo/card-c8555300dd6b-5.dat"
+        ],
+        "folio-c8555300dd6b-0.bin": [
+          "/Oak/folio-c8555300dd6b-0.bin",
+          "/memo/folio-c8555300dd6b-0.bin"
+        ],
+        "folio-c8555300dd6b-3.dat": [
+          "/Moss/folio-c8555300dd6b-3.dat",
+          "/memo/folio-c8555300dd6b-3.dat"
+        ],
+        "wire-c8555300dd6b-1.bin": [
+          "/Wren/wire-c8555300dd6b-1.bin",
+          "/memo/wire-c8555300dd6b-1.bin"
+        ],
+        "wire-c8555300dd6b-2.txt": [
+          "/Oak/wire-c8555300dd6b-2.txt",
+          "/memo/wire-c8555300dd6b-2.txt"
+        ],
+        "wire-c8555300dd6b-4.dat": [
+          "/Wren/wire-c8555300dd6b-4.dat",
+          "/note/wire-c8555300dd6b-4.dat"
+        ]
+      }
+    },
+    {
+      "files": 6,
+      "id": "test.independent_wording.versions.00",
+      "law": "versions",
+      "wrong_paths": {
+        "card-1c1d093ea209-4.dat": [
+          "/archive/card-1c1d093ea209-4.dat",
+          "/current/card-1c1d093ea209-4.dat"
+        ],
+        "wire-1c1d093ea209-0.txt": [
+          "/archive/wire-1c1d093ea209-0.txt",
+          "/current/wire-1c1d093ea209-0.txt"
+        ],
+        "wire-1c1d093ea209-1.dat": [
+          "/current/wire-1c1d093ea209-1.dat",
+          "/archive/wire-1c1d093ea209-1.dat"
+        ],
+        "wire-1c1d093ea209-2.dat": [
+          "/current/wire-1c1d093ea209-2.dat",
+          "/archive/wire-1c1d093ea209-2.dat"
+        ],
+        "wire-1c1d093ea209-3.dat": [
+          "/archive/wire-1c1d093ea209-3.dat",
+          "/current/wire-1c1d093ea209-3.dat"
+        ],
+        "wire-1c1d093ea209-5.txt": [
+          "/archive/wire-1c1d093ea209-5.txt",
+          "/current/wire-1c1d093ea209-5.txt"
+        ]
+      }
+    },
+    {
+      "files": 6,
+      "id": "test.composition.group_rename.03",
+      "law": "group_rename",
+      "wrong_paths": {
+        "folio-1e2dbc9f7639-3.bin": [
+          "/note/note-folio-1e2dbc9f7639-3.bin",
+          "/note/Atlas-folio-1e2dbc9f7639-3.bin"
+        ],
+        "folio-1e2dbc9f7639-4.dat": [
+          "/photo/photo-folio-1e2dbc9f7639-4.dat",
+          "/photo/Amber-folio-1e2dbc9f7639-4.dat"
+        ],
+        "page-1e2dbc9f7639-1.bin": [
+          "/photo/photo-page-1e2dbc9f7639-1.bin",
+          "/photo/Amber-page-1e2dbc9f7639-1.bin"
+        ],
+        "wire-1e2dbc9f7639-0.bin": [
+          "/photo/photo-wire-1e2dbc9f7639-0.bin",
+          "/photo/Oak-wire-1e2dbc9f7639-0.bin"
+        ],
+        "wire-1e2dbc9f7639-2.bin": [
+          "/photo/photo-wire-1e2dbc9f7639-2.bin",
+          "/photo/Oak-wire-1e2dbc9f7639-2.bin"
+        ],
+        "wire-1e2dbc9f7639-5.bin": [
+          "/photo/photo-wire-1e2dbc9f7639-5.bin",
+          "/photo/Oak-wire-1e2dbc9f7639-5.bin"
+        ]
+      }
+    },
+    {
+      "files": 6,
+      "id": "test.modification.project.00",
+      "law": "project",
+      "wrong_paths": {
+        "card-12e36a72ff01-2.dat": [
+          "/2033-07-23/card-12e36a72ff01-2.dat",
+          "/Reed/card-12e36a72ff01-2.dat"
+        ],
+        "card-12e36a72ff01-4.bin": [
+          "/2027-02-20/card-12e36a72ff01-4.bin",
+          "/Wren/card-12e36a72ff01-4.bin"
+        ],
+        "folio-12e36a72ff01-0.bin": [
+          "/2033-07-23/folio-12e36a72ff01-0.bin",
+          "/Reed/folio-12e36a72ff01-0.bin"
+        ],
+        "wire-12e36a72ff01-1.dat": [
+          "/2027-02-20/wire-12e36a72ff01-1.dat",
+          "/Wren/wire-12e36a72ff01-1.dat"
+        ],
+        "wire-12e36a72ff01-3.dat": [
+          "/2031-10-24/wire-12e36a72ff01-3.dat",
+          "/Moss/wire-12e36a72ff01-3.dat"
+        ],
+        "wire-12e36a72ff01-5.dat": [
+          "/2027-02-20/wire-12e36a72ff01-5.dat",
+          "/Reed/wire-12e36a72ff01-5.dat"
+        ]
+      }
+    }
+  ]
+}
