@@ -1,0 +1,2243 @@
+{
+  "137": {
+    "arms": {
+      "flat": {
+        "cohorts": {
+          "cross_capability": {
+            "behavioral": 0,
+            "cases": 8,
+            "previously_unseen_body_pair": 0,
+            "previously_unseen_event_pair": 0,
+            "strict": 0,
+            "two_distinct": 0
+          },
+          "duplicate": {
+            "behavioral": 0,
+            "cases": 8,
+            "previously_unseen_body_pair": 0,
+            "previously_unseen_event_pair": 0,
+            "strict": 0,
+            "two_distinct": 0
+          },
+          "familiar": {
+            "behavioral": 8,
+            "cases": 9,
+            "previously_unseen_body_pair": 1,
+            "previously_unseen_event_pair": 0,
+            "strict": 8,
+            "two_distinct": 2
+          },
+          "preference": {
+            "behavioral": 2,
+            "cases": 9,
+            "previously_unseen_body_pair": 0,
+            "previously_unseen_event_pair": 0,
+            "strict": 2,
+            "two_distinct": 0
+          },
+          "wording": {
+            "behavioral": 3,
+            "cases": 9,
+            "previously_unseen_body_pair": 0,
+            "previously_unseen_event_pair": 0,
+            "strict": 3,
+            "two_distinct": 0
+          }
+        },
+        "cross_rows": [
+          {
+            "association_absent_in_harvest": false,
+            "body_pair_absent_in_harvest": false,
+            "called_graphs": {
+              "2": "2661b13690ab9c62db7b8f8382a515b84149c612c32e47c1f9b5d1fa4511d329",
+              "4": "a385a8e9e78ede74323fa2542890b1f67c94154931b73beb2082034b152483e0"
+            },
+            "case": "test.cross_capability.000",
+            "cohort": "cross_capability",
+            "distinct_graphs": 2,
+            "strict_wrapper_success": false,
+            "success": false
+          },
+          {
+            "association_absent_in_harvest": false,
+            "body_pair_absent_in_harvest": false,
+            "called_graphs": {
+              "2": "7c49d356efcce7eec1a498f95e6acc29a29078f29bf1291eeb04672e800f082d",
+              "6": "a385a8e9e78ede74323fa2542890b1f67c94154931b73beb2082034b152483e0"
+            },
+            "case": "test.cross_capability.001",
+            "cohort": "cross_capability",
+            "distinct_graphs": 2,
+            "strict_wrapper_success": false,
+            "success": false
+          },
+          {
+            "association_absent_in_harvest": false,
+            "body_pair_absent_in_harvest": false,
+            "called_graphs": {
+              "2": "7c49d356efcce7eec1a498f95e6acc29a29078f29bf1291eeb04672e800f082d",
+              "4": "a385a8e9e78ede74323fa2542890b1f67c94154931b73beb2082034b152483e0"
+            },
+            "case": "test.cross_capability.002",
+            "cohort": "cross_capability",
+            "distinct_graphs": 2,
+            "strict_wrapper_success": false,
+            "success": false
+          },
+          {
+            "association_absent_in_harvest": false,
+            "body_pair_absent_in_harvest": false,
+            "called_graphs": {
+              "2": "7c49d356efcce7eec1a498f95e6acc29a29078f29bf1291eeb04672e800f082d",
+              "6": "a385a8e9e78ede74323fa2542890b1f67c94154931b73beb2082034b152483e0"
+            },
+            "case": "test.cross_capability.003",
+            "cohort": "cross_capability",
+            "distinct_graphs": 2,
+            "strict_wrapper_success": false,
+            "success": false
+          },
+          {
+            "association_absent_in_harvest": false,
+            "body_pair_absent_in_harvest": false,
+            "called_graphs": {
+              "2": "7c49d356efcce7eec1a498f95e6acc29a29078f29bf1291eeb04672e800f082d",
+              "3": "a385a8e9e78ede74323fa2542890b1f67c94154931b73beb2082034b152483e0"
+            },
+            "case": "test.cross_capability.004",
+            "cohort": "cross_capability",
+            "distinct_graphs": 2,
+            "strict_wrapper_success": false,
+            "success": false
+          },
+          {
+            "association_absent_in_harvest": false,
+            "body_pair_absent_in_harvest": false,
+            "called_graphs": {
+              "2": "7c49d356efcce7eec1a498f95e6acc29a29078f29bf1291eeb04672e800f082d",
+              "4": "a385a8e9e78ede74323fa2542890b1f67c94154931b73beb2082034b152483e0"
+            },
+            "case": "test.cross_capability.005",
+            "cohort": "cross_capability",
+            "distinct_graphs": 2,
+            "strict_wrapper_success": false,
+            "success": false
+          },
+          {
+            "association_absent_in_harvest": false,
+            "body_pair_absent_in_harvest": false,
+            "called_graphs": {
+              "2": "2661b13690ab9c62db7b8f8382a515b84149c612c32e47c1f9b5d1fa4511d329",
+              "3": "a385a8e9e78ede74323fa2542890b1f67c94154931b73beb2082034b152483e0"
+            },
+            "case": "test.cross_capability.006",
+            "cohort": "cross_capability",
+            "distinct_graphs": 2,
+            "strict_wrapper_success": false,
+            "success": false
+          },
+          {
+            "association_absent_in_harvest": false,
+            "body_pair_absent_in_harvest": false,
+            "called_graphs": {
+              "2": "7c49d356efcce7eec1a498f95e6acc29a29078f29bf1291eeb04672e800f082d",
+              "4": "a385a8e9e78ede74323fa2542890b1f67c94154931b73beb2082034b152483e0"
+            },
+            "case": "test.cross_capability.007",
+            "cohort": "cross_capability",
+            "distinct_graphs": 2,
+            "strict_wrapper_success": false,
+            "success": false
+          }
+        ],
+        "field_interventions": {
+          "both": {
+            "boundary": 0,
+            "n": 8,
+            "nominal": 8,
+            "rows": {
+              "test.cross_capability.000": {
+                "boundary": false,
+                "nominal": true
+              },
+              "test.cross_capability.001": {
+                "boundary": false,
+                "nominal": true
+              },
+              "test.cross_capability.002": {
+                "boundary": false,
+                "nominal": true
+              },
+              "test.cross_capability.003": {
+                "boundary": false,
+                "nominal": true
+              },
+              "test.cross_capability.004": {
+                "boundary": false,
+                "nominal": true
+              },
+              "test.cross_capability.005": {
+                "boundary": false,
+                "nominal": true
+              },
+              "test.cross_capability.006": {
+                "boundary": false,
+                "nominal": true
+              },
+              "test.cross_capability.007": {
+                "boundary": false,
+                "nominal": true
+              }
+            }
+          },
+          "boundary_validated_both": {
+            "boundary": 8,
+            "n": 8,
+            "nominal": 8,
+            "rows": {
+              "test.cross_capability.000": {
+                "boundary": true,
+                "nominal": true
+              },
+              "test.cross_capability.001": {
+                "boundary": true,
+                "nominal": true
+              },
+              "test.cross_capability.002": {
+                "boundary": true,
+                "nominal": true
+              },
+              "test.cross_capability.003": {
+                "boundary": true,
+                "nominal": true
+              },
+              "test.cross_capability.004": {
+                "boundary": true,
+                "nominal": true
+              },
+              "test.cross_capability.005": {
+                "boundary": true,
+                "nominal": true
+              },
+              "test.cross_capability.006": {
+                "boundary": true,
+                "nominal": true
+              },
+              "test.cross_capability.007": {
+                "boundary": true,
+                "nominal": true
+              }
+            }
+          },
+          "event_ids": {
+            "boundary": 4,
+            "n": 8,
+            "nominal": 4,
+            "rows": {
+              "test.cross_capability.000": {
+                "boundary": false,
+                "nominal": false
+              },
+              "test.cross_capability.001": {
+                "boundary": true,
+                "nominal": true
+              },
+              "test.cross_capability.002": {
+                "boundary": true,
+                "nominal": true
+              },
+              "test.cross_capability.003": {
+                "boundary": true,
+                "nominal": true
+              },
+              "test.cross_capability.004": {
+                "boundary": false,
+                "nominal": false
+              },
+              "test.cross_capability.005": {
+                "boundary": false,
+                "nominal": false
+              },
+              "test.cross_capability.006": {
+                "boundary": true,
+                "nominal": true
+              },
+              "test.cross_capability.007": {
+                "boundary": false,
+                "nominal": false
+              }
+            }
+          },
+          "graph_targets": {
+            "boundary": 0,
+            "n": 8,
+            "nominal": 0,
+            "rows": {
+              "test.cross_capability.000": {
+                "boundary": false,
+                "nominal": false
+              },
+              "test.cross_capability.001": {
+                "boundary": false,
+                "nominal": false
+              },
+              "test.cross_capability.002": {
+                "boundary": false,
+                "nominal": false
+              },
+              "test.cross_capability.003": {
+                "boundary": false,
+                "nominal": false
+              },
+              "test.cross_capability.004": {
+                "boundary": false,
+                "nominal": false
+              },
+              "test.cross_capability.005": {
+                "boundary": false,
+                "nominal": false
+              },
+              "test.cross_capability.006": {
+                "boundary": false,
+                "nominal": false
+              },
+              "test.cross_capability.007": {
+                "boundary": false,
+                "nominal": false
+              }
+            }
+          },
+          "unchanged": {
+            "boundary": 0,
+            "n": 8,
+            "nominal": 0,
+            "rows": {
+              "test.cross_capability.000": {
+                "boundary": false,
+                "nominal": false
+              },
+              "test.cross_capability.001": {
+                "boundary": false,
+                "nominal": false
+              },
+              "test.cross_capability.002": {
+                "boundary": false,
+                "nominal": false
+              },
+              "test.cross_capability.003": {
+                "boundary": false,
+                "nominal": false
+              },
+              "test.cross_capability.004": {
+                "boundary": false,
+                "nominal": false
+              },
+              "test.cross_capability.005": {
+                "boundary": false,
+                "nominal": false
+              },
+              "test.cross_capability.006": {
+                "boundary": false,
+                "nominal": false
+              },
+              "test.cross_capability.007": {
+                "boundary": false,
+                "nominal": false
+              }
+            }
+          }
+        }
+      },
+      "typed": {
+        "cohorts": {
+          "cross_capability": {
+            "behavioral": 0,
+            "cases": 8,
+            "previously_unseen_body_pair": 0,
+            "previously_unseen_event_pair": 0,
+            "strict": 0,
+            "two_distinct": 0
+          },
+          "duplicate": {
+            "behavioral": 0,
+            "cases": 8,
+            "previously_unseen_body_pair": 0,
+            "previously_unseen_event_pair": 0,
+            "strict": 0,
+            "two_distinct": 0
+          },
+          "familiar": {
+            "behavioral": 9,
+            "cases": 9,
+            "previously_unseen_body_pair": 0,
+            "previously_unseen_event_pair": 0,
+            "strict": 9,
+            "two_distinct": 3
+          },
+          "preference": {
+            "behavioral": 1,
+            "cases": 9,
+            "previously_unseen_body_pair": 0,
+            "previously_unseen_event_pair": 0,
+            "strict": 1,
+            "two_distinct": 0
+          },
+          "wording": {
+            "behavioral": 3,
+            "cases": 9,
+            "previously_unseen_body_pair": 0,
+            "previously_unseen_event_pair": 0,
+            "strict": 3,
+            "two_distinct": 0
+          }
+        },
+        "cross_rows": [
+          {
+            "association_absent_in_harvest": false,
+            "body_pair_absent_in_harvest": false,
+            "called_graphs": {
+              "1": "2661b13690ab9c62db7b8f8382a515b84149c612c32e47c1f9b5d1fa4511d329",
+              "4": "a385a8e9e78ede74323fa2542890b1f67c94154931b73beb2082034b152483e0"
+            },
+            "case": "test.cross_capability.000",
+            "cohort": "cross_capability",
+            "distinct_graphs": 2,
+            "strict_wrapper_success": false,
+            "success": false
+          },
+          {
+            "association_absent_in_harvest": false,
+            "body_pair_absent_in_harvest": false,
+            "called_graphs": {
+              "2": "7c49d356efcce7eec1a498f95e6acc29a29078f29bf1291eeb04672e800f082d",
+              "6": "a385a8e9e78ede74323fa2542890b1f67c94154931b73beb2082034b152483e0"
+            },
+            "case": "test.cross_capability.001",
+            "cohort": "cross_capability",
+            "distinct_graphs": 2,
+            "strict_wrapper_success": false,
+            "success": false
+          },
+          {
+            "association_absent_in_harvest": false,
+            "body_pair_absent_in_harvest": false,
+            "called_graphs": {
+              "1": "2661b13690ab9c62db7b8f8382a515b84149c612c32e47c1f9b5d1fa4511d329",
+              "4": "a385a8e9e78ede74323fa2542890b1f67c94154931b73beb2082034b152483e0"
+            },
+            "case": "test.cross_capability.002",
+            "cohort": "cross_capability",
+            "distinct_graphs": 2,
+            "strict_wrapper_success": false,
+            "success": false
+          },
+          {
+            "association_absent_in_harvest": false,
+            "body_pair_absent_in_harvest": false,
+            "called_graphs": {
+              "2": "7c49d356efcce7eec1a498f95e6acc29a29078f29bf1291eeb04672e800f082d",
+              "6": "a385a8e9e78ede74323fa2542890b1f67c94154931b73beb2082034b152483e0"
+            },
+            "case": "test.cross_capability.003",
+            "cohort": "cross_capability",
+            "distinct_graphs": 2,
+            "strict_wrapper_success": false,
+            "success": false
+          },
+          {
+            "association_absent_in_harvest": false,
+            "body_pair_absent_in_harvest": false,
+            "called_graphs": {
+              "2": "7c49d356efcce7eec1a498f95e6acc29a29078f29bf1291eeb04672e800f082d",
+              "3": "a385a8e9e78ede74323fa2542890b1f67c94154931b73beb2082034b152483e0"
+            },
+            "case": "test.cross_capability.004",
+            "cohort": "cross_capability",
+            "distinct_graphs": 2,
+            "strict_wrapper_success": false,
+            "success": false
+          },
+          {
+            "association_absent_in_harvest": false,
+            "body_pair_absent_in_harvest": false,
+            "called_graphs": {
+              "2": "7c49d356efcce7eec1a498f95e6acc29a29078f29bf1291eeb04672e800f082d",
+              "6": "a385a8e9e78ede74323fa2542890b1f67c94154931b73beb2082034b152483e0"
+            },
+            "case": "test.cross_capability.005",
+            "cohort": "cross_capability",
+            "distinct_graphs": 2,
+            "strict_wrapper_success": false,
+            "success": false
+          },
+          {
+            "association_absent_in_harvest": false,
+            "body_pair_absent_in_harvest": false,
+            "called_graphs": {
+              "2": "7c49d356efcce7eec1a498f95e6acc29a29078f29bf1291eeb04672e800f082d",
+              "3": "a385a8e9e78ede74323fa2542890b1f67c94154931b73beb2082034b152483e0"
+            },
+            "case": "test.cross_capability.006",
+            "cohort": "cross_capability",
+            "distinct_graphs": 2,
+            "strict_wrapper_success": false,
+            "success": false
+          },
+          {
+            "association_absent_in_harvest": false,
+            "body_pair_absent_in_harvest": false,
+            "called_graphs": {
+              "2": "7c49d356efcce7eec1a498f95e6acc29a29078f29bf1291eeb04672e800f082d",
+              "6": "a385a8e9e78ede74323fa2542890b1f67c94154931b73beb2082034b152483e0"
+            },
+            "case": "test.cross_capability.007",
+            "cohort": "cross_capability",
+            "distinct_graphs": 2,
+            "strict_wrapper_success": false,
+            "success": false
+          }
+        ],
+        "field_interventions": {
+          "both": {
+            "boundary": 0,
+            "n": 8,
+            "nominal": 8,
+            "rows": {
+              "test.cross_capability.000": {
+                "boundary": false,
+                "nominal": true
+              },
+              "test.cross_capability.001": {
+                "boundary": false,
+                "nominal": true
+              },
+              "test.cross_capability.002": {
+                "boundary": false,
+                "nominal": true
+              },
+              "test.cross_capability.003": {
+                "boundary": false,
+                "nominal": true
+              },
+              "test.cross_capability.004": {
+                "boundary": false,
+                "nominal": true
+              },
+              "test.cross_capability.005": {
+                "boundary": false,
+                "nominal": true
+              },
+              "test.cross_capability.006": {
+                "boundary": false,
+                "nominal": true
+              },
+              "test.cross_capability.007": {
+                "boundary": false,
+                "nominal": true
+              }
+            }
+          },
+          "boundary_validated_both": {
+            "boundary": 8,
+            "n": 8,
+            "nominal": 8,
+            "rows": {
+              "test.cross_capability.000": {
+                "boundary": true,
+                "nominal": true
+              },
+              "test.cross_capability.001": {
+                "boundary": true,
+                "nominal": true
+              },
+              "test.cross_capability.002": {
+                "boundary": true,
+                "nominal": true
+              },
+              "test.cross_capability.003": {
+                "boundary": true,
+                "nominal": true
+              },
+              "test.cross_capability.004": {
+                "boundary": true,
+                "nominal": true
+              },
+              "test.cross_capability.005": {
+                "boundary": true,
+                "nominal": true
+              },
+              "test.cross_capability.006": {
+                "boundary": true,
+                "nominal": true
+              },
+              "test.cross_capability.007": {
+                "boundary": true,
+                "nominal": true
+              }
+            }
+          },
+          "event_ids": {
+            "boundary": 2,
+            "n": 8,
+            "nominal": 2,
+            "rows": {
+              "test.cross_capability.000": {
+                "boundary": false,
+                "nominal": false
+              },
+              "test.cross_capability.001": {
+                "boundary": true,
+                "nominal": true
+              },
+              "test.cross_capability.002": {
+                "boundary": false,
+                "nominal": false
+              },
+              "test.cross_capability.003": {
+                "boundary": true,
+                "nominal": true
+              },
+              "test.cross_capability.004": {
+                "boundary": false,
+                "nominal": false
+              },
+              "test.cross_capability.005": {
+                "boundary": false,
+                "nominal": false
+              },
+              "test.cross_capability.006": {
+                "boundary": false,
+                "nominal": false
+              },
+              "test.cross_capability.007": {
+                "boundary": false,
+                "nominal": false
+              }
+            }
+          },
+          "graph_targets": {
+            "boundary": 0,
+            "n": 8,
+            "nominal": 0,
+            "rows": {
+              "test.cross_capability.000": {
+                "boundary": false,
+                "nominal": false
+              },
+              "test.cross_capability.001": {
+                "boundary": false,
+                "nominal": false
+              },
+              "test.cross_capability.002": {
+                "boundary": false,
+                "nominal": false
+              },
+              "test.cross_capability.003": {
+                "boundary": false,
+                "nominal": false
+              },
+              "test.cross_capability.004": {
+                "boundary": false,
+                "nominal": false
+              },
+              "test.cross_capability.005": {
+                "boundary": false,
+                "nominal": false
+              },
+              "test.cross_capability.006": {
+                "boundary": false,
+                "nominal": false
+              },
+              "test.cross_capability.007": {
+                "boundary": false,
+                "nominal": false
+              }
+            }
+          },
+          "unchanged": {
+            "boundary": 0,
+            "n": 8,
+            "nominal": 0,
+            "rows": {
+              "test.cross_capability.000": {
+                "boundary": false,
+                "nominal": false
+              },
+              "test.cross_capability.001": {
+                "boundary": false,
+                "nominal": false
+              },
+              "test.cross_capability.002": {
+                "boundary": false,
+                "nominal": false
+              },
+              "test.cross_capability.003": {
+                "boundary": false,
+                "nominal": false
+              },
+              "test.cross_capability.004": {
+                "boundary": false,
+                "nominal": false
+              },
+              "test.cross_capability.005": {
+                "boundary": false,
+                "nominal": false
+              },
+              "test.cross_capability.006": {
+                "boundary": false,
+                "nominal": false
+              },
+              "test.cross_capability.007": {
+                "boundary": false,
+                "nominal": false
+              }
+            }
+          }
+        }
+      }
+    },
+    "boundary_capacity": {
+      "image.1.4.0.3.40": {
+        "boundary_pair": [
+          "2661b13690ab9c62db7b8f8382a515b84149c612c32e47c1f9b5d1fa4511d329",
+          "a385a8e9e78ede74323fa2542890b1f67c94154931b73beb2082034b152483e0"
+        ],
+        "case": "test.cross_capability.004",
+        "checked": 43,
+        "max_possible": 121,
+        "passing_nominal": 3
+      },
+      "image.2.3.0.2.40": {
+        "boundary_pair": [
+          "7c49d356efcce7eec1a498f95e6acc29a29078f29bf1291eeb04672e800f082d",
+          "a385a8e9e78ede74323fa2542890b1f67c94154931b73beb2082034b152483e0"
+        ],
+        "case": "test.cross_capability.000",
+        "checked": 87,
+        "max_possible": 121,
+        "passing_nominal": 4
+      }
+    },
+    "distinct_training_body_pairs": 9,
+    "training_event_pairs": [
+      [
+        1,
+        3
+      ],
+      [
+        1,
+        6
+      ],
+      [
+        2,
+        4
+      ],
+      [
+        2,
+        6
+      ],
+      [
+        3,
+        6
+      ],
+      [
+        4,
+        6
+      ]
+    ]
+  },
+  "42": {
+    "arms": {
+      "flat": {
+        "cohorts": {
+          "cross_capability": {
+            "behavioral": 0,
+            "cases": 8,
+            "previously_unseen_body_pair": 0,
+            "previously_unseen_event_pair": 0,
+            "strict": 0,
+            "two_distinct": 0
+          },
+          "duplicate": {
+            "behavioral": 0,
+            "cases": 8,
+            "previously_unseen_body_pair": 0,
+            "previously_unseen_event_pair": 0,
+            "strict": 0,
+            "two_distinct": 0
+          },
+          "familiar": {
+            "behavioral": 7,
+            "cases": 9,
+            "previously_unseen_body_pair": 1,
+            "previously_unseen_event_pair": 0,
+            "strict": 7,
+            "two_distinct": 1
+          },
+          "preference": {
+            "behavioral": 0,
+            "cases": 9,
+            "previously_unseen_body_pair": 0,
+            "previously_unseen_event_pair": 0,
+            "strict": 0,
+            "two_distinct": 0
+          },
+          "wording": {
+            "behavioral": 3,
+            "cases": 9,
+            "previously_unseen_body_pair": 3,
+            "previously_unseen_event_pair": 0,
+            "strict": 3,
+            "two_distinct": 3
+          }
+        },
+        "cross_rows": [
+          {
+            "association_absent_in_harvest": false,
+            "body_pair_absent_in_harvest": false,
+            "called_graphs": {
+              "2": "618f315fc21a5ac2144a7f582f15528547015e7e00672f5f13991ca587a5709f",
+              "6": "a385a8e9e78ede74323fa2542890b1f67c94154931b73beb2082034b152483e0"
+            },
+            "case": "test.cross_capability.000",
+            "cohort": "cross_capability",
+            "distinct_graphs": 2,
+            "strict_wrapper_success": false,
+            "success": false
+          },
+          {
+            "association_absent_in_harvest": false,
+            "body_pair_absent_in_harvest": false,
+            "called_graphs": {
+              "2": "7c49d356efcce7eec1a498f95e6acc29a29078f29bf1291eeb04672e800f082d",
+              "6": "a385a8e9e78ede74323fa2542890b1f67c94154931b73beb2082034b152483e0"
+            },
+            "case": "test.cross_capability.001",
+            "cohort": "cross_capability",
+            "distinct_graphs": 2,
+            "strict_wrapper_success": false,
+            "success": false
+          },
+          {
+            "association_absent_in_harvest": false,
+            "body_pair_absent_in_harvest": false,
+            "called_graphs": {
+              "2": "618f315fc21a5ac2144a7f582f15528547015e7e00672f5f13991ca587a5709f",
+              "6": "a385a8e9e78ede74323fa2542890b1f67c94154931b73beb2082034b152483e0"
+            },
+            "case": "test.cross_capability.002",
+            "cohort": "cross_capability",
+            "distinct_graphs": 2,
+            "strict_wrapper_success": false,
+            "success": false
+          },
+          {
+            "association_absent_in_harvest": false,
+            "body_pair_absent_in_harvest": false,
+            "called_graphs": {
+              "2": "7c49d356efcce7eec1a498f95e6acc29a29078f29bf1291eeb04672e800f082d",
+              "6": "a385a8e9e78ede74323fa2542890b1f67c94154931b73beb2082034b152483e0"
+            },
+            "case": "test.cross_capability.003",
+            "cohort": "cross_capability",
+            "distinct_graphs": 2,
+            "strict_wrapper_success": false,
+            "success": false
+          },
+          {
+            "association_absent_in_harvest": false,
+            "body_pair_absent_in_harvest": false,
+            "called_graphs": {
+              "2": "7c49d356efcce7eec1a498f95e6acc29a29078f29bf1291eeb04672e800f082d",
+              "6": "a385a8e9e78ede74323fa2542890b1f67c94154931b73beb2082034b152483e0"
+            },
+            "case": "test.cross_capability.004",
+            "cohort": "cross_capability",
+            "distinct_graphs": 2,
+            "strict_wrapper_success": false,
+            "success": false
+          },
+          {
+            "association_absent_in_harvest": false,
+            "body_pair_absent_in_harvest": false,
+            "called_graphs": {
+              "2": "7c49d356efcce7eec1a498f95e6acc29a29078f29bf1291eeb04672e800f082d",
+              "4": "a385a8e9e78ede74323fa2542890b1f67c94154931b73beb2082034b152483e0"
+            },
+            "case": "test.cross_capability.005",
+            "cohort": "cross_capability",
+            "distinct_graphs": 2,
+            "strict_wrapper_success": false,
+            "success": false
+          },
+          {
+            "association_absent_in_harvest": false,
+            "body_pair_absent_in_harvest": false,
+            "called_graphs": {
+              "2": "7c49d356efcce7eec1a498f95e6acc29a29078f29bf1291eeb04672e800f082d",
+              "6": "a385a8e9e78ede74323fa2542890b1f67c94154931b73beb2082034b152483e0"
+            },
+            "case": "test.cross_capability.006",
+            "cohort": "cross_capability",
+            "distinct_graphs": 2,
+            "strict_wrapper_success": false,
+            "success": false
+          },
+          {
+            "association_absent_in_harvest": false,
+            "body_pair_absent_in_harvest": false,
+            "called_graphs": {
+              "2": "2661b13690ab9c62db7b8f8382a515b84149c612c32e47c1f9b5d1fa4511d329",
+              "4": "a385a8e9e78ede74323fa2542890b1f67c94154931b73beb2082034b152483e0"
+            },
+            "case": "test.cross_capability.007",
+            "cohort": "cross_capability",
+            "distinct_graphs": 2,
+            "strict_wrapper_success": false,
+            "success": false
+          }
+        ],
+        "field_interventions": {
+          "both": {
+            "boundary": 4,
+            "n": 8,
+            "nominal": 8,
+            "rows": {
+              "test.cross_capability.000": {
+                "boundary": false,
+                "nominal": true
+              },
+              "test.cross_capability.001": {
+                "boundary": false,
+                "nominal": true
+              },
+              "test.cross_capability.002": {
+                "boundary": false,
+                "nominal": true
+              },
+              "test.cross_capability.003": {
+                "boundary": false,
+                "nominal": true
+              },
+              "test.cross_capability.004": {
+                "boundary": true,
+                "nominal": true
+              },
+              "test.cross_capability.005": {
+                "boundary": true,
+                "nominal": true
+              },
+              "test.cross_capability.006": {
+                "boundary": true,
+                "nominal": true
+              },
+              "test.cross_capability.007": {
+                "boundary": true,
+                "nominal": true
+              }
+            }
+          },
+          "boundary_validated_both": {
+            "boundary": 8,
+            "n": 8,
+            "nominal": 8,
+            "rows": {
+              "test.cross_capability.000": {
+                "boundary": true,
+                "nominal": true
+              },
+              "test.cross_capability.001": {
+                "boundary": true,
+                "nominal": true
+              },
+              "test.cross_capability.002": {
+                "boundary": true,
+                "nominal": true
+              },
+              "test.cross_capability.003": {
+                "boundary": true,
+                "nominal": true
+              },
+              "test.cross_capability.004": {
+                "boundary": true,
+                "nominal": true
+              },
+              "test.cross_capability.005": {
+                "boundary": true,
+                "nominal": true
+              },
+              "test.cross_capability.006": {
+                "boundary": true,
+                "nominal": true
+              },
+              "test.cross_capability.007": {
+                "boundary": true,
+                "nominal": true
+              }
+            }
+          },
+          "event_ids": {
+            "boundary": 3,
+            "n": 8,
+            "nominal": 3,
+            "rows": {
+              "test.cross_capability.000": {
+                "boundary": false,
+                "nominal": false
+              },
+              "test.cross_capability.001": {
+                "boundary": true,
+                "nominal": true
+              },
+              "test.cross_capability.002": {
+                "boundary": false,
+                "nominal": false
+              },
+              "test.cross_capability.003": {
+                "boundary": true,
+                "nominal": true
+              },
+              "test.cross_capability.004": {
+                "boundary": false,
+                "nominal": false
+              },
+              "test.cross_capability.005": {
+                "boundary": false,
+                "nominal": false
+              },
+              "test.cross_capability.006": {
+                "boundary": false,
+                "nominal": false
+              },
+              "test.cross_capability.007": {
+                "boundary": true,
+                "nominal": true
+              }
+            }
+          },
+          "graph_targets": {
+            "boundary": 0,
+            "n": 8,
+            "nominal": 0,
+            "rows": {
+              "test.cross_capability.000": {
+                "boundary": false,
+                "nominal": false
+              },
+              "test.cross_capability.001": {
+                "boundary": false,
+                "nominal": false
+              },
+              "test.cross_capability.002": {
+                "boundary": false,
+                "nominal": false
+              },
+              "test.cross_capability.003": {
+                "boundary": false,
+                "nominal": false
+              },
+              "test.cross_capability.004": {
+                "boundary": false,
+                "nominal": false
+              },
+              "test.cross_capability.005": {
+                "boundary": false,
+                "nominal": false
+              },
+              "test.cross_capability.006": {
+                "boundary": false,
+                "nominal": false
+              },
+              "test.cross_capability.007": {
+                "boundary": false,
+                "nominal": false
+              }
+            }
+          },
+          "unchanged": {
+            "boundary": 0,
+            "n": 8,
+            "nominal": 0,
+            "rows": {
+              "test.cross_capability.000": {
+                "boundary": false,
+                "nominal": false
+              },
+              "test.cross_capability.001": {
+                "boundary": false,
+                "nominal": false
+              },
+              "test.cross_capability.002": {
+                "boundary": false,
+                "nominal": false
+              },
+              "test.cross_capability.003": {
+                "boundary": false,
+                "nominal": false
+              },
+              "test.cross_capability.004": {
+                "boundary": false,
+                "nominal": false
+              },
+              "test.cross_capability.005": {
+                "boundary": false,
+                "nominal": false
+              },
+              "test.cross_capability.006": {
+                "boundary": false,
+                "nominal": false
+              },
+              "test.cross_capability.007": {
+                "boundary": false,
+                "nominal": false
+              }
+            }
+          }
+        }
+      },
+      "typed": {
+        "cohorts": {
+          "cross_capability": {
+            "behavioral": 0,
+            "cases": 8,
+            "previously_unseen_body_pair": 0,
+            "previously_unseen_event_pair": 0,
+            "strict": 0,
+            "two_distinct": 0
+          },
+          "duplicate": {
+            "behavioral": 0,
+            "cases": 8,
+            "previously_unseen_body_pair": 0,
+            "previously_unseen_event_pair": 0,
+            "strict": 0,
+            "two_distinct": 0
+          },
+          "familiar": {
+            "behavioral": 9,
+            "cases": 9,
+            "previously_unseen_body_pair": 0,
+            "previously_unseen_event_pair": 0,
+            "strict": 9,
+            "two_distinct": 3
+          },
+          "preference": {
+            "behavioral": 0,
+            "cases": 9,
+            "previously_unseen_body_pair": 0,
+            "previously_unseen_event_pair": 0,
+            "strict": 0,
+            "two_distinct": 0
+          },
+          "wording": {
+            "behavioral": 3,
+            "cases": 9,
+            "previously_unseen_body_pair": 0,
+            "previously_unseen_event_pair": 0,
+            "strict": 3,
+            "two_distinct": 0
+          }
+        },
+        "cross_rows": [
+          {
+            "association_absent_in_harvest": false,
+            "body_pair_absent_in_harvest": false,
+            "called_graphs": {
+              "2": "2661b13690ab9c62db7b8f8382a515b84149c612c32e47c1f9b5d1fa4511d329",
+              "4": "a385a8e9e78ede74323fa2542890b1f67c94154931b73beb2082034b152483e0"
+            },
+            "case": "test.cross_capability.000",
+            "cohort": "cross_capability",
+            "distinct_graphs": 2,
+            "strict_wrapper_success": false,
+            "success": false
+          },
+          {
+            "association_absent_in_harvest": false,
+            "body_pair_absent_in_harvest": false,
+            "called_graphs": {
+              "1": "7c49d356efcce7eec1a498f95e6acc29a29078f29bf1291eeb04672e800f082d",
+              "3": "a385a8e9e78ede74323fa2542890b1f67c94154931b73beb2082034b152483e0"
+            },
+            "case": "test.cross_capability.001",
+            "cohort": "cross_capability",
+            "distinct_graphs": 2,
+            "strict_wrapper_success": false,
+            "success": false
+          },
+          {
+            "association_absent_in_harvest": false,
+            "body_pair_absent_in_harvest": false,
+            "called_graphs": {
+              "2": "2661b13690ab9c62db7b8f8382a515b84149c612c32e47c1f9b5d1fa4511d329",
+              "4": "a385a8e9e78ede74323fa2542890b1f67c94154931b73beb2082034b152483e0"
+            },
+            "case": "test.cross_capability.002",
+            "cohort": "cross_capability",
+            "distinct_graphs": 2,
+            "strict_wrapper_success": false,
+            "success": false
+          },
+          {
+            "association_absent_in_harvest": false,
+            "body_pair_absent_in_harvest": false,
+            "called_graphs": {
+              "1": "7c49d356efcce7eec1a498f95e6acc29a29078f29bf1291eeb04672e800f082d",
+              "3": "a385a8e9e78ede74323fa2542890b1f67c94154931b73beb2082034b152483e0"
+            },
+            "case": "test.cross_capability.003",
+            "cohort": "cross_capability",
+            "distinct_graphs": 2,
+            "strict_wrapper_success": false,
+            "success": false
+          },
+          {
+            "association_absent_in_harvest": false,
+            "body_pair_absent_in_harvest": false,
+            "called_graphs": {
+              "2": "7c49d356efcce7eec1a498f95e6acc29a29078f29bf1291eeb04672e800f082d",
+              "6": "a385a8e9e78ede74323fa2542890b1f67c94154931b73beb2082034b152483e0"
+            },
+            "case": "test.cross_capability.004",
+            "cohort": "cross_capability",
+            "distinct_graphs": 2,
+            "strict_wrapper_success": false,
+            "success": false
+          },
+          {
+            "association_absent_in_harvest": false,
+            "body_pair_absent_in_harvest": false,
+            "called_graphs": {
+              "1": "7c49d356efcce7eec1a498f95e6acc29a29078f29bf1291eeb04672e800f082d",
+              "3": "a385a8e9e78ede74323fa2542890b1f67c94154931b73beb2082034b152483e0"
+            },
+            "case": "test.cross_capability.005",
+            "cohort": "cross_capability",
+            "distinct_graphs": 2,
+            "strict_wrapper_success": false,
+            "success": false
+          },
+          {
+            "association_absent_in_harvest": false,
+            "body_pair_absent_in_harvest": false,
+            "called_graphs": {
+              "2": "7c49d356efcce7eec1a498f95e6acc29a29078f29bf1291eeb04672e800f082d",
+              "6": "a385a8e9e78ede74323fa2542890b1f67c94154931b73beb2082034b152483e0"
+            },
+            "case": "test.cross_capability.006",
+            "cohort": "cross_capability",
+            "distinct_graphs": 2,
+            "strict_wrapper_success": false,
+            "success": false
+          },
+          {
+            "association_absent_in_harvest": false,
+            "body_pair_absent_in_harvest": false,
+            "called_graphs": {
+              "1": "7c49d356efcce7eec1a498f95e6acc29a29078f29bf1291eeb04672e800f082d",
+              "3": "a385a8e9e78ede74323fa2542890b1f67c94154931b73beb2082034b152483e0"
+            },
+            "case": "test.cross_capability.007",
+            "cohort": "cross_capability",
+            "distinct_graphs": 2,
+            "strict_wrapper_success": false,
+            "success": false
+          }
+        ],
+        "field_interventions": {
+          "both": {
+            "boundary": 4,
+            "n": 8,
+            "nominal": 8,
+            "rows": {
+              "test.cross_capability.000": {
+                "boundary": false,
+                "nominal": true
+              },
+              "test.cross_capability.001": {
+                "boundary": false,
+                "nominal": true
+              },
+              "test.cross_capability.002": {
+                "boundary": false,
+                "nominal": true
+              },
+              "test.cross_capability.003": {
+                "boundary": false,
+                "nominal": true
+              },
+              "test.cross_capability.004": {
+                "boundary": true,
+                "nominal": true
+              },
+              "test.cross_capability.005": {
+                "boundary": true,
+                "nominal": true
+              },
+              "test.cross_capability.006": {
+                "boundary": true,
+                "nominal": true
+              },
+              "test.cross_capability.007": {
+                "boundary": true,
+                "nominal": true
+              }
+            }
+          },
+          "boundary_validated_both": {
+            "boundary": 8,
+            "n": 8,
+            "nominal": 8,
+            "rows": {
+              "test.cross_capability.000": {
+                "boundary": true,
+                "nominal": true
+              },
+              "test.cross_capability.001": {
+                "boundary": true,
+                "nominal": true
+              },
+              "test.cross_capability.002": {
+                "boundary": true,
+                "nominal": true
+              },
+              "test.cross_capability.003": {
+                "boundary": true,
+                "nominal": true
+              },
+              "test.cross_capability.004": {
+                "boundary": true,
+                "nominal": true
+              },
+              "test.cross_capability.005": {
+                "boundary": true,
+                "nominal": true
+              },
+              "test.cross_capability.006": {
+                "boundary": true,
+                "nominal": true
+              },
+              "test.cross_capability.007": {
+                "boundary": true,
+                "nominal": true
+              }
+            }
+          },
+          "event_ids": {
+            "boundary": 2,
+            "n": 8,
+            "nominal": 2,
+            "rows": {
+              "test.cross_capability.000": {
+                "boundary": false,
+                "nominal": false
+              },
+              "test.cross_capability.001": {
+                "boundary": true,
+                "nominal": true
+              },
+              "test.cross_capability.002": {
+                "boundary": false,
+                "nominal": false
+              },
+              "test.cross_capability.003": {
+                "boundary": true,
+                "nominal": true
+              },
+              "test.cross_capability.004": {
+                "boundary": false,
+                "nominal": false
+              },
+              "test.cross_capability.005": {
+                "boundary": false,
+                "nominal": false
+              },
+              "test.cross_capability.006": {
+                "boundary": false,
+                "nominal": false
+              },
+              "test.cross_capability.007": {
+                "boundary": false,
+                "nominal": false
+              }
+            }
+          },
+          "graph_targets": {
+            "boundary": 0,
+            "n": 8,
+            "nominal": 0,
+            "rows": {
+              "test.cross_capability.000": {
+                "boundary": false,
+                "nominal": false
+              },
+              "test.cross_capability.001": {
+                "boundary": false,
+                "nominal": false
+              },
+              "test.cross_capability.002": {
+                "boundary": false,
+                "nominal": false
+              },
+              "test.cross_capability.003": {
+                "boundary": false,
+                "nominal": false
+              },
+              "test.cross_capability.004": {
+                "boundary": false,
+                "nominal": false
+              },
+              "test.cross_capability.005": {
+                "boundary": false,
+                "nominal": false
+              },
+              "test.cross_capability.006": {
+                "boundary": false,
+                "nominal": false
+              },
+              "test.cross_capability.007": {
+                "boundary": false,
+                "nominal": false
+              }
+            }
+          },
+          "unchanged": {
+            "boundary": 0,
+            "n": 8,
+            "nominal": 0,
+            "rows": {
+              "test.cross_capability.000": {
+                "boundary": false,
+                "nominal": false
+              },
+              "test.cross_capability.001": {
+                "boundary": false,
+                "nominal": false
+              },
+              "test.cross_capability.002": {
+                "boundary": false,
+                "nominal": false
+              },
+              "test.cross_capability.003": {
+                "boundary": false,
+                "nominal": false
+              },
+              "test.cross_capability.004": {
+                "boundary": false,
+                "nominal": false
+              },
+              "test.cross_capability.005": {
+                "boundary": false,
+                "nominal": false
+              },
+              "test.cross_capability.006": {
+                "boundary": false,
+                "nominal": false
+              },
+              "test.cross_capability.007": {
+                "boundary": false,
+                "nominal": false
+              }
+            }
+          }
+        }
+      }
+    },
+    "boundary_capacity": {
+      "image.1.4.0.3.40": {
+        "boundary_pair": [
+          "2661b13690ab9c62db7b8f8382a515b84149c612c32e47c1f9b5d1fa4511d329",
+          "a385a8e9e78ede74323fa2542890b1f67c94154931b73beb2082034b152483e0"
+        ],
+        "case": "test.cross_capability.004",
+        "checked": 91,
+        "max_possible": 225,
+        "passing_nominal": 1
+      },
+      "image.2.3.0.2.40": {
+        "boundary_pair": [
+          "7c49d356efcce7eec1a498f95e6acc29a29078f29bf1291eeb04672e800f082d",
+          "cf6cfdcd72b1cd1933466c44dc47d214f00ec1bd2e72ecded1c0ee4f85fe2594"
+        ],
+        "case": "test.cross_capability.000",
+        "checked": 55,
+        "max_possible": 225,
+        "passing_nominal": 4
+      }
+    },
+    "distinct_training_body_pairs": 12,
+    "training_event_pairs": [
+      [
+        1,
+        3
+      ],
+      [
+        1,
+        6
+      ],
+      [
+        2,
+        4
+      ],
+      [
+        2,
+        6
+      ],
+      [
+        3,
+        6
+      ],
+      [
+        4,
+        6
+      ]
+    ]
+  },
+  "91": {
+    "arms": {
+      "flat": {
+        "cohorts": {
+          "cross_capability": {
+            "behavioral": 0,
+            "cases": 8,
+            "previously_unseen_body_pair": 0,
+            "previously_unseen_event_pair": 0,
+            "strict": 0,
+            "two_distinct": 0
+          },
+          "duplicate": {
+            "behavioral": 0,
+            "cases": 8,
+            "previously_unseen_body_pair": 0,
+            "previously_unseen_event_pair": 0,
+            "strict": 0,
+            "two_distinct": 0
+          },
+          "familiar": {
+            "behavioral": 7,
+            "cases": 9,
+            "previously_unseen_body_pair": 1,
+            "previously_unseen_event_pair": 0,
+            "strict": 7,
+            "two_distinct": 1
+          },
+          "preference": {
+            "behavioral": 0,
+            "cases": 9,
+            "previously_unseen_body_pair": 0,
+            "previously_unseen_event_pair": 0,
+            "strict": 0,
+            "two_distinct": 0
+          },
+          "wording": {
+            "behavioral": 0,
+            "cases": 9,
+            "previously_unseen_body_pair": 0,
+            "previously_unseen_event_pair": 0,
+            "strict": 0,
+            "two_distinct": 0
+          }
+        },
+        "cross_rows": [
+          {
+            "association_absent_in_harvest": false,
+            "body_pair_absent_in_harvest": false,
+            "called_graphs": {
+              "2": "cf6cfdcd72b1cd1933466c44dc47d214f00ec1bd2e72ecded1c0ee4f85fe2594",
+              "4": "a385a8e9e78ede74323fa2542890b1f67c94154931b73beb2082034b152483e0"
+            },
+            "case": "test.cross_capability.000",
+            "cohort": "cross_capability",
+            "distinct_graphs": 2,
+            "strict_wrapper_success": false,
+            "success": false
+          },
+          {
+            "association_absent_in_harvest": false,
+            "body_pair_absent_in_harvest": false,
+            "called_graphs": {
+              "2": "7c49d356efcce7eec1a498f95e6acc29a29078f29bf1291eeb04672e800f082d",
+              "6": "a385a8e9e78ede74323fa2542890b1f67c94154931b73beb2082034b152483e0"
+            },
+            "case": "test.cross_capability.001",
+            "cohort": "cross_capability",
+            "distinct_graphs": 2,
+            "strict_wrapper_success": false,
+            "success": false
+          },
+          {
+            "association_absent_in_harvest": false,
+            "body_pair_absent_in_harvest": false,
+            "called_graphs": {
+              "2": "cf6cfdcd72b1cd1933466c44dc47d214f00ec1bd2e72ecded1c0ee4f85fe2594",
+              "4": "a385a8e9e78ede74323fa2542890b1f67c94154931b73beb2082034b152483e0"
+            },
+            "case": "test.cross_capability.002",
+            "cohort": "cross_capability",
+            "distinct_graphs": 2,
+            "strict_wrapper_success": false,
+            "success": false
+          },
+          {
+            "association_absent_in_harvest": false,
+            "body_pair_absent_in_harvest": false,
+            "called_graphs": {
+              "2": "7c49d356efcce7eec1a498f95e6acc29a29078f29bf1291eeb04672e800f082d",
+              "6": "a385a8e9e78ede74323fa2542890b1f67c94154931b73beb2082034b152483e0"
+            },
+            "case": "test.cross_capability.003",
+            "cohort": "cross_capability",
+            "distinct_graphs": 2,
+            "strict_wrapper_success": false,
+            "success": false
+          },
+          {
+            "association_absent_in_harvest": false,
+            "body_pair_absent_in_harvest": false,
+            "called_graphs": {
+              "1": "7c49d356efcce7eec1a498f95e6acc29a29078f29bf1291eeb04672e800f082d",
+              "3": "a385a8e9e78ede74323fa2542890b1f67c94154931b73beb2082034b152483e0"
+            },
+            "case": "test.cross_capability.004",
+            "cohort": "cross_capability",
+            "distinct_graphs": 2,
+            "strict_wrapper_success": false,
+            "success": false
+          },
+          {
+            "association_absent_in_harvest": false,
+            "body_pair_absent_in_harvest": false,
+            "called_graphs": {
+              "2": "7c49d356efcce7eec1a498f95e6acc29a29078f29bf1291eeb04672e800f082d",
+              "6": "a385a8e9e78ede74323fa2542890b1f67c94154931b73beb2082034b152483e0"
+            },
+            "case": "test.cross_capability.005",
+            "cohort": "cross_capability",
+            "distinct_graphs": 2,
+            "strict_wrapper_success": false,
+            "success": false
+          },
+          {
+            "association_absent_in_harvest": false,
+            "body_pair_absent_in_harvest": false,
+            "called_graphs": {
+              "1": "7c49d356efcce7eec1a498f95e6acc29a29078f29bf1291eeb04672e800f082d",
+              "3": "a385a8e9e78ede74323fa2542890b1f67c94154931b73beb2082034b152483e0"
+            },
+            "case": "test.cross_capability.006",
+            "cohort": "cross_capability",
+            "distinct_graphs": 2,
+            "strict_wrapper_success": false,
+            "success": false
+          },
+          {
+            "association_absent_in_harvest": false,
+            "body_pair_absent_in_harvest": false,
+            "called_graphs": {
+              "2": "2661b13690ab9c62db7b8f8382a515b84149c612c32e47c1f9b5d1fa4511d329",
+              "6": "a385a8e9e78ede74323fa2542890b1f67c94154931b73beb2082034b152483e0"
+            },
+            "case": "test.cross_capability.007",
+            "cohort": "cross_capability",
+            "distinct_graphs": 2,
+            "strict_wrapper_success": false,
+            "success": false
+          }
+        ],
+        "field_interventions": {
+          "both": {
+            "boundary": 4,
+            "n": 8,
+            "nominal": 8,
+            "rows": {
+              "test.cross_capability.000": {
+                "boundary": false,
+                "nominal": true
+              },
+              "test.cross_capability.001": {
+                "boundary": false,
+                "nominal": true
+              },
+              "test.cross_capability.002": {
+                "boundary": false,
+                "nominal": true
+              },
+              "test.cross_capability.003": {
+                "boundary": false,
+                "nominal": true
+              },
+              "test.cross_capability.004": {
+                "boundary": true,
+                "nominal": true
+              },
+              "test.cross_capability.005": {
+                "boundary": true,
+                "nominal": true
+              },
+              "test.cross_capability.006": {
+                "boundary": true,
+                "nominal": true
+              },
+              "test.cross_capability.007": {
+                "boundary": true,
+                "nominal": true
+              }
+            }
+          },
+          "boundary_validated_both": {
+            "boundary": 8,
+            "n": 8,
+            "nominal": 8,
+            "rows": {
+              "test.cross_capability.000": {
+                "boundary": true,
+                "nominal": true
+              },
+              "test.cross_capability.001": {
+                "boundary": true,
+                "nominal": true
+              },
+              "test.cross_capability.002": {
+                "boundary": true,
+                "nominal": true
+              },
+              "test.cross_capability.003": {
+                "boundary": true,
+                "nominal": true
+              },
+              "test.cross_capability.004": {
+                "boundary": true,
+                "nominal": true
+              },
+              "test.cross_capability.005": {
+                "boundary": true,
+                "nominal": true
+              },
+              "test.cross_capability.006": {
+                "boundary": true,
+                "nominal": true
+              },
+              "test.cross_capability.007": {
+                "boundary": true,
+                "nominal": true
+              }
+            }
+          },
+          "event_ids": {
+            "boundary": 3,
+            "n": 8,
+            "nominal": 3,
+            "rows": {
+              "test.cross_capability.000": {
+                "boundary": false,
+                "nominal": false
+              },
+              "test.cross_capability.001": {
+                "boundary": true,
+                "nominal": true
+              },
+              "test.cross_capability.002": {
+                "boundary": false,
+                "nominal": false
+              },
+              "test.cross_capability.003": {
+                "boundary": true,
+                "nominal": true
+              },
+              "test.cross_capability.004": {
+                "boundary": false,
+                "nominal": false
+              },
+              "test.cross_capability.005": {
+                "boundary": false,
+                "nominal": false
+              },
+              "test.cross_capability.006": {
+                "boundary": false,
+                "nominal": false
+              },
+              "test.cross_capability.007": {
+                "boundary": true,
+                "nominal": true
+              }
+            }
+          },
+          "graph_targets": {
+            "boundary": 0,
+            "n": 8,
+            "nominal": 0,
+            "rows": {
+              "test.cross_capability.000": {
+                "boundary": false,
+                "nominal": false
+              },
+              "test.cross_capability.001": {
+                "boundary": false,
+                "nominal": false
+              },
+              "test.cross_capability.002": {
+                "boundary": false,
+                "nominal": false
+              },
+              "test.cross_capability.003": {
+                "boundary": false,
+                "nominal": false
+              },
+              "test.cross_capability.004": {
+                "boundary": false,
+                "nominal": false
+              },
+              "test.cross_capability.005": {
+                "boundary": false,
+                "nominal": false
+              },
+              "test.cross_capability.006": {
+                "boundary": false,
+                "nominal": false
+              },
+              "test.cross_capability.007": {
+                "boundary": false,
+                "nominal": false
+              }
+            }
+          },
+          "unchanged": {
+            "boundary": 0,
+            "n": 8,
+            "nominal": 0,
+            "rows": {
+              "test.cross_capability.000": {
+                "boundary": false,
+                "nominal": false
+              },
+              "test.cross_capability.001": {
+                "boundary": false,
+                "nominal": false
+              },
+              "test.cross_capability.002": {
+                "boundary": false,
+                "nominal": false
+              },
+              "test.cross_capability.003": {
+                "boundary": false,
+                "nominal": false
+              },
+              "test.cross_capability.004": {
+                "boundary": false,
+                "nominal": false
+              },
+              "test.cross_capability.005": {
+                "boundary": false,
+                "nominal": false
+              },
+              "test.cross_capability.006": {
+                "boundary": false,
+                "nominal": false
+              },
+              "test.cross_capability.007": {
+                "boundary": false,
+                "nominal": false
+              }
+            }
+          }
+        }
+      },
+      "typed": {
+        "cohorts": {
+          "cross_capability": {
+            "behavioral": 0,
+            "cases": 8,
+            "previously_unseen_body_pair": 0,
+            "previously_unseen_event_pair": 0,
+            "strict": 0,
+            "two_distinct": 0
+          },
+          "duplicate": {
+            "behavioral": 0,
+            "cases": 8,
+            "previously_unseen_body_pair": 0,
+            "previously_unseen_event_pair": 0,
+            "strict": 0,
+            "two_distinct": 0
+          },
+          "familiar": {
+            "behavioral": 9,
+            "cases": 9,
+            "previously_unseen_body_pair": 0,
+            "previously_unseen_event_pair": 0,
+            "strict": 9,
+            "two_distinct": 3
+          },
+          "preference": {
+            "behavioral": 0,
+            "cases": 9,
+            "previously_unseen_body_pair": 0,
+            "previously_unseen_event_pair": 0,
+            "strict": 0,
+            "two_distinct": 0
+          },
+          "wording": {
+            "behavioral": 3,
+            "cases": 9,
+            "previously_unseen_body_pair": 0,
+            "previously_unseen_event_pair": 0,
+            "strict": 3,
+            "two_distinct": 0
+          }
+        },
+        "cross_rows": [
+          {
+            "association_absent_in_harvest": false,
+            "body_pair_absent_in_harvest": false,
+            "called_graphs": {
+              "2": "2661b13690ab9c62db7b8f8382a515b84149c612c32e47c1f9b5d1fa4511d329",
+              "4": "a385a8e9e78ede74323fa2542890b1f67c94154931b73beb2082034b152483e0"
+            },
+            "case": "test.cross_capability.000",
+            "cohort": "cross_capability",
+            "distinct_graphs": 2,
+            "strict_wrapper_success": false,
+            "success": false
+          },
+          {
+            "association_absent_in_harvest": false,
+            "body_pair_absent_in_harvest": false,
+            "called_graphs": {
+              "2": "7c49d356efcce7eec1a498f95e6acc29a29078f29bf1291eeb04672e800f082d",
+              "6": "a385a8e9e78ede74323fa2542890b1f67c94154931b73beb2082034b152483e0"
+            },
+            "case": "test.cross_capability.001",
+            "cohort": "cross_capability",
+            "distinct_graphs": 2,
+            "strict_wrapper_success": false,
+            "success": false
+          },
+          {
+            "association_absent_in_harvest": false,
+            "body_pair_absent_in_harvest": false,
+            "called_graphs": {
+              "2": "2661b13690ab9c62db7b8f8382a515b84149c612c32e47c1f9b5d1fa4511d329",
+              "4": "a385a8e9e78ede74323fa2542890b1f67c94154931b73beb2082034b152483e0"
+            },
+            "case": "test.cross_capability.002",
+            "cohort": "cross_capability",
+            "distinct_graphs": 2,
+            "strict_wrapper_success": false,
+            "success": false
+          },
+          {
+            "association_absent_in_harvest": false,
+            "body_pair_absent_in_harvest": false,
+            "called_graphs": {
+              "2": "7c49d356efcce7eec1a498f95e6acc29a29078f29bf1291eeb04672e800f082d",
+              "6": "a385a8e9e78ede74323fa2542890b1f67c94154931b73beb2082034b152483e0"
+            },
+            "case": "test.cross_capability.003",
+            "cohort": "cross_capability",
+            "distinct_graphs": 2,
+            "strict_wrapper_success": false,
+            "success": false
+          },
+          {
+            "association_absent_in_harvest": false,
+            "body_pair_absent_in_harvest": false,
+            "called_graphs": {
+              "1": "7c49d356efcce7eec1a498f95e6acc29a29078f29bf1291eeb04672e800f082d",
+              "3": "a385a8e9e78ede74323fa2542890b1f67c94154931b73beb2082034b152483e0"
+            },
+            "case": "test.cross_capability.004",
+            "cohort": "cross_capability",
+            "distinct_graphs": 2,
+            "strict_wrapper_success": false,
+            "success": false
+          },
+          {
+            "association_absent_in_harvest": false,
+            "body_pair_absent_in_harvest": false,
+            "called_graphs": {
+              "2": "7c49d356efcce7eec1a498f95e6acc29a29078f29bf1291eeb04672e800f082d",
+              "6": "a385a8e9e78ede74323fa2542890b1f67c94154931b73beb2082034b152483e0"
+            },
+            "case": "test.cross_capability.005",
+            "cohort": "cross_capability",
+            "distinct_graphs": 2,
+            "strict_wrapper_success": false,
+            "success": false
+          },
+          {
+            "association_absent_in_harvest": false,
+            "body_pair_absent_in_harvest": false,
+            "called_graphs": {
+              "1": "7c49d356efcce7eec1a498f95e6acc29a29078f29bf1291eeb04672e800f082d",
+              "3": "a385a8e9e78ede74323fa2542890b1f67c94154931b73beb2082034b152483e0"
+            },
+            "case": "test.cross_capability.006",
+            "cohort": "cross_capability",
+            "distinct_graphs": 2,
+            "strict_wrapper_success": false,
+            "success": false
+          },
+          {
+            "association_absent_in_harvest": false,
+            "body_pair_absent_in_harvest": false,
+            "called_graphs": {
+              "2": "7c49d356efcce7eec1a498f95e6acc29a29078f29bf1291eeb04672e800f082d",
+              "6": "a385a8e9e78ede74323fa2542890b1f67c94154931b73beb2082034b152483e0"
+            },
+            "case": "test.cross_capability.007",
+            "cohort": "cross_capability",
+            "distinct_graphs": 2,
+            "strict_wrapper_success": false,
+            "success": false
+          }
+        ],
+        "field_interventions": {
+          "both": {
+            "boundary": 4,
+            "n": 8,
+            "nominal": 8,
+            "rows": {
+              "test.cross_capability.000": {
+                "boundary": false,
+                "nominal": true
+              },
+              "test.cross_capability.001": {
+                "boundary": false,
+                "nominal": true
+              },
+              "test.cross_capability.002": {
+                "boundary": false,
+                "nominal": true
+              },
+              "test.cross_capability.003": {
+                "boundary": false,
+                "nominal": true
+              },
+              "test.cross_capability.004": {
+                "boundary": true,
+                "nominal": true
+              },
+              "test.cross_capability.005": {
+                "boundary": true,
+                "nominal": true
+              },
+              "test.cross_capability.006": {
+                "boundary": true,
+                "nominal": true
+              },
+              "test.cross_capability.007": {
+                "boundary": true,
+                "nominal": true
+              }
+            }
+          },
+          "boundary_validated_both": {
+            "boundary": 8,
+            "n": 8,
+            "nominal": 8,
+            "rows": {
+              "test.cross_capability.000": {
+                "boundary": true,
+                "nominal": true
+              },
+              "test.cross_capability.001": {
+                "boundary": true,
+                "nominal": true
+              },
+              "test.cross_capability.002": {
+                "boundary": true,
+                "nominal": true
+              },
+              "test.cross_capability.003": {
+                "boundary": true,
+                "nominal": true
+              },
+              "test.cross_capability.004": {
+                "boundary": true,
+                "nominal": true
+              },
+              "test.cross_capability.005": {
+                "boundary": true,
+                "nominal": true
+              },
+              "test.cross_capability.006": {
+                "boundary": true,
+                "nominal": true
+              },
+              "test.cross_capability.007": {
+                "boundary": true,
+                "nominal": true
+              }
+            }
+          },
+          "event_ids": {
+            "boundary": 2,
+            "n": 8,
+            "nominal": 2,
+            "rows": {
+              "test.cross_capability.000": {
+                "boundary": false,
+                "nominal": false
+              },
+              "test.cross_capability.001": {
+                "boundary": true,
+                "nominal": true
+              },
+              "test.cross_capability.002": {
+                "boundary": false,
+                "nominal": false
+              },
+              "test.cross_capability.003": {
+                "boundary": true,
+                "nominal": true
+              },
+              "test.cross_capability.004": {
+                "boundary": false,
+                "nominal": false
+              },
+              "test.cross_capability.005": {
+                "boundary": false,
+                "nominal": false
+              },
+              "test.cross_capability.006": {
+                "boundary": false,
+                "nominal": false
+              },
+              "test.cross_capability.007": {
+                "boundary": false,
+                "nominal": false
+              }
+            }
+          },
+          "graph_targets": {
+            "boundary": 0,
+            "n": 8,
+            "nominal": 0,
+            "rows": {
+              "test.cross_capability.000": {
+                "boundary": false,
+                "nominal": false
+              },
+              "test.cross_capability.001": {
+                "boundary": false,
+                "nominal": false
+              },
+              "test.cross_capability.002": {
+                "boundary": false,
+                "nominal": false
+              },
+              "test.cross_capability.003": {
+                "boundary": false,
+                "nominal": false
+              },
+              "test.cross_capability.004": {
+                "boundary": false,
+                "nominal": false
+              },
+              "test.cross_capability.005": {
+                "boundary": false,
+                "nominal": false
+              },
+              "test.cross_capability.006": {
+                "boundary": false,
+                "nominal": false
+              },
+              "test.cross_capability.007": {
+                "boundary": false,
+                "nominal": false
+              }
+            }
+          },
+          "unchanged": {
+            "boundary": 0,
+            "n": 8,
+            "nominal": 0,
+            "rows": {
+              "test.cross_capability.000": {
+                "boundary": false,
+                "nominal": false
+              },
+              "test.cross_capability.001": {
+                "boundary": false,
+                "nominal": false
+              },
+              "test.cross_capability.002": {
+                "boundary": false,
+                "nominal": false
+              },
+              "test.cross_capability.003": {
+                "boundary": false,
+                "nominal": false
+              },
+              "test.cross_capability.004": {
+                "boundary": false,
+                "nominal": false
+              },
+              "test.cross_capability.005": {
+                "boundary": false,
+                "nominal": false
+              },
+              "test.cross_capability.006": {
+                "boundary": false,
+                "nominal": false
+              },
+              "test.cross_capability.007": {
+                "boundary": false,
+                "nominal": false
+              }
+            }
+          }
+        }
+      }
+    },
+    "boundary_capacity": {
+      "image.1.4.0.3.40": {
+        "boundary_pair": [
+          "2661b13690ab9c62db7b8f8382a515b84149c612c32e47c1f9b5d1fa4511d329",
+          "a385a8e9e78ede74323fa2542890b1f67c94154931b73beb2082034b152483e0"
+        ],
+        "case": "test.cross_capability.004",
+        "checked": 91,
+        "max_possible": 225,
+        "passing_nominal": 1
+      },
+      "image.2.3.0.2.40": {
+        "boundary_pair": [
+          "7c49d356efcce7eec1a498f95e6acc29a29078f29bf1291eeb04672e800f082d",
+          "cf6cfdcd72b1cd1933466c44dc47d214f00ec1bd2e72ecded1c0ee4f85fe2594"
+        ],
+        "case": "test.cross_capability.000",
+        "checked": 55,
+        "max_possible": 225,
+        "passing_nominal": 4
+      }
+    },
+    "distinct_training_body_pairs": 12,
+    "training_event_pairs": [
+      [
+        1,
+        3
+      ],
+      [
+        1,
+        6
+      ],
+      [
+        2,
+        4
+      ],
+      [
+        2,
+        6
+      ],
+      [
+        3,
+        6
+      ],
+      [
+        4,
+        6
+      ]
+    ]
+  }
+}

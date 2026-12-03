@@ -51,7 +51,10 @@ def compile_results(data):
     for arm in sorted({x["model"] for x in read(data/"profile.json")}):
         rows=[x for x in read(data/"profile.json") if x["model"]==arm]
         profile[arm]={k:round(median(x[k] for x in rows),3) for k in ("total_ms","cuda_model_intervals_ms","device_dispatch_ms")}
-    return dict(models=models,graph=graph,profile_medians=profile,v4_diagnosis=read(r/"v4-diagnostics.json"),
+    sg=read(r/"subgraph.json")
+    harvested={s:dict(admitted=v["auxiliary"]["admitted"],unique=v["auxiliary"]["distinct_objects"],
+                      arms={k:info["score"]["by_cohort"] for k,info in v["auxiliary"]["arms"].items()}) for s,v in sg.items()}
+    return dict(models=models,graph=graph,retrieved_subgraphs=harvested,profile_medians=profile,v4_diagnosis=read(r/"v4-diagnostics.json"),
         relational=read(data/"relational/summary.json"),ablation=read(data/"input-ablation/summary.json"),
         paired_live=read(r/"paired-live.json"),reference=read(V5/"suite-receipt.json")["test"],
         verified=dict(panel_attempts=sum(x["trials"] for x in receipt.values()),dispatched_packets=sum(x["packets"] for x in receipt.values()),

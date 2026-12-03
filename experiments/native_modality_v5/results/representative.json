@@ -1,0 +1,713 @@
+{
+  "cross": {
+    "case": "test.cross_capability.005",
+    "correct_events": 14,
+    "handler_map": {
+      "1": [
+        21,
+        1
+      ],
+      "4": [
+        20,
+        1
+      ]
+    },
+    "image": {
+      "derived": "item-5a43b6420ac.bin.9",
+      "derived_size": [
+        2,
+        1
+      ],
+      "output_sha256": "3d04b98fd748fcd4c5bdce966d2a850f536883db5d15c30f1cc6bde3736b511a",
+      "parent": 8,
+      "source": "item-5a43b6420ac.bin",
+      "source_sha256": "c1c2876291e122250dafbe6d922f82ffc8cbb56cb7894cb4ae81a53f726437b1",
+      "source_size": [
+        4,
+        3
+      ]
+    },
+    "model": "factored_inline-137",
+    "offered": 14,
+    "packets": [
+      [
+        10
+      ],
+      [
+        2,
+        3,
+        0
+      ],
+      [
+        3,
+        21,
+        0
+      ],
+      [
+        3,
+        1,
+        3
+      ],
+      [
+        3,
+        22,
+        1,
+        2
+      ],
+      [
+        3,
+        23,
+        0,
+        3,
+        9
+      ],
+      [
+        4,
+        17,
+        0
+      ],
+      [
+        2,
+        3,
+        0
+      ],
+      [
+        3,
+        1,
+        0
+      ],
+      [
+        3,
+        15,
+        0,
+        17,
+        1
+      ],
+      [
+        4,
+        18,
+        0
+      ],
+      [
+        2,
+        4,
+        0
+      ],
+      [
+        3,
+        25
+      ],
+      [
+        3,
+        16,
+        1,
+        0
+      ],
+      [
+        4,
+        19,
+        0
+      ],
+      [
+        2,
+        5,
+        0
+      ],
+      [
+        3,
+        3,
+        1
+      ],
+      [
+        3,
+        1,
+        40
+      ],
+      [
+        3,
+        8,
+        1,
+        2
+      ],
+      [
+        3,
+        13,
+        3,
+        19
+      ],
+      [
+        4,
+        20,
+        0
+      ],
+      [
+        2,
+        5,
+        0
+      ],
+      [
+        3,
+        2,
+        3
+      ],
+      [
+        3,
+        4,
+        1,
+        1
+      ],
+      [
+        3,
+        1,
+        1
+      ],
+      [
+        3,
+        6,
+        2,
+        3
+      ],
+      [
+        3,
+        12,
+        4,
+        18,
+        1
+      ],
+      [
+        4,
+        21,
+        0
+      ],
+      [
+        5,
+        4,
+        20,
+        1
+      ],
+      [
+        5,
+        1,
+        21,
+        1
+      ],
+      [
+        11
+      ]
+    ],
+    "prompt": "For each newly arrived image, queue a sibling preview using every third row and column, but never start queued work on arrival and start it only on later input notifications when load is at most 40.",
+    "tape": [
+      {
+        "completed": 0,
+        "event": [
+          1,
+          4,
+          100,
+          0,
+          83,
+          4,
+          0
+        ],
+        "pending": 1,
+        "receipt": [
+          0,
+          1,
+          21,
+          1,
+          0,
+          0,
+          9
+        ]
+      },
+      {
+        "completed": 0,
+        "event": [
+          2,
+          6,
+          10,
+          0,
+          77,
+          4,
+          0
+        ],
+        "pending": 1,
+        "receipt": [
+          0,
+          2,
+          0,
+          0,
+          0,
+          0,
+          0
+        ]
+      },
+      {
+        "completed": 0,
+        "event": [
+          6,
+          9,
+          0,
+          0,
+          47,
+          1,
+          0
+        ],
+        "pending": 1,
+        "receipt": [
+          0,
+          6,
+          0,
+          0,
+          0,
+          0,
+          0
+        ]
+      },
+      {
+        "completed": 1,
+        "event": [
+          4,
+          12,
+          0,
+          0,
+          13,
+          1,
+          0
+        ],
+        "pending": 0,
+        "receipt": [
+          0,
+          4,
+          20,
+          1,
+          10,
+          1,
+          14
+        ]
+      },
+      {
+        "completed": 1,
+        "event": [
+          3,
+          15,
+          0,
+          0,
+          21,
+          1,
+          0
+        ],
+        "pending": 0,
+        "receipt": [
+          0,
+          3,
+          0,
+          0,
+          0,
+          0,
+          0
+        ]
+      },
+      {
+        "completed": 1,
+        "event": [
+          6,
+          22,
+          0,
+          0,
+          11,
+          2,
+          0
+        ],
+        "pending": 0,
+        "receipt": [
+          0,
+          6,
+          0,
+          0,
+          0,
+          0,
+          0
+        ]
+      },
+      {
+        "completed": 1,
+        "event": [
+          1,
+          28,
+          200,
+          0,
+          22,
+          4,
+          0
+        ],
+        "pending": 1,
+        "receipt": [
+          0,
+          1,
+          21,
+          1,
+          0,
+          0,
+          9
+        ]
+      },
+      {
+        "completed": 1,
+        "event": [
+          7,
+          31,
+          0,
+          0,
+          6,
+          4,
+          0
+        ],
+        "pending": 1,
+        "receipt": [
+          0,
+          7,
+          0,
+          0,
+          0,
+          0,
+          0
+        ]
+      },
+      {
+        "completed": 1,
+        "event": [
+          5,
+          38,
+          0,
+          0,
+          10,
+          4,
+          0
+        ],
+        "pending": 1,
+        "receipt": [
+          0,
+          5,
+          0,
+          0,
+          0,
+          0,
+          0
+        ]
+      },
+      {
+        "completed": 1,
+        "event": [
+          2,
+          40,
+          200,
+          0,
+          22,
+          4,
+          0
+        ],
+        "pending": 1,
+        "receipt": [
+          0,
+          2,
+          0,
+          0,
+          0,
+          0,
+          0
+        ]
+      },
+      {
+        "completed": 1,
+        "event": [
+          1,
+          46,
+          300,
+          0,
+          3,
+          4,
+          0
+        ],
+        "pending": 1,
+        "receipt": [
+          0,
+          1,
+          21,
+          1,
+          0,
+          0,
+          6
+        ]
+      },
+      {
+        "completed": 2,
+        "event": [
+          4,
+          51,
+          0,
+          0,
+          0,
+          4,
+          0
+        ],
+        "pending": 0,
+        "receipt": [
+          0,
+          4,
+          20,
+          1,
+          10,
+          1,
+          14
+        ]
+      },
+      {
+        "completed": 2,
+        "event": [
+          3,
+          53,
+          0,
+          0,
+          0,
+          4,
+          0
+        ],
+        "pending": 0,
+        "receipt": [
+          0,
+          3,
+          0,
+          0,
+          0,
+          0,
+          0
+        ]
+      },
+      {
+        "completed": 2,
+        "event": [
+          6,
+          59,
+          0,
+          0,
+          0,
+          4,
+          0
+        ],
+        "pending": 0,
+        "receipt": [
+          0,
+          6,
+          0,
+          0,
+          0,
+          0,
+          0
+        ]
+      }
+    ]
+  },
+  "live": [
+    {
+      "arm": "direct-42",
+      "case": "demo.live.000",
+      "changed": true,
+      "initial": true,
+      "invalid_receipts": [
+        [
+          0
+        ],
+        [
+          0
+        ],
+        [
+          0,
+          1
+        ],
+        [
+          2
+        ],
+        [
+          7
+        ]
+      ],
+      "model_free_workers": 2,
+      "old_policy_incorrect_events": 8,
+      "pending_at_change": 2,
+      "phases": [
+        {
+          "correct": 7,
+          "dispatched": 4,
+          "events": 7
+        },
+        {
+          "correct": 8,
+          "dispatched": 3,
+          "events": 8
+        }
+      ],
+      "preserved_jobs": true,
+      "requests": [
+        "When a new image arrives, create a sibling using every second row and column, attempting it immediately if CPU load is at most 40 and retrying whenever capacity changes at a load of at most 40.",
+        "Change the installed rule. Each new image arrival needs a preview beside the source using every third row and column. Try at once and again on each resource change when CPU load is at most 60."
+      ],
+      "rollback": true,
+      "success": true,
+      "worker_neural_modules": [
+        [],
+        []
+      ]
+    },
+    {
+      "arm": "direct-137",
+      "case": "demo.live.001",
+      "changed": true,
+      "initial": true,
+      "invalid_receipts": [
+        [
+          0
+        ],
+        [
+          0
+        ],
+        [
+          0,
+          1
+        ],
+        [
+          2
+        ],
+        [
+          7
+        ]
+      ],
+      "model_free_workers": 2,
+      "old_policy_incorrect_events": 5,
+      "pending_at_change": 4,
+      "phases": [
+        {
+          "correct": 3,
+          "dispatched": 1,
+          "events": 3
+        },
+        {
+          "correct": 5,
+          "dispatched": 4,
+          "events": 5
+        }
+      ],
+      "preserved_jobs": true,
+      "requests": [
+        "When input or capacity notifications arrive, serve interactive jobs with priority 1 first even while busy, and process the remaining queued jobs only when load is at most 40.",
+        "Change the installed rule. Input and available-resource events should serve background work first even while busy. Give other jobs a turn when CPU load is no higher than 60."
+      ],
+      "rollback": true,
+      "success": true,
+      "worker_neural_modules": [
+        [],
+        []
+      ]
+    },
+    {
+      "arm": "direct-42",
+      "case": "demo.live.002",
+      "changed": true,
+      "initial": true,
+      "invalid_receipts": [
+        [
+          0
+        ],
+        [
+          0
+        ],
+        [
+          0,
+          1
+        ],
+        [
+          2
+        ],
+        [
+          7
+        ]
+      ],
+      "model_free_workers": 2,
+      "old_policy_incorrect_events": 2,
+      "pending_at_change": 1,
+      "phases": [
+        {
+          "correct": 4,
+          "dispatched": 2,
+          "events": 4
+        },
+        {
+          "correct": 5,
+          "dispatched": 3,
+          "events": 5
+        }
+      ],
+      "preserved_jobs": true,
+      "requests": [
+        "On timer and capacity notifications, move superseded document versions into the archive only when load is at most 40, while keeping the newest version accessible.",
+        "Change the installed rule. Keep the latest document revision where it is. Move older versions to the archive on timers or capacity changes when CPU is at most 60."
+      ],
+      "rollback": true,
+      "success": true,
+      "worker_neural_modules": [
+        [],
+        []
+      ]
+    },
+    {
+      "arm": "typed-42",
+      "case": "demo.live.003",
+      "changed": false,
+      "initial": false,
+      "invalid_receipts": [
+        [
+          0
+        ],
+        [
+          0
+        ],
+        [
+          0,
+          1
+        ],
+        [
+          2
+        ],
+        [
+          7
+        ]
+      ],
+      "model_free_workers": 2,
+      "old_policy_incorrect_events": 8,
+      "pending_at_change": 1,
+      "phases": [
+        {
+          "correct": 0,
+          "dispatched": 3,
+          "events": 7
+        },
+        {
+          "correct": 0,
+          "dispatched": 3,
+          "events": 8
+        }
+      ],
+      "preserved_jobs": true,
+      "requests": [
+        "For each image edit, queue a sibling preview using every second row and column, but never begin queued work on the edit itself and start it only on subsequent timer ticks when load is at most 40.",
+        "Change the installed rule. Each image modification needs a preview beside the source using every third row and column. Wait until a timer tick to start when CPU load is at most 60."
+      ],
+      "rollback": true,
+      "success": false,
+      "worker_neural_modules": [
+        [],
+        []
+      ]
+    }
+  ],
+  "selection": "illustrations selected after scoring; complete denominators in metrics"
+}

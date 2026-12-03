@@ -1,0 +1,4474 @@
+{
+  "ablation": {
+    "both": {
+      "base_only": [
+        "test.familiar.000",
+        "test.wording.000",
+        "test.familiar.001",
+        "test.wording.001",
+        "test.familiar.002",
+        "test.wording.002",
+        "test.familiar.003",
+        "test.wording.003",
+        "test.familiar.004",
+        "test.wording.004",
+        "test.familiar.005",
+        "test.wording.005",
+        "test.preference.006",
+        "test.preference.007",
+        "test.wording.008"
+      ],
+      "cohorts": {
+        "cross_capability": 0,
+        "duplicate": 0,
+        "familiar": 0,
+        "preference": 0,
+        "wording": 0
+      },
+      "intervention_only": [],
+      "n": 43,
+      "passed": 0,
+      "same_packets_as_cpu_base": 0,
+      "same_packets_as_gpu_primary": 0,
+      "same_receipts_as_gpu_primary": 0,
+      "same_score_as_cpu_base": 12
+    },
+    "mask_metadata": {
+      "base_only": [
+        "test.preference.006",
+        "test.preference.007"
+      ],
+      "cohorts": {
+        "cross_capability": 0,
+        "duplicate": 0,
+        "familiar": 6,
+        "preference": 0,
+        "wording": 7
+      },
+      "intervention_only": [],
+      "n": 43,
+      "passed": 13,
+      "same_packets_as_cpu_base": 30,
+      "same_packets_as_gpu_primary": 30,
+      "same_receipts_as_gpu_primary": 30,
+      "same_score_as_cpu_base": 34
+    },
+    "rotate_predecessors": {
+      "base_only": [
+        "test.familiar.000",
+        "test.wording.000",
+        "test.familiar.001",
+        "test.wording.001",
+        "test.familiar.002",
+        "test.wording.002",
+        "test.familiar.003",
+        "test.wording.003",
+        "test.familiar.004",
+        "test.wording.004",
+        "test.familiar.005",
+        "test.wording.005",
+        "test.preference.006",
+        "test.preference.007",
+        "test.wording.008"
+      ],
+      "cohorts": {
+        "cross_capability": 0,
+        "duplicate": 0,
+        "familiar": 0,
+        "preference": 0,
+        "wording": 0
+      },
+      "intervention_only": [],
+      "n": 43,
+      "passed": 0,
+      "same_packets_as_cpu_base": 0,
+      "same_packets_as_gpu_primary": 0,
+      "same_receipts_as_gpu_primary": 0,
+      "same_score_as_cpu_base": 12
+    },
+    "unchanged": {
+      "base_only": [],
+      "cohorts": {
+        "cross_capability": 0,
+        "duplicate": 0,
+        "familiar": 6,
+        "preference": 2,
+        "wording": 7
+      },
+      "intervention_only": [],
+      "n": 43,
+      "passed": 15,
+      "same_packets_as_cpu_base": 43,
+      "same_packets_as_gpu_primary": 43,
+      "same_receipts_as_gpu_primary": 43,
+      "same_score_as_cpu_base": 43
+    }
+  },
+  "graph": {
+    "factored_inline-137": {
+      "cohorts": {
+        "cross_capability": 6,
+        "familiar": 9,
+        "preference": 3
+      },
+      "demos": [
+        {
+          "case": "demo.live.000",
+          "changed": false,
+          "initial": false,
+          "invalid_rejected": true,
+          "jobs_preserved": true,
+          "pending": 1,
+          "success": false
+        },
+        {
+          "case": "demo.live.001",
+          "changed": false,
+          "initial": false,
+          "invalid_rejected": true,
+          "jobs_preserved": true,
+          "pending": 5,
+          "success": false
+        },
+        {
+          "case": "demo.live.002",
+          "changed": false,
+          "initial": false,
+          "invalid_rejected": true,
+          "jobs_preserved": true,
+          "pending": 1,
+          "success": false
+        },
+        {
+          "case": "demo.live.003",
+          "changed": false,
+          "initial": false,
+          "invalid_rejected": true,
+          "jobs_preserved": true,
+          "pending": 1,
+          "success": false
+        }
+      ],
+      "forward_passes": 43,
+      "median_build_ms": 1.821,
+      "n": 43,
+      "packets": 978,
+      "passed": 18,
+      "strict_cross_capability": 6,
+      "training": {
+        "optimization_s": 4.081678780989023,
+        "peak_bytes": 59196928,
+        "targets": 385338,
+        "targets_per_s": 94406.74307708006,
+        "trainable": 163888
+      }
+    },
+    "factored_inline-42": {
+      "cohorts": {
+        "cross_capability": 4,
+        "familiar": 6,
+        "preference": 3
+      },
+      "demos": [
+        {
+          "case": "demo.live.000",
+          "changed": false,
+          "initial": false,
+          "invalid_rejected": true,
+          "jobs_preserved": true,
+          "pending": 1,
+          "success": false
+        },
+        {
+          "case": "demo.live.001",
+          "changed": false,
+          "initial": false,
+          "invalid_rejected": true,
+          "jobs_preserved": true,
+          "pending": 5,
+          "success": false
+        },
+        {
+          "case": "demo.live.002",
+          "changed": false,
+          "initial": false,
+          "invalid_rejected": true,
+          "jobs_preserved": true,
+          "pending": 1,
+          "success": false
+        },
+        {
+          "case": "demo.live.003",
+          "changed": false,
+          "initial": false,
+          "invalid_rejected": true,
+          "jobs_preserved": true,
+          "pending": 2,
+          "success": false
+        }
+      ],
+      "forward_passes": 43,
+      "median_build_ms": 1.72,
+      "n": 43,
+      "packets": 1019,
+      "passed": 13,
+      "strict_cross_capability": 4,
+      "training": {
+        "optimization_s": 6.641120084008435,
+        "peak_bytes": 59196928,
+        "targets": 387949,
+        "targets_per_s": 58416.20014282929,
+        "trainable": 163888
+      }
+    },
+    "factored_inline-91": {
+      "cohorts": {
+        "cross_capability": 2,
+        "familiar": 9,
+        "preference": 3
+      },
+      "demos": [
+        {
+          "case": "demo.live.000",
+          "changed": false,
+          "initial": false,
+          "invalid_rejected": true,
+          "jobs_preserved": true,
+          "pending": 1,
+          "success": false
+        },
+        {
+          "case": "demo.live.001",
+          "changed": false,
+          "initial": false,
+          "invalid_rejected": true,
+          "jobs_preserved": true,
+          "pending": 5,
+          "success": false
+        },
+        {
+          "case": "demo.live.002",
+          "changed": false,
+          "initial": false,
+          "invalid_rejected": true,
+          "jobs_preserved": true,
+          "pending": 1,
+          "success": false
+        },
+        {
+          "case": "demo.live.003",
+          "changed": false,
+          "initial": false,
+          "invalid_rejected": true,
+          "jobs_preserved": true,
+          "pending": 2,
+          "success": false
+        }
+      ],
+      "forward_passes": 43,
+      "median_build_ms": 2.055,
+      "n": 43,
+      "packets": 1021,
+      "passed": 14,
+      "strict_cross_capability": 2,
+      "training": {
+        "optimization_s": 5.502176570997108,
+        "peak_bytes": 59196928,
+        "targets": 387863,
+        "targets_per_s": 70492.64868097666,
+        "trainable": 163888
+      }
+    },
+    "factored_typed-137": {
+      "cohorts": {
+        "familiar": 9,
+        "preference": 3
+      },
+      "demos": [
+        {
+          "case": "demo.live.000",
+          "changed": false,
+          "initial": false,
+          "invalid_rejected": true,
+          "jobs_preserved": true,
+          "pending": 1,
+          "success": false
+        },
+        {
+          "case": "demo.live.001",
+          "changed": false,
+          "initial": false,
+          "invalid_rejected": true,
+          "jobs_preserved": true,
+          "pending": 5,
+          "success": false
+        },
+        {
+          "case": "demo.live.002",
+          "changed": false,
+          "initial": false,
+          "invalid_rejected": true,
+          "jobs_preserved": true,
+          "pending": 1,
+          "success": false
+        },
+        {
+          "case": "demo.live.003",
+          "changed": false,
+          "initial": false,
+          "invalid_rejected": true,
+          "jobs_preserved": true,
+          "pending": 1,
+          "success": false
+        }
+      ],
+      "forward_passes": 86,
+      "median_build_ms": 2.9,
+      "n": 43,
+      "packets": 1064,
+      "passed": 12,
+      "strict_cross_capability": 0,
+      "training": {
+        "optimization_s": 7.9870135039964225,
+        "peak_bytes": 59242496,
+        "targets": 393524,
+        "targets_per_s": 49270.48136366545,
+        "trainable": 163888
+      }
+    },
+    "factored_typed-42": {
+      "cohorts": {
+        "cross_capability": 2,
+        "familiar": 4,
+        "preference": 3
+      },
+      "demos": [
+        {
+          "case": "demo.live.000",
+          "changed": false,
+          "initial": false,
+          "invalid_rejected": true,
+          "jobs_preserved": true,
+          "pending": 1,
+          "success": false
+        },
+        {
+          "case": "demo.live.001",
+          "changed": false,
+          "initial": false,
+          "invalid_rejected": true,
+          "jobs_preserved": true,
+          "pending": 5,
+          "success": false
+        },
+        {
+          "case": "demo.live.002",
+          "changed": false,
+          "initial": false,
+          "invalid_rejected": true,
+          "jobs_preserved": true,
+          "pending": 1,
+          "success": false
+        },
+        {
+          "case": "demo.live.003",
+          "changed": false,
+          "initial": false,
+          "invalid_rejected": true,
+          "jobs_preserved": true,
+          "pending": 1,
+          "success": false
+        }
+      ],
+      "forward_passes": 80,
+      "median_build_ms": 3.427,
+      "n": 43,
+      "packets": 1018,
+      "passed": 9,
+      "strict_cross_capability": 2,
+      "training": {
+        "optimization_s": 7.439024925988633,
+        "peak_bytes": 59242496,
+        "targets": 396209,
+        "targets_per_s": 53260.87813146352,
+        "trainable": 163888
+      }
+    },
+    "factored_typed-91": {
+      "cohorts": {
+        "familiar": 9,
+        "preference": 3
+      },
+      "demos": [
+        {
+          "case": "demo.live.000",
+          "changed": false,
+          "initial": false,
+          "invalid_rejected": true,
+          "jobs_preserved": true,
+          "pending": 1,
+          "success": false
+        },
+        {
+          "case": "demo.live.001",
+          "changed": false,
+          "initial": false,
+          "invalid_rejected": true,
+          "jobs_preserved": true,
+          "pending": 5,
+          "success": false
+        },
+        {
+          "case": "demo.live.002",
+          "changed": false,
+          "initial": false,
+          "invalid_rejected": true,
+          "jobs_preserved": true,
+          "pending": 1,
+          "success": false
+        },
+        {
+          "case": "demo.live.003",
+          "changed": false,
+          "initial": false,
+          "invalid_rejected": true,
+          "jobs_preserved": true,
+          "pending": 1,
+          "success": false
+        }
+      ],
+      "forward_passes": 86,
+      "median_build_ms": 3.535,
+      "n": 43,
+      "packets": 1051,
+      "passed": 12,
+      "strict_cross_capability": 0,
+      "training": {
+        "optimization_s": 7.425988455011975,
+        "peak_bytes": 59242496,
+        "targets": 396105,
+        "targets_per_s": 53340.37379665725,
+        "trainable": 163888
+      }
+    },
+    "flat_inline-137": {
+      "cohorts": {
+        "cross_capability": 6,
+        "familiar": 9,
+        "preference": 3
+      },
+      "demos": [
+        {
+          "case": "demo.live.000",
+          "changed": false,
+          "initial": false,
+          "invalid_rejected": true,
+          "jobs_preserved": true,
+          "pending": 1,
+          "success": false
+        },
+        {
+          "case": "demo.live.001",
+          "changed": false,
+          "initial": false,
+          "invalid_rejected": true,
+          "jobs_preserved": true,
+          "pending": 5,
+          "success": false
+        },
+        {
+          "case": "demo.live.002",
+          "changed": false,
+          "initial": false,
+          "invalid_rejected": true,
+          "jobs_preserved": true,
+          "pending": 1,
+          "success": false
+        },
+        {
+          "case": "demo.live.003",
+          "changed": false,
+          "initial": false,
+          "invalid_rejected": true,
+          "jobs_preserved": true,
+          "pending": 2,
+          "success": false
+        }
+      ],
+      "forward_passes": 43,
+      "median_build_ms": 2.006,
+      "n": 43,
+      "packets": 1090,
+      "passed": 18,
+      "strict_cross_capability": 6,
+      "training": {
+        "optimization_s": 4.652926214999752,
+        "peak_bytes": 58964480,
+        "targets": 239738,
+        "targets_per_s": 51524.13533383589,
+        "trainable": 163888
+      }
+    },
+    "flat_inline-42": {
+      "cohorts": {
+        "cross_capability": 2,
+        "familiar": 9,
+        "preference": 5
+      },
+      "demos": [
+        {
+          "case": "demo.live.000",
+          "changed": false,
+          "initial": false,
+          "invalid_rejected": true,
+          "jobs_preserved": true,
+          "pending": 1,
+          "success": false
+        },
+        {
+          "case": "demo.live.001",
+          "changed": false,
+          "initial": false,
+          "invalid_rejected": true,
+          "jobs_preserved": true,
+          "pending": 4,
+          "success": false
+        },
+        {
+          "case": "demo.live.002",
+          "changed": false,
+          "initial": false,
+          "invalid_rejected": true,
+          "jobs_preserved": true,
+          "pending": 1,
+          "success": false
+        },
+        {
+          "case": "demo.live.003",
+          "changed": false,
+          "initial": false,
+          "invalid_rejected": true,
+          "jobs_preserved": true,
+          "pending": 2,
+          "success": false
+        }
+      ],
+      "forward_passes": 43,
+      "median_build_ms": 1.767,
+      "n": 43,
+      "packets": 1092,
+      "passed": 16,
+      "strict_cross_capability": 2,
+      "training": {
+        "optimization_s": 7.158557913993718,
+        "peak_bytes": 58460672,
+        "targets": 242349,
+        "targets_per_s": 33854.444276584036,
+        "trainable": 163888
+      }
+    },
+    "flat_inline-91": {
+      "cohorts": {
+        "cross_capability": 2,
+        "familiar": 9,
+        "preference": 3
+      },
+      "demos": [
+        {
+          "case": "demo.live.000",
+          "changed": false,
+          "initial": false,
+          "invalid_rejected": true,
+          "jobs_preserved": true,
+          "pending": 1,
+          "success": false
+        },
+        {
+          "case": "demo.live.001",
+          "changed": false,
+          "initial": false,
+          "invalid_rejected": true,
+          "jobs_preserved": true,
+          "pending": 5,
+          "success": false
+        },
+        {
+          "case": "demo.live.002",
+          "changed": false,
+          "initial": false,
+          "invalid_rejected": true,
+          "jobs_preserved": true,
+          "pending": 1,
+          "success": false
+        },
+        {
+          "case": "demo.live.003",
+          "changed": false,
+          "initial": false,
+          "invalid_rejected": true,
+          "jobs_preserved": true,
+          "pending": 2,
+          "success": false
+        }
+      ],
+      "forward_passes": 43,
+      "median_build_ms": 1.764,
+      "n": 43,
+      "packets": 1099,
+      "passed": 14,
+      "strict_cross_capability": 2,
+      "training": {
+        "optimization_s": 5.334554903995013,
+        "peak_bytes": 58964480,
+        "targets": 242263,
+        "targets_per_s": 45413.91069357461,
+        "trainable": 163888
+      }
+    }
+  },
+  "infrastructure": {
+    "actual_basis": "Observed prepaid account debit during the audited exclusive v5 allocation.",
+    "actual_v5_usd": 0.3176246871,
+    "billing_checked_utc": "2026-12-03 12:14:00 UTC",
+    "cloud": "SECURE",
+    "compute_per_hour_usd": 0.59,
+    "container_disk_gb": 25,
+    "created_utc": "2026-12-03T11:39:14Z",
+    "currency": "USD",
+    "deleted_utc": "2026-12-03T12:11:16Z",
+    "fully_itemized": false,
+    "gpu": "NVIDIA A40",
+    "gpu_count": 1,
+    "gpu_files_verified": 178,
+    "lifetime_seconds": 1922,
+    "observed_prepaid_debit_usd": 0.3176246871,
+    "pod_id": "jlgn4u96qovlhw",
+    "post_teardown_inventory": {
+      "global_volumes": 0,
+      "network_volumes": 0,
+      "pods": 0
+    },
+    "posted_records": [],
+    "posted_total_usd": 0,
+    "preflight_inventory": {
+      "clusters": 0,
+      "endpoints": 0,
+      "global_volumes": 0,
+      "network_volumes": 0,
+      "pods": 0
+    },
+    "provider": "RunPod",
+    "rate_times_lifetime_gpu_estimate_usd": 0.31499444444444447,
+    "remaining_usd": 2.6140651192813227,
+    "start_allowance_usd": 2.9316898063813226,
+    "temporary_volume_gb": 10,
+    "termination_http_status": 204,
+    "vram_mib": 46068
+  },
+  "models": {
+    "assembly-137": {
+      "attempts": 43,
+      "boundary_passed": 4,
+      "cohorts": {
+        "cross_capability": [
+          4,
+          8
+        ],
+        "duplicate": [
+          0,
+          8
+        ],
+        "familiar": [
+          9,
+          9
+        ],
+        "preference": [
+          3,
+          9
+        ],
+        "wording": [
+          0,
+          9
+        ]
+      },
+      "common_recurrent_budget": {
+        "128": 6,
+        "160": 16,
+        "32": 0,
+        "64": 0
+      },
+      "comparisons": {
+        "test/primary": 16,
+        "validation/primary": 28
+      },
+      "cross_stage_oracles": {
+        "as_generated": 4,
+        "both": 8,
+        "canonical_envelope": 4,
+        "n": 8,
+        "oracle_bodies_only": 4,
+        "oracle_registrations_only": 8
+      },
+      "demos": [
+        {
+          "case": "demo.live.000",
+          "changed": false,
+          "initial": false,
+          "invalid_rejected": true,
+          "jobs_preserved": true,
+          "pending": 1,
+          "success": false
+        },
+        {
+          "case": "demo.live.001",
+          "changed": false,
+          "initial": false,
+          "invalid_rejected": true,
+          "jobs_preserved": true,
+          "pending": 4,
+          "success": false
+        },
+        {
+          "case": "demo.live.002",
+          "changed": false,
+          "initial": false,
+          "invalid_rejected": true,
+          "jobs_preserved": true,
+          "pending": 1,
+          "success": false
+        },
+        {
+          "case": "demo.live.003",
+          "changed": false,
+          "initial": false,
+          "invalid_rejected": true,
+          "jobs_preserved": true,
+          "pending": 2,
+          "success": false
+        }
+      ],
+      "learned_helpers": 6,
+      "literal_successes": [
+        "demo.live.002"
+      ],
+      "median_request_to_policy_ms": 29.133,
+      "stress": {
+        "completed": 146,
+        "correct_events": 659,
+        "deadlines": 90,
+        "deadlines_met": 2,
+        "expected_completed": 158,
+        "handled": 335,
+        "limits": 43,
+        "n": 43,
+        "offered": 1164,
+        "preserve": 43,
+        "success": 16
+      },
+      "test": {
+        "complete": 43,
+        "construction_seconds": 1.4938393159827683,
+        "correct_events": 232,
+        "data_preserved": 43,
+        "deadlines": 54,
+        "deadlines_met": 14,
+        "edge_exact": 29,
+        "events": 147,
+        "file_bindings_correct": 2228,
+        "file_bindings_total": 2512,
+        "forward_passes": 4880,
+        "installed": 25,
+        "jobs_completed": 82,
+        "jobs_expected": 88,
+        "n": 43,
+        "offered": 415,
+        "pending_trajectory_exact": 30,
+        "resource_limits": 43,
+        "slot_applicable": 43,
+        "slot_exact": 29,
+        "structure_exact": 29,
+        "success": 16
+      },
+      "train": {
+        "parameters": 515152,
+        "peak_allocated_bytes": 79047168,
+        "seconds": 8.545655633992283,
+        "steps": 800,
+        "targets": 1602098,
+        "targets_per_second": 187475.14159443683
+      },
+      "validation": 28
+    },
+    "assembly-42": {
+      "attempts": 43,
+      "boundary_passed": 2,
+      "cohorts": {
+        "cross_capability": [
+          2,
+          8
+        ],
+        "duplicate": [
+          0,
+          8
+        ],
+        "familiar": [
+          9,
+          9
+        ],
+        "preference": [
+          0,
+          9
+        ],
+        "wording": [
+          0,
+          9
+        ]
+      },
+      "common_recurrent_budget": {
+        "128": 6,
+        "160": 11,
+        "32": 0,
+        "64": 0
+      },
+      "comparisons": {
+        "test/primary": 11,
+        "validation/primary": 28
+      },
+      "cross_stage_oracles": {
+        "as_generated": 2,
+        "both": 8,
+        "canonical_envelope": 2,
+        "n": 8,
+        "oracle_bodies_only": 2,
+        "oracle_registrations_only": 8
+      },
+      "demos": [
+        {
+          "case": "demo.live.000",
+          "changed": false,
+          "initial": false,
+          "invalid_rejected": true,
+          "jobs_preserved": true,
+          "pending": 1,
+          "success": false
+        },
+        {
+          "case": "demo.live.001",
+          "changed": false,
+          "initial": false,
+          "invalid_rejected": true,
+          "jobs_preserved": true,
+          "pending": 5,
+          "success": false
+        },
+        {
+          "case": "demo.live.002",
+          "changed": false,
+          "initial": false,
+          "invalid_rejected": true,
+          "jobs_preserved": true,
+          "pending": 1,
+          "success": false
+        },
+        {
+          "case": "demo.live.003",
+          "changed": false,
+          "initial": false,
+          "invalid_rejected": true,
+          "jobs_preserved": true,
+          "pending": 1,
+          "success": false
+        }
+      ],
+      "learned_helpers": 6,
+      "literal_successes": [
+        "demo.live.002"
+      ],
+      "median_request_to_policy_ms": 44.321,
+      "stress": {
+        "completed": 116,
+        "correct_events": 523,
+        "deadlines": 90,
+        "deadlines_met": 0,
+        "expected_completed": 158,
+        "handled": 288,
+        "limits": 43,
+        "n": 43,
+        "offered": 1164,
+        "preserve": 43,
+        "success": 11
+      },
+      "test": {
+        "complete": 32,
+        "construction_seconds": 3.518680006993236,
+        "correct_events": 160,
+        "data_preserved": 43,
+        "deadlines": 54,
+        "deadlines_met": 8,
+        "edge_exact": 29,
+        "events": 132,
+        "file_bindings_correct": 2177,
+        "file_bindings_total": 2512,
+        "forward_passes": 11318,
+        "installed": 20,
+        "jobs_completed": 64,
+        "jobs_expected": 88,
+        "n": 43,
+        "offered": 415,
+        "pending_trajectory_exact": 25,
+        "resource_limits": 43,
+        "slot_applicable": 43,
+        "slot_exact": 32,
+        "structure_exact": 29,
+        "success": 11
+      },
+      "train": {
+        "parameters": 515152,
+        "peak_allocated_bytes": 79047168,
+        "seconds": 8.258559593989048,
+        "steps": 800,
+        "targets": 1610328,
+        "targets_per_second": 194988.9664987184
+      },
+      "validation": 28
+    },
+    "assembly-42-limited": {
+      "attempts": 43,
+      "boundary_passed": 0,
+      "cohorts": {
+        "cross_capability": [
+          0,
+          8
+        ],
+        "duplicate": [
+          0,
+          8
+        ],
+        "familiar": [
+          9,
+          9
+        ],
+        "preference": [
+          6,
+          9
+        ],
+        "wording": [
+          0,
+          9
+        ]
+      },
+      "common_recurrent_budget": {
+        "128": 9,
+        "160": 15,
+        "32": 0,
+        "64": 0
+      },
+      "comparisons": {
+        "test/primary": 15,
+        "validation/primary": 23
+      },
+      "cross_stage_oracles": {
+        "as_generated": 0,
+        "both": 8,
+        "canonical_envelope": 0,
+        "n": 8,
+        "oracle_bodies_only": 0,
+        "oracle_registrations_only": 0
+      },
+      "demos": [
+        {
+          "case": "demo.live.000",
+          "changed": false,
+          "initial": false,
+          "invalid_rejected": true,
+          "jobs_preserved": true,
+          "pending": 1,
+          "success": false
+        },
+        {
+          "case": "demo.live.001",
+          "changed": false,
+          "initial": false,
+          "invalid_rejected": true,
+          "jobs_preserved": true,
+          "pending": 5,
+          "success": false
+        },
+        {
+          "case": "demo.live.002",
+          "changed": false,
+          "initial": false,
+          "invalid_rejected": true,
+          "jobs_preserved": true,
+          "pending": 1,
+          "success": false
+        },
+        {
+          "case": "demo.live.003",
+          "changed": false,
+          "initial": false,
+          "invalid_rejected": true,
+          "jobs_preserved": true,
+          "pending": 1,
+          "success": false
+        }
+      ],
+      "learned_helpers": 6,
+      "literal_successes": [
+        "demo.live.002"
+      ],
+      "median_request_to_policy_ms": 31.65,
+      "stress": {
+        "completed": 116,
+        "correct_events": 634,
+        "deadlines": 90,
+        "deadlines_met": 0,
+        "expected_completed": 158,
+        "handled": 302,
+        "limits": 43,
+        "n": 43,
+        "offered": 1164,
+        "preserve": 43,
+        "success": 15
+      },
+      "test": {
+        "complete": 43,
+        "construction_seconds": 1.4978748229914345,
+        "correct_events": 203,
+        "data_preserved": 43,
+        "deadlines": 54,
+        "deadlines_met": 7,
+        "edge_exact": 24,
+        "events": 142,
+        "file_bindings_correct": 2192,
+        "file_bindings_total": 2512,
+        "forward_passes": 4594,
+        "installed": 18,
+        "jobs_completed": 64,
+        "jobs_expected": 88,
+        "n": 43,
+        "offered": 415,
+        "pending_trajectory_exact": 29,
+        "resource_limits": 43,
+        "slot_applicable": 43,
+        "slot_exact": 26,
+        "structure_exact": 24,
+        "success": 15
+      },
+      "train": {
+        "parameters": 515152,
+        "peak_allocated_bytes": 79047168,
+        "seconds": 8.681477200007066,
+        "steps": 800,
+        "targets": 1628226,
+        "targets_per_second": 187551.72218832467
+      },
+      "validation": 23
+    },
+    "assembly-91": {
+      "attempts": 43,
+      "boundary_passed": 0,
+      "cohorts": {
+        "cross_capability": [
+          0,
+          8
+        ],
+        "duplicate": [
+          0,
+          8
+        ],
+        "familiar": [
+          9,
+          9
+        ],
+        "preference": [
+          0,
+          9
+        ],
+        "wording": [
+          0,
+          9
+        ]
+      },
+      "common_recurrent_budget": {
+        "128": 6,
+        "160": 9,
+        "32": 0,
+        "64": 0
+      },
+      "comparisons": {
+        "test/primary": 9,
+        "validation/primary": 28
+      },
+      "cross_stage_oracles": {
+        "as_generated": 0,
+        "both": 8,
+        "canonical_envelope": 0,
+        "n": 8,
+        "oracle_bodies_only": 0,
+        "oracle_registrations_only": 6
+      },
+      "demos": [
+        {
+          "case": "demo.live.000",
+          "changed": true,
+          "initial": true,
+          "invalid_rejected": true,
+          "jobs_preserved": true,
+          "pending": 2,
+          "success": true
+        },
+        {
+          "case": "demo.live.001",
+          "changed": false,
+          "initial": false,
+          "invalid_rejected": true,
+          "jobs_preserved": true,
+          "pending": 5,
+          "success": false
+        },
+        {
+          "case": "demo.live.002",
+          "changed": false,
+          "initial": false,
+          "invalid_rejected": true,
+          "jobs_preserved": true,
+          "pending": 1,
+          "success": false
+        },
+        {
+          "case": "demo.live.003",
+          "changed": false,
+          "initial": false,
+          "invalid_rejected": true,
+          "jobs_preserved": true,
+          "pending": 1,
+          "success": false
+        }
+      ],
+      "learned_helpers": 6,
+      "literal_successes": [
+        "demo.live.002"
+      ],
+      "median_request_to_policy_ms": 45.556,
+      "stress": {
+        "completed": 120,
+        "correct_events": 521,
+        "deadlines": 90,
+        "deadlines_met": 0,
+        "expected_completed": 158,
+        "handled": 309,
+        "limits": 43,
+        "n": 43,
+        "offered": 1164,
+        "preserve": 43,
+        "success": 9
+      },
+      "test": {
+        "complete": 36,
+        "construction_seconds": 2.8853562820295338,
+        "correct_events": 152,
+        "data_preserved": 43,
+        "deadlines": 54,
+        "deadlines_met": 8,
+        "edge_exact": 29,
+        "events": 144,
+        "file_bindings_correct": 2190,
+        "file_bindings_total": 2512,
+        "forward_passes": 8692,
+        "installed": 21,
+        "jobs_completed": 66,
+        "jobs_expected": 88,
+        "n": 43,
+        "offered": 415,
+        "pending_trajectory_exact": 25,
+        "resource_limits": 43,
+        "slot_applicable": 43,
+        "slot_exact": 31,
+        "structure_exact": 29,
+        "success": 9
+      },
+      "train": {
+        "parameters": 515152,
+        "peak_allocated_bytes": 79047168,
+        "seconds": 7.353414696000982,
+        "steps": 800,
+        "targets": 1607045,
+        "targets_per_second": 218544.04605712794
+      },
+      "validation": 28
+    },
+    "direct-137": {
+      "attempts": 43,
+      "boundary_passed": 0,
+      "cohorts": {
+        "cross_capability": [
+          0,
+          8
+        ],
+        "duplicate": [
+          0,
+          8
+        ],
+        "familiar": [
+          9,
+          9
+        ],
+        "preference": [
+          3,
+          9
+        ],
+        "wording": [
+          6,
+          9
+        ]
+      },
+      "common_recurrent_budget": {
+        "128": 18,
+        "160": 18,
+        "32": 18,
+        "64": 18
+      },
+      "comparisons": {
+        "test/primary": 18,
+        "validation/primary": 24
+      },
+      "cross_stage_oracles": {
+        "as_generated": 0,
+        "both": 8,
+        "canonical_envelope": 0,
+        "n": 8,
+        "oracle_bodies_only": 0,
+        "oracle_registrations_only": 8
+      },
+      "demos": [
+        {
+          "case": "demo.live.000",
+          "changed": false,
+          "initial": false,
+          "invalid_rejected": true,
+          "jobs_preserved": true,
+          "pending": 1,
+          "success": false
+        },
+        {
+          "case": "demo.live.001",
+          "changed": true,
+          "initial": true,
+          "invalid_rejected": true,
+          "jobs_preserved": true,
+          "pending": 4,
+          "success": true
+        },
+        {
+          "case": "demo.live.002",
+          "changed": false,
+          "initial": true,
+          "invalid_rejected": true,
+          "jobs_preserved": true,
+          "pending": 1,
+          "success": false
+        },
+        {
+          "case": "demo.live.003",
+          "changed": false,
+          "initial": false,
+          "invalid_rejected": true,
+          "jobs_preserved": true,
+          "pending": 1,
+          "success": false
+        }
+      ],
+      "learned_helpers": 6,
+      "literal_successes": [
+        "demo.live.002"
+      ],
+      "median_request_to_policy_ms": 14.156,
+      "stress": {
+        "completed": 146,
+        "correct_events": 648,
+        "deadlines": 90,
+        "deadlines_met": 1,
+        "expected_completed": 158,
+        "handled": 371,
+        "limits": 43,
+        "n": 43,
+        "offered": 1164,
+        "preserve": 43,
+        "success": 16
+      },
+      "test": {
+        "complete": 43,
+        "construction_seconds": 0.5829360739735421,
+        "correct_events": 207,
+        "data_preserved": 43,
+        "deadlines": 54,
+        "deadlines_met": 12,
+        "edge_exact": 32,
+        "events": 168,
+        "file_bindings_correct": 2218,
+        "file_bindings_total": 2512,
+        "forward_passes": 1038,
+        "installed": 24,
+        "jobs_completed": 82,
+        "jobs_expected": 88,
+        "n": 43,
+        "offered": 415,
+        "pending_trajectory_exact": 29,
+        "resource_limits": 43,
+        "slot_applicable": 43,
+        "slot_exact": 38,
+        "structure_exact": 32,
+        "success": 18
+      },
+      "train": {
+        "parameters": 515152,
+        "peak_allocated_bytes": 46238720,
+        "seconds": 10.235371675982606,
+        "steps": 800,
+        "targets": 384144,
+        "targets_per_second": 37531.025952032345
+      },
+      "validation": 24
+    },
+    "direct-42": {
+      "attempts": 43,
+      "boundary_passed": 0,
+      "cohorts": {
+        "cross_capability": [
+          0,
+          8
+        ],
+        "duplicate": [
+          0,
+          8
+        ],
+        "familiar": [
+          9,
+          9
+        ],
+        "preference": [
+          6,
+          9
+        ],
+        "wording": [
+          6,
+          9
+        ]
+      },
+      "common_recurrent_budget": {
+        "128": 21,
+        "160": 21,
+        "32": 21,
+        "64": 21
+      },
+      "comparisons": {
+        "test/primary": 21,
+        "validation/primary": 28
+      },
+      "cross_stage_oracles": {
+        "as_generated": 0,
+        "both": 8,
+        "canonical_envelope": 0,
+        "n": 8,
+        "oracle_bodies_only": 0,
+        "oracle_registrations_only": 8
+      },
+      "demos": [
+        {
+          "case": "demo.live.000",
+          "changed": true,
+          "initial": true,
+          "invalid_rejected": true,
+          "jobs_preserved": true,
+          "pending": 2,
+          "success": true
+        },
+        {
+          "case": "demo.live.001",
+          "changed": false,
+          "initial": false,
+          "invalid_rejected": true,
+          "jobs_preserved": true,
+          "pending": 4,
+          "success": false
+        },
+        {
+          "case": "demo.live.002",
+          "changed": true,
+          "initial": true,
+          "invalid_rejected": true,
+          "jobs_preserved": true,
+          "pending": 1,
+          "success": true
+        },
+        {
+          "case": "demo.live.003",
+          "changed": false,
+          "initial": false,
+          "invalid_rejected": true,
+          "jobs_preserved": true,
+          "pending": 2,
+          "success": false
+        }
+      ],
+      "learned_helpers": 6,
+      "literal_successes": [
+        "demo.live.002"
+      ],
+      "median_request_to_policy_ms": 15.917,
+      "stress": {
+        "completed": 158,
+        "correct_events": 769,
+        "deadlines": 90,
+        "deadlines_met": 2,
+        "expected_completed": 158,
+        "handled": 410,
+        "limits": 43,
+        "n": 43,
+        "offered": 1164,
+        "preserve": 43,
+        "success": 21
+      },
+      "test": {
+        "complete": 43,
+        "construction_seconds": 0.6722740969562437,
+        "correct_events": 266,
+        "data_preserved": 43,
+        "deadlines": 54,
+        "deadlines_met": 13,
+        "edge_exact": 35,
+        "events": 178,
+        "file_bindings_correct": 2290,
+        "file_bindings_total": 2512,
+        "forward_passes": 1040,
+        "installed": 27,
+        "jobs_completed": 88,
+        "jobs_expected": 88,
+        "n": 43,
+        "offered": 415,
+        "pending_trajectory_exact": 32,
+        "resource_limits": 43,
+        "slot_applicable": 43,
+        "slot_exact": 37,
+        "structure_exact": 35,
+        "success": 21
+      },
+      "train": {
+        "parameters": 515152,
+        "peak_allocated_bytes": 46238720,
+        "seconds": 12.350754877988948,
+        "steps": 800,
+        "targets": 386113,
+        "targets_per_second": 31262.299658146087
+      },
+      "validation": 28
+    },
+    "direct-42-limited": {
+      "attempts": 43,
+      "boundary_passed": 0,
+      "cohorts": {
+        "cross_capability": [
+          0,
+          8
+        ],
+        "duplicate": [
+          0,
+          8
+        ],
+        "familiar": [
+          9,
+          9
+        ],
+        "preference": [
+          0,
+          9
+        ],
+        "wording": [
+          6,
+          9
+        ]
+      },
+      "common_recurrent_budget": {
+        "128": 15,
+        "160": 15,
+        "32": 15,
+        "64": 15
+      },
+      "comparisons": {
+        "test/primary": 15,
+        "validation/primary": 22
+      },
+      "cross_stage_oracles": {
+        "as_generated": 0,
+        "both": 8,
+        "canonical_envelope": 0,
+        "n": 8,
+        "oracle_bodies_only": 0,
+        "oracle_registrations_only": 0
+      },
+      "demos": [
+        {
+          "case": "demo.live.000",
+          "changed": true,
+          "initial": true,
+          "invalid_rejected": true,
+          "jobs_preserved": true,
+          "pending": 2,
+          "success": true
+        },
+        {
+          "case": "demo.live.001",
+          "changed": false,
+          "initial": false,
+          "invalid_rejected": true,
+          "jobs_preserved": true,
+          "pending": 5,
+          "success": false
+        },
+        {
+          "case": "demo.live.002",
+          "changed": true,
+          "initial": true,
+          "invalid_rejected": true,
+          "jobs_preserved": true,
+          "pending": 1,
+          "success": true
+        },
+        {
+          "case": "demo.live.003",
+          "changed": false,
+          "initial": false,
+          "invalid_rejected": true,
+          "jobs_preserved": true,
+          "pending": 1,
+          "success": false
+        }
+      ],
+      "learned_helpers": 6,
+      "literal_successes": [
+        "demo.live.002"
+      ],
+      "median_request_to_policy_ms": 12.563,
+      "stress": {
+        "completed": 128,
+        "correct_events": 644,
+        "deadlines": 90,
+        "deadlines_met": 0,
+        "expected_completed": 158,
+        "handled": 375,
+        "limits": 43,
+        "n": 43,
+        "offered": 1164,
+        "preserve": 43,
+        "success": 15
+      },
+      "test": {
+        "complete": 43,
+        "construction_seconds": 0.5777324290247634,
+        "correct_events": 207,
+        "data_preserved": 43,
+        "deadlines": 54,
+        "deadlines_met": 8,
+        "edge_exact": 27,
+        "events": 177,
+        "file_bindings_correct": 2261,
+        "file_bindings_total": 2512,
+        "forward_passes": 1108,
+        "installed": 24,
+        "jobs_completed": 70,
+        "jobs_expected": 88,
+        "n": 43,
+        "offered": 415,
+        "pending_trajectory_exact": 26,
+        "resource_limits": 43,
+        "slot_applicable": 43,
+        "slot_exact": 27,
+        "structure_exact": 27,
+        "success": 15
+      },
+      "train": {
+        "parameters": 515152,
+        "peak_allocated_bytes": 46238720,
+        "seconds": 11.9999022379925,
+        "steps": 800,
+        "targets": 389096,
+        "targets_per_second": 32424.930827194225
+      },
+      "validation": 22
+    },
+    "direct-91": {
+      "attempts": 43,
+      "boundary_passed": 2,
+      "cohorts": {
+        "cross_capability": [
+          2,
+          8
+        ],
+        "duplicate": [
+          0,
+          8
+        ],
+        "familiar": [
+          9,
+          9
+        ],
+        "preference": [
+          0,
+          9
+        ],
+        "wording": [
+          3,
+          9
+        ]
+      },
+      "common_recurrent_budget": {
+        "128": 14,
+        "160": 14,
+        "32": 14,
+        "64": 14
+      },
+      "comparisons": {
+        "test/primary": 14,
+        "validation/primary": 28
+      },
+      "cross_stage_oracles": {
+        "as_generated": 2,
+        "both": 8,
+        "canonical_envelope": 2,
+        "n": 8,
+        "oracle_bodies_only": 2,
+        "oracle_registrations_only": 8
+      },
+      "demos": [
+        {
+          "case": "demo.live.000",
+          "changed": false,
+          "initial": false,
+          "invalid_rejected": true,
+          "jobs_preserved": true,
+          "pending": 2,
+          "success": false
+        },
+        {
+          "case": "demo.live.001",
+          "changed": false,
+          "initial": false,
+          "invalid_rejected": true,
+          "jobs_preserved": true,
+          "pending": 4,
+          "success": false
+        },
+        {
+          "case": "demo.live.002",
+          "changed": true,
+          "initial": true,
+          "invalid_rejected": true,
+          "jobs_preserved": true,
+          "pending": 1,
+          "success": true
+        },
+        {
+          "case": "demo.live.003",
+          "changed": false,
+          "initial": false,
+          "invalid_rejected": true,
+          "jobs_preserved": true,
+          "pending": 2,
+          "success": false
+        }
+      ],
+      "learned_helpers": 6,
+      "literal_successes": [],
+      "median_request_to_policy_ms": 12.432,
+      "stress": {
+        "completed": 158,
+        "correct_events": 630,
+        "deadlines": 90,
+        "deadlines_met": 2,
+        "expected_completed": 158,
+        "handled": 375,
+        "limits": 43,
+        "n": 43,
+        "offered": 1164,
+        "preserve": 43,
+        "success": 14
+      },
+      "test": {
+        "complete": 43,
+        "construction_seconds": 0.598395733977668,
+        "correct_events": 201,
+        "data_preserved": 43,
+        "deadlines": 54,
+        "deadlines_met": 13,
+        "edge_exact": 32,
+        "events": 172,
+        "file_bindings_correct": 2257,
+        "file_bindings_total": 2512,
+        "forward_passes": 1135,
+        "installed": 26,
+        "jobs_completed": 82,
+        "jobs_expected": 88,
+        "n": 43,
+        "offered": 415,
+        "pending_trajectory_exact": 25,
+        "resource_limits": 43,
+        "slot_applicable": 43,
+        "slot_exact": 34,
+        "structure_exact": 32,
+        "success": 14
+      },
+      "train": {
+        "parameters": 515152,
+        "peak_allocated_bytes": 46238720,
+        "seconds": 10.805700597993564,
+        "steps": 800,
+        "targets": 385267,
+        "targets_per_second": 35654.05098041839
+      },
+      "validation": 28
+    },
+    "flat-137": {
+      "attempts": 43,
+      "boundary_passed": 0,
+      "cohorts": {
+        "cross_capability": [
+          0,
+          8
+        ],
+        "duplicate": [
+          0,
+          8
+        ],
+        "familiar": [
+          6,
+          9
+        ],
+        "preference": [
+          3,
+          9
+        ],
+        "wording": [
+          5,
+          9
+        ]
+      },
+      "common_recurrent_budget": {
+        "128": 14,
+        "160": 14,
+        "32": 5,
+        "64": 14
+      },
+      "comparisons": {
+        "test/primary": 14,
+        "validation/primary": 23
+      },
+      "cross_stage_oracles": {
+        "as_generated": 0,
+        "both": 8,
+        "canonical_envelope": 0,
+        "n": 8,
+        "oracle_bodies_only": 0,
+        "oracle_registrations_only": 8
+      },
+      "demos": [
+        {
+          "case": "demo.live.000",
+          "changed": false,
+          "initial": true,
+          "invalid_rejected": true,
+          "jobs_preserved": true,
+          "pending": 2,
+          "success": false
+        },
+        {
+          "case": "demo.live.001",
+          "changed": false,
+          "initial": false,
+          "invalid_rejected": true,
+          "jobs_preserved": true,
+          "pending": 5,
+          "success": false
+        },
+        {
+          "case": "demo.live.002",
+          "changed": false,
+          "initial": true,
+          "invalid_rejected": true,
+          "jobs_preserved": true,
+          "pending": 1,
+          "success": false
+        },
+        {
+          "case": "demo.live.003",
+          "changed": false,
+          "initial": false,
+          "invalid_rejected": true,
+          "jobs_preserved": true,
+          "pending": 1,
+          "success": false
+        }
+      ],
+      "learned_helpers": 6,
+      "literal_successes": [],
+      "median_request_to_policy_ms": 32.702,
+      "stress": {
+        "completed": 128,
+        "correct_events": 617,
+        "deadlines": 90,
+        "deadlines_met": 0,
+        "expected_completed": 158,
+        "handled": 351,
+        "limits": 43,
+        "n": 43,
+        "offered": 1164,
+        "preserve": 43,
+        "success": 14
+      },
+      "test": {
+        "complete": 43,
+        "construction_seconds": 1.3115182900219224,
+        "correct_events": 196,
+        "data_preserved": 43,
+        "deadlines": 54,
+        "deadlines_met": 8,
+        "edge_exact": 30,
+        "events": 167,
+        "file_bindings_correct": 2227,
+        "file_bindings_total": 2512,
+        "forward_passes": 1334,
+        "installed": 24,
+        "jobs_completed": 70,
+        "jobs_expected": 88,
+        "n": 43,
+        "offered": 415,
+        "pending_trajectory_exact": 28,
+        "resource_limits": 43,
+        "slot_applicable": 43,
+        "slot_exact": 30,
+        "structure_exact": 30,
+        "success": 14
+      },
+      "train": {
+        "parameters": 515152,
+        "peak_allocated_bytes": 71862272,
+        "seconds": 11.318769724981394,
+        "steps": 800,
+        "targets": 473634,
+        "targets_per_second": 41845.00714372282
+      },
+      "validation": 23
+    },
+    "flat-42": {
+      "attempts": 43,
+      "boundary_passed": 0,
+      "cohorts": {
+        "cross_capability": [
+          0,
+          8
+        ],
+        "duplicate": [
+          0,
+          8
+        ],
+        "familiar": [
+          9,
+          9
+        ],
+        "preference": [
+          1,
+          9
+        ],
+        "wording": [
+          3,
+          9
+        ]
+      },
+      "common_recurrent_budget": {
+        "128": 13,
+        "160": 13,
+        "32": 6,
+        "64": 13
+      },
+      "comparisons": {
+        "test/fault": 13,
+        "test/fault_masked": 0,
+        "test/masked": 1,
+        "test/missing_object": 5,
+        "test/oracle_both": 13,
+        "test/oracle_edge": 13,
+        "test/oracle_slot": 13,
+        "test/primary": 13,
+        "test/teacher_library": 13,
+        "validation/primary": 24
+      },
+      "cross_stage_oracles": {
+        "as_generated": 0,
+        "both": 8,
+        "canonical_envelope": 0,
+        "n": 8,
+        "oracle_bodies_only": 0,
+        "oracle_registrations_only": 6
+      },
+      "demos": [
+        {
+          "case": "demo.live.000",
+          "changed": false,
+          "initial": true,
+          "invalid_rejected": true,
+          "jobs_preserved": true,
+          "pending": 2,
+          "success": false
+        },
+        {
+          "case": "demo.live.001",
+          "changed": false,
+          "initial": false,
+          "invalid_rejected": true,
+          "jobs_preserved": true,
+          "pending": 5,
+          "success": false
+        },
+        {
+          "case": "demo.live.002",
+          "changed": false,
+          "initial": false,
+          "invalid_rejected": true,
+          "jobs_preserved": true,
+          "pending": 1,
+          "success": false
+        },
+        {
+          "case": "demo.live.003",
+          "changed": false,
+          "initial": false,
+          "invalid_rejected": true,
+          "jobs_preserved": true,
+          "pending": 2,
+          "success": false
+        }
+      ],
+      "learned_helpers": 6,
+      "literal_successes": [],
+      "median_request_to_policy_ms": 25.751,
+      "stress": {
+        "completed": 128,
+        "correct_events": 623,
+        "deadlines": 90,
+        "deadlines_met": 0,
+        "expected_completed": 158,
+        "handled": 335,
+        "limits": 43,
+        "n": 43,
+        "offered": 1164,
+        "preserve": 43,
+        "success": 13
+      },
+      "test": {
+        "complete": 43,
+        "construction_seconds": 1.2161088119319174,
+        "correct_events": 202,
+        "data_preserved": 43,
+        "deadlines": 54,
+        "deadlines_met": 8,
+        "edge_exact": 29,
+        "events": 154,
+        "file_bindings_correct": 2239,
+        "file_bindings_total": 2512,
+        "forward_passes": 1199,
+        "installed": 21,
+        "jobs_completed": 70,
+        "jobs_expected": 88,
+        "n": 43,
+        "offered": 415,
+        "pending_trajectory_exact": 27,
+        "resource_limits": 43,
+        "slot_applicable": 43,
+        "slot_exact": 29,
+        "structure_exact": 29,
+        "success": 13
+      },
+      "train": {
+        "parameters": 515152,
+        "peak_allocated_bytes": 71862272,
+        "seconds": 14.99637330500991,
+        "steps": 800,
+        "targets": 475944,
+        "targets_per_second": 31737.273427369208
+      },
+      "validation": 24
+    },
+    "flat-91": {
+      "attempts": 43,
+      "boundary_passed": 0,
+      "cohorts": {
+        "cross_capability": [
+          0,
+          8
+        ],
+        "duplicate": [
+          0,
+          8
+        ],
+        "familiar": [
+          9,
+          9
+        ],
+        "preference": [
+          0,
+          9
+        ],
+        "wording": [
+          3,
+          9
+        ]
+      },
+      "common_recurrent_budget": {
+        "128": 12,
+        "160": 12,
+        "32": 6,
+        "64": 12
+      },
+      "comparisons": {
+        "test/primary": 12,
+        "validation/primary": 23
+      },
+      "cross_stage_oracles": {
+        "as_generated": 0,
+        "both": 8,
+        "canonical_envelope": 0,
+        "n": 8,
+        "oracle_bodies_only": 0,
+        "oracle_registrations_only": 8
+      },
+      "demos": [
+        {
+          "case": "demo.live.000",
+          "changed": false,
+          "initial": true,
+          "invalid_rejected": true,
+          "jobs_preserved": true,
+          "pending": 2,
+          "success": false
+        },
+        {
+          "case": "demo.live.001",
+          "changed": false,
+          "initial": false,
+          "invalid_rejected": true,
+          "jobs_preserved": true,
+          "pending": 4,
+          "success": false
+        },
+        {
+          "case": "demo.live.002",
+          "changed": false,
+          "initial": false,
+          "invalid_rejected": true,
+          "jobs_preserved": true,
+          "pending": 1,
+          "success": false
+        },
+        {
+          "case": "demo.live.003",
+          "changed": false,
+          "initial": false,
+          "invalid_rejected": true,
+          "jobs_preserved": true,
+          "pending": 2,
+          "success": false
+        }
+      ],
+      "learned_helpers": 6,
+      "literal_successes": [
+        "demo.live.002"
+      ],
+      "median_request_to_policy_ms": 25.016,
+      "stress": {
+        "completed": 158,
+        "correct_events": 590,
+        "deadlines": 90,
+        "deadlines_met": 2,
+        "expected_completed": 158,
+        "handled": 370,
+        "limits": 43,
+        "n": 43,
+        "offered": 1164,
+        "preserve": 43,
+        "success": 11
+      },
+      "test": {
+        "complete": 42,
+        "construction_seconds": 1.2439061039476655,
+        "correct_events": 184,
+        "data_preserved": 43,
+        "deadlines": 54,
+        "deadlines_met": 14,
+        "edge_exact": 32,
+        "events": 165,
+        "file_bindings_correct": 2232,
+        "file_bindings_total": 2512,
+        "forward_passes": 1381,
+        "installed": 24,
+        "jobs_completed": 88,
+        "jobs_expected": 88,
+        "n": 43,
+        "offered": 415,
+        "pending_trajectory_exact": 26,
+        "resource_limits": 43,
+        "slot_applicable": 43,
+        "slot_exact": 32,
+        "structure_exact": 32,
+        "success": 12
+      },
+      "train": {
+        "parameters": 515152,
+        "peak_allocated_bytes": 71862272,
+        "seconds": 12.609442724991823,
+        "steps": 800,
+        "targets": 474289,
+        "targets_per_second": 37613.7954978742
+      },
+      "validation": 23
+    },
+    "interactive-137": {
+      "attempts": 43,
+      "boundary_passed": 0,
+      "cohorts": {
+        "cross_capability": [
+          0,
+          8
+        ],
+        "duplicate": [
+          0,
+          8
+        ],
+        "familiar": [
+          9,
+          9
+        ],
+        "preference": [
+          0,
+          9
+        ],
+        "wording": [
+          3,
+          9
+        ]
+      },
+      "common_recurrent_budget": {
+        "128": 12,
+        "160": 12,
+        "32": 9,
+        "64": 12
+      },
+      "comparisons": {
+        "test/primary": 12,
+        "validation/primary": 23
+      },
+      "cross_stage_oracles": {
+        "as_generated": 0,
+        "both": 8,
+        "canonical_envelope": 0,
+        "n": 8,
+        "oracle_bodies_only": 0,
+        "oracle_registrations_only": 6
+      },
+      "demos": [
+        {
+          "case": "demo.live.000",
+          "changed": false,
+          "initial": false,
+          "invalid_rejected": true,
+          "jobs_preserved": true,
+          "pending": 2,
+          "success": false
+        },
+        {
+          "case": "demo.live.001",
+          "changed": false,
+          "initial": false,
+          "invalid_rejected": true,
+          "jobs_preserved": true,
+          "pending": 5,
+          "success": false
+        },
+        {
+          "case": "demo.live.002",
+          "changed": false,
+          "initial": true,
+          "invalid_rejected": true,
+          "jobs_preserved": true,
+          "pending": 1,
+          "success": false
+        },
+        {
+          "case": "demo.live.003",
+          "changed": false,
+          "initial": false,
+          "invalid_rejected": true,
+          "jobs_preserved": true,
+          "pending": 1,
+          "success": false
+        }
+      ],
+      "learned_helpers": 6,
+      "literal_successes": [
+        "demo.live.002"
+      ],
+      "median_request_to_policy_ms": 16.248,
+      "stress": {
+        "completed": 128,
+        "correct_events": 568,
+        "deadlines": 90,
+        "deadlines_met": 0,
+        "expected_completed": 158,
+        "handled": 347,
+        "limits": 43,
+        "n": 43,
+        "offered": 1164,
+        "preserve": 43,
+        "success": 12
+      },
+      "test": {
+        "complete": 43,
+        "construction_seconds": 0.7605789389344864,
+        "correct_events": 167,
+        "data_preserved": 43,
+        "deadlines": 54,
+        "deadlines_met": 8,
+        "edge_exact": 32,
+        "events": 162,
+        "file_bindings_correct": 2249,
+        "file_bindings_total": 2512,
+        "forward_passes": 1204,
+        "installed": 21,
+        "jobs_completed": 70,
+        "jobs_expected": 88,
+        "n": 43,
+        "offered": 415,
+        "pending_trajectory_exact": 23,
+        "resource_limits": 43,
+        "slot_applicable": 43,
+        "slot_exact": 32,
+        "structure_exact": 32,
+        "success": 12
+      },
+      "train": {
+        "parameters": 515152,
+        "peak_allocated_bytes": 52697600,
+        "seconds": 10.042567360011162,
+        "steps": 800,
+        "targets": 460442,
+        "targets_per_second": 45849.03277158484
+      },
+      "validation": 23
+    },
+    "interactive-42": {
+      "attempts": 43,
+      "boundary_passed": 2,
+      "cohorts": {
+        "cross_capability": [
+          2,
+          8
+        ],
+        "duplicate": [
+          0,
+          8
+        ],
+        "familiar": [
+          9,
+          9
+        ],
+        "preference": [
+          0,
+          9
+        ],
+        "wording": [
+          3,
+          9
+        ]
+      },
+      "common_recurrent_budget": {
+        "128": 14,
+        "160": 14,
+        "32": 11,
+        "64": 14
+      },
+      "comparisons": {
+        "test/fault": 14,
+        "test/fault_masked": 0,
+        "test/masked": 7,
+        "test/primary": 14,
+        "validation/primary": 27
+      },
+      "cross_stage_oracles": {
+        "as_generated": 2,
+        "both": 8,
+        "canonical_envelope": 2,
+        "n": 8,
+        "oracle_bodies_only": 2,
+        "oracle_registrations_only": 8
+      },
+      "demos": [
+        {
+          "case": "demo.live.000",
+          "changed": false,
+          "initial": false,
+          "invalid_rejected": true,
+          "jobs_preserved": true,
+          "pending": 2,
+          "success": false
+        },
+        {
+          "case": "demo.live.001",
+          "changed": false,
+          "initial": false,
+          "invalid_rejected": true,
+          "jobs_preserved": true,
+          "pending": 5,
+          "success": false
+        },
+        {
+          "case": "demo.live.002",
+          "changed": true,
+          "initial": true,
+          "invalid_rejected": true,
+          "jobs_preserved": true,
+          "pending": 1,
+          "success": true
+        },
+        {
+          "case": "demo.live.003",
+          "changed": false,
+          "initial": false,
+          "invalid_rejected": true,
+          "jobs_preserved": true,
+          "pending": 2,
+          "success": false
+        }
+      ],
+      "learned_helpers": 6,
+      "literal_successes": [
+        "demo.live.002"
+      ],
+      "median_request_to_policy_ms": 19.489,
+      "stress": {
+        "completed": 128,
+        "correct_events": 633,
+        "deadlines": 90,
+        "deadlines_met": 0,
+        "expected_completed": 158,
+        "handled": 363,
+        "limits": 43,
+        "n": 43,
+        "offered": 1164,
+        "preserve": 43,
+        "success": 14
+      },
+      "test": {
+        "complete": 41,
+        "construction_seconds": 0.9470736470248085,
+        "correct_events": 204,
+        "data_preserved": 43,
+        "deadlines": 54,
+        "deadlines_met": 8,
+        "edge_exact": 32,
+        "events": 163,
+        "file_bindings_correct": 2281,
+        "file_bindings_total": 2512,
+        "forward_passes": 1496,
+        "installed": 26,
+        "jobs_completed": 70,
+        "jobs_expected": 88,
+        "n": 43,
+        "offered": 415,
+        "pending_trajectory_exact": 28,
+        "resource_limits": 43,
+        "slot_applicable": 43,
+        "slot_exact": 34,
+        "structure_exact": 32,
+        "success": 14
+      },
+      "train": {
+        "parameters": 515152,
+        "peak_allocated_bytes": 52697600,
+        "seconds": 13.265059105993714,
+        "steps": 800,
+        "targets": 462693,
+        "targets_per_second": 34880.58336588457
+      },
+      "validation": 27
+    },
+    "interactive-91": {
+      "attempts": 43,
+      "boundary_passed": 2,
+      "cohorts": {
+        "cross_capability": [
+          2,
+          8
+        ],
+        "duplicate": [
+          0,
+          8
+        ],
+        "familiar": [
+          6,
+          9
+        ],
+        "preference": [
+          3,
+          9
+        ],
+        "wording": [
+          3,
+          9
+        ]
+      },
+      "common_recurrent_budget": {
+        "128": 14,
+        "160": 14,
+        "32": 8,
+        "64": 14
+      },
+      "comparisons": {
+        "test/primary": 14,
+        "validation/primary": 24
+      },
+      "cross_stage_oracles": {
+        "as_generated": 2,
+        "both": 8,
+        "canonical_envelope": 2,
+        "n": 8,
+        "oracle_bodies_only": 2,
+        "oracle_registrations_only": 8
+      },
+      "demos": [
+        {
+          "case": "demo.live.000",
+          "changed": true,
+          "initial": true,
+          "invalid_rejected": true,
+          "jobs_preserved": true,
+          "pending": 2,
+          "success": true
+        },
+        {
+          "case": "demo.live.001",
+          "changed": false,
+          "initial": false,
+          "invalid_rejected": true,
+          "jobs_preserved": true,
+          "pending": 5,
+          "success": false
+        },
+        {
+          "case": "demo.live.002",
+          "changed": false,
+          "initial": false,
+          "invalid_rejected": true,
+          "jobs_preserved": true,
+          "pending": 1,
+          "success": false
+        },
+        {
+          "case": "demo.live.003",
+          "changed": false,
+          "initial": false,
+          "invalid_rejected": true,
+          "jobs_preserved": true,
+          "pending": 1,
+          "success": false
+        }
+      ],
+      "learned_helpers": 6,
+      "literal_successes": [],
+      "median_request_to_policy_ms": 17.815,
+      "stress": {
+        "completed": 128,
+        "correct_events": 694,
+        "deadlines": 90,
+        "deadlines_met": 0,
+        "expected_completed": 158,
+        "handled": 333,
+        "limits": 43,
+        "n": 43,
+        "offered": 1164,
+        "preserve": 43,
+        "success": 14
+      },
+      "test": {
+        "complete": 40,
+        "construction_seconds": 0.8936214490095153,
+        "correct_events": 217,
+        "data_preserved": 43,
+        "deadlines": 54,
+        "deadlines_met": 7,
+        "edge_exact": 32,
+        "events": 156,
+        "file_bindings_correct": 2238,
+        "file_bindings_total": 2512,
+        "forward_passes": 1665,
+        "installed": 23,
+        "jobs_completed": 70,
+        "jobs_expected": 88,
+        "n": 43,
+        "offered": 415,
+        "pending_trajectory_exact": 31,
+        "resource_limits": 43,
+        "slot_applicable": 43,
+        "slot_exact": 32,
+        "structure_exact": 32,
+        "success": 14
+      },
+      "train": {
+        "parameters": 515152,
+        "peak_allocated_bytes": 52697600,
+        "seconds": 9.890845916990656,
+        "steps": 800,
+        "targets": 461093,
+        "targets_per_second": 46618.15620926082
+      },
+      "validation": 24
+    },
+    "progressive-137": {
+      "attempts": 43,
+      "boundary_passed": 0,
+      "cohorts": {
+        "cross_capability": [
+          0,
+          8
+        ],
+        "duplicate": [
+          0,
+          8
+        ],
+        "familiar": [
+          6,
+          9
+        ],
+        "preference": [
+          0,
+          9
+        ],
+        "wording": [
+          3,
+          9
+        ]
+      },
+      "common_recurrent_budget": {
+        "128": 9,
+        "160": 9,
+        "32": 6,
+        "64": 9
+      },
+      "comparisons": {
+        "test/primary": 9,
+        "validation/primary": 21
+      },
+      "cross_stage_oracles": {
+        "as_generated": 0,
+        "both": 8,
+        "canonical_envelope": 0,
+        "n": 8,
+        "oracle_bodies_only": 0,
+        "oracle_registrations_only": 8
+      },
+      "demos": [
+        {
+          "case": "demo.live.000",
+          "changed": false,
+          "initial": true,
+          "invalid_rejected": true,
+          "jobs_preserved": true,
+          "pending": 2,
+          "success": false
+        },
+        {
+          "case": "demo.live.001",
+          "changed": false,
+          "initial": true,
+          "invalid_rejected": true,
+          "jobs_preserved": true,
+          "pending": 4,
+          "success": false
+        },
+        {
+          "case": "demo.live.002",
+          "changed": false,
+          "initial": false,
+          "invalid_rejected": true,
+          "jobs_preserved": true,
+          "pending": 1,
+          "success": false
+        },
+        {
+          "case": "demo.live.003",
+          "changed": false,
+          "initial": false,
+          "invalid_rejected": true,
+          "jobs_preserved": true,
+          "pending": 2,
+          "success": false
+        }
+      ],
+      "learned_helpers": 6,
+      "literal_successes": [],
+      "median_request_to_policy_ms": 42.751,
+      "stress": {
+        "completed": 158,
+        "correct_events": 585,
+        "deadlines": 90,
+        "deadlines_met": 1,
+        "expected_completed": 158,
+        "handled": 350,
+        "limits": 43,
+        "n": 43,
+        "offered": 1164,
+        "preserve": 43,
+        "success": 7
+      },
+      "test": {
+        "complete": 35,
+        "construction_seconds": 3.0361507939815056,
+        "correct_events": 174,
+        "data_preserved": 43,
+        "deadlines": 54,
+        "deadlines_met": 13,
+        "edge_exact": 23,
+        "events": 159,
+        "file_bindings_correct": 2220,
+        "file_bindings_total": 2512,
+        "forward_passes": 2502,
+        "installed": 22,
+        "jobs_completed": 88,
+        "jobs_expected": 88,
+        "n": 43,
+        "offered": 415,
+        "pending_trajectory_exact": 26,
+        "resource_limits": 43,
+        "slot_applicable": 43,
+        "slot_exact": 24,
+        "structure_exact": 24,
+        "success": 9
+      },
+      "train": {
+        "parameters": 515152,
+        "peak_allocated_bytes": 103792128,
+        "seconds": 15.26404644100694,
+        "steps": 800,
+        "targets": 834841,
+        "targets_per_second": 54693.295334662726
+      },
+      "validation": 21
+    },
+    "progressive-42": {
+      "attempts": 43,
+      "boundary_passed": 0,
+      "cohorts": {
+        "cross_capability": [
+          0,
+          8
+        ],
+        "duplicate": [
+          0,
+          8
+        ],
+        "familiar": [
+          7,
+          9
+        ],
+        "preference": [
+          4,
+          9
+        ],
+        "wording": [
+          1,
+          9
+        ]
+      },
+      "common_recurrent_budget": {
+        "128": 12,
+        "160": 12,
+        "32": 5,
+        "64": 12
+      },
+      "comparisons": {
+        "test/fault": 13,
+        "test/fault_masked": 0,
+        "test/masked": 0,
+        "test/missing_object": 6,
+        "test/oracle_both": 18,
+        "test/oracle_edge": 17,
+        "test/oracle_slot": 13,
+        "test/primary": 12,
+        "test/teacher_library": 12,
+        "validation/primary": 24
+      },
+      "cross_stage_oracles": {
+        "as_generated": 0,
+        "both": 8,
+        "canonical_envelope": 0,
+        "n": 8,
+        "oracle_bodies_only": 0,
+        "oracle_registrations_only": 8
+      },
+      "demos": [
+        {
+          "case": "demo.live.000",
+          "changed": false,
+          "initial": false,
+          "invalid_rejected": true,
+          "jobs_preserved": true,
+          "pending": 1,
+          "success": false
+        },
+        {
+          "case": "demo.live.001",
+          "changed": false,
+          "initial": false,
+          "invalid_rejected": true,
+          "jobs_preserved": true,
+          "pending": 5,
+          "success": false
+        },
+        {
+          "case": "demo.live.002",
+          "changed": false,
+          "initial": true,
+          "invalid_rejected": true,
+          "jobs_preserved": true,
+          "pending": 1,
+          "success": false
+        },
+        {
+          "case": "demo.live.003",
+          "changed": false,
+          "initial": false,
+          "invalid_rejected": true,
+          "jobs_preserved": true,
+          "pending": 1,
+          "success": false
+        }
+      ],
+      "learned_helpers": 6,
+      "literal_successes": [
+        "demo.live.002"
+      ],
+      "median_request_to_policy_ms": 48.316,
+      "stress": {
+        "completed": 128,
+        "correct_events": 564,
+        "deadlines": 90,
+        "deadlines_met": 0,
+        "expected_completed": 158,
+        "handled": 337,
+        "limits": 43,
+        "n": 43,
+        "offered": 1164,
+        "preserve": 43,
+        "success": 12
+      },
+      "test": {
+        "complete": 38,
+        "construction_seconds": 3.185951984138228,
+        "correct_events": 179,
+        "data_preserved": 43,
+        "deadlines": 54,
+        "deadlines_met": 8,
+        "edge_exact": 21,
+        "events": 159,
+        "file_bindings_correct": 2198,
+        "file_bindings_total": 2512,
+        "forward_passes": 2266,
+        "installed": 20,
+        "jobs_completed": 70,
+        "jobs_expected": 88,
+        "n": 43,
+        "offered": 415,
+        "pending_trajectory_exact": 27,
+        "resource_limits": 43,
+        "slot_applicable": 43,
+        "slot_exact": 26,
+        "structure_exact": 26,
+        "success": 12
+      },
+      "train": {
+        "parameters": 515152,
+        "peak_allocated_bytes": 103792128,
+        "seconds": 14.956180514011066,
+        "steps": 800,
+        "targets": 837264,
+        "targets_per_second": 55981.13764511231
+      },
+      "validation": 24
+    },
+    "progressive-91": {
+      "attempts": 43,
+      "boundary_passed": 0,
+      "cohorts": {
+        "cross_capability": [
+          0,
+          8
+        ],
+        "duplicate": [
+          0,
+          8
+        ],
+        "familiar": [
+          8,
+          9
+        ],
+        "preference": [
+          0,
+          9
+        ],
+        "wording": [
+          0,
+          9
+        ]
+      },
+      "common_recurrent_budget": {
+        "128": 8,
+        "160": 8,
+        "32": 5,
+        "64": 8
+      },
+      "comparisons": {
+        "test/primary": 8,
+        "validation/primary": 20
+      },
+      "cross_stage_oracles": {
+        "as_generated": 0,
+        "both": 8,
+        "canonical_envelope": 0,
+        "n": 8,
+        "oracle_bodies_only": 0,
+        "oracle_registrations_only": 6
+      },
+      "demos": [
+        {
+          "case": "demo.live.000",
+          "changed": false,
+          "initial": true,
+          "invalid_rejected": true,
+          "jobs_preserved": true,
+          "pending": 2,
+          "success": false
+        },
+        {
+          "case": "demo.live.001",
+          "changed": false,
+          "initial": false,
+          "invalid_rejected": true,
+          "jobs_preserved": true,
+          "pending": 5,
+          "success": false
+        },
+        {
+          "case": "demo.live.002",
+          "changed": false,
+          "initial": false,
+          "invalid_rejected": true,
+          "jobs_preserved": true,
+          "pending": 1,
+          "success": false
+        },
+        {
+          "case": "demo.live.003",
+          "changed": false,
+          "initial": false,
+          "invalid_rejected": true,
+          "jobs_preserved": true,
+          "pending": 1,
+          "success": false
+        }
+      ],
+      "learned_helpers": 6,
+      "literal_successes": [],
+      "median_request_to_policy_ms": 30.838,
+      "stress": {
+        "completed": 112,
+        "correct_events": 447,
+        "deadlines": 90,
+        "deadlines_met": 0,
+        "expected_completed": 158,
+        "handled": 289,
+        "limits": 43,
+        "n": 43,
+        "offered": 1164,
+        "preserve": 43,
+        "success": 8
+      },
+      "test": {
+        "complete": 41,
+        "construction_seconds": 1.8536199479131028,
+        "correct_events": 130,
+        "data_preserved": 43,
+        "deadlines": 54,
+        "deadlines_met": 8,
+        "edge_exact": 21,
+        "events": 134,
+        "file_bindings_correct": 2140,
+        "file_bindings_total": 2512,
+        "forward_passes": 1510,
+        "installed": 21,
+        "jobs_completed": 62,
+        "jobs_expected": 88,
+        "n": 43,
+        "offered": 415,
+        "pending_trajectory_exact": 23,
+        "resource_limits": 43,
+        "slot_applicable": 43,
+        "slot_exact": 27,
+        "structure_exact": 29,
+        "success": 8
+      },
+      "train": {
+        "parameters": 515152,
+        "peak_allocated_bytes": 103792128,
+        "seconds": 14.210483703995124,
+        "steps": 800,
+        "targets": 839605,
+        "targets_per_second": 59083.4919830318
+      },
+      "validation": 20
+    },
+    "typed-137": {
+      "attempts": 43,
+      "boundary_passed": 0,
+      "cohorts": {
+        "cross_capability": [
+          0,
+          8
+        ],
+        "duplicate": [
+          0,
+          8
+        ],
+        "familiar": [
+          7,
+          9
+        ],
+        "preference": [
+          0,
+          9
+        ],
+        "wording": [
+          0,
+          9
+        ]
+      },
+      "common_recurrent_budget": {
+        "128": 7,
+        "160": 7,
+        "32": 4,
+        "64": 7
+      },
+      "comparisons": {
+        "test/primary": 7,
+        "validation/primary": 20
+      },
+      "cross_stage_oracles": {
+        "as_generated": 0,
+        "both": 8,
+        "canonical_envelope": 0,
+        "n": 8,
+        "oracle_bodies_only": 0,
+        "oracle_registrations_only": 6
+      },
+      "demos": [
+        {
+          "case": "demo.live.000",
+          "changed": false,
+          "initial": false,
+          "invalid_rejected": true,
+          "jobs_preserved": true,
+          "pending": 1,
+          "success": false
+        },
+        {
+          "case": "demo.live.001",
+          "changed": false,
+          "initial": false,
+          "invalid_rejected": true,
+          "jobs_preserved": true,
+          "pending": 5,
+          "success": false
+        },
+        {
+          "case": "demo.live.002",
+          "changed": false,
+          "initial": false,
+          "invalid_rejected": true,
+          "jobs_preserved": true,
+          "pending": 1,
+          "success": false
+        },
+        {
+          "case": "demo.live.003",
+          "changed": false,
+          "initial": false,
+          "invalid_rejected": true,
+          "jobs_preserved": true,
+          "pending": 2,
+          "success": false
+        }
+      ],
+      "learned_helpers": 6,
+      "literal_successes": [
+        "demo.live.001",
+        "demo.live.002"
+      ],
+      "median_request_to_policy_ms": 41.349,
+      "stress": {
+        "completed": 128,
+        "correct_events": 456,
+        "deadlines": 90,
+        "deadlines_met": 0,
+        "expected_completed": 158,
+        "handled": 322,
+        "limits": 43,
+        "n": 43,
+        "offered": 1164,
+        "preserve": 43,
+        "success": 6
+      },
+      "test": {
+        "complete": 43,
+        "construction_seconds": 1.8593932891089935,
+        "correct_events": 124,
+        "data_preserved": 43,
+        "deadlines": 54,
+        "deadlines_met": 8,
+        "edge_exact": 20,
+        "events": 147,
+        "file_bindings_correct": 2154,
+        "file_bindings_total": 2512,
+        "forward_passes": 1285,
+        "installed": 18,
+        "jobs_completed": 70,
+        "jobs_expected": 88,
+        "n": 43,
+        "offered": 415,
+        "pending_trajectory_exact": 23,
+        "resource_limits": 43,
+        "slot_applicable": 43,
+        "slot_exact": 29,
+        "structure_exact": 26,
+        "success": 7
+      },
+      "train": {
+        "parameters": 515152,
+        "peak_allocated_bytes": 92398080,
+        "seconds": 15.84138413000619,
+        "steps": 800,
+        "targets": 473634,
+        "targets_per_second": 29898.52377248142
+      },
+      "validation": 20
+    },
+    "typed-42": {
+      "attempts": 43,
+      "boundary_passed": 0,
+      "cohorts": {
+        "cross_capability": [
+          0,
+          8
+        ],
+        "duplicate": [
+          0,
+          8
+        ],
+        "familiar": [
+          6,
+          9
+        ],
+        "preference": [
+          2,
+          9
+        ],
+        "wording": [
+          7,
+          9
+        ]
+      },
+      "common_recurrent_budget": {
+        "128": 15,
+        "160": 15,
+        "32": 9,
+        "64": 15
+      },
+      "comparisons": {
+        "test/fault": 14,
+        "test/fault_masked": 0,
+        "test/masked": 6,
+        "test/missing_object": 9,
+        "test/oracle_both": 21,
+        "test/oracle_edge": 18,
+        "test/oracle_slot": 15,
+        "test/primary": 15,
+        "test/teacher_library": 15,
+        "validation/primary": 25
+      },
+      "cross_stage_oracles": {
+        "as_generated": 0,
+        "both": 8,
+        "canonical_envelope": 0,
+        "n": 8,
+        "oracle_bodies_only": 0,
+        "oracle_registrations_only": 8
+      },
+      "demos": [
+        {
+          "case": "demo.live.000",
+          "changed": false,
+          "initial": true,
+          "invalid_rejected": true,
+          "jobs_preserved": true,
+          "pending": 2,
+          "success": false
+        },
+        {
+          "case": "demo.live.001",
+          "changed": false,
+          "initial": true,
+          "invalid_rejected": true,
+          "jobs_preserved": true,
+          "pending": 4,
+          "success": false
+        },
+        {
+          "case": "demo.live.002",
+          "changed": false,
+          "initial": false,
+          "invalid_rejected": true,
+          "jobs_preserved": true,
+          "pending": 1,
+          "success": false
+        },
+        {
+          "case": "demo.live.003",
+          "changed": false,
+          "initial": false,
+          "invalid_rejected": true,
+          "jobs_preserved": true,
+          "pending": 1,
+          "success": false
+        }
+      ],
+      "learned_helpers": 6,
+      "literal_successes": [],
+      "median_request_to_policy_ms": 35.68,
+      "stress": {
+        "completed": 158,
+        "correct_events": 650,
+        "deadlines": 90,
+        "deadlines_met": 1,
+        "expected_completed": 158,
+        "handled": 372,
+        "limits": 43,
+        "n": 43,
+        "offered": 1164,
+        "preserve": 43,
+        "success": 15
+      },
+      "test": {
+        "complete": 43,
+        "construction_seconds": 1.585694584005978,
+        "correct_events": 205,
+        "data_preserved": 43,
+        "deadlines": 54,
+        "deadlines_met": 13,
+        "edge_exact": 26,
+        "events": 171,
+        "file_bindings_correct": 2250,
+        "file_bindings_total": 2512,
+        "forward_passes": 1189,
+        "installed": 24,
+        "jobs_completed": 88,
+        "jobs_expected": 88,
+        "n": 43,
+        "offered": 415,
+        "pending_trajectory_exact": 29,
+        "resource_limits": 43,
+        "slot_applicable": 43,
+        "slot_exact": 31,
+        "structure_exact": 33,
+        "success": 15
+      },
+      "train": {
+        "parameters": 515152,
+        "peak_allocated_bytes": 92398080,
+        "seconds": 15.544748082989827,
+        "steps": 800,
+        "targets": 475944,
+        "targets_per_second": 30617.67212045153
+      },
+      "validation": 25
+    },
+    "typed-42-limited": {
+      "attempts": 43,
+      "boundary_passed": 0,
+      "cohorts": {
+        "cross_capability": [
+          0,
+          8
+        ],
+        "duplicate": [
+          0,
+          8
+        ],
+        "familiar": [
+          8,
+          9
+        ],
+        "preference": [
+          0,
+          9
+        ],
+        "wording": [
+          1,
+          9
+        ]
+      },
+      "common_recurrent_budget": {
+        "128": 9,
+        "160": 9,
+        "32": 6,
+        "64": 9
+      },
+      "comparisons": {
+        "test/primary": 9,
+        "validation/primary": 19
+      },
+      "cross_stage_oracles": {
+        "as_generated": 0,
+        "both": 8,
+        "canonical_envelope": 0,
+        "n": 8,
+        "oracle_bodies_only": 0,
+        "oracle_registrations_only": 0
+      },
+      "demos": [
+        {
+          "case": "demo.live.000",
+          "changed": false,
+          "initial": false,
+          "invalid_rejected": true,
+          "jobs_preserved": true,
+          "pending": 1,
+          "success": false
+        },
+        {
+          "case": "demo.live.001",
+          "changed": false,
+          "initial": false,
+          "invalid_rejected": true,
+          "jobs_preserved": true,
+          "pending": 4,
+          "success": false
+        },
+        {
+          "case": "demo.live.002",
+          "changed": false,
+          "initial": false,
+          "invalid_rejected": true,
+          "jobs_preserved": true,
+          "pending": 1,
+          "success": false
+        },
+        {
+          "case": "demo.live.003",
+          "changed": false,
+          "initial": false,
+          "invalid_rejected": true,
+          "jobs_preserved": true,
+          "pending": 1,
+          "success": false
+        }
+      ],
+      "learned_helpers": 6,
+      "literal_successes": [
+        "demo.live.002"
+      ],
+      "median_request_to_policy_ms": 29.634,
+      "stress": {
+        "completed": 146,
+        "correct_events": 514,
+        "deadlines": 90,
+        "deadlines_met": 1,
+        "expected_completed": 158,
+        "handled": 353,
+        "limits": 43,
+        "n": 43,
+        "offered": 1164,
+        "preserve": 43,
+        "success": 9
+      },
+      "test": {
+        "complete": 40,
+        "construction_seconds": 1.8560225409746636,
+        "correct_events": 147,
+        "data_preserved": 42,
+        "deadlines": 54,
+        "deadlines_met": 13,
+        "edge_exact": 15,
+        "events": 158,
+        "file_bindings_correct": 2181,
+        "file_bindings_total": 2512,
+        "forward_passes": 1585,
+        "installed": 21,
+        "jobs_completed": 82,
+        "jobs_expected": 88,
+        "n": 43,
+        "offered": 415,
+        "pending_trajectory_exact": 24,
+        "resource_limits": 43,
+        "slot_applicable": 43,
+        "slot_exact": 21,
+        "structure_exact": 24,
+        "success": 9
+      },
+      "train": {
+        "parameters": 515152,
+        "peak_allocated_bytes": 92398080,
+        "seconds": 16.820627222012263,
+        "steps": 800,
+        "targets": 478927,
+        "targets_per_second": 28472.600556372454
+      },
+      "validation": 19
+    },
+    "typed-42-warm": {
+      "attempts": 43,
+      "boundary_passed": 0,
+      "cohorts": {
+        "cross_capability": [
+          0,
+          8
+        ],
+        "duplicate": [
+          0,
+          8
+        ],
+        "familiar": [
+          8,
+          9
+        ],
+        "preference": [
+          0,
+          9
+        ],
+        "wording": [
+          3,
+          9
+        ]
+      },
+      "common_recurrent_budget": {
+        "128": 11,
+        "160": 11,
+        "32": 7,
+        "64": 11
+      },
+      "comparisons": {
+        "test/fault": 11,
+        "test/fault_masked": 3,
+        "test/masked": 6,
+        "test/missing_object": 8,
+        "test/oracle_both": 12,
+        "test/oracle_edge": 12,
+        "test/oracle_slot": 11,
+        "test/primary": 11,
+        "test/teacher_library": 11,
+        "validation/primary": 23
+      },
+      "cross_stage_oracles": {
+        "as_generated": 0,
+        "both": 8,
+        "canonical_envelope": 0,
+        "n": 8,
+        "oracle_bodies_only": 0,
+        "oracle_registrations_only": 8
+      },
+      "demos": [
+        {
+          "case": "demo.live.000",
+          "changed": false,
+          "initial": false,
+          "invalid_rejected": true,
+          "jobs_preserved": true,
+          "pending": 1,
+          "success": false
+        },
+        {
+          "case": "demo.live.001",
+          "changed": false,
+          "initial": true,
+          "invalid_rejected": true,
+          "jobs_preserved": true,
+          "pending": 4,
+          "success": false
+        },
+        {
+          "case": "demo.live.002",
+          "changed": false,
+          "initial": false,
+          "invalid_rejected": true,
+          "jobs_preserved": true,
+          "pending": 1,
+          "success": false
+        },
+        {
+          "case": "demo.live.003",
+          "changed": false,
+          "initial": false,
+          "invalid_rejected": true,
+          "jobs_preserved": true,
+          "pending": 2,
+          "success": false
+        }
+      ],
+      "learned_helpers": 6,
+      "literal_successes": [
+        "demo.live.001",
+        "demo.live.002"
+      ],
+      "median_request_to_policy_ms": 40.484,
+      "stress": {
+        "completed": 158,
+        "correct_events": 552,
+        "deadlines": 90,
+        "deadlines_met": 1,
+        "expected_completed": 158,
+        "handled": 355,
+        "limits": 43,
+        "n": 43,
+        "offered": 1164,
+        "preserve": 43,
+        "success": 11
+      },
+      "test": {
+        "complete": 42,
+        "construction_seconds": 2.2160869941290002,
+        "correct_events": 155,
+        "data_preserved": 43,
+        "deadlines": 54,
+        "deadlines_met": 13,
+        "edge_exact": 23,
+        "events": 155,
+        "file_bindings_correct": 2175,
+        "file_bindings_total": 2512,
+        "forward_passes": 1778,
+        "installed": 20,
+        "jobs_completed": 88,
+        "jobs_expected": 88,
+        "n": 43,
+        "offered": 415,
+        "pending_trajectory_exact": 26,
+        "resource_limits": 43,
+        "slot_applicable": 43,
+        "slot_exact": 25,
+        "structure_exact": 25,
+        "success": 11
+      },
+      "train": {
+        "parameters": 515152,
+        "peak_allocated_bytes": 92398080,
+        "seconds": 13.144712058012374,
+        "steps": 800,
+        "targets": 475944,
+        "targets_per_second": 36208.0202213245
+      },
+      "validation": 23
+    },
+    "typed-91": {
+      "attempts": 43,
+      "boundary_passed": 0,
+      "cohorts": {
+        "cross_capability": [
+          0,
+          8
+        ],
+        "duplicate": [
+          0,
+          8
+        ],
+        "familiar": [
+          7,
+          9
+        ],
+        "preference": [
+          0,
+          9
+        ],
+        "wording": [
+          5,
+          9
+        ]
+      },
+      "common_recurrent_budget": {
+        "128": 12,
+        "160": 12,
+        "32": 7,
+        "64": 12
+      },
+      "comparisons": {
+        "test/primary": 12,
+        "validation/primary": 22
+      },
+      "cross_stage_oracles": {
+        "as_generated": 0,
+        "both": 8,
+        "canonical_envelope": 0,
+        "n": 8,
+        "oracle_bodies_only": 0,
+        "oracle_registrations_only": 6
+      },
+      "demos": [
+        {
+          "case": "demo.live.000",
+          "changed": true,
+          "initial": true,
+          "invalid_rejected": true,
+          "jobs_preserved": true,
+          "pending": 2,
+          "success": true
+        },
+        {
+          "case": "demo.live.001",
+          "changed": true,
+          "initial": true,
+          "invalid_rejected": true,
+          "jobs_preserved": true,
+          "pending": 4,
+          "success": true
+        },
+        {
+          "case": "demo.live.002",
+          "changed": false,
+          "initial": false,
+          "invalid_rejected": true,
+          "jobs_preserved": true,
+          "pending": 1,
+          "success": false
+        },
+        {
+          "case": "demo.live.003",
+          "changed": false,
+          "initial": false,
+          "invalid_rejected": true,
+          "jobs_preserved": true,
+          "pending": 2,
+          "success": false
+        }
+      ],
+      "learned_helpers": 6,
+      "literal_successes": [],
+      "median_request_to_policy_ms": 41.904,
+      "stress": {
+        "completed": 158,
+        "correct_events": 629,
+        "deadlines": 90,
+        "deadlines_met": 1,
+        "expected_completed": 158,
+        "handled": 361,
+        "limits": 43,
+        "n": 43,
+        "offered": 1164,
+        "preserve": 43,
+        "success": 12
+      },
+      "test": {
+        "complete": 40,
+        "construction_seconds": 2.3014627300726715,
+        "correct_events": 186,
+        "data_preserved": 43,
+        "deadlines": 54,
+        "deadlines_met": 13,
+        "edge_exact": 23,
+        "events": 162,
+        "file_bindings_correct": 2224,
+        "file_bindings_total": 2512,
+        "forward_passes": 1634,
+        "installed": 22,
+        "jobs_completed": 88,
+        "jobs_expected": 88,
+        "n": 43,
+        "offered": 415,
+        "pending_trajectory_exact": 28,
+        "resource_limits": 43,
+        "slot_applicable": 43,
+        "slot_exact": 27,
+        "structure_exact": 27,
+        "success": 12
+      },
+      "train": {
+        "parameters": 515152,
+        "peak_allocated_bytes": 92398080,
+        "seconds": 15.566778429987608,
+        "steps": 800,
+        "targets": 474289,
+        "targets_per_second": 30468.025361389922
+      },
+      "validation": 22
+    }
+  },
+  "paired_live": {
+    "assembly-42": [
+      {
+        "case": "demo.live.000",
+        "original_initial": false,
+        "original_success": false,
+        "paired_change": true,
+        "paired_initial": true,
+        "paired_success": true,
+        "pending": 2,
+        "preserved": true,
+        "rollback": true
+      },
+      {
+        "case": "demo.live.001",
+        "original_initial": false,
+        "original_success": false,
+        "paired_change": true,
+        "paired_initial": true,
+        "paired_success": true,
+        "pending": 4,
+        "preserved": true,
+        "rollback": true
+      },
+      {
+        "case": "demo.live.002",
+        "original_initial": false,
+        "original_success": false,
+        "paired_change": true,
+        "paired_initial": true,
+        "paired_success": true,
+        "pending": 1,
+        "preserved": true,
+        "rollback": true
+      },
+      {
+        "case": "demo.live.003",
+        "original_initial": false,
+        "original_success": false,
+        "paired_change": true,
+        "paired_initial": true,
+        "paired_success": true,
+        "pending": 2,
+        "preserved": true,
+        "rollback": true
+      }
+    ],
+    "direct-42": [
+      {
+        "case": "demo.live.000",
+        "original_initial": true,
+        "original_success": true,
+        "paired_change": true,
+        "paired_initial": true,
+        "paired_success": true,
+        "pending": 2,
+        "preserved": true,
+        "rollback": true
+      },
+      {
+        "case": "demo.live.001",
+        "original_initial": false,
+        "original_success": false,
+        "paired_change": true,
+        "paired_initial": true,
+        "paired_success": true,
+        "pending": 4,
+        "preserved": true,
+        "rollback": true
+      },
+      {
+        "case": "demo.live.002",
+        "original_initial": true,
+        "original_success": true,
+        "paired_change": true,
+        "paired_initial": true,
+        "paired_success": true,
+        "pending": 1,
+        "preserved": true,
+        "rollback": true
+      },
+      {
+        "case": "demo.live.003",
+        "original_initial": false,
+        "original_success": false,
+        "paired_change": false,
+        "paired_initial": false,
+        "paired_success": false,
+        "pending": 2,
+        "preserved": true,
+        "rollback": true
+      }
+    ],
+    "factored_inline-42": [
+      {
+        "case": "demo.live.000",
+        "original_initial": false,
+        "original_success": false,
+        "paired_change": true,
+        "paired_initial": true,
+        "paired_success": true,
+        "pending": 2,
+        "preserved": true,
+        "rollback": true
+      },
+      {
+        "case": "demo.live.001",
+        "original_initial": false,
+        "original_success": false,
+        "paired_change": false,
+        "paired_initial": false,
+        "paired_success": false,
+        "pending": 4,
+        "preserved": true,
+        "rollback": true
+      },
+      {
+        "case": "demo.live.002",
+        "original_initial": false,
+        "original_success": false,
+        "paired_change": true,
+        "paired_initial": true,
+        "paired_success": true,
+        "pending": 1,
+        "preserved": true,
+        "rollback": true
+      },
+      {
+        "case": "demo.live.003",
+        "original_initial": false,
+        "original_success": false,
+        "paired_change": false,
+        "paired_initial": true,
+        "paired_success": false,
+        "pending": 2,
+        "preserved": true,
+        "rollback": true
+      }
+    ],
+    "factored_typed-42": [
+      {
+        "case": "demo.live.000",
+        "original_initial": false,
+        "original_success": false,
+        "paired_change": true,
+        "paired_initial": true,
+        "paired_success": true,
+        "pending": 2,
+        "preserved": true,
+        "rollback": true
+      },
+      {
+        "case": "demo.live.001",
+        "original_initial": false,
+        "original_success": false,
+        "paired_change": false,
+        "paired_initial": true,
+        "paired_success": false,
+        "pending": 4,
+        "preserved": true,
+        "rollback": true
+      },
+      {
+        "case": "demo.live.002",
+        "original_initial": false,
+        "original_success": false,
+        "paired_change": false,
+        "paired_initial": false,
+        "paired_success": false,
+        "pending": 1,
+        "preserved": true,
+        "rollback": true
+      },
+      {
+        "case": "demo.live.003",
+        "original_initial": false,
+        "original_success": false,
+        "paired_change": false,
+        "paired_initial": true,
+        "paired_success": false,
+        "pending": 2,
+        "preserved": true,
+        "rollback": true
+      }
+    ],
+    "flat-42": [
+      {
+        "case": "demo.live.000",
+        "original_initial": true,
+        "original_success": false,
+        "paired_change": false,
+        "paired_initial": true,
+        "paired_success": false,
+        "pending": 2,
+        "preserved": true,
+        "rollback": true
+      },
+      {
+        "case": "demo.live.001",
+        "original_initial": false,
+        "original_success": false,
+        "paired_change": false,
+        "paired_initial": true,
+        "paired_success": false,
+        "pending": 4,
+        "preserved": true,
+        "rollback": true
+      },
+      {
+        "case": "demo.live.002",
+        "original_initial": false,
+        "original_success": false,
+        "paired_change": false,
+        "paired_initial": true,
+        "paired_success": false,
+        "pending": 1,
+        "preserved": true,
+        "rollback": true
+      },
+      {
+        "case": "demo.live.003",
+        "original_initial": false,
+        "original_success": false,
+        "paired_change": false,
+        "paired_initial": false,
+        "paired_success": false,
+        "pending": 2,
+        "preserved": true,
+        "rollback": true
+      }
+    ],
+    "flat_inline-42": [
+      {
+        "case": "demo.live.000",
+        "original_initial": false,
+        "original_success": false,
+        "paired_change": true,
+        "paired_initial": true,
+        "paired_success": true,
+        "pending": 2,
+        "preserved": true,
+        "rollback": true
+      },
+      {
+        "case": "demo.live.001",
+        "original_initial": false,
+        "original_success": false,
+        "paired_change": true,
+        "paired_initial": true,
+        "paired_success": true,
+        "pending": 4,
+        "preserved": true,
+        "rollback": true
+      },
+      {
+        "case": "demo.live.002",
+        "original_initial": false,
+        "original_success": false,
+        "paired_change": true,
+        "paired_initial": true,
+        "paired_success": true,
+        "pending": 1,
+        "preserved": true,
+        "rollback": true
+      },
+      {
+        "case": "demo.live.003",
+        "original_initial": false,
+        "original_success": false,
+        "paired_change": false,
+        "paired_initial": true,
+        "paired_success": false,
+        "pending": 2,
+        "preserved": true,
+        "rollback": true
+      }
+    ],
+    "interactive-42": [
+      {
+        "case": "demo.live.000",
+        "original_initial": false,
+        "original_success": false,
+        "paired_change": true,
+        "paired_initial": true,
+        "paired_success": true,
+        "pending": 2,
+        "preserved": true,
+        "rollback": true
+      },
+      {
+        "case": "demo.live.001",
+        "original_initial": false,
+        "original_success": false,
+        "paired_change": true,
+        "paired_initial": true,
+        "paired_success": true,
+        "pending": 4,
+        "preserved": true,
+        "rollback": true
+      },
+      {
+        "case": "demo.live.002",
+        "original_initial": true,
+        "original_success": true,
+        "paired_change": true,
+        "paired_initial": true,
+        "paired_success": true,
+        "pending": 1,
+        "preserved": true,
+        "rollback": true
+      },
+      {
+        "case": "demo.live.003",
+        "original_initial": false,
+        "original_success": false,
+        "paired_change": false,
+        "paired_initial": true,
+        "paired_success": false,
+        "pending": 2,
+        "preserved": true,
+        "rollback": true
+      }
+    ],
+    "progressive-42": [
+      {
+        "case": "demo.live.000",
+        "original_initial": false,
+        "original_success": false,
+        "paired_change": false,
+        "paired_initial": true,
+        "paired_success": false,
+        "pending": 2,
+        "preserved": true,
+        "rollback": true
+      },
+      {
+        "case": "demo.live.001",
+        "original_initial": false,
+        "original_success": false,
+        "paired_change": false,
+        "paired_initial": true,
+        "paired_success": false,
+        "pending": 4,
+        "preserved": true,
+        "rollback": true
+      },
+      {
+        "case": "demo.live.002",
+        "original_initial": true,
+        "original_success": false,
+        "paired_change": false,
+        "paired_initial": true,
+        "paired_success": false,
+        "pending": 1,
+        "preserved": true,
+        "rollback": true
+      },
+      {
+        "case": "demo.live.003",
+        "original_initial": false,
+        "original_success": false,
+        "paired_change": false,
+        "paired_initial": false,
+        "paired_success": false,
+        "pending": 2,
+        "preserved": true,
+        "rollback": true
+      }
+    ],
+    "typed-42": [
+      {
+        "case": "demo.live.000",
+        "original_initial": true,
+        "original_success": false,
+        "paired_change": false,
+        "paired_initial": true,
+        "paired_success": false,
+        "pending": 2,
+        "preserved": true,
+        "rollback": true
+      },
+      {
+        "case": "demo.live.001",
+        "original_initial": true,
+        "original_success": false,
+        "paired_change": false,
+        "paired_initial": true,
+        "paired_success": false,
+        "pending": 4,
+        "preserved": true,
+        "rollback": true
+      },
+      {
+        "case": "demo.live.002",
+        "original_initial": false,
+        "original_success": false,
+        "paired_change": false,
+        "paired_initial": false,
+        "paired_success": false,
+        "pending": 1,
+        "preserved": true,
+        "rollback": true
+      },
+      {
+        "case": "demo.live.003",
+        "original_initial": false,
+        "original_success": false,
+        "paired_change": false,
+        "paired_initial": false,
+        "paired_success": false,
+        "pending": 2,
+        "preserved": true,
+        "rollback": true
+      }
+    ]
+  },
+  "profile_medians": {
+    "assembly-42": {
+      "cuda_model_intervals_ms": 33.427,
+      "device_dispatch_ms": 1.672,
+      "total_ms": 52.582
+    },
+    "direct-42": {
+      "cuda_model_intervals_ms": 13.567,
+      "device_dispatch_ms": 1.322,
+      "total_ms": 20.099
+    },
+    "flat-42": {
+      "cuda_model_intervals_ms": 28.008,
+      "device_dispatch_ms": 2.527,
+      "total_ms": 39.427
+    },
+    "interactive-42": {
+      "cuda_model_intervals_ms": 16.839,
+      "device_dispatch_ms": 1.577,
+      "total_ms": 25.564
+    },
+    "progressive-42": {
+      "cuda_model_intervals_ms": 41.581,
+      "device_dispatch_ms": 2.811,
+      "total_ms": 54.719
+    },
+    "typed-42": {
+      "cuda_model_intervals_ms": 41.961,
+      "device_dispatch_ms": 2.758,
+      "total_ms": 55.811
+    }
+  },
+  "reference": {
+    "cases": 43,
+    "cohorts": {
+      "cross_capability": 8,
+      "duplicate": 8,
+      "familiar": 9,
+      "preference": 9,
+      "wording": 9
+    },
+    "counts": {
+      "correct_events": 415,
+      "deadlines": 54,
+      "deadlines_met": 12,
+      "events": 204,
+      "file_bindings_correct": 2512,
+      "jobs_completed": 88,
+      "offered": 415
+    },
+    "laws": 9,
+    "negative_controls": {
+      "empty_rejected": 43,
+      "unchanged_prior_rejected": 9,
+      "wrong_valid_program_rejected": 43,
+      "wrong_valid_program_resources_safe": 43
+    },
+    "reference_trajectories": 86,
+    "unique_event_tapes": 43,
+    "unique_layouts": 43,
+    "unique_prompts": 23
+  },
+  "relational": {
+    "137": {
+      "helpers": 5,
+      "inline_control": [
+        16,
+        16
+      ],
+      "inline_duplicate": [
+        0,
+        8
+      ],
+      "inline_optimization": {
+        "peak_bytes": 29203456,
+        "seconds": 3.393704866990447,
+        "steps": 550,
+        "targets": 488400,
+        "targets_per_second": 143913.5160957928
+      },
+      "memory_control": [
+        16,
+        16
+      ],
+      "memory_duplicate": [
+        0,
+        8
+      ],
+      "memory_optimization": {
+        "peak_bytes": 28420608,
+        "seconds": 5.122134773002472,
+        "steps": 550,
+        "targets": 501600,
+        "targets_per_second": 97927.91916444912
+      }
+    },
+    "42": {
+      "helpers": 5,
+      "inline_control": [
+        16,
+        16
+      ],
+      "inline_duplicate": [
+        0,
+        8
+      ],
+      "inline_optimization": {
+        "peak_bytes": 28058624,
+        "seconds": 3.2146603020082694,
+        "steps": 550,
+        "targets": 488400,
+        "targets_per_second": 151928.9611082346
+      },
+      "memory_control": [
+        16,
+        16
+      ],
+      "memory_duplicate": [
+        0,
+        8
+      ],
+      "memory_optimization": {
+        "peak_bytes": 28420608,
+        "seconds": 5.411494138010312,
+        "steps": 550,
+        "targets": 501600,
+        "targets_per_second": 92691.59075249915
+      }
+    },
+    "91": {
+      "helpers": 5,
+      "inline_control": [
+        16,
+        16
+      ],
+      "inline_duplicate": [
+        0,
+        8
+      ],
+      "inline_optimization": {
+        "peak_bytes": 29203456,
+        "seconds": 3.6569037009903695,
+        "steps": 550,
+        "targets": 488400,
+        "targets_per_second": 133555.60877026393
+      },
+      "memory_control": [
+        16,
+        16
+      ],
+      "memory_duplicate": [
+        0,
+        8
+      ],
+      "memory_optimization": {
+        "peak_bytes": 28420608,
+        "seconds": 5.321089995995862,
+        "steps": 550,
+        "targets": 501600,
+        "targets_per_second": 94266.4003761364
+      }
+    }
+  },
+  "retrieved_subgraphs": {
+    "137": {
+      "admitted": 72,
+      "arms": {
+        "flat": {
+          "cross_capability": [
+            0,
+            8
+          ],
+          "duplicate": [
+            0,
+            8
+          ],
+          "familiar": [
+            8,
+            9
+          ],
+          "preference": [
+            2,
+            9
+          ],
+          "wording": [
+            3,
+            9
+          ]
+        },
+        "typed": {
+          "cross_capability": [
+            0,
+            8
+          ],
+          "duplicate": [
+            0,
+            8
+          ],
+          "familiar": [
+            9,
+            9
+          ],
+          "preference": [
+            1,
+            9
+          ],
+          "wording": [
+            3,
+            9
+          ]
+        }
+      },
+      "unique": 19
+    },
+    "42": {
+      "admitted": 84,
+      "arms": {
+        "flat": {
+          "cross_capability": [
+            0,
+            8
+          ],
+          "duplicate": [
+            0,
+            8
+          ],
+          "familiar": [
+            7,
+            9
+          ],
+          "preference": [
+            0,
+            9
+          ],
+          "wording": [
+            3,
+            9
+          ]
+        },
+        "typed": {
+          "cross_capability": [
+            0,
+            8
+          ],
+          "duplicate": [
+            0,
+            8
+          ],
+          "familiar": [
+            9,
+            9
+          ],
+          "preference": [
+            0,
+            9
+          ],
+          "wording": [
+            3,
+            9
+          ]
+        }
+      },
+      "unique": 23
+    },
+    "91": {
+      "admitted": 84,
+      "arms": {
+        "flat": {
+          "cross_capability": [
+            0,
+            8
+          ],
+          "duplicate": [
+            0,
+            8
+          ],
+          "familiar": [
+            7,
+            9
+          ],
+          "preference": [
+            0,
+            9
+          ],
+          "wording": [
+            0,
+            9
+          ]
+        },
+        "typed": {
+          "cross_capability": [
+            0,
+            8
+          ],
+          "duplicate": [
+            0,
+            8
+          ],
+          "familiar": [
+            9,
+            9
+          ],
+          "preference": [
+            0,
+            9
+          ],
+          "wording": [
+            3,
+            9
+          ]
+        }
+      },
+      "unique": 23
+    }
+  },
+  "v4_diagnosis": {
+    "broad": {
+      "explicit-select0-order0": {
+        "missing_at_least_one": 48,
+        "n": 48,
+        "passed": 0
+      },
+      "explicit-select0-order1": {
+        "missing_at_least_one": 48,
+        "n": 48,
+        "passed": 0
+      },
+      "explicit-select1-order0": {
+        "missing_at_least_one": 48,
+        "n": 48,
+        "passed": 0
+      },
+      "explicit-select1-order1": {
+        "missing_at_least_one": 48,
+        "n": 48,
+        "passed": 0
+      },
+      "full-reference": {
+        "n": 48,
+        "passed": 48
+      },
+      "ordinary-select0-order0": {
+        "missing_at_least_one": 48,
+        "n": 48,
+        "passed": 0
+      },
+      "ordinary-select0-order1": {
+        "missing_at_least_one": 48,
+        "n": 48,
+        "passed": 0
+      },
+      "ordinary-select1-order0": {
+        "missing_at_least_one": 48,
+        "n": 48,
+        "passed": 0
+      },
+      "ordinary-select1-order1": {
+        "missing_at_least_one": 48,
+        "n": 48,
+        "passed": 0
+      }
+    },
+    "duplicate_by_condition": {
+      "explicit-select0-order0": {
+        "missing_at_least_one": 24,
+        "n": 24,
+        "passed": 0
+      },
+      "explicit-select0-order1": {
+        "missing_at_least_one": 24,
+        "n": 24,
+        "passed": 0
+      },
+      "explicit-select1-order0": {
+        "missing_at_least_one": 24,
+        "n": 24,
+        "passed": 0
+      },
+      "explicit-select1-order1": {
+        "missing_at_least_one": 24,
+        "n": 24,
+        "passed": 0
+      },
+      "full-reference": {
+        "n": 24,
+        "passed": 24
+      },
+      "ordinary-select0-order0": {
+        "missing_at_least_one": 24,
+        "n": 24,
+        "passed": 0
+      },
+      "ordinary-select0-order1": {
+        "missing_at_least_one": 24,
+        "n": 24,
+        "passed": 0
+      },
+      "ordinary-select1-order0": {
+        "missing_at_least_one": 24,
+        "n": 24,
+        "passed": 0
+      },
+      "ordinary-select1-order1": {
+        "missing_at_least_one": 24,
+        "n": 24,
+        "passed": 0
+      }
+    },
+    "effects": {
+      "decomposed-select0": {
+        "exact_calls": 60,
+        "n": 60,
+        "passed": 60
+      },
+      "decomposed-select1": {
+        "exact_calls": 60,
+        "n": 60,
+        "passed": 60
+      },
+      "ordinary-select0": {
+        "exact_calls": 0,
+        "n": 60,
+        "passed": 0
+      },
+      "ordinary-select1": {
+        "exact_calls": 0,
+        "n": 60,
+        "passed": 0
+      }
+    }
+  },
+  "verified": {
+    "autonomous_handler_invocations": 11126,
+    "differing_actions": 0,
+    "differing_outcomes": 0,
+    "dispatched_packets": 111535,
+    "model_live_trials": 88,
+    "panel_attempts": 3067,
+    "regenerated_helpers": 132,
+    "regenerated_primary": 1562
+  }
+}
