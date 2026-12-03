@@ -1,0 +1,1 @@
+{"name":"reflex-native-modality-v5","image":"runpod/pytorch:1.0.2-cu1281-torch280-ubuntu2404","disk":25,"cloud":"SECURE","gpu":{"count":1,"id":"NVIDIA A40","minCudaVersion":"12.8"},"mounts":{"persistent":{"path":"/workspace","size":10}},"ports":["22/tcp"],"startSsh":true,"startJupyter":false}
