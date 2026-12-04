@@ -1,0 +1,15 @@
+{
+  "title":"Retrospective independent maximum request rescued by the guest's optional review",
+  "steps":[
+    {"send":"/inspect","expect":["STATE 0 0 0 0 0"]},
+    {"send":"/review 1","expect":["REVIEW 1"]},
+    {"send":"Keep whichever input has the greater value.","expect":["GENERATE 0 16 16","QUESTION 0 4 -16 -5 9 0 0"]},
+    {"send":"/answer 4","expect":["REVIEW_PROBE 1","QUESTION 1 -3 5 11 -7 0 0"],"forbid":["READY "]},
+    {"send":"/answer 5","expect":["GENERATE 1 2 32 1 1 8","READY 16 2 18 2"]},
+    {"send":"/confirm","expect":["INSTALL 0 1 16 2"]},
+    {"send":"/run -5 7","expect":["RESULT 0 0 1 7 "]},
+    {"send":"/run 7 -5","expect":["RESULT 0 0 1 7 "]},
+    {"send":"/run -8 -2","expect":["RESULT 0 0 1 -2 "]},
+    {"send":"Keep whichever input has the greater value.","expect":["REUSE 0 1"],"forbid":["GENERATE "]}
+  ]
+}

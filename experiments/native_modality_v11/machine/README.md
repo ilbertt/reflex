@@ -25,6 +25,7 @@ An overflow at either step is a typed outcome. Answer with `/answer 12`, for exa
 | `/replace REQUEST` | Open an edit with a fresh constraint set. This allows changing the task while keeping the prior executable and data until confirmation. Ordinary new requests on the same slot retain its saved constraints. |
 | `/cancel`, `/unknown` | Abandon the draft. The latter records an explicit abstention. |
 | `/rollback`, `/revoke` | Restore the previous compatible superseded executable or disable the active one. Rollback rechecks its examples and preserves the latest LAST. |
+| `/review 1` or `/review 0` | Select optional independent confirmation for future drafts. At apparent consensus it asks one fixed extra question if the common three-answer budget permits. It emits `REVIEW_PROBE i` beside `QUESTION`. Boot and reset select the preregistered primary mode. |
 | `/trace 1` | Emit every session search and evidence-filter trial, its numerical input, status/value and measured ticks. `/trace 0` disables the detailed stream. |
 | `/test`, `/reset` | Run inherited protection and workspace conformance, or deliberately clear the in-memory workspace. |
 
@@ -47,7 +48,11 @@ bash "$v/build.sh" /tmp/reflex11-fixture fixture
 python3 -S -m "$pkg.verify" --fixture --image /tmp/reflex11-fixture/reflex-v11-mechanism.elf --out /tmp/fixture-check.json
 ```
 
-The sealed driver reads the fixed sequence in `sealed.json`. Its host process sends prerecorded human inputs, waits for serial output and checks the expected receipts. The disconnected guest generates the executable rows afresh. The first two prompts use unfamiliar turnstile wording for elementary arithmetic. The third is a retrospective replay of successful held request 17.independent, selected after evaluation. Its first 16 hypotheses fail the numerical reply 145. The guest makes a fresh foundation forward, selects revision candidate 16 and installs it at revision 3. Two actual timer expiries update retained state from −14 to −2 and then −12. Repeating the request reuses the confirmed object. On the reference direct boot the complete 21-step dialogue took 14.85 seconds. Run `asciinema play /tmp/standalone.cast` to inspect the transcript.
+The sealed driver reads the fixed sequence in `sealed.json`. Its host process sends prerecorded human inputs, waits for serial output and checks the expected receipts. The disconnected guest generates the executable rows afresh. The first two prompts use unfamiliar turnstile wording for elementary arithmetic. The third is a retrospective replay of successful held request 17.independent, selected after evaluation. The event-product graph was absent from both training and validation and appeared in two earlier evaluation records. Its first 16 hypotheses fail the numerical reply 145. The guest makes a fresh foundation forward, selects revision candidate 16 and installs it at revision 3. Two actual timer expiries update retained state from −14 to −2 and then −12. Repeating the request reuses the confirmed object. On the reference direct boot the complete 21-step dialogue took 14.45 seconds. Run `asciinema play /tmp/standalone.cast` to inspect the transcript.
+
+A second fixed script, `review.json`, demonstrates the supplementary review mode on held case 02.independent. With the primary mode the single answer 4 had allowed a false installation. The guest now asks its extra question and receives 5. All initial candidates are inconsistent, so a foundation pass constructs a new candidate that returns the larger input. Run the same `sealed` driver with `--script experiments/native_modality_v11/machine/review.json` to reproduce this retrospectively selected example.
+
+A third fixed script, `structural.json`, replays held case 09.lead, whose literal-normalized graph had zero matches in training, validation and earlier evaluation records. The request doubles the previous output and adds the new x. After two examples the guest installs a numerical subtree graft ranked 78 in the edit generator. Subsequent inputs 3, 4 and −1 yield retained outputs 3, 10 and 19. The final two inputs arrive via actual timer interrupts. This example was also selected retrospectively.
 
 ## Prepare a physical bench test
 
@@ -63,14 +68,14 @@ python3 -S -m "$pkg.sealed" --image /tmp/reflex11-uefi.img \
   --firmware-dir /opt/homebrew/share/qemu --out /tmp/sealed-firmware.json
 ```
 
-The emulation command attaches the image as a read-only removable USB drive and makes a disposable copy of the OVMF variable store. It uses no direct kernel loader or network device. Two new raw images compared byte for byte. The reference run reached READY in 8.03 s and completed the same 21-step dialogue in 20.67 s. The direct/firmware ELFs each contain the identical 507,985,804-byte model section. The linked span is 520,278,368 bytes including 7,572,688 bytes of neural scratch. `V11_STORAGE` reports 5,744 bytes each for active records and rollback records, 14,304 for the draft, and 8,576 for the incoming wave. These areas already count toward the linked span.
+The emulation command attaches the image as a read-only removable USB drive and makes a disposable copy of the OVMF variable store. It uses no direct kernel loader or network device. Two new raw images compared byte for byte. The reference run reached READY in 7.31 s and completed the same 21-step dialogue in 20.64 s. The direct/firmware ELFs each contain the identical 507,985,804-byte model section. The linked span is 520,278,368 bytes including 7,572,688 bytes of neural scratch. `V11_STORAGE` reports 5,744 bytes each for active records and rollback records, 14,312 for the draft, and 8,576 for the incoming wave. These areas already count toward the linked span.
 
 | Release object | Bytes | SHA-256 |
 |---|---:|---|
-| Direct neural ELF | 508072444 | `80631e736f66edad88bdffb1932eeae5fe6888a3ce31d737b815f4d7f992c0b1` |
-| Firmware-layout neural ELF | 508072444 | `6c3189ee2b605c2748ea7390b72e147491d3784a945a5c99a31d2d096bccdfff` |
-| Raw GPT/UEFI medium | 544210944 | `07c1887061d6967a62b41bdcebdaf48f9ba4aecff54fed24dc43fd0ff9a188cc` |
-| Zstandard distribution | 448847600 | `5aeb06c6fc6ee19a906b0921c8b5b0c9c5899a7c98ba0f3ade64fc4828e7d98a` |
+| Direct neural ELF | 508072444 | `5042f95c6d98453d291a853d7672f9123cba3d63e9a6262ecaa5bcb9ed47067c` |
+| Firmware-layout neural ELF | 508072444 | `e4c03234e1b29b0d5cd226b31d6b2c466824f24b4b539e8b1b4e02ceac6ab028` |
+| Raw GPT/UEFI medium | 544210944 | `31d31b4c22099ab63f0a1aa6543e68a5d1eaf2888118b5c62451af9497e5049d` |
+| Zstandard distribution | 448847917 | `e1a323c2c98e9f58d478a4f318ad3a253ce88e4d377f35ef4c1e939a318ada10` |
 
 For a separately authorized physical test:
 
@@ -78,5 +83,7 @@ For a separately authorized physical test:
 2. Check for at least 2 GiB installed RAM and a contiguous E820-usable window starting at 0x01000000 spanning the linked guest, plus space for the loader and firmware. Check that the existing firmware policy permits booting this unsigned removable loader. The loader expects a graphics-capable handoff. Runtime I/O uses COM1.
 3. Decompress and hash the regular image first. Boot that exact file through OVMF and retain its serial transcript. Use a dedicated expendable USB medium of at least 1 GiB and identify it by serial number and capacity. The authorized operator writes the whole disk image to the dedicated medium and verifies the written byte range against the raw SHA-256. Keep system disks detached or unselected.
 4. Use the board's one-time UEFI removable-device selection. Capture `REFLEX11 READY`, `/inspect` and `/test`. Compare the numerical candidate, confirmation, result and timer receipts from the sealed dialogue. Record hardware identifiers, firmware policy, RAM map, UART and calibration alongside the complete serial recording. A missing READY localizes failure before interaction. Record the last firmware or UART message before changing a board assumption.
+
+In a separate serialized RAM grid the direct guest passed page inspection at 512 and 768 MiB. Under OVMF the 1,536 MiB configuration did not reach READY within 25 seconds. Both 1,792 and 2,048 MiB reached READY and passed page inspection. These sizes characterize the tested firmware path.
 
 No physical board was available for v11. Secure Boot signing, APIC-only machines, USB-only runtime keyboards, alternate UART addresses and silicon timeouts remain unverified. A single physical boot or a finite set of numerical examples would not prove semantic correctness for other boards or inputs.

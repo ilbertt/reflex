@@ -7,7 +7,7 @@ from .experiment import read,write
 from ..bench.panel import cases
 from .guest import select
 
-def aggregate(out):
+def aggregate(out,replay=False):
     data=read(out/"comparisons.json.gz");stats=Counter();times={};per=[]
     assert len(data)==len(cases())
     for r in data:
@@ -34,10 +34,12 @@ def aggregate(out):
     concise_profiles=[{k:v for k,v in x.items() if k not in ("transcript","first_questions","corrected_questions")} for x in prefs["profiles"]]
     result=dict(n=len(data),totals=dict(stats),timing_seconds={k:dict(n=len(v),median=statistics.median(v),min=min(v),max=max(v))
                      for k,v in times.items()},conditional_user_profiles=dict(id=prefs["id"],profiles=concise_profiles))
-    write(out/"guest-summary.json",result);print(result)
+    if replay:assert read(out/"guest-summary.json")==result
+    else:write(out/"guest-summary.json",result)
+    print(result)
     return result
 
-def splits(out,path):
+def splits(out,path,replay=False):
     raw=read(out/"comparisons.json.gz");split={r["id"]:r for r in read(path)["rows"]}
     groups={}
     for name in raw[0]["arms"]:
@@ -52,11 +54,13 @@ def splits(out,path):
                              wrong_commits=sum(r["arms"][name]["incorrect_commit"] for r in found),
                              abstained=sum(r["arms"][name]["abstained"] for r in found))
         groups[name]=result
-    write(out/"structural-summary.json",groups)
+    if replay:assert read(out/"structural-summary.json")==groups
+    else:write(out/"structural-summary.json",groups)
     print(groups["information_with_revision"])
 
 if __name__=="__main__":
     p=argparse.ArgumentParser(description=__doc__);p.add_argument("--out",type=Path,required=True)
     p.add_argument("--split",type=Path)
-    a=p.parse_args();aggregate(a.out)
-    if a.split:splits(a.out,a.split)
+    p.add_argument("--replay",action="store_true")
+    a=p.parse_args();aggregate(a.out,a.replay)
+    if a.split:splits(a.out,a.split,a.replay)

@@ -1,0 +1,16 @@
+{
+  "title":"Retrospective unseen compound-balance structure, held case 09.lead",
+  "steps":[
+    {"send":"/inspect","expect":["STATE 0 0 0 0 0"]},
+    {"send":"At each update double the saved answer before adding the incoming x.","expect":["GENERATE 0 16 16","QUESTION 0 9 16 5 1 0 0"]},
+    {"send":"/answer 11","expect":["GENERATE 1 4 32","QUESTION 1 1 2 0 0 0 0"]},
+    {"send":"/answer 1","expect":["READY 16 5 78 2"]},
+    {"send":"/confirm","expect":["INSTALL 0 1 16 2"]},
+    {"send":"/run 3 0","expect":["RESULT 0 0 1 3 "]},
+    {"send":"/after 30 4 0","expect":["TIMER 0 1 30"]},
+    {"wait":"EVENT 0 0 1 10 1 0 1"},
+    {"send":"/after 30 -1 0","expect":["TIMER 0 1 30"]},
+    {"wait":"EVENT 0 0 1 19 1 0 1"},
+    {"send":"At each update double the saved answer before adding the incoming x.","expect":["REUSE 0 1"],"forbid":["GENERATE "]}
+  ]
+}

@@ -18,7 +18,7 @@ def semantic_trace(events):
         if event["direction"]=="guest":
             if first in ("EXEC","TOTAL","GEN_TICKS","TRIAL_TICKS","CUMULATIVE_TRIAL_TICKS"):
                 continue
-            if line.startswith("REFLEX11 READY "):
+            if "REFLEX11 READY " in line:
                 line="REFLEX11 READY"
         kept.append((event["direction"],line))
     return kept

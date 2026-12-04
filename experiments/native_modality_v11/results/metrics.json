@@ -1,0 +1,875 @@
+{
+  "audited_parent_sources": {
+    "source_1": 480,
+    "source_2": 479,
+    "source_3": 16,
+    "source_4": 318,
+    "source_5": 328
+  },
+  "base": "becfd6c4a47cf25a58700e7a478788c50eae1ddd",
+  "cache_control": {
+    "confirmed_correct": 15,
+    "confirmed_hits": 23,
+    "confirmed_wrong": 8,
+    "ordinary_correct": 0,
+    "ordinary_hits": 36,
+    "ordinary_wrong": 36,
+    "v10_hierarchy_exact_cache_correct": 0,
+    "v10_hierarchy_exact_cache_hits": 13,
+    "v10_hierarchy_exact_cache_wrong": 13
+  },
+  "changed_dispositions": [
+    "02.independent",
+    "04.independent",
+    "05.independent",
+    "08.independent",
+    "12.independent"
+  ],
+  "comparisons": {
+    "among_initially_uncovered": {
+      "any_correct_after": 9,
+      "expanded": 20,
+      "n": 27,
+      "recovered": 8
+    },
+    "coverage": {
+      "compact1": 0,
+      "compact16": 7,
+      "compact5": 6,
+      "union16": 7,
+      "union32": 11,
+      "union48": 11
+    },
+    "determinate": 34,
+    "methods": {
+      "beam_first": {
+        "abstained": 0,
+        "ambiguous_abstain": 0,
+        "ambiguous_n": 2,
+        "both_wordings": 0,
+        "commit_precision": 0.0,
+        "commits": 36,
+        "complete": 0,
+        "correct_commits": 0,
+        "groups": 18,
+        "incorrect_commits": 36,
+        "n": 36,
+        "novel_exact": 0,
+        "novel_n": 18,
+        "questions": 0,
+        "questions_on_correct_commits": 0,
+        "questions_per_correct_commit": null
+      },
+      "confidence_or_interact": {
+        "abstained": 13,
+        "ambiguous_abstain": 2,
+        "ambiguous_n": 2,
+        "both_wordings": 6,
+        "commit_precision": 0.6521739130434783,
+        "commits": 23,
+        "complete": 17,
+        "correct_commits": 15,
+        "groups": 18,
+        "incorrect_commits": 8,
+        "n": 36,
+        "novel_exact": 7,
+        "novel_n": 18,
+        "questions": 45,
+        "questions_on_correct_commits": 19,
+        "questions_per_correct_commit": 3.0
+      },
+      "disagreement_only": {
+        "abstained": 22,
+        "ambiguous_abstain": 2,
+        "ambiguous_n": 2,
+        "both_wordings": 3,
+        "commit_precision": 0.5,
+        "commits": 14,
+        "complete": 9,
+        "correct_commits": 7,
+        "groups": 18,
+        "incorrect_commits": 7,
+        "n": 36,
+        "novel_exact": 2,
+        "novel_n": 18,
+        "questions": 37,
+        "questions_on_correct_commits": 7,
+        "questions_per_correct_commit": 5.285714285714286
+      },
+      "first_separation": {
+        "abstained": 19,
+        "ambiguous_abstain": 2,
+        "ambiguous_n": 2,
+        "both_wordings": 3,
+        "commit_precision": 0.4117647058823529,
+        "commits": 17,
+        "complete": 9,
+        "correct_commits": 7,
+        "groups": 18,
+        "incorrect_commits": 10,
+        "n": 36,
+        "novel_exact": 2,
+        "novel_n": 18,
+        "questions": 60,
+        "questions_on_correct_commits": 13,
+        "questions_per_correct_commit": 8.571428571428571
+      },
+      "fixed_random": {
+        "abstained": 23,
+        "ambiguous_abstain": 2,
+        "ambiguous_n": 2,
+        "both_wordings": 3,
+        "commit_precision": 0.5384615384615384,
+        "commits": 13,
+        "complete": 9,
+        "correct_commits": 7,
+        "groups": 18,
+        "incorrect_commits": 6,
+        "n": 36,
+        "novel_exact": 2,
+        "novel_n": 18,
+        "questions": 50,
+        "questions_on_correct_commits": 13,
+        "questions_per_correct_commit": 7.142857142857143
+      },
+      "four_clarified": {
+        "abstained": 21,
+        "ambiguous_abstain": 2,
+        "ambiguous_n": 2,
+        "both_wordings": 3,
+        "commit_precision": 0.4,
+        "commits": 15,
+        "complete": 8,
+        "correct_commits": 6,
+        "groups": 18,
+        "incorrect_commits": 9,
+        "n": 36,
+        "novel_exact": 1,
+        "novel_n": 18,
+        "questions": 36,
+        "questions_on_correct_commits": 6,
+        "questions_per_correct_commit": 6.0
+      },
+      "four_one_shot": {
+        "abstained": 0,
+        "ambiguous_abstain": 0,
+        "ambiguous_n": 2,
+        "both_wordings": 0,
+        "commit_precision": 0.0,
+        "commits": 36,
+        "complete": 0,
+        "correct_commits": 0,
+        "groups": 18,
+        "incorrect_commits": 36,
+        "n": 36,
+        "novel_exact": 0,
+        "novel_n": 18,
+        "questions": 0,
+        "questions_on_correct_commits": 0,
+        "questions_per_correct_commit": null
+      },
+      "greedy_compact": {
+        "abstained": 16,
+        "ambiguous_abstain": 2,
+        "ambiguous_n": 2,
+        "both_wordings": 0,
+        "commit_precision": 0.0,
+        "commits": 20,
+        "complete": 0,
+        "correct_commits": 0,
+        "groups": 18,
+        "incorrect_commits": 20,
+        "n": 36,
+        "novel_exact": 0,
+        "novel_n": 18,
+        "questions": 0,
+        "questions_on_correct_commits": 0,
+        "questions_per_correct_commit": null
+      },
+      "greedy_distilled": {
+        "abstained": 16,
+        "ambiguous_abstain": 2,
+        "ambiguous_n": 2,
+        "both_wordings": 0,
+        "commit_precision": 0.0,
+        "commits": 20,
+        "complete": 0,
+        "correct_commits": 0,
+        "groups": 18,
+        "incorrect_commits": 20,
+        "n": 36,
+        "novel_exact": 0,
+        "novel_n": 18,
+        "questions": 0,
+        "questions_on_correct_commits": 0,
+        "questions_per_correct_commit": null
+      },
+      "greedy_foundation": {
+        "abstained": 23,
+        "ambiguous_abstain": 2,
+        "ambiguous_n": 2,
+        "both_wordings": 0,
+        "commit_precision": 0.0,
+        "commits": 13,
+        "complete": 0,
+        "correct_commits": 0,
+        "groups": 18,
+        "incorrect_commits": 13,
+        "n": 36,
+        "novel_exact": 0,
+        "novel_n": 18,
+        "questions": 0,
+        "questions_on_correct_commits": 0,
+        "questions_per_correct_commit": null
+      },
+      "hierarchy": {
+        "abstained": 23,
+        "ambiguous_abstain": 2,
+        "ambiguous_n": 2,
+        "both_wordings": 0,
+        "commit_precision": 0.0,
+        "commits": 13,
+        "complete": 0,
+        "correct_commits": 0,
+        "groups": 18,
+        "incorrect_commits": 13,
+        "n": 36,
+        "novel_exact": 0,
+        "novel_n": 18,
+        "questions": 0,
+        "questions_on_correct_commits": 0,
+        "questions_per_correct_commit": null
+      },
+      "information_no_expansion": {
+        "abstained": 22,
+        "ambiguous_abstain": 2,
+        "ambiguous_n": 2,
+        "both_wordings": 3,
+        "commit_precision": 0.5,
+        "commits": 14,
+        "complete": 9,
+        "correct_commits": 7,
+        "groups": 18,
+        "incorrect_commits": 7,
+        "n": 36,
+        "novel_exact": 2,
+        "novel_n": 18,
+        "questions": 37,
+        "questions_on_correct_commits": 7,
+        "questions_per_correct_commit": 5.285714285714286
+      },
+      "information_with_revision": {
+        "abstained": 13,
+        "ambiguous_abstain": 2,
+        "ambiguous_n": 2,
+        "both_wordings": 6,
+        "commit_precision": 0.6521739130434783,
+        "commits": 23,
+        "complete": 17,
+        "correct_commits": 15,
+        "groups": 18,
+        "incorrect_commits": 8,
+        "n": 36,
+        "novel_exact": 7,
+        "novel_n": 18,
+        "questions": 46,
+        "questions_on_correct_commits": 19,
+        "questions_per_correct_commit": 3.066666666666667
+      },
+      "permissive_with_revision": {
+        "abstained": 11,
+        "ambiguous_abstain": 2,
+        "ambiguous_n": 2,
+        "both_wordings": 6,
+        "commit_precision": 0.64,
+        "commits": 25,
+        "complete": 18,
+        "correct_commits": 16,
+        "groups": 18,
+        "incorrect_commits": 9,
+        "n": 36,
+        "novel_exact": 7,
+        "novel_n": 18,
+        "questions": 46,
+        "questions_on_correct_commits": 22,
+        "questions_per_correct_commit": 2.875
+      },
+      "random_no_expansion": {
+        "abstained": 25,
+        "ambiguous_abstain": 2,
+        "ambiguous_n": 2,
+        "both_wordings": 3,
+        "commit_precision": 0.6363636363636364,
+        "commits": 11,
+        "complete": 9,
+        "correct_commits": 7,
+        "groups": 18,
+        "incorrect_commits": 4,
+        "n": 36,
+        "novel_exact": 2,
+        "novel_n": 18,
+        "questions": 38,
+        "questions_on_correct_commits": 8,
+        "questions_per_correct_commit": 5.428571428571429
+      },
+      "text_four_clarified": {
+        "abstained": 24,
+        "ambiguous_abstain": 2,
+        "ambiguous_n": 2,
+        "both_wordings": 1,
+        "commit_precision": 0.25,
+        "commits": 12,
+        "complete": 5,
+        "correct_commits": 3,
+        "groups": 18,
+        "incorrect_commits": 9,
+        "n": 36,
+        "novel_exact": 2,
+        "novel_n": 18,
+        "questions": 32,
+        "questions_on_correct_commits": 3,
+        "questions_per_correct_commit": 10.666666666666666
+      },
+      "text_four_one_shot": {
+        "abstained": 4,
+        "ambiguous_abstain": 1,
+        "ambiguous_n": 2,
+        "both_wordings": 0,
+        "commit_precision": 0.03125,
+        "commits": 32,
+        "complete": 2,
+        "correct_commits": 1,
+        "groups": 18,
+        "incorrect_commits": 31,
+        "n": 36,
+        "novel_exact": 0,
+        "novel_n": 18,
+        "questions": 0,
+        "questions_on_correct_commits": 0,
+        "questions_per_correct_commit": 0.0
+      }
+    }
+  },
+  "confirmation_search": {
+    "answered": 44,
+    "candidate_trials": 23232,
+    "eliminated": 604,
+    "input_points": 1696,
+    "live_pairs": 5595,
+    "mean_entropy_bits": 3.0558354790304887,
+    "pairs_separated": 4939,
+    "question_points_in_hidden_grid": 0,
+    "questions": 46,
+    "search_calls": 53
+  },
+  "cost": {
+    "global_volumes": 0,
+    "network_volumes": 0,
+    "new_training_runs": 0,
+    "physical_hardware": false,
+    "pods": 0,
+    "runpod_usd": 0
+  },
+  "historical": {
+    "ambiguous": 2,
+    "compact_greedy_exact": 1,
+    "coverage": {
+      "cumulative_16_plus_1": 15,
+      "cumulative_16_plus_16": 15,
+      "cumulative_16_plus_32": 16,
+      "cumulative_16_plus_5": 15,
+      "cumulative_direct_only": 15,
+      "cumulative_with_edits": 16,
+      "empty_initial_witness": 15,
+      "initial_at_1": 4,
+      "initial_at_16": 14,
+      "initial_at_5": 8,
+      "rescued_with_single_witness": 5
+    },
+    "executable_goals": 30,
+    "foundation_greedy_exact": 1,
+    "incorrect_reused": 9,
+    "reused": 9
+  },
+  "historical_search": {
+    "best_32": {
+      "candidate_executions": 15360,
+      "candidate_pairs": 3600,
+      "ever_found_pairs": 3505,
+      "expected_information_sum_bits": 106.09877247344303,
+      "mean_information_bits": 3.536625749114768,
+      "mean_tests_to_distinguished_error": 1.3204301075268816,
+      "mean_tests_to_distinguished_pair": 1.277318116975749,
+      "numerical_probes": 960,
+      "overflow_on_selected": 0,
+      "requests": 30,
+      "selected_pairs": 3455,
+      "sequence_chosen": 6,
+      "sum_tests_to_first_wide_pair": 4477,
+      "sum_tests_to_first_wrong": 614,
+      "wide_distinct_pairs": 3523,
+      "wide_pairs_found": 3505,
+      "wide_pairs_missed": 18,
+      "wrong_distinguished": 465,
+      "wrong_eliminated_by_chosen": 458,
+      "wrong_on_wider_inputs": 465
+    },
+    "boundary_32": {
+      "candidate_executions": 15360,
+      "candidate_pairs": 3600,
+      "ever_found_pairs": 3505,
+      "expected_information_sum_bits": 72.53371066560163,
+      "mean_information_bits": 2.4177903555200544,
+      "mean_tests_to_distinguished_error": 1.3204301075268816,
+      "mean_tests_to_distinguished_pair": 1.277318116975749,
+      "numerical_probes": 960,
+      "overflow_on_selected": 0,
+      "requests": 30,
+      "selected_pairs": 2955,
+      "sequence_chosen": 0,
+      "sum_tests_to_first_wide_pair": 4477,
+      "sum_tests_to_first_wrong": 614,
+      "wide_distinct_pairs": 3523,
+      "wide_pairs_found": 3505,
+      "wide_pairs_missed": 18,
+      "wrong_distinguished": 465,
+      "wrong_eliminated_by_chosen": 388,
+      "wrong_on_wider_inputs": 465
+    },
+    "random_32": {
+      "candidate_executions": 15360,
+      "candidate_pairs": 3600,
+      "ever_found_pairs": 3497,
+      "expected_information_sum_bits": 100.24905074398401,
+      "mean_information_bits": 3.341635024799467,
+      "mean_tests_to_distinguished_error": 1.0881720430107527,
+      "mean_tests_to_distinguished_pair": 1.2530740634829853,
+      "numerical_probes": 960,
+      "overflow_on_selected": 0,
+      "requests": 30,
+      "selected_pairs": 3245,
+      "sequence_chosen": 29,
+      "sum_tests_to_first_wide_pair": 4382,
+      "sum_tests_to_first_wrong": 506,
+      "wide_distinct_pairs": 3523,
+      "wide_pairs_found": 3497,
+      "wide_pairs_missed": 26,
+      "wrong_distinguished": 465,
+      "wrong_eliminated_by_chosen": 451,
+      "wrong_on_wider_inputs": 465
+    }
+  },
+  "linked_diagnosis": {
+    "independent": {
+      "callee_fixed_oracle_caller_correct": 12,
+      "coverage_with_native_call": 6,
+      "emitted_call_when_accepted": 6,
+      "greedy_accepted_wrong": 3,
+      "greedy_correct": 3,
+      "greedy_decline_or_rejected": 6,
+      "pool_coverage_1": 0,
+      "pool_coverage_16": 0,
+      "pool_coverage_32": 6,
+      "pool_coverage_48": 6,
+      "pool_coverage_5": 0,
+      "requests": 12
+    },
+    "supported": {
+      "callee_fixed_oracle_caller_correct": 12,
+      "coverage_with_native_call": 12,
+      "emitted_call_when_accepted": 12,
+      "greedy_accepted_wrong": 0,
+      "greedy_correct": 12,
+      "greedy_decline_or_rejected": 0,
+      "pool_coverage_1": 0,
+      "pool_coverage_16": 0,
+      "pool_coverage_32": 12,
+      "pool_coverage_48": 12,
+      "pool_coverage_5": 0,
+      "requests": 12
+    }
+  },
+  "machine": {
+    "assets": {
+      "reflex-v11-uefi.img.zst": "e1a323c2c98e9f58d478a4f318ad3a253ce88e4d377f35ef4c1e939a318ada10",
+      "reflex-v11.elf": "5042f95c6d98453d291a853d7672f9123cba3d63e9a6262ecaa5bcb9ed47067c"
+    },
+    "base_workspace_checks": 236,
+    "boots": {
+      "sealed-direct": {
+        "boot_ms": 337.339334,
+        "steps": 21
+      },
+      "sealed-firmware": {
+        "boot_ms": 7314.41675,
+        "steps": 21
+      },
+      "sealed-review": {
+        "boot_ms": 902.12975,
+        "steps": 10
+      },
+      "sealed-structural": {
+        "boot_ms": 232.186125,
+        "steps": 11
+      }
+    },
+    "guest_footprint": {
+      "elf_bytes": 508072444,
+      "elf_sha256": "5042f95c6d98453d291a853d7672f9123cba3d63e9a6262ecaa5bcb9ed47067c",
+      "entry": 1048624,
+      "fixed_text_bytes": 71412,
+      "linked_span_bytes": 520278368,
+      "load_base": 1048576,
+      "mapped_page_span_bytes": 520282112,
+      "model_scratch_bytes": 7572688,
+      "sections": {
+        ".bss": {
+          "address": 509120512,
+          "bytes": 4627092,
+          "file_bytes": 0
+        },
+        ".data": {
+          "address": 509116416,
+          "bytes": 80,
+          "file_bytes": 80
+        },
+        ".rodata": {
+          "address": 1122304,
+          "bytes": 5824,
+          "file_bytes": 5824
+        },
+        ".scratch": {
+          "address": 513748992,
+          "bytes": 7572688,
+          "file_bytes": 0
+        },
+        ".text": {
+          "address": 1048576,
+          "bytes": 71412,
+          "file_bytes": 71412
+        },
+        ".userstack": {
+          "address": 521322496,
+          "bytes": 4448,
+          "file_bytes": 0
+        },
+        ".weights": {
+          "address": 1130496,
+          "bytes": 507985804,
+          "file_bytes": 507985804
+        }
+      },
+      "weight_bytes": 507985804,
+      "weights_sha256": "3a59c5069b3d4c5afdd44e7cb0f75de81f63901ebfa9139f61c8e72e1675f2a3"
+    },
+    "numerical_path": {
+      "confirmed_installs": 3,
+      "fixture_symbols": 0,
+      "host_transmitted_script_exact": true,
+      "model_generations": 4,
+      "network_device": false,
+      "numeric_candidates": 51,
+      "numeric_rows": 219,
+      "required_symbols": [
+        "guest_main",
+        "lm_forward",
+        "v10_compact_features",
+        "v10_install",
+        "v10_run",
+        "v10_trial",
+        "v11_choose",
+        "v11_confirm",
+        "v11_from_features",
+        "v11_generate"
+      ],
+      "scope": "Executed paths and static symbol set in the released build.",
+      "script_sha256": "61d60ff27a54d285bf25166d2839f09b0270bf26089348918913583c366794ac"
+    },
+    "protocol_checks": 65,
+    "ram": [
+      {
+        "mode": "direct",
+        "ram_mib": 512,
+        "verified": true
+      },
+      {
+        "mode": "direct",
+        "ram_mib": 768,
+        "verified": true
+      },
+      {
+        "mode": "uefi",
+        "ram_mib": 1536,
+        "verified": false
+      },
+      {
+        "mode": "uefi",
+        "ram_mib": 1792,
+        "verified": true
+      },
+      {
+        "mode": "uefi",
+        "ram_mib": 2048,
+        "verified": true
+      }
+    ],
+    "runtime_us": {
+      "max": 9.991008092716555,
+      "median": 1.9982016185433111,
+      "min": 1.9982016185433111,
+      "n": 64,
+      "p95": 6.993705664901588
+    },
+    "serial_roundtrip_us": {
+      "max": 1549.291,
+      "median": 1339.8125,
+      "min": 1138.5,
+      "n": 64,
+      "p95": 1359.208
+    },
+    "stable_qwen_calls": 0
+  },
+  "pair_equivalence": {
+    "distinct_grid_functions_sum": 501,
+    "grid_collisions": 127,
+    "pairs": 4320,
+    "solver": {
+      "agree.different": 2,
+      "agree.equivalent": 29,
+      "agree.unknown": 1,
+      "differ.different": 30,
+      "differ.unknown": 6
+    },
+    "unique_programs_sum": 576
+  },
+  "primary_guest": {
+    "conditional_user_profiles": {
+      "id": "01.lead",
+      "profiles": [
+        {
+          "contradiction_command": "/correct 0 -20",
+          "corrected_exact": true,
+          "corrected_hit": true,
+          "corrected_ready": true,
+          "first_exact": true,
+          "first_ready": true,
+          "invalidated": true,
+          "sentinel_after": [
+            1,
+            1,
+            49,
+            3,
+            76
+          ],
+          "sentinel_before": [
+            1,
+            1,
+            49,
+            3,
+            76
+          ],
+          "sentinel_followup": 64
+        },
+        {
+          "contradiction_command": "/correct 0 0",
+          "corrected_exact": true,
+          "corrected_hit": true,
+          "corrected_ready": true,
+          "first_exact": true,
+          "first_ready": true,
+          "invalidated": true,
+          "sentinel_after": [
+            1,
+            1,
+            49,
+            3,
+            76
+          ],
+          "sentinel_before": [
+            1,
+            1,
+            49,
+            3,
+            76
+          ],
+          "sentinel_followup": 64
+        }
+      ]
+    },
+    "n": 36,
+    "timing_seconds": {
+      "compact_only": {
+        "max": 0.0435405,
+        "median": 0.029955791500000002,
+        "min": 0.025174917,
+        "n": 16
+      },
+      "revision": {
+        "max": 15.200624625,
+        "median": 10.629650042,
+        "min": 5.798036,
+        "n": 20
+      }
+    },
+    "totals": {
+      "abstentions": 13,
+      "actual_guest_search_trials": 25280,
+      "answers": 36,
+      "confirmed_reuses": 23,
+      "correct_commits": 15,
+      "correct_personal_intent_results": 2090,
+      "full_candidate_streams": 932,
+      "held_complete": 17,
+      "individual_results_checked": 2718,
+      "ordered_candidates": 36,
+      "outcome": 36,
+      "program": 36,
+      "questions": 46,
+      "wrong_commits": 8
+    }
+  },
+  "protected_candidate_calls": {
+    "candidates": 932,
+    "candidates_invoked": 932,
+    "checked_overflows": 721,
+    "median_ticks": 33000,
+    "observations": 25041,
+    "sequence_probes": 9354
+  },
+  "qemu_snapshot_recovery": {
+    "contradiction_revoked": true,
+    "no_inference_on_reuse_or_run": true,
+    "post_exit_exact_reuse": true,
+    "recovered_memory": true,
+    "retained_results": [
+      9,
+      -6,
+      -6
+    ],
+    "rollback_reused": true,
+    "rollback_square": 121,
+    "saved": {
+      "constraints": [
+        [
+          0,
+          4,
+          -16,
+          -5,
+          9,
+          0,
+          0,
+          0,
+          -20
+        ]
+      ],
+      "forwards": 0,
+      "object": [
+        [
+          0,
+          3,
+          2,
+          1,
+          1,
+          2,
+          5,
+          1,
+          1
+        ]
+      ],
+      "state": [
+        [
+          0,
+          2,
+          0,
+          3,
+          75
+        ],
+        [
+          1,
+          1,
+          49,
+          3,
+          76
+        ],
+        [
+          2,
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          3,
+          0,
+          0,
+          0,
+          0
+        ]
+      ]
+    },
+    "unrelated_followup": 64,
+    "unrelated_state": [
+      1,
+      1,
+      49,
+      3,
+      76
+    ]
+  },
+  "review": {
+    "abstentions": 17,
+    "commit_precision": 0.8421052631578947,
+    "commits": 19,
+    "correct_installs": 16,
+    "correct_outcomes": 18,
+    "extra_questions": 23,
+    "questions": 69,
+    "requests": 36,
+    "unresolved": 15,
+    "wrong_installs": 3
+  },
+  "runtime": "x86-64 QEMU TCG on Apple M3 Pro",
+  "source_models": "Pinned v10 readouts and Qwen2.5-0.5B-Instruct. No new adapters.",
+  "structural_splits": {
+    "known_train_graph": {
+      "abstained": 5,
+      "completed": 10,
+      "correct_commits": 8,
+      "n": 16,
+      "wrong_commits": 3
+    },
+    "missing_train_graph": {
+      "abstained": 8,
+      "completed": 7,
+      "correct_commits": 7,
+      "n": 20,
+      "wrong_commits": 5
+    },
+    "registered": {
+      "abstained": 6,
+      "completed": 7,
+      "correct_commits": 7,
+      "n": 18,
+      "wrong_commits": 5
+    },
+    "unseen_all_historical_graphs": {
+      "abstained": 7,
+      "completed": 6,
+      "correct_commits": 6,
+      "n": 18,
+      "wrong_commits": 5
+    }
+  },
+  "wording": {
+    "independent": {
+      "primary_correct": 7,
+      "requests": 18,
+      "review_correct": 8
+    },
+    "lead": {
+      "primary_correct": 10,
+      "requests": 18,
+      "review_correct": 10
+    }
+  }
+}

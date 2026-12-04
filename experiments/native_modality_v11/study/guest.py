@@ -95,7 +95,7 @@ def main(image,out,host,start,step,replay=False):
                 before=read(dest)
                 for k in ("held_exact","checks","host_program_match","host_questions_match"):
                     assert before.get(k)==stored.get(k),(k,c["id"])
-                for k in ("selected","questions","waves"):
+                for k in ("selected","questions","waves","candidates"):
                     assert before["transaction"][k]==stored["transaction"][k],(k,c["id"])
             else:write(dest,stored)
             print(c["id"],bool(chosen),exact,stored["host_program_match"],len(checks),round(tx["seconds"],2),flush=True)
@@ -105,4 +105,6 @@ if __name__=="__main__":
     for name in ("image","out"):p.add_argument("--"+name,type=Path,required=True)
     p.add_argument("--host",type=Path);p.add_argument("--start",type=int,default=0);p.add_argument("--step",type=int,default=1)
     p.add_argument("--replay",action="store_true")
-    a=p.parse_args();main(a.image,a.out,a.host,a.start,a.step,a.replay)
+    a=p.parse_args()
+    host=a.host or a.out.parent/"comparisons.json.gz"
+    main(a.image,a.out,host if host.exists() else None,a.start,a.step,a.replay)

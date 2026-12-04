@@ -19,6 +19,7 @@ s="$d/study"
 d10="$PWD/$v10/.runs/evidence"
 q8=${REFLEX_V10_QUANT:-"$PWD/$v10/.runs/q8"}
 release="$PWD/$v/.runs/release"
+case "$out/" in "$d/"*|"$release/"*) echo 'Choose an output directory outside the release evidence and assets.' >&2; exit 2;; esac
 store=${REFLEX_V11_STORE:-$scratch/empty-store}
 export REFLEX_V10_PYTHON="$py" REFLEX_V11_PYTHON="$py" REFLEX_V10_STORE="$store"
 export REFLEX_V11_DATA="$d10" REFLEX_V11_QUANT="$q8"
@@ -89,9 +90,17 @@ if [[ $mode == guest || $mode == all ]]; then
     bash "$v/build.sh" "$scratch/fixture" fixture
     mod machine.verify --image "$scratch/fixture/reflex-v11-mechanism.elf" --fixture --out "$out/fixture.json"
     mod machine.verify --image "$direct" --out "$out/protection.json"
+    same "$d/machine/fixture.json" "$out/fixture.json"
+    same "$d/machine/protection.json" "$out/protection.json"
     mod machine.latency --image "$direct" --out "$out/latency.json"
     sealed --image "$direct" --out "$out/sealed-direct.json"
     same "$d/machine/sealed-direct.json" "$out/sealed-direct.json"
+    sealed --image "$direct" --script "$v/machine/review.json" --out "$out/sealed-review.json"
+    same "$d/machine/sealed-review.json" "$out/sealed-review.json"
+    sealed --image "$direct" --script "$v/machine/structural.json" --out "$out/sealed-structural.json"
+    same "$d/machine/sealed-structural.json" "$out/sealed-structural.json"
+    mod machine.audit --kernel64 "$scratch/direct/kernel64.elf" --transcript "$out/sealed-direct.json" --out "$out/numerical-path.json"
+    same "$d/machine/numerical-path.json" "$out/numerical-path.json"
     mod machine.record --transcript "$out/sealed-direct.json" --out "$out/standalone.cast"
     for pref in difference product; do
         mod machine.personalize --image "$direct" --preference "$pref" --out "$out/personalization-$pref.json"
@@ -99,7 +108,7 @@ if [[ $mode == guest || $mode == all ]]; then
     done
     mkdir -p "$out/study"
     cp "$s/comparisons.json.gz" "$out/study/comparisons.json.gz"
-    shard study.guest "$out/study/guest"
+    shard study.guest "$out/study/guest" --host "$s/comparisons.json.gz"
     same "$s/guest" "$out/study/guest"
     mod study.preference --image "$direct" --out "$out/study"
     same "$s/guest-preferences.json.gz" "$out/study/guest-preferences.json.gz"

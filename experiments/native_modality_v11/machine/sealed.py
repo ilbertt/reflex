@@ -49,4 +49,5 @@ if __name__=="__main__":
     p.add_argument("--image",required=True,type=Path)
     p.add_argument("--firmware-dir",type=Path)
     p.add_argument("--out",required=True,type=Path)
-    a=p.parse_args();run(a.image,a.out,a.firmware_dir)
+    p.add_argument("--script",type=Path,default=Path(__file__).with_name("sealed.json"))
+    a=p.parse_args();run(a.image,a.out,a.firmware_dir,a.script)
