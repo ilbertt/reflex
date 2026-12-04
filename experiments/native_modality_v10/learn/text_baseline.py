@@ -1,6 +1,7 @@
 """Offline stock-Qwen expression diagnostic. No parser or text sample enters the guest."""
 import argparse
 import ast
+import json
 import re
 from pathlib import Path
 import torch
@@ -70,7 +71,7 @@ def run(source,held,out,device,verify):
         except (ValueError,TypeError,SyntaxError,KeyError,RecursionError):rows=None
         records.append(dict(id=r["id"],group=r["group"],prompt=r["prompt"],text=code,rows=rows,**evaluate(rows,r)))
         print(r["id"],records[-1]["exact"],repr(code)[:140],flush=True)
-    if verify: assert load(out)==records
+    if verify: assert load(out)==json.loads(json.dumps(records))
     else:write(out,records)
     print(report(records))
 

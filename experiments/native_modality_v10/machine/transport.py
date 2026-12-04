@@ -1,12 +1,24 @@
 """Standard-library serial transport. Human text is the only model input."""
 from pathlib import Path
+import os
 import selectors
 import subprocess
 import tempfile
 import time
-from experiments.native_modality_v9.guest.transport import Terminal as BaseTerminal, command
+from experiments.native_modality_v9.guest.transport import Terminal as BaseTerminal, command as v9_command
+
+def command(image):
+    args=v9_command(image)
+    if "REFLEX_V10_RAM" in os.environ:
+        args[args.index("-m")+1]=os.environ["REFLEX_V10_RAM"]
+    return args
+
 
 class Terminal(BaseTerminal):
+    def __init__(self,image,timeout=300):
+        super().__init__(image,timeout)
+        self.command=command(image)
+
     def __enter__(self):
         self.errors=tempfile.TemporaryFile()
         self.selector=selectors.DefaultSelector()

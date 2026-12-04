@@ -18,18 +18,21 @@ class Program(C.Structure):
     _fields_=[("n",C.c_int),("rows",(C.c_int*4)*16)]
 
 
-def library(root,out):
+def library(root,out,link=False):
     mac=platform.system()=="Darwin"
     suffix=".section __TEXT,__const" if mac else ".section .rodata"
     asm=[]
-    for arm,sym in zip(ARMS,("v10_foundation_head","v10_compact_head","v10_distill_head")):
-        name=arm+".bin";shutil.copyfile(root/name,out/name)
+    assets=[(root/(arm+".bin"),arm+".bin",sym) for arm,sym in zip(ARMS,("v10_foundation_head","v10_compact_head","v10_distill_head"))]
+    if link:assets.append((root/"link/head.bin","link.bin","v10_link_head"))
+    for path,name,sym in assets:
+        shutil.copyfile(path,out/name)
         sym=("_" if mac else "")+sym
         asm.extend([suffix,".balign 64",".globl "+sym,sym+":",'.incbin "'+name+'"'])
     (out/"assets.S").write_text("\n".join(asm)+"\n")
     lib=out/"heads.so"
     src=Path(__file__).resolve().parent
     flags=["-dynamiclib","-fuse-ld=lld"] if mac else ["-shared","-lm"]
+    if link:flags.append("-DV10_LINK_HEAD")
     subprocess.run(["clang","-O2","-ffp-contract=off","-fno-math-errno","-fPIC",*flags,
                     str(src/"decode.c"),str(out/"assets.S"),"-o",str(lib)],cwd=out,check=True)
     obj=C.CDLL(str(lib))

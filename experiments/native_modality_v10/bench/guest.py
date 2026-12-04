@@ -34,13 +34,20 @@ def program(response):
     return rows if response["status"]==0 else None
 
 
-def trial(dev,case,mode):
+def trial(dev,case,mode,example_count=0):
     dev.request("/reset")
     prior=case["prior_slot0"]
     if prior:
         dev.request("/mode 2");init=ask(dev,"Add x and y.")
         assert init["status"]==0 and values(dev.request("/run 3 2"),"RESULT")[0][3]==5
     dev.request("/use 1");dev.request("/mode "+str(mode))
+    examples=[]
+    if mode==6 and not case["ambiguous"]:
+        for inputs in [(2,3,7,5),(-4,2,-3,8),(9,-2,4,-3)][:example_count]:
+            label=expected(case["group"],*inputs)
+            point=[*inputs,label]
+            assert values(dev.request("/example "+" ".join(map(str,point))),"DONE")[-1][0]==0
+            examples.append(point)
     resp=ask(dev,case["prompt"]);model=program(resp)
     verdict=evaluate(model,case)
     # Disposition matters: a malformed draft isn't a semantics-correct clarification.
@@ -78,7 +85,7 @@ def trial(dev,case,mode):
     if repeat["route"]==[0]:
         assert resp["status"]==0 and repeat["state"][1]==resp["state"][1] and repeat["state"][2]==last
     return dict(id=case["id"],group=case["group"],mode=mode,first=resp,again=repeat,
-                program=model,verdict=verdict,sample_exact=all_right,executions=execution,tsc_per_ms=dev.cycles_per_ms)
+            program=model,verdict=verdict,sample_exact=all_right,executions=execution,examples=examples,tsc_per_ms=dev.cycles_per_ms)
 
 
 def run(image,out,jobs,modes):

@@ -96,6 +96,7 @@ static void request(const char *text,int selected) {
         int receipt[]={rc,slot,v10_revision(slot)};vals("INSTALL",receipt,3);
         say("TIMING ");number((long long)(inferred-t));uart_put(' ');number((long long)(ended-installing));uart_put('\n');
         if(rc==0){
+            if(v10_committed && v10_revision(slot)!=version)v10_committed(slot,v10_revision(slot),text);
             if(cacheable(selected))v10_remember(slot,text);
             break;
         }
@@ -123,7 +124,7 @@ static void dispatch(char *s) {
         for(unsigned i=0;i<n;i++){u32 bits;memcpy(&bits,data+i,4);uart_put(' ');number(bits);}
         uart_put('\n');done(0);
     }else if((p=after(s,"/mode "))){
-        if(integers(p,v,1)!=1||(unsigned)v[0]>6){done(MALFORMED);return;}
+        if(integers(p,v,1)!=1||(unsigned)v[0]>7){done(MALFORMED);return;}
         mode=v[0];vals("MODE",&mode,1);done(0);
     }else if((p=after(s,"/use "))){
         if(integers(p,v,1)!=1||(unsigned)v[0]>=V10_SLOTS){done(HANDLE);return;}

@@ -10,7 +10,7 @@ Each instruction is four signed integers, opcode and three operand cells. Unused
 
 - `/run X Y` enters the protected generated object with the supplied values and ACC=0. A successful result becomes that slot's LAST.
 - `/fold X1 X2 ...` submits up to 64 values in order. Each invocation sees X equal to the current element, Y=0, ACC equal to the previous invocation's result starting at zero, and LAST equal to the slot's committed value at the start of the entire operation. The fold commits only its final successful result. All three arithmetic operations check signed 32-bit overflow as the graph executes, including intermediate nodes.
-- A CALL is compiled by bounded inlining at the caller's commit. Its arguments supply the called object's X and Y. The callee sees its own committed LAST and ACC=0. Its persistent state cannot be modified by the call. The caller pins the referenced object's revision; replacing the callee makes a subsequent caller invocation return STALE. Self-calls, nested calls and expansions exceeding 64 internal values are refused.
+- A CALL is compiled by bounded inlining at the caller's commit. Its arguments supply the called object's X and Y. The callee sees its own committed LAST and ACC=0. Its persistent state cannot be modified by the call. The caller pins the referenced object's revision. Replacing the callee makes a subsequent caller invocation return STALE. Self-calls, nested calls and expansions exceeding 64 internal values are refused.
 - `/after M X Y` requests one delayed invocation at 1–60,000 ms on the current slot and revision. It uses the PIT-backed idle event loop; changing the targeted slot before delivery yields a stale-event receipt. Other slots remain usable. A long synchronous inference may delay the supervisor's handling of an already due event.
 - `/inspect` shows workspace contents and actual page permissions (readable mask=1, writable=2, user=4, NX=8). `/test` runs fixed hardware conformance cases, restoring the live objects. `/echo` toggles UART input echo. Ordinary `/run`, `/fold` and timer invocations perform no neural forward pass.
 
@@ -33,7 +33,7 @@ The arithmetic compiler writes only to a supervisor-private staging buffer; it v
 | STORAGE | Slot capacity, occupied slots, stored SSA rows, generated code bytes, cached-key characters, reserved object bytes, compiler staging-object bytes, fixed test-backup bytes |
 | PAGES | Private mapped pages, user-accessible pages, W+X page count, whole weight-section check, whole scratch-section check, Qwen/compact encoder/compact readout/private neighboring object flags |
 
-Status 0 succeeds; codes 1 to 5 are malformed, stale, type, handle and quota. Code 6 is checked arithmetic overflow; code 7 requests clarification or refuses an unresolved generation. The router may provide more specific observations in its own receipts.
+Status 0 succeeds; codes 1 to 5 are malformed, stale, type, handle and quota. Code 6 is checked arithmetic overflow; code 7 records a request for clarification or refuses an unresolved generation. The router may provide more specific observations in its own receipts.
 
 ## Conformance tests and physical boundary
 
@@ -58,7 +58,27 @@ python3 -S -m "$pkg.firmware" --kernel /tmp/reflex10-fw/reflex-v10.elf \
   --out /tmp/reflex-v10-uefi.img --loader-dir /tmp/reflex10-limine
 python3 -S -m "$pkg.firmware_verify" --image /tmp/reflex-v10-uefi.img \
   --firmware-dir /opt/homebrew/share/qemu --prompt 'Add x and y.' \
-  --x 6 --y 9 --out /tmp/reflex10-uefi-run.json
+  --x 6 --y 9 --expected 15 --out /tmp/reflex10-uefi-run.json
 ```
 
 Mode 5 adds learned semantic reuse of the current successfully executed object. A proposed executable route must supply rows identical to that live program and pass dependency checks. Only then can it retain the revision. Mode 6 accepts up to three explicit user-supplied numerical examples via `/example X Y ACC LAST EXPECTED`. The bridge may probe candidate programs using the nonmutating CPL3 trial primitive. Examples stay scoped to the currently selected slot, clear on switching slots or resetting, and can be removed with `/examples-clear`. Their presence in a separate feedback experiment constitutes extra information.
+
+Mode 7 selects the secondary linked-function generator for an experiment on combinations of existing objects. It uses exactly the same numerical instruction validator and checked execution path.
+
+The parameterized routine benchmark compares the same checked `x+y` computation and identical numerical inputs across three rotating boots of each arm. The Qwen and hierarchical arms install from the ordinary raw request. The conformance-only image obtains the graph from its fixed add fixture, modelling a preselected parameterized routine. Its synthetic profiling marker has no model or inference cost. After installation, every arm executes its installed object at CPL3 for each of the 64 numerical input pairs. The evidence reports compilation/selection/serial costs separately from invocation and exact-match reuse. A deliberately fast deterministic fixture receives no credit for interpreting a human request.
+
+## Measured v10 images
+
+Both ELF layouts were built using Homebrew Clang 23.1.5 and LLVM lld 23.1.5. The standalone ELF is 508,060,160 bytes with SHA-256 `deaa8e32c4472db4a3cdb146f4efce3e7ca0823bfd53c2fbf8c814c18799d8d8`. Its trusted text occupies 61,126 bytes, the trained parameter region 507,985,804 bytes, and inference scratch 7,525,296 bytes. The entire linked span including code, data, page tables, stacks and alignment is 520,188,256 bytes. Persistent slots reserve 21,664 bytes in total, compiler staging uses 5,416 bytes and the built-in conformance snapshot reserves a separate 21,664 bytes. Generated active code occupies one of the previously counted pages. These are overlapping measurements.
+
+The tested firmware ELF SHA-256 is `5c8beb52fbdd50ee995963ad5f6d906df45f514f464fd46e6a127c9d8f8f4d67`. Its model region matched the entire direct-image model region with SHA-256 `3a59c5069b3d4c5afdd44e7cb0f75de81f63901ebfa9139f61c8e72e1675f2a3`. With mtools 4.0.50 and the pinned Limine loader, two independently created 544,210,944-byte raw disks matched SHA-256 `24eae59a2e4b68033a46cf2a8720a9d9165108c0c4684a731b35cf20b1380d29`. The 448,813,641-byte Zstandard download has SHA-256 `d0818025f486c9a7d7cad45d79cd737d0c2847d9322d721d975981b35485a641`.
+
+On the reference Mac, OVMF booted the read-only virtual USB and reached the v10 UART at 7.179 seconds. The resident Qwen constructor received “Add x and y.” It compiled the resulting three-row numerical object; user inputs 6 and 9 produced result 15 at 10.505 seconds from launch. All 236 workspace checks passed on the actual model-bearing ELF. The hardware probe denied writes to the actual foundation weights, compact encoder and compact readout, plus a read from another slot's state. The live page audit found zero W+X pages.
+
+Final RAM grid: direct loading reached READY and successfully answered inspection at 512, 768, 1,024 and 2,048 MiB. On the full UEFI medium, 512, 768, 1,024, 1,280 and 1,536 MiB reached the firmware boot-device startup message but did not reach guest READY within 25 seconds. The 1,792 and 2,048 MiB firmware trials both reached the terminal and passed page inspection. The lowest tested successful UEFI size is 1,792 MiB. This is a measurement of one emulated firmware path and cannot establish a physical minimum.
+
+```bash
+python3 -S -m experiments.native_modality_v10.machine.ram \
+  --image /tmp/reflex10-direct/reflex-v10.elf --medium /tmp/reflex-v10-uefi.img \
+  --firmware-dir /opt/homebrew/share/qemu --out /tmp/reflex10-ram.json
+```

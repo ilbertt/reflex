@@ -1,6 +1,9 @@
 /* Native output logits choose each numerical symbol. The stack supplies only operand addressing. */
 #include "decode.h"
 extern const unsigned char v10_foundation_head[],v10_compact_head[],v10_distill_head[];
+#ifdef V10_LINK_HEAD
+extern const unsigned char v10_link_head[];
+#endif
 
 void v10_pool_qwen(const float *s,int n,int d,float out[288]){
     for(int j=0;j<96;j++){
@@ -17,8 +20,12 @@ void v10_pool_qwen(const float *s,int n,int d,float out[288]){
 }
 
 static const int *project(int arm,const float *features,int width,float logits[400]){
-    const unsigned char *heads[]={v10_foundation_head,v10_compact_head,v10_distill_head};
-    if(arm<0||arm>2||!features)return 0;
+    const unsigned char *heads[]={v10_foundation_head,v10_compact_head,v10_distill_head
+#ifdef V10_LINK_HEAD
+        ,v10_link_head
+#endif
+    };
+    if(arm<0||(unsigned)arm>=sizeof(heads)/sizeof(heads[0])||!features)return 0;
     const int *header=(const int*)heads[arm];
     if(header[0]!=0x57313052||header[1]!=width||width>1154||width<1||header[2]!=128||
        header[3]!=17||header[4]>400||header[5]>400||header[4]<1||header[5]<1)return 0;

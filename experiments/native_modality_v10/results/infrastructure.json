@@ -1,0 +1,23 @@
+{
+  "host": "Apple M3 Pro, 19327352832 bytes RAM",
+  "runpod": {
+    "created_count": 1,
+    "type": "Secure Cloud compute-optimized CPU, 2 vCPUs, 4 GB RAM, 6 GB ephemeral disk, no persistent volume",
+    "hourly_cpu_price_usd": 0.06,
+    "purpose": "Native Linux x86-64 W8A8 CPU benchmark with the public v9 tensors",
+    "native_cpu": "AMD EPYC 9B45",
+    "kernel": "6.8.0-147-generic",
+    "gpu_count": 0,
+    "start_prepaid_balance_usd": 3.9140862598,
+    "end_prepaid_balance_usd": 3.9096812931,
+    "observed_charge_usd": 0.0044049667,
+    "approved_ceiling_usd": 2.365810,
+    "remaining_authorized_usd": 2.3614050333,
+    "deletion_http_status": 204,
+    "entry_and_exit_inventory": {"pods_including_clusters": 0, "network_volumes": 0, "global_volumes": 0},
+    "cost_basis": "Prepaid balance change between empty-resource inventories; per-pod billing bucket had not yet itemized during the experiment. No other v10 cloud resources created."
+  },
+  "external_review": "Kimi Code returned HTTP 403 under the existing subscription. No upgrade purchased. Two separate evaluators supplied held wording independently of training authors.",
+  "physical_boot_attempted": false,
+  "energy_measured": false
+}
