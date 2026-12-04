@@ -1,0 +1,19 @@
+#!/usr/bin/env bash
+set -euo pipefail
+cd "$(dirname "$0")/../.."
+v=experiments/native_modality_v10
+v9=experiments/native_modality_v9
+v8=experiments/native_modality_v8
+d=${REFLEX_V10_DATA:-$v/.runs/evidence}
+q=${REFLEX_V9_QUANT:-$v9/.runs/q8}
+py=${REFLEX_V10_PYTHON:-python3}
+out=${1:?pass an output directory}
+mode=${2:-standalone}
+args=(--include "$v/learn" --include "$v/perf" --include "$v9/abi" --include "$v9/infer" --include "$d/compact" --include "$d/infer"
+      --source "$v/router/bridge.c" --source "$v/router/compact.c" --source "$v/perf/lm.c" --source "$v9/infer/bpe.c"
+      --source "$v9/abi/objects.c" --source "$v8/neural/features.c" --source "$v8/neural/hash.c" --source "$v/learn/decode.c"
+      --asset "lm_weights=$q/weights.bin" --asset "lm_vocab=$q/vocab.bin" --asset "v8_weights=$d/compact/weights.bin"
+      --asset "v10_foundation_head=$d/learn/foundation.bin" --asset "v10_compact_head=$d/learn/compact.bin" --asset "v10_distill_head=$d/learn/distilled.bin"
+      --asset "v10_router=$d/router/router.bin" --flag=-mssse3 --flag=-fno-math-errno)
+case "$mode" in standalone) ;; firmware) args+=(--firmware-layout);; fixture) args=(--fixture);; *) exit 2;; esac
+"$py" -m experiments.native_modality_v10.machine.build --out-dir "$out" "${args[@]}"

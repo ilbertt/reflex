@@ -8,4 +8,7 @@ struct v10_program { int n; int rows[16][4]; };
 void v10_pool_qwen(const float *states,int n,int d,float out[288]);
 int v10_decode(int arm,const float *features,int width,const int objects[][4],int count,
                struct v10_program *out,float *confidence);
+/* Return up to five type-checked candidates in decreasing model-score order. */
+int v10_candidates(int arm,const float *features,int width,const int objects[][4],int count,
+                   int has_object0,struct v10_program out[5]);
 #endif
