@@ -61,6 +61,8 @@ static void dispatch(char *s){
         if(numbers(&p,v,1)&&!*p&&(unsigned)v[0]<V10_SLOTS){if(slot!=v[0])v11_cancel(slot);slot=v[0];v10_state(slot);rc=OK;}
     }else if((p=after(s,"/trace "))){
         if(numbers(&p,v,1)&&!*p &&(unsigned)v[0]<=1){v11_trace(v[0]);rc=OK;}
+    }else if((p=after(s,"/review "))){
+        if(numbers(&p,v,1)&&!*p&&(unsigned)v[0]<=1){v11_review(v[0]);rc=OK;}
     }else if(equal(s,"/cancel")||equal(s,"/unknown")){
         v11_cancel(slot);rc=equal(s,"/unknown")?V10_CLARIFY:OK;
         if(rc)vals("ABSTAIN",&rc,1);

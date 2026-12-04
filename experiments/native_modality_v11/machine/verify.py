@@ -111,6 +111,19 @@ def verify(image, fixture=True):
             ask("/unknown",7)
             ask("/confirm",2)
             check("ambiguous decline kept workspace empty",all(r[1:]==[0,0,0,0] for r in states()))
+            ask("/review 1")
+            rows=ask("fixture-one")
+            rows=ask("/answer 7")
+            check("review uses the fixed independent observation",records(rows,"REVIEW_PROBE")==[[1]] and
+                  records(rows,"QUESTION")==[[1,-3,5,11,-7,0,0]])
+            ask("/confirm",2)
+            rows=ask("/answer -10")
+            check("review answered before confirmation",records(rows,"READY")[0][-1]==2)
+            ask("/confirm")
+            ask("/reset")
+            rows=ask("fixture-one")
+            rows=ask("/answer 7")
+            check("reset restores primary mode",bool(records(rows,"READY")) and not records(rows,"REVIEW_PROBE"))
         return {"fixture":fixture,"checks":checks,"pages":pages,"transcript":guest.transcript,
                 "command":guest.command,"cycles_per_ms":guest.cycles_per_ms}
 

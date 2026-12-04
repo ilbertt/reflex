@@ -16,6 +16,7 @@ void v11_cancel(int slot);
 void v11_memory(int slot);
 void v11_storage(void);
 void v11_trace(int on);
+void v11_review(int enabled);
 int v11_forwards(void);
 int v11_reuses(void);
 void v11_reset_model(void) __attribute__((weak));

@@ -36,3 +36,27 @@ class Terminal(BaseTerminal):
         except BaseException:
             self.__exit__(None,None,None)
             raise
+
+
+class FirmwareTerminal(Terminal):
+    def __init__(self,image,firmware,nvram,boot_timeout=90):
+        super().__init__(image,timeout=300)
+        self.command=[os.environ.get("QEMU","qemu-system-x86_64"),"-machine","q35","-accel","tcg",
+                      "-cpu","max","-m",os.environ.get("REFLEX_V11_RAM","2048M"),"-smp","1",
+                      "-nodefaults","-nic","none","-display","none","-monitor","none","-no-reboot",
+                      "-serial","stdio","-drive",f"if=pflash,format=raw,unit=0,readonly=on,file={firmware}/edk2-x86_64-code.fd",
+                      "-drive",f"if=pflash,format=raw,unit=1,file={nvram}","-device","VGA","-device","qemu-xhci",
+                      "-drive",f"if=none,id=stick,format=raw,readonly=on,file={image}",
+                      "-device","usb-storage,drive=stick,bootindex=1,removable=on"]
+        self.boot_timeout=boot_timeout
+        self.booting=True
+    def _line(self,timeout=None):
+        if not self.booting:
+            return super()._line(timeout)
+        deadline=time.monotonic()+self.boot_timeout
+        while time.monotonic()<deadline:
+            line=super()._line(max(0,deadline-time.monotonic()))
+            if "REFLEX11 READY " in line:
+                self.booting=False
+                return line[line.index("REFLEX11 READY "):]
+        raise TimeoutError("UEFI did not reach guest terminal")

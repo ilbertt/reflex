@@ -12,6 +12,7 @@ struct record {
 static struct record live[V10_SLOTS],history[V10_SLOTS];
 static struct {
     int slot,revision,phase,n,wave,winner,nlabels,issued,asked_valid,stage;
+    int review,review_asked;
     int dep[V10_SLOTS],dep_last[V10_SLOTS],survivors[V11_CANDIDATES],remaining;
     u64 calls,cycles;
     char key[V10_LINE+1];
@@ -20,7 +21,7 @@ static struct {
     struct v11_candidate c[V11_CANDIDATES];
 } draft;
 static struct v11_candidate incoming[32];
-static int verbose,forwards,reuses;
+static int verbose,forwards,reuses,review_mode;
 extern void v11_gen_profile(u64 *) __attribute__((weak));
 
 static void copytext(char *out,const char *text){
@@ -149,9 +150,21 @@ static int advance(void){
     int st[]={stats.probes,stats.executions,stats.separated_pairs,stats.live_pairs,stats.distinct};
     vals("SEARCH",st,5);value64("CUMULATIVE_TRIAL_TICKS",draft.cycles);
     if(found<0)return abstain(MALFORMED);
-    if(found || draft.nlabels==0){
+    int review=draft.review && !draft.review_asked && !found && draft.nlabels>0 &&
+               draft.issued<V11_QUESTIONS && draft.nlabels<V11_QUESTIONS;
+    if(review){
+        q=(struct v11_probe){-3,5,11,-7,0,0};
+        for(int i=0;i<draft.nlabels;i++){
+            if(!memcmp(&asked[i],&q,sizeof(q))){
+                q=(struct v11_probe){4,-2,7,-5,2,-3};break;
+            }
+        }
+        draft.review_asked=1;
+        vals("REVIEW_PROBE",&draft.nlabels,1);
+    }
+    if(found || draft.nlabels==0 || review){
         if(draft.issued>=V11_QUESTIONS||draft.nlabels>=V11_QUESTIONS)return abstain(QUOTA);
-        if(!found)q=(struct v11_probe){2,3,7,5,0,0};
+        if(!found && !review)q=(struct v11_probe){2,3,7,5,0,0};
         draft.next=q;draft.asked_valid=1;draft.stage=WAITING;draft.issued++;
         int out[]={draft.nlabels,q.x,q.y,q.acc,q.last,q.kind,q.next};vals("QUESTION",out,7);
     }else{
@@ -163,6 +176,7 @@ static int advance(void){
 }
 static void begin(int slot,const char *text,int inherit){
     memset(&draft,0,sizeof(draft));draft.slot=slot;draft.revision=v10_revision(slot);draft.winner=-1;
+    draft.review=review_mode;
     copytext(draft.key,text);
     for(int i=0;i<V10_SLOTS;i++){draft.dep[i]=v10_revision(i);draft.dep_last[i]=v11_last(i);}
     if(inherit){
@@ -292,7 +306,7 @@ void v11_memory(int s){
     if(draft.stage!=IDLE && draft.slot==s)emit_labels(draft.labels,draft.nlabels);
 }
 void v11_reset(void){
-    memset(&draft,0,sizeof(draft));memset(live,0,sizeof(live));memset(history,0,sizeof(history));forwards=0;reuses=0;
+    memset(&draft,0,sizeof(draft));memset(live,0,sizeof(live));memset(history,0,sizeof(history));forwards=0;reuses=0;review_mode=0;
     if(v11_reset_model)v11_reset_model();
 }
 void v11_cancel(int s){if(draft.slot==s)memset(&draft,0,sizeof(draft));}
@@ -303,3 +317,5 @@ int v11_reuses(void){return reuses;}
 void v11_storage(void){
     int a[]={sizeof(live),sizeof(history),sizeof(draft),sizeof(incoming)}; vals("V11_STORAGE",a,4);
 }
+
+void v11_review(int enabled){review_mode=!!enabled;vals("REVIEW",&review_mode,1);}

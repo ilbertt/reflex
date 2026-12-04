@@ -7,32 +7,10 @@ from pathlib import Path
 import tempfile
 import shutil
 import time
-from .transport import Terminal
+from .transport import Terminal, FirmwareTerminal
 from .verify import records
 
-class FirmwareTerminal(Terminal):
-    def __init__(self,image,firmware,nvram):
-        super().__init__(image,timeout=300)
-        self.command=[os.environ.get("QEMU","qemu-system-x86_64"),"-machine","q35","-accel","tcg",
-                      "-cpu","max","-m",os.environ.get("REFLEX_V11_RAM","2048M"),"-smp","1",
-                      "-nodefaults","-nic","none","-display","none","-monitor","none","-no-reboot",
-                      "-serial","stdio","-drive",f"if=pflash,format=raw,unit=0,readonly=on,file={firmware}/edk2-x86_64-code.fd",
-                      "-drive",f"if=pflash,format=raw,unit=1,file={nvram}","-device","VGA","-device","qemu-xhci",
-                      "-drive",f"if=none,id=stick,format=raw,readonly=on,file={image}",
-                      "-device","usb-storage,drive=stick,bootindex=1,removable=on"]
-        self.booting=True
-    def _line(self,timeout=None):
-        if not self.booting:
-            return super()._line(timeout)
-        deadline=time.monotonic()+90
-        while time.monotonic()<deadline:
-            line=super()._line(max(0,deadline-time.monotonic()))
-            if "REFLEX11 READY " in line:
-                self.booting=False
-                return line[line.index("REFLEX11 READY "):]
-        raise TimeoutError("UEFI did not reach guest terminal")
-
-def demonstration(guest):
+def demonstration(guest, unfamiliar=False):
     """Fixed human intentions. Only one typed answer to each question is transmitted."""
     outcomes=[]
     def stage(text,fn):
@@ -54,16 +32,24 @@ def demonstration(guest):
         return ready
     inspection=guest.request("/inspect")
     assert len(records(inspection,"STATE"))==4 and all(r[1:]==[0,0,0,0] for r in records(inspection,"STATE"))
-    first="Add x and y."
-    second="Subtract y from x."
+    if unfamiliar:
+        first="Two turnstiles logged separate entry counts. Give me the total attendance."
+        second="Change the tally: tell me how many more entrants the second gate saw than the first."
+        edit=lambda x,y,a,l:y-x
+        expected=-14
+    else:
+        first="Add x and y."
+        second="Subtract y from x."
+        edit=lambda x,y,a,l:x-y
+        expected=14
     assert stage(first,lambda x,y,a,l:x+y),outcomes
     assert (r:=records(guest.request("/run 6 9"),"RESULT")[0])[0]==0 and r[3]==15,r
     before=records(guest.request("/inspect"),"STATE")
-    assert stage("/replace "+second,lambda x,y,a,l:x-y),outcomes
+    assert stage("/replace "+second,edit),outcomes
     after=records(guest.request("/inspect"),"STATE")
     assert after[0][1]==before[0][1]+1 and after[0][2]==before[0][2] and before[1:]==after[1:]
     ran=guest.request("/run 19 5")
-    assert records(ran,"RESULT")[0][3]==14
+    assert records(ran,"RESULT")[0][3]==expected
     reuse=guest.request(second)
     assert records(reuse,"REUSE") and not records(reuse,"GENERATE")
     assert records(reuse,"DONE")[0][4]==records(ran,"DONE")[0][4]
@@ -75,6 +61,7 @@ def main():
     parser=argparse.ArgumentParser(description=__doc__)
     parser.add_argument("--image",required=True,type=Path)
     parser.add_argument("--firmware-dir",type=Path,help="Use OVMF and USB boot for a raw GPT image")
+    parser.add_argument("--unfamiliar",action="store_true",help="Sealed turnstile-count wording and reversed edit")
     parser.add_argument("--out",required=True,type=Path)
     a=parser.parse_args()
     with tempfile.TemporaryDirectory() as work:
@@ -85,7 +72,7 @@ def main():
         else:
             guest=Terminal(a.image)
         with guest:
-            try:record=demonstration(guest)
+            try:record=demonstration(guest,a.unfamiliar)
             except Exception:
                 a.out.write_text(json.dumps({"completed":False,"transcript":guest.transcript},indent=2)+"\n")
                 raise

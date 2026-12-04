@@ -18,7 +18,7 @@ def unique(candidates,callee):
     return kept
 
 
-def simulate(initial,callee,answer,ask,expand=None,limit=3,method=2,strict=True):
+def simulate(initial,callee,answer,ask,expand=None,limit=3,method=2,strict=True,require_example=True):
     """answer consumes only the selected six-field observation, never the candidate pool."""
     pool=unique(initial,callee);alive=list(range(len(pool)))
     questions=[];history=[];searches=[];waves=1
@@ -37,7 +37,7 @@ def simulate(initial,callee,answer,ask,expand=None,limit=3,method=2,strict=True)
             q,stats=ask(pool,alive,method,32,[r[0] for r in history],callee)
             if q is not None:q=tuple(q)
             searches.append(dict(alive=len(alive),stats=stats,probe=q))
-        if q is None and history:
+        if q is None and (history or not require_example):
             selected=alive[0];reason="consistent on searched observations";break
         if q is None:q=NEUTRAL
         if len(history)>=limit:

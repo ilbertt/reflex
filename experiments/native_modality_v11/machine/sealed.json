@@ -1,0 +1,26 @@
+{
+  "title": "Turnstile update followed by a retrospective event-product holdout",
+  "steps": [
+    {"send":"/inspect","expect":["STATE 0 0 0 0 0","STATE 1 0 0 0 0","STATE 2 0 0 0 0","STATE 3 0 0 0 0"]},
+    {"send":"Two turnstiles logged separate entry counts. Give me the total attendance.","expect":["GENERATE 0 16 16","QUESTION 0 4 -16 -5 9 0 0"]},
+    {"send":"/answer -12","expect":["READY "]},
+    {"send":"/confirm","expect":["INSTALL 0 1 "]},
+    {"send":"/run 6 9","expect":["RESULT 0 0 1 15 "]},
+    {"send":"/replace Change the tally: tell me how many more entrants the second gate saw than the first.","expect":["GENERATE 0 16 16","QUESTION 0 9 16 5 1 0 0"]},
+    {"send":"/answer 7","expect":["READY "]},
+    {"send":"/confirm","expect":["INSTALL 0 2 "]},
+    {"send":"/inspect","expect":["STATE 0 2 15 ","STATE 1 0 0 0 0","STATE 2 0 0 0 0","STATE 3 0 0 0 0"]},
+    {"send":"/run 19 5","expect":["RESULT 0 0 2 -14 "]},
+    {"send":"Change the tally: tell me how many more entrants the second gate saw than the first.","expect":["REUSE 0 2"],"forbid":["GENERATE "]},
+    {"send":"/replace Whenever an event arrives, multiply its pair of readings and add the product to the output we kept.","expect":["GENERATE 0 16 16","QUESTION 0 9 16 5 1 0 0"]},
+    {"send":"/answer 145","expect":["GENERATE 1 ","READY 16 2 13 1"]},
+    {"send":"/confirm","expect":["INSTALL 0 3 16 1"]},
+    {"send":"/inspect","expect":["STATE 0 3 -14 ","STATE 1 0 0 0 0"]},
+    {"send":"/after 30 3 4","expect":["TIMER 0 3 30"]},
+    {"wait":"EVENT 0 0 3 -2 1 0 1"},
+    {"send":"/after 30 -2 5","expect":["TIMER 0 3 30"]},
+    {"wait":"EVENT 0 0 3 -12 1 0 1"},
+    {"send":"Whenever an event arrives, multiply its pair of readings and add the product to the output we kept.","expect":["REUSE 0 3"],"forbid":["GENERATE "]},
+    {"send":"/memory","expect":["MEMORY_OBJECT 0 3 3 1 2 13 ","CONSTRAINT 0 9 16 5 1 0 0 0 145"]}
+  ]
+}

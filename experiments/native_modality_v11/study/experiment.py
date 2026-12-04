@@ -88,12 +88,19 @@ def main_study(ev10,features,out,replay=False,text_path=None):
                 if not valid:arms["greedy_"+arm]["exact"]=False
             f=stock[calibration["compact_arm"]];fast=f["valid"] and f["confidence"]>=calibration["cutoff"]
             arms["hierarchy"]=dict(arms["greedy_"+calibration["compact_arm"] if fast else "greedy_foundation"],fast=fast)
-            initial=unique(generator.generate(**g_args,wave=0,cap=16),callee)
-            reserve=unique(generator.generate(**g_args,wave=1,cap=32),callee)
+            provenance=[]
+            def generate(wave,cap,answers=()):
+                offered=generator.generate(**g_args,wave=wave,cap=cap,answers=answers)
+                origin={str(c["rank"]):generator.edit_origin(c["rank"]) for c in offered if c["source"]>=4}
+                parents={str(k):v for k,v in generator.parents().items()}
+                provenance.append(dict(wave=wave,answers=answers,counts=dict(generator.last_stats),parents=parents,edits=origin))
+                return offered
+            initial=unique(generate(wave=0,cap=16),callee)
+            reserve=unique(generate(wave=1,cap=32),callee)
             seen_unlabelled=unique(initial+reserve,callee)
             def expansion(history):
                 hints=[[*q[:4],*ans] for q,ans in history if q[4]==0]
-                return generator.generate(**g_args,wave=1,cap=32,answers=hints)
+                return generate(wave=1,cap=32,answers=hints)
             coverage={}
             for name,pool in [(f"compact{k}",initial[:k]) for k in (1,5,16)]+[(f"union{k}",seen_unlabelled[:k]) for k in (16,32,48)]:
                 winners=[i+1 for i,c in enumerate(pool) if judge.assess(c["rows"])["exact"]]
@@ -102,7 +109,7 @@ def main_study(ev10,features,out,replay=False,text_path=None):
             strategies=[
                 ("four_one_shot",initial[:4],False,2,True,0),("four_clarified",initial[:4],False,2,True,3),
                 ("fixed_random",initial,False,3,True,3),("random_no_expansion",initial,False,0,True,3),("first_separation",initial,False,1,True,3),
-                ("information_no_expansion",initial,False,2,True,3),("information_with_revision",initial,True,2,True,3),
+                ("information_no_expansion",initial,False,2,True,3),("disagreement_only",initial,False,2,True,3),("information_with_revision",initial,True,2,True,3),
                 ("permissive_with_revision",initial,True,2,False,3)]
             if textual:
                 txt=unique(textual[case["id"]],callee)
@@ -110,7 +117,7 @@ def main_study(ev10,features,out,replay=False,text_path=None):
             for name,pool,rev,method,strict,budget in strategies:
                 if budget==0:
                     arms[name]=disposition(case,judge,pool[0]["rows"] if pool else None);continue
-                result=simulate(pool,callee,lambda q:target_answer(case,q),ask,expansion if rev else None,budget,method,strict)
+                result=simulate(pool,callee,lambda q:target_answer(case,q),ask,expansion if rev else None,budget,method,strict,require_example=name!="disagreement_only")
                 i=result["selected"]
                 p=result["pool"][i]["rows"] if i is not None else None
                 arms[name]=disposition(case,judge,p,result["questions"],result["reason"])
@@ -118,7 +125,9 @@ def main_study(ev10,features,out,replay=False,text_path=None):
                 arms[name]["any_correct_after_generation"]=any(judge.assess(c["rows"])["exact"] for c in result["pool"])
                 arms[name]["waves"]=result["waves"]
                 traces[name]=dict(**compact_trace(result),pool=result["pool"])
-            records.append(dict(id=case["id"],group=case["group"],author=case["author"],
+            # Learned validation margin authorizes a direct decision only in this diagnostic arm.
+            arms["confidence_or_interact"]=dict(arms["hierarchy"] if fast else arms["information_with_revision"],fast=fast)
+            records.append(dict(provenance=provenance,id=case["id"],group=case["group"],author=case["author"],
                                 ambiguous=case["ambiguous"],held_composition=case["held_composition"],prompt=text,
                                 coverage=coverage,initial=initial,reserve=reserve,arms=arms,traces=traces))
             print(case["id"],len(initial),coverage["compact16"]["present"],arms["information_with_revision"]["reason"],flush=True)

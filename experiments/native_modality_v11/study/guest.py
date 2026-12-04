@@ -1,5 +1,6 @@
 """Drive independently authored intentions over an unmodified offline serial terminal."""
 import argparse
+import json
 from pathlib import Path
 import time
 from ..bench.panel import cases,answer
@@ -11,8 +12,8 @@ from experiments.native_modality_v10.learn.oracle import value
 def select(lines,label):
     return [list(map(int,l.split()[1:])) for l in lines if l.startswith(label+" ")]
 
-def transaction(t,text,reply):
-    pool={};questions=[];waves=[];start=time.monotonic_ns();lines=t.request(text)
+def transaction(t,text,reply,initial_lines=None):
+    pool={};questions=[];waves=[];start=time.monotonic_ns();lines=t.request(text) if initial_lines is None else initial_lines
     while True:
         for i,line in enumerate(lines):
             if line.startswith("CANDIDATE "):
@@ -90,6 +91,7 @@ def main(image,out,host,start,step,replay=False):
             records.append(stored)
             dest=out/(c["id"]+".json.gz")
             if replay:
+                stored=json.loads(json.dumps(stored))
                 before=read(dest)
                 for k in ("held_exact","checks","host_program_match","host_questions_match"):
                     assert before.get(k)==stored.get(k),(k,c["id"])

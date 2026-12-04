@@ -2,6 +2,7 @@
 import argparse
 from collections import Counter
 import itertools
+import json
 from pathlib import Path
 from .experiment import read,write,make_ask
 from .interaction import simulate
@@ -24,6 +25,27 @@ def coverage(row,case):
             pairs[k]=dict(i=i,j=j,**compare_z3(candidates[i]["rows"],candidates[j]["rows"],callee))
     return dict(unique_streams=len(candidates),signatures=len(set(sig)),agreeing_pairs=clashes,
                 pairs=len(candidates)*(len(candidates)-1)//2,solver=pairs)
+
+def detection(row,case):
+    # Post-hoc diagnostic only. This candidate-vs-reference search never supplies
+    # a probe, code or outcome to any generator, selector, or recorded transaction.
+    from ..search.native import choose
+    if case["ambiguous"]:return None
+    judge=Judge(case);reference=case["rows"];callee=case.get("prior_slot0")
+    assert judge.assess(reference)["exact"],case["id"]
+    wrong=[c for c in row["initial"] if not judge.assess(c["rows"])["exact"]]
+    result={}
+    for method in (0,1,2):
+        found=0;points=0;trials=0;failed=[]
+        for i,c in enumerate(wrong):
+            witness,stats=choose([c["rows"],reference],[0,1],method,32,(),callee)
+            if witness is not None:
+                assert candidate_answer(c["rows"],witness,callee)!=candidate_answer(reference,witness,callee)
+                found+=1
+            else:failed.append(i)
+            points+=stats["probes"];trials+=stats["executions"]
+        result[str(method)]=dict(wrong=len(wrong),distinguished=found,points=points,trials=trials,undetected=failed)
+    return result
 
 def controls(raw):
     counter=Counter();details=[]
@@ -73,12 +95,12 @@ def two_preferences(raw):
                              replacement_questions=second["questions"],old_version_disallowed=mismatch,
                              unrelated_sentinel_same=prior==tuple(tuple(r) for r in a)))
     return dict(id=case["id"],scope="conditional representability; offline separate profile workspaces",profiles=profiles)
-def run(out):
+def run(out,replay=False):
     global byid
     raw=read(out/"comparisons.json.gz");byid={c["id"]:c for c in cases()}
     entries=[];info={}
     for row in raw:
-        entries.append(dict(id=row["id"],**coverage(row,byid[row["id"]])))
+        entries.append(dict(id=row["id"],detection=detection(row,byid[row["id"]]),**coverage(row,byid[row["id"]])))
     for name in raw[0]["traces"]:
         traces=[r["traces"][name] for r in raw]
         q=[q for t in traces for q in t["questions"]];s=[x["stats"] for t in traces for x in t["searches"]]
@@ -93,14 +115,36 @@ def run(out):
     cache=controls(raw)
     solvers=Counter((k,v["status"]) for e in entries for k,v in e["solver"].items())
     result=dict(cache=cache["summary"],profiles=two_preferences(raw),question_cost=info,
+                posthoc_detection={m:{k:sum(e["detection"][m][k] for e in entries if e["detection"])
+                    for k in ("wrong","distinguished","points","trials")} for m in ("0","1","2")},
                 diversity=dict(unique_programs_sum=sum(e["unique_streams"] for e in entries),
                 distinct_grid_functions_sum=sum(e["signatures"] for e in entries),pairs=sum(e["pairs"] for e in entries),
                 grid_collisions=sum(e["agreeing_pairs"] for e in entries),
                 solver={f"{k}.{outcome}":n for (k,outcome),n in sorted(solvers.items())}))
-    write(out/"diagnostics.json",result)
-    write(out/"diagnostic-traces.json.gz",dict(diversity=entries,cache=cache["records"]))
+    if replay:
+        result=json.loads(json.dumps(result))
+        existing=read(out/"diagnostics.json")
+        for key in result:
+            if key!="diversity":assert existing[key]==result[key],key
+        assert {k:v for k,v in existing["diversity"].items() if k!="solver"}=={k:v for k,v in result["diversity"].items() if k!="solver"}
+        old=read(out/"diagnostic-traces.json.gz");assert old["cache"]==cache["records"]
+        for prior,new,row in zip(old["diversity"],entries,raw,strict=True):
+            assert {k:v for k,v in prior.items() if k!="solver"}=={k:v for k,v in new.items() if k!="solver"}
+            for k,proof in prior["solver"].items():
+                a,b=(row["initial"][proof[key]]["rows"] for key in ("i","j"))
+                actual=new["solver"][k]["status"];other=byid[row["id"]].get("prior_slot0")
+                if proof["status"]=="different":
+                    q=(*proof["witness"],0,0)
+                    assert candidate_answer(a,q,other)!=candidate_answer(b,q,other)
+                    assert actual!="equivalent"
+                elif proof["status"]=="equivalent":
+                    if actual=="unknown":actual=compare_z3(a,b,other,ms=2000)["status"]
+                    assert actual=="equivalent"
+    else:
+        write(out/"diagnostics.json",result)
+        write(out/"diagnostic-traces.json.gz",dict(diversity=entries,cache=cache["records"]))
     print(result["diversity"],cache["summary"],flush=True)
 
 if __name__=="__main__":
     p=argparse.ArgumentParser(description=__doc__);p.add_argument("--out",type=Path,required=True)
-    run(p.parse_args().out)
+    p.add_argument("--replay",action="store_true");a=p.parse_args();run(a.out,a.replay)
