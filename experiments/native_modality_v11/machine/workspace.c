@@ -1,0 +1,13 @@
+/* Reuse the finite compiler and CPL3 trial implementation. Revocation advances the
+   physical revision, drops the executable and preserves the last committed result. */
+#include "../../native_modality_v10/machine/workspace.c"
+int v11_deactivate(int slot) {
+    if((unsigned)slot>=V10_SLOTS)return HANDLE;
+    struct object *old=&objects[slot];
+    if(old->revision==2147483647)return QUOTA;
+    int last=old->last,revision=old->revision+1;
+    if(active_slot==slot){v10_drop_code();active_slot=-1;}
+    memset(old,0,sizeof(*old));old->last=last;old->revision=revision;
+    return OK;
+}
+int v11_last(int slot){return (unsigned)slot<V10_SLOTS?objects[slot].last:0;}
