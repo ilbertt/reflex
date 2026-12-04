@@ -1,0 +1,7 @@
+# Reflex v10 progress
+
+The starting point is the verified public v9 commit `223c5fac0c6693aa7ff7c798abb356055ad31d2e`. Isolated worktrees own baseline profiling and prefix reuse, the protected numerical workspace, and pretrained numerical readouts. The lead owns the independent held panel, inference routing, integration, RunPod resources, cross-platform measurements and publication.
+
+Four slots hold bounded arithmetic SSA programs and their individual last results. The shared representation is a signed integer row [opcode,a,b,c] with at most 16 rows and backward references. Inputs are X, Y, accumulator and previous result. Primitives cover signed immediates, addition, subtraction, multiplication, comparison, select and a bounded call to another installed object. The operating contract is one raw human line for generation and numerical observations for execution. Procedures for fitting or checking programs remain offline.
+
+RunPod returned zero pods and zero network/global volumes at entry; the prepaid balance was $3.9140862598. The experiment budget is $2.365810. One native Linux CPU process would address a specific uncertainty that an ARM Mac running x86 emulation cannot resolve. Use a short-lived 2-vCPU secure CPU pod if available, without attempting guest boot or KVM there. Only reviewed public weights, source and synthetic inputs may go to the pod. No identified physical PC has been authorized for direct boot.
