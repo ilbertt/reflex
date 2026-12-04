@@ -16,9 +16,16 @@ def same_panel(original,fresh):
         for phase in ("first","again"):
             for key in ("status","route","state"):
                 assert a[phase][key]==b[phase][key],(a["id"],phase,key)
+            # A different number of emulator workers repartitions the preceding cases.
+            # The global counter depends on that history; compare this request's calls.
+            assert [p[7] for p in a[phase]["profiles"]]==[p[7] for p in b[phase]["profiles"]]
+        for r in (a,b):
+            done=next(s for s in reversed(r["first"]["lines"]) if s.startswith("DONE "))
+            forwards=int(done.split()[5])
+            assert all(t["forward_count"]==forwards for t in r["executions"]),(r["id"],"routine inference")
         assert len(a["executions"])==len(b["executions"])
         for x,y in zip(a["executions"],b["executions"],strict=True):
-            for key in ("text","status","actual","expected","prior_last","forward_count"):
+            for key in ("text","status","actual","expected","prior_last"):
                 assert x[key]==y[key],(a["id"],key)
 
 if __name__=="__main__":
