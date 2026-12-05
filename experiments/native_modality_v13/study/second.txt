@@ -1,0 +1,12 @@
+1. Look at both readings. Report the lower one if it is below zero; report zero if neither reading is negative.
+2. Keep a count of rows whose first field falls strictly short of that row's second field. A tie adds nothing.
+3. When a new pair arrives, matching readings clear the stored display. Otherwise leave its old value there.
+4. Add the two input fields first and check that the subtotal fits. Then take the saved display away from that subtotal.
+5. Deduct the saved display from the second reading first, checking that difference. Then increase it by the first reading.
+6. Treat both bit patterns as unsigned for the comparison. Return the original signed x only if it is strictly smaller; else return zero.
+7. Use the square already saved in slot zero on the second reading. Take that result away from the first reading.
+8. For each event, use the square in slot zero on the first input. Debit the result from the previously stored display.
+9. Count every one-bit in the first field's full 32-bit pattern, including its high bit.
+10. Give me the two incoming readings together, in their original order, as one pair.
+11. Flag the bad rows for me when they arrive.
+12. Count consecutive negative readings in the first channel. A negative extends the streak by one; zero or a positive breaks it.

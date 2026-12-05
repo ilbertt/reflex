@@ -1,0 +1,18 @@
+[
+  {
+    "utterance": "Contribute x to acc only when x is below y; otherwise preserve acc.",
+    "expression": "ite((x < y), (acc + x), acc)"
+  },
+  {
+    "utterance": "Subtract y from x, then multiply by the gap obtained by subtracting acc from last.",
+    "expression": "(x - y) * (last - acc)"
+  },
+  {
+    "utterance": "If x equals last, return acc minus y; otherwise return last minus x.",
+    "expression": "ite((x == last), (acc - y), (last - x))"
+  },
+  {
+    "utterance": "For two events, add x to acc first, then multiply the resulting state by y.",
+    "expression": "(acc + x) * y"
+  }
+]
