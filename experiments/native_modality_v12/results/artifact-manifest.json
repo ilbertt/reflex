@@ -1,0 +1,2293 @@
+{
+  "assets": {
+    "native_modality_v12": {
+      "name": "native-modality-v12-evidence.tar.gz",
+      "sha256": "3fd0665e6b29828048528ce50a1ec148d620d56a707369bfc4c10b14803d485f"
+    }
+  },
+  "paths": {
+    "experiments/native_modality_v12/.runs/evidence/discovery/discovery-checks.json": {
+      "bytes": 633,
+      "group": "native_modality_v12",
+      "oid": "30eb0cd40b1af5ada192407e0f5f4c22f9b3ee1d09ee9538d983680c02e1d682",
+      "private": false,
+      "sha256": "30eb0cd40b1af5ada192407e0f5f4c22f9b3ee1d09ee9538d983680c02e1d682"
+    },
+    "experiments/native_modality_v12/.runs/evidence/discovery/historical-candidates.json.gz": {
+      "bytes": 47539,
+      "group": "native_modality_v12",
+      "oid": "ff86bdeba8dc6aab22d6364a2e3c31d171e42e9d5ff586afe8bc2c21b01f4d43",
+      "private": false,
+      "sha256": "ff86bdeba8dc6aab22d6364a2e3c31d171e42e9d5ff586afe8bc2c21b01f4d43"
+    },
+    "experiments/native_modality_v12/.runs/evidence/discovery/historical.json": {
+      "bytes": 877,
+      "group": "native_modality_v12",
+      "oid": "4e55a821205f46f45f7cadca0c0947ac3366e345d222349d444b367471dc6aae",
+      "private": false,
+      "sha256": "4e55a821205f46f45f7cadca0c0947ac3366e345d222349d444b367471dc6aae"
+    },
+    "experiments/native_modality_v12/.runs/evidence/machine/checkpoint.json": {
+      "bytes": 7333,
+      "group": "native_modality_v12",
+      "oid": "56d1af84e7d569f351fd497f169a0033ed3fc65ba6cfbb0febeb4e32b9bae040",
+      "private": false,
+      "sha256": "56d1af84e7d569f351fd497f169a0033ed3fc65ba6cfbb0febeb4e32b9bae040"
+    },
+    "experiments/native_modality_v12/.runs/evidence/machine/cohort/A.0.json.gz": {
+      "bytes": 9986,
+      "group": "native_modality_v12",
+      "oid": "dddee3e8c4a00b40496bbbbbfe7bc9ead318e5e2636689ddc88f7c3cfe3213c5",
+      "private": false,
+      "sha256": "dddee3e8c4a00b40496bbbbbfe7bc9ead318e5e2636689ddc88f7c3cfe3213c5"
+    },
+    "experiments/native_modality_v12/.runs/evidence/machine/cohort/A.1.json.gz": {
+      "bytes": 9127,
+      "group": "native_modality_v12",
+      "oid": "630fa0c01a622d4c93d9fc2ee41f61cc05a6f0fc34ecb4917dff5e6890dcf0f8",
+      "private": false,
+      "sha256": "630fa0c01a622d4c93d9fc2ee41f61cc05a6f0fc34ecb4917dff5e6890dcf0f8"
+    },
+    "experiments/native_modality_v12/.runs/evidence/machine/cohort/A.2.json.gz": {
+      "bytes": 9731,
+      "group": "native_modality_v12",
+      "oid": "6f9b83f60809f3c828f97c17d45168c1dda0431c635be9efc108c59b3e259c29",
+      "private": false,
+      "sha256": "6f9b83f60809f3c828f97c17d45168c1dda0431c635be9efc108c59b3e259c29"
+    },
+    "experiments/native_modality_v12/.runs/evidence/machine/cohort/A.3.json.gz": {
+      "bytes": 8929,
+      "group": "native_modality_v12",
+      "oid": "60a83c94b2a63fc5655ccade643a9d395a04b9dc8fb1ae816fdf01100a05ee85",
+      "private": false,
+      "sha256": "60a83c94b2a63fc5655ccade643a9d395a04b9dc8fb1ae816fdf01100a05ee85"
+    },
+    "experiments/native_modality_v12/.runs/evidence/machine/cohort/B.0.json.gz": {
+      "bytes": 7194,
+      "group": "native_modality_v12",
+      "oid": "ca62fd97118c93141394b87cf6803f1b75a966f0146c22000dab5db54a2172ad",
+      "private": false,
+      "sha256": "ca62fd97118c93141394b87cf6803f1b75a966f0146c22000dab5db54a2172ad"
+    },
+    "experiments/native_modality_v12/.runs/evidence/machine/cohort/B.1.json.gz": {
+      "bytes": 7169,
+      "group": "native_modality_v12",
+      "oid": "28377d5d1c83880f795c086b9a0d8aa781fbd59838a63d5820ea0f38a97ddbc1",
+      "private": false,
+      "sha256": "28377d5d1c83880f795c086b9a0d8aa781fbd59838a63d5820ea0f38a97ddbc1"
+    },
+    "experiments/native_modality_v12/.runs/evidence/machine/cohort/B.2.json.gz": {
+      "bytes": 6604,
+      "group": "native_modality_v12",
+      "oid": "6154d7c03853f7ae498b1fdcd51c9728174c18a2ecccf5a57489a9cdf9708850",
+      "private": false,
+      "sha256": "6154d7c03853f7ae498b1fdcd51c9728174c18a2ecccf5a57489a9cdf9708850"
+    },
+    "experiments/native_modality_v12/.runs/evidence/machine/cohort/B.3.json.gz": {
+      "bytes": 8194,
+      "group": "native_modality_v12",
+      "oid": "63ea2981b961981281929ae223ff787bcb13bbe7d5fe97857fc79f03071deb3b",
+      "private": false,
+      "sha256": "63ea2981b961981281929ae223ff787bcb13bbe7d5fe97857fc79f03071deb3b"
+    },
+    "experiments/native_modality_v12/.runs/evidence/machine/cohort/C.0.json.gz": {
+      "bytes": 6898,
+      "group": "native_modality_v12",
+      "oid": "11e65bfa9385d10cf086619e81a81d610b273c0d78a04b84eb81c3eeee4bf675",
+      "private": false,
+      "sha256": "11e65bfa9385d10cf086619e81a81d610b273c0d78a04b84eb81c3eeee4bf675"
+    },
+    "experiments/native_modality_v12/.runs/evidence/machine/cohort/C.1.json.gz": {
+      "bytes": 6868,
+      "group": "native_modality_v12",
+      "oid": "f947e49a4deda04b85751073ba70e8f40c3a19a6cf52292c85519c8284f95a5e",
+      "private": false,
+      "sha256": "f947e49a4deda04b85751073ba70e8f40c3a19a6cf52292c85519c8284f95a5e"
+    },
+    "experiments/native_modality_v12/.runs/evidence/machine/cohort/C.2.json.gz": {
+      "bytes": 5924,
+      "group": "native_modality_v12",
+      "oid": "a332585f5f4d7109c5a9e4f0e5c9503619a5193b85c3fdb6858b8d72816ef116",
+      "private": false,
+      "sha256": "a332585f5f4d7109c5a9e4f0e5c9503619a5193b85c3fdb6858b8d72816ef116"
+    },
+    "experiments/native_modality_v12/.runs/evidence/machine/cohort/C.3.json.gz": {
+      "bytes": 8583,
+      "group": "native_modality_v12",
+      "oid": "7b82fbb88be5e71bff8dfd8d60a3f481119b2031be09f1e4aa27ea720ccd1c04",
+      "private": false,
+      "sha256": "7b82fbb88be5e71bff8dfd8d60a3f481119b2031be09f1e4aa27ea720ccd1c04"
+    },
+    "experiments/native_modality_v12/.runs/evidence/machine/cohort/D.0.json.gz": {
+      "bytes": 10148,
+      "group": "native_modality_v12",
+      "oid": "e9d43ac5a8d29ca7046ad2e29d9b463b3e6b90162b459da84e445e2bede15e2e",
+      "private": false,
+      "sha256": "e9d43ac5a8d29ca7046ad2e29d9b463b3e6b90162b459da84e445e2bede15e2e"
+    },
+    "experiments/native_modality_v12/.runs/evidence/machine/cohort/D.1.json.gz": {
+      "bytes": 9327,
+      "group": "native_modality_v12",
+      "oid": "cc0529b9e7ebeb4e694fb5d5b73b02d32397659e5ca0cd528d9babcae4788567",
+      "private": false,
+      "sha256": "cc0529b9e7ebeb4e694fb5d5b73b02d32397659e5ca0cd528d9babcae4788567"
+    },
+    "experiments/native_modality_v12/.runs/evidence/machine/cohort/D.2.json.gz": {
+      "bytes": 3911,
+      "group": "native_modality_v12",
+      "oid": "7051883642999fb4908f3799b94f90074d96f98d985bd7d66b3c9bbd1b4f6510",
+      "private": false,
+      "sha256": "7051883642999fb4908f3799b94f90074d96f98d985bd7d66b3c9bbd1b4f6510"
+    },
+    "experiments/native_modality_v12/.runs/evidence/machine/cohort/D.3.json.gz": {
+      "bytes": 7018,
+      "group": "native_modality_v12",
+      "oid": "ac887155134b90b7d1039040cf36cdc18567d163fdf8f8b259c45df8f7e79054",
+      "private": false,
+      "sha256": "ac887155134b90b7d1039040cf36cdc18567d163fdf8f8b259c45df8f7e79054"
+    },
+    "experiments/native_modality_v12/.runs/evidence/machine/cohort/E.0.json.gz": {
+      "bytes": 6360,
+      "group": "native_modality_v12",
+      "oid": "30f0600fd8018c7482cbde3c5233a9213750a509ff2db6ece572ef6973ca6f5b",
+      "private": false,
+      "sha256": "30f0600fd8018c7482cbde3c5233a9213750a509ff2db6ece572ef6973ca6f5b"
+    },
+    "experiments/native_modality_v12/.runs/evidence/machine/cohort/E.1.json.gz": {
+      "bytes": 6333,
+      "group": "native_modality_v12",
+      "oid": "f4740a2a06b3bcb8343428d6678d6c8c8340a82876fa803b2e8c2ffffcd9a844",
+      "private": false,
+      "sha256": "f4740a2a06b3bcb8343428d6678d6c8c8340a82876fa803b2e8c2ffffcd9a844"
+    },
+    "experiments/native_modality_v12/.runs/evidence/machine/cohort/E.2.json.gz": {
+      "bytes": 6483,
+      "group": "native_modality_v12",
+      "oid": "b79b16039c84d7f95424f93632db62547d203a541d6a62973827d4b417111f66",
+      "private": false,
+      "sha256": "b79b16039c84d7f95424f93632db62547d203a541d6a62973827d4b417111f66"
+    },
+    "experiments/native_modality_v12/.runs/evidence/machine/cohort/E.3.json.gz": {
+      "bytes": 8812,
+      "group": "native_modality_v12",
+      "oid": "309ca9c217bab267c0b906933c3221ff7fa4cc797ff0f87d62dd4db95d43e8d7",
+      "private": false,
+      "sha256": "309ca9c217bab267c0b906933c3221ff7fa4cc797ff0f87d62dd4db95d43e8d7"
+    },
+    "experiments/native_modality_v12/.runs/evidence/machine/cohort/F.0.json.gz": {
+      "bytes": 3943,
+      "group": "native_modality_v12",
+      "oid": "386f0268de806505cf4f2b5ffb472ecbdbd01b463b579cc3601e26de28689798",
+      "private": false,
+      "sha256": "386f0268de806505cf4f2b5ffb472ecbdbd01b463b579cc3601e26de28689798"
+    },
+    "experiments/native_modality_v12/.runs/evidence/machine/cohort/F.1.json.gz": {
+      "bytes": 3887,
+      "group": "native_modality_v12",
+      "oid": "5e30543562c6046cd3ef222e9d803b7db1ec426d188cb1be5dc49db8ec4a2f46",
+      "private": false,
+      "sha256": "5e30543562c6046cd3ef222e9d803b7db1ec426d188cb1be5dc49db8ec4a2f46"
+    },
+    "experiments/native_modality_v12/.runs/evidence/machine/cohort/F.2.json.gz": {
+      "bytes": 4270,
+      "group": "native_modality_v12",
+      "oid": "ff23e5231c74eb91c537b6a45c64636469dafcafc3ed73eaf4588c5e56ccd02b",
+      "private": false,
+      "sha256": "ff23e5231c74eb91c537b6a45c64636469dafcafc3ed73eaf4588c5e56ccd02b"
+    },
+    "experiments/native_modality_v12/.runs/evidence/machine/cohort/F.3.json.gz": {
+      "bytes": 8201,
+      "group": "native_modality_v12",
+      "oid": "106b4f6362afcde5c4264c432c31357a972be334bb411d09af0194e623221a20",
+      "private": false,
+      "sha256": "106b4f6362afcde5c4264c432c31357a972be334bb411d09af0194e623221a20"
+    },
+    "experiments/native_modality_v12/.runs/evidence/machine/cohort/support.json": {
+      "bytes": 539,
+      "group": "native_modality_v12",
+      "oid": "d5bbbe1db088b40d0d0499726a74a723ed6bb8be967649499292fed885550fce",
+      "private": false,
+      "sha256": "d5bbbe1db088b40d0d0499726a74a723ed6bb8be967649499292fed885550fce"
+    },
+    "experiments/native_modality_v12/.runs/evidence/machine/development-composition.json": {
+      "bytes": 77795,
+      "group": "native_modality_v12",
+      "oid": "a381a956146e9e73cb703d528019660cc6483702067133808b1f735acaeeea47",
+      "private": false,
+      "sha256": "a381a956146e9e73cb703d528019660cc6483702067133808b1f735acaeeea47"
+    },
+    "experiments/native_modality_v12/.runs/evidence/machine/development-notebook.json": {
+      "bytes": 265292,
+      "group": "native_modality_v12",
+      "oid": "6a339dfd9f033719fe631f6939cc004b7942f25ad3c0f610362cfa9a70e434d9",
+      "private": false,
+      "sha256": "6a339dfd9f033719fe631f6939cc004b7942f25ad3c0f610362cfa9a70e434d9"
+    },
+    "experiments/native_modality_v12/.runs/evidence/machine/fixture.json": {
+      "bytes": 24913,
+      "group": "native_modality_v12",
+      "oid": "3291b50a9324495dae122828638f232342fd28d45bff732720d22606f0b1cc53",
+      "private": false,
+      "sha256": "3291b50a9324495dae122828638f232342fd28d45bff732720d22606f0b1cc53"
+    },
+    "experiments/native_modality_v12/.runs/evidence/machine/latency.json": {
+      "bytes": 111559,
+      "group": "native_modality_v12",
+      "oid": "ff9f13312d06d5c155f1137b0ca590844eec7b26a55fa8da91c55391d2de5082",
+      "private": false,
+      "sha256": "ff9f13312d06d5c155f1137b0ca590844eec7b26a55fa8da91c55391d2de5082"
+    },
+    "experiments/native_modality_v12/.runs/evidence/machine/layouts.json": {
+      "bytes": 2454,
+      "group": "native_modality_v12",
+      "oid": "66c88884f20d84444286395e8244c1247b1b19047ec30ea8bd423f6c51d292b6",
+      "private": false,
+      "sha256": "66c88884f20d84444286395e8244c1247b1b19047ec30ea8bd423f6c51d292b6"
+    },
+    "experiments/native_modality_v12/.runs/evidence/machine/notebook-summary.json": {
+      "bytes": 12703,
+      "group": "native_modality_v12",
+      "oid": "799726a3c252ec3d7adf98b9076e1ed54ffa1a23b8e16838cbc29873287984c0",
+      "private": false,
+      "sha256": "799726a3c252ec3d7adf98b9076e1ed54ffa1a23b8e16838cbc29873287984c0"
+    },
+    "experiments/native_modality_v12/.runs/evidence/machine/numerical-path.json": {
+      "bytes": 587,
+      "group": "native_modality_v12",
+      "oid": "c23a7575fa7645244e6089c7d131e0ef7f516b45c4d13486a1da1bba74047b97",
+      "private": false,
+      "sha256": "c23a7575fa7645244e6089c7d131e0ef7f516b45c4d13486a1da1bba74047b97"
+    },
+    "experiments/native_modality_v12/.runs/evidence/machine/protection.json": {
+      "bytes": 2002,
+      "group": "native_modality_v12",
+      "oid": "11efba60ac48654ccdf9009d46d7a4c9c66838e3558f871bb73af866c5c77699",
+      "private": false,
+      "sha256": "11efba60ac48654ccdf9009d46d7a4c9c66838e3558f871bb73af866c5c77699"
+    },
+    "experiments/native_modality_v12/.runs/evidence/machine/ram.json": {
+      "bytes": 1733,
+      "group": "native_modality_v12",
+      "oid": "9d2605249f488cec6701596a736ee0b89ce759046590c270f8a2a69736cb527e",
+      "private": false,
+      "sha256": "9d2605249f488cec6701596a736ee0b89ce759046590c270f8a2a69736cb527e"
+    },
+    "experiments/native_modality_v12/.runs/evidence/machine/sealed-composition.json": {
+      "bytes": 78161,
+      "group": "native_modality_v12",
+      "oid": "2be0b76c9b3a355a7194cebeb91177c521f008808effaafef41b489b8d94e0cc",
+      "private": false,
+      "sha256": "2be0b76c9b3a355a7194cebeb91177c521f008808effaafef41b489b8d94e0cc"
+    },
+    "experiments/native_modality_v12/.runs/evidence/machine/sealed-firmware.json": {
+      "bytes": 80334,
+      "group": "native_modality_v12",
+      "oid": "caab884a799e6f1b930c9750b36725fa7c6942af2d66f19ba7fce739d96db030",
+      "private": false,
+      "sha256": "caab884a799e6f1b930c9750b36725fa7c6942af2d66f19ba7fce739d96db030"
+    },
+    "experiments/native_modality_v12/.runs/evidence/machine/sealed-new-structure.json": {
+      "bytes": 63485,
+      "group": "native_modality_v12",
+      "oid": "a994c7dd52f1bc13a19f05622423332d0916a89171273c9e1d1a91864baf4365",
+      "private": false,
+      "sha256": "a994c7dd52f1bc13a19f05622423332d0916a89171273c9e1d1a91864baf4365"
+    },
+    "experiments/native_modality_v12/.runs/evidence/machine/sealed-notebook.json": {
+      "bytes": 141327,
+      "group": "native_modality_v12",
+      "oid": "1f6fab2fbbbe8609d97daaca2e1db4a0f693bf9433819339fbaf4a50b60ac29f",
+      "private": false,
+      "sha256": "1f6fab2fbbbe8609d97daaca2e1db4a0f693bf9433819339fbaf4a50b60ac29f"
+    },
+    "experiments/native_modality_v12/.runs/evidence/machine/standalone.cast": {
+      "bytes": 31581,
+      "group": "native_modality_v12",
+      "oid": "78924b8e008101899725eb8414ed5319bb69108e3abff9332825e63794a301be",
+      "private": false,
+      "sha256": "78924b8e008101899725eb8414ed5319bb69108e3abff9332825e63794a301be"
+    },
+    "experiments/native_modality_v12/.runs/evidence/study/0/01.external.json.gz": {
+      "bytes": 2387,
+      "group": "native_modality_v12",
+      "oid": "e680aa6486229a448d2055273ab5e0a107102f10252ad03981b9f6a137af646a",
+      "private": false,
+      "sha256": "e680aa6486229a448d2055273ab5e0a107102f10252ad03981b9f6a137af646a"
+    },
+    "experiments/native_modality_v12/.runs/evidence/study/0/01.independent.json.gz": {
+      "bytes": 2456,
+      "group": "native_modality_v12",
+      "oid": "d0b0ca0b4d21ab3bac4f88362e65e3a1b82c6622dc4e76d27bde67c7b1f56d86",
+      "private": false,
+      "sha256": "d0b0ca0b4d21ab3bac4f88362e65e3a1b82c6622dc4e76d27bde67c7b1f56d86"
+    },
+    "experiments/native_modality_v12/.runs/evidence/study/0/01.primary.json.gz": {
+      "bytes": 3918,
+      "group": "native_modality_v12",
+      "oid": "0dcf96f4df6daec8e80e604dc301ae9c297f2fce78a263ad7925a4e3fde6a2c8",
+      "private": false,
+      "sha256": "0dcf96f4df6daec8e80e604dc301ae9c297f2fce78a263ad7925a4e3fde6a2c8"
+    },
+    "experiments/native_modality_v12/.runs/evidence/study/0/02.independent.json.gz": {
+      "bytes": 2463,
+      "group": "native_modality_v12",
+      "oid": "847c13299484536824465b6f480c4771a32e406cd40b776749ef9ab5a360d334",
+      "private": false,
+      "sha256": "847c13299484536824465b6f480c4771a32e406cd40b776749ef9ab5a360d334"
+    },
+    "experiments/native_modality_v12/.runs/evidence/study/0/02.primary.json.gz": {
+      "bytes": 4175,
+      "group": "native_modality_v12",
+      "oid": "894b87a7f29097adacea25c43906b8fb141212cea22ccadcc1e2ebc10f4c6e63",
+      "private": false,
+      "sha256": "894b87a7f29097adacea25c43906b8fb141212cea22ccadcc1e2ebc10f4c6e63"
+    },
+    "experiments/native_modality_v12/.runs/evidence/study/0/03.independent.json.gz": {
+      "bytes": 2249,
+      "group": "native_modality_v12",
+      "oid": "c6dd7eb00222799c03428c93f58f6ce2719fbb4bcee4e496696a05ab7e4bddaf",
+      "private": false,
+      "sha256": "c6dd7eb00222799c03428c93f58f6ce2719fbb4bcee4e496696a05ab7e4bddaf"
+    },
+    "experiments/native_modality_v12/.runs/evidence/study/0/03.primary.json.gz": {
+      "bytes": 2583,
+      "group": "native_modality_v12",
+      "oid": "2b09fe1a68deae565215ca7e322ecf64ba7fadacc3aa7a2e46d2735cf3fd3015",
+      "private": false,
+      "sha256": "2b09fe1a68deae565215ca7e322ecf64ba7fadacc3aa7a2e46d2735cf3fd3015"
+    },
+    "experiments/native_modality_v12/.runs/evidence/study/0/04.external.json.gz": {
+      "bytes": 4111,
+      "group": "native_modality_v12",
+      "oid": "3c3fedacb46604c4c822d6e08d51dd1c81379618ac578c6152eb954664c31f6b",
+      "private": false,
+      "sha256": "3c3fedacb46604c4c822d6e08d51dd1c81379618ac578c6152eb954664c31f6b"
+    },
+    "experiments/native_modality_v12/.runs/evidence/study/0/04.independent.json.gz": {
+      "bytes": 2021,
+      "group": "native_modality_v12",
+      "oid": "8f136b3055d87422a672b228cf4466b4779bae17afa2b22513e764564c8c9a91",
+      "private": false,
+      "sha256": "8f136b3055d87422a672b228cf4466b4779bae17afa2b22513e764564c8c9a91"
+    },
+    "experiments/native_modality_v12/.runs/evidence/study/0/04.primary.json.gz": {
+      "bytes": 2640,
+      "group": "native_modality_v12",
+      "oid": "dc762d5f9a04c02bbd14eedd18f986ee882205631f45b895b21358bdeaaab430",
+      "private": false,
+      "sha256": "dc762d5f9a04c02bbd14eedd18f986ee882205631f45b895b21358bdeaaab430"
+    },
+    "experiments/native_modality_v12/.runs/evidence/study/0/05.independent.json.gz": {
+      "bytes": 4151,
+      "group": "native_modality_v12",
+      "oid": "c066fe2c80922755c91bb664e8bcf52779b9069196a972ecd3e51666bdb00e9b",
+      "private": false,
+      "sha256": "c066fe2c80922755c91bb664e8bcf52779b9069196a972ecd3e51666bdb00e9b"
+    },
+    "experiments/native_modality_v12/.runs/evidence/study/0/05.primary.json.gz": {
+      "bytes": 2412,
+      "group": "native_modality_v12",
+      "oid": "002d685abb19f3f24248d5e8d388ee161c591ff63d5dc86a88b57c75ca9eacf0",
+      "private": false,
+      "sha256": "002d685abb19f3f24248d5e8d388ee161c591ff63d5dc86a88b57c75ca9eacf0"
+    },
+    "experiments/native_modality_v12/.runs/evidence/study/0/06.external.json.gz": {
+      "bytes": 2680,
+      "group": "native_modality_v12",
+      "oid": "dda7d2bdf5662c74b44360f5f202f7a58d301725fe64c45a3d04c127f3136bd4",
+      "private": false,
+      "sha256": "dda7d2bdf5662c74b44360f5f202f7a58d301725fe64c45a3d04c127f3136bd4"
+    },
+    "experiments/native_modality_v12/.runs/evidence/study/0/06.independent.json.gz": {
+      "bytes": 2163,
+      "group": "native_modality_v12",
+      "oid": "0a533f39cb8cb71944d2edc365323d68a0d07acff9de0bc1ad4e0492ed0b3044",
+      "private": false,
+      "sha256": "0a533f39cb8cb71944d2edc365323d68a0d07acff9de0bc1ad4e0492ed0b3044"
+    },
+    "experiments/native_modality_v12/.runs/evidence/study/0/06.primary.json.gz": {
+      "bytes": 2489,
+      "group": "native_modality_v12",
+      "oid": "2e3233d14a726bd103120337df0874a1712d024313c868481f9b4dca229b0464",
+      "private": false,
+      "sha256": "2e3233d14a726bd103120337df0874a1712d024313c868481f9b4dca229b0464"
+    },
+    "experiments/native_modality_v12/.runs/evidence/study/0/07.independent.json.gz": {
+      "bytes": 2223,
+      "group": "native_modality_v12",
+      "oid": "ef8cf6f002f9c83aa105725ec00b0cf6f63b764f84999d70a3d22cdb84eb3632",
+      "private": false,
+      "sha256": "ef8cf6f002f9c83aa105725ec00b0cf6f63b764f84999d70a3d22cdb84eb3632"
+    },
+    "experiments/native_modality_v12/.runs/evidence/study/0/07.primary.json.gz": {
+      "bytes": 3002,
+      "group": "native_modality_v12",
+      "oid": "1918800397eb14167669bb413c26d18f77493ea26449c4ac05d7fa989606b22d",
+      "private": false,
+      "sha256": "1918800397eb14167669bb413c26d18f77493ea26449c4ac05d7fa989606b22d"
+    },
+    "experiments/native_modality_v12/.runs/evidence/study/0/08.external.json.gz": {
+      "bytes": 2853,
+      "group": "native_modality_v12",
+      "oid": "fa817ddcdf2924b0e6cef58e3eaf37c9dede181af681420834240c5f5d8a68a8",
+      "private": false,
+      "sha256": "fa817ddcdf2924b0e6cef58e3eaf37c9dede181af681420834240c5f5d8a68a8"
+    },
+    "experiments/native_modality_v12/.runs/evidence/study/0/08.independent.json.gz": {
+      "bytes": 2726,
+      "group": "native_modality_v12",
+      "oid": "188196aca06533eb16add1bd62322dad37fa3b1a910364d48c5d0796a8dff5aa",
+      "private": false,
+      "sha256": "188196aca06533eb16add1bd62322dad37fa3b1a910364d48c5d0796a8dff5aa"
+    },
+    "experiments/native_modality_v12/.runs/evidence/study/0/08.primary.json.gz": {
+      "bytes": 2577,
+      "group": "native_modality_v12",
+      "oid": "afa4e0ab26484d48e3ef21a7ae7114439f028b42181e17318c98f7804087cd3e",
+      "private": false,
+      "sha256": "afa4e0ab26484d48e3ef21a7ae7114439f028b42181e17318c98f7804087cd3e"
+    },
+    "experiments/native_modality_v12/.runs/evidence/study/0/09.independent.json.gz": {
+      "bytes": 2441,
+      "group": "native_modality_v12",
+      "oid": "c1b00407705babdf05cd8981e73210bda5d7f22ff12d32b663f1d7f7a787d4dc",
+      "private": false,
+      "sha256": "c1b00407705babdf05cd8981e73210bda5d7f22ff12d32b663f1d7f7a787d4dc"
+    },
+    "experiments/native_modality_v12/.runs/evidence/study/0/09.primary.json.gz": {
+      "bytes": 2501,
+      "group": "native_modality_v12",
+      "oid": "ba27624a2aaed7fd1509d35127a7fb2d5f4b89588b232fa2180650d6f7469a5b",
+      "private": false,
+      "sha256": "ba27624a2aaed7fd1509d35127a7fb2d5f4b89588b232fa2180650d6f7469a5b"
+    },
+    "experiments/native_modality_v12/.runs/evidence/study/0/10.independent.json.gz": {
+      "bytes": 4480,
+      "group": "native_modality_v12",
+      "oid": "5efce473e3fb3e9caa1f35ed327d2624b41d361009a6e0a556497fdf38c5bf11",
+      "private": false,
+      "sha256": "5efce473e3fb3e9caa1f35ed327d2624b41d361009a6e0a556497fdf38c5bf11"
+    },
+    "experiments/native_modality_v12/.runs/evidence/study/0/10.primary.json.gz": {
+      "bytes": 3778,
+      "group": "native_modality_v12",
+      "oid": "f469af74b3293eabe870e193d43ea43148f634be14b89c324698cfd878916c7f",
+      "private": false,
+      "sha256": "f469af74b3293eabe870e193d43ea43148f634be14b89c324698cfd878916c7f"
+    },
+    "experiments/native_modality_v12/.runs/evidence/study/0/11.independent.json.gz": {
+      "bytes": 3521,
+      "group": "native_modality_v12",
+      "oid": "04dcc1e685f7b9fcc4b62211f7bf904febf76f6a0f92647dd7aab9d036398d0e",
+      "private": false,
+      "sha256": "04dcc1e685f7b9fcc4b62211f7bf904febf76f6a0f92647dd7aab9d036398d0e"
+    },
+    "experiments/native_modality_v12/.runs/evidence/study/0/11.primary.json.gz": {
+      "bytes": 2531,
+      "group": "native_modality_v12",
+      "oid": "83c4a787f6dd145a5b42ca9f7040968af551d0b6afc8f9d14b6fc7784433d842",
+      "private": false,
+      "sha256": "83c4a787f6dd145a5b42ca9f7040968af551d0b6afc8f9d14b6fc7784433d842"
+    },
+    "experiments/native_modality_v12/.runs/evidence/study/0/12.external.json.gz": {
+      "bytes": 4730,
+      "group": "native_modality_v12",
+      "oid": "04c44a555a53cbc42aae93afa2a608f61fe4f43d3efce7d0e6465811eb3d2d4b",
+      "private": false,
+      "sha256": "04c44a555a53cbc42aae93afa2a608f61fe4f43d3efce7d0e6465811eb3d2d4b"
+    },
+    "experiments/native_modality_v12/.runs/evidence/study/0/12.independent.json.gz": {
+      "bytes": 2641,
+      "group": "native_modality_v12",
+      "oid": "b8dd7741a801a2bb1356a3f8e8912e6d733e94bcbc22a031265721ad9c53a4b8",
+      "private": false,
+      "sha256": "b8dd7741a801a2bb1356a3f8e8912e6d733e94bcbc22a031265721ad9c53a4b8"
+    },
+    "experiments/native_modality_v12/.runs/evidence/study/0/12.primary.json.gz": {
+      "bytes": 2652,
+      "group": "native_modality_v12",
+      "oid": "1fb477a0dfcc26f3f7c32dedcaa364e7cb77529f0bfb2f51c9a16d07ecde7dc1",
+      "private": false,
+      "sha256": "1fb477a0dfcc26f3f7c32dedcaa364e7cb77529f0bfb2f51c9a16d07ecde7dc1"
+    },
+    "experiments/native_modality_v12/.runs/evidence/study/0/13.independent.json.gz": {
+      "bytes": 2866,
+      "group": "native_modality_v12",
+      "oid": "55d255b436ae920964700dea4508d0aa355a2bc4ab3876a25252840aa96bb039",
+      "private": false,
+      "sha256": "55d255b436ae920964700dea4508d0aa355a2bc4ab3876a25252840aa96bb039"
+    },
+    "experiments/native_modality_v12/.runs/evidence/study/0/13.primary.json.gz": {
+      "bytes": 2680,
+      "group": "native_modality_v12",
+      "oid": "5ce6d8a2a78d9c04be321265a334f1ef07076e640f96872782d9adf86d593d6d",
+      "private": false,
+      "sha256": "5ce6d8a2a78d9c04be321265a334f1ef07076e640f96872782d9adf86d593d6d"
+    },
+    "experiments/native_modality_v12/.runs/evidence/study/0/14.external.json.gz": {
+      "bytes": 2462,
+      "group": "native_modality_v12",
+      "oid": "467cccb7458f835e4ef43e7812d53382aaa7df22b032674bee3099e815fb94c4",
+      "private": false,
+      "sha256": "467cccb7458f835e4ef43e7812d53382aaa7df22b032674bee3099e815fb94c4"
+    },
+    "experiments/native_modality_v12/.runs/evidence/study/0/14.independent.json.gz": {
+      "bytes": 2595,
+      "group": "native_modality_v12",
+      "oid": "a5a3b883419578d8093f3b623520026d67303fdd690a000df39adbd7cccaa457",
+      "private": false,
+      "sha256": "a5a3b883419578d8093f3b623520026d67303fdd690a000df39adbd7cccaa457"
+    },
+    "experiments/native_modality_v12/.runs/evidence/study/0/14.primary.json.gz": {
+      "bytes": 2451,
+      "group": "native_modality_v12",
+      "oid": "8f370c5766321357181dc6e6d1e02fc984577f0cbe88311f5727e6dc42c140e9",
+      "private": false,
+      "sha256": "8f370c5766321357181dc6e6d1e02fc984577f0cbe88311f5727e6dc42c140e9"
+    },
+    "experiments/native_modality_v12/.runs/evidence/study/0/15.independent.json.gz": {
+      "bytes": 1497,
+      "group": "native_modality_v12",
+      "oid": "5f7bc6ed9fb5d85c661da340a9e5c7e7c60d91c90f5cdd576a107b075b5abc99",
+      "private": false,
+      "sha256": "5f7bc6ed9fb5d85c661da340a9e5c7e7c60d91c90f5cdd576a107b075b5abc99"
+    },
+    "experiments/native_modality_v12/.runs/evidence/study/0/15.primary.json.gz": {
+      "bytes": 1457,
+      "group": "native_modality_v12",
+      "oid": "82909d229aaec661b809d1004a8170a8dcd683ea21d67b808574f4942f12f8df",
+      "private": false,
+      "sha256": "82909d229aaec661b809d1004a8170a8dcd683ea21d67b808574f4942f12f8df"
+    },
+    "experiments/native_modality_v12/.runs/evidence/study/0/16.independent.json.gz": {
+      "bytes": 1591,
+      "group": "native_modality_v12",
+      "oid": "5fe3eb762b1f0f8a36659401fdd5f91bb068ed26e2ee3ca851ba7bd33c30824f",
+      "private": false,
+      "sha256": "5fe3eb762b1f0f8a36659401fdd5f91bb068ed26e2ee3ca851ba7bd33c30824f"
+    },
+    "experiments/native_modality_v12/.runs/evidence/study/0/16.primary.json.gz": {
+      "bytes": 1318,
+      "group": "native_modality_v12",
+      "oid": "52e1ce89febef964fa591f98f5b74b35679188630d36f7f208872d7787a155e0",
+      "private": false,
+      "sha256": "52e1ce89febef964fa591f98f5b74b35679188630d36f7f208872d7787a155e0"
+    },
+    "experiments/native_modality_v12/.runs/evidence/study/1/01.external.json.gz": {
+      "bytes": 2465,
+      "group": "native_modality_v12",
+      "oid": "74a071a662f5ef20d75a51efec0eaa3e9a9728fbbfbbe1709736c0e4b225ef61",
+      "private": false,
+      "sha256": "74a071a662f5ef20d75a51efec0eaa3e9a9728fbbfbbe1709736c0e4b225ef61"
+    },
+    "experiments/native_modality_v12/.runs/evidence/study/1/01.independent.json.gz": {
+      "bytes": 2523,
+      "group": "native_modality_v12",
+      "oid": "df02a75187e634070ac0178673f09f6948584d80612d0c69940723b99c2e3b55",
+      "private": false,
+      "sha256": "df02a75187e634070ac0178673f09f6948584d80612d0c69940723b99c2e3b55"
+    },
+    "experiments/native_modality_v12/.runs/evidence/study/1/01.primary.json.gz": {
+      "bytes": 3885,
+      "group": "native_modality_v12",
+      "oid": "34de3c3cff0c760725819ad8b456b3996927aa12c19a30b8083ba7e749f89523",
+      "private": false,
+      "sha256": "34de3c3cff0c760725819ad8b456b3996927aa12c19a30b8083ba7e749f89523"
+    },
+    "experiments/native_modality_v12/.runs/evidence/study/1/02.independent.json.gz": {
+      "bytes": 2636,
+      "group": "native_modality_v12",
+      "oid": "97022cf93009f584eb085f40eb0b2c16c204fe1fd351f3942c3548f480d34471",
+      "private": false,
+      "sha256": "97022cf93009f584eb085f40eb0b2c16c204fe1fd351f3942c3548f480d34471"
+    },
+    "experiments/native_modality_v12/.runs/evidence/study/1/02.primary.json.gz": {
+      "bytes": 4164,
+      "group": "native_modality_v12",
+      "oid": "d8ba4c69b913bed6e4fe2c1e354bc62f8ad2fcd7516d4defaf5168c51a8c8e90",
+      "private": false,
+      "sha256": "d8ba4c69b913bed6e4fe2c1e354bc62f8ad2fcd7516d4defaf5168c51a8c8e90"
+    },
+    "experiments/native_modality_v12/.runs/evidence/study/1/03.independent.json.gz": {
+      "bytes": 2324,
+      "group": "native_modality_v12",
+      "oid": "f2a5a5e14a64c158eba2b0be004d7aee4f8e11c4fc4bc1a7970a12ac1cff65f6",
+      "private": false,
+      "sha256": "f2a5a5e14a64c158eba2b0be004d7aee4f8e11c4fc4bc1a7970a12ac1cff65f6"
+    },
+    "experiments/native_modality_v12/.runs/evidence/study/1/03.primary.json.gz": {
+      "bytes": 2708,
+      "group": "native_modality_v12",
+      "oid": "3e8333041f7a9f451f997c130e416a7dc709e3283ad874dcb475bcbb5703d761",
+      "private": false,
+      "sha256": "3e8333041f7a9f451f997c130e416a7dc709e3283ad874dcb475bcbb5703d761"
+    },
+    "experiments/native_modality_v12/.runs/evidence/study/1/04.external.json.gz": {
+      "bytes": 4096,
+      "group": "native_modality_v12",
+      "oid": "349b3e97d4e2889684107ded8102b9bbcddd58fc439bdb756d8271abd8617c83",
+      "private": false,
+      "sha256": "349b3e97d4e2889684107ded8102b9bbcddd58fc439bdb756d8271abd8617c83"
+    },
+    "experiments/native_modality_v12/.runs/evidence/study/1/04.independent.json.gz": {
+      "bytes": 2026,
+      "group": "native_modality_v12",
+      "oid": "d5d4b15eec92f2839877deb7156b96af1166bdb67dff73ca472293bdcd27be32",
+      "private": false,
+      "sha256": "d5d4b15eec92f2839877deb7156b96af1166bdb67dff73ca472293bdcd27be32"
+    },
+    "experiments/native_modality_v12/.runs/evidence/study/1/04.primary.json.gz": {
+      "bytes": 2698,
+      "group": "native_modality_v12",
+      "oid": "98d1d6b32de6de166e3826c05d0c88451c48f27b8239661c7d1edde155eb1b6a",
+      "private": false,
+      "sha256": "98d1d6b32de6de166e3826c05d0c88451c48f27b8239661c7d1edde155eb1b6a"
+    },
+    "experiments/native_modality_v12/.runs/evidence/study/1/05.independent.json.gz": {
+      "bytes": 4137,
+      "group": "native_modality_v12",
+      "oid": "76d8b1eef8451b350dadb45d090c93b469446fe110c1f0900d3a1a01386b8bcd",
+      "private": false,
+      "sha256": "76d8b1eef8451b350dadb45d090c93b469446fe110c1f0900d3a1a01386b8bcd"
+    },
+    "experiments/native_modality_v12/.runs/evidence/study/1/05.primary.json.gz": {
+      "bytes": 2511,
+      "group": "native_modality_v12",
+      "oid": "b0dd4f869902f920615c583bd0f6dd4cc9cf04813beb1a07af31e7be3cbe1e57",
+      "private": false,
+      "sha256": "b0dd4f869902f920615c583bd0f6dd4cc9cf04813beb1a07af31e7be3cbe1e57"
+    },
+    "experiments/native_modality_v12/.runs/evidence/study/1/06.external.json.gz": {
+      "bytes": 2792,
+      "group": "native_modality_v12",
+      "oid": "7c6998ae964098ea465c57b857447213c1353bd1e30d312f3bd8c20f0fd8e37f",
+      "private": false,
+      "sha256": "7c6998ae964098ea465c57b857447213c1353bd1e30d312f3bd8c20f0fd8e37f"
+    },
+    "experiments/native_modality_v12/.runs/evidence/study/1/06.independent.json.gz": {
+      "bytes": 2280,
+      "group": "native_modality_v12",
+      "oid": "33942148405c63c5c28e2c4f7c2f6b61388ef262e50d547b8749e6666bc06dcf",
+      "private": false,
+      "sha256": "33942148405c63c5c28e2c4f7c2f6b61388ef262e50d547b8749e6666bc06dcf"
+    },
+    "experiments/native_modality_v12/.runs/evidence/study/1/06.primary.json.gz": {
+      "bytes": 2715,
+      "group": "native_modality_v12",
+      "oid": "981ee650431d0334886cb60911ff86616350bd5078a793f7f078061e8ab2dcab",
+      "private": false,
+      "sha256": "981ee650431d0334886cb60911ff86616350bd5078a793f7f078061e8ab2dcab"
+    },
+    "experiments/native_modality_v12/.runs/evidence/study/1/07.independent.json.gz": {
+      "bytes": 2333,
+      "group": "native_modality_v12",
+      "oid": "35f58e969ff5705a74161999dd1c165d17d8753d4e4890502aae9c64934e89f3",
+      "private": false,
+      "sha256": "35f58e969ff5705a74161999dd1c165d17d8753d4e4890502aae9c64934e89f3"
+    },
+    "experiments/native_modality_v12/.runs/evidence/study/1/07.primary.json.gz": {
+      "bytes": 3092,
+      "group": "native_modality_v12",
+      "oid": "3f34dd77f9609450734b32b2269494c0abb562bce48f3deaf7f83a2740708bcf",
+      "private": false,
+      "sha256": "3f34dd77f9609450734b32b2269494c0abb562bce48f3deaf7f83a2740708bcf"
+    },
+    "experiments/native_modality_v12/.runs/evidence/study/1/08.external.json.gz": {
+      "bytes": 2947,
+      "group": "native_modality_v12",
+      "oid": "d873aa885d26fa43b5463668570abd52b902739642ddb9ec1f91b63745af42d6",
+      "private": false,
+      "sha256": "d873aa885d26fa43b5463668570abd52b902739642ddb9ec1f91b63745af42d6"
+    },
+    "experiments/native_modality_v12/.runs/evidence/study/1/08.independent.json.gz": {
+      "bytes": 2842,
+      "group": "native_modality_v12",
+      "oid": "e9713ac4b5a93c4679df81b914e9e5d9c065a2558c4826eaa920c68518a510e0",
+      "private": false,
+      "sha256": "e9713ac4b5a93c4679df81b914e9e5d9c065a2558c4826eaa920c68518a510e0"
+    },
+    "experiments/native_modality_v12/.runs/evidence/study/1/08.primary.json.gz": {
+      "bytes": 2649,
+      "group": "native_modality_v12",
+      "oid": "5ccfdb14e1ca3bd64e8c40f2ca82a7199b12db98fc1ed840b5593ca0acca62fb",
+      "private": false,
+      "sha256": "5ccfdb14e1ca3bd64e8c40f2ca82a7199b12db98fc1ed840b5593ca0acca62fb"
+    },
+    "experiments/native_modality_v12/.runs/evidence/study/1/09.independent.json.gz": {
+      "bytes": 2665,
+      "group": "native_modality_v12",
+      "oid": "f3ace6c11464cd159b22bd358cd64a002e94b951da30b29049b779fa5669d0b2",
+      "private": false,
+      "sha256": "f3ace6c11464cd159b22bd358cd64a002e94b951da30b29049b779fa5669d0b2"
+    },
+    "experiments/native_modality_v12/.runs/evidence/study/1/09.primary.json.gz": {
+      "bytes": 2589,
+      "group": "native_modality_v12",
+      "oid": "756943c8f18e7aee98a9a68e2a84c29069f4ca7665c67da4777b1bca66754a5f",
+      "private": false,
+      "sha256": "756943c8f18e7aee98a9a68e2a84c29069f4ca7665c67da4777b1bca66754a5f"
+    },
+    "experiments/native_modality_v12/.runs/evidence/study/1/10.independent.json.gz": {
+      "bytes": 4470,
+      "group": "native_modality_v12",
+      "oid": "0ce884cacf25867e892010bc6fe2c058f30bf355580f88908b148539d5b09ea3",
+      "private": false,
+      "sha256": "0ce884cacf25867e892010bc6fe2c058f30bf355580f88908b148539d5b09ea3"
+    },
+    "experiments/native_modality_v12/.runs/evidence/study/1/10.primary.json.gz": {
+      "bytes": 3888,
+      "group": "native_modality_v12",
+      "oid": "3785567b0847238ca6c3aafa833e9733011b97f597fe520e3e64fb7e84b0b18c",
+      "private": false,
+      "sha256": "3785567b0847238ca6c3aafa833e9733011b97f597fe520e3e64fb7e84b0b18c"
+    },
+    "experiments/native_modality_v12/.runs/evidence/study/1/11.independent.json.gz": {
+      "bytes": 3534,
+      "group": "native_modality_v12",
+      "oid": "1f16c98fbca4a4f2385222a992d6919e5ad77ca73bb6889fc6a8468598d41b15",
+      "private": false,
+      "sha256": "1f16c98fbca4a4f2385222a992d6919e5ad77ca73bb6889fc6a8468598d41b15"
+    },
+    "experiments/native_modality_v12/.runs/evidence/study/1/11.primary.json.gz": {
+      "bytes": 2122,
+      "group": "native_modality_v12",
+      "oid": "86230c4ec92193c270c2f7b65cc9f0799e332c10dea27706f7e37983e2a1196f",
+      "private": false,
+      "sha256": "86230c4ec92193c270c2f7b65cc9f0799e332c10dea27706f7e37983e2a1196f"
+    },
+    "experiments/native_modality_v12/.runs/evidence/study/1/12.external.json.gz": {
+      "bytes": 4810,
+      "group": "native_modality_v12",
+      "oid": "139bc07adf50dcdc1aee91480efa815dcea330172d1adeb2a855c0c8d693e50f",
+      "private": false,
+      "sha256": "139bc07adf50dcdc1aee91480efa815dcea330172d1adeb2a855c0c8d693e50f"
+    },
+    "experiments/native_modality_v12/.runs/evidence/study/1/12.independent.json.gz": {
+      "bytes": 2743,
+      "group": "native_modality_v12",
+      "oid": "75332d3bb3b1992c461a65bef5f4ea540e7e92fdf222a8bdc6915ca2e161b6cc",
+      "private": false,
+      "sha256": "75332d3bb3b1992c461a65bef5f4ea540e7e92fdf222a8bdc6915ca2e161b6cc"
+    },
+    "experiments/native_modality_v12/.runs/evidence/study/1/12.primary.json.gz": {
+      "bytes": 2737,
+      "group": "native_modality_v12",
+      "oid": "f1ad204685afd8bbbaeee2479e17431d67276a5983e26a81da37f60adff19f25",
+      "private": false,
+      "sha256": "f1ad204685afd8bbbaeee2479e17431d67276a5983e26a81da37f60adff19f25"
+    },
+    "experiments/native_modality_v12/.runs/evidence/study/1/13.independent.json.gz": {
+      "bytes": 2935,
+      "group": "native_modality_v12",
+      "oid": "f8f317074c47411697ac077c86ca5b561cc658562f3a30bdf594129e942ccccb",
+      "private": false,
+      "sha256": "f8f317074c47411697ac077c86ca5b561cc658562f3a30bdf594129e942ccccb"
+    },
+    "experiments/native_modality_v12/.runs/evidence/study/1/13.primary.json.gz": {
+      "bytes": 2781,
+      "group": "native_modality_v12",
+      "oid": "88923b1486e88ced95672288fd0b366bf131ca0a639334302a7f40deb83ce412",
+      "private": false,
+      "sha256": "88923b1486e88ced95672288fd0b366bf131ca0a639334302a7f40deb83ce412"
+    },
+    "experiments/native_modality_v12/.runs/evidence/study/1/14.external.json.gz": {
+      "bytes": 2554,
+      "group": "native_modality_v12",
+      "oid": "2157805f24ea73f2e696e9c9de1bab02af9bb073516e152311a8f53c910580a7",
+      "private": false,
+      "sha256": "2157805f24ea73f2e696e9c9de1bab02af9bb073516e152311a8f53c910580a7"
+    },
+    "experiments/native_modality_v12/.runs/evidence/study/1/14.independent.json.gz": {
+      "bytes": 2674,
+      "group": "native_modality_v12",
+      "oid": "bddcaba79c8640a09ed1e12dcc79166d332a5bb5a5f647b4355ffd7fe10637ed",
+      "private": false,
+      "sha256": "bddcaba79c8640a09ed1e12dcc79166d332a5bb5a5f647b4355ffd7fe10637ed"
+    },
+    "experiments/native_modality_v12/.runs/evidence/study/1/14.primary.json.gz": {
+      "bytes": 2533,
+      "group": "native_modality_v12",
+      "oid": "5c2dc500f828797648194c00b76af252cea4fc6e2fe09e850fbddd7b9ac24a67",
+      "private": false,
+      "sha256": "5c2dc500f828797648194c00b76af252cea4fc6e2fe09e850fbddd7b9ac24a67"
+    },
+    "experiments/native_modality_v12/.runs/evidence/study/1/15.independent.json.gz": {
+      "bytes": 1479,
+      "group": "native_modality_v12",
+      "oid": "9b7f1f5906ae4ea80a4cf7684a6df4c75ebb12028316a9ba77e56fc8bcacc7c7",
+      "private": false,
+      "sha256": "9b7f1f5906ae4ea80a4cf7684a6df4c75ebb12028316a9ba77e56fc8bcacc7c7"
+    },
+    "experiments/native_modality_v12/.runs/evidence/study/1/15.primary.json.gz": {
+      "bytes": 1458,
+      "group": "native_modality_v12",
+      "oid": "996e3710440cf669220a8fbe638bdcbdc746ad72c5fa8646d7635a4558617cd1",
+      "private": false,
+      "sha256": "996e3710440cf669220a8fbe638bdcbdc746ad72c5fa8646d7635a4558617cd1"
+    },
+    "experiments/native_modality_v12/.runs/evidence/study/1/16.independent.json.gz": {
+      "bytes": 1568,
+      "group": "native_modality_v12",
+      "oid": "e4951e79789a7d83535e2473f2812f136313cde9a270db74b18571c91320fa28",
+      "private": false,
+      "sha256": "e4951e79789a7d83535e2473f2812f136313cde9a270db74b18571c91320fa28"
+    },
+    "experiments/native_modality_v12/.runs/evidence/study/1/16.primary.json.gz": {
+      "bytes": 1311,
+      "group": "native_modality_v12",
+      "oid": "3b62ac58b4cea75e7af9008cd253bb66531f4afd9b78957c5d1c8a8861d281a7",
+      "private": false,
+      "sha256": "3b62ac58b4cea75e7af9008cd253bb66531f4afd9b78957c5d1c8a8861d281a7"
+    },
+    "experiments/native_modality_v12/.runs/evidence/study/2/01.external.json.gz": {
+      "bytes": 2587,
+      "group": "native_modality_v12",
+      "oid": "5d068f372ba8daefef4bbf978be0d7348d609a079e55e3824458297cdcf6e849",
+      "private": false,
+      "sha256": "5d068f372ba8daefef4bbf978be0d7348d609a079e55e3824458297cdcf6e849"
+    },
+    "experiments/native_modality_v12/.runs/evidence/study/2/01.independent.json.gz": {
+      "bytes": 4252,
+      "group": "native_modality_v12",
+      "oid": "f8ccde09b3e422b90535578e79e200ca0e565269ca290dcf34da0f936461f255",
+      "private": false,
+      "sha256": "f8ccde09b3e422b90535578e79e200ca0e565269ca290dcf34da0f936461f255"
+    },
+    "experiments/native_modality_v12/.runs/evidence/study/2/01.primary.json.gz": {
+      "bytes": 2815,
+      "group": "native_modality_v12",
+      "oid": "2bedf5125d74263ae9ce3dfecf0006d2cbd4302be79846a9b1cc6129f920a686",
+      "private": false,
+      "sha256": "2bedf5125d74263ae9ce3dfecf0006d2cbd4302be79846a9b1cc6129f920a686"
+    },
+    "experiments/native_modality_v12/.runs/evidence/study/2/02.independent.json.gz": {
+      "bytes": 2791,
+      "group": "native_modality_v12",
+      "oid": "c89167238fa2a30b4f0c02d96a557db43dc1ca6857c7548419f69b97b7ff7683",
+      "private": false,
+      "sha256": "c89167238fa2a30b4f0c02d96a557db43dc1ca6857c7548419f69b97b7ff7683"
+    },
+    "experiments/native_modality_v12/.runs/evidence/study/2/02.primary.json.gz": {
+      "bytes": 3736,
+      "group": "native_modality_v12",
+      "oid": "36b095d89c045c8f5b350a582dca4cb44bd5f3a253294956d5d019d8451c9d95",
+      "private": false,
+      "sha256": "36b095d89c045c8f5b350a582dca4cb44bd5f3a253294956d5d019d8451c9d95"
+    },
+    "experiments/native_modality_v12/.runs/evidence/study/2/03.independent.json.gz": {
+      "bytes": 2444,
+      "group": "native_modality_v12",
+      "oid": "8e825d39d5f9a1c4ab3e2e455d5428702558b8a2d176fff594c6db9f5240ae5b",
+      "private": false,
+      "sha256": "8e825d39d5f9a1c4ab3e2e455d5428702558b8a2d176fff594c6db9f5240ae5b"
+    },
+    "experiments/native_modality_v12/.runs/evidence/study/2/03.primary.json.gz": {
+      "bytes": 3662,
+      "group": "native_modality_v12",
+      "oid": "b05bf08007709ece49100847d94703f05f4f331935b7c38d56a48cc60a105967",
+      "private": false,
+      "sha256": "b05bf08007709ece49100847d94703f05f4f331935b7c38d56a48cc60a105967"
+    },
+    "experiments/native_modality_v12/.runs/evidence/study/2/04.external.json.gz": {
+      "bytes": 2075,
+      "group": "native_modality_v12",
+      "oid": "1de50dd09678d8d7aa43f9317ec89dd145c4d859081ce2f320f8fc77e1b7e163",
+      "private": false,
+      "sha256": "1de50dd09678d8d7aa43f9317ec89dd145c4d859081ce2f320f8fc77e1b7e163"
+    },
+    "experiments/native_modality_v12/.runs/evidence/study/2/04.independent.json.gz": {
+      "bytes": 2548,
+      "group": "native_modality_v12",
+      "oid": "61d8a7b927342e6e4cea25034bad50381630bc41717140926f084c0f297da5a9",
+      "private": false,
+      "sha256": "61d8a7b927342e6e4cea25034bad50381630bc41717140926f084c0f297da5a9"
+    },
+    "experiments/native_modality_v12/.runs/evidence/study/2/04.primary.json.gz": {
+      "bytes": 2662,
+      "group": "native_modality_v12",
+      "oid": "771dbb9195f3180629246575d6a7b44dc1fb282dfc8c770795542e22ac2910a5",
+      "private": false,
+      "sha256": "771dbb9195f3180629246575d6a7b44dc1fb282dfc8c770795542e22ac2910a5"
+    },
+    "experiments/native_modality_v12/.runs/evidence/study/2/05.independent.json.gz": {
+      "bytes": 1950,
+      "group": "native_modality_v12",
+      "oid": "d142aafc63808f552c8705d239bddc5fe304b3067e87b44c58fa7af8e8fadcf5",
+      "private": false,
+      "sha256": "d142aafc63808f552c8705d239bddc5fe304b3067e87b44c58fa7af8e8fadcf5"
+    },
+    "experiments/native_modality_v12/.runs/evidence/study/2/05.primary.json.gz": {
+      "bytes": 2408,
+      "group": "native_modality_v12",
+      "oid": "9d641554f2c84ac97267dadee71c00b3a553a3176826d3f0b5307af51525256d",
+      "private": false,
+      "sha256": "9d641554f2c84ac97267dadee71c00b3a553a3176826d3f0b5307af51525256d"
+    },
+    "experiments/native_modality_v12/.runs/evidence/study/2/06.external.json.gz": {
+      "bytes": 2896,
+      "group": "native_modality_v12",
+      "oid": "d85c5336ceecaf4a960dd8583332d3566ad184be17de5a23173917aa3ca6d846",
+      "private": false,
+      "sha256": "d85c5336ceecaf4a960dd8583332d3566ad184be17de5a23173917aa3ca6d846"
+    },
+    "experiments/native_modality_v12/.runs/evidence/study/2/06.independent.json.gz": {
+      "bytes": 4915,
+      "group": "native_modality_v12",
+      "oid": "60459ef984c70149716f612df1787793eb5d5eac45bf611e6ac2b147f2d56778",
+      "private": false,
+      "sha256": "60459ef984c70149716f612df1787793eb5d5eac45bf611e6ac2b147f2d56778"
+    },
+    "experiments/native_modality_v12/.runs/evidence/study/2/06.primary.json.gz": {
+      "bytes": 2704,
+      "group": "native_modality_v12",
+      "oid": "855798d0588f2c976498b5ecc19b9476667b74bdf78fe261b0f5d48fe334b4bf",
+      "private": false,
+      "sha256": "855798d0588f2c976498b5ecc19b9476667b74bdf78fe261b0f5d48fe334b4bf"
+    },
+    "experiments/native_modality_v12/.runs/evidence/study/2/07.independent.json.gz": {
+      "bytes": 2430,
+      "group": "native_modality_v12",
+      "oid": "b51d03db7bd64b7754d0504214116a4f1a2d1a53d9436fcf44d70250b32ae560",
+      "private": false,
+      "sha256": "b51d03db7bd64b7754d0504214116a4f1a2d1a53d9436fcf44d70250b32ae560"
+    },
+    "experiments/native_modality_v12/.runs/evidence/study/2/07.primary.json.gz": {
+      "bytes": 3288,
+      "group": "native_modality_v12",
+      "oid": "e44e2f008bfcc160524b6b81d8047b51c080322572cb842124d3fb65c62729e7",
+      "private": false,
+      "sha256": "e44e2f008bfcc160524b6b81d8047b51c080322572cb842124d3fb65c62729e7"
+    },
+    "experiments/native_modality_v12/.runs/evidence/study/2/08.external.json.gz": {
+      "bytes": 3057,
+      "group": "native_modality_v12",
+      "oid": "d64dd431c5dba4ff7a377f426491b7fff6b401923009ce78e00d0db228b300c9",
+      "private": false,
+      "sha256": "d64dd431c5dba4ff7a377f426491b7fff6b401923009ce78e00d0db228b300c9"
+    },
+    "experiments/native_modality_v12/.runs/evidence/study/2/08.independent.json.gz": {
+      "bytes": 2840,
+      "group": "native_modality_v12",
+      "oid": "cf8c26f2221d3828226338e48d6df7ae4a918a3a2c47403efcb09c333e42d42e",
+      "private": false,
+      "sha256": "cf8c26f2221d3828226338e48d6df7ae4a918a3a2c47403efcb09c333e42d42e"
+    },
+    "experiments/native_modality_v12/.runs/evidence/study/2/08.primary.json.gz": {
+      "bytes": 2673,
+      "group": "native_modality_v12",
+      "oid": "b3d438ed48982e18e3f851268181022dfa6b786553194f0e799a67bb50c0590f",
+      "private": false,
+      "sha256": "b3d438ed48982e18e3f851268181022dfa6b786553194f0e799a67bb50c0590f"
+    },
+    "experiments/native_modality_v12/.runs/evidence/study/2/09.independent.json.gz": {
+      "bytes": 2630,
+      "group": "native_modality_v12",
+      "oid": "b2f5c38b1d9d5d129d817c50baac11371557b9a5404603c761481794c6719cce",
+      "private": false,
+      "sha256": "b2f5c38b1d9d5d129d817c50baac11371557b9a5404603c761481794c6719cce"
+    },
+    "experiments/native_modality_v12/.runs/evidence/study/2/09.primary.json.gz": {
+      "bytes": 2890,
+      "group": "native_modality_v12",
+      "oid": "40ddf20ee301f8e707257cbf16d38d07c738f6d234d3b2a3e8f30012eacefe61",
+      "private": false,
+      "sha256": "40ddf20ee301f8e707257cbf16d38d07c738f6d234d3b2a3e8f30012eacefe61"
+    },
+    "experiments/native_modality_v12/.runs/evidence/study/2/10.independent.json.gz": {
+      "bytes": 4589,
+      "group": "native_modality_v12",
+      "oid": "b265a6fc9ad6c40ebc0dcdb7b453d3ff1ea907ad7c27f5f727da07a128a60789",
+      "private": false,
+      "sha256": "b265a6fc9ad6c40ebc0dcdb7b453d3ff1ea907ad7c27f5f727da07a128a60789"
+    },
+    "experiments/native_modality_v12/.runs/evidence/study/2/10.primary.json.gz": {
+      "bytes": 3988,
+      "group": "native_modality_v12",
+      "oid": "6f6b1a9c2feddd936421d8c922ff9f9c33c03bdb814506fc2070d7e964def7a1",
+      "private": false,
+      "sha256": "6f6b1a9c2feddd936421d8c922ff9f9c33c03bdb814506fc2070d7e964def7a1"
+    },
+    "experiments/native_modality_v12/.runs/evidence/study/2/11.independent.json.gz": {
+      "bytes": 4457,
+      "group": "native_modality_v12",
+      "oid": "fb3965e6ae15938a69dadb1bf57192f43426d724b655a0993d715fd2f864fc58",
+      "private": false,
+      "sha256": "fb3965e6ae15938a69dadb1bf57192f43426d724b655a0993d715fd2f864fc58"
+    },
+    "experiments/native_modality_v12/.runs/evidence/study/2/11.primary.json.gz": {
+      "bytes": 2662,
+      "group": "native_modality_v12",
+      "oid": "40819184324f0b39a5d50829b2fbe1714d669ec227fb30b522d96ef552d3244f",
+      "private": false,
+      "sha256": "40819184324f0b39a5d50829b2fbe1714d669ec227fb30b522d96ef552d3244f"
+    },
+    "experiments/native_modality_v12/.runs/evidence/study/2/12.external.json.gz": {
+      "bytes": 3803,
+      "group": "native_modality_v12",
+      "oid": "0a32196e1b46e65d64e4989989f9c645cf6fcae73fcc31ba081de9b8e3404e6e",
+      "private": false,
+      "sha256": "0a32196e1b46e65d64e4989989f9c645cf6fcae73fcc31ba081de9b8e3404e6e"
+    },
+    "experiments/native_modality_v12/.runs/evidence/study/2/12.independent.json.gz": {
+      "bytes": 3236,
+      "group": "native_modality_v12",
+      "oid": "2c8b0a80de2ad7687e33a645c3f5cd809fee6f7f89a930c16b3096d098c7b1db",
+      "private": false,
+      "sha256": "2c8b0a80de2ad7687e33a645c3f5cd809fee6f7f89a930c16b3096d098c7b1db"
+    },
+    "experiments/native_modality_v12/.runs/evidence/study/2/12.primary.json.gz": {
+      "bytes": 3227,
+      "group": "native_modality_v12",
+      "oid": "1d4af9c3f0eddfac366ff930df2ff0cecbc5bfc5dbeda4408416776e52527067",
+      "private": false,
+      "sha256": "1d4af9c3f0eddfac366ff930df2ff0cecbc5bfc5dbeda4408416776e52527067"
+    },
+    "experiments/native_modality_v12/.runs/evidence/study/2/13.independent.json.gz": {
+      "bytes": 3954,
+      "group": "native_modality_v12",
+      "oid": "5c74cbc2088cb13988c2b59489daf79a4d7af7046871476442956b3458482787",
+      "private": false,
+      "sha256": "5c74cbc2088cb13988c2b59489daf79a4d7af7046871476442956b3458482787"
+    },
+    "experiments/native_modality_v12/.runs/evidence/study/2/13.primary.json.gz": {
+      "bytes": 4134,
+      "group": "native_modality_v12",
+      "oid": "62bffacce37292949794a8bddf264f2da5038dcaa71de8a1cdfe2f1bde748f24",
+      "private": false,
+      "sha256": "62bffacce37292949794a8bddf264f2da5038dcaa71de8a1cdfe2f1bde748f24"
+    },
+    "experiments/native_modality_v12/.runs/evidence/study/2/14.external.json.gz": {
+      "bytes": 2668,
+      "group": "native_modality_v12",
+      "oid": "ec72ae921a69b02d066e0900424492ca8772e7f14fd020c4ae71a6647c777ef3",
+      "private": false,
+      "sha256": "ec72ae921a69b02d066e0900424492ca8772e7f14fd020c4ae71a6647c777ef3"
+    },
+    "experiments/native_modality_v12/.runs/evidence/study/2/14.independent.json.gz": {
+      "bytes": 3453,
+      "group": "native_modality_v12",
+      "oid": "1b88554da96bd86991e5cc4081d7d16fe19cef0cd27f4ef3e2f5ddc3acda3cc9",
+      "private": false,
+      "sha256": "1b88554da96bd86991e5cc4081d7d16fe19cef0cd27f4ef3e2f5ddc3acda3cc9"
+    },
+    "experiments/native_modality_v12/.runs/evidence/study/2/14.primary.json.gz": {
+      "bytes": 3766,
+      "group": "native_modality_v12",
+      "oid": "f0685b5d49e2d16815222ff219c35672a9027f5a3e816b1776b8546785cbda95",
+      "private": false,
+      "sha256": "f0685b5d49e2d16815222ff219c35672a9027f5a3e816b1776b8546785cbda95"
+    },
+    "experiments/native_modality_v12/.runs/evidence/study/2/15.independent.json.gz": {
+      "bytes": 1541,
+      "group": "native_modality_v12",
+      "oid": "1b858e020e6132bf40da2396d4054ceacba71efb64defea5c76e9c673f8170da",
+      "private": false,
+      "sha256": "1b858e020e6132bf40da2396d4054ceacba71efb64defea5c76e9c673f8170da"
+    },
+    "experiments/native_modality_v12/.runs/evidence/study/2/15.primary.json.gz": {
+      "bytes": 1486,
+      "group": "native_modality_v12",
+      "oid": "2495f567d0b1dead50c0329224f44e75cb32a77b00facf087f9a845b59587535",
+      "private": false,
+      "sha256": "2495f567d0b1dead50c0329224f44e75cb32a77b00facf087f9a845b59587535"
+    },
+    "experiments/native_modality_v12/.runs/evidence/study/2/16.independent.json.gz": {
+      "bytes": 1623,
+      "group": "native_modality_v12",
+      "oid": "7376baa220acea06497fb71f046919f8c7e73c47f6054bf3dc5aac713df673c5",
+      "private": false,
+      "sha256": "7376baa220acea06497fb71f046919f8c7e73c47f6054bf3dc5aac713df673c5"
+    },
+    "experiments/native_modality_v12/.runs/evidence/study/2/16.primary.json.gz": {
+      "bytes": 1367,
+      "group": "native_modality_v12",
+      "oid": "ee2624ef6ca8794690e9273f937a228aa923e72049ecc0204b5e6be663229b36",
+      "private": false,
+      "sha256": "ee2624ef6ca8794690e9273f937a228aa923e72049ecc0204b5e6be663229b36"
+    },
+    "experiments/native_modality_v12/.runs/evidence/study/3/01.external.json.gz": {
+      "bytes": 4838,
+      "group": "native_modality_v12",
+      "oid": "d8b4ddd74460df660665d7d3c70687596aae543da67f3f7a4c6f9d40e27aa1c5",
+      "private": false,
+      "sha256": "d8b4ddd74460df660665d7d3c70687596aae543da67f3f7a4c6f9d40e27aa1c5"
+    },
+    "experiments/native_modality_v12/.runs/evidence/study/3/01.independent.json.gz": {
+      "bytes": 5211,
+      "group": "native_modality_v12",
+      "oid": "7198772fa76b0ac0aa9b02a1afb1a8bf897dad7530d78360e197c66479c3df3f",
+      "private": false,
+      "sha256": "7198772fa76b0ac0aa9b02a1afb1a8bf897dad7530d78360e197c66479c3df3f"
+    },
+    "experiments/native_modality_v12/.runs/evidence/study/3/01.primary.json.gz": {
+      "bytes": 5928,
+      "group": "native_modality_v12",
+      "oid": "189d73d71ffee663dbaea2b9f37bd77b512b52eb647b2475fc032f58800e416f",
+      "private": false,
+      "sha256": "189d73d71ffee663dbaea2b9f37bd77b512b52eb647b2475fc032f58800e416f"
+    },
+    "experiments/native_modality_v12/.runs/evidence/study/3/02.independent.json.gz": {
+      "bytes": 4901,
+      "group": "native_modality_v12",
+      "oid": "9a52da28a1ced030090bb53d59e1db602329cf2fc7d044aa8b98a2d7c74a6aa9",
+      "private": false,
+      "sha256": "9a52da28a1ced030090bb53d59e1db602329cf2fc7d044aa8b98a2d7c74a6aa9"
+    },
+    "experiments/native_modality_v12/.runs/evidence/study/3/02.primary.json.gz": {
+      "bytes": 5136,
+      "group": "native_modality_v12",
+      "oid": "c9866686c8d15dd415fe2e7cd0398e5889d1137fd9bf9e53dfad743150a92bd0",
+      "private": false,
+      "sha256": "c9866686c8d15dd415fe2e7cd0398e5889d1137fd9bf9e53dfad743150a92bd0"
+    },
+    "experiments/native_modality_v12/.runs/evidence/study/3/03.independent.json.gz": {
+      "bytes": 5034,
+      "group": "native_modality_v12",
+      "oid": "87863df290fab18e7960ef3cd1cbf3686b2bc6313cc809d1b5dca4ce6b884165",
+      "private": false,
+      "sha256": "87863df290fab18e7960ef3cd1cbf3686b2bc6313cc809d1b5dca4ce6b884165"
+    },
+    "experiments/native_modality_v12/.runs/evidence/study/3/03.primary.json.gz": {
+      "bytes": 4210,
+      "group": "native_modality_v12",
+      "oid": "bfa86e718da6085355d9e490fd0af64cbe741e3dbe8a0ab02f560edf80d98c18",
+      "private": false,
+      "sha256": "bfa86e718da6085355d9e490fd0af64cbe741e3dbe8a0ab02f560edf80d98c18"
+    },
+    "experiments/native_modality_v12/.runs/evidence/study/3/04.external.json.gz": {
+      "bytes": 4579,
+      "group": "native_modality_v12",
+      "oid": "5572c5e9ea353371937f7c5248ec29895530b7113b2f608738bdc73de36a2033",
+      "private": false,
+      "sha256": "5572c5e9ea353371937f7c5248ec29895530b7113b2f608738bdc73de36a2033"
+    },
+    "experiments/native_modality_v12/.runs/evidence/study/3/04.independent.json.gz": {
+      "bytes": 4309,
+      "group": "native_modality_v12",
+      "oid": "627820754634ff4301328f1855e78c66e4bdb1ade61ae840e740508c8afde1ae",
+      "private": false,
+      "sha256": "627820754634ff4301328f1855e78c66e4bdb1ade61ae840e740508c8afde1ae"
+    },
+    "experiments/native_modality_v12/.runs/evidence/study/3/04.primary.json.gz": {
+      "bytes": 4345,
+      "group": "native_modality_v12",
+      "oid": "4920fb2342853e7de4b0230385e03b8533461bc63edf859f12b098bf6f75392c",
+      "private": false,
+      "sha256": "4920fb2342853e7de4b0230385e03b8533461bc63edf859f12b098bf6f75392c"
+    },
+    "experiments/native_modality_v12/.runs/evidence/study/3/05.independent.json.gz": {
+      "bytes": 4817,
+      "group": "native_modality_v12",
+      "oid": "036f724dd79ad9f53aaf283d97f827f99061168073039497d443778cfd97bccf",
+      "private": false,
+      "sha256": "036f724dd79ad9f53aaf283d97f827f99061168073039497d443778cfd97bccf"
+    },
+    "experiments/native_modality_v12/.runs/evidence/study/3/05.primary.json.gz": {
+      "bytes": 4546,
+      "group": "native_modality_v12",
+      "oid": "c4d9e76790e15c57fb86abd99e13d55631b7c236c42f3a99f6686abb3523ad75",
+      "private": false,
+      "sha256": "c4d9e76790e15c57fb86abd99e13d55631b7c236c42f3a99f6686abb3523ad75"
+    },
+    "experiments/native_modality_v12/.runs/evidence/study/3/06.external.json.gz": {
+      "bytes": 5634,
+      "group": "native_modality_v12",
+      "oid": "7ae17e1306cdf298d2eeff3980250b327a9db0ce6d9199173dd5a0fc57eb47e2",
+      "private": false,
+      "sha256": "7ae17e1306cdf298d2eeff3980250b327a9db0ce6d9199173dd5a0fc57eb47e2"
+    },
+    "experiments/native_modality_v12/.runs/evidence/study/3/06.independent.json.gz": {
+      "bytes": 5176,
+      "group": "native_modality_v12",
+      "oid": "2b63971d38318e28c765c9a5afe69e9f1d8d1317668f7b242d86b2b50243573b",
+      "private": false,
+      "sha256": "2b63971d38318e28c765c9a5afe69e9f1d8d1317668f7b242d86b2b50243573b"
+    },
+    "experiments/native_modality_v12/.runs/evidence/study/3/06.primary.json.gz": {
+      "bytes": 5322,
+      "group": "native_modality_v12",
+      "oid": "469d97497053d5c624db83da347df0d07d81e422938698ba944d42d27377c701",
+      "private": false,
+      "sha256": "469d97497053d5c624db83da347df0d07d81e422938698ba944d42d27377c701"
+    },
+    "experiments/native_modality_v12/.runs/evidence/study/3/07.independent.json.gz": {
+      "bytes": 4871,
+      "group": "native_modality_v12",
+      "oid": "5a21a0ab872bbbd1e61cf09169a406d661985f39adb97b71990b3f14d74ca2b0",
+      "private": false,
+      "sha256": "5a21a0ab872bbbd1e61cf09169a406d661985f39adb97b71990b3f14d74ca2b0"
+    },
+    "experiments/native_modality_v12/.runs/evidence/study/3/07.primary.json.gz": {
+      "bytes": 4552,
+      "group": "native_modality_v12",
+      "oid": "58ffdbdc18511d463b96aa5213416094a61b74b5a1f8ecb2dae51c471a06c289",
+      "private": false,
+      "sha256": "58ffdbdc18511d463b96aa5213416094a61b74b5a1f8ecb2dae51c471a06c289"
+    },
+    "experiments/native_modality_v12/.runs/evidence/study/3/08.external.json.gz": {
+      "bytes": 4718,
+      "group": "native_modality_v12",
+      "oid": "4b40f6ade35fab2513c1249d3fa241763b8ab81d29e2866f48f9c1a2ad0db848",
+      "private": false,
+      "sha256": "4b40f6ade35fab2513c1249d3fa241763b8ab81d29e2866f48f9c1a2ad0db848"
+    },
+    "experiments/native_modality_v12/.runs/evidence/study/3/08.independent.json.gz": {
+      "bytes": 4331,
+      "group": "native_modality_v12",
+      "oid": "a3bc5a40bcf7332e54c8774fc476ee43972c4a5d0fa538015d423df2656a4ed0",
+      "private": false,
+      "sha256": "a3bc5a40bcf7332e54c8774fc476ee43972c4a5d0fa538015d423df2656a4ed0"
+    },
+    "experiments/native_modality_v12/.runs/evidence/study/3/08.primary.json.gz": {
+      "bytes": 4655,
+      "group": "native_modality_v12",
+      "oid": "a3b0e4a15ea570c674eb5945e0488b3699b09726c38a5ca1a20b920d02eb5733",
+      "private": false,
+      "sha256": "a3b0e4a15ea570c674eb5945e0488b3699b09726c38a5ca1a20b920d02eb5733"
+    },
+    "experiments/native_modality_v12/.runs/evidence/study/3/09.independent.json.gz": {
+      "bytes": 4626,
+      "group": "native_modality_v12",
+      "oid": "4ba737f215106cdcc16382a721bc5b29439bd6757a4689d62dbcc86199bd1e3d",
+      "private": false,
+      "sha256": "4ba737f215106cdcc16382a721bc5b29439bd6757a4689d62dbcc86199bd1e3d"
+    },
+    "experiments/native_modality_v12/.runs/evidence/study/3/09.primary.json.gz": {
+      "bytes": 4372,
+      "group": "native_modality_v12",
+      "oid": "a551b65850459940cc767b0d423c4aff80dc6ae53af79b2d1a1e7f30048166fc",
+      "private": false,
+      "sha256": "a551b65850459940cc767b0d423c4aff80dc6ae53af79b2d1a1e7f30048166fc"
+    },
+    "experiments/native_modality_v12/.runs/evidence/study/3/10.independent.json.gz": {
+      "bytes": 4740,
+      "group": "native_modality_v12",
+      "oid": "d47ec6704e1783e2ddd2bcf835b33360fe1736a165fe36d67f8c7d25d27512b5",
+      "private": false,
+      "sha256": "d47ec6704e1783e2ddd2bcf835b33360fe1736a165fe36d67f8c7d25d27512b5"
+    },
+    "experiments/native_modality_v12/.runs/evidence/study/3/10.primary.json.gz": {
+      "bytes": 5399,
+      "group": "native_modality_v12",
+      "oid": "cc7d3a26e70ef00815e42846ddf33cc95bfbc62729d6bc8a025d5d11876519c6",
+      "private": false,
+      "sha256": "cc7d3a26e70ef00815e42846ddf33cc95bfbc62729d6bc8a025d5d11876519c6"
+    },
+    "experiments/native_modality_v12/.runs/evidence/study/3/11.independent.json.gz": {
+      "bytes": 5307,
+      "group": "native_modality_v12",
+      "oid": "e836d739359f7b18bb1d69a1ca2f2d5e8e4621715642aa75ce79b596e9adf8cf",
+      "private": false,
+      "sha256": "e836d739359f7b18bb1d69a1ca2f2d5e8e4621715642aa75ce79b596e9adf8cf"
+    },
+    "experiments/native_modality_v12/.runs/evidence/study/3/11.primary.json.gz": {
+      "bytes": 5708,
+      "group": "native_modality_v12",
+      "oid": "0df066837400f0b7ef60140ef64bbad873bc4de7820835c3b904290e019cf8b1",
+      "private": false,
+      "sha256": "0df066837400f0b7ef60140ef64bbad873bc4de7820835c3b904290e019cf8b1"
+    },
+    "experiments/native_modality_v12/.runs/evidence/study/3/12.external.json.gz": {
+      "bytes": 5804,
+      "group": "native_modality_v12",
+      "oid": "01a4e2cbb310cd9593610a26809dc208441db9bc9e2a7699a803d69cc8f648c4",
+      "private": false,
+      "sha256": "01a4e2cbb310cd9593610a26809dc208441db9bc9e2a7699a803d69cc8f648c4"
+    },
+    "experiments/native_modality_v12/.runs/evidence/study/3/12.independent.json.gz": {
+      "bytes": 6007,
+      "group": "native_modality_v12",
+      "oid": "bf2392dec473beeb0e343438af42c8a5c04f14cbe79fc79e11ad8fce41d3a8a3",
+      "private": false,
+      "sha256": "bf2392dec473beeb0e343438af42c8a5c04f14cbe79fc79e11ad8fce41d3a8a3"
+    },
+    "experiments/native_modality_v12/.runs/evidence/study/3/12.primary.json.gz": {
+      "bytes": 5741,
+      "group": "native_modality_v12",
+      "oid": "4e64464b81c479b2170ba6a27a529f86b896481cf972cde2952540737fcca306",
+      "private": false,
+      "sha256": "4e64464b81c479b2170ba6a27a529f86b896481cf972cde2952540737fcca306"
+    },
+    "experiments/native_modality_v12/.runs/evidence/study/3/13.independent.json.gz": {
+      "bytes": 4989,
+      "group": "native_modality_v12",
+      "oid": "54f27a10c797f98c77b6c56d689680edc5ff95b3a9982eeccdc86c98ee5e2801",
+      "private": false,
+      "sha256": "54f27a10c797f98c77b6c56d689680edc5ff95b3a9982eeccdc86c98ee5e2801"
+    },
+    "experiments/native_modality_v12/.runs/evidence/study/3/13.primary.json.gz": {
+      "bytes": 4979,
+      "group": "native_modality_v12",
+      "oid": "f847c3e2ab125628551260db2d8ba72c182c569947dd4dee52a556865621b8cf",
+      "private": false,
+      "sha256": "f847c3e2ab125628551260db2d8ba72c182c569947dd4dee52a556865621b8cf"
+    },
+    "experiments/native_modality_v12/.runs/evidence/study/3/14.external.json.gz": {
+      "bytes": 5526,
+      "group": "native_modality_v12",
+      "oid": "42fa77c4841eee414a57a64656430780d10007ee5e779114f2f758d54a5869a0",
+      "private": false,
+      "sha256": "42fa77c4841eee414a57a64656430780d10007ee5e779114f2f758d54a5869a0"
+    },
+    "experiments/native_modality_v12/.runs/evidence/study/3/14.independent.json.gz": {
+      "bytes": 4644,
+      "group": "native_modality_v12",
+      "oid": "b21385f7efb215d3edb25e9ff12ce0f5c71610ec3eaa863e3bf08de599f098dc",
+      "private": false,
+      "sha256": "b21385f7efb215d3edb25e9ff12ce0f5c71610ec3eaa863e3bf08de599f098dc"
+    },
+    "experiments/native_modality_v12/.runs/evidence/study/3/14.primary.json.gz": {
+      "bytes": 4894,
+      "group": "native_modality_v12",
+      "oid": "0f56e49fe7c271e26a0f4417267a5c33ef610ce15d259cf38979239479684c06",
+      "private": false,
+      "sha256": "0f56e49fe7c271e26a0f4417267a5c33ef610ce15d259cf38979239479684c06"
+    },
+    "experiments/native_modality_v12/.runs/evidence/study/3/15.independent.json.gz": {
+      "bytes": 1522,
+      "group": "native_modality_v12",
+      "oid": "a4d0ccf238044c679d01dca2d9bc26197ebf63ecb948d87751d90baece2c0847",
+      "private": false,
+      "sha256": "a4d0ccf238044c679d01dca2d9bc26197ebf63ecb948d87751d90baece2c0847"
+    },
+    "experiments/native_modality_v12/.runs/evidence/study/3/15.primary.json.gz": {
+      "bytes": 1487,
+      "group": "native_modality_v12",
+      "oid": "dc10835e771492ce6753e986034860090cb67d2eeeac71973da07f636b15cf7b",
+      "private": false,
+      "sha256": "dc10835e771492ce6753e986034860090cb67d2eeeac71973da07f636b15cf7b"
+    },
+    "experiments/native_modality_v12/.runs/evidence/study/3/16.independent.json.gz": {
+      "bytes": 1599,
+      "group": "native_modality_v12",
+      "oid": "2545a4e8e9864dcc591333ef9a48a76dd52d1f29153a49911da99801777d8b59",
+      "private": false,
+      "sha256": "2545a4e8e9864dcc591333ef9a48a76dd52d1f29153a49911da99801777d8b59"
+    },
+    "experiments/native_modality_v12/.runs/evidence/study/3/16.primary.json.gz": {
+      "bytes": 1352,
+      "group": "native_modality_v12",
+      "oid": "bdfb490a8b65cdbaaee9a516773f30f25f5c7034436e6f1673037b4c2640ddae",
+      "private": false,
+      "sha256": "bdfb490a8b65cdbaaee9a516773f30f25f5c7034436e6f1673037b4c2640ddae"
+    },
+    "experiments/native_modality_v12/.runs/evidence/study/4/01.external.json.gz": {
+      "bytes": 2473,
+      "group": "native_modality_v12",
+      "oid": "f5a48a55102a304c713edcc598ad8d23f1693e8e1ea7a7cec8f62e92fbdaa1b1",
+      "private": false,
+      "sha256": "f5a48a55102a304c713edcc598ad8d23f1693e8e1ea7a7cec8f62e92fbdaa1b1"
+    },
+    "experiments/native_modality_v12/.runs/evidence/study/4/01.independent.json.gz": {
+      "bytes": 2530,
+      "group": "native_modality_v12",
+      "oid": "4db2c8f0beb46734835dffd16f7c6fd059808d87bf4c695d90d5c2fdd248bca8",
+      "private": false,
+      "sha256": "4db2c8f0beb46734835dffd16f7c6fd059808d87bf4c695d90d5c2fdd248bca8"
+    },
+    "experiments/native_modality_v12/.runs/evidence/study/4/01.primary.json.gz": {
+      "bytes": 6363,
+      "group": "native_modality_v12",
+      "oid": "45d5ba317d49db268452e9512fe2856eef12e845bd45d2da7a3acaf27f4367a5",
+      "private": false,
+      "sha256": "45d5ba317d49db268452e9512fe2856eef12e845bd45d2da7a3acaf27f4367a5"
+    },
+    "experiments/native_modality_v12/.runs/evidence/study/4/02.independent.json.gz": {
+      "bytes": 2522,
+      "group": "native_modality_v12",
+      "oid": "a10df7f96182489c505210a70767e7bb64f845f058f6974659b4274f76ac44b1",
+      "private": false,
+      "sha256": "a10df7f96182489c505210a70767e7bb64f845f058f6974659b4274f76ac44b1"
+    },
+    "experiments/native_modality_v12/.runs/evidence/study/4/02.primary.json.gz": {
+      "bytes": 4831,
+      "group": "native_modality_v12",
+      "oid": "6ec3f09494ae2d78a60baaa52bb69016c6143a81a4d46d3b2d5dabf760e0c43d",
+      "private": false,
+      "sha256": "6ec3f09494ae2d78a60baaa52bb69016c6143a81a4d46d3b2d5dabf760e0c43d"
+    },
+    "experiments/native_modality_v12/.runs/evidence/study/4/03.independent.json.gz": {
+      "bytes": 2324,
+      "group": "native_modality_v12",
+      "oid": "529ac727bb2e2a0c9c79c4887a80d8fb7e2bd201d76802270e596c577a2ebe0c",
+      "private": false,
+      "sha256": "529ac727bb2e2a0c9c79c4887a80d8fb7e2bd201d76802270e596c577a2ebe0c"
+    },
+    "experiments/native_modality_v12/.runs/evidence/study/4/03.primary.json.gz": {
+      "bytes": 5060,
+      "group": "native_modality_v12",
+      "oid": "316574a4d2dc688d7d168a2408b47621b9bba20bff660232328dd633e999d7cc",
+      "private": false,
+      "sha256": "316574a4d2dc688d7d168a2408b47621b9bba20bff660232328dd633e999d7cc"
+    },
+    "experiments/native_modality_v12/.runs/evidence/study/4/04.external.json.gz": {
+      "bytes": 6177,
+      "group": "native_modality_v12",
+      "oid": "31bb2ab083c671353a897809218f3af93658bf09eff369d063395b876fe8b84d",
+      "private": false,
+      "sha256": "31bb2ab083c671353a897809218f3af93658bf09eff369d063395b876fe8b84d"
+    },
+    "experiments/native_modality_v12/.runs/evidence/study/4/04.independent.json.gz": {
+      "bytes": 3948,
+      "group": "native_modality_v12",
+      "oid": "1946202e1c8d17adefbb5299a48d8dc47c9965a032665b36897d9c389f465db5",
+      "private": false,
+      "sha256": "1946202e1c8d17adefbb5299a48d8dc47c9965a032665b36897d9c389f465db5"
+    },
+    "experiments/native_modality_v12/.runs/evidence/study/4/04.primary.json.gz": {
+      "bytes": 6020,
+      "group": "native_modality_v12",
+      "oid": "22076d74f8e3b191cee4e10d71c54f459944735cc0384c0cbca32b1f2022a629",
+      "private": false,
+      "sha256": "22076d74f8e3b191cee4e10d71c54f459944735cc0384c0cbca32b1f2022a629"
+    },
+    "experiments/native_modality_v12/.runs/evidence/study/4/05.independent.json.gz": {
+      "bytes": 1968,
+      "group": "native_modality_v12",
+      "oid": "8a76e74d3ea42e37dfdf6ed156402dcd5ac484753eea291f093586ae7194e3cc",
+      "private": false,
+      "sha256": "8a76e74d3ea42e37dfdf6ed156402dcd5ac484753eea291f093586ae7194e3cc"
+    },
+    "experiments/native_modality_v12/.runs/evidence/study/4/05.primary.json.gz": {
+      "bytes": 5995,
+      "group": "native_modality_v12",
+      "oid": "8ad1b61527d750f1ed3190c9b0f6cb22e800c37341f7f905c6ebf745236d412b",
+      "private": false,
+      "sha256": "8ad1b61527d750f1ed3190c9b0f6cb22e800c37341f7f905c6ebf745236d412b"
+    },
+    "experiments/native_modality_v12/.runs/evidence/study/4/06.external.json.gz": {
+      "bytes": 2785,
+      "group": "native_modality_v12",
+      "oid": "c4e26de08961fd7182eae499eb00807633c738c084fa694e573471d837c49ad8",
+      "private": false,
+      "sha256": "c4e26de08961fd7182eae499eb00807633c738c084fa694e573471d837c49ad8"
+    },
+    "experiments/native_modality_v12/.runs/evidence/study/4/06.independent.json.gz": {
+      "bytes": 2286,
+      "group": "native_modality_v12",
+      "oid": "8ddaed7a0cc623f591e566161666dd8c50905d6c3f4b05fdab9814569a25a0cc",
+      "private": false,
+      "sha256": "8ddaed7a0cc623f591e566161666dd8c50905d6c3f4b05fdab9814569a25a0cc"
+    },
+    "experiments/native_modality_v12/.runs/evidence/study/4/06.primary.json.gz": {
+      "bytes": 2593,
+      "group": "native_modality_v12",
+      "oid": "06a570d65a5b889fcc78c9519bf26f60ff00bbb8bf6dfa8f7628491b08b9bc07",
+      "private": false,
+      "sha256": "06a570d65a5b889fcc78c9519bf26f60ff00bbb8bf6dfa8f7628491b08b9bc07"
+    },
+    "experiments/native_modality_v12/.runs/evidence/study/4/07.independent.json.gz": {
+      "bytes": 2317,
+      "group": "native_modality_v12",
+      "oid": "bfb8981e8b560128931b371f18ec0e6e410110c4efc3a149d4e285cd41e7d910",
+      "private": false,
+      "sha256": "bfb8981e8b560128931b371f18ec0e6e410110c4efc3a149d4e285cd41e7d910"
+    },
+    "experiments/native_modality_v12/.runs/evidence/study/4/07.primary.json.gz": {
+      "bytes": 5289,
+      "group": "native_modality_v12",
+      "oid": "b4442670a061830f0163cb5aee9e5148bf014204ede2115b31684423ca8d93e2",
+      "private": false,
+      "sha256": "b4442670a061830f0163cb5aee9e5148bf014204ede2115b31684423ca8d93e2"
+    },
+    "experiments/native_modality_v12/.runs/evidence/study/4/08.external.json.gz": {
+      "bytes": 7160,
+      "group": "native_modality_v12",
+      "oid": "76d5f56c9dd65558a0df39c63b37cf692160035b5adf132b058002d128b86b58",
+      "private": false,
+      "sha256": "76d5f56c9dd65558a0df39c63b37cf692160035b5adf132b058002d128b86b58"
+    },
+    "experiments/native_modality_v12/.runs/evidence/study/4/08.independent.json.gz": {
+      "bytes": 4657,
+      "group": "native_modality_v12",
+      "oid": "0ae51c164c63c8ecfc384054674649a3a8db218001a90704c54a93d257e3e7f0",
+      "private": false,
+      "sha256": "0ae51c164c63c8ecfc384054674649a3a8db218001a90704c54a93d257e3e7f0"
+    },
+    "experiments/native_modality_v12/.runs/evidence/study/4/08.primary.json.gz": {
+      "bytes": 4593,
+      "group": "native_modality_v12",
+      "oid": "43761ddc18862f4a43b594b32efdc8187e652c9a1c7c5a87f4a00042d770de7b",
+      "private": false,
+      "sha256": "43761ddc18862f4a43b594b32efdc8187e652c9a1c7c5a87f4a00042d770de7b"
+    },
+    "experiments/native_modality_v12/.runs/evidence/study/4/09.independent.json.gz": {
+      "bytes": 2509,
+      "group": "native_modality_v12",
+      "oid": "f651b8997177ffa497eb026cce9453339830563256555ded771d62a83908d8cb",
+      "private": false,
+      "sha256": "f651b8997177ffa497eb026cce9453339830563256555ded771d62a83908d8cb"
+    },
+    "experiments/native_modality_v12/.runs/evidence/study/4/09.primary.json.gz": {
+      "bytes": 5987,
+      "group": "native_modality_v12",
+      "oid": "95991162c7eb8e3847decbb7dd57e85e393bcbc4ff0d81103bfcded8d6906203",
+      "private": false,
+      "sha256": "95991162c7eb8e3847decbb7dd57e85e393bcbc4ff0d81103bfcded8d6906203"
+    },
+    "experiments/native_modality_v12/.runs/evidence/study/4/10.independent.json.gz": {
+      "bytes": 5598,
+      "group": "native_modality_v12",
+      "oid": "51b211c5996192183bca50491370c86beb0de94fa5aea918148689499d8a8a0f",
+      "private": false,
+      "sha256": "51b211c5996192183bca50491370c86beb0de94fa5aea918148689499d8a8a0f"
+    },
+    "experiments/native_modality_v12/.runs/evidence/study/4/10.primary.json.gz": {
+      "bytes": 5675,
+      "group": "native_modality_v12",
+      "oid": "3525cba22846ec3eef9b6403ea14fca023dbfb9f500e0cf05d9bd174a510bb1c",
+      "private": false,
+      "sha256": "3525cba22846ec3eef9b6403ea14fca023dbfb9f500e0cf05d9bd174a510bb1c"
+    },
+    "experiments/native_modality_v12/.runs/evidence/study/4/11.independent.json.gz": {
+      "bytes": 5139,
+      "group": "native_modality_v12",
+      "oid": "facd53910ee68f07ba9f2e7057a21f9490bac5b68289fcc7b53ee92554c0d741",
+      "private": false,
+      "sha256": "facd53910ee68f07ba9f2e7057a21f9490bac5b68289fcc7b53ee92554c0d741"
+    },
+    "experiments/native_modality_v12/.runs/evidence/study/4/11.primary.json.gz": {
+      "bytes": 2616,
+      "group": "native_modality_v12",
+      "oid": "892631a349f7e5d8d83c7aba3373f9af90957150a9c0ae0e181579ab07a73017",
+      "private": false,
+      "sha256": "892631a349f7e5d8d83c7aba3373f9af90957150a9c0ae0e181579ab07a73017"
+    },
+    "experiments/native_modality_v12/.runs/evidence/study/4/12.external.json.gz": {
+      "bytes": 6569,
+      "group": "native_modality_v12",
+      "oid": "0dbdc8df18f758bd2c611b2f3a2fd2fdb7119444e228c5f1600a412d8773aeb8",
+      "private": false,
+      "sha256": "0dbdc8df18f758bd2c611b2f3a2fd2fdb7119444e228c5f1600a412d8773aeb8"
+    },
+    "experiments/native_modality_v12/.runs/evidence/study/4/12.independent.json.gz": {
+      "bytes": 3114,
+      "group": "native_modality_v12",
+      "oid": "c6ee910fafd0636061d447789678a0f87bf8bfc5b245c61fb3c88df8d9d62ee8",
+      "private": false,
+      "sha256": "c6ee910fafd0636061d447789678a0f87bf8bfc5b245c61fb3c88df8d9d62ee8"
+    },
+    "experiments/native_modality_v12/.runs/evidence/study/4/12.primary.json.gz": {
+      "bytes": 3132,
+      "group": "native_modality_v12",
+      "oid": "0299d9640a020840ba3969d4caad342366a2dc00d00df1808661005ef54ba499",
+      "private": false,
+      "sha256": "0299d9640a020840ba3969d4caad342366a2dc00d00df1808661005ef54ba499"
+    },
+    "experiments/native_modality_v12/.runs/evidence/study/4/13.independent.json.gz": {
+      "bytes": 6282,
+      "group": "native_modality_v12",
+      "oid": "75a8addb0e7f1c67728f94a9a1e1b89e10787525a67c5ff59bdef9bb1db033d1",
+      "private": false,
+      "sha256": "75a8addb0e7f1c67728f94a9a1e1b89e10787525a67c5ff59bdef9bb1db033d1"
+    },
+    "experiments/native_modality_v12/.runs/evidence/study/4/13.primary.json.gz": {
+      "bytes": 6439,
+      "group": "native_modality_v12",
+      "oid": "5fce8f236861e2cc9cf60cedbc23d18010cf0b593f3bf7a83bd9f6b33a89836d",
+      "private": false,
+      "sha256": "5fce8f236861e2cc9cf60cedbc23d18010cf0b593f3bf7a83bd9f6b33a89836d"
+    },
+    "experiments/native_modality_v12/.runs/evidence/study/4/14.external.json.gz": {
+      "bytes": 2558,
+      "group": "native_modality_v12",
+      "oid": "6cb6a353c3eb18ed4d87c2d8576c55166b064e3a25f616a864519c7fc800ef9d",
+      "private": false,
+      "sha256": "6cb6a353c3eb18ed4d87c2d8576c55166b064e3a25f616a864519c7fc800ef9d"
+    },
+    "experiments/native_modality_v12/.runs/evidence/study/4/14.independent.json.gz": {
+      "bytes": 3275,
+      "group": "native_modality_v12",
+      "oid": "35ed4a70ed9894cb77ea73717b55d3cbe0529379ddc64bc9fffa52d977b56f6d",
+      "private": false,
+      "sha256": "35ed4a70ed9894cb77ea73717b55d3cbe0529379ddc64bc9fffa52d977b56f6d"
+    },
+    "experiments/native_modality_v12/.runs/evidence/study/4/14.primary.json.gz": {
+      "bytes": 5316,
+      "group": "native_modality_v12",
+      "oid": "4f59826ddc3a5cb5f496e79a8f04a7d789badd2519e16f0e1b512c391eac8816",
+      "private": false,
+      "sha256": "4f59826ddc3a5cb5f496e79a8f04a7d789badd2519e16f0e1b512c391eac8816"
+    },
+    "experiments/native_modality_v12/.runs/evidence/study/4/15.independent.json.gz": {
+      "bytes": 1530,
+      "group": "native_modality_v12",
+      "oid": "b05382af0caf4d7895441e1578b9ae1e18daa827a001027ea0860d0621c545a4",
+      "private": false,
+      "sha256": "b05382af0caf4d7895441e1578b9ae1e18daa827a001027ea0860d0621c545a4"
+    },
+    "experiments/native_modality_v12/.runs/evidence/study/4/15.primary.json.gz": {
+      "bytes": 1503,
+      "group": "native_modality_v12",
+      "oid": "a8fbb47775ff643b6cb0e35dfbb2bc17868bbaeaa51eff0097dd74bb6aac65a6",
+      "private": false,
+      "sha256": "a8fbb47775ff643b6cb0e35dfbb2bc17868bbaeaa51eff0097dd74bb6aac65a6"
+    },
+    "experiments/native_modality_v12/.runs/evidence/study/4/16.independent.json.gz": {
+      "bytes": 1616,
+      "group": "native_modality_v12",
+      "oid": "8e187b9c4767f902738efa43769b0650f1ba0f133838ec99d5c2b3e55cfcb10f",
+      "private": false,
+      "sha256": "8e187b9c4767f902738efa43769b0650f1ba0f133838ec99d5c2b3e55cfcb10f"
+    },
+    "experiments/native_modality_v12/.runs/evidence/study/4/16.primary.json.gz": {
+      "bytes": 1361,
+      "group": "native_modality_v12",
+      "oid": "9ba71fa3c45473967e3cdb8e06b70109dd8b27bc9ca488ccfe4d748e4cda690a",
+      "private": false,
+      "sha256": "9ba71fa3c45473967e3cdb8e06b70109dd8b27bc9ca488ccfe4d748e4cda690a"
+    },
+    "experiments/native_modality_v12/.runs/evidence/study/5/01.external.json.gz": {
+      "bytes": 5006,
+      "group": "native_modality_v12",
+      "oid": "51a892e86309f8fbaadabb24b3968265e9123fc72201b2e176bea604ec852704",
+      "private": false,
+      "sha256": "51a892e86309f8fbaadabb24b3968265e9123fc72201b2e176bea604ec852704"
+    },
+    "experiments/native_modality_v12/.runs/evidence/study/5/01.independent.json.gz": {
+      "bytes": 6383,
+      "group": "native_modality_v12",
+      "oid": "1eb774f6a5c369635d3b4c7d9a1ee67da47f5c29677747efc418dccf197b2c1e",
+      "private": false,
+      "sha256": "1eb774f6a5c369635d3b4c7d9a1ee67da47f5c29677747efc418dccf197b2c1e"
+    },
+    "experiments/native_modality_v12/.runs/evidence/study/5/01.primary.json.gz": {
+      "bytes": 6281,
+      "group": "native_modality_v12",
+      "oid": "0dab437508da313b61a0ba4f585e153eaf7304b47b2879a696cb362ddb0742e9",
+      "private": false,
+      "sha256": "0dab437508da313b61a0ba4f585e153eaf7304b47b2879a696cb362ddb0742e9"
+    },
+    "experiments/native_modality_v12/.runs/evidence/study/5/02.independent.json.gz": {
+      "bytes": 5212,
+      "group": "native_modality_v12",
+      "oid": "549cb188d81802a228243451ccbbfa69c779fbc8f5f7ba65ee339468694399d2",
+      "private": false,
+      "sha256": "549cb188d81802a228243451ccbbfa69c779fbc8f5f7ba65ee339468694399d2"
+    },
+    "experiments/native_modality_v12/.runs/evidence/study/5/02.primary.json.gz": {
+      "bytes": 5289,
+      "group": "native_modality_v12",
+      "oid": "90b5201573be6e107c013540a005a0184b7ebae3ae0dac7d28cceb6551b789c8",
+      "private": false,
+      "sha256": "90b5201573be6e107c013540a005a0184b7ebae3ae0dac7d28cceb6551b789c8"
+    },
+    "experiments/native_modality_v12/.runs/evidence/study/5/03.independent.json.gz": {
+      "bytes": 5124,
+      "group": "native_modality_v12",
+      "oid": "aa68c17cf4a72de3613594d7ebb51cbefb7bc55442f61a7cdcaf40ef9356d6e4",
+      "private": false,
+      "sha256": "aa68c17cf4a72de3613594d7ebb51cbefb7bc55442f61a7cdcaf40ef9356d6e4"
+    },
+    "experiments/native_modality_v12/.runs/evidence/study/5/03.primary.json.gz": {
+      "bytes": 5324,
+      "group": "native_modality_v12",
+      "oid": "30be2992ba64a150c8446bb478e864c03c1084ecd56d0d586a21613243910576",
+      "private": false,
+      "sha256": "30be2992ba64a150c8446bb478e864c03c1084ecd56d0d586a21613243910576"
+    },
+    "experiments/native_modality_v12/.runs/evidence/study/5/04.external.json.gz": {
+      "bytes": 6385,
+      "group": "native_modality_v12",
+      "oid": "2360b46bd5ef69d593122f0a2d2a48a4042d05d605035553d8d3e885f1ece747",
+      "private": false,
+      "sha256": "2360b46bd5ef69d593122f0a2d2a48a4042d05d605035553d8d3e885f1ece747"
+    },
+    "experiments/native_modality_v12/.runs/evidence/study/5/04.independent.json.gz": {
+      "bytes": 5008,
+      "group": "native_modality_v12",
+      "oid": "613c9e3b08c53314b018746c345bebd4420bcf6a0ce49856482dd3fda185873c",
+      "private": false,
+      "sha256": "613c9e3b08c53314b018746c345bebd4420bcf6a0ce49856482dd3fda185873c"
+    },
+    "experiments/native_modality_v12/.runs/evidence/study/5/04.primary.json.gz": {
+      "bytes": 5667,
+      "group": "native_modality_v12",
+      "oid": "7af28133b1de086854d8b18e085be52e12825c1ef4972b16e10e80b9044c1a37",
+      "private": false,
+      "sha256": "7af28133b1de086854d8b18e085be52e12825c1ef4972b16e10e80b9044c1a37"
+    },
+    "experiments/native_modality_v12/.runs/evidence/study/5/05.independent.json.gz": {
+      "bytes": 6917,
+      "group": "native_modality_v12",
+      "oid": "c95d0119ec32de173dda913f8b8f78a12cf3c5453c63d7a1660c658031c81849",
+      "private": false,
+      "sha256": "c95d0119ec32de173dda913f8b8f78a12cf3c5453c63d7a1660c658031c81849"
+    },
+    "experiments/native_modality_v12/.runs/evidence/study/5/05.primary.json.gz": {
+      "bytes": 5023,
+      "group": "native_modality_v12",
+      "oid": "9665d17394631c52e8e55270a4e9791b278b886f0d32a2f3824ffbbf35c73bce",
+      "private": false,
+      "sha256": "9665d17394631c52e8e55270a4e9791b278b886f0d32a2f3824ffbbf35c73bce"
+    },
+    "experiments/native_modality_v12/.runs/evidence/study/5/06.external.json.gz": {
+      "bytes": 5780,
+      "group": "native_modality_v12",
+      "oid": "09f6402e0ae42daff123d19e06cd246ebc73e00752411509b8e83a383c4308fb",
+      "private": false,
+      "sha256": "09f6402e0ae42daff123d19e06cd246ebc73e00752411509b8e83a383c4308fb"
+    },
+    "experiments/native_modality_v12/.runs/evidence/study/5/06.independent.json.gz": {
+      "bytes": 4942,
+      "group": "native_modality_v12",
+      "oid": "01922dcbd06ded66c39bce61a9db2678de3231d8ac431787799c2145f5438122",
+      "private": false,
+      "sha256": "01922dcbd06ded66c39bce61a9db2678de3231d8ac431787799c2145f5438122"
+    },
+    "experiments/native_modality_v12/.runs/evidence/study/5/06.primary.json.gz": {
+      "bytes": 5513,
+      "group": "native_modality_v12",
+      "oid": "15f62f78468840cb06496912ba91742fa3fc0c87d6caef1e86fba9684de8c5da",
+      "private": false,
+      "sha256": "15f62f78468840cb06496912ba91742fa3fc0c87d6caef1e86fba9684de8c5da"
+    },
+    "experiments/native_modality_v12/.runs/evidence/study/5/07.independent.json.gz": {
+      "bytes": 5490,
+      "group": "native_modality_v12",
+      "oid": "16764978d6f0c6fa109493881a23e2ea858240c9a1c9fa23f9dd7c09d17643ff",
+      "private": false,
+      "sha256": "16764978d6f0c6fa109493881a23e2ea858240c9a1c9fa23f9dd7c09d17643ff"
+    },
+    "experiments/native_modality_v12/.runs/evidence/study/5/07.primary.json.gz": {
+      "bytes": 6115,
+      "group": "native_modality_v12",
+      "oid": "507c8ac5f8956be4192512d49a205bc0dfd352b7baf15b35d8aaa894ce904155",
+      "private": false,
+      "sha256": "507c8ac5f8956be4192512d49a205bc0dfd352b7baf15b35d8aaa894ce904155"
+    },
+    "experiments/native_modality_v12/.runs/evidence/study/5/08.external.json.gz": {
+      "bytes": 5537,
+      "group": "native_modality_v12",
+      "oid": "b8eea24def26468babe0d0f8b71516f21bec36203a2eaf4a11bd1a8d57f89e17",
+      "private": false,
+      "sha256": "b8eea24def26468babe0d0f8b71516f21bec36203a2eaf4a11bd1a8d57f89e17"
+    },
+    "experiments/native_modality_v12/.runs/evidence/study/5/08.independent.json.gz": {
+      "bytes": 2970,
+      "group": "native_modality_v12",
+      "oid": "672aae314178b56e8a04a2461df448088ff7a32d1cf86a5888808cd043ce672f",
+      "private": false,
+      "sha256": "672aae314178b56e8a04a2461df448088ff7a32d1cf86a5888808cd043ce672f"
+    },
+    "experiments/native_modality_v12/.runs/evidence/study/5/08.primary.json.gz": {
+      "bytes": 6540,
+      "group": "native_modality_v12",
+      "oid": "e595346a2e49e1cd7d00aa427a0f0a2ac3fc5b02c40a351013fdbc73d7cb7dd8",
+      "private": false,
+      "sha256": "e595346a2e49e1cd7d00aa427a0f0a2ac3fc5b02c40a351013fdbc73d7cb7dd8"
+    },
+    "experiments/native_modality_v12/.runs/evidence/study/5/09.independent.json.gz": {
+      "bytes": 4998,
+      "group": "native_modality_v12",
+      "oid": "2f358594c53edf5cbbb012956391e7689abd007a2d4b8e5f649640e9426050b0",
+      "private": false,
+      "sha256": "2f358594c53edf5cbbb012956391e7689abd007a2d4b8e5f649640e9426050b0"
+    },
+    "experiments/native_modality_v12/.runs/evidence/study/5/09.primary.json.gz": {
+      "bytes": 5626,
+      "group": "native_modality_v12",
+      "oid": "77e33241fadefff4b5d45f66fb344d82074c269a1a54e03dbc51a5c526e80e13",
+      "private": false,
+      "sha256": "77e33241fadefff4b5d45f66fb344d82074c269a1a54e03dbc51a5c526e80e13"
+    },
+    "experiments/native_modality_v12/.runs/evidence/study/5/10.independent.json.gz": {
+      "bytes": 5318,
+      "group": "native_modality_v12",
+      "oid": "1dc93c130bda28b9804efc589dc30d6efc884a4a2f35cacb08e9af528f7bb6a8",
+      "private": false,
+      "sha256": "1dc93c130bda28b9804efc589dc30d6efc884a4a2f35cacb08e9af528f7bb6a8"
+    },
+    "experiments/native_modality_v12/.runs/evidence/study/5/10.primary.json.gz": {
+      "bytes": 5727,
+      "group": "native_modality_v12",
+      "oid": "42f247059c94bcfc81d34dbd3765f463645cffc4c94bf3f3e3b992153c7e851a",
+      "private": false,
+      "sha256": "42f247059c94bcfc81d34dbd3765f463645cffc4c94bf3f3e3b992153c7e851a"
+    },
+    "experiments/native_modality_v12/.runs/evidence/study/5/11.independent.json.gz": {
+      "bytes": 5713,
+      "group": "native_modality_v12",
+      "oid": "49335d2b23eb83ba47cb2d3c836a844dc446224311b1740df6932f5507d3f954",
+      "private": false,
+      "sha256": "49335d2b23eb83ba47cb2d3c836a844dc446224311b1740df6932f5507d3f954"
+    },
+    "experiments/native_modality_v12/.runs/evidence/study/5/11.primary.json.gz": {
+      "bytes": 5460,
+      "group": "native_modality_v12",
+      "oid": "a362a6b3712869cd517295e8278eaef6e5a2893015f30845038c6ce09103ef76",
+      "private": false,
+      "sha256": "a362a6b3712869cd517295e8278eaef6e5a2893015f30845038c6ce09103ef76"
+    },
+    "experiments/native_modality_v12/.runs/evidence/study/5/12.external.json.gz": {
+      "bytes": 6045,
+      "group": "native_modality_v12",
+      "oid": "8d968e9e86a878bc98ff26b9971c86afc2a0c1a24614685922a22780f20e8239",
+      "private": false,
+      "sha256": "8d968e9e86a878bc98ff26b9971c86afc2a0c1a24614685922a22780f20e8239"
+    },
+    "experiments/native_modality_v12/.runs/evidence/study/5/12.independent.json.gz": {
+      "bytes": 6278,
+      "group": "native_modality_v12",
+      "oid": "a2805aa154a82600e05bdd30beb9df464568598de713e507a2d57b4aedb7ffe3",
+      "private": false,
+      "sha256": "a2805aa154a82600e05bdd30beb9df464568598de713e507a2d57b4aedb7ffe3"
+    },
+    "experiments/native_modality_v12/.runs/evidence/study/5/12.primary.json.gz": {
+      "bytes": 6768,
+      "group": "native_modality_v12",
+      "oid": "9d8e8afbe49bd328129de64f64b5dac5112128432100e5ea1d4a0b5966bf7eb3",
+      "private": false,
+      "sha256": "9d8e8afbe49bd328129de64f64b5dac5112128432100e5ea1d4a0b5966bf7eb3"
+    },
+    "experiments/native_modality_v12/.runs/evidence/study/5/13.independent.json.gz": {
+      "bytes": 6065,
+      "group": "native_modality_v12",
+      "oid": "b28fa3dd2c3a04af8181483fc2c89b30b4fc4085758a5b94e635af61ce450284",
+      "private": false,
+      "sha256": "b28fa3dd2c3a04af8181483fc2c89b30b4fc4085758a5b94e635af61ce450284"
+    },
+    "experiments/native_modality_v12/.runs/evidence/study/5/13.primary.json.gz": {
+      "bytes": 5953,
+      "group": "native_modality_v12",
+      "oid": "6ac4f0cbdd41f3ea8621a44374ba5a1289c00b758790713a66b3578e593ff64c",
+      "private": false,
+      "sha256": "6ac4f0cbdd41f3ea8621a44374ba5a1289c00b758790713a66b3578e593ff64c"
+    },
+    "experiments/native_modality_v12/.runs/evidence/study/5/14.external.json.gz": {
+      "bytes": 5961,
+      "group": "native_modality_v12",
+      "oid": "ee3dde17acbcc1d3ae320f09761bb12055ec5a95300d1a196a25cd7d08fbea80",
+      "private": false,
+      "sha256": "ee3dde17acbcc1d3ae320f09761bb12055ec5a95300d1a196a25cd7d08fbea80"
+    },
+    "experiments/native_modality_v12/.runs/evidence/study/5/14.independent.json.gz": {
+      "bytes": 5221,
+      "group": "native_modality_v12",
+      "oid": "24f551209a9bae6c2ed61b8d389650d30a9f74b9bce7d2c81e21ce7f630140de",
+      "private": false,
+      "sha256": "24f551209a9bae6c2ed61b8d389650d30a9f74b9bce7d2c81e21ce7f630140de"
+    },
+    "experiments/native_modality_v12/.runs/evidence/study/5/14.primary.json.gz": {
+      "bytes": 5410,
+      "group": "native_modality_v12",
+      "oid": "b71b3e85669e33c62e341805d13106dbec67be6a0595b297f38fc0fa42ff6c5c",
+      "private": false,
+      "sha256": "b71b3e85669e33c62e341805d13106dbec67be6a0595b297f38fc0fa42ff6c5c"
+    },
+    "experiments/native_modality_v12/.runs/evidence/study/5/15.independent.json.gz": {
+      "bytes": 1535,
+      "group": "native_modality_v12",
+      "oid": "8b1e1b5440ffbbdb588df7150d6abe03fabb31fc8d0781ac42f065563abd23b2",
+      "private": false,
+      "sha256": "8b1e1b5440ffbbdb588df7150d6abe03fabb31fc8d0781ac42f065563abd23b2"
+    },
+    "experiments/native_modality_v12/.runs/evidence/study/5/15.primary.json.gz": {
+      "bytes": 1496,
+      "group": "native_modality_v12",
+      "oid": "9c0e6e32d9c36b730c364a9623981b99977040560807b57f75be031ee9817875",
+      "private": false,
+      "sha256": "9c0e6e32d9c36b730c364a9623981b99977040560807b57f75be031ee9817875"
+    },
+    "experiments/native_modality_v12/.runs/evidence/study/5/16.independent.json.gz": {
+      "bytes": 1617,
+      "group": "native_modality_v12",
+      "oid": "1f714cbcfe79e2d99457120b2335913d25f94df30e750d5cfc0cdfa54e4989a7",
+      "private": false,
+      "sha256": "1f714cbcfe79e2d99457120b2335913d25f94df30e750d5cfc0cdfa54e4989a7"
+    },
+    "experiments/native_modality_v12/.runs/evidence/study/5/16.primary.json.gz": {
+      "bytes": 1361,
+      "group": "native_modality_v12",
+      "oid": "5b6fe8659e04c9a05f167b0c8ef911c5489835900cac34e637541d473535d8b6",
+      "private": false,
+      "sha256": "5b6fe8659e04c9a05f167b0c8ef911c5489835900cac34e637541d473535d8b6"
+    },
+    "experiments/native_modality_v12/.runs/evidence/study/6/01.external.json.gz": {
+      "bytes": 5669,
+      "group": "native_modality_v12",
+      "oid": "2bb397ad5a4d8b8d1706d63afe29c5680546036fb0267f483fdccea31da744e4",
+      "private": false,
+      "sha256": "2bb397ad5a4d8b8d1706d63afe29c5680546036fb0267f483fdccea31da744e4"
+    },
+    "experiments/native_modality_v12/.runs/evidence/study/6/01.independent.json.gz": {
+      "bytes": 5285,
+      "group": "native_modality_v12",
+      "oid": "3de17408fc36f47539f6ed493671ea5e9e87e7448a29f8375a4a38d66e2737dd",
+      "private": false,
+      "sha256": "3de17408fc36f47539f6ed493671ea5e9e87e7448a29f8375a4a38d66e2737dd"
+    },
+    "experiments/native_modality_v12/.runs/evidence/study/6/01.primary.json.gz": {
+      "bytes": 5421,
+      "group": "native_modality_v12",
+      "oid": "cec3ae12a42f5e932240ad45f3799e2efc5f67e33867dedfd8cf2d8f316488da",
+      "private": false,
+      "sha256": "cec3ae12a42f5e932240ad45f3799e2efc5f67e33867dedfd8cf2d8f316488da"
+    },
+    "experiments/native_modality_v12/.runs/evidence/study/6/02.independent.json.gz": {
+      "bytes": 5577,
+      "group": "native_modality_v12",
+      "oid": "2475612991651e01bbb4f7cf62f87f0765b911021264e1202cbc0667c31e7938",
+      "private": false,
+      "sha256": "2475612991651e01bbb4f7cf62f87f0765b911021264e1202cbc0667c31e7938"
+    },
+    "experiments/native_modality_v12/.runs/evidence/study/6/02.primary.json.gz": {
+      "bytes": 5573,
+      "group": "native_modality_v12",
+      "oid": "95ce609adf8659e5c8432b9d6d2f898cab7aefa90aad46ac04975dc99fdfc0ed",
+      "private": false,
+      "sha256": "95ce609adf8659e5c8432b9d6d2f898cab7aefa90aad46ac04975dc99fdfc0ed"
+    },
+    "experiments/native_modality_v12/.runs/evidence/study/6/03.independent.json.gz": {
+      "bytes": 5834,
+      "group": "native_modality_v12",
+      "oid": "3d25afc1bc4343f2b3cb33fd2968471e21d73cd9d9bb5206973387275de977b3",
+      "private": false,
+      "sha256": "3d25afc1bc4343f2b3cb33fd2968471e21d73cd9d9bb5206973387275de977b3"
+    },
+    "experiments/native_modality_v12/.runs/evidence/study/6/03.primary.json.gz": {
+      "bytes": 5857,
+      "group": "native_modality_v12",
+      "oid": "5c2ae406765399cc4ceb03aa1402ecc2c2136442ff3a01eddee1e769cb61af37",
+      "private": false,
+      "sha256": "5c2ae406765399cc4ceb03aa1402ecc2c2136442ff3a01eddee1e769cb61af37"
+    },
+    "experiments/native_modality_v12/.runs/evidence/study/6/04.external.json.gz": {
+      "bytes": 5003,
+      "group": "native_modality_v12",
+      "oid": "aa19577af65792239e9a314aaf8aeb8592ab201925d5e7c9ff17b70d8df68624",
+      "private": false,
+      "sha256": "aa19577af65792239e9a314aaf8aeb8592ab201925d5e7c9ff17b70d8df68624"
+    },
+    "experiments/native_modality_v12/.runs/evidence/study/6/04.independent.json.gz": {
+      "bytes": 4755,
+      "group": "native_modality_v12",
+      "oid": "2d3906e8fc04a56a8b350471acd6060c1fdfdb90da3574ad7d82f1330233db87",
+      "private": false,
+      "sha256": "2d3906e8fc04a56a8b350471acd6060c1fdfdb90da3574ad7d82f1330233db87"
+    },
+    "experiments/native_modality_v12/.runs/evidence/study/6/04.primary.json.gz": {
+      "bytes": 4713,
+      "group": "native_modality_v12",
+      "oid": "fc6d4d2032e281e54741a67c8c35f84f6c6474e0d37c8c1cfdf828b1f9726198",
+      "private": false,
+      "sha256": "fc6d4d2032e281e54741a67c8c35f84f6c6474e0d37c8c1cfdf828b1f9726198"
+    },
+    "experiments/native_modality_v12/.runs/evidence/study/6/05.independent.json.gz": {
+      "bytes": 4731,
+      "group": "native_modality_v12",
+      "oid": "15e7f0c1281ea274ff4cf562c68310e3fb5e6939261d036ce0b2011a933c7361",
+      "private": false,
+      "sha256": "15e7f0c1281ea274ff4cf562c68310e3fb5e6939261d036ce0b2011a933c7361"
+    },
+    "experiments/native_modality_v12/.runs/evidence/study/6/05.primary.json.gz": {
+      "bytes": 4698,
+      "group": "native_modality_v12",
+      "oid": "487b86408c4c7744f7518df75a9aca7119dbb056b6fbdd102f8990f2733c2c37",
+      "private": false,
+      "sha256": "487b86408c4c7744f7518df75a9aca7119dbb056b6fbdd102f8990f2733c2c37"
+    },
+    "experiments/native_modality_v12/.runs/evidence/study/6/06.external.json.gz": {
+      "bytes": 4613,
+      "group": "native_modality_v12",
+      "oid": "355c947f7ec874e0ee797152677546c74589bf5895e2db6686a4cb4da1daafc3",
+      "private": false,
+      "sha256": "355c947f7ec874e0ee797152677546c74589bf5895e2db6686a4cb4da1daafc3"
+    },
+    "experiments/native_modality_v12/.runs/evidence/study/6/06.independent.json.gz": {
+      "bytes": 4645,
+      "group": "native_modality_v12",
+      "oid": "ca628f9eb0fb929dbffb05ef1af8daf9d483fbc2849382d29813d4d6fb488fb5",
+      "private": false,
+      "sha256": "ca628f9eb0fb929dbffb05ef1af8daf9d483fbc2849382d29813d4d6fb488fb5"
+    },
+    "experiments/native_modality_v12/.runs/evidence/study/6/06.primary.json.gz": {
+      "bytes": 4610,
+      "group": "native_modality_v12",
+      "oid": "c8311e124482a953bc409af51acb70110953b16a34072686e0be49cadfe1592f",
+      "private": false,
+      "sha256": "c8311e124482a953bc409af51acb70110953b16a34072686e0be49cadfe1592f"
+    },
+    "experiments/native_modality_v12/.runs/evidence/study/6/07.independent.json.gz": {
+      "bytes": 6055,
+      "group": "native_modality_v12",
+      "oid": "1dfcbf9c78c1edba2500baa08bf390316c7e22486ddcc3c8eb46c06f581230e8",
+      "private": false,
+      "sha256": "1dfcbf9c78c1edba2500baa08bf390316c7e22486ddcc3c8eb46c06f581230e8"
+    },
+    "experiments/native_modality_v12/.runs/evidence/study/6/07.primary.json.gz": {
+      "bytes": 5973,
+      "group": "native_modality_v12",
+      "oid": "e4439d9dcc3037d31ad54eadbbe4bdb84ab85c6284c72e1e85404d860c9e7bba",
+      "private": false,
+      "sha256": "e4439d9dcc3037d31ad54eadbbe4bdb84ab85c6284c72e1e85404d860c9e7bba"
+    },
+    "experiments/native_modality_v12/.runs/evidence/study/6/08.external.json.gz": {
+      "bytes": 4178,
+      "group": "native_modality_v12",
+      "oid": "f0660b8ce74d3337d872ab3e1c6d5d0f0c130d7d10676d4adea4d2b294185520",
+      "private": false,
+      "sha256": "f0660b8ce74d3337d872ab3e1c6d5d0f0c130d7d10676d4adea4d2b294185520"
+    },
+    "experiments/native_modality_v12/.runs/evidence/study/6/08.independent.json.gz": {
+      "bytes": 4186,
+      "group": "native_modality_v12",
+      "oid": "d6c5d32e86b2e61a1feec6a23073de58b53636092eda0d0b185db271439d24a5",
+      "private": false,
+      "sha256": "d6c5d32e86b2e61a1feec6a23073de58b53636092eda0d0b185db271439d24a5"
+    },
+    "experiments/native_modality_v12/.runs/evidence/study/6/08.primary.json.gz": {
+      "bytes": 4128,
+      "group": "native_modality_v12",
+      "oid": "e5e572c7007622569edfbacd8581b6999ac6ea29e4e497c3e018896c00c3f7ff",
+      "private": false,
+      "sha256": "e5e572c7007622569edfbacd8581b6999ac6ea29e4e497c3e018896c00c3f7ff"
+    },
+    "experiments/native_modality_v12/.runs/evidence/study/6/09.independent.json.gz": {
+      "bytes": 5257,
+      "group": "native_modality_v12",
+      "oid": "c42ce6f0a0981ded65460b7e30002749cf86b8dd70e0c819aeaacff739fde43f",
+      "private": false,
+      "sha256": "c42ce6f0a0981ded65460b7e30002749cf86b8dd70e0c819aeaacff739fde43f"
+    },
+    "experiments/native_modality_v12/.runs/evidence/study/6/09.primary.json.gz": {
+      "bytes": 5239,
+      "group": "native_modality_v12",
+      "oid": "a5f7a00d270bd44ef44deeb1a30037ed33280f16cf34e0262d46ec17af651b9b",
+      "private": false,
+      "sha256": "a5f7a00d270bd44ef44deeb1a30037ed33280f16cf34e0262d46ec17af651b9b"
+    },
+    "experiments/native_modality_v12/.runs/evidence/study/6/10.independent.json.gz": {
+      "bytes": 5566,
+      "group": "native_modality_v12",
+      "oid": "2be3851ab96ef37cb0455716ef59fb9d75e897753cc122642c4f82cdd7b191b4",
+      "private": false,
+      "sha256": "2be3851ab96ef37cb0455716ef59fb9d75e897753cc122642c4f82cdd7b191b4"
+    },
+    "experiments/native_modality_v12/.runs/evidence/study/6/10.primary.json.gz": {
+      "bytes": 5520,
+      "group": "native_modality_v12",
+      "oid": "e80ef62367512932d2adb89a31be115a7b541bda3750163853721e592c17c144",
+      "private": false,
+      "sha256": "e80ef62367512932d2adb89a31be115a7b541bda3750163853721e592c17c144"
+    },
+    "experiments/native_modality_v12/.runs/evidence/study/6/11.independent.json.gz": {
+      "bytes": 4853,
+      "group": "native_modality_v12",
+      "oid": "43aee3cf2263b4fc381e54fcf13f107a3d2ea02a3ad9757398902d7bd6332112",
+      "private": false,
+      "sha256": "43aee3cf2263b4fc381e54fcf13f107a3d2ea02a3ad9757398902d7bd6332112"
+    },
+    "experiments/native_modality_v12/.runs/evidence/study/6/11.primary.json.gz": {
+      "bytes": 4972,
+      "group": "native_modality_v12",
+      "oid": "542bc540b72c66f6bff000ea5aa9a88afc8b1a1c1d698313fcf3f0011f513e1c",
+      "private": false,
+      "sha256": "542bc540b72c66f6bff000ea5aa9a88afc8b1a1c1d698313fcf3f0011f513e1c"
+    },
+    "experiments/native_modality_v12/.runs/evidence/study/6/12.external.json.gz": {
+      "bytes": 4796,
+      "group": "native_modality_v12",
+      "oid": "c38ecb3bbb713066dc913b40e9ac46f5a4eb47cece2f85cea9a9282ffead0c99",
+      "private": false,
+      "sha256": "c38ecb3bbb713066dc913b40e9ac46f5a4eb47cece2f85cea9a9282ffead0c99"
+    },
+    "experiments/native_modality_v12/.runs/evidence/study/6/12.independent.json.gz": {
+      "bytes": 4876,
+      "group": "native_modality_v12",
+      "oid": "7854bfef076f88faa52477e5ac43262a10b9fab922a7cb3bd8636785024accde",
+      "private": false,
+      "sha256": "7854bfef076f88faa52477e5ac43262a10b9fab922a7cb3bd8636785024accde"
+    },
+    "experiments/native_modality_v12/.runs/evidence/study/6/12.primary.json.gz": {
+      "bytes": 4848,
+      "group": "native_modality_v12",
+      "oid": "b1aba50a96a4064e18a6bbcbc2912dcad85c69216d55ad9fdff3306f3ef5a20a",
+      "private": false,
+      "sha256": "b1aba50a96a4064e18a6bbcbc2912dcad85c69216d55ad9fdff3306f3ef5a20a"
+    },
+    "experiments/native_modality_v12/.runs/evidence/study/6/13.independent.json.gz": {
+      "bytes": 5443,
+      "group": "native_modality_v12",
+      "oid": "c4f0a86aa6f5c94b2802cf1b63659e2379fca64b1a5682c859244609c122931c",
+      "private": false,
+      "sha256": "c4f0a86aa6f5c94b2802cf1b63659e2379fca64b1a5682c859244609c122931c"
+    },
+    "experiments/native_modality_v12/.runs/evidence/study/6/13.primary.json.gz": {
+      "bytes": 5399,
+      "group": "native_modality_v12",
+      "oid": "56f646a7e84280d07916d9a24b83c470333bdb42f125f03a402565ed8ce6efe7",
+      "private": false,
+      "sha256": "56f646a7e84280d07916d9a24b83c470333bdb42f125f03a402565ed8ce6efe7"
+    },
+    "experiments/native_modality_v12/.runs/evidence/study/6/14.external.json.gz": {
+      "bytes": 4814,
+      "group": "native_modality_v12",
+      "oid": "2f5c3f895b6c6aec60e941c80c5bb229781150f48ca9d378e104cf8f91ef377d",
+      "private": false,
+      "sha256": "2f5c3f895b6c6aec60e941c80c5bb229781150f48ca9d378e104cf8f91ef377d"
+    },
+    "experiments/native_modality_v12/.runs/evidence/study/6/14.independent.json.gz": {
+      "bytes": 5351,
+      "group": "native_modality_v12",
+      "oid": "02206a5b4b11d80191134f1c9275f7cc1409d6587b3c79f6d4f8603e9654b3c5",
+      "private": false,
+      "sha256": "02206a5b4b11d80191134f1c9275f7cc1409d6587b3c79f6d4f8603e9654b3c5"
+    },
+    "experiments/native_modality_v12/.runs/evidence/study/6/14.primary.json.gz": {
+      "bytes": 4765,
+      "group": "native_modality_v12",
+      "oid": "a7458d45b8318a55348a6215a60a0e44584e9f5e83fa40d1277f13be3f5f3f3c",
+      "private": false,
+      "sha256": "a7458d45b8318a55348a6215a60a0e44584e9f5e83fa40d1277f13be3f5f3f3c"
+    },
+    "experiments/native_modality_v12/.runs/evidence/study/6/15.independent.json.gz": {
+      "bytes": 1568,
+      "group": "native_modality_v12",
+      "oid": "0b95497b8af4a53c5cbc147b6f9fc2823a209dc16ab6fe329a18b0d2db6ebb7f",
+      "private": false,
+      "sha256": "0b95497b8af4a53c5cbc147b6f9fc2823a209dc16ab6fe329a18b0d2db6ebb7f"
+    },
+    "experiments/native_modality_v12/.runs/evidence/study/6/15.primary.json.gz": {
+      "bytes": 1563,
+      "group": "native_modality_v12",
+      "oid": "97bbf94915cde82a53cc9d61b77a6d995006e062c513c518586158f44d19b946",
+      "private": false,
+      "sha256": "97bbf94915cde82a53cc9d61b77a6d995006e062c513c518586158f44d19b946"
+    },
+    "experiments/native_modality_v12/.runs/evidence/study/6/16.independent.json.gz": {
+      "bytes": 1569,
+      "group": "native_modality_v12",
+      "oid": "b76f1a186f44240eb8f2c9335db22149bad22d776d88a05bf9b88a66b7283181",
+      "private": false,
+      "sha256": "b76f1a186f44240eb8f2c9335db22149bad22d776d88a05bf9b88a66b7283181"
+    },
+    "experiments/native_modality_v12/.runs/evidence/study/6/16.primary.json.gz": {
+      "bytes": 1541,
+      "group": "native_modality_v12",
+      "oid": "9be75573a565d39d7eacce05635342f55d23874d56dbe6f9b24b0e9528987e27",
+      "private": false,
+      "sha256": "9be75573a565d39d7eacce05635342f55d23874d56dbe6f9b24b0e9528987e27"
+    },
+    "experiments/native_modality_v12/.runs/evidence/study/rows-0,1,2,3,4,5,6.json.gz": {
+      "bytes": 21549,
+      "group": "native_modality_v12",
+      "oid": "78d4a9c634d127109c9e835f3a6e1de04be9f2b3fac33b94bcf27fdd16f61f44",
+      "private": false,
+      "sha256": "78d4a9c634d127109c9e835f3a6e1de04be9f2b3fac33b94bcf27fdd16f61f44"
+    },
+    "experiments/native_modality_v12/.runs/evidence/study/rows-0,1.json.gz": {
+      "bytes": 5475,
+      "group": "native_modality_v12",
+      "oid": "79e9e256d8de77aa5191fff32a5f4b073f24c1f272cd423a2cd59c34af1c2dab",
+      "private": false,
+      "sha256": "79e9e256d8de77aa5191fff32a5f4b073f24c1f272cd423a2cd59c34af1c2dab"
+    },
+    "experiments/native_modality_v12/.runs/evidence/study/splits.json": {
+      "bytes": 64041,
+      "group": "native_modality_v12",
+      "oid": "b05a59a2790e8fb211dcb99af36030f359d01cb1c10a375475fc76c6e9281624",
+      "private": false,
+      "sha256": "b05a59a2790e8fb211dcb99af36030f359d01cb1c10a375475fc76c6e9281624"
+    },
+    "experiments/native_modality_v12/.runs/evidence/study/summary-0,1,2,3,4,5,6.json": {
+      "bytes": 70440,
+      "group": "native_modality_v12",
+      "oid": "8059ac301b16ec6bdb37ee8af07a8deb199e3dd8f4493ad17363f9bf17a5b41a",
+      "private": false,
+      "sha256": "8059ac301b16ec6bdb37ee8af07a8deb199e3dd8f4493ad17363f9bf17a5b41a"
+    },
+    "experiments/native_modality_v12/.runs/evidence/study/summary-0,1.json": {
+      "bytes": 16103,
+      "group": "native_modality_v12",
+      "oid": "c597c485bfe69a4cfb9671884231093e595c7766625b1c739776f1f1ac5371c6",
+      "private": false,
+      "sha256": "c597c485bfe69a4cfb9671884231093e595c7766625b1c739776f1f1ac5371c6"
+    },
+    "experiments/native_modality_v12/.runs/evidence/study/text-comparison.json.gz": {
+      "bytes": 3591,
+      "group": "native_modality_v12",
+      "oid": "d9835f966b48a168075f05de5c5a8dd7b1ef64e1e6ab78f9935b167c939eebb3",
+      "private": false,
+      "sha256": "d9835f966b48a168075f05de5c5a8dd7b1ef64e1e6ab78f9935b167c939eebb3"
+    },
+    "experiments/native_modality_v12/.runs/evidence/study/text-timing.json": {
+      "bytes": 2612,
+      "group": "native_modality_v12",
+      "oid": "484c1d934cfe397a2d4ad4ace2a26da9281cc0e5034159d78a90151cbccdfdc3",
+      "private": false,
+      "sha256": "484c1d934cfe397a2d4ad4ace2a26da9281cc0e5034159d78a90151cbccdfdc3"
+    },
+    "experiments/native_modality_v12/.runs/evidence/study/text.json.gz": {
+      "bytes": 5300,
+      "group": "native_modality_v12",
+      "oid": "586a7f61c9e864879751fd1877c96ced580ca5d6caa42fdf7bd4d99b3814e51c",
+      "private": false,
+      "sha256": "586a7f61c9e864879751fd1877c96ced580ca5d6caa42fdf7bd4d99b3814e51c"
+    },
+    "experiments/native_modality_v12/.runs/evidence/study/trace/mode-2.json.gz": {
+      "bytes": 3407,
+      "group": "native_modality_v12",
+      "oid": "83b4a20287e4dd1d58b5c93859036f3f1f6f41437ead6ac9ba29332315098032",
+      "private": false,
+      "sha256": "83b4a20287e4dd1d58b5c93859036f3f1f6f41437ead6ac9ba29332315098032"
+    },
+    "experiments/native_modality_v12/.runs/evidence/study/trace/mode-5.json.gz": {
+      "bytes": 10472,
+      "group": "native_modality_v12",
+      "oid": "7e99157784b20cd6f1cc9dcf11f1c4952abc4ae2e2773f57333a28940f679230",
+      "private": false,
+      "sha256": "7e99157784b20cd6f1cc9dcf11f1c4952abc4ae2e2773f57333a28940f679230"
+    },
+    "experiments/native_modality_v12/.runs/evidence/study/trace/mode-6.json.gz": {
+      "bytes": 8743,
+      "group": "native_modality_v12",
+      "oid": "ecc455246f51367819408c393b758cfad742536595d39d358546b689544adb0c",
+      "private": false,
+      "sha256": "ecc455246f51367819408c393b758cfad742536595d39d358546b689544adb0c"
+    },
+    "experiments/native_modality_v12/.runs/evidence/verification/archive.json": {
+      "bytes": 25100,
+      "group": "native_modality_v12",
+      "oid": "1567a550c8fc166bac559b9203b9fe032248ce97773e24e26e235459e376a3ad",
+      "private": false,
+      "sha256": "1567a550c8fc166bac559b9203b9fe032248ce97773e24e26e235459e376a3ad"
+    },
+    "experiments/native_modality_v12/.runs/evidence/verification/full-outcomes.json.gz": {
+      "bytes": 1389466,
+      "group": "native_modality_v12",
+      "oid": "44021d95815cbf6ca89008f830e4e7b96b1274f32ba7800b64726890927af44d",
+      "private": false,
+      "sha256": "44021d95815cbf6ca89008f830e4e7b96b1274f32ba7800b64726890927af44d"
+    },
+    "experiments/native_modality_v12/.runs/evidence/verification/proof-probes.json.gz": {
+      "bytes": 1514,
+      "group": "native_modality_v12",
+      "oid": "04d76a936257c79a5ddb1e187e0db379a202e315547012b2c025c29d41ecb6c4",
+      "private": false,
+      "sha256": "04d76a936257c79a5ddb1e187e0db379a202e315547012b2c025c29d41ecb6c4"
+    },
+    "experiments/native_modality_v12/.runs/evidence/verification/summary.json": {
+      "bytes": 2396,
+      "group": "native_modality_v12",
+      "oid": "d17e8353e2737e84ffd5c88d4700f5bbcf4299f3e9f64196ccd7bca342b3766b",
+      "private": false,
+      "sha256": "d17e8353e2737e84ffd5c88d4700f5bbcf4299f3e9f64196ccd7bca342b3766b"
+    },
+    "experiments/native_modality_v12/.runs/evidence/verification/timing.json": {
+      "bytes": 15132,
+      "group": "native_modality_v12",
+      "oid": "a813d5031da50bc7e2a6b49cf613437cd07ea8b450d5e160b18aab834f944f6f",
+      "private": false,
+      "sha256": "a813d5031da50bc7e2a6b49cf613437cd07ea8b450d5e160b18aab834f944f6f"
+    },
+    "experiments/native_modality_v12/.runs/evidence/verification/witnesses.json.gz": {
+      "bytes": 2598,
+      "group": "native_modality_v12",
+      "oid": "1444328f266a0a46c458257bbbd51d512481f721183510fe98fabd75cc0fca55",
+      "private": false,
+      "sha256": "1444328f266a0a46c458257bbbd51d512481f721183510fe98fabd75cc0fca55"
+    }
+  },
+  "release": "https://github.com/ilbertt/reflex/releases/download/native-modality-v12-evidence"
+}
