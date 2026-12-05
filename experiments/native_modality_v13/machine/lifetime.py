@@ -68,11 +68,11 @@ def checks(t,name):
 def run(t,ident,mode):
     a,b,p=CASES[ident];start=len(t.transcript);stages=[]
     def config():
-        for cmd in ("/reset",f"/memo {mode}",f"/synth {3 if mode==4 else 0}","/ask 3","/limits 8192 60000","/trace 1"):
+        for cmd in ("/reset",f"/memo {0 if mode==5 else mode}",f"/synth {3 if mode in (4,5) else 0}","/ask 3","/limits 8192 60000","/trace 1"):
             r=t.request(cmd);assert select(r,"DONE")[0][0]==0,(cmd,r)
     config()
     for slot,name,text in ((0,a,PROMPTS[a]),(1,b,PROMPTS[b]),(2,ident,p),(2,ident,p),(3,"acc","Keep a running total by adding the incoming x to the accumulator.")):
-        if mode==0:config()
+        if mode in (0,5):config()
         t.request(f"/use {slot}");stage=tx(t,text,name)
         stage.update(slot=slot,goal=name,checks=checks(t,name) if stage["selected"] or stage["reused"] else 0)
         stages.append(stage)
@@ -83,9 +83,9 @@ def run(t,ident,mode):
 if __name__=="__main__":
     p=argparse.ArgumentParser(description=__doc__);p.add_argument("--image",type=Path,required=True);p.add_argument("--out",type=Path,required=True)
     p.add_argument("--modes",default="0,1,2,3,4");args=p.parse_args();args.out.mkdir(parents=True,exist_ok=True)
-    with Terminal(args.image) as t:
-        for mode in map(int,args.modes.split(",")):
-            for ident in CASES:
+    for mode in map(int,args.modes.split(",")):
+        for ident in CASES:
+            with Terminal(args.image) as t:
                 rec=run(t,ident,mode)
-                with gzip.open(args.out/f"{ident}.{mode}.json.gz","wt") as f:json.dump(rec,f,separators=(",",":"))
-                print(ident,mode,[s["checks"] for s in rec["stages"]],flush=True);t.transcript.clear()
+            with gzip.open(args.out/f"{ident}.{mode}.json.gz","wt") as f:json.dump(rec,f,separators=(",",":"))
+            print(ident,mode,[s["checks"] for s in rec["stages"]],flush=True)

@@ -1,7 +1,6 @@
 """Refit feature ablations on the historical split; compare action ranking in identical contexts."""
 import argparse
 from collections import defaultdict
-import hashlib
 import json
 from pathlib import Path
 import platform

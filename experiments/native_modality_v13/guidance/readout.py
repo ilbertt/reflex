@@ -26,7 +26,7 @@ def scores(fn,text,feedback,option):
     f=(I*7)(*raw[7:14]);l=(I*24)(*[v for row in feedback for v in row])
     return [fn(text.encode(),g,f,l,len(feedback),c) for c in range(4)]
 
-def analyze(serial):
+def analyze(serial,judge=None):
     with tempfile.TemporaryDirectory() as work:
         fn=load_readout(Path(work))
         prompt=None;feedback=[];query=None;queue=[];groups=[]
@@ -54,7 +54,18 @@ def analyze(serial):
                     assert any(max(e)<=1 and win[c]==row[3] for e,c in zip(costs,(0,2,3),strict=True))
                     groups.append(dict(width=len(queue),selected=row[3],fixed=0,prompt_permuted=win[2],
                                        feedback_permuted=win[3],normal=win[0],feedback=len(feedback)))
-    return dict(queues=len(groups),options=sum(r['width'] for r in groups),
+                    if judge:
+                        verdicts=[judge.score(a['rows']) for a in queue]
+                        for selector,chosen in [('fixed',0),('normal',win[0]),('prompt_permuted',win[2]),('feedback_permuted',win[3])]:
+                            verdict=verdicts[chosen]
+                            groups[-1][selector+'_pass_fraction']=1-sum(verdict['errors'].values())/verdict['test_count']
+                            groups[-1][selector+'_exact']=verdict['exact']
+    utility={}
+    if judge and groups:
+        for selector in ('fixed','normal','prompt_permuted','feedback_permuted'):
+            utility[selector]=dict(mean_pass_fraction=sum(r[selector+'_pass_fraction'] for r in groups)/len(groups),
+                                  fully_correct_selections=sum(r[selector+'_exact'] for r in groups))
+    return dict(queues=len(groups),options=sum(r['width'] for r in groups),historical_utility=utility,
                 rank_differs_from_fixed=sum(r['normal']!=0 for r in groups),
                 rank_differs_with_prompt_permutation=sum(r['normal']!=r['prompt_permuted'] for r in groups),
                 rank_differs_with_feedback_permutation=sum(r['normal']!=r['feedback_permuted'] for r in groups),

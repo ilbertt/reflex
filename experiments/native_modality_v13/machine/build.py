@@ -66,7 +66,7 @@ if __name__=="__main__":
     p.add_argument("--asset",action="append",default=[])
     p.add_argument("--flag",action="append",default=[])
     p.add_argument("--firmware-layout",action="store_true",help="link at 16 MiB and require full E820 coverage")
-    p.add_argument("--fixture",action="store_true",help="build a conformance-only image with no neural inference")
+    p.add_argument("--fixture",action="store_true",help="build a conformance image with fixed proposal fixtures")
     a=p.parse_args()
     image=build(a.out_dir,a.source,a.include,a.asset,a.fixture,a.flag,a.firmware_layout)
     with image.open("rb") as f: sha=hashlib.file_digest(f,"sha256").hexdigest()

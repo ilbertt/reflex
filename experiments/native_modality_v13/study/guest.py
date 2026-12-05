@@ -12,7 +12,7 @@ from .panel import cases, answer
 from .verifier import Judge, wanted
 
 ARMS = {
-    "A": (0,3,0), "B": (1,3,0), "C": (2,3,0), "D": (3,3,0), "multistart": (0,3,4),
+    "D-grammar": (3,3,5), "A": (0,3,0), "B": (1,3,0), "C": (2,3,0), "D": (3,3,0), "multistart": (0,3,4),
     "no-review": (2,0,0), "v11-review": (2,1,0), "v12-review": (2,2,0), "adaptive-review": (2,4,0),
     "fixed-actions": (2,3,1), "permuted-prompt": (2,3,2), "permuted-feedback": (2,3,3),
 }
@@ -109,19 +109,19 @@ def run(image,out,arms,budgets,start,step,only,replay):
         for budget in budgets:
             # Cycle method order across requests to avoid confounding temperature with arm.
             for arm in arms[case_number%len(arms):]+arms[:case_number%len(arms)]:
-                if budget=="wall" and arm not in ("A","B","C","D","multistart"):continue
+                if budget=="wall" and arm not in ("A","B","C","D","multistart","D-grammar"):continue
                 if c["cohort"]=="transfer" and arm in ("fixed-actions","permuted-prompt","permuted-feedback"):continue
                 dest=out/(budget+"-"+arm)/(c["id"]+".json.gz")
                 if not dest.exists() or replay:jobs.append((c,arm,budget,dest))
                 elif read(dest)["image_sha256"]!=image_hash:raise ValueError(f"image changed: {dest}")
     if not jobs:return
     cache={}
-    with Terminal(image) as t:
-        for c,arm,budget,dest in jobs:
+    for c,arm,budget,dest in jobs:
+        with Terminal(image) as t:
             dest.parent.mkdir(parents=True,exist_ok=True)
             if c["id"] not in cache:cache[c["id"]]=Judge(c)
             row=run_case(t,c,arm,budget,cache[c["id"]])
-            row.update(image_sha256=image_hash, arm=arm,budget=budget)
+            row.update(image_sha256=image_hash, arm=arm,budget=budget,cold_boot=True,boot_ns=t.boot_ns)
             if replay:
                 before=read(dest)
                 import json

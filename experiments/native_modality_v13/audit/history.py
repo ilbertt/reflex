@@ -98,7 +98,18 @@ def run(v10,v11,v12):
             goals[c["group"]]=(c["rows"],{0:(callee,0)} if callee else {},False)
     for n,expr in zip("PQR",("X Y * X -","X Y - X *","X Y + X *"),strict=True):
         goals["sequence-"+n]=(make_program(expr,0,0),{},True)
-    result=audit(historical(v10,v11,v12),goals)
+    sources=historical(v10,v11,v12)
+    result=audit(sources,goals)
+    from ..study.panel import answer
+    for case in cases():
+        if case["rows"] or case["ambiguous"] or case["group"] in result.get("missing_graph_screen",{}):continue
+        points=probes()
+        expected=[answer(case,*q) for q in points]
+        groups={}
+        for name,pool in sources.items():
+            same=[origin for rows,origin in pool.items() if all(value(rows,*q)==w for q,w in zip(points,expected,strict=True))]
+            groups[name]=dict(individually_refuted=len(pool)-len(same),finite_matches=same)
+        result.setdefault("missing_graph_screen",{})[case["group"]]=groups
     result["scope"]="Exact signed scalar return and eager checked-overflow status; fixed callees. Later-stage scalar /run starts with ACC=0. Historical Qwen pretraining is unknown. Unrepresentable/unspecified outputs have no reference graph here."
     return result
 

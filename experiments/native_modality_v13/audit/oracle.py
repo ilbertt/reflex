@@ -53,7 +53,7 @@ def simulate(lib,roots,case,gold,independent_score,guided):
     passed=[independent_score(p) for p in pool]
     origin=[];work=Counter()
     for turn in range(768):
-        if len(pool)-initial>=128 or not pool:break
+        if len(pool)-initial>=128 or work["construction_attempts"]>=768 or not pool:break
         # Both policies attempt one proposal in every family per round. The oracle can use
         # hidden behavior to choose which family result to expand next. All auditions count.
         if guided:
@@ -63,7 +63,7 @@ def simulate(lib,roots,case,gold,independent_score,guided):
         donor=(turn*7+1)%len(pool)
         children=[]
         for family in range(11):
-            if len(pool)-initial>=128:break
+            if len(pool)-initial>=128 or work["construction_attempts"]>=768:break
             seed=1+int.from_bytes(hashlib.sha256(f"v13-oracle/{turn}/{family}".encode()).digest()[:4],"big")%0xfffffffe
             p=lib.mutate(pool[parent],pool[donor],family,seed,literals,callee)
             work["construction_attempts"]+=1

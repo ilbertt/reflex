@@ -485,7 +485,7 @@ int v13_ask(int mode){
     ask_mode=mode;vals("ASK",&mode,1);return OK;
 }
 int v13_control(int mode){
-    if((unsigned)mode>4)return MALFORMED;
+    if((unsigned)mode>5)return MALFORMED;
     control_mode=mode;vals("CONTROL",&mode,1);return OK;
 }
 void v13_cancel_work(void){if(synth_mode>=0&&draft.stage!=IDLE)final_work();}

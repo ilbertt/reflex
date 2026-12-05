@@ -46,38 +46,57 @@ int v13_propose(int mode,int control,const char *key,int wave,const struct v11_c
         if(nlab&&wave&&roots[i].source<=3&&exact==nlab&&
            (roots[i].source!=1||roots[i].rank>16)&&count<8&&!seen(out,count,&roots[i].p))out[count++]=roots[i];
     }
-    int t=0;
+    int t=0,mixed=mode==3&&control==5;
+    int proposed[2]={0},selected[2]={0},hits[2]={0};
     while(t<MAX_TRIES&&(count<cap||multistart)&&!v13_stopped()){
         int n=0,limit=multistart?1:4;
+        /* Smoothed label-match yield. Keep at least one quarter of the draft slots
+           for each source even when the other source has explained every label. */
+        int grammar_yield=(1+hits[1])*(2+selected[0]);
+        int edit_yield=(1+hits[0])*(2+selected[1]);
+        int grammar_quarters=grammar_yield>edit_yield?3:grammar_yield<edit_yield?1:2;
         while(t<MAX_TRIES&&n<limit&&!v13_stopped()){
             int k=t++;work->attempts++;attempted=t;history[k].n=0;
             if(multistart&&k%128==0)rng=0x70b354f9u+0x9e3779b9u*(unsigned)(k/128);
-            int primitive=mode==0&&(!wave||!nr||k%4==0);
+            int primitive=(mode==0&&(!wave||!nr||k%4==0))||(mixed&&k%4<grammar_quarters);
             struct action *a=&queue[n];
             if(!emit_action(k,wave,primitive,roots,nr,elite,ne,lit,nl,mask,&rng,a)||
                !typed(&a->c.p,mask)||seen(roots,nr,&a->c.p)||in_history(&a->c.p,k))continue;
-            history[k]=a->c.p;origins[k]=a->f;work->valid++;n++;
+            history[k]=a->c.p;origins[k]=a->f;work->valid++;proposed[a->f.method==11]++;n++;
         }
         if(!n)continue;
         int best=0;int neural=mode>=2&&control!=1&&(mode==2||stale<3||(stale%3==0));
+        int grammar=-1,edit=-1,score_count=0;
+        for(int i=0;i<n;i++){
+            if(queue[i].f.method==11){if(grammar<0)grammar=i;}
+            else if(edit<0)edit=i;
+        }
+        if(mixed){
+            int turn=(selected[0]+selected[1]+2)%4;
+            int take_grammar=grammar>=0&&(edit<0||turn<grammar_quarters);
+            neural=!take_grammar;best=take_grammar?grammar:edit;
+        }
         u64 start=ticks();
         for(int i=0;i<n&&neural;i++){
+            if(mixed&&queue[i].f.method==11)continue;
             queue[i].score=v13_score(key,&queue[i].c.p,&queue[i].f,lab,nlab,control);
             if(queue[i].score>queue[best].score)best=i;
+            score_count++;
         }
         u64 policy_ticks=neural?ticks()-start:0;
         if(v13_tracing())for(int i=0;i<n;i++){
             const struct action *a=&queue[i];
             int option[]={t,i,n,best,neural,a->c.source,a->c.rank,a->f.method,a->f.left_source,a->f.left_rank,
-                          a->f.right_source,a->f.right_rank,a->f.node,a->f.other,neural?(int)(a->score*1024):0,a->c.p.n};
+                          a->f.right_source,a->f.right_rank,a->f.node,a->f.other,neural&&(!mixed||a->f.method!=11)?(int)(a->score*1024):0,a->c.p.n};
             vals("ACTION_OPTION",option,16);
             for(int j=0;j<a->c.p.n;j++)vals("OPTION_ROW",a->c.p.rows[j],4);
         }
-        v13_policy_charge(policy_ticks,neural?n:0,neural);
+        v13_policy_charge(policy_ticks,score_count,neural);
         struct action *a=&queue[best];int exact;unsigned long long error;
         if(!grade(&a->c.p,lab,nlab,run,0,work,&exact,&error))continue;
         retain(elite,&ne,a->c,exact,error);
         int hit=exact==nlab;stale=hit?0:stale+1;
+        int family=a->f.method==11;selected[family]++;hits[family]+=hit;
         int receipt[]={a->c.rank,n,best,neural,a->f.method,a->f.left_source,a->f.left_rank,
                        a->f.right_source,a->f.right_rank,a->f.node,a->f.other,hit,nlab,stale,
                        neural?(int)(a->score*1024):0};
@@ -90,6 +109,8 @@ int v13_propose(int mode,int control,const char *key,int wave,const struct v11_c
             if(k<(unsigned)cap)out[k]=a->c;
         }
     }
+    int allocation[]={mode,control,proposed[0],proposed[1],selected[0],selected[1],hits[0],hits[1]};
+    vals("SOURCE_ALLOCATION",allocation,8);
     return count;
 }
 static int equal_obs(struct v11_result a,struct v11_result b){

@@ -26,11 +26,38 @@ class Wire:
 
 def canonical(x):return json.loads(json.dumps(x))
 
+
+def witnesses(record,c):
+    """Check all logged alternative programs against replies and unanimous survivors."""
+    lines=[r["line"] for r in record["serial"] if r["direction"]=="guest"]
+    pool=record["tx"]["candidates"];answers=iter(record["tx"]["questions"])
+    answered=[];live=[];alt=None;checks=0
+    for i,line in enumerate(lines):
+        if line.startswith("SURVIVORS "):live=list(map(int,line.split()[1:]))
+        if line.startswith("COUNTERFACT "):
+            assert alt is None
+            receipt=list(map(int,line.split()[1:]));n=receipt[-1]
+            alt=select(lines[i+1:i+1+n],"COUNTERFACT_ROW")
+            assert len(alt)==n and live[0]==receipt[0] and len(live)==receipt[1]
+            assert receipt[-2]==len(answered)
+            for q,a in answered:
+                assert a is not None and candidate_answer(alt,q,c["prior_slot0"])==tuple(a)
+        if line.startswith("QUESTION "):
+            given=next(answers);q=given["probe"]
+            if alt is not None:
+                for idx in live:
+                    assert candidate_answer(pool[str(idx)]["rows"],q,c["prior_slot0"])==tuple(receipt[6:8])
+                assert candidate_answer(alt,q,c["prior_slot0"])==tuple(receipt[8:10])!=tuple(receipt[6:8])
+                checks+=1;alt=None
+            answered.append((q,given["answer"]))
+    assert next(answers,None) is None
+    return checks
+
 def check(path,c,judge):
     record=read(path)
     if record["setup_failed"]:
         assert c["prior_slot0"] and record["setup"]
-        return (0,0,0,0)
+        return (0,0,0,0,0)
     wire=Wire(record["serial"])
     tx=transaction(wire,c["prompt"],lambda q:wanted(c,q))
     assert wire.i==len(wire.rows)
@@ -58,7 +85,7 @@ def check(path,c,judge):
         assert select(checks.request(c["prompt"]),"REUSE")
     else:assert select(checks.request("/inspect"),"STATE")
     assert checks.i==len(checks.rows)
-    return (len(tx["candidates"]),count,cpu,len(tx["questions"]))
+    return (len(tx["candidates"]),count,cpu,len(tx["questions"]),witnesses(record,c))
 
 def replay(out):
     stats={}
@@ -66,11 +93,11 @@ def replay(out):
         judge=Judge(c)
         for f in sorted(out.glob("*-"+ "*/"+c["id"]+".json.gz")):
             arm=f.parent.name
-            counters=stats.setdefault(arm,[0,0,0,0,0])
+            counters=stats.setdefault(arm,[0,0,0,0,0,0])
             rec=check(f,c,judge)
             for i,n in enumerate((1,*rec)):counters[i]+=n
     assert stats
-    return dict(columns=["requests","candidates","offline_tests","cpu_checks","replies"],arms=stats)
+    return dict(columns=["requests","candidates","offline_tests","cpu_checks","replies","counterfactuals_checked"],arms=stats)
 if __name__=="__main__":
     p=argparse.ArgumentParser(description=__doc__);p.add_argument("--out",type=Path,required=True);p.add_argument("--check",action="store_true")
     a=p.parse_args();d=replay(a.out);result=a.out/"semantic-replay.json"
