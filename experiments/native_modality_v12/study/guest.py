@@ -1,10 +1,9 @@
 """Send only user utterances and requested numerical answers through the disconnected guest serial wire."""
 import argparse
 from pathlib import Path
-import time
 from experiments.native_modality_v11.study.guest import transaction,select
 from experiments.native_modality_v11.study.oracle import candidate_answer
-from experiments.native_modality_v11.study.experiment import read,write
+from experiments.native_modality_v11.study.experiment import write
 from experiments.native_modality_v11.machine.transport import Terminal as PreviousTerminal
 from .cohorts import all_cases
 from .verifier import wanted,Judge

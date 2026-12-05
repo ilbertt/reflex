@@ -117,6 +117,13 @@ static void dispatch(char *s){
             struct v11_probe q={v[0],v[1],v[2],v[3],v[4],v[5]};
             rc=v11_constraint(slot,&q,status,value);
         }
+    }else if((p=after(s,"/probe "))){
+        if(numbers(&p,v,4)&&!*p){
+            int result=0;
+            rc=v11_allowed(slot)?v10_trial(slot,v10_revision(slot),v10_current_program(slot),v[0],v[1],v[2],v[3],&result):HANDLE;
+            int row[]={slot,v10_revision(slot),v[0],v[1],v[2],v[3],rc,rc?0:result};
+            vals("PROBE_RESULT",row,8);
+        }
     }else if((p=after(s,"/run "))){
         if(numbers(&p,v,2)&&!*p){run(slot,v,1,v[1],0,0);return;}
     }else if((p=after(s,"/fold "))){

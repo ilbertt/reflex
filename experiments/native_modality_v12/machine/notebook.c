@@ -85,13 +85,15 @@ struct cell {
     int level,revision,pin,gate_pin,op_last,gate_last,last;
     int last_failure_status,last_failure_value;
 };
+struct cell_counterexample {int present,data_rev,op,op_rev,gate,gate_rev,last,observed_status,observed,expected_status,expected;};
+static struct cell_counterexample bad[NB_CELLS];
 static struct data pads[NB_PADS];
 static struct cell cells[NB_CELLS],previous[NB_CELLS],pending[NB_CELLS];
 extern void v12_clear_errors(void);
 extern void v12_revalidate_slots(void);
 void v12_reset_notebook(void){
     memset(pads,0,sizeof(pads));memset(cells,0,sizeof(cells));memset(previous,0,sizeof(previous));
-    memset(pending,0,sizeof(pending));v12_clear_errors();memory_mode=2;
+    memset(bad,0,sizeof(bad));memset(pending,0,sizeof(pending));v12_clear_errors();memory_mode=2;
 }
 int v12_get(int pad){
     if((unsigned)pad>=NB_PADS||!pads[pad].revision)return HANDLE;
@@ -158,13 +160,14 @@ int v12_bind(int id,int pad,int slot,int gate,int y,int carry){
     struct recipe p={pad,slot,gate,y,carry};
     if((unsigned)id>=NB_CELLS||!usable(p))return HANDLE;
     struct cell c={.plan=p,.level=CELL_GENERATED,.revision=cells[id].revision,.last=cells[id].last};
-    pins(&c);pending[id]=c;
+    pins(&c);c.confirmed.inputs.revision=pads[pad].revision;pending[id]=c;
     int r[]={id,c.revision,pad,slot,gate,y,carry,c.pin,c.gate_pin};vals("CELL_DRAFT",r,9);return OK;
 }
 static int pending_ready(int id){
     if((unsigned)id>=NB_CELLS||pending[id].level!=CELL_GENERATED)return HANDLE;
     struct cell *c=pending+id;
-    return c->revision==cells[id].revision&&!needs_check(c)?OK:STALE;
+    return c->revision==cells[id].revision && c->last==cells[id].last &&
+           c->confirmed.inputs.revision==pads[c->plan.pad].revision && !needs_check(c)?OK:STALE;
 }
 int v12_preview(int id){
     int rc=pending_ready(id);if(rc)return rc;
@@ -178,6 +181,7 @@ int v12_accept(int id,int status,int value){
     if(old->revision==2147483647)return QUOTA;
     int v=0,n=0;rc=evaluate(c.plan,pads+c.plan.pad,old->last,&v,&n);
     if((rc!=OK&&rc!=V10_OVERFLOW)||rc!=status||(!rc&&v!=value)){
+        bad[id]=(struct cell_counterexample){1,pads[c.plan.pad].revision,c.plan.op,c.pin,c.plan.gate,c.gate_pin,old->last,rc,v,status,value};
         int r[]={id,rc,v,status,value};vals("CELL_COUNTEREXAMPLE",r,5);return V10_CLARIFY;
     }
     c.confirmed=(struct observation){pads[c.plan.pad],old->last,status,status?0:value};
@@ -214,6 +218,11 @@ int v12_info(int id){
              c->pin,c->gate_pin,c->last,c->confirmed.inputs.revision,c->confirmed.status,c->confirmed.value,
              previous[id].revision,pending[id].level};
     vals("CELL_META",r,16);
+    if(bad[id].present){
+        const struct cell_counterexample *e=bad+id;
+        int z[]={id,e->data_rev,e->op,e->op_rev,e->gate,e->gate_rev,e->last,e->observed_status,e->observed,e->expected_status,e->expected};
+        vals("CELL_REJECTED",z,11);
+    }
     if(c->level){vals("CELL_EVIDENCE",c->confirmed.inputs.v,c->confirmed.inputs.n);}
     return OK;
 }

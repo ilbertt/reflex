@@ -14,10 +14,10 @@ def count(records):
         events=rec["serial"];tx=rec["tx"];scale=rec["tsc_per_ms"]
         waves=messages(events,"GENERATE");constructor=messages(events,"CONSTRUCTION")
         searches=messages(events,"SEARCH");work=messages(events,"DISCOVERY_WORK")
-        gp=messages(events,"GEN_WORK")
+        gp=messages(events,"GEN_WORK");final=messages(events,"FINAL_WORK")
         # Cumulative trial ticks overlap generation when proposals are tried against user answers.
         # Report them separately and never add them to estimate total CPU time.
-        durations=messages(events,"GEN_TICKS");trials=messages(events,"CUMULATIVE_TRIAL_TICKS")
+        durations=messages(events,"GEN_TICKS");trials=messages(events,"CUMULATIVE_TRIAL_TICKS")+messages(events,"FINAL_TRIAL_TICKS")
         row=dict(compact_forwards=sum(w[3] for w in waves),qwen_forwards=sum(w[4] for w in waves),
                  qwen_tokens=sum(w[5] for w in waves),guest_proposals_admitted=len(tx["candidates"]),
                  model_internal_checks=sum(w[0] for w in gp),model_internal_edit_attempts=sum(w[1] for w in gp),
@@ -26,7 +26,8 @@ def count(records):
                  maximum_construction_attempts=max((w[2] for w in constructor),default=0),
                  maximum_structural_validation_probes=max((w[4] for w in constructor),default=0),
                  search_points=sum(w[0] for w in searches),search_candidate_callbacks=sum(w[1] for w in searches),
-                 observed_callbacks_highwater=max((w[2] for w in work),default=0),
+                 observed_callbacks_highwater=max([w[2] for w in work]+[w[1] for w in final]+[0]),
+                 timed_head_generation_ms=sum(w[0] for w in messages(events,"HEAD_TICKS"))/scale,
                  generation_ms=sum(w[0] for w in durations)/scale,protected_check_ms=max((w[0] for w in trials),default=0)/scale,
                  wall_ms=1000*tx["seconds"],questions=len(tx["questions"]))
         assert len(waves)<=2 and len(tx["questions"])<=3 and len(tx["candidates"])<=48
@@ -39,7 +40,7 @@ def count(records):
         rows.append(row);total.update(row)
     return dict(n=len(rows),sums={k:v for k,v in total.items() if not k.startswith("maximum_")},
                 maxima={k:max(r[k] for r in rows) for k in ("maximum_construction_attempts","maximum_structural_validation_probes","observed_callbacks_highwater","questions")},
-                admitted_by_source=dict(per_source),median_ms={k:statistics.median(r[k] for r in rows) for k in ("generation_ms","protected_check_ms","wall_ms")})
+                admitted_by_source=dict(per_source),median_ms={k:statistics.median(r[k] for r in rows) for k in ("generation_ms","timed_head_generation_ms","protected_check_ms","wall_ms")})
 
 def analyze(root):
     return {f"{cohort}/{m}":count([load(root/str(m)/(c["id"]+".json.gz"))

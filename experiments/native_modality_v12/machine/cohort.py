@@ -73,12 +73,15 @@ def study(image,folder,mode):
                 if not stage["selected"] or invoke(term,op,points()[:6])<6:break
             else:
                 record["eligible"]=True
+                if mode<=1:req("/reset")
                 req("/use 2");req("/discover 5");req(f"/memo {mode}")
                 target=transaction(term,prompt,lambda q:answer(ident,q));stages.append(target)
                 if target["selected"]:
                     record["correct_calls"]=invoke(term,ident,points())
                     record["correct"]=record["correct_calls"]==len(points())
                     record["contains_call"]=any(row[0]==12 for row in target["selected"]["rows"])
+                    if mode==0:
+                        req("/reset");req("/use 2");req("/discover 5");req("/memo 0")
                     rows=req(prompt);record["reuse"]=bool(select(rows,"REUSE") or select(rows,"CACHE"))
                     if not record["reuse"]:req("/cancel")
             record["transcript"]=term.transcript[start:]

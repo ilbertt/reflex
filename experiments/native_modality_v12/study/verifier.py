@@ -1,5 +1,4 @@
 """Offline behavior checks for checked signed arithmetic and state transitions."""
-import hashlib
 import random
 from experiments.native_modality_v11.study.oracle import run_probe,candidate_answer
 from experiments.native_modality_v10.learn.oracle import typed,value

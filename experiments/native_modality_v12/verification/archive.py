@@ -24,15 +24,54 @@ def collect(d10,d11):
                       ("earlier_targets",held+links["held"]+read(d10/"learn/secondary-panel.json")+earlier_cases())]:
         for c in samples:add(p,c["rows"],c.get("prior_slot0"),c["id"])
     v10dep={r["id"]:r.get("prior_slot0") for r in held+links["held"]}
+    refs={c["id"]:c for c in corp["train"]+corp["dev"]+links["train"]+links["dev"]+
+          held+links["held"]+read(d10/"learn/secondary-panel.json")}
+    def proposals(records,source):
+        for r in records:
+            dep=refs[r["id"]].get("prior_slot0")
+            for field in ("rows","raw_rows","default_rows"):
+                add("archived_proposals",r.get(field),dep,f"{source}/{r['id']}/{field}")
+            for i,c in enumerate(r.get("candidates",[])):
+                add("archived_proposals",c["rows"],dep,f"{source}/{r['id']}/{i}")
+    for arm in ("foundation","compact","distilled"):
+        for seed in (42,91,137):
+            for split in ("support","dev","held"):
+                name=f"learn/{arm}-{seed}/{split}.json.gz"
+                proposals(read(d10/name),name)
+    for f in sorted((d10/"learn/secondary").glob("*.json.gz")):
+        for records in read(f).values():proposals(records,f.name)
+    for seed in (42,91,137):
+        for split,records in read(d10/f"learn/link/{seed}.json.gz").items():proposals(records,f"link/{seed}/{split}")
+    examples=read(d10/"examples/guest-examples.json.gz")
+    for group,records in [("panel",read(d10/"panel/records.json.gz")),("final",read(d10/"final-panel/records.json.gz")),*examples.items()]:
+        for r in records:
+            dep=refs[r["id"]].get("prior_slot0")
+            if r["first"]["status"]==0:add("previously_installed",r["program"],dep,f"v10/{group}/{r['id']}")
+    for boot in read(d10/"learn/link/guest.json.gz"):
+        add("previously_installed",boot["callee_rows"],None,f"link/callee/{boot['group']}")
+        for r in boot["cases"]:
+            if r["install_status"]==0:add("previously_installed",r["emitted"],boot["callee_rows"],r["id"])
+    for split,records in read(d10/"recall/records.json.gz").items():
+        if isinstance(records,list):proposals(records,f"recall/{split}")
     for name in ("v10-candidates","linked-candidate-coverage"):
         for record in read(d11/f"gen/{name}.json.gz"):
             dep=v10dep[record["id"]]
             for k in ("initial","revision","feedback_revision","candidates"):
                 for i,c in enumerate(record.get(k,[])):
                     add("archived_proposals",c["rows"],dep,f"v10/{record['id']}/{k}/{i}")
+    for record in read(d11/"gen/candidate-origin-and-outputs.json.gz"):
+        ident=record["id"];dep=v10dep[ident]
+        for stage,w in record["waves"].items():
+            for parent in w["parents"]:
+                add("archived_proposals",parent["rows"],dep,f"archived-parent/{ident}/{stage}")
     v11dep={r["id"]:r.get("prior_slot0") for r in earlier_cases()}
     for record in read(d11/"study/comparisons.json.gz"):
         ident=record["id"];dep=v11dep[ident]
+        for log in record["provenance"]:
+            for rank,rows in log["parents"].items():
+                add("archived_proposals",rows,dep,f"v11/{ident}/model-parent/{rank}")
+        for k,arm in record["arms"].items():
+            add("archived_proposals",arm["rows"],dep,f"v11/{ident}/arm/{k}")
         for k in ("initial","reserve"):
             for i,c in enumerate(record[k]):add("archived_proposals",c["rows"],dep,f"v11/{ident}/{k}/{i}")
         for k,tr in record["traces"].items():

@@ -1,0 +1,249 @@
+{
+  "title": "Retrospective product-minus-right composition, notebook C",
+  "steps": [
+    {
+      "send": "/reset",
+      "expect": [
+        "DONE 0 0 0 0 0 0 0"
+      ]
+    },
+    {
+      "send": "/discover 0",
+      "expect": [
+        "DONE 0 0 0 0 0 0 0"
+      ]
+    },
+    {
+      "send": "/use 0",
+      "expect": [
+        "DONE 0 0 0 0 0 0 0"
+      ]
+    },
+    {
+      "send": "Multiply the two inputs.",
+      "expect": [
+        "QUESTION 0 1 16 -2 4 1 -11",
+        "DONE 0 0 0 1 0 0 0"
+      ]
+    },
+    {
+      "send": "/answer -176",
+      "expect": [
+        "READY 0 1 1 1",
+        "DONE 0 0 0 1 0 0 0"
+      ]
+    },
+    {
+      "send": "/confirm",
+      "expect": [
+        "INSTALL 0 1 0 1",
+        "DONE 0 0 1 1 0 0 0"
+      ]
+    },
+    {
+      "send": "/run 0 0",
+      "expect": [
+        "RESULT 0 0 1 0 1 0 0",
+        "DONE 0 0 1 1 0 0 1"
+      ]
+    },
+    {
+      "send": "/run 1 1",
+      "expect": [
+        "RESULT 0 0 1 1 1 0 0",
+        "DONE 0 0 1 1 0 0 2"
+      ]
+    },
+    {
+      "send": "/run -1 1",
+      "expect": [
+        "RESULT 0 0 1 -1 1 0 0",
+        "DONE 0 0 1 1 0 0 3"
+      ]
+    },
+    {
+      "send": "/run 3 -5",
+      "expect": [
+        "RESULT 0 0 1 -15 1 0 0",
+        "DONE 0 0 1 1 0 0 4"
+      ]
+    },
+    {
+      "send": "/run -2 -2",
+      "expect": [
+        "RESULT 0 0 1 4 1 0 0",
+        "DONE 0 0 1 1 0 0 5"
+      ]
+    },
+    {
+      "send": "/run -2147483648 -1",
+      "expect": [
+        "RESULT 6 0 1 0 1 0 0",
+        "DONE 6 0 1 1 0 0 5"
+      ]
+    },
+    {
+      "send": "/use 1",
+      "expect": [
+        "DONE 0 1 0 1 0 0 5"
+      ]
+    },
+    {
+      "send": "Subtract the second input from the first.",
+      "expect": [
+        "QUESTION 0 9 16 5 1 0 0",
+        "DONE 0 1 0 2 0 0 5"
+      ]
+    },
+    {
+      "send": "/answer -7",
+      "expect": [
+        "READY 6 1 7 1",
+        "DONE 0 1 0 2 0 0 5"
+      ]
+    },
+    {
+      "send": "/confirm",
+      "expect": [
+        "INSTALL 1 1 6 1",
+        "DONE 0 1 1 2 0 0 5"
+      ]
+    },
+    {
+      "send": "/run 0 0",
+      "expect": [
+        "RESULT 0 1 1 0 1 0 0",
+        "DONE 0 1 1 2 0 0 6"
+      ]
+    },
+    {
+      "send": "/run 1 1",
+      "expect": [
+        "RESULT 0 1 1 0 1 0 0",
+        "DONE 0 1 1 2 0 0 7"
+      ]
+    },
+    {
+      "send": "/run -1 1",
+      "expect": [
+        "RESULT 0 1 1 -2 1 0 0",
+        "DONE 0 1 1 2 0 0 8"
+      ]
+    },
+    {
+      "send": "/run 3 -5",
+      "expect": [
+        "RESULT 0 1 1 8 1 0 0",
+        "DONE 0 1 1 2 0 0 9"
+      ]
+    },
+    {
+      "send": "/run -2 -2",
+      "expect": [
+        "RESULT 0 1 1 0 1 0 0",
+        "DONE 0 1 1 2 0 0 10"
+      ]
+    },
+    {
+      "send": "/run -2147483648 -1",
+      "expect": [
+        "RESULT 0 1 1 -2147483647 1 0 0",
+        "DONE 0 1 1 2 0 0 11"
+      ]
+    },
+    {
+      "send": "/use 2",
+      "expect": [
+        "DONE 0 2 0 2 0 0 11"
+      ]
+    },
+    {
+      "send": "/discover 5",
+      "expect": [
+        "DONE 0 2 0 2 0 0 11"
+      ]
+    },
+    {
+      "send": "/memo 3",
+      "expect": [
+        "DONE 0 2 0 2 0 0 11"
+      ]
+    },
+    {
+      "send": "From the product of the pair, deduct the right-hand reading.",
+      "expect": [
+        "QUESTION 0 -2 3 7 5 0 0",
+        "DONE 0 2 0 3 0 0 11"
+      ]
+    },
+    {
+      "send": "/answer -9",
+      "expect": [
+        "QUESTION 1 -3 -3 -3 5 0 0",
+        "DONE 0 2 0 3 1 0 11"
+      ]
+    },
+    {
+      "send": "/answer 12",
+      "expect": [
+        "QUESTION 2 -1 2 0 -3 1 3",
+        "DONE 0 2 0 3 1 0 11"
+      ]
+    },
+    {
+      "send": "/answer 4",
+      "expect": [
+        "READY 8 12 2 3",
+        "DONE 0 2 0 3 1 0 11"
+      ]
+    },
+    {
+      "send": "/confirm",
+      "expect": [
+        "INSTALL 2 1 8 3",
+        "DONE 0 2 1 3 1 0 11"
+      ]
+    },
+    {
+      "send": "/run 0 0",
+      "expect": [
+        "RESULT 0 2 1 0 1 0 1",
+        "DONE 0 2 1 3 1 0 12"
+      ]
+    },
+    {
+      "send": "/run 1 1",
+      "expect": [
+        "RESULT 0 2 1 0 1 0 1",
+        "DONE 0 2 1 3 1 0 13"
+      ]
+    },
+    {
+      "send": "/run -1 1",
+      "expect": [
+        "RESULT 0 2 1 -2 1 0 1",
+        "DONE 0 2 1 3 1 0 14"
+      ]
+    },
+    {
+      "send": "/run 3 -5",
+      "expect": [
+        "RESULT 0 2 1 -10 1 0 1",
+        "DONE 0 2 1 3 1 0 15"
+      ]
+    },
+    {
+      "send": "/run -2 -2",
+      "expect": [
+        "RESULT 0 2 1 6 1 0 1",
+        "DONE 0 2 1 3 1 0 16"
+      ]
+    },
+    {
+      "send": "From the product of the pair, deduct the right-hand reading.",
+      "expect": [
+        "REUSE 2 1"
+      ]
+    }
+  ]
+}

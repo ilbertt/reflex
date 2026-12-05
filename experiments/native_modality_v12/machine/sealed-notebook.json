@@ -1,0 +1,343 @@
+{
+  "title": "notebook",
+  "steps": [
+    {
+      "send": "/inspect",
+      "expect": [
+        "STATE 0 0 0 0 0",
+        "STATE 1 0 0 0 0",
+        "STATE 2 0 0 0 0",
+        "STATE 3 0 0 0 0",
+        "DONE 0 0 0 0 0 0 0"
+      ]
+    },
+    {
+      "send": "/discover 5",
+      "expect": [
+        "DONE 0 0 0 0 0 0 0"
+      ]
+    },
+    {
+      "send": "/memo 2",
+      "expect": [
+        "DONE 0 0 0 0 0 0 0"
+      ]
+    },
+    {
+      "send": "/use 0",
+      "expect": [
+        "STATE 0 0 0 0 0",
+        "DONE 0 0 0 0 0 0 0"
+      ]
+    },
+    {
+      "send": "Subtract the second input from the first.",
+      "expect": [
+        "GENERATE 0 16 16 1 0 0",
+        "QUESTION 0 5 -11 -17 18 0 0",
+        "DONE 0 0 0 1 0 0 0"
+      ]
+    },
+    {
+      "send": "/answer 16",
+      "expect": [
+        "GENERATE 1 32 32 1 1 9",
+        "QUESTION 1 -2147483648 -1 1 -1 0 0",
+        "DONE 0 0 0 1 1 0 0"
+      ]
+    },
+    {
+      "send": "/answer -2147483647",
+      "expect": [
+        "REVIEW_PROBE 2",
+        "QUESTION 2 2147483647 1 -1 1 0 0",
+        "DONE 0 0 0 1 1 0 0"
+      ]
+    },
+    {
+      "send": "/answer 2147483646",
+      "expect": [
+        "READY 6 1 7 3",
+        "DONE 0 0 0 1 1 0 0"
+      ]
+    },
+    {
+      "send": "/confirm",
+      "expect": [
+        "INSTALL 0 1 6 3",
+        "DONE 0 0 1 1 1 0 0"
+      ]
+    },
+    {
+      "send": "/use 1",
+      "expect": [
+        "STATE 1 0 0 0 0",
+        "DONE 0 1 0 1 1 0 0"
+      ]
+    },
+    {
+      "send": "Keep a running total by adding the incoming x to the accumulator.",
+      "expect": [
+        "GENERATE 0 16 16 1 0 0",
+        "QUESTION 0 5 -11 -17 18 0 0",
+        "DONE 0 1 0 2 1 0 0"
+      ]
+    },
+    {
+      "send": "/answer -12",
+      "expect": [
+        "GENERATE 1 32 32 1 1 13",
+        "QUESTION 1 -2147483648 -1 1 -1 0 0",
+        "DONE 0 1 0 2 2 0 0"
+      ]
+    },
+    {
+      "send": "/answer -2147483647",
+      "expect": [
+        "QUESTION 2 -2147483648 2147483647 1 -1 0 0",
+        "DONE 0 1 0 2 2 0 0"
+      ]
+    },
+    {
+      "send": "/answer -2147483647",
+      "expect": [
+        "READY 1 1 2 3",
+        "DONE 0 1 0 2 2 0 0"
+      ]
+    },
+    {
+      "send": "/confirm",
+      "expect": [
+        "INSTALL 1 1 1 3",
+        "DONE 0 1 1 2 2 0 0"
+      ]
+    },
+    {
+      "send": "/put 0 2 0 -3 4",
+      "expect": [
+        "DATA 0 1 2 4",
+        "I32S 2 0 -3 4",
+        "DONE 0 1 1 2 2 0 0"
+      ]
+    },
+    {
+      "send": "/bind 0 0 1 0 0 1",
+      "expect": [
+        "CELL_DRAFT 0 0 0 1 0 0 1 1 1",
+        "DONE 0 1 1 2 2 0 0"
+      ]
+    },
+    {
+      "send": "/preview 0",
+      "expect": [
+        "CELL_PREVIEW 0 0 3 3",
+        "DONE 0 1 1 2 2 0 0"
+      ]
+    },
+    {
+      "send": "/accept 0 3",
+      "expect": [
+        "CELL_CONFIRMED 0 1 1 3",
+        "DONE 0 1 1 2 2 0 0"
+      ]
+    },
+    {
+      "send": "/eval 0",
+      "expect": [
+        "CELL_RESULT 0 1 0 3 0 3 1 3 2",
+        "DONE 0 1 1 2 2 0 0"
+      ]
+    },
+    {
+      "send": "/put 0 0 5 2",
+      "expect": [
+        "DATA 0 2 2 3",
+        "I32S 0 5 2",
+        "DONE 0 1 1 2 2 0 0"
+      ]
+    },
+    {
+      "send": "/eval 0",
+      "expect": [
+        "CELL_RESULT 0 1 0 10 3 10 2 2 2",
+        "DONE 0 1 1 2 2 0 0"
+      ]
+    },
+    {
+      "send": "/use 2",
+      "expect": [
+        "STATE 2 0 0 0 0",
+        "DONE 0 2 0 2 2 0 0"
+      ]
+    },
+    {
+      "send": "Accumulate the square of each incoming x in the running total.",
+      "expect": [
+        "GENERATE 0 16 16 1 0 0",
+        "QUESTION 0 -2 3 7 5 0 0",
+        "DONE 0 2 0 3 2 0 0"
+      ]
+    },
+    {
+      "send": "/answer 11",
+      "expect": [
+        "GENERATE 1 32 32 1 1 14",
+        "QUESTION 1 -1 2 0 -3 1 3",
+        "DONE 0 2 0 3 3 0 0"
+      ]
+    },
+    {
+      "send": "/answer 10",
+      "expect": [
+        "QUESTION 2 2147483647 -1 1 0 0 0",
+        "DONE 0 2 0 3 3 0 0"
+      ]
+    },
+    {
+      "send": "/answer overflow",
+      "expect": [
+        "READY 3 1 4 3",
+        "DONE 0 2 0 3 3 0 0"
+      ]
+    },
+    {
+      "send": "/confirm",
+      "expect": [
+        "INSTALL 2 1 3 3",
+        "DONE 0 2 1 3 3 0 0"
+      ]
+    },
+    {
+      "send": "/bind 0 0 2 0 0 1",
+      "expect": [
+        "CELL_DRAFT 0 1 0 2 0 0 1 1 1",
+        "DONE 0 2 1 3 3 0 0"
+      ]
+    },
+    {
+      "send": "/accept 0 38",
+      "expect": [
+        "CELL_COUNTEREXAMPLE 0 0 39 0 38",
+        "DONE 7 2 1 3 3 0 0"
+      ]
+    },
+    {
+      "send": "/accept 0 39",
+      "expect": [
+        "CELL_CONFIRMED 0 2 2 2",
+        "DONE 0 2 1 3 3 0 0"
+      ]
+    },
+    {
+      "send": "/get 0",
+      "expect": [
+        "DATA 0 2 2 3",
+        "I32S 0 5 2",
+        "DONE 0 2 1 3 3 0 0"
+      ]
+    },
+    {
+      "send": "/tick 0 30",
+      "expect": [
+        "CELL_TIMER 0 2 2 30",
+        "DONE 0 2 1 3 3 0 0"
+      ]
+    },
+    {
+      "wait": "CELL_EVENT 0 2 0 39 10 39 2 2 3"
+    },
+    {
+      "send": "/undo-cell 0",
+      "expect": [
+        "CELL_META 0 2 3 0 1 0 0 1 1 1 39 1 0 3 2 0",
+        "CELL_REJECTED 0 2 2 1 0 1 10 0 39 0 38",
+        "CELL_EVIDENCE 2 0 -3 4",
+        "DONE 0 2 1 3 3 0 0"
+      ]
+    },
+    {
+      "send": "/eval 0",
+      "expect": [
+        "CELL_RESULT 0 3 0 46 39 46 2 2 3",
+        "DONE 0 2 1 3 3 0 0"
+      ]
+    },
+    {
+      "send": "/memory",
+      "expect": [
+        "MEMORY_OBJECT 2 3 1 3 1 4 0 0 1",
+        "OP_META 2 1 3 1 1 5 1 0 1 4 7 0 0 330",
+        "DONE 0 2 1 3 3 0 0"
+      ]
+    },
+    {
+      "send": "/cell 0",
+      "expect": [
+        "CELL_META 0 2 3 0 1 0 0 1 1 1 46 1 0 3 2 0",
+        "CELL_REJECTED 0 2 2 1 0 1 10 0 39 0 38",
+        "CELL_EVIDENCE 2 0 -3 4",
+        "DONE 0 2 1 3 3 0 0"
+      ]
+    },
+    {
+      "send": "/put 1 -3 0 3 6",
+      "expect": [
+        "DATA 1 1 2 4",
+        "I32S -3 0 3 6",
+        "DONE 0 2 1 3 3 0 0"
+      ]
+    },
+    {
+      "send": "/bind 1 1 2 0 3 0",
+      "expect": [
+        "CELL_DRAFT 1 0 1 2 0 3 0 1 1",
+        "DONE 0 2 1 3 3 0 0"
+      ]
+    },
+    {
+      "send": "/accept 1 45",
+      "expect": [
+        "CELL_CONFIRMED 1 1 1 3",
+        "DONE 0 2 1 3 3 0 0"
+      ]
+    },
+    {
+      "send": "/eval 1",
+      "expect": [
+        "CELL_RESULT 1 1 0 45 0 45 1 3 3",
+        "DONE 0 2 1 3 3 0 0"
+      ]
+    },
+    {
+      "send": "Accumulate the square of each incoming x in the running total.",
+      "expect": [
+        "REUSE 2 1",
+        "DONE 0 2 1 4 3 1 0"
+      ]
+    },
+    {
+      "send": "/cell 1",
+      "expect": [
+        "CELL_META 1 2 1 1 2 0 3 0 1 1 45 1 0 45 0 0",
+        "CELL_EVIDENCE -3 0 3 6",
+        "DONE 0 2 1 4 3 1 0"
+      ]
+    },
+    {
+      "send": "/get 0",
+      "expect": [
+        "DATA 0 2 2 3",
+        "I32S 0 5 2",
+        "DONE 0 2 1 4 3 1 0"
+      ]
+    },
+    {
+      "send": "/get 1",
+      "expect": [
+        "DATA 1 1 2 4",
+        "I32S -3 0 3 6",
+        "DONE 0 2 1 4 3 1 0"
+      ]
+    }
+  ]
+}

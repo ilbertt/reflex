@@ -113,11 +113,11 @@ static int repair_trial(void *unused,const struct v10_program *p,const struct v1
     return rc;
 }
 static void generate(int wave){
-    int cap=wave?32:16,policy=draft.policy,n=0;u64 begin=ticks(),stats[6]={0};
+    int cap=wave?32:16,policy=draft.policy,n=0;u64 begin=ticks(),stats[6]={0},head=0;
     struct v12_cost work={0};
     memset(incoming,0,sizeof(incoming));
     if(policy<3 || (!wave&&policy!=6)){
-        n=v11_generate(draft.key,draft.slot,wave,incoming,cap);
+        u64 start=ticks();n=v11_generate(draft.key,draft.slot,wave,incoming,cap);head=ticks()-start;
         if(v11_gen_profile)v11_gen_profile(stats);
     }else{
         int nr=0;
@@ -126,7 +126,7 @@ static void generate(int wave){
             /* Fetch fresh direct numeric heads, without asking the v11 emitter to
                enumerate repairs or evaluate an unreported semantic feedback budget. */
             suppress_labels=1;
-            v11_generate(draft.key,draft.slot,1,incoming,1);
+            u64 start=ticks();v11_generate(draft.key,draft.slot,1,incoming,1);head=ticks()-start;
             suppress_labels=0;
             if(v11_gen_profile)v11_gen_profile(stats);
             if(v11_parent)for(int r=1;r<=32;r++)for(int src=2;src<=3&&nr<96;src++){
@@ -147,7 +147,7 @@ static void generate(int wave){
     if(policy>=2 && policy<=5 && v12_memo_mode()==3)n=v12_augment(draft.slot,wave,incoming,n,cap);
     forwards+=(int)stats[1];
     int g[]={wave,n,cap,(int)stats[0],(int)stats[1],(int)stats[2]};
-    vals("GENERATE",g,6);value64("GEN_TICKS",ticks()-begin);
+    vals("GENERATE",g,6);value64("GEN_TICKS",ticks()-begin);value64("HEAD_TICKS",head);
     int model_work[]={(int)stats[4],(int)stats[5]};vals("GEN_WORK",model_work,2);
     draft.wave=wave;
     if(n<0||n>cap)return;
@@ -169,7 +169,12 @@ static void generate(int wave){
         for(int j=0;j<c->p.n;j++)vals("ROW",c->p.rows[j],4);
     }
 }
+static void final_work(void){
+    int work[]={draft.policy,(int)draft.calls,draft.issued,draft.n};
+    vals("FINAL_WORK",work,4);value64("FINAL_TRIAL_TICKS",draft.cycles);
+}
 static int abstain(int reason){
+    final_work();
     draft.stage=EXHAUSTED;draft.winner=-1;draft.asked_valid=0;
     vals("ABSTAIN",&reason,1);return V10_CLARIFY;
 }
@@ -342,6 +347,7 @@ int v11_confirm(int s){
     if(rc)return rc;
     if(live[s].level){history[s]=live[s];if(history[s].level==CONFIRMED)history[s].level=SUPERSEDED;}
     candidate.revision=v10_revision(s);live[s]=candidate;
+    final_work();
     int a[]={s,candidate.revision,id,candidate.nlabels};vals("INSTALL",a,4);
     memset(&draft,0,sizeof(draft));return OK;
 }
