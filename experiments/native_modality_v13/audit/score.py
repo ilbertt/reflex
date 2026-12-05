@@ -37,6 +37,10 @@ def certificates_and_scheduler(root):
                     if p["status"]=="sat":assert answer(case,*p["point"])==p["alternative"]
                     if p["status"]=="unsat":assert correct
                     proof=p
+                elif selected and case["group"]=="bit-census":
+                    from .bitcount import compare
+                    proof=compare(key(selected["rows"]))
+                    if proof["status"]=="sat":assert proof["alternative"]==answer(case,*proof["point"])
                 arms[arm]=dict(committed=bool(selected),correct_finite=correct,certificate=proof,
                     corrected=correct and (proof is None or proof["status"]!="sat"),
                     offered=len(r.get("tx",{}).get("candidates",{})),
