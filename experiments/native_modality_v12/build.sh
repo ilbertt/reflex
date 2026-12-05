@@ -1,0 +1,22 @@
+#!/usr/bin/env bash
+set -euo pipefail
+cd "$(dirname "$0")/../.."
+v=experiments/native_modality_v10
+v11=experiments/native_modality_v11
+v12=experiments/native_modality_v12
+v9=experiments/native_modality_v9
+v8=experiments/native_modality_v8
+d=${REFLEX_V11_DATA:-${REFLEX_V10_DATA:-$v/.runs/evidence}}
+q=${REFLEX_V11_QUANT:-${REFLEX_V10_QUANT:-${REFLEX_V9_QUANT:-$v/.runs/q8}}}
+py=${REFLEX_V11_PYTHON:-${REFLEX_V10_PYTHON:-python3}}
+out=${1:?pass an output directory}
+mode=${2:-standalone}
+args=(--source "$v12/discovery/engine.c" --source "$v12/discovery/probes.c" --include "$v12/discovery" --include "$v/learn" --include "$v/perf" --include "$v/recall" --include "$v9/abi" --include "$v9/infer" --include "$d/compact" --include "$d/infer"
+      --source "$v11/gen/bridge.c" --source "$v11/gen/candidates.c" --source "$v11/search/choose.c" --source "$v/router/compact.c" --source "$v/perf/lm.c" --source "$v9/infer/bpe.c"
+      --source "$v9/abi/objects.c" --source "$v8/neural/features.c" --source "$v8/neural/hash.c" --source "$v/learn/decode.c" --source "$v/recall/recall.c"
+      --asset "lm_weights=$q/weights.bin" --asset "lm_vocab=$q/vocab.bin" --asset "v8_weights=$d/compact/weights.bin"
+      --asset "v10_foundation_head=$d/learn/foundation.bin" --asset "v10_compact_head=$d/learn/compact.bin" --asset "v10_distill_head=$d/learn/distilled.bin"
+      --asset "v10_router=$d/router/router.bin" --asset "v10_recall=$d/recall/recall.bin" --asset "v10_link_head=$d/learn/link/head.bin"
+      --flag=-DV10_LINK_HEAD --flag=-mssse3 --flag=-fno-math-errno)
+case "$mode" in standalone) ;; firmware) args+=(--firmware-layout);; fixture) args=(--fixture --source "$v11/search/choose.c" --source "$v12/discovery/engine.c" --source "$v12/discovery/probes.c" --include "$v12/discovery");; *) exit 2;; esac
+"$py" -m experiments.native_modality_v12.machine.build --out-dir "$out" "${args[@]}"

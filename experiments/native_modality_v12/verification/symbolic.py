@@ -19,14 +19,16 @@ def agree(a,b):
     return f"(and (= {ok} {yes}) (=> {ok} (= {v} {w})))"
 
 @lru_cache(maxsize=2048)
-def solve(pool,alternative,callee=()):
-    if not pool or any(not p or not typed(p,callee) for p in (*pool,alternative)):
+def solve(pool,alternative,callee=(),alternative_callee=None,zero_acc=False):
+    alt_dep=callee if alternative_callee is None else alternative_callee
+    if not pool or any(not p or not typed(p,callee) for p in pool) or not alternative or not typed(alternative,alt_dep):
         raise ValueError("two nonempty typed behaviors required")
     circuit=Circuit()
     seed=circuit.function(pool[0],VARIABLES,callee)
     common=[agree(seed,circuit.function(other,VARIABLES,callee)) for other in pool[1:]]
-    diff=agree(seed,circuit.function(alternative,VARIABLES,callee))
+    diff=agree(seed,circuit.function(alternative,VARIABLES,alt_dep))
     checks=[*common,f"(not {diff})"]
+    if zero_acc:checks.append("(= acc #x00000000)")
     query=["(set-logic QF_BV)","(set-option :rlimit 300000)","(set-option :timeout 3000)",
            *(f"(declare-const {v} (_ BitVec 32))" for v in VARIABLES),*circuit.body,
            *(f"(assert {expr})" for expr in checks),"(check-sat)","(get-value (x y acc last))"]
