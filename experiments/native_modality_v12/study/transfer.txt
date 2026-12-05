@@ -1,0 +1,6 @@
+1. Compute x + y using checked signed arithmetic.
+2. Compute x-(y-2) as written; check the inner subtraction first and both signed 32-bit intermediates.
+3. Return x if x >= y; otherwise, return zero.
+4. Fold a list starting from zero, replacing the accumulator with each item minus the previous accumulator.
+5. Apply the squaring function stored in slot zero to y, then multiply the result by x.
+6. Double y while checking for signed overflow, then add x and check that operation for overflow too.
