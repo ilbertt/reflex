@@ -1,0 +1,112 @@
+{
+  "blocked_overlap": 0,
+  "dev": 1410,
+  "dev_structures": {
+    "11(10(L,L),L,L)": [
+      "agreement",
+      "retain-on-zero"
+    ],
+    "11(9(6(8(L,L),L),L),6(8(L,L),L),L)": [
+      "capped-calibration"
+    ],
+    "11(9(L,L),11(9(L,L),11(9(L,L),L,L),L),11(9(L,L),L,11(9(L,L),L,L)))": [
+      "unsigned-order"
+    ],
+    "11(9(L,L),6(L,L),L)": [
+      "threshold-sum"
+    ],
+    "6(8(11(9(L,L),L,L),11(9(L,L),L,L)),L)": [
+      "positive-energy"
+    ],
+    "7(L,L)": [
+      "new-minus-old",
+      "personal-subtract",
+      "remaining",
+      "reversing-fold",
+      "subtract",
+      "withdraw"
+    ]
+  },
+  "epochs": 80,
+  "exact_or_perfect_train": 335,
+  "features": 122,
+  "filtered_historical_rows": {
+    "12": 37
+  },
+  "hidden": 24,
+  "rows": {
+    "10": 25,
+    "11": 86,
+    "12": 5177
+  },
+  "seeds": {
+    "13": 0.5252755866280617,
+    "37": 0.49571456890595467,
+    "73": 0.4004744993772648
+  },
+  "selected": 13,
+  "train": 3878,
+  "train_structures": {
+    "11(9(L,L),6(8(L,L),L),L)": [
+      "scaled-selection",
+      "squared-selection"
+    ],
+    "11(9(L,L),7(L,L),7(L,L))": [
+      "absolute-gap"
+    ],
+    "11(9(L,L),L,L)": [
+      "maximum",
+      "qualifying-reading",
+      "upper"
+    ],
+    "6(11(10(L,L),L,L),L)": [
+      "matching-total"
+    ],
+    "6(11(9(L,L),L,L),L)": [
+      "negative-only",
+      "tally"
+    ],
+    "6(12(L,L),L)": [
+      "linked-state",
+      "object-call",
+      "offset-object"
+    ],
+    "6(7(L,L),L)": [
+      "outer-fee"
+    ],
+    "6(8(L,L),L)": [
+      "affine",
+      "compound-balance",
+      "double-second",
+      "energy",
+      "event-product",
+      "extend-product",
+      "extra-y"
+    ],
+    "6(L,L)": [
+      "credit",
+      "distractor",
+      "invoice",
+      "second-offset",
+      "total"
+    ],
+    "7(12(L,L),L)": [
+      "discount-object"
+    ],
+    "7(6(L,L),L)": [
+      "net-pair"
+    ],
+    "7(L,7(L,L))": [
+      "inner-fee"
+    ],
+    "8(12(L,L),L)": [
+      "linked-factor"
+    ],
+    "8(L,L)": [
+      "product",
+      "square-second",
+      "state-product"
+    ]
+  },
+  "weights_sha256": "9c11a2f0b091b11f7f09c36acec5ab90b010f79c6792d05d27cf079c37fde858"
+}
