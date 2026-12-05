@@ -1,0 +1,16 @@
+1. Show the total of my two signed readings. If their sum is outside the signed 32-bit range, report overflow.
+2. Take the result you kept from the last run and multiply it by today's first reading.
+3. Offset the second sensor upwards by six, using signed arithmetic.
+4. Lower the second reading by two first. Deduct that adjusted value from the first reading. Report overflow at whichever step it occurs.
+5. Find the first reading less the second one, checking that the difference fits. Then increase that result by two, also checking the sum.
+6. Pay out the first amount if it matches or beats the second amount. Pay zero if it falls short.
+7. Only entries whose value is exactly three contribute to this collection total. Add their values.
+8. Start the tally at zero. For each item, take the existing tally away from the item and make that difference the new tally.
+9. How far is the second reading above the saved result? Keep the sign of the difference.
+10. A zero in the first channel means keep the result already stored. On any other first reading, use the second channel as the new result.
+11. Compare the two 32-bit patterns as unsigned quantities. Return the winning pattern unchanged, displayed as a signed number.
+12. Send the second reading to the square computation already in slot zero, then multiply what it returns by the first reading.
+13. Credit the saved running result with what our square in slot zero returns for the first input.
+14. Make two copies of the second reading and total them before adding the first reading. Flag a signed overflow immediately, even at the doubling step.
+15. I need exactly half a unit more than the first reading, including the fractional half in the answer every time.
+16. Could you change this calculation to suit my usual preference?
