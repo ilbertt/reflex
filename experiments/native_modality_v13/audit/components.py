@@ -46,7 +46,7 @@ def run(history):
         all_stats[name]=stats
     excluded=set(read(here/"guidance/blocked-rows.json"))
     assert all(not (set(v)&excluded) for v in inventory.values())
-    return dict(training_rows=int(sum(~dev)),dev_rows=int(sum(dev)),blocked_rows=removed,seeds=[13,37,73],
+    return dict(training_rows=int(sum(~dev)),dev_rows=int(sum(dev)),blocked_rows={str(version): count for version, count in removed.items()},seeds=[13,37,73],
                 limits="Counterfactual feature masking and refitting on historical data, not a held-v13 success rate. Groups share a prompt and pre-action reply vector; chronology is the original archive order.",
                 ablations=all_stats)
 
