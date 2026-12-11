@@ -5,7 +5,7 @@ cd "$(dirname "$0")/../.."
 pkg=experiments.native_modality_v13
 v=experiments/native_modality_v13
 mode=${1:-all}
-case "$mode" in restore|host|source|build|study|machine|firmware|all) ;; *) echo 'Expected restore, host, source, build, study, machine, firmware or all.' >&2; exit 2;; esac
+case "$mode" in restore|host|source|build|study|machine|firmware|strict|all) ;; *) echo 'Expected restore, host, source, build, study, machine, firmware, strict or all.' >&2; exit 2;; esac
 py=${REFLEX_V13_PYTHON:-python3}
 py=$("$py" -c 'import sys;print(sys.executable)')
 export PATH="$(dirname "$py"):$PATH"
@@ -52,6 +52,7 @@ if [[ $mode == host || $mode == all ]]; then
     cmp "$out/guidance/row-digests.json" "$data/guidance/row-digests.json"
     mod guidance.export --header "$v/guidance/weights.h" --out "$data/guidance/reflex-v13-search-policy.safetensors" --check
     mod audit.history "${hist[@]}" --out "$data/audit/history.json" --check
+    mod audit.coarse --out "$v/guidance/blocked-topologies.json" --audit "$data/audit/coarse.json" --check
     mod audit.holdout "${hist[@]}" --out "$v/guidance/blocked-rows.json" --check
     mod audit.components --historical "$historical" --out "$data/audit/components.json" --check
     mod audit.alias --historical "$historical" --out "$data/audit/alias.json" --check
@@ -60,6 +61,10 @@ if [[ $mode == host || $mode == all ]]; then
     mod audit.queues --trace "$data/study/trace-C.json.gz" --out "$data/audit/queues.json.gz" --check
     mod audit.reviews --records "$data/study" --out "$data/audit" --check
     mod audit.outcomes --records "$data/study" --out "$data/audit/outcomes.json.gz" --check
+    mod study.timing --primary "$data/study" --out "$data/timing" --check
+    mod study.strict --primary "$data/study" --strict "$data/strict/study" --check
+    mod audit.strict_certificates --records "$data/strict/study" --out "$data/strict/certificates.json.gz" --check
+    mod guidance.export --header "$data/strict/learned/weights.h" --out "$data/strict/reflex-v13-strict-search-policy.safetensors" --check
     mod study.replay --out "$data/study" --check
     mod study.trace --out "$data/study" --check
     mod replay guidance "$data/guidance/historical-queue.json.gz" "$data/guidance/historical-queue-readout.json"
@@ -111,6 +116,7 @@ if [[ $mode == study || $mode == all ]]; then
     for worker in "${workers[@]}"; do wait "$worker" || failed=1; done
     if [[ $failed != 0 ]]; then echo 'An execution-budget shard failed.' >&2; exit 1; fi
     REFLEX_V13_RAM=768M mod study.solo --out "$fresh/wall-isolation.json" -- "$py" -m "$pkg.study.guest" --image "$direct" --out "$fresh" --arms "$core" --budgets wall
+    mod study.timing --primary "$fresh" --out "$out/timing" --image "$direct"
     mod study.replay --out "$fresh"
     REFLEX_V13_RAM=768M mod study.trace --out "$fresh" --image "$direct"
     mod study.analysis --out "$fresh"
@@ -124,6 +130,8 @@ if [[ $mode == machine || $mode == all ]]; then
     mod replay guidance "$out/guidance/historical-queue.json.gz" "$data/guidance/historical-queue-readout.json"
     if [[ $mode == all ]]; then
         bash "$v/machine/replay.sh" "$direct" "$out/machine" "$disk" "$ovmf"
+        mod machine.numerical --kernel64 "$out/build/direct/kernel64.elf" --transcript "$out/machine/sealed-direct.json" --out "$out/machine/numerical-path.json"
+        mod replay same "$data/machine/numerical-path.json" "$out/machine/numerical-path.json"
     else
         bash "$v/machine/replay.sh" "$direct" "$out/machine"
     fi
@@ -133,6 +141,9 @@ if [[ $mode == firmware ]]; then
     mkdir -p "$out/machine"
     "$py" -S -m "$pkg.machine.sealed" --image "$disk" --firmware-dir "$ovmf" --script "$v/machine/sealed-records.json" --out "$out/machine/sealed-uefi.json"
     mod replay machine "$data/machine" "$out/machine"
+fi
+if [[ $mode == strict || $mode == all ]]; then
+    bash "$v/guidance/strict/replay.sh" "$out/strict"
 fi
 mod metrics --data "$data" --out "$v/results/metrics.json" --check
 echo "Reflex v13 $mode completed; replay evidence at $out"

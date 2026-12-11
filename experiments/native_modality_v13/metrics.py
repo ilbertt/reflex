@@ -31,7 +31,25 @@ def run(root):
     machine_summary=read(machine/"lifetime-summary.json")
     assert machine_summary==summarize(machine/"lifetime")
     exposure=read(audit/"oracle-summary.json");queues=read(audit/"queues.json.gz")
-    return dict(base="4c9a854c1ef8378e8f7cf62699a7a70b6ab42892",cohorts={k:sum(c["cohort"]==k for c in ids.values()) for k in ("primary","transfer")},
+    strict=read(root/"strict/study/summary.json")
+    strict_fit=read(root/"strict/learned/training.json")
+    timing=read(root/"timing/summary.json")
+    history=read(audit/"coarse.json")
+    disjoint={group for group,rec in history.items() if not rec["train_matches"] and not rec["dev_matches"]}
+    strict_subsets={}
+    for dirname in (b+"-"+arm for b in ("exec","wall") for arm in ("A","B","C","D")):
+        selected=[read(f) for f in (study/dirname).glob("*.json.gz") if not f.name.startswith("external.")]
+        subset=[r for r in selected if r["group"] in disjoint]
+        strict_subsets[dirname]=dict(n=len(subset),correct=sum(bool(r.get("score") and r["score"]["exact"]) for r in subset),
+                                     installed=sum(bool(r.get("tx",{}).get("selected")) for r in subset))
+    outcome_data=read(audit/"outcomes.json.gz")
+    assert outcome_data["admitted_graph_instances"]==cost["admitted_instances"] and outcome_data["hidden_checks"]==cost["independent_hidden_checks"]
+    return dict(base="4c9a854c1ef8378e8f7cf62699a7a70b6ab42892",coarse_unseen_subset=strict_subsets,
+        stricter_training={k:strict_fit[k] for k in ("train","dev","seeds","selected","weights_sha256")},
+        stricter_fit={b:{co:strict[b][co]["arms"]["strict_C"] for co in ("primary","transfer")} for b in ("exec","wall")},
+        timing_sensitivity=dict(flagged=timing["flagged"],complete=timing["complete"],used_attempt=timing["used_attempt"],
+                                primary=timing["cohorts"]["primary"]["arms"]),
+        cohorts={k:sum(c["cohort"]==k for c in ids.values()) for k in ("primary","transfer")},
         costs=cost,methods=counts,sign_tests=summary["paired_against_A"],primary_holm_p=summary["primary_holm_p"],textual=summary["textual"],
         solo_wall_timing=solo,search_oracles=exposure,counterfactual_challenges=read(audit/"challenges-summary.json"),
         guide_validation=training,feature_ablations=read(audit/"components.json")["ablations"],
