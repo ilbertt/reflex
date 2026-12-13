@@ -1,0 +1,8 @@
+1. Total the two meter readings first, then take off the fixed allowance of 37. Reject overflow at either step.
+2. Remove 43 units from the first channel before multiplying by the second. Stop if either signed result overflows.
+3. When the second sensor reads below 29, use the first sensor. At 29 and above take the second reading.
+4. A first code of 53 redirects the output to the second channel. Otherwise print the original first code.
+5. For each row subtract 41 from the first amount and add that net amount to the running subtotal.
+6. When a record arrives add 31 to its second amount, then debit this adjusted amount from the saved balance.
+7. Process the first reading with the existing square in slot zero. Deduct 47 from its result.
+8. Send the second field to our square in slot zero and increase the returned value by 59.
