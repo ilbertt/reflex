@@ -144,6 +144,35 @@ def parse(lines):
     return candidates
 
 
+def memory_work(lines):
+    """Keep ranking, offered routes and actual admissions separate."""
+    counts = [0]*4
+    batches = select(lines, "MEMORY_POLICY")
+    options = iter(select(lines, "MEMORY_OPTION"))
+    assert len(batches) == len(select(lines, "MEMORY_TICKS"))
+    for phase,wave,n,labels in batches:
+        assert phase in range(4) and wave in (0,1) and 0 <= n <= 128 and 0 <= labels <= 3
+        rows = [next(options) for _ in range(n)]
+        assert sorted(row[2] for row in rows) == list(range(n))
+        assert all(r[:2] == [phase,wave] and r[3:5] == [n,i] for i,r in enumerate(rows))
+        assert all(a[5] >= b[5] for a,b in zip(rows,rows[1:]))
+        counts[phase] += n
+    assert next(options,None) is None
+    generated = {w[0]:w for w in select(lines,"GENERATE")}
+    offered = replaced = 0
+    for _,wave,original,kept,added in select(lines,"COMPOSITION"):
+        assert 0 <= kept <= original and kept+added == generated[wave][1]
+        assert 0 <= added <= generated[wave][2]//2
+        offered += added
+        replaced += original-kept
+    admitted = sum(c[1] in (12,13) for c in select(lines,"CANDIDATE"))
+    assert admitted <= offered
+    return dict(memory_scores=sum(counts), memory_batches=len(batches),
+                memory_object_scores=counts[0], memory_state_scores=counts[1],
+                memory_parameter_scores=counts[2], memory_pair_scores=counts[3],
+                memory_offered=offered, displaced_by_memory=replaced, memory_admitted=admitted)
+
+
 def workload(tx, budget, calibration):
     lines = tx["lines"]
     executions,limit,ms,expired = one(lines,"BUDGET_WORK")
@@ -154,12 +183,20 @@ def workload(tx, budget, calibration):
     assert admitted == len(select(lines,"CANDIDATE"))
     scores,decisions,guided,_ = one(lines,"ACTION_COUNTS")
     waves = select(lines,"GENERATE")
+    memory = memory_work(lines)
+    assert memory["memory_scores"] <= scores and memory["memory_batches"] <= guided
+    assert sum(w[1] for w in waves) == admitted + len(select(lines,"SKIP"))
+    assert sum(w[1] for w in waves) <= 48
     def time_ms(tag):
         return sum(r[0] for r in select(lines,tag)) / calibration
     active = one(lines,"ACTIVE_TICKS")[0] / calibration
+    expected_overrun = max(0,one(lines,"ACTIVE_TICKS")[0]-ms*calibration) if ms else 0
+    assert one(lines,"OVERSHOOT_TICKS")[0] == expected_overrun
     uart = tx["uart_ms"]
     assert sum(w[4] for w in waves) == 0
-    return dict(executions=executions, callbacks=callbacks, questions=issued, candidates=admitted,
+    return dict(**memory, memory_ms=time_ms("MEMORY_TICKS"), search_scores=scores-memory["memory_scores"],
+                execution_slack=limit-executions, wall_slack_ms=max(0,ms-active),
+                executions=executions, callbacks=callbacks, questions=issued, candidates=admitted,
                 policy_scores=scores, decisions=decisions, guided=guided, expired=int(bool(expired)),
                 compact_forwards=sum(w[3] for w in waves), foundation_forwards=sum(w[4] for w in waves),
                 active_ms=active, uart_ms=uart, verification_ms=time_ms("VERIFY_TICKS"),

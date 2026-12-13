@@ -25,6 +25,10 @@ def archive_check(old, rebuilt):
 def compare_studies(data, fresh, direct_hash):
     exact = 0
     timed = []
+    isolation = load(fresh/"study/wall-isolation.json")
+    assert isolation["exit"] == 0 and isolation["invalid_reason"] is None
+    assert isolation["before"] == isolation["after"] == 0
+    assert isolation["max_qemu"] <= 1 and not isolation["over_one"]
     for budget in BUDGETS:
         for spec in jobs(budget):
             a,b = (read(path(base/"study",spec)) for base in (data,fresh))
@@ -82,7 +86,10 @@ def workflows(data, runs, release):
                       "policy_scores","candidate_executions","cell_executions","snapshot_sha256",
                       "snapshot_bytes","script_sha256","image_sha256"):
                 assert actual[k] == expected[k],(kind,flow,k)
-            checks[kind+"_"+flow] = actual["restored_values"]
+            times = [boot["boot_ns"]/1e6 for boot in actual["boots"]]
+            assert all(t > 0 for t in times)
+            checks[kind+"_"+flow] = dict(restored_values=actual["restored_values"],
+                cold_boot_ms=times[0],restart_boot_ms=times[1],snapshot_bytes=actual["snapshot_bytes"])
     return checks
 
 
