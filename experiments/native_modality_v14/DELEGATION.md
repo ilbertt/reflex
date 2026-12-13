@@ -11,3 +11,11 @@ All work branches start at the verified v13 commit. Only the coordinator uploads
 | benchmark | Independent longitudinal and discovery evaluator | Frozen mathematical goals, second blind wordings from lead, hidden probes, matched resource limits, inference transcripts and replay | Design registered |
 | system | Standalone guest and two live workspaces | Typed projections, append, transactions, validated cold restore, UEFI and protected tests | Integration underway |
 | Experiment branch | Lead | Architecture, fresh holdouts and audit, compute, verification, publication | In progress |
+
+## Integration record
+
+- Grok produced the typed table module and a standalone C test suite. Staged at 7dbdee8 on the Grok branch. The coordinator inspected the version and restore logic and ran the test binary on Boat.
+- Grok independently audited entry code, timer and serial dependencies, and firmware handoff. Its findings were condensed into the physical checklist at f9b86bf. The coordinator verified the actual v13 images from public assets.
+- The independent learning author implemented the fallback operand module and diagnostics through d3a700d. The coordinator ran both fits, normalized contiguous checkpoint serialization and checked the exported parameters.
+- The independent evaluator froze the matched acquisitions in a999cd1 and implemented the paired longitudinal study through edfe041. The lead supplied blind alternate phrasings and audited historical overlap.
+- The systems integrator added live column projections, snapshot validation, parameterized composition, the interactive console and workflows through 336d8a2. The coordinator is running standalone verification.
