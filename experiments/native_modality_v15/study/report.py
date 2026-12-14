@@ -40,7 +40,14 @@ def diagnostics(rows):
     initial = [r for r in rows if r.get("proposed")]
     admitted = [r for r in rows if r.get("selected")]
     missed = [r for r in initial if not r["first_correct"]]
-    reuse = [r for r in admitted if r["reuse_calls"]]
+    reuse = [r for r in admitted if r["views"] and min(r["views"][0][2:4]) >= 0]
+    catalog = [r for r in rows if r["objects"]]
+    def available(r):
+        return set(BY_ID[r["id"]]["plan"][:2]) <= {obj[2] for obj in r["objects"]}
+
+    def bound(r):
+        resolved = {obj[0]:obj[2] for obj in r["objects"]}
+        return [resolved.get(h) for h in r["views"][0][2:4]] == r["selected"][:2]
     fields = {"objects":[0,1],"binding":[2,3],"gate":[4],"all":range(5)}
 
     def match(p,r,key):
@@ -64,6 +71,9 @@ def diagnostics(rows):
                                      for k in ("objects","binding","gate","objects_and_binding","full")},
         selected_execution_disagreements=sum(not r["consistent"] for r in admitted),
         reuse_outcomes=outcomes(reuse),
+        both_handles_correctly_bound=sum(map(bound,reuse)),
+        catalog_emitted=len(catalog), target_objects_available=sum(map(available,catalog)),
+        correct_emitted_but_not_installed=sum(any_correct(r) and not score(r) for r in initial),
         reuse_calls=sum(r["reuse_calls"] for r in rows),
         initial_bytes=rows[0]["initial_bytes"], final_bytes=rows[-1]["memory_bytes"],
         max_bytes=max(r["memory_bytes"] for r in rows))

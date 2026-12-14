@@ -67,3 +67,12 @@ class ReplayTests(unittest.TestCase):
         self.assertEqual(paired(a,b)["p_two_sided"],2/256)
         self.assertEqual(paired(a,a)["p_two_sided"],1)
         self.assertEqual(outcomes(b)["precision"],None)
+
+
+class FixedProbeTests(unittest.TestCase):
+    def test_probe_resolution(self):
+        # Independent caution about how much information the replies carry.
+        probes = [(7,3,1,11), (-5,2,0,-4), (2,-6,2,3)]
+        for n in (2,3):
+            values = {tuple(step(p,q[:3],q[3]) for q in probes[:n]) for p in PLANS}
+            self.assertEqual(len(values),18)

@@ -89,6 +89,8 @@ def plan(t, mode, text, target):
     i = len(t.transcript)
     lines = t.request(cmd)
     proposals = select(lines, "PROPOSE")
+    proposals += select(lines, "ALT15")
+    objects = select(lines, "OBJECT15")
     questions = 0
     while select(lines, "ASK15"):
         questions += 1
@@ -97,6 +99,7 @@ def plan(t, mode, text, target):
         lines = t.request(f"/reply {step(target, (a,b,c), acc)}")
         proposals += select(lines, "PROPOSE")
     offer = select(lines, "OFFER")
+    views = select(lines, "VIEW15")
     if offer:
         assert len(offer) == 1
         lines = t.request("/keep")
@@ -114,6 +117,7 @@ def plan(t, mode, text, target):
             assert costs[k] >= 0
     assert costs["answers"] == questions
     return dict(installed=installed, proposed=proposals, selected=chosen, ms=ms,
+                objects=objects, views=views,
                 initial_bytes=before["memory_bytes"], **costs)
 
 

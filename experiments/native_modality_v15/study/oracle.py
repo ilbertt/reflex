@@ -57,7 +57,7 @@ def validate():
     assert len({tuple(g["plan"]) for g in GOALS}) == 8
     for g in GOALS + [DEMO]:
         assert g["plan"] in PLANS
-        assert all(p.isascii() and len(p) <= 160 for p in g["prompts"])
+        assert all(p.isascii() and len(p) < 128 for p in g["prompts"])
         a, b, c, d = g["tables"]
         assert b[:-1] == a and len(b) == len(c)
         assert sum(u != v for u, v in zip(b, c)) == 1
