@@ -1,0 +1,8 @@
+[
+  {"goal":"third", "prompt":"Count entries that are multiples of three.", "reply":2},
+  {"goal":"prefix", "prompt":"Return the length of the initial strictly positive prefix.", "reply":1},
+  {"goal":"choose", "prompt":"If length exceeds state return seven otherwise two.", "reply":2},
+  {"goal":"calls", "prompt":"Double the length then call a square function on it.", "reply":64},
+  {"goal":"triple", "prompt":"Save and return three times the length.", "reply":12},
+  {"goal":"revise", "prompt":"Change that to save and return four times the length.", "reply":16}
+]
