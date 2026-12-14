@@ -1,12 +1,17 @@
 """Disconnected guest acceptance panel. Only frozen requests and answers go in."""
 from contextlib import contextmanager
 import gzip
+import hashlib
 import json
+import mmap
+import os
 from pathlib import Path
+import struct
 import sys
 import tempfile
 
 from ...native_modality_v14.machine.transport import Terminal
+from ...native_modality_v9.boot_assets import region
 from ...native_modality_v14.study.guest import ok, one, select
 from ...native_modality_v15.machine.graphics import graphical
 from ...native_modality_v16.storage.crash import kill
@@ -14,7 +19,7 @@ from ...native_modality_v16.storage.disk import attach, create
 from ...native_modality_v17.guest.demo import keys, num, state
 from ...native_modality_v17.corpus.build import engines
 from .goals import cases, reference, PANEL, CONTROL, REPLIES, test_witnesses
-from reflex.graph import lower
+from reflex.graph import lower, edit
 
 
 def request(item, change=False):
@@ -53,8 +58,17 @@ def attempt(t, item, change):
     before, sched = state(t)
     raw, status = keys(t, request(item,change), None)
     observed = one(raw,'NATIVE19')
+    model = one(raw,'MODEL19')
+    assert model[1:] == [1024,48,16,122]
+    assert not any(select(raw,k) for k in ('NATIVE17','NATIVE18','DRAFT16','ACTIVE16'))
     slot, col, mode, n, decoder, invalid, calls, edited, pointers, corrected, ready = observed
     assert (slot,col,mode,calls)==(0,0,int(change),sched[3]+1)
+    ptr = select(raw,'PTR19')
+    delta,fix = select(raw,'EDIT19'),select(raw,'FIX19')
+    assert len(ptr)==pointers and len(delta)==edited and len(fix)==corrected
+    for pc,field,producer,op,kind,handle in ptr:
+        assert 0<=producer<pc<48 and 1<=field<=3 and 0<=handle<15
+        assert 1<=op<=25 and kind in (0,1)
     assert ready == (status==0)
     assert graph(t)==old and state(t)[0]==before
     actions, rows = select(raw,'ACTION19'), select(raw,'ROW19')
@@ -71,6 +85,7 @@ def attempt(t, item, change):
     else:
         assert after==old and state(t)[0]==before
     return dict(goal=item['goal'],prompt=item['prompt'],observations=observed,
+                model=model,pointer_receipts=ptr,changes=delta,correction=fix,
                 status=status,admission=admission,initial=select(raw,'BEFORE19'),
                 effects=select(raw,'EFFECT19'),actions=actions,rows=rows,
                 edit=change,prior=old,installed=after,job=state(t)[0],
@@ -146,6 +161,19 @@ def score(a, run):
     # Runs after the complete live panel. No results return to any guest.
     goal = a['goal']
     a['correct'] = False
+    if not a['observations'][4]:
+        initial = a['initial'] or a['actions']
+        for pc,field,producer,op,kind,handle in a['pointer_receipts']:
+            assert initial[pc][field]==handle
+            assert initial[producer][:2]==[op,handle]
+            assert all(row[0]!=23 for row in initial[producer+1:pc])
+        if a['edit']:
+            replay = a['prior']['actions']
+            for command in a['changes']:
+                replay = edit(replay,command)
+            assert replay==initial
+        if a['correction']:
+            assert edit(initial,a['correction'][0])==a['actions']
     if not a['rows']:
         assert a['admission']!=0
         return
@@ -174,11 +202,30 @@ def score(a, run):
     a['correct'] = bool(a['admission']==0 and checks==len(sample) and ok)
 
 
+def seal(elf):
+    # Identify the resident model in the actual executable before first boot.
+    # The only host reads of this region are for byte integrity.
+    magic=struct.pack('<4sIII',b'R19S',1,96,48)
+    count=(1024+1024*96+49*96+96*96+96+122*96+122+
+           3*16*96+3*16+49*16+26*16+96*(96+122+12)+96+123*96+123)
+    size=16+4*count
+    start,n=region(elf)
+    with elf.open('rb') as f,mmap.mmap(f.fileno(),0,access=mmap.ACCESS_READ) as data:
+        pos=data.find(magic,start,start+n)
+        assert pos>=start and data.find(magic,pos+1,start+n)<0 and pos+size<=start+n
+        sha=hashlib.sha256(data[pos:pos+size]).hexdigest()
+    if 'REFLEX_V19_STUDENT' in os.environ:
+        assert hashlib.sha256(Path(os.environ['REFLEX_V19_STUDENT']).read_bytes()).hexdigest()==sha
+    return dict(sha256=sha,bytes=size,protocol_sha256=hashlib.sha256(
+        Path(__file__).with_name('panel.json').read_bytes()).hexdigest())
+
+
 def main(elf, out):
     if not __debug__:
         raise SystemExit('enable assertions')
     out.mkdir(parents=True,exist_ok=False)
-    report = dict(panel=[],control=[])
+    report = dict(panel=[],control=[],seal=seal(elf))
+    (out/'seal.json').write_text(json.dumps(report['seal'],sort_keys=True)+'\n')
     dest = out/'guest-demo.json'
     for items in ([PANEL[0]], [PANEL[1]], [PANEL[2]], [PANEL[3]], PANEL[4:], CONTROL):
         section = 'control' if items==CONTROL else 'panel'
@@ -188,6 +235,7 @@ def main(elf, out):
         run = engines(Path(work))[0]
         report['witnesses'] = test_witnesses(run)
         for a in report['panel']+report['control']:
+            assert a['model'][0]==report['seal']['bytes']
             score(a,run)
             print(a['goal'],a['correct'],a.get('hidden'),a['admission'],flush=True)
     primary=report['panel']
