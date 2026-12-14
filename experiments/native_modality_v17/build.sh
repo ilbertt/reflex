@@ -26,4 +26,5 @@ args+=(--source "$v14/guidance/policy.c" --source "$v14/guidance/operands.c" --s
 
 builder=experiments.native_modality_v17.machine.build
 if [[ ${3:-} == graph18 ]]; then builder=experiments.native_modality_v18.build; fi
+if [[ ${3:-} == graph19 ]]; then builder=experiments.native_modality_v19.build; fi
 "$py" -m "$builder" --out-dir "$out" "${args[@]}"
