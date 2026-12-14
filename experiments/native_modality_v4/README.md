@@ -7,7 +7,7 @@ A model can install a storage policy through integer commands, leave it running 
 Use Python 3.12 with the [v1 dependencies](../native_modality_v1/requirements.txt), NumPy, Cargo, curl, Git and tmux. The launcher fetches the research release, checks the SHA-256 of every restored file, and builds the numerical linker. It executes all recorded actions, regenerates the verified corpus, checks aggregate metrics, and runs fresh CPU predictions from the small trained exports. Replaying saved 7B answers requires only their recorded IDs or assembly. Fresh predictions from those weights require the GPU instructions below.
 
 ```bash
-git clone --branch experiment/native-modality-v4 --single-branch https://github.com/ilbertt/reflex
+git clone --branch native-modality-v4 --single-branch https://github.com/ilbertt/reflex
 cd reflex
 git config core.hooksPath .githooks
 python3.12 -m venv .venv

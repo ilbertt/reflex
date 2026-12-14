@@ -37,7 +37,7 @@ python3 -S -m experiments.native_modality_v11.machine.sealed \
 ## Restore the experiment
 
 ```bash
-git clone --branch experiment/native-modality-v11 --single-branch https://github.com/ilbertt/reflex.git
+git clone --branch native-modality-v11-evidence --single-branch https://github.com/ilbertt/reflex.git
 cd reflex
 git config core.hooksPath .githooks
 python3.12 -m venv .venv

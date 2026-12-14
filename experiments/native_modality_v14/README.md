@@ -9,7 +9,7 @@ Start from an empty guest, import records, ask for a calculation, verify concret
 With Python 3.11+ and QEMU installed, run the following from a fresh checkout. The first download uses the prior public model section plus the new image bundle. Later boots use only the completed ELF.
 
 ```bash
-git clone --branch experiment/native-modality-v14 --single-branch https://github.com/ilbertt/reflex.git
+git clone --branch native-modality-v14-evidence --single-branch https://github.com/ilbertt/reflex.git
 cd reflex
 git config core.hooksPath .githooks
 pkg=experiments.native_modality_v14

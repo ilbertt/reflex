@@ -4,7 +4,7 @@ A learned score program now decides when to wake a real worker queue. The same f
 
 ## Restore and reproduce
 
-Start in the root of a clean checkout of `experiment/native-modality-v7`. The reference machine ran Python 3.12.1, NumPy 2.5.5, PyTorch 2.15.0, safetensors 0.8.0, Clang and lld 23.1.5, and QEMU 11.1.1. Install a native C compiler for the worker. Guest builds additionally require Clang with the i386 target, LLVM lld and `qemu-system-x86_64` or `qemu-system-i386` on PATH. The host measurements are from macOS ARM64. Other hosts can have different timing and BLAS rounding.
+Start in the root of a clean checkout of `native-modality-v7-evidence`. The reference machine ran Python 3.12.1, NumPy 2.5.5, PyTorch 2.15.0, safetensors 0.8.0, Clang and lld 23.1.5, and QEMU 11.1.1. Install a native C compiler for the worker. Guest builds additionally require Clang with the i386 target, LLVM lld and `qemu-system-x86_64` or `qemu-system-i386` on PATH. The host measurements are from macOS ARM64. Other hosts can have different timing and BLAS rounding.
 
 ```bash
 python3.12 -m venv .venv

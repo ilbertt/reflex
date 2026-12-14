@@ -6,10 +6,10 @@ The clearest gain came from the library. With the same guided search and per-req
 
 ## Run the standalone notebook
 
-From a checkout of the experiment branch, restore the released image and send the fixed human dialogue below. QEMU and Python 3.11+ are sufficient for this demonstration. On first use the restorer fetches the published v11 ELF once to recover the shared pretrained tensors. Each completed v13 image is self-contained.
+From a checkout of the verified v13 tag, restore the released image and send the fixed human dialogue below. QEMU and Python 3.11+ are sufficient for this demonstration. On first use the restorer fetches the published v11 ELF once to recover the shared pretrained tensors. Each completed v13 image is self-contained.
 
 ```bash
-git clone --branch experiment/native-modality-v13 --single-branch https://github.com/ilbertt/reflex.git
+git clone --branch native-modality-v13-verified --single-branch https://github.com/ilbertt/reflex.git
 cd reflex
 git config core.hooksPath .githooks
 v=experiments/native_modality_v13

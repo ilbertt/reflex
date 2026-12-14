@@ -116,7 +116,7 @@ for monitoring long jobs.
 
 ```bash
 cd /path/to/reflex
-git switch experiment/cross-representation-distillation
+git switch --detach cross-representation-distillation
 bash experiments/cross_representation_distillation/reproduce.sh
 ```
 

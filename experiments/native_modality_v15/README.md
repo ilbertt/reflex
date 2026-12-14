@@ -11,7 +11,7 @@ An 800 × 600 graphical guest with a keyboard, pointer, two editable reports and
 Use a machine with Python 3.11+, a graphical QEMU system x86-64 build and room for a 2 GiB VM. The following commands run from the repository root in an environment with a display. The QEMU guest has no NIC. The launcher carries checkpoint bytes. It neither interprets the request nor computes reports.
 
 ```sh
-git switch experiment/native-modality-v15
+git switch --detach native-modality-v15-evidence
 url=https://github.com/ilbertt/reflex/releases/download/native-modality-v15-evidence
 curl -fLO "$url/reflex-v15.elf"
 grep '  reflex-v15.elf$' experiments/native_modality_v15/results/SHA256SUMS | sha256sum -c -
@@ -60,7 +60,7 @@ The quick start uses fresh numerical arithmetic when the catalog is empty. The r
 
 ## Independent reproduction
 
-Use an anonymous clone of this branch. Python assertions must be enabled. Boat used Ubuntu 24.04 with Clang, LLD and LLVM 18, a C compiler, mtools, curl, Git and FFmpeg. RunPod used Ubuntu 22.04, Python 3.11, QEMU 6.2 TCG, SeaBIOS and OVMF. Set QEMU_ROM to a directory containing edk2-x86_64-code.fd and edk2-i386-vars.fd (links to OVMF_CODE_4M.fd and OVMF_VARS_4M.fd). Firmware tests copy the variables before use.
+Use an anonymous checkout of the v15 tag. Python assertions must be enabled. Boat used Ubuntu 24.04 with Clang, LLD and LLVM 18, a C compiler, mtools, curl, Git and FFmpeg. RunPod used Ubuntu 22.04, Python 3.11, QEMU 6.2 TCG, SeaBIOS and OVMF. Set QEMU_ROM to a directory containing edk2-x86_64-code.fd and edk2-i386-vars.fd (links to OVMF_CODE_4M.fd and OVMF_VARS_4M.fd). Firmware tests copy the variables before use.
 
 ```sh
 v=experiments/native_modality_v15

@@ -7,7 +7,7 @@ Reflex now runs bounded computations in actual unprivileged CPU workers. A model
 Use Python 3.12 on macOS ARM64 or Linux x86-64, a C compiler, Git, curl and tmux. The C program being compiled is the fixed, tracked worker interpreter. Model outputs are numerical data. The Linux worker requires its unprivileged isolation mechanisms, and the Mac worker uses the pure-computation sandbox profile. Reproduction stops if required protection or telemetry is unavailable.
 
 ```bash
-git clone --branch experiment/native-modality-v6 --single-branch https://github.com/ilbertt/reflex
+git clone --branch native-modality-v6 --single-branch https://github.com/ilbertt/reflex
 cd reflex
 git config core.hooksPath .githooks
 python3.12 -m venv .venv

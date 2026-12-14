@@ -11,7 +11,7 @@ Run a graphical guest under QEMU, create two numerical computations and keep the
 Keep the HP EliteDesk and its installed system untouched. Use only a new regular file in a trusted directory. Never pass a block device. These commands assume the experiment checkout, Python 3.11+, a graphical QEMU system x86-64 build and room for a 2 GiB VM. Use a remote graphical environment for the display. From the repository root run
 
 ```sh
-git switch experiment/native-modality-v16
+git switch --detach native-modality-v16-evidence
 v=experiments/native_modality_v16
 url=https://github.com/ilbertt/reflex/releases/download/native-modality-v16-evidence
 mkdir -p "$v/.runs/desk"
@@ -73,7 +73,7 @@ The scan fields are reduction (sum/count/min/max), filter (all/positive/negative
 
 ## Replay on Boat
 
-Use an anonymous clone of this branch. Install Git, curl, Ubuntu 24.04 Clang/LLD/LLVM 18, GCC with UBSan, mtools, Python 3.11+ with NumPy, FFmpeg, QEMU 8.2, SeaBIOS and OVMF. Set QEMU_ROM to a directory with edk2-x86_64-code.fd and edk2-i386-vars.fd linked to OVMF_CODE_4M.fd and OVMF_VARS_4M.fd. Use two new absolute output paths. The original evidence is a separate immutable input.
+Use an anonymous checkout of the v16 tag. Install Git, curl, Ubuntu 24.04 Clang/LLD/LLVM 18, GCC with UBSan, mtools, Python 3.11+ with NumPy, FFmpeg, QEMU 8.2, SeaBIOS and OVMF. Set QEMU_ROM to a directory with edk2-x86_64-code.fd and edk2-i386-vars.fd linked to OVMF_CODE_4M.fd and OVMF_VARS_4M.fd. Use two new absolute output paths. The original evidence is a separate immutable input.
 
 ```sh
 set -eu

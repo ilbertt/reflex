@@ -7,7 +7,7 @@ A trained controller can install a numerical event handler that decides when to 
 Use Python 3.12, Git, curl and tmux. A clean checkout downloads both public evidence packs and verifies each file before use. The scripts rebuild the split audits, re-execute the recorded numerical or assembly actions, exercise independent event workers and regenerate neural predictions from the exported weights. This CPU replay uses the event simulator and the inherited v3 SQLite volume facility.
 
 ```bash
-git clone --branch experiment/native-modality-v5 --single-branch https://github.com/ilbertt/reflex
+git clone --branch native-modality-v5 --single-branch https://github.com/ilbertt/reflex
 cd reflex
 git config core.hooksPath .githooks
 python3.12 -m venv .venv

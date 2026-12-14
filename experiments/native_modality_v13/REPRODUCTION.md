@@ -1,6 +1,6 @@
 # Reproduce the v13 experiment
 
-From a clean checkout of `experiment/native-modality-v13`, run the selected phase in tmux. The default `all` reconstructs public artifacts, fits all three seeds, builds the machine, re-runs every discovery condition, executes the six memory sequences and boots the UEFI workspace. Use an empty output directory on a volume with room for multiple half-gigabyte images, the opaque emulator checkpoint, historical datasets and the textual baseline's source weights.
+From a clean checkout of `native-modality-v13-verified`, run the selected phase in tmux. The default `all` reconstructs public artifacts, fits all three seeds, builds the machine, re-runs every discovery condition, executes the six memory sequences and boots the UEFI workspace. Use an empty output directory on a volume with room for multiple half-gigabyte images, the opaque emulator checkpoint, historical datasets and the textual baseline's source weights.
 
 ```bash
 export REFLEX_V13_PYTHON=/absolute/path/to/venv/bin/python

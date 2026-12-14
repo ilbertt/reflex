@@ -7,7 +7,7 @@ Reflex boots into an empty numerical workspace. A user can ask for a computation
 From the repository root, restore the released image and run the fixed human dialogue below. This path requires Python 3.11+ and QEMU. The first download includes the ~508 MB v11 ELF. A 634,381-byte v12 bundle supplies every changed byte of the direct ELF and UEFI disk. The restorer checks SHA-256 before producing either image. Once restored, both boot independently.
 
 ```bash
-git clone --branch experiment/native-modality-v12 --single-branch https://github.com/ilbertt/reflex.git
+git clone --branch native-modality-v12-evidence --single-branch https://github.com/ilbertt/reflex.git
 cd reflex
 git config core.hooksPath .githooks
 v=experiments/native_modality_v12
