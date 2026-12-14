@@ -39,6 +39,8 @@ static int command19(const char *s){
         draft19.rows[v[8]][v[9]]=v[10];
         updates=1;
     }else{
+        int model[]={sizeof(struct model19),D19,L19,K19,H19};
+        vals("MODEL19",model,5);
         rc=predict19(q,&draft19,mode?base:0,&updates,&pointers);
         infer_jobs++;
     }
@@ -61,7 +63,8 @@ static int command19(const char *s){
         invalid=lower19(&draft19,&draft16.p);
         ok=!invalid&&matches19(&draft16.p,&draft19);
     }
-    if(!prior_ok|| (mode==1&&!updates))ok=0;
+    if(!prior_ok|| (mode==1&&(!updates||(base->n==draft19.n&&
+       !memcmp(base->rows,draft19.rows,sizeof(base->rows))))))ok=0;
     int meta[]={v[0],v[1],mode,draft19.n,rc,invalid,infer_jobs,updates,pointers,edits,ok};
     u64 checked=ticks()-t;
     show19(&draft19,invalid?0:&draft16.p);
