@@ -1,0 +1,2034 @@
+{
+  "coder-18-structured": {
+    "by_id": {
+      "test.adjacent_rises.8": {
+        "control_rows": "trap_3",
+        "fix_all_fields": "correct",
+        "fix_bindings": "trap_4",
+        "fix_call_targets": "trap_3",
+        "fix_condition": "trap_3",
+        "fix_definitions": "trap_4",
+        "fix_dependencies": "trap_3",
+        "fix_destinations": "trap_3",
+        "fix_literals": "trap_3",
+        "fix_memory": "trap_3",
+        "fix_topology": "trap_3",
+        "inject_all_fields": "trap_3",
+        "inject_bindings": "trap_3",
+        "inject_call_targets": "correct",
+        "inject_condition": "correct",
+        "inject_definitions": "trap_3",
+        "inject_dependencies": "trap_3",
+        "inject_destinations": "trap_3",
+        "inject_literals": "trap_4",
+        "inject_memory": "wrong",
+        "inject_opcode": "invalid",
+        "inject_topology": "trap_3",
+        "op": "trap_3",
+        "plan": "trap_3",
+        "prefix": "trap_3",
+        "reference": "correct"
+      },
+      "test.bit_two.1": {
+        "control_rows": "wrong",
+        "fix_all_fields": "correct",
+        "fix_bindings": "trap_9",
+        "fix_call_targets": "trap_9",
+        "fix_condition": "trap_9",
+        "fix_definitions": "trap_9",
+        "fix_dependencies": "trap_9",
+        "fix_destinations": "trap_9",
+        "fix_literals": "wrong",
+        "fix_memory": "trap_9",
+        "fix_topology": "trap_9",
+        "inject_all_fields": "trap_9",
+        "inject_bindings": "wrong",
+        "inject_call_targets": "correct",
+        "inject_condition": "correct",
+        "inject_definitions": "correct",
+        "inject_dependencies": "wrong",
+        "inject_destinations": "correct",
+        "inject_literals": "trap_9",
+        "inject_memory": "correct",
+        "inject_opcode": "invalid",
+        "inject_topology": "correct",
+        "op": "trap_9",
+        "plan": "trap_9",
+        "prefix": "wrong",
+        "reference": "correct"
+      },
+      "test.compose_abs_double.14": {
+        "control_rows": "invalid",
+        "fix_all_fields": "correct",
+        "fix_bindings": "wrong",
+        "fix_call_targets": "wrong",
+        "fix_condition": "wrong",
+        "fix_definitions": "wrong",
+        "fix_dependencies": "wrong",
+        "fix_destinations": "wrong",
+        "fix_literals": "wrong",
+        "fix_memory": "wrong",
+        "fix_topology": "wrong",
+        "inject_all_fields": "wrong",
+        "inject_bindings": "wrong",
+        "inject_call_targets": "wrong",
+        "inject_condition": "wrong",
+        "inject_definitions": "correct",
+        "inject_dependencies": "wrong",
+        "inject_destinations": "trap_5",
+        "inject_literals": "wrong",
+        "inject_memory": "correct",
+        "inject_opcode": "invalid",
+        "inject_topology": "wrong",
+        "op": "wrong",
+        "plan": "wrong",
+        "prefix": "invalid",
+        "reference": "correct"
+      },
+      "test.count_zeros.4": {
+        "control_rows": "wrong",
+        "fix_all_fields": "correct",
+        "fix_bindings": "invalid",
+        "fix_call_targets": "invalid",
+        "fix_condition": "invalid",
+        "fix_definitions": "invalid",
+        "fix_dependencies": "invalid",
+        "fix_destinations": "correct",
+        "fix_literals": "invalid",
+        "fix_memory": "invalid",
+        "fix_topology": "correct",
+        "inject_all_fields": "invalid",
+        "inject_bindings": "correct",
+        "inject_call_targets": "correct",
+        "inject_condition": "correct",
+        "inject_definitions": "correct",
+        "inject_dependencies": "correct",
+        "inject_destinations": "invalid",
+        "inject_literals": "correct",
+        "inject_memory": "correct",
+        "inject_opcode": "invalid",
+        "inject_topology": "invalid",
+        "op": "invalid",
+        "plan": "invalid",
+        "prefix": "invalid",
+        "reference": "correct"
+      },
+      "test.equal_pairs.9": {
+        "control_rows": "trap_3",
+        "fix_all_fields": "correct",
+        "fix_bindings": "trap_5",
+        "fix_call_targets": "trap_3",
+        "fix_condition": "trap_3",
+        "fix_definitions": "trap_3",
+        "fix_dependencies": "trap_3",
+        "fix_destinations": "trap_3",
+        "fix_literals": "trap_3",
+        "fix_memory": "trap_3",
+        "fix_topology": "trap_3",
+        "inject_all_fields": "trap_3",
+        "inject_bindings": "trap_3",
+        "inject_call_targets": "correct",
+        "inject_condition": "wrong",
+        "inject_definitions": "trap_3",
+        "inject_dependencies": "trap_3",
+        "inject_destinations": "trap_5",
+        "inject_literals": "wrong",
+        "inject_memory": "trap_3",
+        "inject_opcode": "invalid",
+        "inject_topology": "trap_5",
+        "op": "trap_3",
+        "plan": "trap_3",
+        "prefix": "trap_3",
+        "reference": "correct"
+      },
+      "test.first_positive.7": {
+        "control_rows": "wrong",
+        "fix_all_fields": "correct",
+        "fix_bindings": "trap_5",
+        "fix_call_targets": "trap_5",
+        "fix_condition": "trap_5",
+        "fix_definitions": "trap_5",
+        "fix_dependencies": "trap_5",
+        "fix_destinations": "trap_3",
+        "fix_literals": "trap_5",
+        "fix_memory": "trap_5",
+        "fix_topology": "trap_3",
+        "inject_all_fields": "trap_5",
+        "inject_bindings": "trap_3",
+        "inject_call_targets": "correct",
+        "inject_condition": "wrong",
+        "inject_definitions": "trap_3",
+        "inject_dependencies": "wrong",
+        "inject_destinations": "trap_5",
+        "inject_literals": "wrong",
+        "inject_memory": "trap_3",
+        "inject_opcode": "invalid",
+        "inject_topology": "trap_5",
+        "op": "trap_5",
+        "plan": "trap_5",
+        "prefix": "wrong",
+        "reference": "correct"
+      },
+      "test.last_equal.6": {
+        "control_rows": "trap_3",
+        "fix_all_fields": "correct",
+        "fix_bindings": "trap_3",
+        "fix_call_targets": "trap_3",
+        "fix_condition": "trap_3",
+        "fix_definitions": "trap_3",
+        "fix_dependencies": "trap_3",
+        "fix_destinations": "trap_3",
+        "fix_literals": "trap_3",
+        "fix_memory": "trap_3",
+        "fix_topology": "trap_3",
+        "inject_all_fields": "trap_3",
+        "inject_bindings": "trap_3",
+        "inject_call_targets": "correct",
+        "inject_condition": "correct",
+        "inject_definitions": "trap_3",
+        "inject_dependencies": "trap_3",
+        "inject_destinations": "trap_3",
+        "inject_literals": "wrong",
+        "inject_memory": "correct",
+        "inject_opcode": "invalid",
+        "inject_topology": "trap_3",
+        "op": "trap_3",
+        "plan": "trap_3",
+        "prefix": "trap_3",
+        "reference": "correct"
+      },
+      "test.length_square_state.0": {
+        "control_rows": "wrong",
+        "fix_all_fields": "correct",
+        "fix_bindings": "correct",
+        "fix_call_targets": "trap_6",
+        "fix_condition": "trap_6",
+        "fix_definitions": "wrong",
+        "fix_dependencies": "wrong",
+        "fix_destinations": "trap_6",
+        "fix_literals": "trap_6",
+        "fix_memory": "trap_6",
+        "fix_topology": "trap_6",
+        "inject_all_fields": "trap_6",
+        "inject_bindings": "trap_6",
+        "inject_call_targets": "correct",
+        "inject_condition": "correct",
+        "inject_definitions": "wrong",
+        "inject_dependencies": "wrong",
+        "inject_destinations": "correct",
+        "inject_literals": "correct",
+        "inject_memory": "correct",
+        "inject_opcode": "wrong",
+        "inject_topology": "correct",
+        "op": "trap_6",
+        "plan": "trap_6",
+        "prefix": "wrong",
+        "reference": "correct"
+      },
+      "test.median_of_three.12": {
+        "control_rows": "trap_3",
+        "fix_all_fields": "correct",
+        "fix_bindings": "trap_5",
+        "fix_call_targets": "trap_3",
+        "fix_condition": "trap_3",
+        "fix_definitions": "trap_4",
+        "fix_dependencies": "trap_3",
+        "fix_destinations": "trap_3",
+        "fix_literals": "trap_3",
+        "fix_memory": "trap_3",
+        "fix_topology": "trap_3",
+        "inject_all_fields": "trap_3",
+        "inject_bindings": "trap_3",
+        "inject_call_targets": "correct",
+        "inject_condition": "wrong",
+        "inject_definitions": "trap_3",
+        "inject_dependencies": "wrong",
+        "inject_destinations": "trap_5",
+        "inject_literals": "wrong",
+        "inject_memory": "trap_4",
+        "inject_opcode": "invalid",
+        "inject_topology": "trap_5",
+        "op": "trap_3",
+        "plan": "trap_3",
+        "prefix": "trap_3",
+        "reference": "correct"
+      },
+      "test.prefix_in_place.10": {
+        "control_rows": "trap_3",
+        "fix_all_fields": "correct",
+        "fix_bindings": "invalid",
+        "fix_call_targets": "invalid",
+        "fix_condition": "invalid",
+        "fix_definitions": "invalid",
+        "fix_dependencies": "invalid",
+        "fix_destinations": "trap_3",
+        "fix_literals": "invalid",
+        "fix_memory": "invalid",
+        "fix_topology": "trap_3",
+        "inject_all_fields": "invalid",
+        "inject_bindings": "trap_3",
+        "inject_call_targets": "correct",
+        "inject_condition": "correct",
+        "inject_definitions": "trap_3",
+        "inject_dependencies": "trap_4",
+        "inject_destinations": "invalid",
+        "inject_literals": "wrong",
+        "inject_memory": "trap_3",
+        "inject_opcode": "invalid",
+        "inject_topology": "invalid",
+        "op": "invalid",
+        "plan": "invalid",
+        "prefix": "invalid",
+        "reference": "correct"
+      },
+      "test.state_append_count.13": {
+        "control_rows": "trap_3",
+        "fix_all_fields": "correct",
+        "fix_bindings": "trap_3",
+        "fix_call_targets": "trap_3",
+        "fix_condition": "trap_3",
+        "fix_definitions": "trap_3",
+        "fix_dependencies": "trap_3",
+        "fix_destinations": "trap_3",
+        "fix_literals": "trap_3",
+        "fix_memory": "trap_3",
+        "fix_topology": "trap_3",
+        "inject_all_fields": "trap_3",
+        "inject_bindings": "trap_3",
+        "inject_call_targets": "correct",
+        "inject_condition": "correct",
+        "inject_definitions": "trap_3",
+        "inject_dependencies": "wrong",
+        "inject_destinations": "trap_3",
+        "inject_literals": "wrong",
+        "inject_memory": "correct",
+        "inject_opcode": "trap_4",
+        "inject_topology": "trap_3",
+        "op": "trap_3",
+        "plan": "trap_3",
+        "prefix": "trap_3",
+        "reference": "correct"
+      },
+      "test.state_sign.2": {
+        "control_rows": "invalid",
+        "fix_all_fields": "correct",
+        "fix_bindings": "wrong",
+        "fix_call_targets": "wrong",
+        "fix_condition": "wrong",
+        "fix_definitions": "wrong",
+        "fix_dependencies": "wrong",
+        "fix_destinations": "wrong",
+        "fix_literals": "wrong",
+        "fix_memory": "wrong",
+        "fix_topology": "wrong",
+        "inject_all_fields": "wrong",
+        "inject_bindings": "wrong",
+        "inject_call_targets": "correct",
+        "inject_condition": "wrong",
+        "inject_definitions": "wrong",
+        "inject_dependencies": "wrong",
+        "inject_destinations": "wrong",
+        "inject_literals": "wrong",
+        "inject_memory": "correct",
+        "inject_opcode": "invalid",
+        "inject_topology": "wrong",
+        "op": "wrong",
+        "plan": "wrong",
+        "prefix": "invalid",
+        "reference": "correct"
+      },
+      "test.sum_negative.5": {
+        "control_rows": "trap_3",
+        "fix_all_fields": "correct",
+        "fix_bindings": "trap_3",
+        "fix_call_targets": "trap_3",
+        "fix_condition": "trap_3",
+        "fix_definitions": "trap_3",
+        "fix_dependencies": "trap_3",
+        "fix_destinations": "trap_3",
+        "fix_literals": "trap_3",
+        "fix_memory": "trap_3",
+        "fix_topology": "trap_3",
+        "inject_all_fields": "trap_3",
+        "inject_bindings": "trap_3",
+        "inject_call_targets": "correct",
+        "inject_condition": "trap_3",
+        "inject_definitions": "trap_3",
+        "inject_dependencies": "trap_3",
+        "inject_destinations": "trap_3",
+        "inject_literals": "wrong",
+        "inject_memory": "correct",
+        "inject_opcode": "invalid",
+        "inject_topology": "trap_3",
+        "op": "trap_3",
+        "plan": "trap_3",
+        "prefix": "trap_6",
+        "reference": "correct"
+      },
+      "test.swap_ends.11": {
+        "control_rows": "trap_3",
+        "fix_all_fields": "correct",
+        "fix_bindings": "trap_3",
+        "fix_call_targets": "trap_3",
+        "fix_condition": "trap_3",
+        "fix_definitions": "trap_3",
+        "fix_dependencies": "trap_3",
+        "fix_destinations": "trap_3",
+        "fix_literals": "trap_3",
+        "fix_memory": "trap_3",
+        "fix_topology": "trap_3",
+        "inject_all_fields": "trap_3",
+        "inject_bindings": "trap_3",
+        "inject_call_targets": "correct",
+        "inject_condition": "trap_3",
+        "inject_definitions": "wrong",
+        "inject_dependencies": "trap_3",
+        "inject_destinations": "trap_3",
+        "inject_literals": "correct",
+        "inject_memory": "trap_4",
+        "inject_opcode": "invalid",
+        "inject_topology": "trap_3",
+        "op": "trap_3",
+        "plan": "trap_3",
+        "prefix": "trap_3",
+        "reference": "correct"
+      }
+    },
+    "counts": {
+      "action": [
+        104,
+        273
+      ],
+      "block_exact": [
+        19,
+        88
+      ],
+      "block_substitution": [
+        21,
+        88
+      ],
+      "block_valid": [
+        81,
+        88
+      ],
+      "branch_row": [
+        26,
+        67
+      ],
+      "changed_all_fields": [
+        14,
+        14
+      ],
+      "changed_bindings": [
+        13,
+        14
+      ],
+      "changed_call_targets": [
+        1,
+        14
+      ],
+      "changed_condition": [
+        7,
+        14
+      ],
+      "changed_definitions": [
+        11,
+        14
+      ],
+      "changed_dependencies": [
+        13,
+        14
+      ],
+      "changed_destinations": [
+        12,
+        14
+      ],
+      "changed_literals": [
+        11,
+        14
+      ],
+      "changed_memory": [
+        6,
+        14
+      ],
+      "changed_topology": [
+        12,
+        14
+      ],
+      "comparison_opcode": [
+        11,
+        22
+      ],
+      "computational_opcode": [
+        84,
+        185
+      ],
+      "different_block_substitution": [
+        2,
+        69
+      ],
+      "exact_sequence": [
+        0,
+        14
+      ],
+      "exact_topology": [
+        0,
+        14
+      ],
+      "given_all_fields": [
+        336,
+        542
+      ],
+      "given_bindings": [
+        284,
+        430
+      ],
+      "given_call_targets": [
+        0,
+        2
+      ],
+      "given_condition": [
+        7,
+        17
+      ],
+      "given_definitions": [
+        117,
+        183
+      ],
+      "given_dependencies": [
+        121,
+        182
+      ],
+      "given_destinations": [
+        27,
+        67
+      ],
+      "given_literals": [
+        25,
+        43
+      ],
+      "given_memory": [
+        39,
+        48
+      ],
+      "given_topology": [
+        27,
+        69
+      ],
+      "harmful_all_fields": [
+        14,
+        14
+      ],
+      "harmful_bindings": [
+        13,
+        13
+      ],
+      "harmful_call_targets": [
+        1,
+        1
+      ],
+      "harmful_condition": [
+        7,
+        7
+      ],
+      "harmful_definitions": [
+        11,
+        11
+      ],
+      "harmful_dependencies": [
+        13,
+        13
+      ],
+      "harmful_destinations": [
+        12,
+        12
+      ],
+      "harmful_literals": [
+        11,
+        11
+      ],
+      "harmful_memory": [
+        6,
+        6
+      ],
+      "harmful_topology": [
+        12,
+        12
+      ],
+      "joint_all_fields": [
+        214,
+        542
+      ],
+      "joint_bindings": [
+        169,
+        430
+      ],
+      "joint_call_targets": [
+        0,
+        2
+      ],
+      "joint_condition": [
+        6,
+        17
+      ],
+      "joint_definitions": [
+        76,
+        183
+      ],
+      "joint_dependencies": [
+        69,
+        182
+      ],
+      "joint_destinations": [
+        27,
+        67
+      ],
+      "joint_literals": [
+        18,
+        43
+      ],
+      "joint_memory": [
+        18,
+        48
+      ],
+      "joint_topology": [
+        27,
+        69
+      ],
+      "opcode": [
+        148,
+        273
+      ],
+      "rescued_all_fields": [
+        14,
+        14
+      ],
+      "rescued_bindings": [
+        1,
+        13
+      ],
+      "rescued_call_targets": [
+        0,
+        1
+      ],
+      "rescued_condition": [
+        0,
+        7
+      ],
+      "rescued_definitions": [
+        0,
+        11
+      ],
+      "rescued_dependencies": [
+        0,
+        13
+      ],
+      "rescued_destinations": [
+        1,
+        12
+      ],
+      "rescued_literals": [
+        0,
+        11
+      ],
+      "rescued_memory": [
+        0,
+        6
+      ],
+      "rescued_topology": [
+        1,
+        12
+      ],
+      "stop_at_reference_end": [
+        13,
+        14
+      ]
+    },
+    "execution": {
+      "control_rows": {
+        "correct": 0,
+        "n": 14,
+        "statuses": {
+          "invalid": 2,
+          "trap_3": 8,
+          "wrong": 4
+        },
+        "valid": 12
+      },
+      "fix_all_fields": {
+        "correct": 14,
+        "n": 14,
+        "statuses": {
+          "correct": 14
+        },
+        "valid": 14
+      },
+      "fix_bindings": {
+        "correct": 1,
+        "n": 14,
+        "statuses": {
+          "correct": 1,
+          "invalid": 2,
+          "trap_3": 4,
+          "trap_4": 1,
+          "trap_5": 3,
+          "trap_9": 1,
+          "wrong": 2
+        },
+        "valid": 12
+      },
+      "fix_call_targets": {
+        "correct": 0,
+        "n": 14,
+        "statuses": {
+          "invalid": 2,
+          "trap_3": 7,
+          "trap_5": 1,
+          "trap_6": 1,
+          "trap_9": 1,
+          "wrong": 2
+        },
+        "valid": 12
+      },
+      "fix_condition": {
+        "correct": 0,
+        "n": 14,
+        "statuses": {
+          "invalid": 2,
+          "trap_3": 7,
+          "trap_5": 1,
+          "trap_6": 1,
+          "trap_9": 1,
+          "wrong": 2
+        },
+        "valid": 12
+      },
+      "fix_definitions": {
+        "correct": 0,
+        "n": 14,
+        "statuses": {
+          "invalid": 2,
+          "trap_3": 5,
+          "trap_4": 2,
+          "trap_5": 1,
+          "trap_9": 1,
+          "wrong": 3
+        },
+        "valid": 12
+      },
+      "fix_dependencies": {
+        "correct": 0,
+        "n": 14,
+        "statuses": {
+          "invalid": 2,
+          "trap_3": 7,
+          "trap_5": 1,
+          "trap_9": 1,
+          "wrong": 3
+        },
+        "valid": 12
+      },
+      "fix_destinations": {
+        "correct": 1,
+        "n": 14,
+        "statuses": {
+          "correct": 1,
+          "trap_3": 9,
+          "trap_6": 1,
+          "trap_9": 1,
+          "wrong": 2
+        },
+        "valid": 14
+      },
+      "fix_literals": {
+        "correct": 0,
+        "n": 14,
+        "statuses": {
+          "invalid": 2,
+          "trap_3": 7,
+          "trap_5": 1,
+          "trap_6": 1,
+          "wrong": 3
+        },
+        "valid": 12
+      },
+      "fix_memory": {
+        "correct": 0,
+        "n": 14,
+        "statuses": {
+          "invalid": 2,
+          "trap_3": 7,
+          "trap_5": 1,
+          "trap_6": 1,
+          "trap_9": 1,
+          "wrong": 2
+        },
+        "valid": 12
+      },
+      "fix_topology": {
+        "correct": 1,
+        "n": 14,
+        "statuses": {
+          "correct": 1,
+          "trap_3": 9,
+          "trap_6": 1,
+          "trap_9": 1,
+          "wrong": 2
+        },
+        "valid": 14
+      },
+      "inject_all_fields": {
+        "correct": 0,
+        "n": 14,
+        "statuses": {
+          "invalid": 2,
+          "trap_3": 7,
+          "trap_5": 1,
+          "trap_6": 1,
+          "trap_9": 1,
+          "wrong": 2
+        },
+        "valid": 12
+      },
+      "inject_bindings": {
+        "correct": 1,
+        "n": 14,
+        "statuses": {
+          "correct": 1,
+          "trap_3": 9,
+          "trap_6": 1,
+          "wrong": 3
+        },
+        "valid": 14
+      },
+      "inject_call_targets": {
+        "correct": 13,
+        "n": 14,
+        "statuses": {
+          "correct": 13,
+          "wrong": 1
+        },
+        "valid": 14
+      },
+      "inject_condition": {
+        "correct": 7,
+        "n": 14,
+        "statuses": {
+          "correct": 7,
+          "trap_3": 2,
+          "wrong": 5
+        },
+        "valid": 14
+      },
+      "inject_definitions": {
+        "correct": 3,
+        "n": 14,
+        "statuses": {
+          "correct": 3,
+          "trap_3": 8,
+          "wrong": 3
+        },
+        "valid": 14
+      },
+      "inject_dependencies": {
+        "correct": 1,
+        "n": 14,
+        "statuses": {
+          "correct": 1,
+          "trap_3": 5,
+          "trap_4": 1,
+          "wrong": 7
+        },
+        "valid": 14
+      },
+      "inject_destinations": {
+        "correct": 2,
+        "n": 14,
+        "statuses": {
+          "correct": 2,
+          "invalid": 2,
+          "trap_3": 5,
+          "trap_5": 4,
+          "wrong": 1
+        },
+        "valid": 12
+      },
+      "inject_literals": {
+        "correct": 3,
+        "n": 14,
+        "statuses": {
+          "correct": 3,
+          "trap_4": 1,
+          "trap_9": 1,
+          "wrong": 9
+        },
+        "valid": 14
+      },
+      "inject_memory": {
+        "correct": 8,
+        "n": 14,
+        "statuses": {
+          "correct": 8,
+          "trap_3": 3,
+          "trap_4": 2,
+          "wrong": 1
+        },
+        "valid": 14
+      },
+      "inject_opcode": {
+        "correct": 0,
+        "n": 14,
+        "statuses": {
+          "invalid": 12,
+          "trap_4": 1,
+          "wrong": 1
+        },
+        "valid": 2
+      },
+      "inject_topology": {
+        "correct": 2,
+        "n": 14,
+        "statuses": {
+          "correct": 2,
+          "invalid": 2,
+          "trap_3": 5,
+          "trap_5": 3,
+          "wrong": 2
+        },
+        "valid": 12
+      },
+      "op": {
+        "correct": 0,
+        "n": 14,
+        "statuses": {
+          "invalid": 2,
+          "trap_3": 7,
+          "trap_5": 1,
+          "trap_6": 1,
+          "trap_9": 1,
+          "wrong": 2
+        },
+        "valid": 12
+      },
+      "plan": {
+        "correct": 0,
+        "n": 14,
+        "statuses": {
+          "invalid": 2,
+          "trap_3": 7,
+          "trap_5": 1,
+          "trap_6": 1,
+          "trap_9": 1,
+          "wrong": 2
+        },
+        "valid": 12
+      },
+      "prefix": {
+        "correct": 0,
+        "n": 14,
+        "statuses": {
+          "invalid": 4,
+          "trap_3": 6,
+          "trap_6": 1,
+          "wrong": 3
+        },
+        "valid": 10
+      },
+      "reference": {
+        "correct": 14,
+        "n": 14,
+        "statuses": {
+          "correct": 14
+        },
+        "valid": 14
+      }
+    }
+  },
+  "negative_sum": {
+    "cases": 4103,
+    "changed_rows": 1,
+    "nearest": "train.credits.0",
+    "overflow": 1850,
+    "rows": [
+      [
+        5,
+        1,
+        0,
+        0
+      ],
+      [
+        5,
+        2,
+        0,
+        0
+      ],
+      [
+        11,
+        0,
+        0,
+        0
+      ],
+      [
+        14,
+        4,
+        0,
+        0
+      ],
+      [
+        2,
+        3,
+        0,
+        0
+      ],
+      [
+        9,
+        3,
+        1,
+        3
+      ],
+      [
+        15,
+        3,
+        9,
+        0
+      ],
+      [
+        11,
+        0,
+        0,
+        0
+      ],
+      [
+        14,
+        11,
+        0,
+        0
+      ],
+      [
+        11,
+        0,
+        2,
+        0
+      ],
+      [
+        14,
+        20,
+        0,
+        0
+      ],
+      [
+        5,
+        3,
+        1,
+        0
+      ],
+      [
+        18,
+        4,
+        0,
+        1
+      ],
+      [
+        5,
+        5,
+        0,
+        0
+      ],
+      [
+        9,
+        5,
+        4,
+        5
+      ],
+      [
+        8,
+        4,
+        5,
+        4
+      ],
+      [
+        6,
+        2,
+        2,
+        4
+      ],
+      [
+        6,
+        1,
+        1,
+        3
+      ],
+      [
+        11,
+        0,
+        0,
+        0
+      ],
+      [
+        14,
+        4,
+        0,
+        0
+      ],
+      [
+        13,
+        0,
+        0,
+        0
+      ]
+    ]
+  },
+  "small-18-structured": {
+    "by_id": {
+      "test.adjacent_rises.8": {
+        "control_rows": "trap_3",
+        "fix_all_fields": "correct",
+        "fix_bindings": "trap_4",
+        "fix_call_targets": "trap_4",
+        "fix_condition": "trap_4",
+        "fix_definitions": "trap_4",
+        "fix_dependencies": "trap_4",
+        "fix_destinations": "trap_4",
+        "fix_literals": "trap_3",
+        "fix_memory": "trap_4",
+        "fix_topology": "trap_4",
+        "inject_all_fields": "trap_4",
+        "inject_bindings": "trap_3",
+        "inject_call_targets": "correct",
+        "inject_condition": "correct",
+        "inject_definitions": "trap_3",
+        "inject_dependencies": "wrong",
+        "inject_destinations": "trap_3",
+        "inject_literals": "trap_4",
+        "inject_memory": "wrong",
+        "inject_opcode": "invalid",
+        "inject_topology": "trap_3",
+        "op": "trap_4",
+        "plan": "trap_4",
+        "prefix": "trap_3",
+        "reference": "correct"
+      },
+      "test.bit_two.1": {
+        "control_rows": "trap_3",
+        "fix_all_fields": "correct",
+        "fix_bindings": "wrong",
+        "fix_call_targets": "wrong",
+        "fix_condition": "wrong",
+        "fix_definitions": "trap_9",
+        "fix_dependencies": "wrong",
+        "fix_destinations": "wrong",
+        "fix_literals": "wrong",
+        "fix_memory": "wrong",
+        "fix_topology": "wrong",
+        "inject_all_fields": "wrong",
+        "inject_bindings": "wrong",
+        "inject_call_targets": "correct",
+        "inject_condition": "correct",
+        "inject_definitions": "wrong",
+        "inject_dependencies": "trap_9",
+        "inject_destinations": "correct",
+        "inject_literals": "wrong",
+        "inject_memory": "correct",
+        "inject_opcode": "invalid",
+        "inject_topology": "correct",
+        "op": "wrong",
+        "plan": "wrong",
+        "prefix": "invalid",
+        "reference": "correct"
+      },
+      "test.compose_abs_double.14": {
+        "control_rows": "invalid",
+        "fix_all_fields": "correct",
+        "fix_bindings": "trap_7",
+        "fix_call_targets": "wrong",
+        "fix_condition": "trap_7",
+        "fix_definitions": "trap_7",
+        "fix_dependencies": "trap_7",
+        "fix_destinations": "trap_7",
+        "fix_literals": "trap_7",
+        "fix_memory": "trap_7",
+        "fix_topology": "wrong",
+        "inject_all_fields": "trap_7",
+        "inject_bindings": "wrong",
+        "inject_call_targets": "trap_7",
+        "inject_condition": "wrong",
+        "inject_definitions": "wrong",
+        "inject_dependencies": "wrong",
+        "inject_destinations": "wrong",
+        "inject_literals": "correct",
+        "inject_memory": "correct",
+        "inject_opcode": "invalid",
+        "inject_topology": "trap_7",
+        "op": "trap_7",
+        "plan": "trap_7",
+        "prefix": "invalid",
+        "reference": "correct"
+      },
+      "test.count_zeros.4": {
+        "control_rows": "wrong",
+        "fix_all_fields": "correct",
+        "fix_bindings": "invalid",
+        "fix_call_targets": "invalid",
+        "fix_condition": "invalid",
+        "fix_definitions": "invalid",
+        "fix_dependencies": "invalid",
+        "fix_destinations": "trap_3",
+        "fix_literals": "invalid",
+        "fix_memory": "invalid",
+        "fix_topology": "trap_3",
+        "inject_all_fields": "invalid",
+        "inject_bindings": "trap_3",
+        "inject_call_targets": "correct",
+        "inject_condition": "correct",
+        "inject_definitions": "trap_3",
+        "inject_dependencies": "correct",
+        "inject_destinations": "invalid",
+        "inject_literals": "correct",
+        "inject_memory": "correct",
+        "inject_opcode": "wrong",
+        "inject_topology": "invalid",
+        "op": "invalid",
+        "plan": "invalid",
+        "prefix": "invalid",
+        "reference": "correct"
+      },
+      "test.equal_pairs.9": {
+        "control_rows": "trap_3",
+        "fix_all_fields": "correct",
+        "fix_bindings": "trap_5",
+        "fix_call_targets": "trap_3",
+        "fix_condition": "trap_3",
+        "fix_definitions": "trap_3",
+        "fix_dependencies": "trap_3",
+        "fix_destinations": "trap_3",
+        "fix_literals": "trap_3",
+        "fix_memory": "trap_3",
+        "fix_topology": "trap_3",
+        "inject_all_fields": "trap_3",
+        "inject_bindings": "trap_3",
+        "inject_call_targets": "correct",
+        "inject_condition": "trap_3",
+        "inject_definitions": "trap_3",
+        "inject_dependencies": "trap_3",
+        "inject_destinations": "trap_5",
+        "inject_literals": "trap_5",
+        "inject_memory": "wrong",
+        "inject_opcode": "invalid",
+        "inject_topology": "trap_5",
+        "op": "trap_3",
+        "plan": "trap_3",
+        "prefix": "trap_5",
+        "reference": "correct"
+      },
+      "test.first_positive.7": {
+        "control_rows": "invalid",
+        "fix_all_fields": "correct",
+        "fix_bindings": "trap_5",
+        "fix_call_targets": "trap_5",
+        "fix_condition": "trap_5",
+        "fix_definitions": "trap_5",
+        "fix_dependencies": "trap_5",
+        "fix_destinations": "wrong",
+        "fix_literals": "trap_5",
+        "fix_memory": "trap_5",
+        "fix_topology": "wrong",
+        "inject_all_fields": "trap_5",
+        "inject_bindings": "wrong",
+        "inject_call_targets": "correct",
+        "inject_condition": "wrong",
+        "inject_definitions": "wrong",
+        "inject_dependencies": "wrong",
+        "inject_destinations": "trap_5",
+        "inject_literals": "wrong",
+        "inject_memory": "trap_3",
+        "inject_opcode": "invalid",
+        "inject_topology": "trap_5",
+        "op": "trap_5",
+        "plan": "trap_5",
+        "prefix": "invalid",
+        "reference": "correct"
+      },
+      "test.last_equal.6": {
+        "control_rows": "trap_3",
+        "fix_all_fields": "correct",
+        "fix_bindings": "trap_3",
+        "fix_call_targets": "trap_3",
+        "fix_condition": "trap_3",
+        "fix_definitions": "trap_3",
+        "fix_dependencies": "trap_3",
+        "fix_destinations": "trap_3",
+        "fix_literals": "trap_3",
+        "fix_memory": "trap_3",
+        "fix_topology": "trap_3",
+        "inject_all_fields": "trap_3",
+        "inject_bindings": "trap_3",
+        "inject_call_targets": "correct",
+        "inject_condition": "correct",
+        "inject_definitions": "trap_3",
+        "inject_dependencies": "wrong",
+        "inject_destinations": "trap_3",
+        "inject_literals": "wrong",
+        "inject_memory": "correct",
+        "inject_opcode": "wrong",
+        "inject_topology": "trap_3",
+        "op": "trap_3",
+        "plan": "trap_3",
+        "prefix": "trap_3",
+        "reference": "correct"
+      },
+      "test.length_square_state.0": {
+        "control_rows": "trap_3",
+        "fix_all_fields": "correct",
+        "fix_bindings": "correct",
+        "fix_call_targets": "trap_6",
+        "fix_condition": "trap_6",
+        "fix_definitions": "wrong",
+        "fix_dependencies": "wrong",
+        "fix_destinations": "trap_6",
+        "fix_literals": "trap_6",
+        "fix_memory": "trap_6",
+        "fix_topology": "trap_6",
+        "inject_all_fields": "trap_6",
+        "inject_bindings": "trap_6",
+        "inject_call_targets": "correct",
+        "inject_condition": "correct",
+        "inject_definitions": "wrong",
+        "inject_dependencies": "wrong",
+        "inject_destinations": "correct",
+        "inject_literals": "correct",
+        "inject_memory": "correct",
+        "inject_opcode": "invalid",
+        "inject_topology": "correct",
+        "op": "trap_6",
+        "plan": "trap_6",
+        "prefix": "trap_3",
+        "reference": "correct"
+      },
+      "test.median_of_three.12": {
+        "control_rows": "invalid",
+        "fix_all_fields": "correct",
+        "fix_bindings": "trap_3",
+        "fix_call_targets": "trap_3",
+        "fix_condition": "trap_3",
+        "fix_definitions": "trap_4",
+        "fix_dependencies": "trap_3",
+        "fix_destinations": "trap_3",
+        "fix_literals": "trap_3",
+        "fix_memory": "trap_3",
+        "fix_topology": "trap_3",
+        "inject_all_fields": "trap_3",
+        "inject_bindings": "trap_3",
+        "inject_call_targets": "correct",
+        "inject_condition": "wrong",
+        "inject_definitions": "trap_3",
+        "inject_dependencies": "wrong",
+        "inject_destinations": "trap_3",
+        "inject_literals": "wrong",
+        "inject_memory": "trap_4",
+        "inject_opcode": "invalid",
+        "inject_topology": "trap_3",
+        "op": "trap_3",
+        "plan": "trap_3",
+        "prefix": "invalid",
+        "reference": "correct"
+      },
+      "test.prefix_in_place.10": {
+        "control_rows": "trap_3",
+        "fix_all_fields": "correct",
+        "fix_bindings": "invalid",
+        "fix_call_targets": "invalid",
+        "fix_condition": "invalid",
+        "fix_definitions": "invalid",
+        "fix_dependencies": "invalid",
+        "fix_destinations": "trap_3",
+        "fix_literals": "invalid",
+        "fix_memory": "invalid",
+        "fix_topology": "trap_3",
+        "inject_all_fields": "invalid",
+        "inject_bindings": "trap_3",
+        "inject_call_targets": "correct",
+        "inject_condition": "correct",
+        "inject_definitions": "trap_3",
+        "inject_dependencies": "trap_6",
+        "inject_destinations": "invalid",
+        "inject_literals": "wrong",
+        "inject_memory": "correct",
+        "inject_opcode": "invalid",
+        "inject_topology": "invalid",
+        "op": "invalid",
+        "plan": "invalid",
+        "prefix": "invalid",
+        "reference": "correct"
+      },
+      "test.state_append_count.13": {
+        "control_rows": "wrong",
+        "fix_all_fields": "correct",
+        "fix_bindings": "wrong",
+        "fix_call_targets": "trap_3",
+        "fix_condition": "trap_3",
+        "fix_definitions": "wrong",
+        "fix_dependencies": "trap_3",
+        "fix_destinations": "trap_3",
+        "fix_literals": "trap_3",
+        "fix_memory": "trap_3",
+        "fix_topology": "trap_3",
+        "inject_all_fields": "trap_3",
+        "inject_bindings": "trap_3",
+        "inject_call_targets": "correct",
+        "inject_condition": "correct",
+        "inject_definitions": "trap_3",
+        "inject_dependencies": "wrong",
+        "inject_destinations": "correct",
+        "inject_literals": "wrong",
+        "inject_memory": "correct",
+        "inject_opcode": "trap_3",
+        "inject_topology": "correct",
+        "op": "trap_3",
+        "plan": "trap_3",
+        "prefix": "wrong",
+        "reference": "correct"
+      },
+      "test.state_sign.2": {
+        "control_rows": "invalid",
+        "fix_all_fields": "correct",
+        "fix_bindings": "invalid",
+        "fix_call_targets": "invalid",
+        "fix_condition": "invalid",
+        "fix_definitions": "invalid",
+        "fix_dependencies": "invalid",
+        "fix_destinations": "wrong",
+        "fix_literals": "invalid",
+        "fix_memory": "invalid",
+        "fix_topology": "wrong",
+        "inject_all_fields": "invalid",
+        "inject_bindings": "wrong",
+        "inject_call_targets": "correct",
+        "inject_condition": "wrong",
+        "inject_definitions": "wrong",
+        "inject_dependencies": "wrong",
+        "inject_destinations": "invalid",
+        "inject_literals": "wrong",
+        "inject_memory": "correct",
+        "inject_opcode": "invalid",
+        "inject_topology": "invalid",
+        "op": "invalid",
+        "plan": "invalid",
+        "prefix": "invalid",
+        "reference": "correct"
+      },
+      "test.sum_negative.5": {
+        "control_rows": "trap_6",
+        "fix_all_fields": "correct",
+        "fix_bindings": "trap_3",
+        "fix_call_targets": "trap_3",
+        "fix_condition": "trap_3",
+        "fix_definitions": "trap_3",
+        "fix_dependencies": "trap_3",
+        "fix_destinations": "trap_3",
+        "fix_literals": "trap_3",
+        "fix_memory": "trap_3",
+        "fix_topology": "trap_3",
+        "inject_all_fields": "trap_3",
+        "inject_bindings": "trap_3",
+        "inject_call_targets": "correct",
+        "inject_condition": "trap_3",
+        "inject_definitions": "trap_3",
+        "inject_dependencies": "trap_3",
+        "inject_destinations": "trap_3",
+        "inject_literals": "wrong",
+        "inject_memory": "trap_3",
+        "inject_opcode": "invalid",
+        "inject_topology": "trap_3",
+        "op": "trap_3",
+        "plan": "trap_3",
+        "prefix": "trap_6",
+        "reference": "correct"
+      },
+      "test.swap_ends.11": {
+        "control_rows": "trap_3",
+        "fix_all_fields": "correct",
+        "fix_bindings": "trap_5",
+        "fix_call_targets": "trap_5",
+        "fix_condition": "trap_5",
+        "fix_definitions": "trap_3",
+        "fix_dependencies": "trap_5",
+        "fix_destinations": "trap_3",
+        "fix_literals": "trap_5",
+        "fix_memory": "trap_5",
+        "fix_topology": "trap_3",
+        "inject_all_fields": "trap_5",
+        "inject_bindings": "trap_3",
+        "inject_call_targets": "correct",
+        "inject_condition": "trap_3",
+        "inject_definitions": "wrong",
+        "inject_dependencies": "wrong",
+        "inject_destinations": "trap_5",
+        "inject_literals": "trap_4",
+        "inject_memory": "trap_3",
+        "inject_opcode": "invalid",
+        "inject_topology": "trap_5",
+        "op": "trap_5",
+        "plan": "trap_5",
+        "prefix": "trap_3",
+        "reference": "correct"
+      }
+    },
+    "counts": {
+      "action": [
+        105,
+        273
+      ],
+      "block_exact": [
+        20,
+        88
+      ],
+      "block_substitution": [
+        24,
+        88
+      ],
+      "block_valid": [
+        79,
+        88
+      ],
+      "branch_row": [
+        28,
+        67
+      ],
+      "changed_all_fields": [
+        14,
+        14
+      ],
+      "changed_bindings": [
+        14,
+        14
+      ],
+      "changed_call_targets": [
+        1,
+        14
+      ],
+      "changed_condition": [
+        7,
+        14
+      ],
+      "changed_definitions": [
+        14,
+        14
+      ],
+      "changed_dependencies": [
+        13,
+        14
+      ],
+      "changed_destinations": [
+        11,
+        14
+      ],
+      "changed_literals": [
+        11,
+        14
+      ],
+      "changed_memory": [
+        6,
+        14
+      ],
+      "changed_topology": [
+        11,
+        14
+      ],
+      "comparison_opcode": [
+        13,
+        22
+      ],
+      "computational_opcode": [
+        88,
+        185
+      ],
+      "different_block_substitution": [
+        4,
+        68
+      ],
+      "exact_sequence": [
+        0,
+        14
+      ],
+      "exact_topology": [
+        0,
+        14
+      ],
+      "given_all_fields": [
+        339,
+        542
+      ],
+      "given_bindings": [
+        281,
+        430
+      ],
+      "given_call_targets": [
+        0,
+        2
+      ],
+      "given_condition": [
+        8,
+        17
+      ],
+      "given_definitions": [
+        119,
+        183
+      ],
+      "given_dependencies": [
+        118,
+        182
+      ],
+      "given_destinations": [
+        29,
+        67
+      ],
+      "given_literals": [
+        29,
+        43
+      ],
+      "given_memory": [
+        36,
+        48
+      ],
+      "given_topology": [
+        29,
+        69
+      ],
+      "harmful_all_fields": [
+        14,
+        14
+      ],
+      "harmful_bindings": [
+        14,
+        14
+      ],
+      "harmful_call_targets": [
+        1,
+        1
+      ],
+      "harmful_condition": [
+        7,
+        7
+      ],
+      "harmful_definitions": [
+        14,
+        14
+      ],
+      "harmful_dependencies": [
+        13,
+        13
+      ],
+      "harmful_destinations": [
+        11,
+        11
+      ],
+      "harmful_literals": [
+        11,
+        11
+      ],
+      "harmful_memory": [
+        6,
+        6
+      ],
+      "harmful_topology": [
+        11,
+        11
+      ],
+      "joint_all_fields": [
+        219,
+        542
+      ],
+      "joint_bindings": [
+        171,
+        430
+      ],
+      "joint_call_targets": [
+        0,
+        2
+      ],
+      "joint_condition": [
+        7,
+        17
+      ],
+      "joint_definitions": [
+        80,
+        183
+      ],
+      "joint_dependencies": [
+        66,
+        182
+      ],
+      "joint_destinations": [
+        29,
+        67
+      ],
+      "joint_literals": [
+        19,
+        43
+      ],
+      "joint_memory": [
+        18,
+        48
+      ],
+      "joint_topology": [
+        29,
+        69
+      ],
+      "opcode": [
+        152,
+        273
+      ],
+      "rescued_all_fields": [
+        14,
+        14
+      ],
+      "rescued_bindings": [
+        1,
+        14
+      ],
+      "rescued_call_targets": [
+        0,
+        1
+      ],
+      "rescued_condition": [
+        0,
+        7
+      ],
+      "rescued_definitions": [
+        0,
+        14
+      ],
+      "rescued_dependencies": [
+        0,
+        13
+      ],
+      "rescued_destinations": [
+        0,
+        11
+      ],
+      "rescued_literals": [
+        0,
+        11
+      ],
+      "rescued_memory": [
+        0,
+        6
+      ],
+      "rescued_topology": [
+        0,
+        11
+      ],
+      "stop_at_reference_end": [
+        14,
+        14
+      ]
+    },
+    "execution": {
+      "control_rows": {
+        "correct": 0,
+        "n": 14,
+        "statuses": {
+          "invalid": 4,
+          "trap_3": 7,
+          "trap_6": 1,
+          "wrong": 2
+        },
+        "valid": 10
+      },
+      "fix_all_fields": {
+        "correct": 14,
+        "n": 14,
+        "statuses": {
+          "correct": 14
+        },
+        "valid": 14
+      },
+      "fix_bindings": {
+        "correct": 1,
+        "n": 14,
+        "statuses": {
+          "correct": 1,
+          "invalid": 3,
+          "trap_3": 3,
+          "trap_4": 1,
+          "trap_5": 3,
+          "trap_7": 1,
+          "wrong": 2
+        },
+        "valid": 11
+      },
+      "fix_call_targets": {
+        "correct": 0,
+        "n": 14,
+        "statuses": {
+          "invalid": 3,
+          "trap_3": 5,
+          "trap_4": 1,
+          "trap_5": 2,
+          "trap_6": 1,
+          "wrong": 2
+        },
+        "valid": 11
+      },
+      "fix_condition": {
+        "correct": 0,
+        "n": 14,
+        "statuses": {
+          "invalid": 3,
+          "trap_3": 5,
+          "trap_4": 1,
+          "trap_5": 2,
+          "trap_6": 1,
+          "trap_7": 1,
+          "wrong": 1
+        },
+        "valid": 11
+      },
+      "fix_definitions": {
+        "correct": 0,
+        "n": 14,
+        "statuses": {
+          "invalid": 3,
+          "trap_3": 4,
+          "trap_4": 2,
+          "trap_5": 1,
+          "trap_7": 1,
+          "trap_9": 1,
+          "wrong": 2
+        },
+        "valid": 11
+      },
+      "fix_dependencies": {
+        "correct": 0,
+        "n": 14,
+        "statuses": {
+          "invalid": 3,
+          "trap_3": 5,
+          "trap_4": 1,
+          "trap_5": 2,
+          "trap_7": 1,
+          "wrong": 2
+        },
+        "valid": 11
+      },
+      "fix_destinations": {
+        "correct": 0,
+        "n": 14,
+        "statuses": {
+          "trap_3": 8,
+          "trap_4": 1,
+          "trap_6": 1,
+          "trap_7": 1,
+          "wrong": 3
+        },
+        "valid": 14
+      },
+      "fix_literals": {
+        "correct": 0,
+        "n": 14,
+        "statuses": {
+          "invalid": 3,
+          "trap_3": 6,
+          "trap_5": 2,
+          "trap_6": 1,
+          "trap_7": 1,
+          "wrong": 1
+        },
+        "valid": 11
+      },
+      "fix_memory": {
+        "correct": 0,
+        "n": 14,
+        "statuses": {
+          "invalid": 3,
+          "trap_3": 5,
+          "trap_4": 1,
+          "trap_5": 2,
+          "trap_6": 1,
+          "trap_7": 1,
+          "wrong": 1
+        },
+        "valid": 11
+      },
+      "fix_topology": {
+        "correct": 0,
+        "n": 14,
+        "statuses": {
+          "trap_3": 8,
+          "trap_4": 1,
+          "trap_6": 1,
+          "wrong": 4
+        },
+        "valid": 14
+      },
+      "inject_all_fields": {
+        "correct": 0,
+        "n": 14,
+        "statuses": {
+          "invalid": 3,
+          "trap_3": 5,
+          "trap_4": 1,
+          "trap_5": 2,
+          "trap_6": 1,
+          "trap_7": 1,
+          "wrong": 1
+        },
+        "valid": 11
+      },
+      "inject_bindings": {
+        "correct": 0,
+        "n": 14,
+        "statuses": {
+          "trap_3": 9,
+          "trap_6": 1,
+          "wrong": 4
+        },
+        "valid": 14
+      },
+      "inject_call_targets": {
+        "correct": 13,
+        "n": 14,
+        "statuses": {
+          "correct": 13,
+          "trap_7": 1
+        },
+        "valid": 14
+      },
+      "inject_condition": {
+        "correct": 7,
+        "n": 14,
+        "statuses": {
+          "correct": 7,
+          "trap_3": 3,
+          "wrong": 4
+        },
+        "valid": 14
+      },
+      "inject_definitions": {
+        "correct": 0,
+        "n": 14,
+        "statuses": {
+          "trap_3": 8,
+          "wrong": 6
+        },
+        "valid": 14
+      },
+      "inject_dependencies": {
+        "correct": 1,
+        "n": 14,
+        "statuses": {
+          "correct": 1,
+          "trap_3": 2,
+          "trap_6": 1,
+          "trap_9": 1,
+          "wrong": 9
+        },
+        "valid": 14
+      },
+      "inject_destinations": {
+        "correct": 3,
+        "n": 14,
+        "statuses": {
+          "correct": 3,
+          "invalid": 3,
+          "trap_3": 4,
+          "trap_5": 3,
+          "wrong": 1
+        },
+        "valid": 11
+      },
+      "inject_literals": {
+        "correct": 3,
+        "n": 14,
+        "statuses": {
+          "correct": 3,
+          "trap_4": 2,
+          "trap_5": 1,
+          "wrong": 8
+        },
+        "valid": 14
+      },
+      "inject_memory": {
+        "correct": 8,
+        "n": 14,
+        "statuses": {
+          "correct": 8,
+          "trap_3": 3,
+          "trap_4": 1,
+          "wrong": 2
+        },
+        "valid": 14
+      },
+      "inject_opcode": {
+        "correct": 0,
+        "n": 14,
+        "statuses": {
+          "invalid": 11,
+          "trap_3": 1,
+          "wrong": 2
+        },
+        "valid": 3
+      },
+      "inject_topology": {
+        "correct": 3,
+        "n": 14,
+        "statuses": {
+          "correct": 3,
+          "invalid": 3,
+          "trap_3": 4,
+          "trap_5": 3,
+          "trap_7": 1
+        },
+        "valid": 11
+      },
+      "op": {
+        "correct": 0,
+        "n": 14,
+        "statuses": {
+          "invalid": 3,
+          "trap_3": 5,
+          "trap_4": 1,
+          "trap_5": 2,
+          "trap_6": 1,
+          "trap_7": 1,
+          "wrong": 1
+        },
+        "valid": 11
+      },
+      "plan": {
+        "correct": 0,
+        "n": 14,
+        "statuses": {
+          "invalid": 3,
+          "trap_3": 5,
+          "trap_4": 1,
+          "trap_5": 2,
+          "trap_6": 1,
+          "trap_7": 1,
+          "wrong": 1
+        },
+        "valid": 11
+      },
+      "prefix": {
+        "correct": 0,
+        "n": 14,
+        "statuses": {
+          "invalid": 7,
+          "trap_3": 4,
+          "trap_5": 1,
+          "trap_6": 1,
+          "wrong": 1
+        },
+        "valid": 7
+      },
+      "reference": {
+        "correct": 14,
+        "n": 14,
+        "statuses": {
+          "correct": 14
+        },
+        "valid": 14
+      }
+    }
+  }
+}

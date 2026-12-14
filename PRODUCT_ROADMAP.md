@@ -1,15 +1,17 @@
-# Reflex after v17
+# Reflex after v18
 
-Work under emulation only. Keep the HP EliteDesk 800 G2 and its Omarchy installation unchanged until separately authorized.
+Work under emulation only. Keep the HP EliteDesk and its installed system unchanged.
 
-## Next milestone · numerical programs that survive new control flow
+## Next milestone · general-purpose native programming
 
-The pretrained model still solved 14/20 fresh requests using diagnostic text. Greedy numerical generation solved none. The only sampled native success trapped on a signed boundary. The guest learned familiar sequences but missed both new sum-to-squares dialogues. See the [transfer report](experiments/native_modality_v17/REPORT.md).
+The [v18 study](experiments/native_modality_v18/REPORT.md) preserved stock text while free symbolic generation solved 0/16 requests. The sequential model's one success changed one comparison. Simply increasing model size did not resolve dependency errors.
 
-1. Represent dependencies with pointers to live definitions, explicit block labels and callable interfaces. Relocate labels mechanically after model selection. Compare with absolute row addresses, especially on held-out loops and calls.
-2. Align the teacher and student through executed operations, data flow and branches. Separate short basic blocks, relabeled equivalent programs, withheld graph families and genuinely unfamiliar user requests. Track semantic success and calibrated refusal.
-3. Add a learned feedback policy for counterexamples and typed numerical revisions. Compare with equal-cost deterministic edits and memory retrieval. Require state and overflow tests including signed minimum before committing. Keep cold recovery and rollback checks.
-4. Distill a successful generator into a guest-sized model only after it beats retrieval on new algorithms. Demand a blinded, persistent two-utility workflow that preserves records and unrelated jobs across edits.
+1. Teach typed producers and control flow using equivalent layouts, block outcomes and verified repair trajectories. Test on unseen loop structures, compositions, signed extremes and competing counterexamples. Match wall time and public feedback against deterministic search.
+2. Acquire controllers for unfamiliar simulated protocols with changed event orders and recovery sequences. Verify effects before adding an emulated device.
+3. Generate concurrent applications with independently revocable state and message capabilities. Persist graphs for local edits and preserve unrelated jobs.
+4. Isolate network imports and emulated direct device access. Test malformed data, quotas and revocation.
+5. Learn scheduling and storage policies under hard safety constraints. Measure responsiveness, fairness and damage from wrong decisions.
+6. Gate integration on failure injection, integrity checks, clean builds and cold recovery. Collect ATA operation details on any recurrence. Physical deployment remains deferred.
 
 ## Operating substrate
 

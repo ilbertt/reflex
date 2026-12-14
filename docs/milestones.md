@@ -1,5 +1,7 @@
 # Reflex milestone archive
 
+[v18 symbolic native programming](https://github.com/ilbertt/reflex/releases/tag/native-modality-v18-evidence) is the first milestone developed directly on main. Its [replay guide](../experiments/native_modality_v18/README.md) uses the immutable tag `native-modality-v18-evidence`.
+
 Development continues on [main](https://github.com/ilbertt/reflex/tree/main). To reproduce a historical milestone, select its **tag** from the table. The commit links pin the exact former branch heads. The 23 retired names map to 22 distinct commits because two branches shared a tip.
 
 ```sh
