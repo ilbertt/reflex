@@ -4,6 +4,8 @@ The QEMU PC machine provides a file-backed four MiB primary IDE master. The host
 
 For Python tests, call `create(path)` once from `experiments.native_modality_v16.storage.disk`. Then use `with attach(Terminal(image),path) as t:` or attach to a FirmwareTerminal before opening it. The launcher selects the PC machine with legacy ATA, even when booting the separate UEFI USB image. Sector operations use 28-bit PIO, bounded polling and FLUSH CACHE. A transport fault blocks writes until reboot.
 
+The numerical API is `storage16_action(code,0)` for the one attached volume. Codes 0, 1, 2 and 3 inspect, commit, reload and stage the prior generation. Every action is synchronous. Only the trusted dispatcher can invoke it. Speculative computations have no raw disk access or capability to initiate a commit. Fault injection is a separate operator-only test hook.
+
 * `/disk` reports DISK16 mounted, latest storage generation, last result code, payload bytes and write-blocked flag. RECOVERY16 counts initial mount cycles. Use the READY cycles-per-millisecond calibration for timing. An empty disk has no valid generation.
 * `/persist` publishes a new generation and returns WRITE16 cycles. Wait for successful completion. Ordinary edits affect RAM until explicitly committed.
 * `/recover` reloads the newest valid generation. `/previous` loads the prior valid generation into RAM. `/persist` after that operation commits the rollback as a new generation. READ16 counts explicit load cycles. Reboot automatically loads committed state.

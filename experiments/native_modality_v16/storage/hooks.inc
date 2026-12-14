@@ -2,7 +2,7 @@
    READY line, even when the recovered state contains event subscriptions. */
 extern int silent16;
 extern void mount16(void);
-extern int disk_command(char *);
+extern int storage16_trusted(int,int);
 static void startup16(void){
     silent16=1;
     jobs_init();
@@ -14,15 +14,27 @@ static void startup16(void){
     desk_after();
     silent16=0;
 }
-static int command16(char *s){
-    int rc=disk_command(s);
-    if(rc>=0){
-        if(!rc&&(equal(s,"/recover")||equal(s,"/previous"))){
-            timer.armed=cell_timer.armed=slot=0;
-            dirty[0]=dirty[1]=1;
-        }
-        return rc;
+/* Called only at a trusted, confirmed action boundary. The argument is
+   reserved for a future volume identifier. No raw I/O or test cuts. */
+int storage16_action(int code,int argument){
+    if(argument||(unsigned)code>3)return MALFORMED;
+    int rc=storage16_trusted(code,0);
+    if(!rc&&code>=2){
+        timer.armed=cell_timer.armed=slot=0;
+        dirty[0]=dirty[1]=1;
     }
-    rc=jobs_command(s);
+    return rc;
+}
+static int command16(char *s){
+    if(equal(s,"/disk"))return storage16_action(0,0);
+    if(equal(s,"/persist"))return storage16_action(1,0);
+    if(equal(s,"/recover"))return storage16_action(2,0);
+    if(equal(s,"/previous"))return storage16_action(3,0);
+    const char *phase=after(s,"/cut ");
+    if(phase){
+        if(*phase<'1'||*phase>'5'||phase[1])return MALFORMED;
+        return storage16_trusted(1,*phase-'0');
+    }
+    int rc=jobs_command(s);
     return rc>=0?rc:desk_command(s);
 }

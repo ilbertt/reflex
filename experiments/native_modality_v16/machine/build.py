@@ -84,6 +84,7 @@ int v14_save(void){
             ('#include "commands.inc"', '''#include "commands.inc"
 static void render15(void);
 static void line15(const char *);
+int storage16_action(int code,int argument);
 #include "kernel.inc"'''),
             ('paint(&ui);', 'paint(&ui);jobs_paint();')
         ], '\n#include "storage/hooks.inc"\n')

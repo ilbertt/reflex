@@ -108,19 +108,15 @@ static void info16(void){
     vals("DISK16",info,5);
     value64("RECOVERY16",recovery16);
 }
-int disk_command(char *s){
-    if(equal(s,"/disk")){info16();return OK;}
-    if(equal(s,"/recover")||equal(s,"/previous")){
+int storage16_trusted(int code,int phase){
+    if((unsigned)code>3||(unsigned)phase>5||(phase&&code!=1))return MALFORMED;
+    if(code==0){info16();return OK;}
+    if(v14_loading())return STALE;
+    if(code>=2){
         u64 start=ticks();
-        status16=load16(equal(s,"/previous"));
+        status16=load16(code==3);
         value64("READ16",ticks()-start);info16();
         return status16;
-    }
-    int phase=0;
-    if(!equal(s,"/persist")){
-        if(strlen(s)<5||memcmp(s,"/cut ",5))return -1;
-        if(s[5]<'1'||s[5]>'5'||s[6])return MALFORMED;
-        phase=s[5]-'0';
     }
     if(!mounted16||fault16||blocked16)return HANDLE;
     u64 start=ticks();
