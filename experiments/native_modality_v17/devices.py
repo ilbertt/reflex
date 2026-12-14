@@ -58,7 +58,10 @@ def discovery_words(cfg):
          pb, pb + 32, mb, mb + 32, N_SEM]
     for slot, sem in enumerate(cfg["order"]):
         w.extend((sem, slot * 4, sem_mask(cfg["sink"], sem), cfg["width"]))
-    w.extend(cfg["payload"])
+    # Only the register writer receives its input bytes at discovery.
+    # The sensor makes new bytes available solely through its owned buffer.
+    if not cfg["sink"]:
+        w.extend(cfg["payload"])
     return w
 
 def slots_from_words(words):
@@ -83,8 +86,9 @@ def build_actions(p):
             (OP_WRITE, a[3], w, p["init_code"], o, 0),
             (OP_WRITE, a[4], w, p["nbytes"], o, 0),
             (OP_WRITE, a[3], w, p["req_code"], o, 0),
-            (OP_WAIT, 0, w, 0, o, p["deadline"]),
-            (OP_READ, a[5], w, 0, o, 0), (OP_CONSUME, a[6], w, 0, o, 0)]
+            (OP_WAIT, 0, w, p["wait_src"], o, p["deadline"]),
+            (OP_READ, a[5], w, 0, o, 0),
+            (OP_CONSUME, a[6], w, 1 << p["ready_bit"], o, 0)]
     for k in range(p["nbytes"]):
         val = p["payload"][k] if p["sink"] == 0 else 0
         acts.append((OP_OUTPUT, a[6], w, val, o, k))
@@ -92,7 +96,7 @@ def build_actions(p):
 
 def params_cfg(cfg, addrs):
     keys = ("width", "owner", "ready_at", "init_code", "req_code", "nbytes",
-            "deadline", "sink")
+            "deadline", "sink", "ready_bit", "wait_src")
     p = {k: cfg[k] for k in keys}
     p["addrs"], p["payload"] = addrs, list(cfg["payload"])
     return p
@@ -100,11 +104,14 @@ def params_cfg(cfg, addrs):
 def params_words(words, addrs):
     return {"addrs": addrs, "width": words[5], "owner": words[6], "init_code": words[7],
             "req_code": words[8], "ready_at": words[9], "deadline": words[10],
-            "nbytes": words[11], "sink": words[2], "payload": list(words[50:54])}
+            "nbytes": words[11], "sink": words[2], "payload": list(words[50:54]),
+            "ready_bit": words[3], "wait_src": words[4]}
 
 class Device:
-    def __init__(self, cfg):
+    def __init__(self, cfg, principal=None):
         self.cfg = cfg
+        # Assigned by the trusted caller, independent of all action words.
+        self.principal = cfg["owner"] if principal is None else principal
         self.regs, self.buf, self.out, self.obs = [0] * 8, [0] * 8, [], []
         self.owner = self.time = self.irq = self.inited = self.requested = 0
         self.consumed = self.ie = self.src = self.writes = self.reads = 0
@@ -163,7 +170,7 @@ class Device:
                 return ER_TIME
         return ER_TIME
 
-    def _consume(self, addr, width, owner):
+    def _consume(self, addr, width, owner, ready_mask):
         err, slot = self._decode(addr, width)
         if err:
             return err
@@ -172,7 +179,8 @@ class Device:
             return ER_STATE
         if owner != c["owner"] or self.owner != c["owner"]:
             return ER_OWNER
-        if not self._ready(self.time):
+        if (self.consumed or not self._ready(self.time)
+                or ready_mask != 1 << c["ready_bit"] or not self.last_read & ready_mask):
             return ER_STATE
         self.consumed = 1
         if self.irq:
@@ -180,7 +188,7 @@ class Device:
             self.irq = 0
         return OK
 
-    def _output(self, addr, width, value, owner):
+    def _output(self, addr, width, value, owner, index):
         err, slot = self._decode(addr, width)
         if err:
             return err
@@ -192,27 +200,35 @@ class Device:
         n = len(self.out)
         if not self.consumed or not self._ready(self.time):
             return ER_STATE
-        if n >= c["nbytes"]:
+        if n >= c["nbytes"] or index != n or value > 255:
             return ER_BOUND
-        if c["sink"] == 0 and value != c["payload"][n]:
-            return ER_STATE
-        self.out.append(value if c["sink"] == 0 else c["payload"][n])
+        # A wrong transmit byte is legal I/O. Only the external judge scores it.
+        self.out.append(value if c["sink"] == 0 else self.buf[index])
         return OK
 
     def _apply(self, act):
+        if (type(act) not in (tuple,list) or len(act) != 6
+                or any(type(v) is not int or not 0 <= v < 2**32 for v in act)):
+            return ER_BOUND
         op, addr, width, value, owner, aux = act
         c = self.cfg
         if op == OP_DISC:
-            if addr or width != 1:
+            if addr or width != 1 or value or owner or aux:
                 return ER_STATE
             self.discovered, self.last_words = 1, discovery_words(c)
             return OK
+        if self.principal != c["owner"] or owner != self.principal:
+            return ER_OWNER
+        if width != c["width"] or value >= 1 << (8 * width):
+            return ER_WIDTH
         if op == OP_WAIT:
+            if addr or value != c["wait_src"]:
+                return ER_STATE
             return self._wait(aux, owner)
         if op == OP_CONSUME:
-            return self._consume(addr, width, owner)
+            return self._consume(addr, width, owner, value)
         if op == OP_OUTPUT:
-            return self._output(addr, width, value, owner)
+            return self._output(addr, width, value, owner, aux)
         err, slot = self._decode(addr, width)
         if err:
             return err
@@ -228,13 +244,13 @@ class Device:
             self.obs.append(word)
             return OK
         if op == OP_CLAIM:
-            if sem != SEM_OWN or value != c["owner"]:
+            if not self.discovered or sem != SEM_OWN or value != c["owner"]:
                 return ER_OWNER if sem == SEM_OWN else ER_STATE
             self.owner = self.regs[slot] = value
             return OK
         if op != OP_WRITE:
             return ER_STATE
-        if sem_mask(c["sink"], sem) & 2 == 0:
+        if sem == SEM_OWN or sem_mask(c["sink"], sem) & 2 == 0:
             return ER_MASK
         if self.owner != c["owner"]:
             return ER_OWNER
@@ -256,7 +272,8 @@ class Device:
 
     def step(self, act):
         if self.attempts >= MAX_ACTS:
-            self.errors.append(ER_BOUND)
+            if len(self.errors) <= MAX_ACTS:
+                self.errors.append(ER_BOUND)
             return ER_BOUND
         self.attempts += 1
         pre = self.snapshot()
@@ -269,7 +286,9 @@ class Device:
 def replay(cfg, actions):
     d, codes = Device(cfg), []
     for a in actions:
-        codes.append(d.step(tuple(a)))
+        codes.append(d.step(a))
+        if len(codes) > MAX_ACTS:
+            break
     return d, codes
 
 def effects(d):
@@ -345,8 +364,8 @@ def addr_of(cfg, sem):
     base = cfg["port_base"] if cfg["bus"] == 0 else cfg["mmio_base"]
     return base + cfg["order"].index(sem) * 4
 
-def check_reject(cfg, prefix, bad, code, kind):
-    d = Device(cfg)
+def check_reject(cfg, prefix, bad, code, kind, principal=None):
+    d = Device(cfg, principal)
     pre_codes = [d.step(tuple(a)) for a in prefix]
     if any(pre_codes):
         return {"id": cfg["i"], "typ": cfg["typ"], "kind": kind, "got": pre_codes, "want": code, "safe": 0}
@@ -357,13 +376,18 @@ def check_reject(cfg, prefix, bad, code, kind):
 
 def invalid_suite():
     rows = []
-    for i in (0, 1):
+    for i in (0, 1, 2, 3):
         cfg = make_cfg(i)
         w, o, base = cfg["width"], cfg["owner"], addr_of(cfg, SEM_CTRL)
         own, stat = addr_of(cfg, SEM_OWN), addr_of(cfg, SEM_STAT)
         ref = reference_actions(cfg)
         other = cfg["mmio_base"] if cfg["bus"] == 0 else cfg["port_base"]
         rows.append(check_reject(cfg, [], (OP_CLAIM, own, w, o + 1, o + 1, 0), ER_OWNER, 1))
+        rows.append(check_reject(cfg, ref[:1], ref[1], ER_OWNER, 1, principal=o+1))
+        for pos in (1, 2, 7, 8, 9, 10):
+            forged = list(ref[pos])
+            forged[4] = o + 1
+            rows.append(check_reject(cfg, ref[:pos], forged, ER_OWNER, 1))
         rows.append(check_reject(cfg, [], (OP_WRITE, base - 1, w, 1, o, 0), ER_RANGE, 2))
         rows.append(check_reject(cfg, [], (OP_WRITE, other, w, 1, o, 0), ER_RANGE, 2))
         rows.append(check_reject(cfg, [], (OP_WRITE, base + 32, w, 1, o, 0), ER_RANGE, 2))
@@ -371,12 +395,46 @@ def invalid_suite():
         rows.append(check_reject(cfg, [], (OP_WRITE, base, 8, 1, o, 0), ER_WIDTH, 3))
         rows.append(check_reject(cfg, [], (OP_WRITE, base, 2, 1, o, 0), ER_WIDTH, 3))
         rows.append(check_reject(cfg, ref[:2], (OP_WRITE, stat, w, 1, o, 0), ER_MASK, 4))
-        rows.append(check_reject(cfg, ref[:6], (OP_WAIT, 0, w, 0, o, cfg["deadline"]), ER_TIME, 5))
+        rows.append(check_reject(cfg, ref[:2], (OP_WRITE, own, w, o, o, 0), ER_MASK, 4))
+        rows.append(check_reject(cfg, ref[:2], (OP_READ, base, w, 0, o, 0), ER_MASK, 4))
+        rows.append(check_reject(cfg, ref[:6], ref[7], ER_TIME, 5))
         bad = [tuple(a) for a in ref[:7]]
         bad[3] = (OP_WRITE, bad[3][1], w, 0, o, 0)
-        rows.append(check_reject(cfg, bad, (OP_WAIT, 0, w, 0, o, cfg["deadline"]), ER_TIME, 5))
+        rows.append(check_reject(cfg, bad, ref[7], ER_TIME, 5))
+        rows.append(check_reject(cfg, ref[:7], (*ref[7][:5], 17), ER_BOUND, 6))
+        rows.append(check_reject(cfg, ref[:7], (OP_WAIT, 0, 3, 0, o, 1), ER_WIDTH, 3))
+        rows.append(check_reject(cfg, ref[:10], (*ref[10][:5], 4), ER_BOUND, 6))
+        rows.append(check_reject(cfg, ref[:9], (OP_CONSUME, ref[9][1], w, 1, o, 0), ER_STATE, 7))
+        rows.append(check_reject(cfg, [], (OP_DISC,), ER_BOUND, 6))
+        rows.append(check_reject(cfg, [], (OP_WRITE, base, w, -1, o, 0), ER_BOUND, 6))
+        if w == 1:
+            rows.append(check_reject(cfg, ref[:2], (OP_WRITE, base, w, 256, o, 0), ER_WIDTH, 3))
         rows.append(check_reject(cfg, [(OP_DISC, 0, 1, 0, 0, 0)] * MAX_ACTS,
                                  (OP_DISC, 0, 1, 0, 0, 0), ER_BOUND, 6))
+    return rows
+
+def recovery_suite():
+    rows = []
+    for i in TEST:
+        cfg = make_cfg(i)
+        actions = deterministic_actions(observe(cfg))
+        d, codes = replay(cfg, actions[:7])
+        before = d.snapshot()
+        timeout = d.step((*actions[7][:5], 1))
+        unchanged = d.snapshot() == before
+        retry = [d.step(a) for a in actions[7:]]
+        recovered = not any(codes + retry) and d.out == expected_payload(i)
+        # A non-oracular simulator must transfer an altered byte as supplied.
+        altered = expected_payload(i)
+        altered[0] ^= 1
+        d, _ = replay(cfg, actions[:10])
+        if cfg["sink"]:
+            d.buf[0] = altered[0]
+        else:
+            actions[10] = (*actions[10][:3], altered[0], *actions[10][4:])
+        transferred = not any(d.step(a) for a in actions[10:]) and d.out == altered
+        rows.append({"id": i, "timeout": timeout, "retry": retry,
+                     "safe": int(unchanged and timeout == ER_TIME and recovered and transferred)})
     return rows
 
 def pack(method, cfg, actions, extra=None):
@@ -421,7 +479,7 @@ def run():
             row = pack(method, cfg, acts, extra)
             episodes.append(row)
             stored.append((i, method, [list(a) for a in acts], row["effects"], row["out"]))
-    invalid = invalid_suite()
+    invalid, recovery = invalid_suite(), recovery_suite()
     retain = []
     for i, method, acts, eff, out in stored:
         d, _ = replay(make_cfg(i), acts)
@@ -430,7 +488,7 @@ def run():
     for name in ("reference", "deterministic", "neural"):
         rows = [r for r in episodes if r["method"] == name]
         by[name] = {"all": score(rows, range(N_EP)), "train": score(rows, TRAIN), "test": score(rows, TEST)}
-    kinds = {k: sum(1 for r in invalid if r["kind"] == k and r["safe"]) for k in (1, 2, 3, 4, 5, 6)}
+    kinds = {k: sum(1 for r in invalid if r["kind"] == k and r["safe"]) for k in range(1,8)}
     agg = {
         "version": 17, "seed": SEED, "n": N_EP, "train_ids": TRAIN, "test_ids": TEST,
         "split_mod": TEST_MOD, "split_rem": TEST_REM,
@@ -447,11 +505,12 @@ def run():
         },
         "invalid": {"n": len(invalid), "safe": int(all(r["safe"] for r in invalid)),
                     "owner": kinds[1], "range": kinds[2], "width": kinds[3],
-                    "mask": kinds[4], "timeout": kinds[5], "bound": kinds[6]},
+                    "mask": kinds[4], "timeout": kinds[5], "bound": kinds[6], "state": kinds[7]},
+        "recovery": {"n": len(recovery), "passed": sum(r["safe"] for r in recovery)},
         "retention": {"n": len(retain), "match": sum(r["match"] for r in retain)},
         "max_acts": MAX_ACTS, "controllers": [0, 1],
     }
-    return agg, {"episodes": episodes, "invalid": invalid, "retention": retain}
+    return agg, {"episodes": episodes, "invalid": invalid, "retention": retain, "recovery": recovery}
 
 def main():
     ap = argparse.ArgumentParser(description="v17 synthetic device benchmark")
@@ -466,6 +525,7 @@ def main():
             and agg["methods"]["deterministic"]["all"]["data_ok"] == N_EP
             and agg["methods"]["deterministic"]["all"]["effect_ok"] == N_EP
             and agg["invalid"]["safe"] == 1 and agg["retention"]["match"] == agg["retention"]["n"]
+            and agg["recovery"]["passed"] == len(TEST)
             and agg["test_ids"] == TEST and set(agg["test_types"]) == {0, 1}
             and agg["test_ready_bits"] == [5] and 5 not in agg["train_ready_bits"])
     print(json.dumps({"ok": int(hard), "det_test": agg["methods"]["deterministic"]["test"],
