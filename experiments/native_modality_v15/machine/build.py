@@ -59,7 +59,10 @@ extern void desk_unpack(const int *);
 struct snapshot {"""),
         ("struct notebook book;", "struct notebook book;\n    int desk[512];"),
         ("v14_pack(&snap.book);", "v14_pack(&snap.book);desk_pack(snap.desk);"),
-        ("if(!rc)rc=v14_unpack(&snap.book);", """if(!rc)rc=desk_check(snap.desk);
+        ("if(!rc)rc=v14_unpack(&snap.book);", """if(!rc&&!snap.book.tables[0].version){
+        for(int i=0;i<512;i++)if(snap.desk[i]){rc=MALFORMED;break;}
+    }
+    if(!rc)rc=desk_check(snap.desk);
     if(!rc)rc=v14_unpack(&snap.book);
     if(!rc)desk_unpack(snap.desk);"""),
     ])

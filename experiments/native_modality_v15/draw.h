@@ -1,105 +1,259 @@
-/* 800 x 600 XRGB console. Original 5 x 7 glyphs in 6 x 8 cells.
-   Coordinates widen before all edge, scaling and clipping arithmetic. */
-#ifndef REFLEX15_DRAW_H
-#define REFLEX15_DRAW_H
+#ifndef NATIVE_MODALITY_V15_DRAW_H
+#define NATIVE_MODALITY_V15_DRAW_H
 
-static unsigned *d_surface;
+/* Guest painter for machine/terminal.c. 800x600, 32-bit little-endian XRGB:
+   store the unsigned word (bytes B,G,R,X on a little-endian guest).
+   Glyphs are original 5x7 bitmaps in a 6*scale by 8*scale cell; a-z fold to A-Z.
+   Clip to the framebuffer. scale <= 0 and non-positive sizes draw nothing.
+   No heap, no shadow buffer. t14 layout stays in the terminal. */
 
-static void d_init(unsigned *fb){d_surface=fb;}
+static unsigned *d_fb;
 
-static void d_fill(long long x,long long y,long long w,long long h,unsigned rgb){
-    if(!d_surface||w<=0||h<=0||x>=800||y>=600||x+w<=0||y+h<=0)return;
-    int x0=x<0?0:(int)x, x1=x+w>800?800:(int)(x+w);
-    int y0=y<0?0:(int)y, y1=y+h>600?600:(int)(y+h);
-    for(int j=y0;j<y1;j++){
-        unsigned *row=d_surface+j*800;
-        for(int i=x0;i<x1;i++)row[i]=rgb;
+static inline void d_init(unsigned *fb)
+{
+    d_fb = fb;
+}
+
+static inline void d_rect(int x, int y, int w, int h, unsigned rgb)
+{
+    long long x0, y0, x1, y1;
+    int x0i, y0i, x1i, y1i, row;
+
+    if (!d_fb || w <= 0 || h <= 0)
+        return;
+    x0 = x;
+    y0 = y;
+    x1 = x0 + (long long)w;
+    y1 = y0 + (long long)h;
+    if (x0 < 0)
+        x0 = 0;
+    if (y0 < 0)
+        y0 = 0;
+    if (x1 > 800)
+        x1 = 800;
+    if (y1 > 600)
+        y1 = 600;
+    if (x0 >= x1 || y0 >= y1)
+        return;
+    x0i = (int)x0;
+    y0i = (int)y0;
+    x1i = (int)x1;
+    y1i = (int)y1;
+    for (row = y0i; row < y1i; row++) {
+        unsigned *p = d_fb + (unsigned long)row * 800ul + (unsigned long)x0i;
+        int n = x1i - x0i;
+        while (n--)
+            *p++ = rgb;
     }
 }
 
-static void d_rect(int x,int y,int w,int h,unsigned rgb){
-    d_fill(x,y,w,h,rgb);
+static inline void d_frame(int x, int y, int w, int h, unsigned rgb)
+{
+    long long r, b;
+
+    if (w <= 0 || h <= 0)
+        return;
+    d_rect(x, y, w, 1, rgb);
+    d_rect(x, y, 1, h, rgb);
+    r = (long long)x + (long long)w - 1;
+    b = (long long)y + (long long)h - 1;
+    if (w > 1 && r <= 2147483647LL && r >= (-2147483647LL - 1))
+        d_rect((int)r, y, 1, h, rgb);
+    if (h > 1 && b <= 2147483647LL && b >= (-2147483647LL - 1))
+        d_rect(x, (int)b, w, 1, rgb);
 }
 
-static void d_frame(int x,int y,int w,int h,unsigned rgb){
-    if(w<=0||h<=0)return;
-    d_fill(x,y,w,1,rgb);
-    d_fill(x,(long long)y+h-1,w,1,rgb);
-    d_fill(x,y,1,h,rgb);
-    d_fill((long long)x+w-1,y,1,h,rgb);
-}
-
-static void d_text(int x,int y,const char *s,unsigned rgb,int scale){
-    /* Each row uses the low five bits, leftmost pixel at bit 4. */
-    static const unsigned char glyph[128][7]={
-        ['A']={14,17,17,31,17,17,17}, ['B']={30,17,17,30,17,17,30},
-        ['C']={14,17,16,16,16,17,14}, ['D']={30,17,17,17,17,17,30},
-        ['E']={31,16,16,30,16,16,31}, ['F']={31,16,16,30,16,16,16},
-        ['G']={14,17,16,23,17,17,15}, ['H']={17,17,17,31,17,17,17},
-        ['I']={14,4,4,4,4,4,14},      ['J']={7,2,2,2,2,18,12},
-        ['K']={17,18,20,24,20,18,17}, ['L']={16,16,16,16,16,16,31},
-        ['M']={17,27,21,21,17,17,17}, ['N']={17,25,25,21,19,19,17},
-        ['O']={14,17,17,17,17,17,14}, ['P']={30,17,17,30,16,16,16},
-        ['Q']={14,17,17,17,21,18,13}, ['R']={30,17,17,30,20,18,17},
-        ['S']={15,16,16,14,1,1,30},   ['T']={31,4,4,4,4,4,4},
-        ['U']={17,17,17,17,17,17,14}, ['V']={17,17,17,17,17,10,4},
-        ['W']={17,17,17,21,21,27,17}, ['X']={17,17,10,4,10,17,17},
-        ['Y']={17,17,10,4,4,4,4},     ['Z']={31,1,2,4,8,16,31},
-        ['0']={14,17,19,21,25,17,14}, ['1']={4,12,4,4,4,4,14},
-        ['2']={14,17,1,2,4,8,31},     ['3']={30,1,1,14,1,1,30},
-        ['4']={2,6,10,18,31,2,2},     ['5']={31,16,16,30,1,1,30},
-        ['6']={14,16,16,30,17,17,14}, ['7']={31,1,2,4,8,8,8},
-        ['8']={14,17,17,14,17,17,14}, ['9']={14,17,17,15,1,1,14},
-        ['!']={4,4,4,4,4,0,4},      ['"']={10,10,10,0,0,0,0},
-        ['#']={10,10,31,10,31,10,10},['$']={4,15,20,14,5,30,4},
-        ['%']={25,25,2,4,8,19,19},   ['&']={12,18,20,8,21,18,13},
-        ['\'']={4,4,8,0,0,0,0},     ['(']={2,4,8,8,8,4,2},
-        [')']={8,4,2,2,2,4,8},      ['*']={0,4,21,14,21,4,0},
-        ['+']={0,4,4,31,4,4,0},     [',']={0,0,0,0,0,4,8},
-        ['-']={0,0,0,31,0,0,0},     ['.']={0,0,0,0,0,6,6},
-        ['/']={1,1,2,4,8,16,16},    [':']={0,6,6,0,6,6,0},
-        [';']={0,6,6,0,6,4,8},      ['<']={2,4,8,16,8,4,2},
-        ['=']={0,0,31,0,31,0,0},    ['>']={8,4,2,1,2,4,8},
-        ['?']={14,17,1,2,4,0,4},    ['@']={14,17,23,21,23,16,15},
-        ['[']={14,8,8,8,8,8,14},    ['\\']={16,16,8,4,2,1,1},
-        [']']={14,2,2,2,2,2,14},    ['^']={4,10,17,0,0,0,0},
-        ['_']={0,0,0,0,0,0,31},     [96]={8,4,2,0,0,0,0},
-        ['{']={3,4,4,8,4,4,3},      ['|']={4,4,4,4,4,4,4},
-        ['}']={24,4,4,2,4,4,24},    ['~']={0,0,8,21,2,0,0}
+/* Bit 4 is the left pixel. Rows 0..6; cell row 7 and column 5 stay blank. */
+static inline const unsigned char *d_bits(int c)
+{
+    static const unsigned char f[][7] = {
+        [' ' - 32] = {0x00,0x00,0x00,0x00,0x00,0x00,0x00},
+        ['!' - 32] = {0x04,0x04,0x04,0x04,0x00,0x04,0x00},
+        ['"' - 32] = {0x0A,0x0A,0x00,0x00,0x00,0x00,0x00},
+        ['#' - 32] = {0x0A,0x1F,0x0A,0x1F,0x0A,0x00,0x00},
+        ['$' - 32] = {0x04,0x0F,0x14,0x0E,0x05,0x1E,0x04},
+        ['%' - 32] = {0x19,0x1A,0x02,0x04,0x0B,0x13,0x00},
+        ['&' - 32] = {0x0C,0x12,0x14,0x08,0x15,0x12,0x0D},
+        ['\'' - 32] = {0x04,0x04,0x00,0x00,0x00,0x00,0x00},
+        ['(' - 32] = {0x02,0x04,0x08,0x08,0x08,0x04,0x02},
+        [')' - 32] = {0x08,0x04,0x02,0x02,0x02,0x04,0x08},
+        ['*' - 32] = {0x00,0x0A,0x04,0x1F,0x04,0x0A,0x00},
+        ['+' - 32] = {0x00,0x04,0x04,0x1F,0x04,0x04,0x00},
+        [',' - 32] = {0x00,0x00,0x00,0x00,0x04,0x04,0x08},
+        ['-' - 32] = {0x00,0x00,0x00,0x0E,0x00,0x00,0x00},
+        ['.' - 32] = {0x00,0x00,0x00,0x00,0x00,0x00,0x04},
+        ['/' - 32] = {0x01,0x02,0x02,0x04,0x08,0x08,0x10},
+        ['0' - 32] = {0x0E,0x11,0x13,0x15,0x19,0x11,0x0E},
+        ['1' - 32] = {0x04,0x0C,0x04,0x04,0x04,0x04,0x0E},
+        ['2' - 32] = {0x0E,0x11,0x01,0x02,0x04,0x08,0x1F},
+        ['3' - 32] = {0x0E,0x11,0x01,0x06,0x01,0x11,0x0E},
+        ['4' - 32] = {0x02,0x06,0x0A,0x12,0x1F,0x02,0x02},
+        ['5' - 32] = {0x1F,0x10,0x1E,0x01,0x01,0x11,0x0E},
+        ['6' - 32] = {0x06,0x08,0x10,0x1E,0x11,0x11,0x0E},
+        ['7' - 32] = {0x1F,0x01,0x02,0x04,0x08,0x08,0x08},
+        ['8' - 32] = {0x0E,0x11,0x11,0x0E,0x11,0x11,0x0E},
+        ['9' - 32] = {0x0E,0x11,0x11,0x0F,0x01,0x02,0x0C},
+        [':' - 32] = {0x00,0x04,0x00,0x00,0x04,0x00,0x00},
+        [';' - 32] = {0x00,0x04,0x00,0x00,0x04,0x04,0x08},
+        ['<' - 32] = {0x02,0x04,0x08,0x10,0x08,0x04,0x02},
+        ['=' - 32] = {0x00,0x00,0x1F,0x00,0x1F,0x00,0x00},
+        ['>' - 32] = {0x08,0x04,0x02,0x01,0x02,0x04,0x08},
+        ['?' - 32] = {0x0E,0x11,0x01,0x02,0x04,0x00,0x04},
+        ['@' - 32] = {0x0E,0x11,0x17,0x15,0x17,0x10,0x0E},
+        ['A' - 32] = {0x0E,0x11,0x11,0x1F,0x11,0x11,0x11},
+        ['B' - 32] = {0x1E,0x11,0x11,0x1E,0x11,0x11,0x1E},
+        ['C' - 32] = {0x0E,0x11,0x10,0x10,0x10,0x11,0x0E},
+        ['D' - 32] = {0x1E,0x11,0x11,0x11,0x11,0x11,0x1E},
+        ['E' - 32] = {0x1F,0x10,0x10,0x1E,0x10,0x10,0x1F},
+        ['F' - 32] = {0x1F,0x10,0x10,0x1E,0x10,0x10,0x10},
+        ['G' - 32] = {0x0E,0x11,0x10,0x17,0x11,0x11,0x0E},
+        ['H' - 32] = {0x11,0x11,0x11,0x1F,0x11,0x11,0x11},
+        ['I' - 32] = {0x0E,0x04,0x04,0x04,0x04,0x04,0x0E},
+        ['J' - 32] = {0x07,0x02,0x02,0x02,0x02,0x12,0x0C},
+        ['K' - 32] = {0x11,0x12,0x14,0x18,0x14,0x12,0x11},
+        ['L' - 32] = {0x10,0x10,0x10,0x10,0x10,0x10,0x1F},
+        ['M' - 32] = {0x11,0x1B,0x15,0x15,0x11,0x11,0x11},
+        ['N' - 32] = {0x11,0x19,0x15,0x13,0x11,0x11,0x11},
+        ['O' - 32] = {0x0E,0x11,0x11,0x11,0x11,0x11,0x0E},
+        ['P' - 32] = {0x1E,0x11,0x11,0x1E,0x10,0x10,0x10},
+        ['Q' - 32] = {0x0E,0x11,0x11,0x11,0x15,0x12,0x0D},
+        ['R' - 32] = {0x1E,0x11,0x11,0x1E,0x14,0x12,0x11},
+        ['S' - 32] = {0x0E,0x11,0x10,0x0E,0x01,0x11,0x0E},
+        ['T' - 32] = {0x1F,0x04,0x04,0x04,0x04,0x04,0x04},
+        ['U' - 32] = {0x11,0x11,0x11,0x11,0x11,0x11,0x0E},
+        ['V' - 32] = {0x11,0x11,0x11,0x11,0x11,0x0A,0x04},
+        ['W' - 32] = {0x11,0x11,0x11,0x15,0x15,0x1B,0x11},
+        ['X' - 32] = {0x11,0x11,0x0A,0x04,0x0A,0x11,0x11},
+        ['Y' - 32] = {0x11,0x11,0x0A,0x04,0x04,0x04,0x04},
+        ['Z' - 32] = {0x1F,0x01,0x02,0x04,0x08,0x10,0x1F},
+        ['[' - 32] = {0x0E,0x08,0x08,0x08,0x08,0x08,0x0E},
+        ['\\' - 32] = {0x10,0x08,0x08,0x04,0x02,0x02,0x01},
+        [']' - 32] = {0x0E,0x02,0x02,0x02,0x02,0x02,0x0E},
+        ['^' - 32] = {0x04,0x0A,0x11,0x00,0x00,0x00,0x00},
+        ['_' - 32] = {0x00,0x00,0x00,0x00,0x00,0x00,0x1F},
+        ['`' - 32] = {0x08,0x04,0x00,0x00,0x00,0x00,0x00},
+        ['{' - 32] = {0x02,0x04,0x04,0x08,0x04,0x04,0x02},
+        ['|' - 32] = {0x04,0x04,0x04,0x04,0x04,0x04,0x04},
+        ['}' - 32] = {0x08,0x04,0x04,0x02,0x04,0x04,0x08},
+        ['~' - 32] = {0x00,0x00,0x08,0x15,0x02,0x00,0x00}
     };
-    if(!s||!d_surface||scale<=0||y>=600||y+7LL*scale<=0)return;
-    long long left=x;
-    while(left<800&&*s){
-        unsigned c=(unsigned char)*s++;
-        if(c>='a'&&c<='z')c-='a'-'A';
-        if(c<32||c>126)c='?';
-        if(left+5LL*scale>0){
-            for(int j=0;j<7;j++)for(int i=0;i<5;i++)
-                if(glyph[c][j]&(16>>i))
-                    d_fill(left+(long long)i*scale,y+(long long)j*scale,scale,scale,rgb);
+
+    if (c >= 'a' && c <= 'z')
+        c -= 32;
+    if (c < 32 || c > 126)
+        return 0;
+    return f[c - 32];
+}
+
+static inline void d_text(int x, int y, const char *s, unsigned rgb, int scale)
+{
+    long long y1;
+
+    if (!d_fb || !s || scale <= 0)
+        return;
+    if (y >= 600)
+        return;
+    y1 = (long long)y + 8LL * (long long)scale;
+    if (y1 <= 0)
+        return;
+    while (*s) {
+        int c;
+        const unsigned char *g;
+        int row;
+        long long nx;
+
+        if (x >= 800)
+            return;
+        c = (unsigned char)*s++;
+        if ((long long)x + 6LL * (long long)scale > 0) {
+            g = d_bits(c);
+            if (g) {
+                for (row = 0; row < 7; row++) {
+                    unsigned char bits = g[row];
+                    long long py;
+                    int col, gy;
+
+                    py = (long long)y + (long long)row * (long long)scale;
+                    if (py >= 600 || py + (long long)scale <= 0)
+                        continue;
+                    gy = (int)py;
+                    for (col = 0; col < 5; col++) {
+                        long long px;
+                        int gx;
+
+                        if ((bits & (unsigned char)(0x10u >> col)) == 0)
+                            continue;
+                        px = (long long)x + (long long)col * (long long)scale;
+                        if (px >= 800 || px + (long long)scale <= 0)
+                            continue;
+                        gx = (int)px;
+                        d_rect(gx, gy, scale, scale, rgb);
+                    }
+                }
+            }
         }
-        left+=6LL*scale;
+        nx = (long long)x + 6LL * (long long)scale;
+        if (nx > 2147483647LL)
+            return;
+        x = (int)nx;
     }
 }
 
-static void d_num(int x,int y,int value,unsigned rgb,int scale){
-    char digits[12];
-    char *p=digits+sizeof(digits);
-    *--p=0;
-    unsigned n=value<0?0u-(unsigned)value:(unsigned)value;
-    do{*--p=(char)('0'+n%10);n/=10;}while(n);
-    if(value<0)*--p='-';
-    d_text(x,y,p,rgb,scale);
+static inline void d_num(int x, int y, int value, unsigned rgb, int scale)
+{
+    char buf[24];
+    int i;
+    unsigned u;
+
+    i = (int)sizeof(buf) - 1;
+    buf[i] = 0;
+    u = value < 0 ? 0u - (unsigned)value : (unsigned)value;
+    do {
+        buf[--i] = (char)('0' + (int)(u % 10u));
+        u /= 10u;
+    } while (u);
+    if (value < 0)
+        buf[--i] = '-';
+    d_text(x, y, buf + i, rgb, scale);
 }
 
-static void d_pointer(int x,int y){
-    static const unsigned char width[]={1,2,3,4,5,6,7,8,9,10,11,7,8,8,9,9,8};
-    for(int i=0;i<17;i++){
-        int start=i<11?0:i<13?4:i<15?5:6;
-        int n=width[i]-start;
-        d_fill((long long)x+start,(long long)y+i,n,1,0x101928);
-        if(n>2&&i!=10&&i!=16)
-            d_fill((long long)x+start+1,(long long)y+i,n-2,1,0xffffff);
+/* 9x13 arrow, hotspot at (x,y). 1 = black outline, 2 = white fill. */
+static inline void d_pointer(int x, int y)
+{
+    static const unsigned char cur[13 * 9] = {
+        1,0,0,0,0,0,0,0,0,
+        1,1,0,0,0,0,0,0,0,
+        1,2,1,0,0,0,0,0,0,
+        1,2,2,1,0,0,0,0,0,
+        1,2,2,2,1,0,0,0,0,
+        1,2,2,2,2,1,0,0,0,
+        1,2,2,2,2,2,1,0,0,
+        1,2,2,2,2,2,2,1,0,
+        1,2,2,2,1,1,1,1,1,
+        1,2,2,1,0,0,0,0,0,
+        1,2,1,0,0,0,0,0,0,
+        1,1,0,0,0,0,0,0,0,
+        1,0,0,0,0,0,0,0,0
+    };
+    int r, c;
+
+    if (!d_fb)
+        return;
+    for (r = 0; r < 13; r++) {
+        for (c = 0; c < 9; c++) {
+            unsigned char k = cur[r * 9 + c];
+            long long px, py;
+
+            if (!k)
+                continue;
+            px = (long long)x + c;
+            py = (long long)y + r;
+            if (px < 0 || py < 0 || px >= 800 || py >= 600)
+                continue;
+            d_fb[(unsigned long)py * 800ul + (unsigned long)px] =
+                k == 1 ? 0u : 0x00FFFFFFu;
+        }
     }
 }
+
 #endif
