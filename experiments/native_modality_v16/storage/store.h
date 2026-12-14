@@ -18,14 +18,17 @@ static unsigned s16_word(const unsigned char *p){
 static void s16_put(unsigned char *p,unsigned n){
     for(int i=0;i<4;i++){p[i]=n;n>>=8;}
 }
-/* Returns -1 on I/O error (never overwrite uncertain media), 0 when invalid,
-   or a positive logical generation. Optional output must be a scratch object. */
+/* Returns -1 on I/O error or incompatible volume size (never overwrite
+   uncertain media), 0 when invalid, or a positive logical generation.
+   Optional output must be a scratch object. */
 static int s16_check(int slot,int bytes,unsigned char *out){
     unsigned char b[512];
     int base=s16_base(slot);
     if(disk16_read(base,b))return -1;
     if(s16_word(b)!=0x36584652u||s16_word(b+4)!=(unsigned)slot||
-       s16_word(b+8)!=(unsigned)bytes||s16_word(b+508)!=~s16_crc(~0u,b,508))return 0;
+       s16_word(b+508)!=~s16_crc(~0u,b,508))return 0;
+    /* A sound header for another snapshot size is occupied, never empty. */
+    if(s16_word(b+8)!=(unsigned)bytes)return -1;
     unsigned gen=s16_word(b+12),want=s16_word(b+16),crc=~0u;
     if(!gen||gen>2147483647u)return 0;
     for(int offset=0;offset<bytes;offset+=512){

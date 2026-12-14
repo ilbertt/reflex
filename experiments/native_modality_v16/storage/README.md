@@ -39,3 +39,16 @@ cc -std=c11 -O2 -Wall -Wextra -Werror -fsanitize=undefined -fno-sanitize-recover
 ```
 
 With a three-sector body, this checks every surviving prefix at each of five writes, all three flush failures and eight read failures. It checks both retention and loss of volatile writes. A 65,536-byte body covers maximum capacity separately. The test injects deterministic torn prefixes rather than all possible bit corruption patterns.
+
+## Independent cache model
+
+Grok 4.7 supplied a separate two-slot design and cached-media test harness. The deployed store was written independently while that work was in progress. Both protocols invalidate, flush, publish the body, flush, publish the header and flush. Grok placed the headers together and checked the first 20 header bytes. The deployed format pairs each header with its own body, binds the slot index and checks the first 508 bytes. Its generation query reads the last scan result. Grok’s design rescans on every query. A read failure in the deployed store aborts slot selection before any write.
+
+The systems worker adapted the independent tests to those offsets and generation semantics in `barriers_test.c`. Grok’s length-lock case exposed a cross-size overwrite risk in the initial store. The guard now refuses an otherwise intact header declaring a different payload size, even before reading its body. The test requires zero attempted writes and identical stable bytes in this case.
+
+```sh
+cc -std=c11 -O2 -Wall -Wextra -Werror -fsanitize=undefined -fno-sanitize-recover=all experiments/native_modality_v16/storage/barriers_test.c -o /tmp/barriers
+/tmp/barriers
+```
+
+The harness exercises each write limit at 1, 513 and 65,536 bytes, phase-by-phase cache loss, independent CRC and header checks, latest and prior recovery, partial padding, malformed arguments, body damage and a torn header despite a successful simulated flush. That last case checks fallback on reload. Durability after a success receipt still assumes honest device flushes.
