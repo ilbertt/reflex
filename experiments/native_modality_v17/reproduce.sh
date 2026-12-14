@@ -26,6 +26,8 @@ restore)
   mkdir "$d/original"
   tar xzf "$d/native-modality-v17-evidence.tar.gz" --no-same-owner -C "$d/original"
   mod evidence "$d/original" --verify evidence
+  # The later boundary challenge is independently versioned in Git.
+  cp "$v/results/stress.json" "$d/original/stress.json"
   mod assets restore --dest "$d/media"
   ;;
 adapters)

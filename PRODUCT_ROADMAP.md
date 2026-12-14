@@ -1,17 +1,21 @@
-# Reflex after v16
+# Reflex after v17
 
-The machine has a bounded general numerical runtime, two cooperative workers and direct two-generation storage under emulation. The learned generator still covers only five of eight new computational goals. The strongest coding model solved 15 of 16 requests in the offline text diagnostic and zero with the tested native readout. See the [v16 report](experiments/native_modality_v16/REPORT.md).
+Work under emulation only. Keep the HP EliteDesk 800 G2 and its Omarchy installation unchanged until separately authorized.
 
-## Next release
+## Next milestone · numerical programs that survive new control flow
 
-Give the guest a **typed instruction decoder** that selects register references, branch targets, callable objects and memory actions. Start with a supervised execution trace corpus disjoint from the independent evaluation goals. Validate instructions, run candidates in isolation and check hidden input, state and memory effects. Compare identical computation and clarification limits with lexical and compact controllers. Require a held-out byte operation and a nested collection algorithm to work in a durable user workspace before scaling further.
+The pretrained model still solved 14/20 fresh requests using diagnostic text. Greedy numerical generation solved none. The only sampled native success trapped on a signed boundary. The guest learned familiar sequences but missed both new sum-to-squares dialogues. See the [transfer report](experiments/native_modality_v17/REPORT.md).
 
-## Practical sequence
+1. Represent dependencies with pointers to live definitions, explicit block labels and callable interfaces. Relocate labels mechanically after model selection. Compare with absolute row addresses, especially on held-out loops and calls.
+2. Align the teacher and student through executed operations, data flow and branches. Separate short basic blocks, relabeled equivalent programs, withheld graph families and genuinely unfamiliar user requests. Track semantic success and calibrated refusal.
+3. Add a learned feedback policy for counterexamples and typed numerical revisions. Compare with equal-cost deterministic edits and memory retrieval. Require state and overflow tests including signed minimum before committing. Keep cold recovery and rollback checks.
+4. Distill a successful generator into a guest-sized model only after it beats retrieval on new algorithms. Demand a blinded, persistent two-utility workflow that preserves records and unrelated jobs across edits.
 
-1. **Interaction and trust.** Replace mental arithmetic on probes with editable example rows, counterexamples and previews of affected data. Let a person name sheets and units, inspect a dependency change and undo an installation.
-2. **Concurrent applications.** Separate data capabilities per worker, link versioned calls across applications and support message queues with backpressure. Compare instruction-weighted service to equal and user-selected priorities while measuring tail latency and starvation.
-3. **Storage and recovery.** Keep generation fallback and explicit flush boundaries. Add incremental object transactions, format migration, tested backups and visible commit receipts before autosave. Fault-inject every migration and test stale schema rejection.
-4. **Device access.** Under emulation support an additional block controller, USB HID and less constrained framebuffer pitches. Keep storage access bounded by dedicated device capabilities. Add driver timeout and recovery tests.
-5. **Networking.** Start with operator-authorized read-only imports. Separate transport parsing and resource limits from application code. Test malformed data, replay, disconnection and revocation before outbound writes.
-6. **Integrated reliability.** Make fresh anonymous rebuilds, adversarial state tests, independent semantic checks and repeated interrupted multi-application sessions release gates. Preserve failures and cost measurements separately from model output.
-7. **Physical target.** The HP EliteDesk 800 G2 remains on its current Omarchy installation. No interaction with the computer, firmware changes, installation or disk writes until separately authorized. Establish device compatibility, a read-only boot trial and isolated disposable storage first.
+## Operating substrate
+
+* **Applications and concurrent work.** Move from two workers over one table to isolated typed records, independently revocable capabilities, bounded messages, fair scheduling by measured instruction cost, and debuggable user policies.
+* **Memory and storage.** Preserve fuel limits, staged state, version pins and generation fallback. Test incremental updates, migration, power loss, backup and recovery before autosave. Keep the incompatible-size guard.
+* **Graphics.** Show the generated operation, input type, state effects, unresolved assumptions and example corrections in the workspace. Make commit status, rollback and running work visible.
+* **Device controllers.** Retain trusted boot, hardware isolation, descriptor validation and resource enforcement. Start with new simulated transaction orders and unseen error responses. Require actual data transfer before testing a user-authorized emulated peripheral. Keep unrestricted ports, DMA and firmware inaccessible.
+* **Networking.** Begin with isolated, user-approved read-only import. Test malformed streams, quotas, disconnects, capability revocation and no unintended outbound traffic.
+* **Reliability.** Require a clean build, archived-output rescore, fresh GPU replication when funded, fresh disconnected guest execution, isolation and failure injection. Publish exact exclusions with every receipt.
