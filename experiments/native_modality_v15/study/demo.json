@@ -1,0 +1,10 @@
+{
+  "id":"garden","domain":"garden",
+  "prompts":["Total the first column minus the second for all rows.","Sum water supplied less runoff across every garden bed."],
+  "plan":[1,0,0,1,0],
+  "tables":[[[46,8,1],[29,7,0],[33,9,1]],[[46,8,1],[29,7,0],[33,9,1],[14,2,1]],[[46,5,1],[29,7,0],[33,9,1],[14,2,1]],[[46,5,1],[29,7,0],[33,9,1],[14,2,1],[22,4,0]]],
+  "expected":[84,96,99,117],
+  "edit_prompt":"Sum the first minus the second for marked rows only.",
+  "edit_plan":[1,0,0,1,1],
+  "edit_expected":[62,74,77,77]
+}
