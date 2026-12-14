@@ -101,8 +101,8 @@ def pad(states):
     return x,torch.arange(x.size(1),device=x.device)[None,:]<lengths[:,None]
 
 
-def labels(items):
-    states=[torch.tensor(r['rows']+[[0,0,0,0]],device=DEVICE) for r in items]
+def labels(items,device=DEVICE):
+    states=[torch.tensor(r['rows']+[[0,0,0,0]],device=device) for r in items]
     return pad(states)
 
 
@@ -244,7 +244,7 @@ def native_predict(module,x,valid,items,scale,alternatives,tok):
         free,stopped=zip(*(unpad(c) for c in trajectory))
         out.append(dict(id=item['id'],free=list(free),stopped=list(stopped)))
     # Labels first enter here, in a disjoint diagnostic pass.
-    gold,supervised=labels(items)
+    gold,supervised=labels(items,x.device)
     z=module.decode_prefix(x,valid,gold[:,:-1],scale)
     pred=module.row(z)
     forced=module.row(z,gold[:,:,0])
