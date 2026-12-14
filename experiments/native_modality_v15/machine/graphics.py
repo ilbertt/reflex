@@ -68,7 +68,8 @@ def graphical(t, folder):
         dest = Path(path)
         dest.parent.mkdir(parents=True, exist_ok=True)
         with _monitor(addr) as qmp:
-            qmp("screendump", filename=str(dest.resolve()), format="ppm")
+            # PPM is the default, older QEMU releases reject an explicit format.
+            qmp("screendump", filename=str(dest.resolve()))
         return dest
 
     def type_line(text, interval=None):

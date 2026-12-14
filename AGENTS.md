@@ -1,3 +1,7 @@
+# Experiment compute
+
+Use Boat for builds, training, tests and data processing. Use RunPod for model inference and live guest evaluation. Keep the local computer for editing, orchestration, Git and artifact transfer. Verify available allowances before provisioning and preserve verified artifacts before shutting down experiment machines.
+
 # Running scripts in bash
 
 When running scripts in the terminal, use `tmux` to allow the user to monitor the progress of the script. Attach to the tmux session after launching it to monitor the progress yourself:

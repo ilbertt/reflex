@@ -46,6 +46,7 @@ live)
   mod machine.verify --image "$elf" --out "$out/protection.json"
   mod study.run "$elf" "$out/study"
   mod product "$elf" "$out/reflex-v15-uefi.img" "${QEMU_ROM:?provide OVMF code and variable template directory}" "$out/demos"
+  mod machine.safety "$elf" "$out/demos/expenses.bin" > "$out/safety.json"
   ;;
 audit)
   mod study.run - "$out/study" --replay
