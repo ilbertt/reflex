@@ -29,6 +29,7 @@ live)
   python3 -m "$p.guest.safety" "$elf" "$d/live" "$base/original/graph/seen/disk.raw"
   ;;
 legacy)
+  export REFLEX_CONTEXT_LAYOUT=graph19
   # Run all retained verification drivers against new images through their original filenames.
   mkdir -p "$d/previous"
   for suffix in .elf -mechanism.elf -uefi.img; do ln -s "$d/reflex-v19$suffix" "$d/previous/reflex-v18$suffix"; done

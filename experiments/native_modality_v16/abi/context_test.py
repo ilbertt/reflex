@@ -1,6 +1,7 @@
 """Adversarial v16 job transactions, timer delivery, IPC and recovery."""
 import argparse
 import json
+import os
 from pathlib import Path
 import struct
 import time
@@ -105,7 +106,16 @@ def exercise(t):
     # Format 3 ends in jobs[8192]. pool header = 3 words. Each worker has
     # 15 metadata words, one row count and 96 four-word rows, all little endian.
     original=save(t)
-    assert processed["bytes"]==(3+2*400)*4
+    legacy_bytes=(3+2*400)*4
+    if os.environ.get("REFLEX_CONTEXT_LAYOUT")=="graph19":
+        # Two G19 records appended after the old slots. This test installs
+        # only legacy workers, so their complete graph records must be zero.
+        extension=2*(3+96*6+8)*4
+        assert processed["bytes"]==legacy_bytes+extension,processed["bytes"]
+        start=len(original)-4-8192*4+legacy_bytes
+        assert original[start:start+extension]==bytes(extension)
+    else:
+        assert processed["bytes"]==legacy_bytes
     first=len(original)-4-8192*4+3*4
     for name,job,word,bad in [
         ("column out of range",0,1,3),("queue above cap",1,2,100001),

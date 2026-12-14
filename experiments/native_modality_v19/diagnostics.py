@@ -3,7 +3,8 @@ from collections import Counter
 import sys
 import tempfile
 from pathlib import Path
-from reflex.graph import _ROLES
+from reflex.graph import lower, _ROLES
+from .bench import canonical
 from .judge import read, save, Judge
 from .score import indexed
 from ..native_modality_v17.corpus.build import engines
@@ -49,6 +50,11 @@ def aligned(reference,pred):
 def measure(root,out):
     pairs=read(root/'pairs.json')
     test={p['id']:p for p in pairs if p['split']=='test'}
+    def flow(actions):
+        return tuple(tuple((op,*fields[1:]) if op==15 else (op,*fields) if op==14 else (op,)
+                           for op,*fields in effects if op in (12,13,14,15))
+                     for _,_,effects in canonical(actions))
+    known={flow(t['actions']) for t in pairs if t['split']=='train'}
     results={}
     with tempfile.TemporaryDirectory() as work:
         judge=Judge(engines(Path(work))[0],[p for p in pairs if p['split']=='train'])
@@ -59,12 +65,23 @@ def measure(root,out):
             data=indexed(read(path),test)
             hits,total=Counter(),Counter()
             layout=dict(first_solved=0,also_solved=0,changed_handles=0,unchanged_lowerability=0)
+            unseen=Counter()
             for i,t in test.items():
                 record=data[i]
                 counts,n=aligned(t['actions'],record)
                 hits.update(counts)
                 total.update(n)
                 first=record['candidates'][0]
+                if t['cohort']=='C':
+                    for j,proposal in enumerate(record['candidates']):
+                        unseen['attempts']+=1
+                        status=judge.score_one(proposal,t)
+                        if status['valid']:
+                            unseen['valid']+=1
+                            unseen[status['source']]+=1
+                            signature=flow(proposal['actions'])
+                            unseen['training_flow']+=int(signature in known)
+                            unseen['target_flow']+=int(signature==flow(t['actions']))
                 perm=record.get('permuted')
                 if perm is not None:
                     original=judge.score_one(first,t)
@@ -73,7 +90,14 @@ def measure(root,out):
                     layout['unchanged_lowerability']+=int(original['valid']==other['valid'])
                     layout['first_solved']+=int(original['correct'])
                     layout['also_solved']+=int(original['correct'] and other['correct'])
-            results[arm]=dict(fields={k:[hits[k],v] for k,v in total.items()},permutation=layout)
+                    if original['valid'] and other['valid']:
+                        a,b=lower(first['actions']),lower(perm['actions'])
+                        layout['valid_pairs']=layout.get('valid_pairs',0)+1
+                        equal=(a==b or all(judge.run(a,x,s)[:4]==judge.run(b,x,s)[:4]
+                                          for x,s,*_ in t['public']+t['hidden']))
+                        layout['same_behavior']=layout.get('same_behavior',0)+int(equal)
+            results[arm]=dict(fields={k:[hits[k],v] for k,v in total.items()},permutation=layout,
+                              unseen_control_flow=dict(unseen))
             print(arm,results[arm]['fields'].get('producer'),layout)
     save(out,results)
 

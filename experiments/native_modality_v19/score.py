@@ -29,8 +29,8 @@ def arms(base, test):
     for file in sorted((base/'text').glob('*/predictions.json')):
         metrics = read(file.parent/'metrics.json')
         data = read(file)
-        seconds = metrics['free_seconds']/metrics['trajectories']
-        yield file.parent.name,{i:[dict(text=x,seconds=seconds) for x in r['text']]
+        seconds = [metrics['initial_seconds']/(3*len(data))]*3+[metrics['feedback_seconds']/len(data)]
+        yield file.parent.name,{i:[dict(text=x,seconds=seconds[j]) for j,x in enumerate(r['text'])]
                                 for i,r in indexed(data,test).items()}
 
 
@@ -103,7 +103,7 @@ def score(base,out):
     results={}
     for name,panel in records.items():
         stats=summarize(panel,baselines)
-        if name in ('learned','hybrid','feedback','native_search'):
+        if name in ('learned','hybrid','feedback','native_search','memory','feedback_regen','blind_regen'):
             assert all(populations[name][i][0]['actions']==seed[i][0]['actions'] for i in test)
             stats['correction']=recovery(records['combined-19'],panel)
         results[name]=stats
