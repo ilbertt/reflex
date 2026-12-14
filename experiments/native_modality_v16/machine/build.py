@@ -81,7 +81,10 @@ int v14_save(void){
     ], '' if probe else '\n#include "storage/disk.inc"\n')
     if not probe:
         derive(V15/"desk.inc", out/"desk16.inc", [
-            ('#include "commands.inc"', '#include "commands.inc"\n#include "kernel.inc"'),
+            ('#include "commands.inc"', '''#include "commands.inc"
+static void render15(void);
+static void line15(const char *);
+#include "kernel.inc"'''),
             ('paint(&ui);', 'paint(&ui);jobs_paint();')
         ], '\n#include "storage/hooks.inc"\n')
     appendix = """
@@ -178,4 +181,3 @@ if __name__=="__main__":
     image=build(a.out_dir,a.source,a.include,a.asset,a.fixture,a.flag,a.firmware_layout)
     with image.open("rb") as f: sha=hashlib.sha256(f.read()).hexdigest()
     print(image,image.stat().st_size,sha)
-

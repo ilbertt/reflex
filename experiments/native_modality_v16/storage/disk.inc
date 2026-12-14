@@ -23,6 +23,7 @@ static int ata_wait(int data){
         unsigned s=ata_in(0x1f7);
         if(!s||s==255)break;
         if(s&128)continue;
+        if(data<0&&!(s&8))return 0; /* Ignore stale ERR from firmware before issue. */
         if(s&0x21)break;
         if(!!(s&8)==data)return 0;
     }
@@ -33,7 +34,7 @@ static int ata_start(int lba,int op){
     if(fault16||(unsigned)lba>=8192)return 1;
     ata_out(0x1f6,0xe0);
     ata_delay();
-    if(ata_wait(0))return 1;
+    if(ata_wait(-1))return 1;
     ata_out(0x1f2,op==0xec?0:1);
     ata_out(0x1f3,lba);
     ata_out(0x1f4,lba>>8);
@@ -117,7 +118,7 @@ int disk_command(char *s){
     }
     int phase=0;
     if(!equal(s,"/persist")){
-        if(memcmp(s,"/cut ",strlen(s)<5?strlen(s)+1:5))return -1;
+        if(strlen(s)<5||memcmp(s,"/cut ",5))return -1;
         if(s[5]<'1'||s[5]>'5'||s[6])return MALFORMED;
         phase=s[5]-'0';
     }
