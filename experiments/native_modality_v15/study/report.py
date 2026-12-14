@@ -90,6 +90,9 @@ def summarize(raw):
                    wordings=[outcomes([r for r in rows if r["wording"] == w]) for w in range(2)],
                    domains={d:outcomes([r for r in rows if r["domain"] == d])
                             for d in sorted({g["domain"] for g in GOALS})})
+        if name == "v14":
+            arm["generator_detail"] = {k:sum(r[k] for r in rows)
+                                       for k in ("compact","foundation","policy_scores")}
         if name != "v14":
             arm["diagnostics"] = diagnostics(rows)
         if name == "exact":

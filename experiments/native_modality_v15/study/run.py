@@ -46,8 +46,16 @@ def scalar(t, slot, text, fn):
         lines = t.request("/confirm")
     installed = bool(select(lines, "INSTALL"))
     assert installed != bool(select(lines, "ABSTAIN")), lines[-8:]
+    # DONE field 4 is foundation-prefill only. GENERATE fields 3 and 4
+    # count compact and foundation passes. Scorer calls are separate.
+    guest = [r["line"] for r in t.transcript[i:] if r["direction"] == "guest"]
+    compact = sum(g[3] for g in select(guest,"GENERATE"))
+    foundation = one(lines,"DONE")[4]-before
+    assert foundation == sum(g[4] for g in select(guest,"GENERATE"))
+    scores = one(lines,"ACTION_COUNTS")[0]
     return dict(installed=installed, answers=questions, protected_calls=one(lines, "BUDGET_WORK")[0],
-                forwards=one(lines, "DONE")[4]-before, ms=elapsed(t, i))
+                forwards=compact+foundation, foundation=foundation, compact=compact,
+                policy_scores=scores, ms=elapsed(t, i))
 
 
 def probe(t, a, b, acc):
