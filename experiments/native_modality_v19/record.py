@@ -103,8 +103,9 @@ def record(pairs, out):
             assert code == item['rows']
             scope = coverage(actions, code)
             labels = [-1]*len(actions)
-            # Same visible states in each condition. No hidden observations here.
-            for index, (xs, state, *truth) in enumerate(item['public']):
+            # Additional fixed signed-boundary probes are training-only.
+            states = item['public'] + (item['hidden'][:6] if item['split']=='train' else [])
+            for index, (xs, state, *truth) in enumerate(states):
                 got = traced(code, xs, state)
                 assert got == actual(code,xs,state) and list(got[:4])==truth
                 events = list(transitions(tape,got,code,scope))
