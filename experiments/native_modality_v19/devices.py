@@ -303,8 +303,7 @@ def check_reject(cfg, kind, prefix, bad, code):
     pre = env.snap()
     got = env.step(tuple(bad)) if not any(pre_c) else pre_c
     return {"id": cfg["i"], "kind": kind, "got": got, "want": code, "pre_ok": int(not any(pre_c)),
-            "retry_codes": retry, "errors": env.errors, "inner_errors": env.inner.errors,
-                           "safe": int(not any(pre_c) and not any(retry) and got == code and env.snap() == pre)}
+            "safe": int(not any(pre_c) and got == code and env.snap() == pre)}
 
 def invalid_and_timing(words_for):
     rows, timing = [], []
@@ -342,7 +341,8 @@ def invalid_and_timing(words_for):
             done = judge(env, (v17.ER_TIME,))
             timing.append({"id": i, "kind": kind, "timeout": got, "unchanged": int(same),
                            "retry_effect": done["effect_ok"], "out": done["out"],
-                           "safe": int(not any(pre_c) and got == v17.ER_TIME and same and done["effect_ok"] == 1)})
+                           "retry_codes":retry, "errors":env.errors, "inner_errors":env.inner.errors,
+                           "safe": int(not any(pre_c) and not any(retry) and got == v17.ER_TIME and same and done["effect_ok"] == 1)})
     return rows, timing
 
 def claim_addr(actions):
