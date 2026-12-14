@@ -4,7 +4,6 @@ Program edits use a fixed reference-prefix diagnostic tape, never live state.
 import argparse
 from collections import Counter
 import ctypes as C
-from functools import lru_cache
 import json
 from pathlib import Path
 import re
@@ -43,15 +42,21 @@ def encode(rows):
     return p
 
 def valid(lib,rows):
-    return bool(rows) and len(rows)<=96 and lib.r16_validate(C.byref(encode(rows)))==0
+    if not isinstance(rows,(list,tuple)) or not 1<=len(rows)<=96:return False
+    if not all(isinstance(r,(list,tuple)) and len(r)==4 and
+               all(type(v) is int and -2**31<=v<2**31 for v in r) for r in rows):
+        return False
+    return lib.r16_validate(C.byref(encode(rows)))==0
 
 class Judge:
     def __init__(self,lib,execute,rec,text=False):
+        if len(rec['cases'])<=3:raise ValueError('missing hidden cases')
         self.lib=lib; self.run=execute; self.r=rec; self.text=text
         self.cache={}; self.parsed={}
 
     def check(self,program,index):
         if program is None:return "absent"
+        if not self.text and not valid(self.lib,program):return 'invalid'
         key=program if self.text else tuple(map(tuple,program))
         if (key,index) in self.cache:return self.cache[key,index]
         xs,state,y,ns=self.r['cases'][index]
@@ -63,7 +68,6 @@ class Judge:
                 status='ok' if answer==(y,ns) and m.xs==xs else 'wrong'
             except (Reject,ArithmeticError,IndexError,ValueError,TypeError,RecursionError) as err:
                 status='text_'+type(err).__name__
-        elif not valid(self.lib,program):status='invalid'
         else:
             rc,z,t,v,_=self.run(program,xs,state)
             status=f'trap_{rc}' if rc else 'ok' if (z,t,v)==(y,ns,xs) else 'wrong'
@@ -73,7 +77,7 @@ class Judge:
     def hidden(self,p):
         for i in range(3,len(self.r['cases'])):
             s=self.check(p,i)
-            if s!='ok':return dict(status=s,index=i)
+            if s!='ok':return dict(status=s,first_miss=i)
         return dict(status='ok')
 
     def guard(self,proposals):
@@ -238,7 +242,7 @@ def run(pairs,models,out):
         for name,entries in arms.items():
             preds={r['id']:r for r in entries}
             assert len(entries)==len(preds)==len(items) and set(preds)==set(bank),name
-            rows=[evaluate(lib,execute,r,preds[r['id']],bank if name!='retrieval' else None) for r in items]
+            rows=[evaluate(lib,execute,r,preds[r['id']],bank[r['id']] if name!='retrieval' else None) for r in items]
             details[name]=rows
             summary[name]={split:summarize([r for r in rows if r['split']==split]) for split in ('test','dev','wording')}
             print(name,summary[name]['test']['first'],summary[name]['test']['feedback']['correct'],flush=True)
