@@ -1,0 +1,65 @@
+{
+  "test": {
+    "area": [
+      "Return the square of the number of items.",
+      "A square grid has as many rows and columns as there are readings. How many cells?"
+    ],
+    "stamp": [
+      "Add the number of readings to the saved state. Return and remember the new state.",
+      "My processed-record counter is in state. Increment it by the batch size and save and report that count."
+    ],
+    "endpoint": [
+      "Return the last minus the first value, or zero when empty.",
+      "What was the net change between the opening and closing samples? No samples means zero."
+    ],
+    "range": [
+      "Subtract the minimum value from the maximum. Use zero for an empty list.",
+      "How far apart are the highest and lowest readings? Report zero if there is no data."
+    ],
+    "sentinel": [
+      "Return the first zero's index, starting at zero. Return minus one if absent.",
+      "Find the earliest empty slot marked by zero. Its offset is zero based and a miss is -1."
+    ],
+    "prefix": [
+      "Total values before the first zero. If there is no zero, sum everything.",
+      "The first zero ends the useful part of this stream. What is the sum of that part?"
+    ],
+    "gated_energy": [
+      "Sum the squares of the positive numbers only.",
+      "What is the total squared magnitude of just the readings above zero?"
+    ],
+    "climb": [
+      "Count adjacent pairs where the second value is greater than the first.",
+      "How often did a reading increase from the immediately preceding one?"
+    ],
+    "line_prefix": [
+      "For this byte stream, return the number of bytes before the first line feed (10), or its length if absent.",
+      "Measure the first line in bytes, excluding the terminating LF byte with code 10. Include the whole stream if missing."
+    ],
+    "persistent_floor": [
+      "Take the minimum of the previous state and every input value. Save and return that minimum.",
+      "Keep a running record low starting at the saved value. Include this batch and report the updated record."
+    ]
+  },
+  "dev": {
+    "diameter": [
+      "Return twice the number of items.",
+      "Each entry requires two labels. How many labels will this batch need?"
+    ],
+    "edges": [
+      "Add the first and last values, using a lone item twice. Return zero for no items.",
+      "What is the sum of both endpoints? An empty sequence contributes zero and a singleton counts twice."
+    ],
+    "triples": [
+      "Return the sum of all cubes.",
+      "Raise each value to the third power then total the results."
+    ]
+  },
+  "wording": {
+    "size": ["How many samples did I collect?", "Tell me the length of this batch."],
+    "total": ["Add my readings together.", "Give me the total across all records."],
+    "count_even": ["How many readings are even numbers?", "Count entries divisible by two."],
+    "high": ["Find my largest measurement or zero for no data.", "Return the maximum reading, defaulting to zero."],
+    "energy": ["Sum every reading squared.", "What is the sum of the squares of my measurements?"]
+  }
+}

@@ -1,0 +1,5 @@
+# Pair panel
+
+The ten test algorithms have two separately written requests each. The development set has three more algorithms. The wording panel intentionally overlaps training algorithms. Keep all three out of optimization. Unmentioned state is preserved. All inputs are signed i32 lists and i32 state. Byte tasks use only values 0–255. Return a scalar and the new state without changing the list.
+
+Accept only when all hidden results, state and input preservation agree. Three prior visible input/state pairs are reserved for bounded feedback. Generate disjoint seeded edge and random cases including length zero and 64. Screen canonical numerical program rows and opcode sequences independent of operands and require no train/dev/test overlap. Test prompts span scalar blocks, register binding, multiple blocks, calls, state and byte access. Some tasks compose trained operations. For example, gated energy combines a positive filter with a square helper. Fixed register conventions, loop skeletons, subexpressions and words can be shared. This is not a claim that the teacher has never encountered an algorithm.
