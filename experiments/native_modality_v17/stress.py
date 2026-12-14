@@ -23,7 +23,7 @@ def audit(root):
             outputs={row['id']:row for row in read(directory)}
             for rec in details[arm]:
                 verdict=rec['choices']['feedback']
-                if rec['split']!='test' or verdict['status']!='ok' or 'teacher' not in rec:continue
+                if rec['split']!='test' or verdict['status']!='ok' or 'free' not in outputs[rec['id']]:continue
                 idx=verdict['index']
                 row=outputs[rec['id']]
                 candidate=row['free'][idx]
@@ -47,6 +47,7 @@ def audit(root):
                 decisions.append(dict(arm=arm,id=rec['id'],candidate_index=idx,rows=candidate,
                     blocks=blocks(candidate),unseen_rows=independent,exact=candidate==ref,
                     extra_matches=checked,extra_total=4096,boundaries=bounds))
+    if not decisions:raise ValueError("no accepted numerical predictions to stress")
     return dict(post_hoc=True,scored=False,candidates=decisions)
 
 if __name__=='__main__':
