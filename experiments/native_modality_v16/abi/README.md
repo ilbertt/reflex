@@ -61,3 +61,15 @@ python3 experiments/native_modality_v16/abi/verify.py --sanitize --out /tmp/abi.
 ```
 
 [verify.py](verify.py) independently packs signed little-endian packets, checks ctypes decoding and tests guarded caller buffers, exact arithmetic edges, allocation identity, nested stateful calls, recursive factorial, branching, random insertion sorts, search, byte reversal, filtering and failure after partial writes. Python built-ins provide the main references. A separate [host-only C oracle](native.c) uses libc qsort, a scalar search and a wide summation. No reference function is linked into the deployed image. The default 325 seeded rounds cover every input length five times. The checks are finite evidence, with no claim of unbounded completeness.
+
+## Scheduler protocol
+
+Use the production ELF with Python 3.11+ and QEMU on the designated remote host.
+
+```sh
+python3 -m experiments.native_modality_v16.abi.schedule "$ELF" "$OUT"
+```
+
+[The scheduler check](schedule.py) issues fresh human requests from [the independent task file](demos.json), supplies a scalar admission answer per task and verifies both results against the original table. It tests default allocation followed by three policy requests on the same pair of long queues. The score for language interpretation compares the selected policy to the requested policy. The scheduler check separately compares actual completions to the selected weights. Each sample has 1,200 dispatches. Four samples per condition permit exact round counts for equal and 3-to-1 weighted policies. Jain's index measures raw completion share. It does not account for different per-job instruction counts. Batch throughput includes the serial request and response. These phases run paused and explicitly advance work, so other traffic cannot change the denominator.
+
+The responsiveness check times 20 read-only status exchanges while paused and 20 while both queues make progress. This is a serial round trip under emulation. It excludes drawing, inference and guest boot. Isolated cancellation and forced exhaustion then test work preservation, sibling progress, unchanged user records and recovery on the next invocation. The output directory receives schedule.json and the full bidirectional schedule.json.gz transcript. A failed assertion preserves the transcript for diagnosis.
