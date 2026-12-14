@@ -171,7 +171,7 @@ def materialize(decoder,z,op,sample=False):
 
 
 def rollout(decoder,ctx,sample):
-    prev = torch.tensor([[[29,0,0,0,0,0]]],device='cuda')
+    prev = torch.tensor([[[29,0,0,0,0,0]]],device=ctx[0].device)
     actions = []
     state = None
     for i in range(LIMIT+1):
@@ -181,10 +181,10 @@ def rollout(decoder,ctx,sample):
         if not row[0] or i==LIMIT:
             break
         actions.append(row)
-        prev = torch.tensor([[row]],device='cuda')
+        prev = torch.tensor([[row]],device=ctx[0].device)
     passes = i+1
     if actions and decoder.hierarchical:
-        plan = torch.tensor([actions+[STOP]],device='cuda')
+        plan = torch.tensor([actions+[STOP]],device=ctx[0].device)
         fills = choose(decoder.finish(ctx,plan),sample)[0].tolist()
         actions = [[fills[j],*a[1:]] for j,a in enumerate(actions)]
         passes += 1
@@ -209,7 +209,7 @@ def propose(decoder,ctx,anchor,seen):
     actions = anchor['actions']
     if not actions:
         return None
-    plan = torch.tensor([skeleton(actions,True)+[STOP]],device='cuda')
+    plan = torch.tensor([skeleton(actions,True)+[STOP]],device=ctx[0].device)
     _,z,_ = decoder.predict(ctx,shift(plan))
     fields = decoder.bindings(z,plan[...,0]).log_softmax(-1)[0].tolist()
     operations = decoder.finish(ctx,plan).log_softmax(-1)[0].tolist()
