@@ -6,12 +6,14 @@ import math
 import random
 import time
 from pathlib import Path
+from unittest.mock import patch
 
 import numpy as np
 import torch
 from torch.nn import functional as F
 import transformers
 from transformers import AutoModelForCausalLM,AutoTokenizer
+from transformers.generation import GenerationConfig
 from safetensors.torch import save_file,load_file
 from ...native_modality_v16.study.infer import MODELS,CONTRACT,SENSITIVE
 from ...native_modality_v16.native.atoms import EXAMPLES
@@ -151,7 +153,8 @@ def checkpoint(module,out):
 
 
 def synchronize():
-    torch.cuda.synchronize()
+    if torch.cuda.is_available():
+        torch.cuda.synchronize()
     return time.perf_counter()
 
 
@@ -220,10 +223,22 @@ def unpad(seq):
 
 
 @torch.no_grad()
-def native_predict(module,x,valid,items,scale,alternatives):
+def native_predict(module,x,valid,items,scale,alternatives,tok):
     """Free generation first, no reference rows in input or stop condition."""
-    began=synchronize();generated,steps=module.rollout(x,valid,scale,alternatives)
-    latency=synchronize()-began
+    head_calls=[]
+    def observe(*_):
+        head_calls.append(1)
+        raise AssertionError('unexpected text vocabulary projection')
+    hook=module.model.lm_head.register_forward_pre_hook(observe)
+    try:
+        with patch.object(tok,'decode',side_effect=AssertionError('unexpected decode')) as decode, \
+             patch.object(tok,'batch_decode',side_effect=AssertionError('unexpected batch decode')) as batch_decode, \
+             patch.object(module.model,'generate',side_effect=AssertionError('text generate')) as generate:
+            began=synchronize()
+            generated,steps=module.rollout(x,valid,scale,alternatives)
+            latency=synchronize()-began
+    finally:
+        hook.remove()
     out=[]
     for trajectory,item in zip(generated,items,strict=True):
         free,stopped=zip(*(unpad(c) for c in trajectory))
@@ -241,7 +256,8 @@ def native_predict(module,x,valid,items,scale,alternatives):
                     teacher_exact_including_stop=row_exact/supervised.sum().item(),
                     free_exact=sum(r['stopped'][0] and r['free'][0]==item['rows']
                                    for r,item in zip(out,items,strict=True)),
-                    lm_head_calls=0,text_decodes=0)
+                    lm_head_calls=len(head_calls),text_decodes=decode.call_count+batch_decode.call_count,
+                    generate_calls=generate.call_count)
 
 
 @torch.no_grad()
@@ -255,9 +271,10 @@ def text_predict(model,tok,items,alternatives):
             if k<=0:continue
             sample=len(texts[0])>0
             params=dict(temperature=0.8,top_k=4,top_p=1.) if sample else {}
-            gen=model.generate(input_ids=ids,attention_mask=valid.long(),do_sample=sample,
-                       num_return_sequences=k,max_new_tokens=220,use_cache=True,
-                       pad_token_id=tok.pad_token_id,num_beams=1,**params)
+            config=GenerationConfig(do_sample=sample,num_return_sequences=k,max_new_tokens=220,
+                       pad_token_id=tok.pad_token_id,num_beams=1,use_cache=True,
+                       eos_token_id=model.generation_config.eos_token_id or tok.eos_token_id,**params)
+            gen=model.generate(input_ids=ids,attention_mask=valid.long(),generation_config=config)
             for i,seq in enumerate(gen[:,ids.size(1):].tolist()):
                 text=tok.decode(seq,skip_special_tokens=True)
                 texts[i//k].append('' if SENSITIVE.search(text) else text)
@@ -299,8 +316,8 @@ def run(args):
     tic=synchronize()
     prompt_cache=cache(model,tok,prompt_ids(tok,train_set+evaluation))
     x,valid=pad([a for a,_ in prompt_cache])
-    scale=x[:len(train_set)][valid[:len(train_set)]].float().square().mean(-1).sqrt().median()
     n=len(train_set)
+    scale=x[:n][valid[:n]].float().square().mean(-1).sqrt().median()
     targets,supervised=labels(train_set)
     source=paired_source(model,tok,train_set) if set(args.arms)&{'distill','text'} else None
     base.update(cache_seconds=synchronize()-tic,scale=scale.item())
@@ -325,7 +342,7 @@ def run(args):
             metrics['adapter_sha256'],metrics['adapter_bytes']=checkpoint(selection,out)
         torch.manual_seed(args.seed+1)
         if numerical:
-            records,evals=native_predict(selection,x[n:],valid[n:],evaluation,scale,args.alternatives)
+            records,evals=native_predict(selection,x[n:],valid[n:],evaluation,scale,args.alternatives,tok)
             if arm=='distill':
                 # Entire ordinary inference is complete. Obtain privileged
                 # reference-solution features from the *unadapted* teacher.
