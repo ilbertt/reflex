@@ -57,7 +57,7 @@ void uart_put(char c){
     derive(V14/"snapshot.inc", out/"snapshot15.inc", [
         ("#define FORMAT 1", "#define FORMAT 3"),
         ("struct snapshot {", """extern void jobs_pack(int *);
-extern int jobs_check(const int *);
+extern int jobs_check(const int *,int);
 extern void jobs_unpack(const int *);
 extern void desk_pack(int *);
 extern int desk_check(const int *);
@@ -75,7 +75,7 @@ int v14_save(void){
         for(int i=0;i<512;i++)if(snap.desk[i]){rc=MALFORMED;break;}
     }
     if(!rc)rc=desk_check(snap.desk);
-    if(!rc)rc=jobs_check(snap.jobs);
+    if(!rc)rc=jobs_check(snap.jobs,snap.book.tables[0].version);
     if(!rc)rc=v14_unpack(&snap.book);
     if(!rc){desk_unpack(snap.desk);jobs_unpack(snap.jobs);}"""),
     ], '' if probe else '\n#include "storage/disk.inc"\n')
@@ -91,7 +91,7 @@ int storage16_action(int code,int argument);
     appendix = """
 #include <probe.inc>
 void jobs_pack(int *p){(void)p;}
-int jobs_check(const int *p){(void)p;return 0;}
+int jobs_check(const int *p,int version){(void)p;(void)version;return 0;}
 void jobs_unpack(const int *p){(void)p;}
 static void jobs_poll(void){}
 static void jobs_after(void){}

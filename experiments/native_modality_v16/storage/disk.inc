@@ -122,7 +122,7 @@ int storage16_trusted(int code,int phase){
     u64 start=ticks();
     int rc=prepare_snapshot16();
     if(!rc)rc=desk_check(snap.desk);
-    if(!rc)rc=jobs_check(snap.jobs);
+    if(!rc)rc=jobs_check(snap.jobs,snap.book.tables[0].version);
     cut16=phase;
     if(!rc&&store16_save(&snap,sizeof(snap)))rc=STALE;
     cut16=0;v14_drop();

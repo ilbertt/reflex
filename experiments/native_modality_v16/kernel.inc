@@ -26,7 +26,7 @@ static int example16(const struct worker16 *j,int *value){
     return r16_run(&j->p,xs,4,&state,4096,value,&used);
 }
 void jobs_pack(int *p){memcpy(p,&pool16,sizeof(pool16));}
-int jobs_check(const int *p){
+int jobs_check(const int *p,int table_version){
     struct pool16 q;memcpy(&q,p,sizeof(q));
     if((unsigned)q.paused>1||(unsigned)q.preference>2||(unsigned)q.phase>3)return MALFORMED;
     for(int i=0;i<2;i++){
@@ -36,6 +36,7 @@ int jobs_check(const int *p){
             if(memcmp(j,&zero,sizeof(zero)))return MALFORMED;
             continue;
         }
+        if(table_version<=0||j->revision!=table_version)return STALE;
         if(j->installed!=1||(unsigned)j->column>2||(unsigned)j->pending>100000||
            j->completed<1||j->revision<1||(unsigned)j->alarm>60000||
            (unsigned)j->status>9||(unsigned)j->fuel>4096)return MALFORMED;
@@ -143,7 +144,8 @@ static int jobs_command(char *s){
     if((q=after(s,"/admit "))){
         if(target16<0||!numbers(&q,v,1)||*q)return MALFORMED;
         int id=target16;target16=-1;
-        if(!t14_get(0)||t14_get(0)->version!=draft16.revision||pool16.jobs[id].pending)return STALE;
+        if(!t14_get(0)||t14_get(0)->version!=draft16.revision||
+           pool16.jobs[id].pending||pool16.jobs[id].alarm)return STALE;
         if(example16(&draft16,&draft16.answer)||draft16.answer!=v[0])return V10_CLARIFY;
         draft16.installed=1;draft16.state=pool16.jobs[id].state;
         if(work16(&draft16,0))return V10_CLARIFY;
