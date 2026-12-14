@@ -1,0 +1,1027 @@
+{
+  "categorical-19": {
+    "fields": {
+      "action": [
+        934,
+        1526
+      ],
+      "call_target": [
+        10,
+        22
+      ],
+      "carried_argument": [
+        263,
+        352
+      ],
+      "computation": [
+        370,
+        616
+      ],
+      "condition": [
+        32,
+        40
+      ],
+      "definition": [
+        737,
+        737
+      ],
+      "dependencies": [
+        521,
+        746
+      ],
+      "destination": [
+        103,
+        140
+      ],
+      "exact_graph": [
+        0,
+        48
+      ],
+      "joint_producer": [
+        511,
+        963
+      ],
+      "op": [
+        1142,
+        1526
+      ],
+      "ordinary_use": [
+        443,
+        611
+      ],
+      "producer": [
+        706,
+        963
+      ]
+    },
+    "permutation": {
+      "also_solved": 0,
+      "changed_handles": 48,
+      "first_solved": 0,
+      "same_behavior": 0,
+      "unchanged_lowerability": 4,
+      "valid_pairs": 2
+    },
+    "unseen_control_flow": {
+      "attempts": 64,
+      "layout_or_literals": 17,
+      "operator_variant": 22,
+      "target_flow": 0,
+      "training_duplicate": 2,
+      "training_flow": 59,
+      "unseen_dependency_structure": 18,
+      "valid": 59
+    }
+  },
+  "combined-19": {
+    "fields": {
+      "action": [
+        997,
+        1526
+      ],
+      "call_target": [
+        12,
+        22
+      ],
+      "carried_argument": [
+        267,
+        352
+      ],
+      "computation": [
+        375,
+        616
+      ],
+      "condition": [
+        36,
+        40
+      ],
+      "definition": [
+        737,
+        737
+      ],
+      "dependencies": [
+        560,
+        746
+      ],
+      "destination": [
+        110,
+        140
+      ],
+      "exact_graph": [
+        1,
+        48
+      ],
+      "joint_producer": [
+        561,
+        963
+      ],
+      "op": [
+        1160,
+        1526
+      ],
+      "ordinary_use": [
+        480,
+        611
+      ],
+      "producer": [
+        747,
+        963
+      ]
+    },
+    "permutation": {
+      "also_solved": 1,
+      "changed_handles": 48,
+      "first_solved": 1,
+      "same_behavior": 44,
+      "unchanged_lowerability": 48,
+      "valid_pairs": 44
+    },
+    "unseen_control_flow": {
+      "attempts": 64,
+      "layout_or_literals": 16,
+      "operator_variant": 23,
+      "target_flow": 0,
+      "training_duplicate": 2,
+      "training_flow": 56,
+      "unseen_dependency_structure": 15,
+      "valid": 56
+    }
+  },
+  "combined-29": {
+    "fields": {
+      "action": [
+        985,
+        1526
+      ],
+      "call_target": [
+        14,
+        22
+      ],
+      "carried_argument": [
+        265,
+        352
+      ],
+      "computation": [
+        377,
+        616
+      ],
+      "condition": [
+        37,
+        40
+      ],
+      "definition": [
+        737,
+        737
+      ],
+      "dependencies": [
+        551,
+        746
+      ],
+      "destination": [
+        106,
+        140
+      ],
+      "exact_graph": [
+        1,
+        48
+      ],
+      "joint_producer": [
+        521,
+        963
+      ],
+      "op": [
+        1129,
+        1526
+      ],
+      "ordinary_use": [
+        467,
+        611
+      ],
+      "producer": [
+        732,
+        963
+      ]
+    },
+    "permutation": {
+      "also_solved": 1,
+      "changed_handles": 48,
+      "first_solved": 1,
+      "same_behavior": 44,
+      "unchanged_lowerability": 48,
+      "valid_pairs": 44
+    },
+    "unseen_control_flow": {
+      "attempts": 64,
+      "layout_or_literals": 24,
+      "operator_variant": 8,
+      "target_flow": 0,
+      "training_flow": 55,
+      "unseen_dependency_structure": 24,
+      "valid": 56
+    }
+  },
+  "combined-39": {
+    "fields": {
+      "action": [
+        1007,
+        1526
+      ],
+      "call_target": [
+        14,
+        22
+      ],
+      "carried_argument": [
+        288,
+        352
+      ],
+      "computation": [
+        365,
+        616
+      ],
+      "condition": [
+        40,
+        40
+      ],
+      "definition": [
+        737,
+        737
+      ],
+      "dependencies": [
+        579,
+        746
+      ],
+      "destination": [
+        103,
+        140
+      ],
+      "exact_graph": [
+        1,
+        48
+      ],
+      "joint_producer": [
+        546,
+        963
+      ],
+      "op": [
+        1136,
+        1526
+      ],
+      "ordinary_use": [
+        474,
+        611
+      ],
+      "producer": [
+        762,
+        963
+      ]
+    },
+    "permutation": {
+      "also_solved": 1,
+      "changed_handles": 48,
+      "first_solved": 1,
+      "same_behavior": 48,
+      "unchanged_lowerability": 48,
+      "valid_pairs": 48
+    },
+    "unseen_control_flow": {
+      "attempts": 64,
+      "layout_or_literals": 40,
+      "operator_variant": 7,
+      "target_flow": 0,
+      "training_flow": 60,
+      "unseen_dependency_structure": 13,
+      "valid": 60
+    }
+  },
+  "effect-19": {
+    "fields": {
+      "action": [
+        968,
+        1526
+      ],
+      "call_target": [
+        14,
+        22
+      ],
+      "carried_argument": [
+        242,
+        352
+      ],
+      "computation": [
+        369,
+        616
+      ],
+      "condition": [
+        37,
+        40
+      ],
+      "definition": [
+        737,
+        737
+      ],
+      "dependencies": [
+        534,
+        746
+      ],
+      "destination": [
+        104,
+        140
+      ],
+      "exact_graph": [
+        0,
+        48
+      ],
+      "joint_producer": [
+        527,
+        963
+      ],
+      "op": [
+        1137,
+        1526
+      ],
+      "ordinary_use": [
+        478,
+        611
+      ],
+      "producer": [
+        720,
+        963
+      ]
+    },
+    "permutation": {
+      "also_solved": 0,
+      "changed_handles": 48,
+      "first_solved": 0,
+      "same_behavior": 46,
+      "unchanged_lowerability": 48,
+      "valid_pairs": 46
+    },
+    "unseen_control_flow": {
+      "attempts": 64,
+      "layout_or_literals": 18,
+      "operator_variant": 28,
+      "target_flow": 0,
+      "training_flow": 60,
+      "unseen_dependency_structure": 15,
+      "valid": 61
+    }
+  },
+  "layout-19": {
+    "fields": {
+      "action": [
+        1003,
+        1526
+      ],
+      "call_target": [
+        13,
+        22
+      ],
+      "carried_argument": [
+        275,
+        352
+      ],
+      "computation": [
+        384,
+        616
+      ],
+      "condition": [
+        40,
+        40
+      ],
+      "definition": [
+        737,
+        737
+      ],
+      "dependencies": [
+        576,
+        746
+      ],
+      "destination": [
+        110,
+        140
+      ],
+      "exact_graph": [
+        0,
+        48
+      ],
+      "joint_producer": [
+        587,
+        963
+      ],
+      "op": [
+        1165,
+        1526
+      ],
+      "ordinary_use": [
+        481,
+        611
+      ],
+      "producer": [
+        756,
+        963
+      ]
+    },
+    "permutation": {
+      "also_solved": 0,
+      "changed_handles": 48,
+      "first_solved": 0,
+      "same_behavior": 43,
+      "unchanged_lowerability": 48,
+      "valid_pairs": 43
+    },
+    "unseen_control_flow": {
+      "attempts": 64,
+      "layout_or_literals": 4,
+      "operator_variant": 28,
+      "target_flow": 0,
+      "training_duplicate": 1,
+      "training_flow": 51,
+      "unseen_dependency_structure": 19,
+      "valid": 52
+    }
+  },
+  "pointer-19": {
+    "fields": {
+      "action": [
+        959,
+        1526
+      ],
+      "call_target": [
+        11,
+        22
+      ],
+      "carried_argument": [
+        247,
+        352
+      ],
+      "computation": [
+        360,
+        616
+      ],
+      "condition": [
+        40,
+        40
+      ],
+      "definition": [
+        737,
+        737
+      ],
+      "dependencies": [
+        539,
+        746
+      ],
+      "destination": [
+        104,
+        140
+      ],
+      "exact_graph": [
+        2,
+        48
+      ],
+      "joint_producer": [
+        532,
+        963
+      ],
+      "op": [
+        1140,
+        1526
+      ],
+      "ordinary_use": [
+        474,
+        611
+      ],
+      "producer": [
+        721,
+        963
+      ]
+    },
+    "permutation": {
+      "also_solved": 2,
+      "changed_handles": 48,
+      "first_solved": 2,
+      "same_behavior": 43,
+      "unchanged_lowerability": 48,
+      "valid_pairs": 43
+    },
+    "unseen_control_flow": {
+      "attempts": 64,
+      "layout_or_literals": 16,
+      "operator_variant": 24,
+      "target_flow": 0,
+      "training_duplicate": 2,
+      "training_flow": 50,
+      "unseen_dependency_structure": 10,
+      "valid": 52
+    }
+  },
+  "pointer-29": {
+    "fields": {
+      "action": [
+        978,
+        1526
+      ],
+      "call_target": [
+        14,
+        22
+      ],
+      "carried_argument": [
+        263,
+        352
+      ],
+      "computation": [
+        379,
+        616
+      ],
+      "condition": [
+        34,
+        40
+      ],
+      "definition": [
+        737,
+        737
+      ],
+      "dependencies": [
+        547,
+        746
+      ],
+      "destination": [
+        88,
+        140
+      ],
+      "exact_graph": [
+        1,
+        48
+      ],
+      "joint_producer": [
+        527,
+        963
+      ],
+      "op": [
+        1154,
+        1526
+      ],
+      "ordinary_use": [
+        470,
+        611
+      ],
+      "producer": [
+        733,
+        963
+      ]
+    },
+    "permutation": {
+      "also_solved": 1,
+      "changed_handles": 48,
+      "first_solved": 1,
+      "same_behavior": 41,
+      "unchanged_lowerability": 48,
+      "valid_pairs": 41
+    },
+    "unseen_control_flow": {
+      "attempts": 64,
+      "layout_or_literals": 26,
+      "operator_variant": 7,
+      "target_flow": 0,
+      "training_duplicate": 1,
+      "training_flow": 55,
+      "unseen_dependency_structure": 21,
+      "valid": 55
+    }
+  },
+  "pointer-39": {
+    "fields": {
+      "action": [
+        994,
+        1526
+      ],
+      "call_target": [
+        14,
+        22
+      ],
+      "carried_argument": [
+        277,
+        352
+      ],
+      "computation": [
+        368,
+        616
+      ],
+      "condition": [
+        40,
+        40
+      ],
+      "definition": [
+        737,
+        737
+      ],
+      "dependencies": [
+        585,
+        746
+      ],
+      "destination": [
+        96,
+        140
+      ],
+      "exact_graph": [
+        0,
+        48
+      ],
+      "joint_producer": [
+        548,
+        963
+      ],
+      "op": [
+        1144,
+        1526
+      ],
+      "ordinary_use": [
+        504,
+        611
+      ],
+      "producer": [
+        781,
+        963
+      ]
+    },
+    "permutation": {
+      "also_solved": 1,
+      "changed_handles": 48,
+      "first_solved": 1,
+      "same_behavior": 47,
+      "unchanged_lowerability": 48,
+      "valid_pairs": 47
+    },
+    "unseen_control_flow": {
+      "attempts": 64,
+      "layout_or_literals": 7,
+      "operator_variant": 32,
+      "target_flow": 0,
+      "training_flow": 64,
+      "unseen_dependency_structure": 25,
+      "valid": 64
+    }
+  },
+  "reduced-19": {
+    "fields": {
+      "action": [
+        968,
+        1526
+      ],
+      "call_target": [
+        13,
+        22
+      ],
+      "carried_argument": [
+        273,
+        352
+      ],
+      "computation": [
+        359,
+        616
+      ],
+      "condition": [
+        36,
+        40
+      ],
+      "definition": [
+        737,
+        737
+      ],
+      "dependencies": [
+        554,
+        746
+      ],
+      "destination": [
+        92,
+        140
+      ],
+      "exact_graph": [
+        0,
+        48
+      ],
+      "joint_producer": [
+        541,
+        963
+      ],
+      "op": [
+        1149,
+        1526
+      ],
+      "ordinary_use": [
+        464,
+        611
+      ],
+      "producer": [
+        737,
+        963
+      ]
+    },
+    "permutation": {
+      "also_solved": 0,
+      "changed_handles": 48,
+      "first_solved": 0,
+      "same_behavior": 48,
+      "unchanged_lowerability": 48,
+      "valid_pairs": 48
+    },
+    "unseen_control_flow": {
+      "attempts": 64,
+      "layout_or_literals": 38,
+      "operator_variant": 2,
+      "target_flow": 0,
+      "training_flow": 61,
+      "unseen_dependency_structure": 21,
+      "valid": 61
+    }
+  },
+  "scratch-19": {
+    "fields": {
+      "action": [
+        975,
+        1526
+      ],
+      "call_target": [
+        14,
+        22
+      ],
+      "carried_argument": [
+        286,
+        352
+      ],
+      "computation": [
+        345,
+        616
+      ],
+      "condition": [
+        36,
+        40
+      ],
+      "definition": [
+        737,
+        737
+      ],
+      "dependencies": [
+        570,
+        746
+      ],
+      "destination": [
+        101,
+        140
+      ],
+      "exact_graph": [
+        0,
+        48
+      ],
+      "joint_producer": [
+        550,
+        963
+      ],
+      "op": [
+        1111,
+        1526
+      ],
+      "ordinary_use": [
+        469,
+        611
+      ],
+      "producer": [
+        755,
+        963
+      ]
+    },
+    "permutation": {
+      "also_solved": 0,
+      "changed_handles": 48,
+      "first_solved": 0,
+      "same_behavior": 40,
+      "unchanged_lowerability": 48,
+      "valid_pairs": 40
+    },
+    "unseen_control_flow": {
+      "attempts": 64,
+      "layout_or_literals": 11,
+      "operator_variant": 32,
+      "target_flow": 0,
+      "training_flow": 58,
+      "unseen_dependency_structure": 15,
+      "valid": 58
+    }
+  },
+  "scratch-29": {
+    "fields": {
+      "action": [
+        971,
+        1526
+      ],
+      "call_target": [
+        14,
+        22
+      ],
+      "carried_argument": [
+        286,
+        352
+      ],
+      "computation": [
+        339,
+        616
+      ],
+      "condition": [
+        37,
+        40
+      ],
+      "definition": [
+        737,
+        737
+      ],
+      "dependencies": [
+        584,
+        746
+      ],
+      "destination": [
+        95,
+        140
+      ],
+      "exact_graph": [
+        0,
+        48
+      ],
+      "joint_producer": [
+        539,
+        963
+      ],
+      "op": [
+        1132,
+        1526
+      ],
+      "ordinary_use": [
+        487,
+        611
+      ],
+      "producer": [
+        773,
+        963
+      ]
+    },
+    "permutation": {
+      "also_solved": 0,
+      "changed_handles": 48,
+      "first_solved": 0,
+      "same_behavior": 26,
+      "unchanged_lowerability": 48,
+      "valid_pairs": 26
+    },
+    "unseen_control_flow": {
+      "attempts": 64,
+      "layout_or_literals": 12,
+      "operator_variant": 12,
+      "target_flow": 0,
+      "training_flow": 46,
+      "unseen_dependency_structure": 22,
+      "valid": 46
+    }
+  },
+  "scratch-39": {
+    "fields": {
+      "action": [
+        958,
+        1526
+      ],
+      "call_target": [
+        12,
+        22
+      ],
+      "carried_argument": [
+        283,
+        352
+      ],
+      "computation": [
+        346,
+        616
+      ],
+      "condition": [
+        38,
+        40
+      ],
+      "definition": [
+        737,
+        737
+      ],
+      "dependencies": [
+        557,
+        746
+      ],
+      "destination": [
+        95,
+        140
+      ],
+      "exact_graph": [
+        1,
+        48
+      ],
+      "joint_producer": [
+        526,
+        963
+      ],
+      "op": [
+        1105,
+        1526
+      ],
+      "ordinary_use": [
+        462,
+        611
+      ],
+      "producer": [
+        745,
+        963
+      ]
+    },
+    "permutation": {
+      "also_solved": 1,
+      "changed_handles": 48,
+      "first_solved": 1,
+      "same_behavior": 40,
+      "unchanged_lowerability": 48,
+      "valid_pairs": 40
+    },
+    "unseen_control_flow": {
+      "attempts": 64,
+      "layout_or_literals": 9,
+      "operator_variant": 17,
+      "target_flow": 0,
+      "training_flow": 57,
+      "unseen_dependency_structure": 31,
+      "valid": 57
+    }
+  },
+  "v18-19": {
+    "fields": {
+      "action": [
+        826,
+        1526
+      ],
+      "call_target": [
+        10,
+        22
+      ],
+      "carried_argument": [
+        210,
+        352
+      ],
+      "computation": [
+        366,
+        616
+      ],
+      "condition": [
+        24,
+        40
+      ],
+      "definition": [
+        485,
+        737
+      ],
+      "dependencies": [
+        407,
+        746
+      ],
+      "destination": [
+        90,
+        140
+      ],
+      "exact_graph": [
+        0,
+        48
+      ],
+      "joint_producer": [
+        406,
+        963
+      ],
+      "op": [
+        1108,
+        1526
+      ],
+      "ordinary_use": [
+        350,
+        611
+      ],
+      "producer": [
+        560,
+        963
+      ]
+    },
+    "permutation": {
+      "also_solved": 0,
+      "changed_handles": 0,
+      "first_solved": 0,
+      "unchanged_lowerability": 0
+    },
+    "unseen_control_flow": {
+      "attempts": 64,
+      "operator_variant": 17,
+      "target_flow": 0,
+      "training_duplicate": 18,
+      "training_flow": 50,
+      "unseen_dependency_structure": 15,
+      "valid": 50
+    }
+  }
+}

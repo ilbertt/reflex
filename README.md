@@ -2,9 +2,9 @@
 
 Reflex is an experimental neural computing environment for x86-64 emulation. A person describes a computation. A model in the guest emits numerical instructions, the runtime checks them, and the user confirms an example before installation. Saved programs can process new records after a reboot without running the model again.
 
-**Develop on `main`.** [v18 findings](experiments/native_modality_v18/REPORT.md) · [Evidence and boot media](https://github.com/ilbertt/reflex/releases/tag/native-modality-v18.1-evidence) · [Recorded control](https://github.com/ilbertt/reflex/releases/download/native-modality-v18.1-evidence/seen.mp4) · [Historical tags](docs/milestones.md) · [Roadmap](PRODUCT_ROADMAP.md)
+**Develop on `main`.** [v19 findings](experiments/native_modality_v19/REPORT.md) · [Evidence and boot media](https://github.com/ilbertt/reflex/releases/tag/native-modality-v19-evidence) · [Recorded control](https://github.com/ilbertt/reflex/releases/download/native-modality-v19-evidence/size.mp4) · [Historical tags](docs/milestones.md) · [Roadmap](PRODUCT_ROADMAP.md)
 
-![A restored positive-sum worker returns 13 after a new input](experiments/native_modality_v18/results/seen.png)
+![A restored editable worker reports nine records after new input](experiments/native_modality_v19/results/restored.png)
 
 ## Boot a workspace
 
@@ -14,11 +14,11 @@ Use Python 3.11+, curl and graphical QEMU x86-64 on an emulation host. Give the 
 git clone --branch main https://github.com/ilbertt/reflex.git
 cd reflex
 git config core.hooksPath .githooks
-python3 -m experiments.native_modality_v18.assets restore .runs/v18
-python3 -m reflex.workspace .runs/v18/reflex-v18.elf .runs/v18/mine.raw --new
+python3 -m experiments.native_modality_v19.assets restore .runs/v19
+python3 -m reflex.workspace .runs/v19/reflex-v19.elf .runs/v19/mine.raw --new
 ```
 
-[Try the two-program dialogue](experiments/native_modality_v18/README.md). The new `/graph` command constructs a typed graph inside the guest. The earlier `/program` command still produces numerical instructions. Use `/persist` to save. Omit `--new` to restart. The guest runs disconnected.
+[Try the editable worker](experiments/native_modality_v19/README.md). The guest constructs a graph with `/new19`, stages a change with `/change19` and inspects a saved graph with `/object 0`. Use `/persist` to commit and omit `--new` to restart. The guest runs disconnected.
 
 ## How it works
 
@@ -30,14 +30,13 @@ python3 -m reflex.workspace .runs/v18/reflex-v18.elf .runs/v18/mine.raw --new
 | [Persistent jobs](experiments/native_modality_v16/kernel.inc) and [disk](experiments/native_modality_v18/REPORT.md#systems) | Two cooperative workers, priorities, events, cancellation, and three slots retaining two committed generations during updates. |
 | [Guest decoder](experiments/native_modality_v17/guest/README.md) | A compact, independently trained model emits R16 rows and a stop signal directly from a human request. |
 | [Pretrained transfer research](experiments/native_modality_v17/train/README.md) | Separate host experiments compare numerical decoders, transformer adaptation, distillation and offline textual diagnostics. |
-
-| [Symbolic programming](experiments/native_modality_v18/GRAPH.md) | Typed values, block parameters, callable functions, graph edits and checked lowering. The [resident subset](experiments/native_modality_v18/guest/README.md) handles single-function graphs. |
+| [Symbolic programming](experiments/native_modality_v18/GRAPH.md) | Typed values, block parameters, callable functions, graph edits and checked lowering. The [resident subset](experiments/native_modality_v19/guest/README.md) supports calls, scoped producer pointers and editable graph persistence. |
 
 ## What remains unreliable
 
-* **Unfamiliar programs.** Free symbolic generation solved 0/16 fresh requests. The sequential model solved one. The guest control uses familiar prompts. Both new requests failed. One admission example cannot prove intent.
+* **Unfamiliar programs.** The preselected model solved 0/16 requests with unfamiliar control flow. None of six fresh guest requests passed. The working example uses training prompts. Three checks cannot prove a program correct.
 * **Persistence.** The third slot protects retained generations across the tested failures. The spontaneous v17 I/O trigger is unknown. Keep independent backups. Do not mount upgraded data for writing with older guests.
-* **Hardware.** Protected synthetic controllers passed four held-out configurations of a shared protocol. Boot, protection, input and disk drivers remain trusted. Physical deployment is deferred.
+* **Hardware.** Earlier synthetic controllers failed on two new protocols. Boot, protection, input and disk drivers remain trusted. Physical deployment is deferred.
 
 ## Development and research
 

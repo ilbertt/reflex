@@ -1,23 +1,11 @@
-# Reflex after v18
+# Reflex after v19
 
-Work under emulation only. Keep the HP EliteDesk and its installed system unchanged.
+## Next test · can an execution-guided search build new control flow?
 
-## Next milestone · general-purpose native programming
+The [v19 evidence](experiments/native_modality_v19/REPORT.md) narrows the problem. The combined model improved teacher-forced operand binding, yet all 56 valid candidates on unfamiliar control-flow requests reused a training shape. Free generation, learned repairs, deterministic edits and both text controls scored zero on those 16 requests. The training corpus had 180 dependency graphs but just five control-flow shapes.
 
-The [v18 study](experiments/native_modality_v18/REPORT.md) preserved stock text while free symbolic generation solved 0/16 requests. The sequential model's one success changed one comparison. Simply increasing model size did not resolve dependency errors.
+1. **Measure reachability first.** Give the same typed block and region edits to bounded model-free and neural search. Demonstrate that the edit space can construct the targets from incomplete programs without oracle subgraphs. Include entirely withheld nesting, join and state-update families.
+2. **Learn to choose whole regions.** Use observed transitions, counterexamples and multiple equivalent implementations. Train on real failures that require a missing branch, block or dependency. Compare with scratch and retrieval under the same time and execution limits. Report abstentions and wrong installations.
+3. **Keep the product gate independent.** Require six fresh requests, successful graph modification after reboot and correct new inputs with inference off. Preserve all v18.1 and v19 checkpoint, isolation, arithmetic and compatibility tests.
 
-1. Teach typed producers and control flow using equivalent layouts, block outcomes and verified repair trajectories. Test on unseen loop structures, compositions, signed extremes and competing counterexamples. Match wall time and public feedback against deterministic search.
-2. Acquire controllers for unfamiliar simulated protocols with changed event orders and recovery sequences. Verify effects before adding an emulated device.
-3. Generate concurrent applications with independently revocable state and message capabilities. Persist graphs for local edits and preserve unrelated jobs.
-4. Isolate network imports and emulated direct device access. Test malformed data, quotas and revocation.
-5. Learn scheduling and storage policies under hard safety constraints. Measure responsiveness, fairness and damage from wrong decisions.
-6. Gate integration on failure injection, integrity checks, clean builds and cold recovery. Collect ATA operation details on any recurrence. Physical deployment remains deferred.
-
-## Operating substrate
-
-* **Applications and concurrent work.** Move from two workers over one table to isolated typed records, independently revocable capabilities, bounded messages, fair scheduling by measured instruction cost, and debuggable user policies.
-* **Memory and storage.** Preserve fuel limits, staged state, version pins and generation fallback. Test incremental updates, migration, power loss, backup and recovery before autosave. Keep the incompatible-size guard.
-* **Graphics.** Show the generated operation, input type, state effects, unresolved assumptions and example corrections in the workspace. Make commit status, rollback and running work visible.
-* **Device controllers.** Retain trusted boot, hardware isolation, descriptor validation and resource enforcement. Start with new simulated transaction orders and unseen error responses. Require actual data transfer before testing a user-authorized emulated peripheral. Keep unrestricted ports, DMA and firmware inaccessible.
-* **Networking.** Begin with isolated, user-approved read-only import. Test malformed streams, quotas, disconnects, capability revocation and no unintended outbound traffic.
-* **Reliability.** Require a clean build, archived-output rescore, fresh GPU replication when funded, fresh disconnected guest execution, isolation and failure injection. Publish exact exclusions with every receipt.
+Keep autonomous device control secondary until it handles an unseen protocol transition. Continue in emulation and leave physical hardware and Omarchy untouched. [Historical milestones](docs/milestones.md) remain reproducible from their original tags.

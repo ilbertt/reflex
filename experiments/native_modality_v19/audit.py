@@ -37,13 +37,18 @@ def check_archive(archive):
     print(archive.name,len(members),digest(archive))
 
 
-def check_fresh(saved, fresh, arm='combined-19'):
+def check_fresh(saved, fresh, arm='combined-19', retrained=False):
     # No timing or stochastic proposals are considered evidence of greedy agreement.
     path=Path(arm)/'predictions.json'
     a,b=(read(folder/path) for folder in (saved,fresh))
     assert len(a)==len(b)==56
-    assert digest(saved/arm/'adapter.safetensors')==digest(fresh/arm/'adapter.safetensors') \
-        if (fresh/arm/'adapter.safetensors').exists() else (saved/arm/'adapter.safetensors').is_file()
+    before=digest(saved/arm/'adapter.safetensors')
+    meta=read(fresh/arm/'metrics.json')
+    assert meta['steps']==(400 if retrained else 0)
+    if retrained:
+        assert digest(fresh/arm/'adapter.safetensors')==meta['adapter_sha256']
+    else:
+        assert meta['reloaded'] and before==meta['adapter_sha256']
     def signature(r):
         return r['stopped'],r['actions']
     exact,greedy,delta=0,0,[]
@@ -55,7 +60,8 @@ def check_fresh(saved, fresh, arm='combined-19'):
         greedy += u[0]==v[0]
         exact += u==v
     return dict(records=len(a),greedy=greedy,all_candidates=exact,changed=delta,
-                sha256=digest(saved/arm/'adapter.safetensors'))
+                sha256=before,repeat_sha256=meta['adapter_sha256'],
+                steps=meta['steps'],same_adapter=before==meta['adapter_sha256'])
 
 
 if __name__=='__main__':
