@@ -1,0 +1,14 @@
+{
+  "domain":"cooperative cash drawer",
+  "types":[2,2,4],
+  "labels":["received cents","paid cents","cleared flag"],
+  "rows":[[860,55,1],[260,190,0],[90,115,2]],
+  "edit":[1,310,175,0],
+  "append":[465,80,1],
+  "post_boot":[180,35,0],
+  "reports":[
+    {"request":"Show live history of the running total of X minus Y across all rows.","plan":[1,0,0,1,0],"initial":850,"after_edit":915,"after_append":1300,"post_boot":1445},
+    {"request":"Total X plus Y for marked entries only. Show a live bar chart.","plan":[0,0,0,1,1],"initial":1120,"after_edit":1120,"after_append":1665,"post_boot":1665}
+  ],
+  "change":{"report":1,"request":"Show a live number. Sum X plus Y for unmarked entries only.","plan":[0,0,0,1,2],"after_edit":485,"after_append":485,"post_boot":700}
+}

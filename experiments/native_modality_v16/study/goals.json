@@ -1,0 +1,10 @@
+[
+  {"id":"credits","prompts":["Total only the positive entries in xs, counting repeats.","My ledger mixes credits with negative charges. How many cents came in, with no deductions?"]},
+  {"id":"frost","prompts":["Count how many values in xs are negative.","How many readings fell strictly below freezing? Temperatures are in Celsius."]},
+  {"id":"energy","prompts":["Sum the squares of all values in xs.","Measure signal energy by multiplying each sample by itself and adding those products."]},
+  {"id":"floor","prompts":["Return the minimum entry or zero for an empty list.","Find our lowest recorded altitude, using 0 when there are no observations."]},
+  {"id":"inversions","prompts":["Count the pairs of positions i < j where xs[i] > xs[j].","How many entries are out of order? Count every pair where a larger number appears before a smaller one. Ties do not count."]},
+  {"id":"lines","prompts":["Count occurrences of byte 10 in xs, a sequence of unsigned bytes.","How many line feed characters (ASCII LF, decimal 10) are in this raw byte buffer? Do not count carriage returns."]},
+  {"id":"upper_middle","prompts":["For nonempty xs, return sorted(xs)[len(xs)//2]. Return zero when empty.","Find the middle reading in ascending order. For an even length take the higher of the two center readings. Use zero if there are no readings."]},
+  {"id":"wallet","prompts":["Add all values in xs to state. Return the resulting balance and retain it as the new state.","Apply this batch of signed cent adjustments to my saved balance. Show the final amount and save it for next time."]}
+]
