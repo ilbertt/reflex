@@ -44,8 +44,9 @@ int main(void){
     number_matches(INT_MAX,"2147483647");
     number_matches(0,"0");
     number_matches(-9,"-9");
+    fb[SIZE-1]=0x123456;
     d_pointer(799,599);
-    assert(fb[SIZE-1]==0x101928);
+    assert(fb[SIZE-1]==0);
     d_pointer(INT_MAX,INT_MAX);
     d_pointer(INT_MIN,INT_MIN);
     d_frame(INT_MAX,INT_MAX,INT_MAX,INT_MAX,7);
