@@ -24,3 +24,18 @@ python3 -m experiments.native_modality_v16.storage.crash /path/to/reflex-v16.elf
 The driver acquires three leaves in the production guest. It tests an edit that adds and changes records and replaces a report while switching its dependency from subtraction to multiplication. It kills QEMU before persistence at four edit boundaries and during a checkpoint after invalidation, halfway through payload I/O, after the body flush, after publication and after the final flush. The fourth phase admits either intact generation because the acknowledged write may have reached stable media before flush. Every reboot checks results, underlying records, leaf behavior, pins and zero report inference. The rollback tests cover a lost staged rollback, explicit reread and committed rollback. Additional tests damage the newest body, then both bodies.
 
 The harness copies previously committed virtual media to isolate each scenario. It does not import host-serialized state. Traces and the raw disks stay outside Git. Killing a QEMU process does not remove power from the host or model all device cache failures. Physical durability remains untested.
+
+## Media format and lower-level verification
+
+Two slots start at LBAs 1 and 130. Each uses one 512-byte header followed by at most 128 body sectors. The header starts with five little-endian 32-bit words. They encode magic 0x36584652, slot number, payload bytes, positive generation and payload CRC32. The last header word contains CRC32 over the first 508 bytes. Body integrity covers exactly the declared payload length, with zero padding to a sector boundary. Both checks use the reflected IEEE polynomial. This build requires a fixed 57,416-byte payload. New formats require a new volume. Capacity reserved for the slots is 132,096 bytes. The rest of the 4 MiB medium beyond the initial marker and slots is unused.
+
+Loading scans both slots for a valid header and body, picks the newest valid generation or its predecessor and rereads the chosen body into trusted staging memory before semantic checks. Equal positive generations are ambiguous and fail closed. Saving targets only the older or invalid slot. The guest flushes an invalid header, fills and flushes the body, publishes the new header then flushes again. It refuses to wrap generation 2,147,483,647. One committed generation survives interruption of the other under the tested barrier assumptions. A failed publication or final flush can have an ambiguous outcome. Reboot and inspect before submitting another change.
+
+For a separate in-memory block device test on Boat, use
+
+```sh
+cc -std=c11 -O2 -Wall -Wextra -Werror -fsanitize=undefined -fno-sanitize-recover=all experiments/native_modality_v16/storage/store_test.c -o /tmp/store16
+/tmp/store16
+```
+
+With a three-sector body, this checks every surviving prefix at each of five writes, all three flush failures and eight read failures. It checks both retention and loss of volatile writes. A 65,536-byte body covers maximum capacity separately. The test injects deterministic torn prefixes rather than all possible bit corruption patterns.
