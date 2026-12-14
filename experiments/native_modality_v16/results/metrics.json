@@ -1,0 +1,2566 @@
+{
+  "abi": {
+    "cases": 3019,
+    "charged_rows": 2481574,
+    "rounds": 325,
+    "seed": 160073,
+    "statuses": {
+      "0": 2265,
+      "1": 348,
+      "2": 3,
+      "3": 11,
+      "4": 9,
+      "5": 325,
+      "6": 37,
+      "7": 3,
+      "8": 1,
+      "9": 17
+    },
+    "tests": {
+      "allocate": 3,
+      "arithmetic": 343,
+      "atomic_budget": 320,
+      "atomic_fault": 6,
+      "bad_register": 325,
+      "budget_exact": 1,
+      "byte_range": 4,
+      "byte_reverse": 325,
+      "call_reference": 1,
+      "depth": 1,
+      "fallthrough": 1,
+      "filtered_sum": 325,
+      "fuel_loop": 4,
+      "fuel_range": 4,
+      "largest_program": 1,
+      "nested_sort": 325,
+      "nested_state": 650,
+      "recursive": 15,
+      "search": 325,
+      "shape": 18,
+      "string": 1,
+      "typed_fault": 20,
+      "zeroed_reallocation": 1
+    }
+  },
+  "context": {
+    "checks": [
+      "both applications installed",
+      "draft excluded from snapshot",
+      "wrong example consumed only the draft",
+      "table edit queued both applications",
+      "original programs handled edit",
+      "no pending work masks stale data",
+      "old revision cannot publish",
+      "queued work blocks replacement",
+      "alarm blocks replacement",
+      "cancellation clears timer",
+      "timer checkpoint restored",
+      "one isolated timer delivery",
+      "timer delivery required no inference",
+      "replacement active and isolated",
+      "unrelated data unchanged",
+      "send delivers the scalar to the receiver",
+      "busy receiver rejects second send",
+      "pending message recoverable",
+      "receiver ran exactly once",
+      "restored queue ran without inference",
+      "rejected column out of range",
+      "rejected queue above cap",
+      "rejected revision pin",
+      "rejected stored example",
+      "rejected invalid decision",
+      "rejected timer above cap",
+      "rejected oversize VM image",
+      "rejected unrecognized VM opcode",
+      "rejected invalid LEN reference register",
+      "live jobs survive all rejected snapshots"
+    ],
+    "passed": 30,
+    "rejections": {
+      "column out of range": 1,
+      "invalid LEN reference register": 2,
+      "invalid decision": 2,
+      "oversize VM image": 2,
+      "queue above cap": 1,
+      "revision pin": 2,
+      "stored example": 2,
+      "timer above cap": 1,
+      "unrecognized VM opcode": 2
+    },
+    "replacement_result": 843800,
+    "snapshot_bytes": 57420
+  },
+  "demo": {
+    "acquired": [
+      {
+        "answers": 2,
+        "compact": 0,
+        "forwards": 0,
+        "foundation": 0,
+        "installed": true,
+        "ms": 94.4685,
+        "policy_scores": 0,
+        "protected_calls": 1692
+      },
+      {
+        "answers": 3,
+        "compact": 0,
+        "forwards": 0,
+        "foundation": 0,
+        "installed": true,
+        "ms": 159.2511,
+        "policy_scores": 0,
+        "protected_calls": 2696
+      },
+      {
+        "answers": 2,
+        "compact": 0,
+        "forwards": 0,
+        "foundation": 0,
+        "installed": true,
+        "ms": 123.0857,
+        "policy_scores": 0,
+        "protected_calls": 2485
+      }
+    ],
+    "appended": {
+      "bytes": 3212,
+      "completed": [
+        493,
+        1350
+      ],
+      "fuel": [
+        43,
+        47
+      ],
+      "job_forwards": 2,
+      "paused": 1,
+      "pending": [
+        0,
+        0
+      ],
+      "policy_forwards": 3,
+      "preference": 2,
+      "results": [
+        6400,
+        3
+      ],
+      "state": [
+        0,
+        0
+      ],
+      "statuses": [
+        0,
+        0
+      ],
+      "weights": [
+        1,
+        3
+      ]
+    },
+    "background": {
+      "median_refresh_ms": 1.4258000000000002,
+      "refresh_ms": [
+        1.5337,
+        1.3179,
+        1.5508,
+        1.256,
+        1.6729,
+        1.2765,
+        1.6347,
+        1.2832,
+        1.6312,
+        1.306
+      ],
+      "steps": [
+        430,
+        1287
+      ],
+      "steps_per_s": 583.118643278739,
+      "wall_ms": 2944.51227
+    },
+    "before_restart": {
+      "bytes": 3212,
+      "completed": [
+        494,
+        1354
+      ],
+      "fuel": [
+        43,
+        47
+      ],
+      "job_forwards": 2,
+      "paused": 1,
+      "pending": [
+        9,
+        12
+      ],
+      "policy_forwards": 3,
+      "preference": 2,
+      "results": [
+        6400,
+        3
+      ],
+      "state": [
+        0,
+        0
+      ],
+      "statuses": [
+        0,
+        0
+      ],
+      "weights": [
+        1,
+        3
+      ]
+    },
+    "boots": [
+      {
+        "boot_ms": 605.437728,
+        "disk": [
+          1,
+          0,
+          2,
+          57416,
+          0
+        ],
+        "mount_ms": 1.09208655461229,
+        "name": "new"
+      },
+      {
+        "boot_ms": 858.851465,
+        "disk": [
+          1,
+          2,
+          0,
+          57416,
+          0
+        ],
+        "mount_ms": 38.404330072954004,
+        "name": "cold"
+      }
+    ],
+    "commits": [
+      {
+        "generation": 1,
+        "ms": 15.172298167175718
+      },
+      {
+        "generation": 2,
+        "ms": 23.988229154566586
+      },
+      {
+        "generation": 3,
+        "ms": 23.826512702396567
+      }
+    ],
+    "disk_bytes": 4194304,
+    "disk_sha256": "5b3cb45997945941be7d6b3401ff3cc5488a8c486fb0f429b017d61238d33a25",
+    "edited": {
+      "bytes": 3212,
+      "completed": [
+        2,
+        2
+      ],
+      "fuel": [
+        32,
+        38
+      ],
+      "job_forwards": 2,
+      "paused": 1,
+      "pending": [
+        0,
+        0
+      ],
+      "policy_forwards": 0,
+      "preference": 0,
+      "results": [
+        0,
+        3
+      ],
+      "state": [
+        0,
+        0
+      ],
+      "statuses": [
+        0,
+        0
+      ],
+      "weights": [
+        1,
+        1
+      ]
+    },
+    "events": [
+      {
+        "forwards": 1,
+        "guest_us": 266.7141420767137,
+        "report": 0,
+        "value": 850,
+        "version": 2
+      },
+      {
+        "forwards": 2,
+        "guest_us": 225.08066625970176,
+        "report": 1,
+        "value": 1120,
+        "version": 2
+      },
+      {
+        "forwards": 2,
+        "guest_us": 224.41093207489027,
+        "report": 0,
+        "value": 915,
+        "version": 3
+      },
+      {
+        "forwards": 2,
+        "guest_us": 99.13065538470765,
+        "report": 1,
+        "value": 1120,
+        "version": 3
+      },
+      {
+        "forwards": 3,
+        "guest_us": 53.18888951316219,
+        "report": 1,
+        "value": 485,
+        "version": 3
+      },
+      {
+        "forwards": 3,
+        "guest_us": 134.62656717971592,
+        "report": 1,
+        "value": 485,
+        "version": 3
+      },
+      {
+        "forwards": 3,
+        "guest_us": 76.94945902505592,
+        "report": 1,
+        "value": 485,
+        "version": 3
+      },
+      {
+        "forwards": 3,
+        "guest_us": 95.76199239543202,
+        "report": 1,
+        "value": 485,
+        "version": 3
+      },
+      {
+        "forwards": 3,
+        "guest_us": 72.16135940528432,
+        "report": 1,
+        "value": 485,
+        "version": 3
+      },
+      {
+        "forwards": 3,
+        "guest_us": 89.07464657992638,
+        "report": 1,
+        "value": 485,
+        "version": 3
+      },
+      {
+        "forwards": 3,
+        "guest_us": 76.66957011200037,
+        "report": 1,
+        "value": 485,
+        "version": 3
+      },
+      {
+        "forwards": 3,
+        "guest_us": 71.73153000309188,
+        "report": 1,
+        "value": 485,
+        "version": 3
+      },
+      {
+        "forwards": 3,
+        "guest_us": 71.57159348134586,
+        "report": 1,
+        "value": 485,
+        "version": 3
+      },
+      {
+        "forwards": 3,
+        "guest_us": 96.64164326503516,
+        "report": 1,
+        "value": 485,
+        "version": 3
+      },
+      {
+        "forwards": 3,
+        "guest_us": 92.86314293878533,
+        "report": 1,
+        "value": 485,
+        "version": 3
+      },
+      {
+        "forwards": 3,
+        "guest_us": 344.3433313191902,
+        "report": 0,
+        "value": 1300,
+        "version": 4
+      },
+      {
+        "forwards": 3,
+        "guest_us": 44.772230056277664,
+        "report": 1,
+        "value": 485,
+        "version": 4
+      },
+      {
+        "forwards": 0,
+        "guest_us": 910.6848862310084,
+        "report": 0,
+        "value": 1445,
+        "version": 5
+      },
+      {
+        "forwards": 0,
+        "guest_us": 143.68357450500417,
+        "report": 1,
+        "value": 700,
+        "version": 5
+      }
+    ],
+    "fault": {
+      "bytes": 3212,
+      "completed": [
+        493,
+        1354
+      ],
+      "fuel": [
+        4096,
+        47
+      ],
+      "job_forwards": 2,
+      "paused": 1,
+      "pending": [
+        0,
+        0
+      ],
+      "policy_forwards": 3,
+      "preference": 2,
+      "results": [
+        6400,
+        3
+      ],
+      "state": [
+        0,
+        0
+      ],
+      "statuses": [
+        5,
+        0
+      ],
+      "weights": [
+        1,
+        3
+      ]
+    },
+    "frame_count": 272,
+    "frames": [
+      "00-empty.ppm",
+      "01-imported.ppm",
+      "02-report0.ppm",
+      "03-report1.ppm",
+      "04-jobs.ppm",
+      "05-edited.ppm",
+      "06-policy0.ppm",
+      "07-policy1.ppm",
+      "08-policy2.ppm",
+      "09-rule.ppm",
+      "10-isolated.ppm",
+      "11-committed.ppm",
+      "12-recovered.ppm",
+      "13-new-row.ppm"
+    ],
+    "initial": {
+      "bytes": 3212,
+      "completed": [
+        1,
+        1
+      ],
+      "fuel": [
+        34,
+        38
+      ],
+      "job_forwards": 2,
+      "paused": 1,
+      "pending": [
+        0,
+        0
+      ],
+      "policy_forwards": 0,
+      "preference": 0,
+      "results": [
+        36100,
+        3
+      ],
+      "state": [
+        0,
+        0
+      ],
+      "statuses": [
+        0,
+        0
+      ],
+      "weights": [
+        1,
+        1
+      ]
+    },
+    "keyboard": [
+      {
+        "characters": 720,
+        "lines": 36,
+        "name": "new"
+      },
+      {
+        "characters": 33,
+        "lines": 3,
+        "name": "cold"
+      }
+    ],
+    "policies": [
+      {
+        "after": {
+          "bytes": 3212,
+          "completed": [
+            22,
+            22
+          ],
+          "fuel": [
+            32,
+            38
+          ],
+          "job_forwards": 2,
+          "paused": 1,
+          "pending": [
+            280,
+            280
+          ],
+          "policy_forwards": 1,
+          "preference": 0,
+          "results": [
+            0,
+            3
+          ],
+          "state": [
+            0,
+            0
+          ],
+          "statuses": [
+            0,
+            0
+          ],
+          "weights": [
+            1,
+            1
+          ]
+        },
+        "batch_ms": 1.71524,
+        "completed": [
+          20,
+          20
+        ],
+        "jain": 1.0,
+        "prompt": "Give both jobs an equal share.",
+        "selected": {
+          "bytes": 3212,
+          "completed": [
+            2,
+            2
+          ],
+          "fuel": [
+            32,
+            38
+          ],
+          "job_forwards": 2,
+          "paused": 1,
+          "pending": [
+            300,
+            300
+          ],
+          "policy_forwards": 1,
+          "preference": 0,
+          "results": [
+            0,
+            3
+          ],
+          "state": [
+            0,
+            0
+          ],
+          "statuses": [
+            0,
+            0
+          ],
+          "weights": [
+            1,
+            1
+          ]
+        },
+        "steps_per_s": 23320.351670903197
+      },
+      {
+        "after": {
+          "bytes": 3212,
+          "completed": [
+            52,
+            32
+          ],
+          "fuel": [
+            32,
+            38
+          ],
+          "job_forwards": 2,
+          "paused": 1,
+          "pending": [
+            250,
+            270
+          ],
+          "policy_forwards": 2,
+          "preference": 1,
+          "results": [
+            0,
+            3
+          ],
+          "state": [
+            0,
+            0
+          ],
+          "statuses": [
+            0,
+            0
+          ],
+          "weights": [
+            3,
+            1
+          ]
+        },
+        "batch_ms": 1.651337,
+        "completed": [
+          30,
+          10
+        ],
+        "jain": 0.8,
+        "prompt": "Prioritize the first job.",
+        "selected": {
+          "bytes": 3212,
+          "completed": [
+            22,
+            22
+          ],
+          "fuel": [
+            32,
+            38
+          ],
+          "job_forwards": 2,
+          "paused": 1,
+          "pending": [
+            280,
+            280
+          ],
+          "policy_forwards": 2,
+          "preference": 1,
+          "results": [
+            0,
+            3
+          ],
+          "state": [
+            0,
+            0
+          ],
+          "statuses": [
+            0,
+            0
+          ],
+          "weights": [
+            3,
+            1
+          ]
+        },
+        "steps_per_s": 24222.79643706887
+      },
+      {
+        "after": {
+          "bytes": 3212,
+          "completed": [
+            62,
+            62
+          ],
+          "fuel": [
+            32,
+            38
+          ],
+          "job_forwards": 2,
+          "paused": 1,
+          "pending": [
+            240,
+            240
+          ],
+          "policy_forwards": 3,
+          "preference": 2,
+          "results": [
+            0,
+            3
+          ],
+          "state": [
+            0,
+            0
+          ],
+          "statuses": [
+            0,
+            0
+          ],
+          "weights": [
+            1,
+            3
+          ]
+        },
+        "batch_ms": 1.696283,
+        "completed": [
+          10,
+          30
+        ],
+        "jain": 0.8,
+        "prompt": "Favor the second job.",
+        "selected": {
+          "bytes": 3212,
+          "completed": [
+            52,
+            32
+          ],
+          "fuel": [
+            32,
+            38
+          ],
+          "job_forwards": 2,
+          "paused": 1,
+          "pending": [
+            250,
+            270
+          ],
+          "policy_forwards": 3,
+          "preference": 2,
+          "results": [
+            0,
+            3
+          ],
+          "state": [
+            0,
+            0
+          ],
+          "statuses": [
+            0,
+            0
+          ],
+          "weights": [
+            1,
+            3
+          ]
+        },
+        "steps_per_s": 23580.970863941926
+      }
+    ],
+    "post_boot": {
+      "bytes": 3212,
+      "completed": [
+        504,
+        1367
+      ],
+      "fuel": [
+        52,
+        58
+      ],
+      "job_forwards": 0,
+      "paused": 0,
+      "pending": [
+        0,
+        0
+      ],
+      "policy_forwards": 0,
+      "preference": 2,
+      "results": [
+        6400,
+        4
+      ],
+      "state": [
+        0,
+        0
+      ],
+      "statuses": [
+        0,
+        0
+      ],
+      "weights": [
+        1,
+        3
+      ]
+    },
+    "recovered": {
+      "bytes": 3212,
+      "completed": [
+        494,
+        1354
+      ],
+      "fuel": [
+        43,
+        47
+      ],
+      "job_forwards": 0,
+      "paused": 1,
+      "pending": [
+        9,
+        12
+      ],
+      "policy_forwards": 0,
+      "preference": 2,
+      "results": [
+        6400,
+        3
+      ],
+      "state": [
+        0,
+        0
+      ],
+      "statuses": [
+        0,
+        0
+      ],
+      "weights": [
+        1,
+        3
+      ]
+    },
+    "report_work": {
+      "answers": 9,
+      "forwards": 3,
+      "memory_bytes": 1344,
+      "protected_calls": 75,
+      "reuse_calls": 114
+    },
+    "reports": [
+      {
+        "answers": [
+          15,
+          -11,
+          11
+        ],
+        "auto": 1,
+        "entry_ms": 3078.3391,
+        "first": [
+          1,
+          0,
+          0,
+          1,
+          0
+        ],
+        "handles": [
+          1,
+          0
+        ],
+        "index": 0,
+        "request": "Show live history of the running total of X minus Y across all rows.",
+        "selected": [
+          1,
+          0,
+          0,
+          1,
+          0
+        ],
+        "style": 2
+      },
+      {
+        "answers": [
+          21,
+          -4,
+          -1
+        ],
+        "auto": 1,
+        "entry_ms": 2851.7657,
+        "first": [
+          0,
+          0,
+          0,
+          1,
+          1
+        ],
+        "handles": [
+          0,
+          0
+        ],
+        "index": 1,
+        "request": "Total X plus Y for marked entries only. Show a live bar chart.",
+        "selected": [
+          0,
+          0,
+          0,
+          1,
+          1
+        ],
+        "style": 1
+      },
+      {
+        "answers": [
+          11,
+          -7,
+          3
+        ],
+        "auto": 1,
+        "entry_ms": 2748.5382,
+        "first": [
+          0,
+          0,
+          0,
+          1,
+          2
+        ],
+        "handles": [
+          0,
+          0
+        ],
+        "index": 1,
+        "request": "Show a live number. Sum X plus Y for unmarked entries only.",
+        "selected": [
+          0,
+          0,
+          0,
+          1,
+          2
+        ],
+        "style": 0
+      }
+    ],
+    "tasks": [
+      {
+        "entry_ms": 1578.47,
+        "job": 0,
+        "probe": 20,
+        "request": "Sum the squares of the even amounts."
+      },
+      {
+        "entry_ms": 1427.9739,
+        "job": 1,
+        "probe": 3,
+        "request": "Count how many entries are even."
+      }
+    ]
+  },
+  "disk": {
+    "boots": [
+      {
+        "boot_ms": 552.183368,
+        "disk": [
+          1,
+          0,
+          2,
+          57416,
+          0
+        ],
+        "name": "create",
+        "recovery_ms": 0.8079405693369803
+      },
+      {
+        "boot_ms": 552.813063,
+        "disk": [
+          1,
+          1,
+          0,
+          57416,
+          0
+        ],
+        "name": "append",
+        "recovery_ms": 24.19572212633985
+      },
+      {
+        "boot_ms": 985.729671,
+        "disk": [
+          1,
+          1,
+          0,
+          57416,
+          0
+        ],
+        "name": "append-cold",
+        "recovery_ms": 39.82365637079993
+      },
+      {
+        "boot_ms": 653.818422,
+        "disk": [
+          1,
+          1,
+          0,
+          57416,
+          0
+        ],
+        "name": "edit",
+        "recovery_ms": 33.386297188694115
+      },
+      {
+        "boot_ms": 758.633964,
+        "disk": [
+          1,
+          1,
+          0,
+          57416,
+          0
+        ],
+        "name": "edit-cold",
+        "recovery_ms": 28.48000410691626
+      },
+      {
+        "boot_ms": 723.405942,
+        "disk": [
+          1,
+          1,
+          0,
+          57416,
+          0
+        ],
+        "name": "draft",
+        "recovery_ms": 30.707793246919508
+      },
+      {
+        "boot_ms": 658.371627,
+        "disk": [
+          1,
+          1,
+          0,
+          57416,
+          0
+        ],
+        "name": "draft-cold",
+        "recovery_ms": 28.18692933307243
+      },
+      {
+        "boot_ms": 664.66665,
+        "disk": [
+          1,
+          1,
+          0,
+          57416,
+          0
+        ],
+        "name": "install",
+        "recovery_ms": 30.117174062237325
+      },
+      {
+        "boot_ms": 682.951433,
+        "disk": [
+          1,
+          1,
+          0,
+          57416,
+          0
+        ],
+        "name": "install-cold",
+        "recovery_ms": 37.25493027397949
+      },
+      {
+        "boot_ms": 965.86556,
+        "disk": [
+          1,
+          1,
+          0,
+          57416,
+          0
+        ],
+        "name": "cut-1",
+        "recovery_ms": 39.541676479783604
+      },
+      {
+        "boot_ms": 641.162902,
+        "disk": [
+          1,
+          1,
+          0,
+          57416,
+          0
+        ],
+        "name": "cut-1-cold",
+        "recovery_ms": 27.887972566789625
+      },
+      {
+        "boot_ms": 618.426118,
+        "disk": [
+          1,
+          1,
+          0,
+          57416,
+          0
+        ],
+        "name": "cut-2",
+        "recovery_ms": 31.26420707436113
+      },
+      {
+        "boot_ms": 637.795786,
+        "disk": [
+          1,
+          1,
+          0,
+          57416,
+          0
+        ],
+        "name": "cut-2-cold",
+        "recovery_ms": 24.69881980738512
+      },
+      {
+        "boot_ms": 611.495557,
+        "disk": [
+          1,
+          1,
+          0,
+          57416,
+          0
+        ],
+        "name": "cut-3",
+        "recovery_ms": 31.354810978810285
+      },
+      {
+        "boot_ms": 642.168012,
+        "disk": [
+          1,
+          1,
+          0,
+          57416,
+          0
+        ],
+        "name": "cut-3-cold",
+        "recovery_ms": 27.971123076027947
+      },
+      {
+        "boot_ms": 647.828224,
+        "disk": [
+          1,
+          1,
+          0,
+          57416,
+          0
+        ],
+        "name": "cut-4",
+        "recovery_ms": 26.368060290959285
+      },
+      {
+        "boot_ms": 646.520706,
+        "disk": [
+          1,
+          2,
+          0,
+          57416,
+          0
+        ],
+        "name": "cut-4-cold",
+        "recovery_ms": 47.5986515657459
+      },
+      {
+        "boot_ms": 604.785925,
+        "disk": [
+          1,
+          1,
+          0,
+          57416,
+          0
+        ],
+        "name": "cut-5",
+        "recovery_ms": 26.12007005417973
+      },
+      {
+        "boot_ms": 640.20119,
+        "disk": [
+          1,
+          2,
+          0,
+          57416,
+          0
+        ],
+        "name": "cut-5-cold",
+        "recovery_ms": 40.871586189234016
+      },
+      {
+        "boot_ms": 627.297573,
+        "disk": [
+          1,
+          1,
+          0,
+          57416,
+          0
+        ],
+        "name": "commit",
+        "recovery_ms": 31.143090050670114
+      },
+      {
+        "boot_ms": 664.959292,
+        "disk": [
+          1,
+          2,
+          0,
+          57416,
+          0
+        ],
+        "name": "rollback",
+        "recovery_ms": 45.34312630142591
+      },
+      {
+        "boot_ms": 1008.516951,
+        "disk": [
+          1,
+          2,
+          0,
+          57416,
+          0
+        ],
+        "name": "rollback-cold",
+        "recovery_ms": 48.95566114796884
+      },
+      {
+        "boot_ms": 633.17503,
+        "disk": [
+          1,
+          3,
+          0,
+          57416,
+          0
+        ],
+        "name": "rollback-committed",
+        "recovery_ms": 42.10324120348589
+      },
+      {
+        "boot_ms": 872.483827,
+        "disk": [
+          1,
+          1,
+          0,
+          57416,
+          0
+        ],
+        "name": "corrupt-newest",
+        "recovery_ms": 41.91891468345336
+      },
+      {
+        "boot_ms": 631.371376,
+        "disk": [
+          1,
+          0,
+          2,
+          57416,
+          0
+        ],
+        "name": "corrupt-both",
+        "recovery_ms": 24.827937542755766
+      }
+    ],
+    "bytes": 4194304,
+    "commits_ms": [
+      14.30630643987338,
+      28.316557723852693,
+      33.814087621779926
+    ],
+    "corruption": [
+      "latest rejected, prior recovered",
+      "both invalid, no state loaded"
+    ],
+    "cuts": [
+      {
+        "generation": 1,
+        "phase": 1
+      },
+      {
+        "generation": 1,
+        "phase": 2
+      },
+      {
+        "generation": 1,
+        "phase": 3
+      },
+      {
+        "generation": 2,
+        "phase": 4
+      },
+      {
+        "generation": 2,
+        "phase": 5
+      }
+    ],
+    "forced_terminations": 13,
+    "median_boot_ms": 646.520706,
+    "median_recovery_ms": 31.143090050670114,
+    "median_write_ms": 28.316557723852693,
+    "read_ms": [
+      23.104328982561324,
+      24.105383220767838,
+      48.61181838104915,
+      32.2889645966569
+    ],
+    "rollback": [
+      "unpublished discarded",
+      "previous staged",
+      "latest reloaded",
+      "previous committed"
+    ],
+    "staging": [
+      "append",
+      "edit",
+      "draft",
+      "install"
+    ]
+  },
+  "firmware": {
+    "background": [
+      6400,
+      4
+    ],
+    "boot_ms": 13525.769731,
+    "display": [
+      1,
+      1,
+      1
+    ],
+    "generation": 3,
+    "mount_ms": 35.48716522705739,
+    "new_generation": 4,
+    "reports": [
+      1445,
+      700
+    ]
+  },
+  "fixture": 129,
+  "gpu": {
+    "coder": {
+      "correct": 15,
+      "diagnostic_ms": 3895.381067879498,
+      "features_ms": 1768.5206118039787,
+      "rows": [
+        {
+          "goal": "credits",
+          "judge_ms": 9.042286999942917,
+          "passed": 64,
+          "status": "correct",
+          "wording": 0
+        },
+        {
+          "goal": "credits",
+          "judge_ms": 7.341442999972969,
+          "passed": 64,
+          "status": "correct",
+          "wording": 1
+        },
+        {
+          "goal": "frost",
+          "judge_ms": 9.67407500002082,
+          "passed": 64,
+          "status": "correct",
+          "wording": 0
+        },
+        {
+          "goal": "frost",
+          "judge_ms": 6.420481999953154,
+          "passed": 64,
+          "status": "correct",
+          "wording": 1
+        },
+        {
+          "goal": "energy",
+          "judge_ms": 9.10752799995862,
+          "passed": 64,
+          "status": "correct",
+          "wording": 0
+        },
+        {
+          "goal": "energy",
+          "judge_ms": 10.282286000006025,
+          "passed": 64,
+          "status": "correct",
+          "wording": 1
+        },
+        {
+          "goal": "floor",
+          "judge_ms": 1.7235299999356357,
+          "passed": 64,
+          "status": "correct",
+          "wording": 0
+        },
+        {
+          "goal": "floor",
+          "judge_ms": 1.5973659999417578,
+          "passed": 64,
+          "status": "correct",
+          "wording": 1
+        },
+        {
+          "goal": "inversions",
+          "judge_ms": 254.26798700004838,
+          "passed": 64,
+          "status": "correct",
+          "wording": 0
+        },
+        {
+          "goal": "inversions",
+          "judge_ms": 0.35769700002674654,
+          "passed": 5,
+          "status": "wrong",
+          "wording": 1
+        },
+        {
+          "goal": "lines",
+          "judge_ms": 1.5923680000469176,
+          "passed": 64,
+          "status": "correct",
+          "wording": 0
+        },
+        {
+          "goal": "lines",
+          "judge_ms": 1.5350910000506701,
+          "passed": 64,
+          "status": "correct",
+          "wording": 1
+        },
+        {
+          "goal": "upper_middle",
+          "judge_ms": 1.8404179999151893,
+          "passed": 64,
+          "status": "correct",
+          "wording": 0
+        },
+        {
+          "goal": "upper_middle",
+          "judge_ms": 2.257588000020405,
+          "passed": 64,
+          "status": "correct",
+          "wording": 1
+        },
+        {
+          "goal": "wallet",
+          "judge_ms": 2.070171000013943,
+          "passed": 64,
+          "status": "correct",
+          "wording": 0
+        },
+        {
+          "goal": "wallet",
+          "judge_ms": 1.6905889999634383,
+          "passed": 64,
+          "status": "correct",
+          "wording": 1
+        }
+      ],
+      "run": {
+        "batch": 8,
+        "cuda": "13.2",
+        "device": "NVIDIA A40",
+        "download_load_seconds": 39.50335403671488,
+        "dtype": "torch.bfloat16",
+        "feature_shape": [
+          146,
+          3584
+        ],
+        "generated_tokens": 553,
+        "model": "Qwen/Qwen2.5-Coder-7B-Instruct",
+        "peak_allocated_bytes": 15468016640,
+        "revision": "c03e6d358207e414f1eca0bb1891e29f1db0e242",
+        "torch": "2.15.0+cu132",
+        "transformers": "4.51.3"
+      },
+      "runtime_errors": 0,
+      "unsupported": 0,
+      "wrong": 1
+    },
+    "small": {
+      "correct": 0,
+      "diagnostic_ms": 8260.119589976966,
+      "features_ms": 2518.9044484868646,
+      "rows": [
+        {
+          "goal": "credits",
+          "judge_ms": 0.3132800000003044,
+          "passed": 0,
+          "status": "unsupported:contract",
+          "wording": 0
+        },
+        {
+          "goal": "credits",
+          "judge_ms": 0.05905099999381491,
+          "passed": 0,
+          "status": "unsupported:parse",
+          "wording": 1
+        },
+        {
+          "goal": "frost",
+          "judge_ms": 0.11437499995281541,
+          "passed": 0,
+          "status": "unsupported:contract",
+          "wording": 0
+        },
+        {
+          "goal": "frost",
+          "judge_ms": 0.12128600008054491,
+          "passed": 0,
+          "status": "unsupported:contract",
+          "wording": 1
+        },
+        {
+          "goal": "energy",
+          "judge_ms": 0.09495500000866741,
+          "passed": 0,
+          "status": "unsupported:contract",
+          "wording": 0
+        },
+        {
+          "goal": "energy",
+          "judge_ms": 0.127376000023105,
+          "passed": 0,
+          "status": "unsupported:contract",
+          "wording": 1
+        },
+        {
+          "goal": "floor",
+          "judge_ms": 0.07077800000843126,
+          "passed": 0,
+          "status": "unsupported:contract",
+          "wording": 0
+        },
+        {
+          "goal": "floor",
+          "judge_ms": 0.08586199999172095,
+          "passed": 0,
+          "status": "unsupported:contract",
+          "wording": 1
+        },
+        {
+          "goal": "inversions",
+          "judge_ms": 0.091781000037372,
+          "passed": 0,
+          "status": "unsupported:contract",
+          "wording": 0
+        },
+        {
+          "goal": "inversions",
+          "judge_ms": 0.0714190000508097,
+          "passed": 0,
+          "status": "unsupported:parse",
+          "wording": 1
+        },
+        {
+          "goal": "lines",
+          "judge_ms": 0.071529000024384,
+          "passed": 0,
+          "status": "unsupported:contract",
+          "wording": 0
+        },
+        {
+          "goal": "lines",
+          "judge_ms": 0.03202899995358166,
+          "passed": 0,
+          "status": "unsupported:parse",
+          "wording": 1
+        },
+        {
+          "goal": "upper_middle",
+          "judge_ms": 0.05621599996175064,
+          "passed": 0,
+          "status": "unsupported:contract",
+          "wording": 0
+        },
+        {
+          "goal": "upper_middle",
+          "judge_ms": 0.08712399994692532,
+          "passed": 0,
+          "status": "unsupported:parse",
+          "wording": 1
+        },
+        {
+          "goal": "wallet",
+          "judge_ms": 0.06394699994416442,
+          "passed": 0,
+          "status": "unsupported:contract",
+          "wording": 0
+        },
+        {
+          "goal": "wallet",
+          "judge_ms": 0.043957000002592395,
+          "passed": 0,
+          "status": "unsupported:parse",
+          "wording": 1
+        }
+      ],
+      "run": {
+        "batch": 8,
+        "cuda": "13.2",
+        "device": "NVIDIA A40",
+        "download_load_seconds": 7.920325739774853,
+        "dtype": "torch.bfloat16",
+        "feature_shape": [
+          146,
+          896
+        ],
+        "generated_tokens": 2288,
+        "model": "Qwen/Qwen2.5-0.5B-Instruct",
+        "peak_allocated_bytes": 1260388352,
+        "revision": "7ae557604adf67be50417f59c2c2f167def9a775",
+        "torch": "2.15.0+cu132",
+        "transformers": "4.51.3"
+      },
+      "runtime_errors": 0,
+      "unsupported": 16,
+      "wrong": 0
+    }
+  },
+  "images": {
+    "archive_sha256": "0288e233adb6937678ff7f8d6d055ceeb11de1bb6a41bf134533f775c2c90d40",
+    "base_sha256": "5042f95c6d98453d291a853d7672f9123cba3d63e9a6262ecaa5bcb9ed47067c",
+    "images": {
+      "reflex-v16-uefi.img": {
+        "bytes": 544210944,
+        "sha256": "0440411e0c50fae07a4457be3ec300fef4fbb93f3dec14acad7441180e7d2943",
+        "shared_bytes": 507985804
+      },
+      "reflex-v16.elf": {
+        "bytes": 508314228,
+        "sha256": "11c3b3bc836b99efeef715c7ade29573fa3b5562d0abf71c1318c61ee01459d6",
+        "shared_bytes": 507985804
+      }
+    }
+  },
+  "layout": {
+    "direct": {
+      "elf_bytes": 508314228,
+      "elf_sha256": "11c3b3bc836b99efeef715c7ade29573fa3b5562d0abf71c1318c61ee01459d6",
+      "entry": 1048624,
+      "fixed_text_bytes": 197091,
+      "linked_span_bytes": 521142624,
+      "load_base": 1048576,
+      "mapped_page_span_bytes": 521146368,
+      "model_scratch_bytes": 8015168,
+      "sections": {
+        ".bss": {
+          "address": 509362176,
+          "bytes": 4806204,
+          "file_bytes": 0
+        },
+        ".data": {
+          "address": 509358080,
+          "bytes": 200,
+          "file_bytes": 200
+        },
+        ".rodata": {
+          "address": 1249280,
+          "bytes": 120140,
+          "file_bytes": 120140
+        },
+        ".scratch": {
+          "address": 514170880,
+          "bytes": 8015168,
+          "file_bytes": 0
+        },
+        ".text": {
+          "address": 1048576,
+          "bytes": 197091,
+          "file_bytes": 197091
+        },
+        ".userstack": {
+          "address": 522186752,
+          "bytes": 4448,
+          "file_bytes": 0
+        },
+        ".weights": {
+          "address": 1372160,
+          "bytes": 507985804,
+          "file_bytes": 507985804
+        }
+      },
+      "weight_bytes": 507985804,
+      "weights_sha256": "3a59c5069b3d4c5afdd44e7cb0f75de81f63901ebfa9139f61c8e72e1675f2a3"
+    },
+    "firmware": {
+      "elf_bytes": 508314228,
+      "elf_sha256": "267a8bb87c979348d3a07e2ffe09365332aa04e6d6777bd985de3f6f3350f0a7",
+      "entry": 16777264,
+      "fixed_text_bytes": 197411,
+      "linked_span_bytes": 521142624,
+      "load_base": 16777216,
+      "mapped_page_span_bytes": 521146368,
+      "model_scratch_bytes": 8015168,
+      "sections": {
+        ".bss": {
+          "address": 525090816,
+          "bytes": 4806204,
+          "file_bytes": 0
+        },
+        ".data": {
+          "address": 525086720,
+          "bytes": 200,
+          "file_bytes": 200
+        },
+        ".rodata": {
+          "address": 16977920,
+          "bytes": 120204,
+          "file_bytes": 120204
+        },
+        ".scratch": {
+          "address": 529899520,
+          "bytes": 8015168,
+          "file_bytes": 0
+        },
+        ".text": {
+          "address": 16777216,
+          "bytes": 197411,
+          "file_bytes": 197411
+        },
+        ".userstack": {
+          "address": 537915392,
+          "bytes": 4448,
+          "file_bytes": 0
+        },
+        ".weights": {
+          "address": 17100800,
+          "bytes": 507985804,
+          "file_bytes": 507985804
+        }
+      },
+      "weight_bytes": 507985804,
+      "weights_sha256": "3a59c5069b3d4c5afdd44e7cb0f75de81f63901ebfa9139f61c8e72e1675f2a3"
+    }
+  },
+  "legacy": {
+    "deterministic": {
+      "abstain": 11,
+      "correct": 5,
+      "wrong": 0
+    },
+    "exact": {
+      "abstain": 4,
+      "correct": 12,
+      "wrong": 0
+    },
+    "fresh": {
+      "abstain": 4,
+      "correct": 12,
+      "wrong": 0
+    },
+    "interactive_det": {
+      "abstain": 4,
+      "correct": 12,
+      "wrong": 0
+    },
+    "memory": {
+      "abstain": 4,
+      "correct": 12,
+      "wrong": 0
+    },
+    "neural": {
+      "abstain": 8,
+      "correct": 8,
+      "wrong": 0
+    },
+    "oracle": {
+      "abstain": 0,
+      "correct": 16,
+      "wrong": 0
+    },
+    "v14": {
+      "abstain": 10,
+      "correct": 1,
+      "wrong": 5
+    }
+  },
+  "native": {
+    "arms": {
+      "coder": {
+        "guarded": {
+          "abstain": 16,
+          "answers": 20,
+          "candidate_coverage": 0,
+          "correct": 0,
+          "correct_by_wording": [
+            0,
+            0
+          ],
+          "corrected": 0,
+          "coverage": 0.0,
+          "execution_errors": 0,
+          "hidden_checks": 0,
+          "hidden_steps": 0,
+          "n": 16,
+          "precision": null,
+          "probe_calls": 20,
+          "probe_steps": 953,
+          "proposed_but_missed": 0,
+          "reachable_but_unproposed": 10,
+          "wrong": 0
+        },
+        "top1": {
+          "abstain": 0,
+          "answers": 0,
+          "candidate_coverage": 0,
+          "correct": 0,
+          "correct_by_wording": [
+            0,
+            0
+          ],
+          "corrected": 0,
+          "coverage": 1.0,
+          "execution_errors": 0,
+          "hidden_checks": 1024,
+          "hidden_steps": 315568,
+          "n": 16,
+          "precision": 0.0,
+          "probe_calls": 0,
+          "probe_steps": 0,
+          "proposed_but_missed": 0,
+          "reachable_but_unproposed": 10,
+          "wrong": 16
+        },
+        "top8": {
+          "abstain": 16,
+          "answers": 24,
+          "candidate_coverage": 0,
+          "correct": 0,
+          "correct_by_wording": [
+            0,
+            0
+          ],
+          "corrected": 0,
+          "coverage": 0.0,
+          "execution_errors": 0,
+          "hidden_checks": 0,
+          "hidden_steps": 0,
+          "n": 16,
+          "precision": null,
+          "probe_calls": 144,
+          "probe_steps": 6146,
+          "proposed_but_missed": 0,
+          "reachable_but_unproposed": 10,
+          "wrong": 0
+        },
+        "top8_reuse": {
+          "abstain": 16,
+          "answers": 24,
+          "candidate_coverage": 0,
+          "correct": 0,
+          "correct_by_wording": [
+            0,
+            0
+          ],
+          "corrected": 0,
+          "coverage": 0.0,
+          "execution_errors": 0,
+          "hidden_checks": 0,
+          "hidden_steps": 0,
+          "n": 16,
+          "precision": null,
+          "probe_calls": 144,
+          "probe_steps": 6702,
+          "proposed_but_missed": 0,
+          "reachable_but_unproposed": 10,
+          "wrong": 0
+        }
+      },
+      "compact": {
+        "guarded": {
+          "abstain": 11,
+          "answers": 27,
+          "candidate_coverage": 5,
+          "correct": 5,
+          "correct_by_wording": [
+            3,
+            2
+          ],
+          "corrected": 0,
+          "coverage": 0.3125,
+          "execution_errors": 0,
+          "hidden_checks": 320,
+          "hidden_steps": 77161,
+          "n": 16,
+          "precision": 1.0,
+          "probe_calls": 27,
+          "probe_steps": 1073,
+          "proposed_but_missed": 0,
+          "reachable_but_unproposed": 5,
+          "wrong": 0
+        },
+        "top1": {
+          "abstain": 0,
+          "answers": 0,
+          "candidate_coverage": 5,
+          "correct": 5,
+          "correct_by_wording": [
+            3,
+            2
+          ],
+          "corrected": 0,
+          "coverage": 1.0,
+          "execution_errors": 0,
+          "hidden_checks": 1024,
+          "hidden_steps": 256754,
+          "n": 16,
+          "precision": 0.3125,
+          "probe_calls": 0,
+          "probe_steps": 0,
+          "proposed_but_missed": 0,
+          "reachable_but_unproposed": 5,
+          "wrong": 11
+        },
+        "top8": {
+          "abstain": 10,
+          "answers": 35,
+          "candidate_coverage": 6,
+          "correct": 6,
+          "correct_by_wording": [
+            4,
+            2
+          ],
+          "corrected": 1,
+          "coverage": 0.375,
+          "execution_errors": 0,
+          "hidden_checks": 384,
+          "hidden_steps": 93012,
+          "n": 16,
+          "precision": 1.0,
+          "probe_calls": 160,
+          "probe_steps": 6393,
+          "proposed_but_missed": 0,
+          "reachable_but_unproposed": 4,
+          "wrong": 0
+        },
+        "top8_reuse": {
+          "abstain": 10,
+          "answers": 35,
+          "candidate_coverage": 6,
+          "correct": 6,
+          "correct_by_wording": [
+            4,
+            2
+          ],
+          "corrected": 1,
+          "coverage": 0.375,
+          "execution_errors": 0,
+          "hidden_checks": 384,
+          "hidden_steps": 110174,
+          "n": 16,
+          "precision": 1.0,
+          "probe_calls": 160,
+          "probe_steps": 7079,
+          "proposed_but_missed": 0,
+          "reachable_but_unproposed": 4,
+          "wrong": 0
+        }
+      },
+      "lexical": {
+        "guarded": {
+          "abstain": 10,
+          "answers": 28,
+          "candidate_coverage": 6,
+          "correct": 6,
+          "correct_by_wording": [
+            5,
+            1
+          ],
+          "corrected": 0,
+          "coverage": 0.375,
+          "execution_errors": 0,
+          "hidden_checks": 384,
+          "hidden_steps": 95526,
+          "n": 16,
+          "precision": 1.0,
+          "probe_calls": 28,
+          "probe_steps": 1087,
+          "proposed_but_missed": 0,
+          "reachable_but_unproposed": 4,
+          "wrong": 0
+        },
+        "top1": {
+          "abstain": 0,
+          "answers": 0,
+          "candidate_coverage": 6,
+          "correct": 6,
+          "correct_by_wording": [
+            5,
+            1
+          ],
+          "corrected": 0,
+          "coverage": 1.0,
+          "execution_errors": 0,
+          "hidden_checks": 1024,
+          "hidden_steps": 241172,
+          "n": 16,
+          "precision": 0.375,
+          "probe_calls": 0,
+          "probe_steps": 0,
+          "proposed_but_missed": 0,
+          "reachable_but_unproposed": 4,
+          "wrong": 10
+        },
+        "top8": {
+          "abstain": 8,
+          "answers": 34,
+          "candidate_coverage": 8,
+          "correct": 8,
+          "correct_by_wording": [
+            5,
+            3
+          ],
+          "corrected": 2,
+          "coverage": 0.5,
+          "execution_errors": 0,
+          "hidden_checks": 512,
+          "hidden_steps": 123364,
+          "n": 16,
+          "precision": 1.0,
+          "probe_calls": 150,
+          "probe_steps": 5722,
+          "proposed_but_missed": 0,
+          "reachable_but_unproposed": 2,
+          "wrong": 0
+        },
+        "top8_reuse": {
+          "abstain": 8,
+          "answers": 34,
+          "candidate_coverage": 8,
+          "correct": 8,
+          "correct_by_wording": [
+            5,
+            3
+          ],
+          "corrected": 2,
+          "coverage": 0.5,
+          "execution_errors": 0,
+          "hidden_checks": 512,
+          "hidden_steps": 150320,
+          "n": 16,
+          "precision": 1.0,
+          "probe_calls": 150,
+          "probe_steps": 6674,
+          "proposed_but_missed": 0,
+          "reachable_but_unproposed": 2,
+          "wrong": 0
+        }
+      },
+      "small": {
+        "guarded": {
+          "abstain": 16,
+          "answers": 19,
+          "candidate_coverage": 0,
+          "correct": 0,
+          "correct_by_wording": [
+            0,
+            0
+          ],
+          "corrected": 0,
+          "coverage": 0.0,
+          "execution_errors": 0,
+          "hidden_checks": 0,
+          "hidden_steps": 0,
+          "n": 16,
+          "precision": null,
+          "probe_calls": 19,
+          "probe_steps": 752,
+          "proposed_but_missed": 0,
+          "reachable_but_unproposed": 10,
+          "wrong": 0
+        },
+        "top1": {
+          "abstain": 0,
+          "answers": 0,
+          "candidate_coverage": 0,
+          "correct": 0,
+          "correct_by_wording": [
+            0,
+            0
+          ],
+          "corrected": 0,
+          "coverage": 1.0,
+          "execution_errors": 0,
+          "hidden_checks": 1024,
+          "hidden_steps": 264962,
+          "n": 16,
+          "precision": 0.0,
+          "probe_calls": 0,
+          "probe_steps": 0,
+          "proposed_but_missed": 0,
+          "reachable_but_unproposed": 10,
+          "wrong": 16
+        },
+        "top8": {
+          "abstain": 14,
+          "answers": 27,
+          "candidate_coverage": 2,
+          "correct": 2,
+          "correct_by_wording": [
+            1,
+            1
+          ],
+          "corrected": 2,
+          "coverage": 0.125,
+          "execution_errors": 0,
+          "hidden_checks": 128,
+          "hidden_steps": 31206,
+          "n": 16,
+          "precision": 1.0,
+          "probe_calls": 157,
+          "probe_steps": 6203,
+          "proposed_but_missed": 0,
+          "reachable_but_unproposed": 8,
+          "wrong": 0
+        },
+        "top8_reuse": {
+          "abstain": 14,
+          "answers": 27,
+          "candidate_coverage": 2,
+          "correct": 2,
+          "correct_by_wording": [
+            1,
+            1
+          ],
+          "corrected": 2,
+          "coverage": 0.125,
+          "execution_errors": 0,
+          "hidden_checks": 128,
+          "hidden_steps": 34766,
+          "n": 16,
+          "precision": 1.0,
+          "probe_calls": 157,
+          "probe_steps": 6673,
+          "proposed_but_missed": 0,
+          "reachable_but_unproposed": 8,
+          "wrong": 0
+        }
+      },
+      "v15": {
+        "guarded": {
+          "abstain": 16,
+          "answers": 20,
+          "candidate_coverage": 0,
+          "correct": 0,
+          "correct_by_wording": [
+            0,
+            0
+          ],
+          "corrected": 0,
+          "coverage": 0.0,
+          "execution_errors": 0,
+          "hidden_checks": 0,
+          "hidden_steps": 0,
+          "n": 16,
+          "precision": null,
+          "probe_calls": 20,
+          "probe_steps": 546,
+          "proposed_but_missed": 0,
+          "reachable_but_unproposed": null,
+          "wrong": 0
+        },
+        "top1": {
+          "abstain": 0,
+          "answers": 0,
+          "candidate_coverage": 0,
+          "correct": 0,
+          "correct_by_wording": [
+            0,
+            0
+          ],
+          "corrected": 0,
+          "coverage": 1.0,
+          "execution_errors": 0,
+          "hidden_checks": 1024,
+          "hidden_steps": 165628,
+          "n": 16,
+          "precision": 0.0,
+          "probe_calls": 0,
+          "probe_steps": 0,
+          "proposed_but_missed": 0,
+          "reachable_but_unproposed": null,
+          "wrong": 16
+        }
+      }
+    },
+    "costs": {
+      "helpers": {
+        "calls": 18,
+        "steps": 90
+      },
+      "models": {
+        "coder": {
+          "atom_rows": 130,
+          "feature_batches": 19,
+          "feature_sha256": "40a31e6dae2fa7df1a852f4a4c7e0ae6169b6fbf37f7d322ea4f0afb6a511b5c",
+          "feature_tokens": 503,
+          "model": "Qwen/Qwen2.5-Coder-7B-Instruct",
+          "request_rows": 16,
+          "revision": "c03e6d358207e414f1eca0bb1891e29f1db0e242"
+        },
+        "small": {
+          "atom_rows": 130,
+          "feature_batches": 19,
+          "feature_sha256": "489eb38d16ff9ad3627c5cef666690f70a6028e5fb6a9cd0ba396bbd09bdf098",
+          "feature_tokens": 503,
+          "model": "Qwen/Qwen2.5-0.5B-Instruct",
+          "request_rows": 16,
+          "revision": "7ae557604adf67be50417f59c2c2f167def9a775"
+        }
+      },
+      "request_passes_per_neural_arm": 16
+    },
+    "grammar": {
+      "executable_goals": 5,
+      "executable_requests": 10,
+      "matches": {
+        "credits": 1,
+        "energy": 1,
+        "floor": 1,
+        "frost": 3,
+        "inversions": 0,
+        "lines": 0,
+        "upper_middle": 0,
+        "wallet": 1
+      },
+      "scans": 120,
+      "witnesses": {
+        "credits": {
+          "cases": 64,
+          "max_steps": 517,
+          "rows": 11
+        },
+        "energy": {
+          "cases": 64,
+          "max_steps": 581,
+          "rows": 12
+        },
+        "floor": {
+          "cases": 64,
+          "max_steps": 518,
+          "rows": 13
+        },
+        "frost": {
+          "cases": 64,
+          "max_steps": 453,
+          "rows": 10
+        },
+        "inversions": {
+          "cases": 64,
+          "max_steps": 14629,
+          "rows": 16
+        },
+        "lines": {
+          "cases": 64,
+          "max_steps": 584,
+          "rows": 15
+        },
+        "upper_middle": {
+          "cases": 64,
+          "max_steps": 20936,
+          "rows": 33
+        },
+        "wallet": {
+          "cases": 64,
+          "max_steps": 391,
+          "rows": 11
+        }
+      }
+    },
+    "timing": {
+      "feature_batches_ms": {
+        "coder": 1768.5206118039787,
+        "small": 2518.9044484868646
+      },
+      "hidden_audit_ms": 1287.5008280000202,
+      "load_and_predict_ms": 20.083036000073662,
+      "rank_and_choose_ms": 23.121658999912142
+    }
+  },
+  "oracle": {
+    "credits": {
+      "cases": 64,
+      "max_steps": 517,
+      "rows": 11
+    },
+    "energy": {
+      "cases": 64,
+      "max_steps": 581,
+      "rows": 12
+    },
+    "floor": {
+      "cases": 64,
+      "max_steps": 518,
+      "rows": 13
+    },
+    "frost": {
+      "cases": 64,
+      "max_steps": 453,
+      "rows": 10
+    },
+    "inversions": {
+      "cases": 64,
+      "max_steps": 14629,
+      "rows": 16
+    },
+    "lines": {
+      "cases": 64,
+      "max_steps": 584,
+      "rows": 15
+    },
+    "upper_middle": {
+      "cases": 64,
+      "max_steps": 20936,
+      "rows": 33
+    },
+    "wallet": {
+      "cases": 64,
+      "max_steps": 391,
+      "rows": 11
+    }
+  },
+  "protection": 57,
+  "safety": [
+    "desktop captures exact guest checkpoint",
+    "level",
+    "unknown object",
+    "bad port",
+    "binding",
+    "pin",
+    "counterexample",
+    "render",
+    "event",
+    "selector",
+    "title is inert, native execution unchanged",
+    "checked overflow and recovery",
+    "contradiction abstains without mutation"
+  ],
+  "schedule": {
+    "boot_ms": 504.810921,
+    "conditions": [
+      {
+        "actual": 0,
+        "batch_ms": [
+          2.686917,
+          2.465177,
+          2.491908,
+          2.540993
+        ],
+        "correct": true,
+        "counts": [
+          2400,
+          2400
+        ],
+        "jain": 1.0,
+        "jobs_per_s": 471281.52738415677,
+        "pending_at_edit": [
+          50000,
+          50000
+        ],
+        "policy_forwards": 0,
+        "policy_ms": 0,
+        "requested": null,
+        "weights": [
+          1,
+          1
+        ]
+      },
+      {
+        "actual": 1,
+        "batch_ms": [
+          2.656009,
+          2.534443,
+          2.587714,
+          2.586703
+        ],
+        "correct": true,
+        "counts": [
+          3600,
+          1200
+        ],
+        "jain": 0.8,
+        "jobs_per_s": 463102.81393812114,
+        "pending_at_edit": [
+          47600,
+          47600
+        ],
+        "policy_forwards": 1,
+        "policy_ms": 0.420875,
+        "requested": 1,
+        "weights": [
+          3,
+          1
+        ]
+      },
+      {
+        "actual": 2,
+        "batch_ms": [
+          2.540552,
+          2.529896,
+          2.533581,
+          2.523436
+        ],
+        "correct": true,
+        "counts": [
+          1200,
+          3600
+        ],
+        "jain": 0.8,
+        "jobs_per_s": 473958.6856138235,
+        "pending_at_edit": [
+          44000,
+          46400
+        ],
+        "policy_forwards": 2,
+        "policy_ms": 0.325168,
+        "requested": 2,
+        "weights": [
+          1,
+          3
+        ]
+      },
+      {
+        "actual": 0,
+        "batch_ms": [
+          2.651011,
+          2.498899,
+          2.461861,
+          2.574234
+        ],
+        "correct": true,
+        "counts": [
+          2400,
+          2400
+        ],
+        "jain": 1.0,
+        "jobs_per_s": 471234.79715550895,
+        "pending_at_edit": [
+          42800,
+          42800
+        ],
+        "policy_forwards": 3,
+        "policy_ms": 0.350367,
+        "requested": 0,
+        "weights": [
+          1,
+          1
+        ]
+      }
+    ],
+    "initial": {
+      "bytes": 3212,
+      "job_forwards": 2,
+      "jobs": [
+        {
+          "column": 1,
+          "completed": 1,
+          "fuel": 34,
+          "id": 0,
+          "installed": 1,
+          "pending": 0,
+          "result": 36100,
+          "state": 0,
+          "status": 0,
+          "weight": 1
+        },
+        {
+          "column": 0,
+          "completed": 1,
+          "fuel": 38,
+          "id": 1,
+          "installed": 1,
+          "pending": 0,
+          "result": 3,
+          "state": 0,
+          "status": 0,
+          "weight": 1
+        }
+      ],
+      "paused": 1,
+      "policy_forwards": 0,
+      "preference": 0
+    },
+    "isolation": {
+      "cancelled": 40394,
+      "extra_forwards": 0,
+      "fault": {
+        "column": 1,
+        "completed": 9607,
+        "fuel": 4096,
+        "id": 0,
+        "installed": 1,
+        "pending": 0,
+        "result": 36100,
+        "state": 0,
+        "status": 5,
+        "weight": 1
+      },
+      "recovered": {
+        "bytes": 3212,
+        "job_forwards": 2,
+        "jobs": [
+          {
+            "column": 1,
+            "completed": 9608,
+            "fuel": 34,
+            "id": 0,
+            "installed": 1,
+            "pending": 0,
+            "result": 36100,
+            "state": 0,
+            "status": 0,
+            "weight": 1
+          },
+          {
+            "column": 0,
+            "completed": 9618,
+            "fuel": 38,
+            "id": 1,
+            "installed": 1,
+            "pending": 0,
+            "result": 3,
+            "state": 0,
+            "status": 0,
+            "weight": 1
+          }
+        ],
+        "paused": 1,
+        "policy_forwards": 3,
+        "preference": 0
+      },
+      "survivor": {
+        "column": 0,
+        "completed": 9618,
+        "fuel": 38,
+        "id": 1,
+        "installed": 1,
+        "pending": 40383,
+        "result": 3,
+        "state": 0,
+        "status": 0,
+        "weight": 1
+      }
+    },
+    "latency": {
+      "backlogged": {
+        "max_ms": 0.940701,
+        "median_ms": 0.6255435,
+        "n": 20,
+        "p95_ms": 0.888141
+      },
+      "completed": [
+        6,
+        6
+      ],
+      "extra_forwards": 0,
+      "paused": {
+        "max_ms": 0.691239,
+        "median_ms": 0.603164,
+        "n": 20,
+        "p95_ms": 0.638919
+      }
+    },
+    "policy_hits": 3,
+    "request_to_admit_ms": [
+      2.311161,
+      1.460858
+    ]
+  },
+  "storage_tests": [
+    "storage fault scenarios 2576, maximum payload and corruption checks passed",
+    "cache barriers, size lock, CRC, all write boundaries and phase kills passed"
+  ]
+}
