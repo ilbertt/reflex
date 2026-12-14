@@ -39,6 +39,8 @@ check)
   python3 "$prior/policy/test_policy.py"
   cc -std=c11 -O2 -Wall -fsanitize=undefined -fno-sanitize-recover=all "$v/storage/store_test.c" -o "$out/store-test"
   "$out/store-test" | tee "$out/store-test.log"
+  cc -std=c11 -O2 -Wall -fsanitize=undefined -fno-sanitize-recover=all "$v/storage/barriers_test.c" -o "$out/barriers-test"
+  "$out/barriers-test" | tee "$out/barriers-test.log"
   ;;
 score)
   features=${3:?provide archived features root}
@@ -58,10 +60,12 @@ system)
   mod machine.verify --image "$fixture" --out "$out/fixture.json" --fixture
   mod machine.verify --image "$elf" --out "$out/protection.json"
   mod abi.schedule "$elf" "$out/schedule"
+  mod abi.context_test "$elf" "$out"
   mod storage.crash "$elf" "$out/crash"
   ;;
 demo)
   mod study.demo "$elf" "$out/demo"
+  mod machine.firmware_disk "$out" "${QEMU_ROM:?provide OVMF ROM directory}"
   ;;
 legacy)
   mkdir -p "$out/legacy"

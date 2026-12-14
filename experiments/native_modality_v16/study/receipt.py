@@ -207,7 +207,9 @@ def read(base):
         require(check['fixture'] is fixture and check['checks'],'test mode')
         require(all(c['passed'] is True and c['name'] for c in check['checks']),name)
         tests[name]=check['checks']
+    require(load('firmware')['reports']==[1445,700] and load('firmware')['new_generation']==4,'OVMF disk')
     return dict(images=images,abi=abi,oracle=witnesses,checks=tests,
+                firmware=no_time(load('firmware')),context=load('context'),safety=load('safety'),
                 native=verify_native(load('native/native'),witnesses),
                 text={m:verify_score(load(m+'-score')) for m in ['small','coder']},
                 legacy=verify_legacy(base,load),crash=verify_crash(load('crash/crash')),
@@ -230,6 +232,8 @@ def check(original,new):
                 abi_cases=b['abi']['cases'],witness_goals=len(b['oracle']),
                 witness_trials=sum(t['cases'] for t in b['oracle'].values()),
                 checked={k:len(v) for k,v in b['checks'].items()},
+                context_checks=b['context']['passed'],firmware_disk=b['firmware'],
+                safety_checks=len(b['safety']),
                 native_correct={k:{m:r["correct"] for m,r in v.items()} for k,v in b["native"]["arms"].items()},
                 grammar_requests=b["native"]["grammar"]["executable_requests"],
                 diagnostic_rescore_correct={k:v['correct'] for k,v in b['text'].items()},
