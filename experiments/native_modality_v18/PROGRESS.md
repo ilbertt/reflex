@@ -1,0 +1,5 @@
+# v18 progress
+
+Base b9142d5 already includes the exact published b4d5457 ancestor. Verified existing archival mapping and retained flamingo-sql side branch. See [milestones](../../docs/milestones.md). Do not repeat branch deletion. Storage remains qualified pending independent fault tests. Checked v17 itemization before allocating compute. No additional budget authorized.
+
+The v17 corpus contains only 32 unique training programs for 111 requests. The text run adapted four final-block projections with rank eight and peak learning rate 0.0015. Its loss covers response tokens including EOS. Numerical supervision instead learns randomly initialized embeddings and projections with teacher forcing and approximate text-span alignment. Neither exposure to off-prefix states nor reference liveness is guaranteed. The 14 to 7 text regression is consistent with specialization, not proof of global catastrophic forgetting. Hold the pretrained path fixed and measure identical-prompt preservation separately from native transfer.
