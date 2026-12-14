@@ -14,6 +14,7 @@ static void desk_poll(void){
     if(event){
         int row[]={event,x,y,b};
         vals("DEVICE",row,4);
+        if(event==13)done(OK);
         if(fb&&event<0)fb[y*800+x]=0xffffff;
     }
 }
