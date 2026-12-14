@@ -179,4 +179,3 @@ if __name__=="__main__":
     with image.open("rb") as f: sha=hashlib.sha256(f.read()).hexdigest()
     print(image,image.stat().st_size,sha)
 
-

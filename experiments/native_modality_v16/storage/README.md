@@ -1,0 +1,24 @@
+# Dedicated virtual ATA disk
+
+The QEMU PC machine provides a file-backed four MiB primary IDE master. The host can create a **new** regular image with a 512-byte zero-padded RFX16DISK marker at sector zero. It never lays out records, writes checkpoint data or supplies recovery decisions. The guest verifies IDENTIFY capacity, reads the marker before enabling writes and accesses sectors 1 through 8191 only. Use a disposable regular file in a trusted directory. No physical devices, partitions or host disk mappings.
+
+For Python tests, call `create(path)` once from `experiments.native_modality_v16.storage.disk`. Then use `with attach(Terminal(image),path) as t:` or attach to a FirmwareTerminal before opening it. The launcher selects the PC machine with legacy ATA, even when booting the separate UEFI USB image. Sector operations use 28-bit PIO, bounded polling and FLUSH CACHE. A transport fault blocks writes until reboot.
+
+* `/disk` reports DISK16 mounted, latest storage generation, last result code, payload bytes and write-blocked flag. RECOVERY16 counts initial mount cycles. Use the READY cycles-per-millisecond calibration for timing. An empty disk has no valid generation.
+* `/persist` publishes a new generation and returns WRITE16 cycles. Wait for successful completion. Ordinary edits affect RAM until explicitly committed.
+* `/recover` reloads the newest valid generation. `/previous` loads the prior valid generation into RAM. `/persist` after that operation commits the rollback as a new generation. READ16 counts explicit load cycles. Reboot automatically loads committed state.
+* `/cut N` is an intentional destructive test on disposable media. It starts persistence, prints CUT16 N and halts at that phase so the test process can kill QEMU. Never use it on working data.
+
+The payload includes v14 objects, examples, record tables, subscriptions and dependent cells, the v15 report shelf with prior recipes and the v16 jobs region. The machine rebuilds protected code, checks pinned versions and replays evidence. Incomplete drafts and transient keyboard input are excluded. The legacy serial snapshot transport remains available as format 3 for diagnostics. A CRC-valid but semantically invalid payload fences subsequent writes. If both copies are invalid there is no state to recover. CRC detects accidental damage and provides no authentication.
+
+## Failure tests
+
+On the emulation host, run the following command from the repo root. Choose a new output directory.
+
+```sh
+python3 -m experiments.native_modality_v16.storage.crash /path/to/reflex-v16.elf /tmp/crash16
+```
+
+The driver acquires three leaves in the production guest. It tests an edit that adds and changes records and replaces a report while switching its dependency from subtraction to multiplication. It kills QEMU before persistence at four edit boundaries and during a checkpoint after invalidation, halfway through payload I/O, after the body flush, after publication and after the final flush. The fourth phase admits either intact generation because the acknowledged write may have reached stable media before flush. Every reboot checks results, underlying records, leaf behavior, pins and zero report inference. The rollback tests cover a lost staged rollback, explicit reread and committed rollback. Additional tests damage the newest body, then both bodies.
+
+The harness copies previously committed virtual media to isolate each scenario. It does not import host-serialized state. Traces and the raw disks stay outside Git. Killing a QEMU process does not remove power from the host or model all device cache failures. Physical durability remains untested.

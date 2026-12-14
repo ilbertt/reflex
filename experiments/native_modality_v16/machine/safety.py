@@ -60,4 +60,3 @@ def verify(image, path):
 
 if __name__=="__main__":
     print(json.dumps(verify(*map(Path,sys.argv[1:]))))
-
