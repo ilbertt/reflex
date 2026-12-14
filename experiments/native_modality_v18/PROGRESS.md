@@ -11,3 +11,7 @@ Preregistration 1f16c88 preceded training. Boat rejected a development scan with
 The old two-slot store reproduced loss of the predecessor. Phase-zero investigation and development ran concurrently because consolidation had already happened. Storage remained a release gate. New retention and instrumentation landed at bd00f5d after the C and guest trials. An independent migration test initially expected the generation query to return the staged predecessor. The API reports the latest generation. The corrected test still checks the staged bytes separately. No historical release moved.
 
 The [report](REPORT.md) records all system and model outcomes. Scripts, models, traces and boot media are indexed in the [replay guide](README.md). The published clean replay receipt belongs to the release so that it can identify the unchanged source commit. The fresh dialogue failed and remains a required negative control. Do not equate replay with fresh GPU training.
+
+## Reliability revision
+
+9474cfb is the immutable first v18 tag. Its public replay exposed a busy flush before the nominal deadline. Three independent boots of the original failure image recovered the latest generation. The v18.1 revision records a new polling stage, uses the calibrated clock, and replays the archived fault on three copies for 60 more commits. Retain the failed receipt and original tag. The original model runs and numerical scores are unchanged.

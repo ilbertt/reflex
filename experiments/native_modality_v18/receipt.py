@@ -44,6 +44,8 @@ def verify(d):
     assert len(cuts)==20 and all(c['prior_status']==0 for c in cuts if c['version']==18)
     report['retention']=cuts
     report['fault_tests']=(new/'retention.log').read_text().splitlines()
+    report['captured_flush']=read(new/'flush/flush.json')
+    assert report['captured_flush']['commits']==60
     for path in (original,new):
         result=legacy(path/'legacy')
         assert len(result['checks']['fixture'])==129 and len(result['checks']['protection'])==57

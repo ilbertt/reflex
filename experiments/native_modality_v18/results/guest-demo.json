@@ -341,7 +341,7 @@
         "correct": false,
         "decoder_status": 0,
         "expected": 2,
-        "inferred_ms": 13.554049926042188,
+        "inferred_ms": 9.900779523593064,
         "prompt": "Count the zero entries in the column",
         "rows": [
           [
@@ -465,7 +465,7 @@
             0
           ]
         ],
-        "validation_ms": 0.9533780711265089,
+        "validation_ms": 0.7763404881950111,
         "validation_status": 0
       },
       {
@@ -792,16 +792,16 @@
         "correct": false,
         "decoder_status": 0,
         "expected": 2,
-        "inferred_ms": 12.433599977008415,
+        "inferred_ms": 7.013036388734047,
         "prompt": "Count the negative entries in the column",
         "rows": [],
-        "validation_ms": 0.09689052714235454,
+        "validation_ms": 0.14815095409739898,
         "validation_status": 1
       }
     ],
     "boot_ms": [
-      648.602025,
-      669.237207
+      408.050105,
+      485.976513
     ],
     "disk_sha256": "a7d567ae5a2b078b349a65376e0cfbeccf055adc9cad1032bdd2adcf799549fd",
     "frame_count": 97,
@@ -1177,7 +1177,7 @@
         "correct": true,
         "decoder_status": 0,
         "expected": 1,
-        "inferred_ms": 13.722869598873102,
+        "inferred_ms": 9.453563566014722,
         "prompt": "Count how many values in xs are negative.",
         "rows": [
           [
@@ -1295,7 +1295,7 @@
             0
           ]
         ],
-        "validation_ms": 1.1054299227706446,
+        "validation_ms": 0.7625712127137833,
         "validation_status": 0
       },
       {
@@ -1626,7 +1626,7 @@
         "correct": true,
         "decoder_status": 0,
         "expected": 10,
-        "inferred_ms": 10.767988045621111,
+        "inferred_ms": 6.657552290354064,
         "prompt": "Total only the positive entries in xs, counting repeats.",
         "rows": [
           [
@@ -1750,13 +1750,13 @@
             0
           ]
         ],
-        "validation_ms": 0.059422698785546735,
+        "validation_ms": 0.04073048084031292,
         "validation_status": 0
       }
     ],
     "boot_ms": [
-      522.321227,
-      726.979586
+      497.864398,
+      426.312399
     ],
     "disk_sha256": "2f979c5fc62f30b18c617b5c3b88d8c484b7069f3e1f9dd57a52f6d12a41f494",
     "frame_count": 105,

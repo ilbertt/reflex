@@ -1,6 +1,6 @@
 # Reflex v18 · Symbolic native programming
 
-[Findings](REPORT.md) · [Graph ABI](GRAPH.md) · [Evidence](https://github.com/ilbertt/reflex/releases/tag/native-modality-v18-evidence) · [Fresh request failure](https://github.com/ilbertt/reflex/releases/download/native-modality-v18-evidence/primary.mp4) · [Familiar control](https://github.com/ilbertt/reflex/releases/download/native-modality-v18-evidence/seen.mp4)
+[Findings](REPORT.md) · [Graph ABI](GRAPH.md) · [Evidence](https://github.com/ilbertt/reflex/releases/tag/native-modality-v18.1-evidence) · [Fresh request failure](https://github.com/ilbertt/reflex/releases/download/native-modality-v18.1-evidence/primary.mp4) · [Familiar control](https://github.com/ilbertt/reflex/releases/download/native-modality-v18.1-evidence/seen.mp4)
 
 ## Boot the graphical machine
 
@@ -36,7 +36,7 @@ Wait for a successful disk status after each save. Restart with the same command
 Use a fresh anonymous checkout on Boat, Ubuntu x86-64 with Python 3.11 or 3.12. Install git, curl, clang, lld, llvm, build-essential, mtools, zstd, ffmpeg, python3-numpy, qemu-system-x86, seabios, ipxe-qemu and ovmf. Use an isolated CPU PyTorch environment with torch 2.6.0, transformers 4.51.3, accelerate 1.6.0, NumPy below 2.3 and safetensors. Set TORCH_PYTHON to its absolute interpreter path. Set QEMU_ROM to a directory with edk2-x86_64-code.fd and edk2-i386-vars.fd linked to the OVMF_CODE_4M.fd and OVMF_VARS_4M.fd files. Leave assertions enabled.
 
 ```sh
-git clone --branch native-modality-v18-evidence https://github.com/ilbertt/reflex.git replay18
+git clone --branch native-modality-v18.1-evidence https://github.com/ilbertt/reflex.git replay18
 cd replay18
 git config core.hooksPath .githooks
 bash experiments/native_modality_v18/reproduce.sh /home/user/new-replay
@@ -66,3 +66,7 @@ OPENBLAS_NUM_THREADS=1 python -m "$p.devices" /root/devices.json
 ```
 
 Keep regenerated outputs separate. Floating-point kernels, sampling and timing need not match. On Boat, use score, diagnostics, stress and audit_devices as in reproduce.sh to evaluate a new run without replacing the archived data.
+
+## Storage revision and supplementary checks
+
+The original v18 guest timed out while polling the ATA flush path. Use the v18.1 tag and the checksums in this checkout. The replay restores the earlier failure media, tests the revised driver, then exercises 60 saves on three copies. The v18.1 release includes a supplementary post-hoc timing audit. To repeat it after the main replay, use the matching source checkout and run `PYTHONPATH=. python3 /home/user/new-replay/budget_audit.py /home/user/new-replay`. Compare with the adjacent budget_audit.json file. These checks do not regenerate GPU outputs.

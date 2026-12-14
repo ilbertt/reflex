@@ -16,11 +16,12 @@ def prepare(out, probe):
     prepare17(out, probe)
     derive(out/'snapshot15.inc', out/'snapshot15.inc', [
         ('#include "storage/disk.inc"', '#include "disk18.inc"')])
-    derive(v17.V16/'storage/disk.inc', out/'disk18.inc', [
+    driver = v17.V16/'storage/disk.inc'
+    source = driver.read_text()
+    wait = source[source.index('static int ata_wait('):source.index('static int ata_start(')]
+    derive(driver, out/'disk18.inc', [
         ('#include "store.h"', '#include "store18.h"'),
-        ('static int ata_wait(int data){',
-         'static int ata_op,ata_lba,ata_status,ata_phase;\nstatic int ata_wait(int data){'),
-        ('unsigned s=ata_in(0x1f7);', 'unsigned s=ata_in(0x1f7); ata_status=(int)s;'),
+        (wait, 'static int ata_op,ata_lba,ata_status,ata_phase;\n#include "wait18.h"\n'),
         ('ata_out(0x1f6,0xe0);', 'ata_lba=lba;ata_op=op;ata_out(0x1f6,0xe0);'),
         ('if(cut16!=phase)return;', 'ata_phase=phase;if(cut16!=phase)return;'),
         ('cut16=phase;', 'cut16=phase;ata_phase=0;'),
@@ -28,8 +29,11 @@ def prepare(out, probe):
     if(fault16){
         int detail[]={ata_phase,ata_op,ata_lba,ata_status};
         vals("IO18",detail,4);
+        int why[]={ata_stage,(int)ata_reason,(int)ata_polls};
+        vals("WAIT18",why,3);
     }''')])
     (out/'store18.h').write_bytes((ROOT/'storage/store.h').read_bytes())
+    (out/'wait18.h').write_bytes((ROOT/'storage/wait.h').read_bytes())
     derive(out/'kernel.inc', out/'kernel.inc', [
         ('#include "guest/program.inc"', '#include "guest/program.inc"\n#include "guest/program18.inc"'),
         ('int native=command17(s);', 'int native=command18(s);if(native<0)native=command17(s);'),

@@ -3,6 +3,9 @@ set -euo pipefail
 out=${1:?output directory}
 here=experiments/native_modality_v18/storage
 flags=(-std=c11 -O2 -Wall -Wextra -Werror -fsanitize=undefined -fno-sanitize-recover=all)
+sed -n '/^static int ata_wait(/,/^}/p' experiments/native_modality_v16/storage/disk.inc > "$out/legacy_wait.h"
+cc "${flags[@]}" -I"$out" "$here/wait_test.c" -o "$out/wait-test"
+"$out/wait-test"
 for version in RELEASE17 CURRENT18; do
   echo "$version"
   cc "${flags[@]}" -D"$version" "$here/compare.c" -o "$out/$version"

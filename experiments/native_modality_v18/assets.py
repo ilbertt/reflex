@@ -6,7 +6,7 @@ from ..native_modality_v17 import assets
 
 ROOT = Path(__file__).resolve().parent
 BASE = ROOT.parent/'native_modality_v11/.runs/release/reflex-v11.elf'
-TAG = 'native-modality-v18-evidence'
+TAG = 'native-modality-v18.1-evidence'
 URL = 'https://github.com/ilbertt/reflex/releases/download/'+TAG
 ELF, UEFI, BUNDLE = 'reflex-v18.elf', 'reflex-v18-uefi.img', 'reflex-v18-images.tar.gz'
 

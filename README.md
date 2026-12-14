@@ -2,7 +2,7 @@
 
 Reflex is an experimental neural computing environment for x86-64 emulation. A person describes a computation. A model in the guest emits numerical instructions, the runtime checks them, and the user confirms an example before installation. Saved programs can process new records after a reboot without running the model again.
 
-**Develop on `main`.** [v18 findings](experiments/native_modality_v18/REPORT.md) · [Evidence and boot media](https://github.com/ilbertt/reflex/releases/tag/native-modality-v18-evidence) · [Recorded control](https://github.com/ilbertt/reflex/releases/download/native-modality-v18-evidence/seen.mp4) · [Historical tags](docs/milestones.md) · [Roadmap](PRODUCT_ROADMAP.md)
+**Develop on `main`.** [v18 findings](experiments/native_modality_v18/REPORT.md) · [Evidence and boot media](https://github.com/ilbertt/reflex/releases/tag/native-modality-v18.1-evidence) · [Recorded control](https://github.com/ilbertt/reflex/releases/download/native-modality-v18.1-evidence/seen.mp4) · [Historical tags](docs/milestones.md) · [Roadmap](PRODUCT_ROADMAP.md)
 
 ![A restored positive-sum worker returns 13 after a new input](experiments/native_modality_v18/results/seen.png)
 
