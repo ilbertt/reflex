@@ -60,13 +60,14 @@ def trial(program, graph, cases, run, lib):
 
 
 def evaluate(item, pred, name, run, lib):
-    graph = name != "sequential"
+    graph = name not in ("sequential", "matched")
     if graph:
         ref, cases = item["actions"], item["hidden"]
         tf, given = pred["teacher_" + name], pred["structure_" + name]
     else:
         ref = item["rows"]
-        cases = [[x, s, 0, y, ns, x] for x, s, y, ns in item["cases"][3:]]
+        cases = (item["hidden"] if name == "matched" else
+                 [[x, s, 0, y, ns, x] for x, s, y, ns in item["cases"][3:]])
         tf, given = pred["teacher"], pred["teacher_op"]
     assert item["id"] == pred["id"] and len(cases) == 40
     assert len(tf) == len(given) == len(ref) + 1 and given[-1][0] == 0

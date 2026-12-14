@@ -24,4 +24,6 @@ case "$mode" in standalone) ;; firmware) args+=(--firmware-layout);; fixture|fix
 if [[ "$mode" == fixture-firmware ]]; then args+=(--firmware-layout); fi
 args+=(--source "$v14/guidance/policy.c" --source "$v14/guidance/operands.c" --source "$v13/guidance/actions.c" --include "$v14/guidance")
 
-"$py" -m experiments.native_modality_v17.machine.build --out-dir "$out" "${args[@]}"
+builder=experiments.native_modality_v17.machine.build
+if [[ ${3:-} == graph18 ]]; then builder=experiments.native_modality_v18.build; fi
+"$py" -m "$builder" --out-dir "$out" "${args[@]}"
