@@ -1,0 +1,165 @@
+{
+  "sha256": "bdfea0b2e39a1014826ec7b83f22c1d139889694247f3797c687420d8e5dba87",
+  "cohorts": {
+    "train": {
+      "tasks": 180,
+      "canonical": 180,
+      "train_overlap": 180,
+      "v18_overlap": 16,
+      "coarse": 177,
+      "max_actions": 43,
+      "max_rows": 26,
+      "checks": 7740,
+      "overflows": 1150,
+      "max_steps": 1226
+    },
+    "dev": {
+      "tasks": 8,
+      "canonical": 8,
+      "train_overlap": 0,
+      "v18_overlap": 0,
+      "coarse": 2,
+      "max_actions": 9,
+      "max_rows": 6,
+      "checks": 344,
+      "overflows": 28,
+      "max_steps": 6
+    },
+    "A": {
+      "tasks": 8,
+      "canonical": 8,
+      "train_overlap": 8,
+      "v18_overlap": 8,
+      "coarse": 8,
+      "max_actions": 38,
+      "max_rows": 21,
+      "checks": 344,
+      "overflows": 8,
+      "max_steps": 906
+    },
+    "B": {
+      "tasks": 8,
+      "canonical": 8,
+      "train_overlap": 8,
+      "v18_overlap": 8,
+      "coarse": 8,
+      "max_actions": 39,
+      "max_rows": 25,
+      "checks": 344,
+      "overflows": 7,
+      "max_steps": 973
+    },
+    "C": {
+      "tasks": 16,
+      "canonical": 16,
+      "train_overlap": 0,
+      "v18_overlap": 0,
+      "coarse": 15,
+      "max_actions": 61,
+      "max_rows": 36,
+      "checks": 688,
+      "overflows": 35,
+      "max_steps": 37324
+    },
+    "D": {
+      "tasks": 8,
+      "canonical": 8,
+      "train_overlap": 0,
+      "v18_overlap": 0,
+      "coarse": 6,
+      "max_actions": 19,
+      "max_rows": 10,
+      "checks": 344,
+      "overflows": 25,
+      "max_steps": 10
+    },
+    "E": {
+      "tasks": 8,
+      "canonical": 8,
+      "train_overlap": 0,
+      "v18_overlap": 0,
+      "coarse": 8,
+      "max_actions": 42,
+      "max_rows": 25,
+      "checks": 344,
+      "overflows": 41,
+      "max_steps": 1036
+    },
+    "training_control_flows": 5,
+    "historical_and_retained": 333,
+    "behavioral_overlap": {
+      "test.credits": [
+        "v16.credits",
+        "v18.train.credits.0",
+        "train.credits"
+      ],
+      "test.frost": [
+        "v16.frost",
+        "v18.train.frost.1",
+        "train.frost"
+      ],
+      "test.energy": [
+        "v16.energy",
+        "v18.train.energy.2",
+        "train.energy"
+      ],
+      "test.absolute": [
+        "v18.train.absolute.3",
+        "train.absolute"
+      ],
+      "test.twice": [
+        "v18.train.twice.4",
+        "train.twice"
+      ],
+      "test.size": [
+        "v17.train.size",
+        "v18.train.size.5",
+        "v18.train.scale.9",
+        "train.size"
+      ],
+      "test.saved": [
+        "v17.train.saved",
+        "v18.train.saved.6",
+        "train.saved"
+      ],
+      "test.save_size": [
+        "v17.train.set_length",
+        "v18.train.save_size.7",
+        "train.save_size"
+      ],
+      "test.shift": [
+        "v18.train.shift.17",
+        "train.shift"
+      ],
+      "test.scale": [
+        "v17.directed.diameter",
+        "v18.train.scale.18",
+        "train.scale"
+      ],
+      "test.reset": [
+        "v18.train.reset.19",
+        "train.reset"
+      ],
+      "test.cap": [
+        "v18.train.cap.20",
+        "train.cap"
+      ],
+      "test.threshold": [
+        "v18.train.threshold.21",
+        "train.threshold"
+      ],
+      "test.add_each": [
+        "v18.train.add_each.22",
+        "train.add_each"
+      ],
+      "test.weighted": [
+        "v18.train.weighted.23",
+        "train.weighted"
+      ],
+      "test.count_above": [
+        "v18.train.count_above.24",
+        "train.count_above"
+      ]
+    }
+  }
+}
