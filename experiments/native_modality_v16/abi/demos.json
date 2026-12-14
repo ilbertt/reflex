@@ -1,0 +1,30 @@
+{
+  "source": "study/demo.json",
+  "tasks": [
+    {
+      "job": 0,
+      "column": 1,
+      "request": "Sum the squares of the even amounts.",
+      "probe": 20,
+      "initial": 36100,
+      "after_edit": 0,
+      "after_append": 6400,
+      "post_boot": 6400
+    },
+    {
+      "job": 1,
+      "column": 0,
+      "request": "Count how many entries are even.",
+      "probe": 3,
+      "initial": 3,
+      "after_edit": 3,
+      "after_append": 3,
+      "post_boot": 4
+    }
+  ],
+  "priorities": [
+    "Give both jobs an equal share.",
+    "Prioritize the first job.",
+    "Favor the second job."
+  ]
+}
