@@ -1,0 +1,6792 @@
+{
+  "corpus": {
+    "checks": 6321,
+    "pairs_sha256": "caf051a2de4c178ae6ed2b1adb46b860192e476f9fe5f0bb338d88396ecfb410",
+    "panels": {
+      "dev": {
+        "cases": 258,
+        "distinct_numeric": 3,
+        "families": [
+          "diameter",
+          "edges",
+          "triples"
+        ],
+        "max_rows": 11,
+        "min_rows": 3,
+        "opcode_sequences": 3,
+        "requests": 6,
+        "sources": {
+          "independent": 6
+        }
+      },
+      "test": {
+        "cases": 860,
+        "distinct_numeric": 10,
+        "families": [
+          "area",
+          "climb",
+          "endpoint",
+          "gated_energy",
+          "line_prefix",
+          "persistent_floor",
+          "prefix",
+          "range",
+          "sentinel",
+          "stamp"
+        ],
+        "max_rows": 18,
+        "min_rows": 3,
+        "opcode_sequences": 10,
+        "requests": 20,
+        "sources": {
+          "independent": 20
+        }
+      },
+      "train": {
+        "cases": 4773,
+        "distinct_numeric": 32,
+        "families": [
+          "absolute",
+          "clear",
+          "count_even",
+          "count_match",
+          "count_odd",
+          "count_positive",
+          "credits",
+          "debit",
+          "decrement",
+          "distance",
+          "energy",
+          "first",
+          "floor",
+          "frost",
+          "greater",
+          "high",
+          "increment",
+          "inversions",
+          "last",
+          "lines",
+          "remaining",
+          "saved",
+          "saved_square",
+          "set_length",
+          "size",
+          "spaces",
+          "squared_state",
+          "sum_negative",
+          "total",
+          "upper_middle",
+          "wallet",
+          "weighted"
+        ],
+        "max_rows": 33,
+        "min_rows": 2,
+        "opcode_sequences": 28,
+        "requests": 111,
+        "sources": {
+          "coder": 15,
+          "synthetic": 96
+        }
+      },
+      "wording": {
+        "cases": 430,
+        "distinct_numeric": 5,
+        "families": [
+          "count_even",
+          "energy",
+          "high",
+          "size",
+          "total"
+        ],
+        "max_rows": 13,
+        "min_rows": 2,
+        "opcode_sequences": 5,
+        "requests": 10,
+        "sources": {
+          "independent": 10
+        }
+      }
+    },
+    "requests": 147
+  },
+  "devices": {
+    "compare": {
+      "det_minus_ref_test_data": 0,
+      "neural_minus_det_test_data": -4,
+      "neural_minus_det_train_data": -16
+    },
+    "controllers": [
+      0,
+      1
+    ],
+    "invalid": {
+      "bound": 20,
+      "mask": 12,
+      "n": 106,
+      "owner": 32,
+      "range": 12,
+      "safe": 1,
+      "state": 4,
+      "timeout": 8,
+      "width": 18
+    },
+    "max_acts": 24,
+    "methods": {
+      "deterministic": {
+        "all": {
+          "data_ok": 20,
+          "effect_ok": 20,
+          "n": 20,
+          "neg": 0
+        },
+        "test": {
+          "data_ok": 4,
+          "effect_ok": 4,
+          "n": 4,
+          "neg": 0
+        },
+        "train": {
+          "data_ok": 16,
+          "effect_ok": 16,
+          "n": 16,
+          "neg": 0
+        }
+      },
+      "neural": {
+        "all": {
+          "data_ok": 0,
+          "effect_ok": 0,
+          "n": 20,
+          "neg": 20
+        },
+        "test": {
+          "data_ok": 0,
+          "effect_ok": 0,
+          "n": 4,
+          "neg": 4
+        },
+        "train": {
+          "data_ok": 0,
+          "effect_ok": 0,
+          "n": 16,
+          "neg": 16
+        }
+      },
+      "reference": {
+        "all": {
+          "data_ok": 20,
+          "effect_ok": 20,
+          "n": 20,
+          "neg": 0
+        },
+        "test": {
+          "data_ok": 4,
+          "effect_ok": 4,
+          "n": 4,
+          "neg": 0
+        },
+        "train": {
+          "data_ok": 16,
+          "effect_ok": 16,
+          "n": 16,
+          "neg": 0
+        }
+      }
+    },
+    "n": 20,
+    "neural_field": {
+      "test_hits": 4,
+      "test_n": 28,
+      "train_hits": 26,
+      "train_n": 112
+    },
+    "recovery": {
+      "n": 4,
+      "passed": 4
+    },
+    "retention": {
+      "match": 60,
+      "n": 60
+    },
+    "seed": 17,
+    "split_mod": 5,
+    "split_rem": 4,
+    "test_ids": [
+      4,
+      9,
+      14,
+      19
+    ],
+    "test_ready_bits": [
+      5
+    ],
+    "test_types": [
+      0,
+      1
+    ],
+    "train_ids": [
+      0,
+      1,
+      2,
+      3,
+      5,
+      6,
+      7,
+      8,
+      10,
+      11,
+      12,
+      13,
+      15,
+      16,
+      17,
+      18
+    ],
+    "train_ready_bits": [
+      1,
+      2,
+      3,
+      4
+    ],
+    "version": 17
+  },
+  "guest": {
+    "model_sha256": "96539d954fa06e64e06ee54deeed235f5821a209d1bd29a73d4ef62ab7e64485",
+    "split": {
+      "dev": {
+        "calls": 74,
+        "correct": 0,
+        "exact": 0,
+        "hidden_trials": 240,
+        "parity": 6,
+        "requests": 6,
+        "stopped": 6,
+        "valid": 6
+      },
+      "test": {
+        "calls": 217,
+        "correct": 0,
+        "exact": 0,
+        "hidden_trials": 600,
+        "parity": 20,
+        "requests": 20,
+        "stopped": 20,
+        "valid": 15
+      },
+      "train": {
+        "calls": 1137,
+        "correct": 111,
+        "exact": 111,
+        "hidden_trials": 4440,
+        "parity": 111,
+        "requests": 111,
+        "stopped": 111,
+        "valid": 111
+      },
+      "wording": {
+        "calls": 115,
+        "correct": 2,
+        "exact": 2,
+        "hidden_trials": 280,
+        "parity": 10,
+        "requests": 10,
+        "stopped": 10,
+        "valid": 7
+      }
+    }
+  },
+  "guest_training": {
+    "cuda": "12.4",
+    "decoder": "task-only MLP",
+    "device": "cuda",
+    "output_rows_max": 40,
+    "parameters": 459142,
+    "peak_bytes": 34253824,
+    "samples_per_second": 12717.587408436597,
+    "seconds": 5.236842324025929,
+    "seed": 1701,
+    "sha256": "96539d954fa06e64e06ee54deeed235f5821a209d1bd29a73d4ef62ab7e64485",
+    "split": {
+      "dev": {
+        "exact": 0,
+        "n": 6,
+        "stopped": 6
+      },
+      "test": {
+        "exact": 0,
+        "n": 20,
+        "stopped": 20
+      },
+      "train": {
+        "exact": 111,
+        "n": 111,
+        "stopped": 111
+      },
+      "wording": {
+        "exact": 2,
+        "n": 10,
+        "stopped": 10
+      }
+    },
+    "steps": 600,
+    "torch": "2.4.1+cu124",
+    "train_progress": [
+      {
+        "loss": 16.261985778808594,
+        "n": 1137,
+        "step": 1,
+        "teacher_row_correct": 0
+      },
+      {
+        "loss": 0.00036553828977048397,
+        "n": 1137,
+        "step": 100,
+        "teacher_row_correct": 1137
+      },
+      {
+        "loss": 0.0002699355536606163,
+        "n": 1137,
+        "step": 300,
+        "teacher_row_correct": 1137
+      },
+      {
+        "loss": 0.00018525317136663944,
+        "n": 1137,
+        "step": 500,
+        "teacher_row_correct": 1137
+      },
+      {
+        "loss": 0.00011132113286294043,
+        "n": 1137,
+        "step": 600,
+        "teacher_row_correct": 1137
+      }
+    ]
+  },
+  "illustration": {
+    "attempts": [
+      {
+        "admission_status": 0,
+        "column": 0,
+        "correct": true,
+        "decoder_status": 0,
+        "expected": 23,
+        "id": "wording.high.0",
+        "inferred_ms": 4.739201132803262,
+        "keyboard_to_decision_ms": 1922.145567,
+        "observed": [
+          0,
+          1,
+          0,
+          0,
+          1,
+          0,
+          23,
+          0,
+          29,
+          1
+        ],
+        "passes": 14,
+        "program": [
+          [
+            2,
+            1,
+            0,
+            0
+          ],
+          [
+            5,
+            2,
+            1,
+            0
+          ],
+          [
+            15,
+            1,
+            12,
+            0
+          ],
+          [
+            18,
+            4,
+            0,
+            3
+          ],
+          [
+            9,
+            5,
+            3,
+            1
+          ],
+          [
+            15,
+            5,
+            12,
+            0
+          ],
+          [
+            18,
+            6,
+            0,
+            3
+          ],
+          [
+            9,
+            7,
+            4,
+            6
+          ],
+          [
+            15,
+            7,
+            10,
+            0
+          ],
+          [
+            11,
+            4,
+            6,
+            0
+          ],
+          [
+            6,
+            3,
+            3,
+            2
+          ],
+          [
+            14,
+            4,
+            0,
+            0
+          ],
+          [
+            13,
+            4,
+            0,
+            0
+          ]
+        ],
+        "prompt": "Find my largest measurement or zero for no data.",
+        "validation_status": 0
+      },
+      {
+        "admission_status": 0,
+        "column": 1,
+        "correct": true,
+        "decoder_status": 0,
+        "expected": 42,
+        "id": "wording.high.1",
+        "inferred_ms": 2.966078476591132,
+        "keyboard_to_decision_ms": 1887.656853,
+        "observed": [
+          0,
+          1,
+          1,
+          0,
+          1,
+          0,
+          42,
+          0,
+          36,
+          1
+        ],
+        "passes": 14,
+        "program": [
+          [
+            2,
+            1,
+            0,
+            0
+          ],
+          [
+            5,
+            2,
+            1,
+            0
+          ],
+          [
+            15,
+            1,
+            12,
+            0
+          ],
+          [
+            18,
+            4,
+            0,
+            3
+          ],
+          [
+            9,
+            5,
+            3,
+            1
+          ],
+          [
+            15,
+            5,
+            12,
+            0
+          ],
+          [
+            18,
+            6,
+            0,
+            3
+          ],
+          [
+            9,
+            7,
+            4,
+            6
+          ],
+          [
+            15,
+            7,
+            10,
+            0
+          ],
+          [
+            11,
+            4,
+            6,
+            0
+          ],
+          [
+            6,
+            3,
+            3,
+            2
+          ],
+          [
+            14,
+            4,
+            0,
+            0
+          ],
+          [
+            13,
+            4,
+            0,
+            0
+          ]
+        ],
+        "prompt": "Return the maximum reading, defaulting to zero.",
+        "validation_status": 0
+      }
+    ],
+    "boots": [
+      {
+        "boot_ms": 1915.715973,
+        "disk": [
+          1,
+          0,
+          2,
+          57416,
+          0
+        ],
+        "mount_ms": 1.2177470552550056,
+        "name": "new"
+      },
+      {
+        "boot_ms": 413.272843,
+        "disk": [
+          1,
+          1,
+          0,
+          57416,
+          0
+        ],
+        "mount_ms": 14.281539639198389,
+        "name": "cold"
+      }
+    ],
+    "disk_sha256": "bbb31c27acc8fab9b27d8d6a0713a481628671ce41d37885acd47c9905b34394",
+    "events": [
+      {
+        "additional_forwards": 0,
+        "column": 0,
+        "correct": true,
+        "expected": 29,
+        "label": "updated-x",
+        "observed": [
+          0,
+          1,
+          0,
+          0,
+          2,
+          0,
+          29,
+          0,
+          37,
+          1
+        ],
+        "row": [
+          29,
+          28,
+          0
+        ]
+      },
+      {
+        "additional_forwards": 0,
+        "column": 1,
+        "correct": true,
+        "expected": 57,
+        "label": "updated-y",
+        "observed": [
+          0,
+          1,
+          1,
+          0,
+          2,
+          0,
+          57,
+          0,
+          44,
+          1
+        ],
+        "row": [
+          30,
+          57,
+          1
+        ]
+      },
+      {
+        "additional_forwards": 0,
+        "column": 1,
+        "correct": true,
+        "expected": 81,
+        "label": "post-boot",
+        "observed": [
+          0,
+          1,
+          1,
+          0,
+          3,
+          0,
+          81,
+          0,
+          52,
+          1
+        ],
+        "row": [
+          47,
+          81,
+          1
+        ]
+      }
+    ],
+    "family": "high",
+    "frame_count": 102,
+    "frames": [
+      "00-empty.ppm",
+      "01-readings.ppm",
+      "02-proposal-0.ppm",
+      "03-decision-0.ppm",
+      "04-updated-x.ppm",
+      "05-proposal-1.ppm",
+      "06-decision-1.ppm",
+      "07-updated-y.ppm",
+      "08-committed.ppm",
+      "09-restored.ppm",
+      "10-post-boot.ppm"
+    ],
+    "keyboard": [
+      "/table 0 1 1 4",
+      "/row 0 9 20 1",
+      "/row 0 23 17 1",
+      "/row 0 -4 42 0",
+      "/program 0 0 Find my largest measurement or zero for no data.",
+      "/admit 4",
+      "/row 0 29 28 0",
+      "/program 0 1 Return the maximum reading, defaulting to zero.",
+      "/admit 4",
+      "/row 0 30 57 1",
+      "/persist",
+      "/row 0 47 81 1",
+      "/persist"
+    ],
+    "post_hoc": true,
+    "restored": [
+      0,
+      1,
+      1,
+      0,
+      2,
+      0,
+      57,
+      0,
+      44,
+      1
+    ],
+    "restored_forwards": 0,
+    "scope": "Two phrasings of one familiar algorithm, selected after scoring. The operator changes the column binding.",
+    "scored": false,
+    "success": true,
+    "write_ms": [
+      10.491097241582928,
+      18.55154547560879
+    ]
+  },
+  "images": {
+    "archive_sha256": "8616dbec73a2199d6abedf1f3527eccbcdef19e39de82e79c776e72dddd73f2d",
+    "base_sha256": "5042f95c6d98453d291a853d7672f9123cba3d63e9a6262ecaa5bcb9ed47067c",
+    "images": {
+      "reflex-v17-uefi.img": {
+        "bytes": 546308096,
+        "sha256": "3af7f687a964032512c020cce948f8e3a40678edb2dc420ec65c86c0740639b2",
+        "shared_bytes": 507985804
+      },
+      "reflex-v17.elf": {
+        "bytes": 510173812,
+        "sha256": "801594672d6bc6514f00c997478a483a3bf9a96445df7ad550757113c8988ffc",
+        "shared_bytes": 507985804
+      }
+    }
+  },
+  "layout": {
+    "direct": {
+      "elf_bytes": 510173812,
+      "elf_sha256": "801594672d6bc6514f00c997478a483a3bf9a96445df7ad550757113c8988ffc",
+      "entry": 1048624,
+      "fixed_text_bytes": 200915,
+      "linked_span_bytes": 523002208,
+      "load_base": 1048576,
+      "mapped_page_span_bytes": 523005952,
+      "model_scratch_bytes": 8015168,
+      "sections": {
+        ".bss": {
+          "address": 511221760,
+          "bytes": 4806204,
+          "file_bytes": 0
+        },
+        ".data": {
+          "address": 511217664,
+          "bytes": 200,
+          "file_bytes": 200
+        },
+        ".rodata": {
+          "address": 1253376,
+          "bytes": 120444,
+          "file_bytes": 120444
+        },
+        ".scratch": {
+          "address": 516030464,
+          "bytes": 8015168,
+          "file_bytes": 0
+        },
+        ".text": {
+          "address": 1048576,
+          "bytes": 200915,
+          "file_bytes": 200915
+        },
+        ".userstack": {
+          "address": 524046336,
+          "bytes": 4448,
+          "file_bytes": 0
+        },
+        ".weights": {
+          "address": 1376256,
+          "bytes": 509838824,
+          "file_bytes": 509838824
+        }
+      },
+      "weight_bytes": 509838824,
+      "weights_sha256": "526476874303aa0bb6d21852475bc410910b6d520d04c151ae373a6b6855a62c"
+    },
+    "firmware": {
+      "elf_bytes": 510173812,
+      "elf_sha256": "dbba1264d60ede62db06157ed5da77474c58952c2fd24570b80636ef4a7ef167",
+      "entry": 16777264,
+      "fixed_text_bytes": 201235,
+      "linked_span_bytes": 523002208,
+      "load_base": 16777216,
+      "mapped_page_span_bytes": 523005952,
+      "model_scratch_bytes": 8015168,
+      "sections": {
+        ".bss": {
+          "address": 526950400,
+          "bytes": 4806204,
+          "file_bytes": 0
+        },
+        ".data": {
+          "address": 526946304,
+          "bytes": 200,
+          "file_bytes": 200
+        },
+        ".rodata": {
+          "address": 16982016,
+          "bytes": 120508,
+          "file_bytes": 120508
+        },
+        ".scratch": {
+          "address": 531759104,
+          "bytes": 8015168,
+          "file_bytes": 0
+        },
+        ".text": {
+          "address": 16777216,
+          "bytes": 201235,
+          "file_bytes": 201235
+        },
+        ".userstack": {
+          "address": 539774976,
+          "bytes": 4448,
+          "file_bytes": 0
+        },
+        ".weights": {
+          "address": 17104896,
+          "bytes": 509838824,
+          "file_bytes": 509838824
+        }
+      },
+      "weight_bytes": 509838824,
+      "weights_sha256": "526476874303aa0bb6d21852475bc410910b6d520d04c151ae373a6b6855a62c"
+    }
+  },
+  "legacy": {
+    "checks": {
+      "fixture": 129,
+      "protection": 57
+    },
+    "context": 30,
+    "disk_boots": 25,
+    "forced_terminations": 13,
+    "v15": {
+      "deterministic": 5,
+      "exact": 12,
+      "fresh": 12,
+      "interactive_det": 12,
+      "memory": 12,
+      "neural": 8,
+      "oracle": 16,
+      "v14": 1
+    }
+  },
+  "prior": {
+    "all_program_case_checks": 61440,
+    "coverage": {
+      "1": 0,
+      "120": 10,
+      "16": 2,
+      "32": 2,
+      "64": 2,
+      "8": 0
+    },
+    "first_attribute_hits_on_reachable": {
+      "filter": 0,
+      "reduction": 2,
+      "state": 7,
+      "transform": 3
+    },
+    "n": 16,
+    "oracle_columns": [
+      "first",
+      "any_of_eight"
+    ],
+    "oracle_coverage_on_reachable": {
+      "filter": [
+        2,
+        2
+      ],
+      "filter+state": [
+        2,
+        2
+      ],
+      "filter+transform": [
+        2,
+        2
+      ],
+      "filter+transform+state": [
+        2,
+        2
+      ],
+      "reduction": [
+        0,
+        0
+      ],
+      "reduction+filter": [
+        3,
+        4
+      ],
+      "reduction+filter+state": [
+        3,
+        4
+      ],
+      "reduction+filter+transform": [
+        7,
+        10
+      ],
+      "reduction+filter+transform+state": [
+        10,
+        10
+      ],
+      "reduction+state": [
+        0,
+        0
+      ],
+      "reduction+transform": [
+        0,
+        0
+      ],
+      "reduction+transform+state": [
+        0,
+        0
+      ],
+      "state": [
+        0,
+        0
+      ],
+      "transform": [
+        0,
+        0
+      ],
+      "transform+state": [
+        0,
+        0
+      ]
+    },
+    "rank_max": 119,
+    "rank_median": 114.5,
+    "rank_min": 9,
+    "reachable": 10,
+    "records": [
+      {
+        "first": [
+          1,
+          4,
+          2,
+          1
+        ],
+        "goal": "credits",
+        "ranks": [
+          115
+        ],
+        "status": "abstain",
+        "text": "correct",
+        "wording": 0
+      },
+      {
+        "first": [
+          1,
+          4,
+          2,
+          1
+        ],
+        "goal": "credits",
+        "ranks": [
+          117
+        ],
+        "status": "abstain",
+        "text": "correct",
+        "wording": 1
+      },
+      {
+        "first": [
+          1,
+          4,
+          2,
+          0
+        ],
+        "goal": "frost",
+        "ranks": [
+          9,
+          10,
+          51
+        ],
+        "status": "abstain",
+        "text": "correct",
+        "wording": 0
+      },
+      {
+        "first": [
+          1,
+          4,
+          2,
+          0
+        ],
+        "goal": "frost",
+        "ranks": [
+          9,
+          11,
+          41
+        ],
+        "status": "abstain",
+        "text": "correct",
+        "wording": 1
+      },
+      {
+        "first": [
+          1,
+          4,
+          1,
+          0
+        ],
+        "goal": "energy",
+        "ranks": [
+          94
+        ],
+        "status": "abstain",
+        "text": "correct",
+        "wording": 0
+      },
+      {
+        "first": [
+          1,
+          4,
+          2,
+          0
+        ],
+        "goal": "energy",
+        "ranks": [
+          100
+        ],
+        "status": "abstain",
+        "text": "correct",
+        "wording": 1
+      },
+      {
+        "first": [
+          1,
+          4,
+          2,
+          1
+        ],
+        "goal": "floor",
+        "ranks": [
+          116
+        ],
+        "status": "abstain",
+        "text": "correct",
+        "wording": 0
+      },
+      {
+        "first": [
+          1,
+          4,
+          2,
+          0
+        ],
+        "goal": "floor",
+        "ranks": [
+          114
+        ],
+        "status": "abstain",
+        "text": "correct",
+        "wording": 1
+      },
+      {
+        "first": [
+          1,
+          4,
+          2,
+          0
+        ],
+        "goal": "inversions",
+        "ranks": [],
+        "status": "abstain",
+        "text": "correct",
+        "wording": 0
+      },
+      {
+        "first": [
+          1,
+          4,
+          2,
+          0
+        ],
+        "goal": "inversions",
+        "ranks": [],
+        "status": "abstain",
+        "text": "wrong",
+        "wording": 1
+      },
+      {
+        "first": [
+          1,
+          4,
+          2,
+          0
+        ],
+        "goal": "lines",
+        "ranks": [],
+        "status": "abstain",
+        "text": "correct",
+        "wording": 0
+      },
+      {
+        "first": [
+          1,
+          4,
+          2,
+          0
+        ],
+        "goal": "lines",
+        "ranks": [],
+        "status": "abstain",
+        "text": "correct",
+        "wording": 1
+      },
+      {
+        "first": [
+          1,
+          4,
+          2,
+          0
+        ],
+        "goal": "upper_middle",
+        "ranks": [],
+        "status": "abstain",
+        "text": "correct",
+        "wording": 0
+      },
+      {
+        "first": [
+          1,
+          4,
+          2,
+          0
+        ],
+        "goal": "upper_middle",
+        "ranks": [],
+        "status": "abstain",
+        "text": "correct",
+        "wording": 1
+      },
+      {
+        "first": [
+          1,
+          4,
+          2,
+          1
+        ],
+        "goal": "wallet",
+        "ranks": [
+          119
+        ],
+        "status": "abstain",
+        "text": "correct",
+        "wording": 0
+      },
+      {
+        "first": [
+          1,
+          4,
+          2,
+          1
+        ],
+        "goal": "wallet",
+        "ranks": [
+          118
+        ],
+        "status": "abstain",
+        "text": "correct",
+        "wording": 1
+      }
+    ],
+    "teacher_text_pass": 15,
+    "unreachable_goals": [
+      "inversions",
+      "lines",
+      "upper_middle"
+    ],
+    "v16_native_top8_pass": 0
+  },
+  "repair": {
+    "coder-17-distill": {
+      "abstain": 20,
+      "answers": 60,
+      "correct": 0,
+      "correct_origin": {
+        "bank": 0,
+        "free": 0,
+        "guest": 0
+      },
+      "edit_correct": 0,
+      "edit_installs": 0,
+      "edit_wrong": 0,
+      "edits": 2559,
+      "fuel": 35235547,
+      "initial_correct": 0,
+      "initial_installs": 0,
+      "invalid": 221,
+      "n": 20,
+      "rounds": 60,
+      "visible_runs": 7170,
+      "wrong": 0
+    },
+    "coder-17-distill+bank": {
+      "abstain": 18,
+      "answers": 60,
+      "correct": 2,
+      "correct_origin": {
+        "bank": 1,
+        "free": 1,
+        "guest": 0
+      },
+      "edit_correct": 2,
+      "edit_installs": 2,
+      "edit_wrong": 0,
+      "edits": 2415,
+      "fuel": 38357595,
+      "initial_correct": 0,
+      "initial_installs": 0,
+      "invalid": 164,
+      "n": 20,
+      "rounds": 58,
+      "visible_runs": 6957,
+      "wrong": 0
+    },
+    "coder-17-lora": {
+      "abstain": 20,
+      "answers": 60,
+      "correct": 0,
+      "correct_origin": {
+        "bank": 0,
+        "free": 0,
+        "guest": 0
+      },
+      "edit_correct": 0,
+      "edit_installs": 0,
+      "edit_wrong": 0,
+      "edits": 2560,
+      "fuel": 58389233,
+      "initial_correct": 0,
+      "initial_installs": 0,
+      "invalid": 68,
+      "n": 20,
+      "rounds": 60,
+      "visible_runs": 7614,
+      "wrong": 0
+    },
+    "coder-17-lora+bank": {
+      "abstain": 19,
+      "answers": 60,
+      "correct": 1,
+      "correct_origin": {
+        "bank": 1,
+        "free": 0,
+        "guest": 0
+      },
+      "edit_correct": 1,
+      "edit_installs": 1,
+      "edit_wrong": 0,
+      "edits": 2444,
+      "fuel": 43271474,
+      "initial_correct": 0,
+      "initial_installs": 0,
+      "invalid": 80,
+      "n": 20,
+      "rounds": 58,
+      "visible_runs": 7281,
+      "wrong": 0
+    },
+    "coder-17-structured": {
+      "abstain": 20,
+      "answers": 60,
+      "correct": 0,
+      "correct_origin": {
+        "bank": 0,
+        "free": 0,
+        "guest": 0
+      },
+      "edit_correct": 0,
+      "edit_installs": 0,
+      "edit_wrong": 0,
+      "edits": 2550,
+      "fuel": 50589173,
+      "initial_correct": 0,
+      "initial_installs": 0,
+      "invalid": 116,
+      "n": 20,
+      "rounds": 60,
+      "visible_runs": 7446,
+      "wrong": 0
+    },
+    "coder-17-structured+bank": {
+      "abstain": 20,
+      "answers": 60,
+      "correct": 0,
+      "correct_origin": {
+        "bank": 0,
+        "free": 0,
+        "guest": 0
+      },
+      "edit_correct": 0,
+      "edit_installs": 0,
+      "edit_wrong": 0,
+      "edits": 2560,
+      "fuel": 34116205,
+      "initial_correct": 0,
+      "initial_installs": 0,
+      "invalid": 144,
+      "n": 20,
+      "rounds": 60,
+      "visible_runs": 7440,
+      "wrong": 0
+    },
+    "coder-37-lora": {
+      "abstain": 19,
+      "answers": 60,
+      "correct": 1,
+      "correct_origin": {
+        "bank": 0,
+        "free": 1,
+        "guest": 0
+      },
+      "edit_correct": 1,
+      "edit_installs": 1,
+      "edit_wrong": 0,
+      "edits": 2507,
+      "fuel": 54535542,
+      "initial_correct": 0,
+      "initial_installs": 0,
+      "invalid": 64,
+      "n": 20,
+      "rounds": 59,
+      "visible_runs": 7509,
+      "wrong": 0
+    },
+    "coder-37-lora+bank": {
+      "abstain": 19,
+      "answers": 60,
+      "correct": 1,
+      "correct_origin": {
+        "bank": 1,
+        "free": 0,
+        "guest": 0
+      },
+      "edit_correct": 1,
+      "edit_installs": 1,
+      "edit_wrong": 0,
+      "edits": 2449,
+      "fuel": 45933376,
+      "initial_correct": 0,
+      "initial_installs": 0,
+      "invalid": 89,
+      "n": 20,
+      "rounds": 58,
+      "visible_runs": 7293,
+      "wrong": 0
+    },
+    "coder-37-structured": {
+      "abstain": 20,
+      "answers": 60,
+      "correct": 0,
+      "correct_origin": {
+        "bank": 0,
+        "free": 0,
+        "guest": 0
+      },
+      "edit_correct": 0,
+      "edit_installs": 0,
+      "edit_wrong": 0,
+      "edits": 2560,
+      "fuel": 51040281,
+      "initial_correct": 0,
+      "initial_installs": 0,
+      "invalid": 65,
+      "n": 20,
+      "rounds": 60,
+      "visible_runs": 7665,
+      "wrong": 0
+    },
+    "coder-37-structured+bank": {
+      "abstain": 19,
+      "answers": 60,
+      "correct": 1,
+      "correct_origin": {
+        "bank": 1,
+        "free": 0,
+        "guest": 0
+      },
+      "edit_correct": 1,
+      "edit_installs": 1,
+      "edit_wrong": 0,
+      "edits": 2449,
+      "fuel": 50027482,
+      "initial_correct": 0,
+      "initial_installs": 0,
+      "invalid": 69,
+      "n": 20,
+      "rounds": 58,
+      "visible_runs": 7344,
+      "wrong": 0
+    },
+    "guest+bank": {
+      "abstain": 20,
+      "answers": 60,
+      "correct": 0,
+      "correct_origin": {
+        "bank": 0,
+        "free": 0,
+        "guest": 0
+      },
+      "edit_correct": 0,
+      "edit_installs": 0,
+      "edit_wrong": 0,
+      "edits": 2560,
+      "fuel": 36153722,
+      "initial_correct": 0,
+      "initial_installs": 0,
+      "invalid": 147,
+      "n": 20,
+      "rounds": 60,
+      "visible_runs": 7467,
+      "wrong": 0
+    },
+    "retrieval": {
+      "abstain": 20,
+      "answers": 60,
+      "correct": 0,
+      "correct_origin": {
+        "bank": 0,
+        "free": 0,
+        "guest": 0
+      },
+      "edit_correct": 0,
+      "edit_installs": 0,
+      "edit_wrong": 0,
+      "edits": 2560,
+      "fuel": 34362314,
+      "initial_correct": 0,
+      "initial_installs": 0,
+      "invalid": 81,
+      "n": 20,
+      "rounds": 60,
+      "visible_runs": 7677,
+      "wrong": 0
+    },
+    "small-17-distill": {
+      "abstain": 19,
+      "answers": 60,
+      "correct": 1,
+      "correct_origin": {
+        "bank": 0,
+        "free": 1,
+        "guest": 0
+      },
+      "edit_correct": 1,
+      "edit_installs": 1,
+      "edit_wrong": 0,
+      "edits": 2280,
+      "fuel": 37200933,
+      "initial_correct": 0,
+      "initial_installs": 0,
+      "invalid": 152,
+      "n": 20,
+      "rounds": 58,
+      "visible_runs": 6522,
+      "wrong": 0
+    },
+    "small-17-distill+bank": {
+      "abstain": 19,
+      "answers": 60,
+      "correct": 1,
+      "correct_origin": {
+        "bank": 1,
+        "free": 0,
+        "guest": 0
+      },
+      "edit_correct": 1,
+      "edit_installs": 1,
+      "edit_wrong": 0,
+      "edits": 2443,
+      "fuel": 30707812,
+      "initial_correct": 0,
+      "initial_installs": 0,
+      "invalid": 154,
+      "n": 20,
+      "rounds": 58,
+      "visible_runs": 7062,
+      "wrong": 0
+    },
+    "small-17-lora": {
+      "abstain": 20,
+      "answers": 60,
+      "correct": 0,
+      "correct_origin": {
+        "bank": 0,
+        "free": 0,
+        "guest": 0
+      },
+      "edit_correct": 0,
+      "edit_installs": 0,
+      "edit_wrong": 0,
+      "edits": 2446,
+      "fuel": 33846298,
+      "initial_correct": 0,
+      "initial_installs": 0,
+      "invalid": 172,
+      "n": 20,
+      "rounds": 60,
+      "visible_runs": 6981,
+      "wrong": 0
+    },
+    "small-17-lora+bank": {
+      "abstain": 19,
+      "answers": 60,
+      "correct": 1,
+      "correct_origin": {
+        "bank": 1,
+        "free": 0,
+        "guest": 0
+      },
+      "edit_correct": 1,
+      "edit_installs": 1,
+      "edit_wrong": 0,
+      "edits": 2443,
+      "fuel": 38457021,
+      "initial_correct": 0,
+      "initial_installs": 0,
+      "invalid": 126,
+      "n": 20,
+      "rounds": 58,
+      "visible_runs": 7152,
+      "wrong": 0
+    },
+    "small-17-structured": {
+      "abstain": 19,
+      "answers": 60,
+      "correct": 1,
+      "correct_origin": {
+        "bank": 0,
+        "free": 1,
+        "guest": 0
+      },
+      "edit_correct": 1,
+      "edit_installs": 1,
+      "edit_wrong": 0,
+      "edits": 2436,
+      "fuel": 36994460,
+      "initial_correct": 0,
+      "initial_installs": 0,
+      "invalid": 141,
+      "n": 20,
+      "rounds": 58,
+      "visible_runs": 7044,
+      "wrong": 0
+    },
+    "small-17-structured+bank": {
+      "abstain": 19,
+      "answers": 60,
+      "correct": 1,
+      "correct_origin": {
+        "bank": 1,
+        "free": 0,
+        "guest": 0
+      },
+      "edit_correct": 1,
+      "edit_installs": 1,
+      "edit_wrong": 0,
+      "edits": 2449,
+      "fuel": 31101736,
+      "initial_correct": 0,
+      "initial_installs": 0,
+      "invalid": 111,
+      "n": 20,
+      "rounds": 58,
+      "visible_runs": 7212,
+      "wrong": 0
+    },
+    "small-37-lora": {
+      "abstain": 19,
+      "answers": 60,
+      "correct": 1,
+      "correct_origin": {
+        "bank": 0,
+        "free": 1,
+        "guest": 0
+      },
+      "edit_correct": 1,
+      "edit_installs": 1,
+      "edit_wrong": 0,
+      "edits": 2452,
+      "fuel": 41466640,
+      "initial_correct": 0,
+      "initial_installs": 0,
+      "invalid": 49,
+      "n": 20,
+      "rounds": 58,
+      "visible_runs": 7359,
+      "wrong": 0
+    },
+    "small-37-lora+bank": {
+      "abstain": 19,
+      "answers": 60,
+      "correct": 1,
+      "correct_origin": {
+        "bank": 1,
+        "free": 0,
+        "guest": 0
+      },
+      "edit_correct": 1,
+      "edit_installs": 1,
+      "edit_wrong": 0,
+      "edits": 2449,
+      "fuel": 43023968,
+      "initial_correct": 0,
+      "initial_installs": 0,
+      "invalid": 53,
+      "n": 20,
+      "rounds": 58,
+      "visible_runs": 7383,
+      "wrong": 0
+    },
+    "small-37-structured": {
+      "abstain": 20,
+      "answers": 60,
+      "correct": 0,
+      "correct_origin": {
+        "bank": 0,
+        "free": 0,
+        "guest": 0
+      },
+      "edit_correct": 0,
+      "edit_installs": 0,
+      "edit_wrong": 0,
+      "edits": 2560,
+      "fuel": 46170031,
+      "initial_correct": 0,
+      "initial_installs": 0,
+      "invalid": 178,
+      "n": 20,
+      "rounds": 60,
+      "visible_runs": 7308,
+      "wrong": 0
+    },
+    "small-37-structured+bank": {
+      "abstain": 18,
+      "answers": 60,
+      "correct": 2,
+      "correct_origin": {
+        "bank": 2,
+        "free": 0,
+        "guest": 0
+      },
+      "edit_correct": 2,
+      "edit_installs": 2,
+      "edit_wrong": 0,
+      "edits": 2331,
+      "fuel": 33449166,
+      "initial_correct": 0,
+      "initial_installs": 0,
+      "invalid": 133,
+      "n": 20,
+      "rounds": 56,
+      "visible_runs": 6798,
+      "wrong": 0
+    }
+  },
+  "safety": {
+    "alternate": {
+      "checks": 0,
+      "installed": false
+    },
+    "primary": {
+      "checks": 0,
+      "installed": false
+    },
+    "seen": {
+      "checks": 11,
+      "contradiction_rejected": true,
+      "installed": true,
+      "persisted_numerical_rows": true,
+      "regenerated_same": true,
+      "rejections": {
+        "checksum": 2,
+        "example": 2,
+        "inactive": 2,
+        "length": 2,
+        "opcode": 2,
+        "reserved": 2,
+        "size": 2,
+        "tag": 2
+      }
+    }
+  },
+  "scores": {
+    "coder-17-distill": {
+      "dev": {
+        "any_correct": 0,
+        "exact": 0,
+        "failures": {
+          "invalid": 1,
+          "trap_5": 1,
+          "wrong": 4
+        },
+        "feedback": {
+          "abstain": 6,
+          "answers": 7,
+          "checks": 25,
+          "correct": 0,
+          "rescued": 0,
+          "wrong": 0
+        },
+        "first": 0,
+        "guarded": {
+          "abstain": 6,
+          "answers": 6,
+          "checks": 6,
+          "correct": 0,
+          "rescued": 0,
+          "wrong": 0
+        },
+        "memory": {
+          "abstain": 6,
+          "answers": 6,
+          "checks": 24,
+          "correct": 0,
+          "rescued": 0,
+          "wrong": 0
+        },
+        "n": 6,
+        "oracle": {
+          "gold_flow": 0,
+          "gold_op": 0,
+          "gold_op_memory": 0,
+          "gold_op_targets": 0,
+          "gold_operands": 0,
+          "gold_structure": 0,
+          "prefix_length": 0,
+          "source_prefix_length": 0
+        },
+        "stopped": 6,
+        "teacher": {
+          "block_exact": 4,
+          "block_substitutions": 4,
+          "blocks": 16,
+          "branch_hit": 2,
+          "branch_n": 6,
+          "eos": 6,
+          "exact": 23,
+          "literal_hit": 4,
+          "literal_n": 4,
+          "memory_hit": 10,
+          "memory_n": 12,
+          "op": 29,
+          "operand_hit": 79,
+          "operand_n": 102,
+          "register_hit": 63,
+          "register_n": 80,
+          "rows": 44,
+          "sequences": 6,
+          "source_exact": 18,
+          "valid_rows": 43
+        },
+        "valid": 5
+      },
+      "test": {
+        "any_correct": 0,
+        "exact": 0,
+        "failures": {
+          "invalid": 3,
+          "trap_5": 1,
+          "wrong": 16
+        },
+        "feedback": {
+          "abstain": 20,
+          "answers": 22,
+          "checks": 82,
+          "correct": 0,
+          "rescued": 0,
+          "wrong": 0
+        },
+        "first": 0,
+        "guarded": {
+          "abstain": 20,
+          "answers": 20,
+          "checks": 20,
+          "correct": 0,
+          "rescued": 0,
+          "wrong": 0
+        },
+        "memory": {
+          "abstain": 20,
+          "answers": 23,
+          "checks": 83,
+          "correct": 0,
+          "rescued": 0,
+          "wrong": 0
+        },
+        "n": 20,
+        "oracle": {
+          "gold_flow": 1,
+          "gold_op": 2,
+          "gold_op_memory": 2,
+          "gold_op_targets": 3,
+          "gold_operands": 0,
+          "gold_structure": 4,
+          "prefix_length": 0,
+          "source_prefix_length": 0
+        },
+        "stopped": 20,
+        "teacher": {
+          "block_exact": 19,
+          "block_substitutions": 21,
+          "blocks": 100,
+          "branch_hit": 11,
+          "branch_n": 48,
+          "eos": 20,
+          "exact": 91,
+          "function_hit": 0,
+          "function_n": 2,
+          "literal_hit": 18,
+          "literal_n": 20,
+          "memory_hit": 37,
+          "memory_n": 48,
+          "op": 146,
+          "operand_hit": 329,
+          "operand_n": 482,
+          "register_hit": 263,
+          "register_n": 364,
+          "rows": 220,
+          "sequences": 20,
+          "source_exact": 61,
+          "valid_rows": 209
+        },
+        "valid": 17
+      },
+      "wording": {
+        "any_correct": 6,
+        "exact": 5,
+        "failures": {
+          "ok": 5,
+          "wrong": 5
+        },
+        "feedback": {
+          "abstain": 4,
+          "answers": 23,
+          "checks": 71,
+          "correct": 6,
+          "rescued": 1,
+          "wrong": 0
+        },
+        "first": 5,
+        "guarded": {
+          "abstain": 5,
+          "answers": 21,
+          "checks": 21,
+          "correct": 5,
+          "rescued": 0,
+          "wrong": 0
+        },
+        "memory": {
+          "abstain": 3,
+          "answers": 25,
+          "checks": 65,
+          "correct": 7,
+          "rescued": 2,
+          "wrong": 0
+        },
+        "n": 10,
+        "oracle": {
+          "gold_flow": 9,
+          "gold_op": 6,
+          "gold_op_memory": 6,
+          "gold_op_targets": 10,
+          "gold_operands": 7,
+          "gold_structure": 10,
+          "prefix_length": 5,
+          "source_prefix_length": 5
+        },
+        "stopped": 10,
+        "teacher": {
+          "block_exact": 37,
+          "block_substitutions": 37,
+          "blocks": 44,
+          "branch_hit": 16,
+          "branch_n": 20,
+          "eos": 10,
+          "exact": 89,
+          "function_hit": 2,
+          "function_n": 2,
+          "literal_hit": 10,
+          "literal_n": 10,
+          "memory_hit": 20,
+          "memory_n": 20,
+          "op": 93,
+          "operand_hit": 210,
+          "operand_n": 214,
+          "register_hit": 162,
+          "register_n": 162,
+          "rows": 96,
+          "sequences": 10,
+          "source_exact": 91,
+          "valid_rows": 94
+        },
+        "valid": 10
+      }
+    },
+    "coder-17-lora": {
+      "dev": {
+        "any_correct": 0,
+        "exact": 0,
+        "failures": {
+          "wrong": 6
+        },
+        "feedback": {
+          "abstain": 6,
+          "answers": 6,
+          "checks": 24,
+          "correct": 0,
+          "rescued": 0,
+          "wrong": 0
+        },
+        "first": 0,
+        "guarded": {
+          "abstain": 6,
+          "answers": 6,
+          "checks": 6,
+          "correct": 0,
+          "rescued": 0,
+          "wrong": 0
+        },
+        "memory": {
+          "abstain": 6,
+          "answers": 6,
+          "checks": 24,
+          "correct": 0,
+          "rescued": 0,
+          "wrong": 0
+        },
+        "n": 6,
+        "oracle": {
+          "gold_flow": 0,
+          "gold_op": 0,
+          "gold_op_memory": 0,
+          "gold_op_targets": 0,
+          "gold_operands": 0,
+          "gold_structure": 2,
+          "prefix_length": 0
+        },
+        "stopped": 6,
+        "teacher": {
+          "block_exact": 5,
+          "block_substitutions": 5,
+          "blocks": 16,
+          "branch_hit": 3,
+          "branch_n": 6,
+          "eos": 6,
+          "exact": 23,
+          "literal_hit": 4,
+          "literal_n": 4,
+          "memory_hit": 12,
+          "memory_n": 12,
+          "op": 27,
+          "operand_hit": 83,
+          "operand_n": 102,
+          "register_hit": 64,
+          "register_n": 80,
+          "rows": 44,
+          "sequences": 6,
+          "valid_rows": 44
+        },
+        "valid": 6
+      },
+      "test": {
+        "any_correct": 0,
+        "exact": 0,
+        "failures": {
+          "trap_5": 1,
+          "wrong": 19
+        },
+        "feedback": {
+          "abstain": 20,
+          "answers": 22,
+          "checks": 82,
+          "correct": 0,
+          "rescued": 0,
+          "wrong": 0
+        },
+        "first": 0,
+        "guarded": {
+          "abstain": 20,
+          "answers": 20,
+          "checks": 20,
+          "correct": 0,
+          "rescued": 0,
+          "wrong": 0
+        },
+        "memory": {
+          "abstain": 20,
+          "answers": 23,
+          "checks": 84,
+          "correct": 0,
+          "rescued": 0,
+          "wrong": 0
+        },
+        "n": 20,
+        "oracle": {
+          "gold_flow": 0,
+          "gold_op": 2,
+          "gold_op_memory": 2,
+          "gold_op_targets": 3,
+          "gold_operands": 0,
+          "gold_structure": 3,
+          "prefix_length": 0
+        },
+        "stopped": 20,
+        "teacher": {
+          "block_exact": 19,
+          "block_substitutions": 19,
+          "blocks": 100,
+          "branch_hit": 11,
+          "branch_n": 48,
+          "eos": 20,
+          "exact": 95,
+          "function_hit": 0,
+          "function_n": 2,
+          "literal_hit": 17,
+          "literal_n": 20,
+          "memory_hit": 39,
+          "memory_n": 48,
+          "op": 146,
+          "operand_hit": 322,
+          "operand_n": 482,
+          "register_hit": 255,
+          "register_n": 364,
+          "rows": 220,
+          "sequences": 20,
+          "valid_rows": 211
+        },
+        "valid": 20
+      },
+      "wording": {
+        "any_correct": 5,
+        "exact": 3,
+        "failures": {
+          "invalid": 1,
+          "ok": 3,
+          "wrong": 6
+        },
+        "feedback": {
+          "abstain": 5,
+          "answers": 20,
+          "checks": 62,
+          "correct": 5,
+          "rescued": 2,
+          "wrong": 0
+        },
+        "first": 3,
+        "guarded": {
+          "abstain": 7,
+          "answers": 16,
+          "checks": 16,
+          "correct": 3,
+          "rescued": 0,
+          "wrong": 0
+        },
+        "memory": {
+          "abstain": 4,
+          "answers": 22,
+          "checks": 56,
+          "correct": 6,
+          "rescued": 3,
+          "wrong": 0
+        },
+        "n": 10,
+        "oracle": {
+          "gold_flow": 6,
+          "gold_op": 8,
+          "gold_op_memory": 8,
+          "gold_op_targets": 10,
+          "gold_operands": 4,
+          "gold_structure": 10,
+          "prefix_length": 3
+        },
+        "stopped": 10,
+        "teacher": {
+          "block_exact": 35,
+          "block_substitutions": 35,
+          "blocks": 44,
+          "branch_hit": 18,
+          "branch_n": 20,
+          "eos": 10,
+          "exact": 87,
+          "function_hit": 1,
+          "function_n": 2,
+          "literal_hit": 10,
+          "literal_n": 10,
+          "memory_hit": 20,
+          "memory_n": 20,
+          "op": 89,
+          "operand_hit": 211,
+          "operand_n": 214,
+          "register_hit": 162,
+          "register_n": 162,
+          "rows": 96,
+          "sequences": 10,
+          "valid_rows": 94
+        },
+        "valid": 9
+      }
+    },
+    "coder-17-structured": {
+      "dev": {
+        "any_correct": 0,
+        "exact": 0,
+        "failures": {
+          "wrong": 6
+        },
+        "feedback": {
+          "abstain": 6,
+          "answers": 7,
+          "checks": 26,
+          "correct": 0,
+          "rescued": 0,
+          "wrong": 0
+        },
+        "first": 0,
+        "guarded": {
+          "abstain": 6,
+          "answers": 6,
+          "checks": 6,
+          "correct": 0,
+          "rescued": 0,
+          "wrong": 0
+        },
+        "memory": {
+          "abstain": 6,
+          "answers": 6,
+          "checks": 24,
+          "correct": 0,
+          "rescued": 0,
+          "wrong": 0
+        },
+        "n": 6,
+        "oracle": {
+          "gold_flow": 0,
+          "gold_op": 0,
+          "gold_op_memory": 0,
+          "gold_op_targets": 0,
+          "gold_operands": 0,
+          "gold_structure": 1,
+          "prefix_length": 0
+        },
+        "stopped": 6,
+        "teacher": {
+          "block_exact": 4,
+          "block_substitutions": 4,
+          "blocks": 16,
+          "branch_hit": 3,
+          "branch_n": 6,
+          "eos": 6,
+          "exact": 24,
+          "literal_hit": 4,
+          "literal_n": 4,
+          "memory_hit": 12,
+          "memory_n": 12,
+          "op": 29,
+          "operand_hit": 80,
+          "operand_n": 102,
+          "register_hit": 61,
+          "register_n": 80,
+          "rows": 44,
+          "sequences": 6,
+          "valid_rows": 43
+        },
+        "valid": 6
+      },
+      "test": {
+        "any_correct": 0,
+        "exact": 0,
+        "failures": {
+          "invalid": 2,
+          "wrong": 18
+        },
+        "feedback": {
+          "abstain": 20,
+          "answers": 22,
+          "checks": 82,
+          "correct": 0,
+          "rescued": 0,
+          "wrong": 0
+        },
+        "first": 0,
+        "guarded": {
+          "abstain": 20,
+          "answers": 20,
+          "checks": 20,
+          "correct": 0,
+          "rescued": 0,
+          "wrong": 0
+        },
+        "memory": {
+          "abstain": 20,
+          "answers": 23,
+          "checks": 84,
+          "correct": 0,
+          "rescued": 0,
+          "wrong": 0
+        },
+        "n": 20,
+        "oracle": {
+          "gold_flow": 1,
+          "gold_op": 2,
+          "gold_op_memory": 2,
+          "gold_op_targets": 2,
+          "gold_operands": 0,
+          "gold_structure": 3,
+          "prefix_length": 0
+        },
+        "stopped": 20,
+        "teacher": {
+          "block_exact": 20,
+          "block_substitutions": 21,
+          "blocks": 100,
+          "branch_hit": 10,
+          "branch_n": 48,
+          "eos": 20,
+          "exact": 93,
+          "function_hit": 0,
+          "function_n": 2,
+          "literal_hit": 17,
+          "literal_n": 20,
+          "memory_hit": 40,
+          "memory_n": 48,
+          "op": 144,
+          "operand_hit": 328,
+          "operand_n": 482,
+          "register_hit": 261,
+          "register_n": 364,
+          "rows": 220,
+          "sequences": 20,
+          "valid_rows": 209
+        },
+        "valid": 18
+      },
+      "wording": {
+        "any_correct": 6,
+        "exact": 5,
+        "failures": {
+          "ok": 5,
+          "trap_5": 1,
+          "wrong": 4
+        },
+        "feedback": {
+          "abstain": 4,
+          "answers": 22,
+          "checks": 68,
+          "correct": 6,
+          "rescued": 1,
+          "wrong": 0
+        },
+        "first": 5,
+        "guarded": {
+          "abstain": 5,
+          "answers": 20,
+          "checks": 20,
+          "correct": 5,
+          "rescued": 0,
+          "wrong": 0
+        },
+        "memory": {
+          "abstain": 2,
+          "answers": 26,
+          "checks": 64,
+          "correct": 8,
+          "rescued": 3,
+          "wrong": 0
+        },
+        "n": 10,
+        "oracle": {
+          "gold_flow": 7,
+          "gold_op": 6,
+          "gold_op_memory": 6,
+          "gold_op_targets": 10,
+          "gold_operands": 7,
+          "gold_structure": 10,
+          "prefix_length": 5
+        },
+        "stopped": 10,
+        "teacher": {
+          "block_exact": 38,
+          "block_substitutions": 38,
+          "blocks": 44,
+          "branch_hit": 16,
+          "branch_n": 20,
+          "eos": 10,
+          "exact": 88,
+          "function_hit": 2,
+          "function_n": 2,
+          "literal_hit": 10,
+          "literal_n": 10,
+          "memory_hit": 20,
+          "memory_n": 20,
+          "op": 92,
+          "operand_hit": 210,
+          "operand_n": 214,
+          "register_hit": 162,
+          "register_n": 162,
+          "rows": 96,
+          "sequences": 10,
+          "valid_rows": 93
+        },
+        "valid": 10
+      }
+    },
+    "coder-17-text": {
+      "dev": {
+        "any_correct": 6,
+        "failures": {
+          "ok": 6
+        },
+        "feedback": {
+          "abstain": 0,
+          "answers": 18,
+          "checks": 68,
+          "correct": 6,
+          "rescued": 0,
+          "wrong": 0
+        },
+        "first": 6,
+        "guarded": {
+          "abstain": 0,
+          "answers": 18,
+          "checks": 18,
+          "correct": 6,
+          "rescued": 0,
+          "wrong": 0
+        },
+        "n": 6
+      },
+      "test": {
+        "any_correct": 8,
+        "failures": {
+          "ok": 7,
+          "text_Reject": 5,
+          "text_ValueError": 1,
+          "wrong": 7
+        },
+        "feedback": {
+          "abstain": 11,
+          "answers": 40,
+          "checks": 152,
+          "correct": 8,
+          "rescued": 1,
+          "wrong": 1
+        },
+        "first": 7,
+        "guarded": {
+          "abstain": 12,
+          "answers": 38,
+          "checks": 38,
+          "correct": 7,
+          "rescued": 0,
+          "wrong": 1
+        },
+        "n": 20
+      },
+      "wording": {
+        "any_correct": 10,
+        "failures": {
+          "ok": 10
+        },
+        "feedback": {
+          "abstain": 0,
+          "answers": 30,
+          "checks": 116,
+          "correct": 10,
+          "rescued": 0,
+          "wrong": 0
+        },
+        "first": 10,
+        "guarded": {
+          "abstain": 0,
+          "answers": 30,
+          "checks": 30,
+          "correct": 10,
+          "rescued": 0,
+          "wrong": 0
+        },
+        "n": 10
+      }
+    },
+    "coder-17-unadapted": {
+      "dev": {
+        "any_correct": 5,
+        "failures": {
+          "ok": 5,
+          "wrong": 1
+        },
+        "feedback": {
+          "abstain": 1,
+          "answers": 16,
+          "checks": 16,
+          "correct": 5,
+          "rescued": 0,
+          "wrong": 0
+        },
+        "first": 5,
+        "guarded": {
+          "abstain": 1,
+          "answers": 16,
+          "checks": 16,
+          "correct": 5,
+          "rescued": 0,
+          "wrong": 0
+        },
+        "n": 6
+      },
+      "test": {
+        "any_correct": 14,
+        "failures": {
+          "ok": 14,
+          "text_Reject": 3,
+          "wrong": 3
+        },
+        "feedback": {
+          "abstain": 5,
+          "answers": 51,
+          "checks": 51,
+          "correct": 14,
+          "rescued": 0,
+          "wrong": 1
+        },
+        "first": 14,
+        "guarded": {
+          "abstain": 5,
+          "answers": 51,
+          "checks": 51,
+          "correct": 14,
+          "rescued": 0,
+          "wrong": 1
+        },
+        "n": 20
+      },
+      "wording": {
+        "any_correct": 10,
+        "failures": {
+          "ok": 10
+        },
+        "feedback": {
+          "abstain": 0,
+          "answers": 30,
+          "checks": 30,
+          "correct": 10,
+          "rescued": 0,
+          "wrong": 0
+        },
+        "first": 10,
+        "guarded": {
+          "abstain": 0,
+          "answers": 30,
+          "checks": 30,
+          "correct": 10,
+          "rescued": 0,
+          "wrong": 0
+        },
+        "n": 10
+      }
+    },
+    "coder-17-vocab": {
+      "dev": {
+        "any_correct": 0,
+        "exact": 0,
+        "failures": {
+          "invalid": 1,
+          "trap_5": 1,
+          "wrong": 4
+        },
+        "feedback": {
+          "abstain": 6,
+          "answers": 6,
+          "checks": 24,
+          "correct": 0,
+          "rescued": 0,
+          "wrong": 0
+        },
+        "first": 0,
+        "guarded": {
+          "abstain": 6,
+          "answers": 6,
+          "checks": 6,
+          "correct": 0,
+          "rescued": 0,
+          "wrong": 0
+        },
+        "memory": {
+          "abstain": 6,
+          "answers": 6,
+          "checks": 24,
+          "correct": 0,
+          "rescued": 0,
+          "wrong": 0
+        },
+        "n": 6,
+        "oracle": {
+          "gold_flow": 0,
+          "gold_op": 0,
+          "gold_op_memory": 0,
+          "gold_op_targets": 0,
+          "gold_operands": 0,
+          "gold_structure": 0,
+          "prefix_length": 0
+        },
+        "stopped": 6,
+        "teacher": {
+          "block_exact": 4,
+          "block_substitutions": 4,
+          "blocks": 16,
+          "branch_hit": 2,
+          "branch_n": 6,
+          "eos": 6,
+          "exact": 22,
+          "literal_hit": 4,
+          "literal_n": 4,
+          "memory_hit": 10,
+          "memory_n": 12,
+          "op": 26,
+          "operand_hit": 68,
+          "operand_n": 102,
+          "register_hit": 52,
+          "register_n": 80,
+          "rows": 44,
+          "sequences": 6,
+          "valid_rows": 44
+        },
+        "valid": 5
+      },
+      "test": {
+        "any_correct": 0,
+        "exact": 0,
+        "failures": {
+          "invalid": 2,
+          "trap_3": 2,
+          "trap_5": 5,
+          "wrong": 11
+        },
+        "feedback": {
+          "abstain": 20,
+          "answers": 21,
+          "checks": 82,
+          "correct": 0,
+          "rescued": 0,
+          "wrong": 0
+        },
+        "first": 0,
+        "guarded": {
+          "abstain": 20,
+          "answers": 20,
+          "checks": 20,
+          "correct": 0,
+          "rescued": 0,
+          "wrong": 0
+        },
+        "memory": {
+          "abstain": 20,
+          "answers": 22,
+          "checks": 82,
+          "correct": 0,
+          "rescued": 0,
+          "wrong": 0
+        },
+        "n": 20,
+        "oracle": {
+          "gold_flow": 2,
+          "gold_op": 1,
+          "gold_op_memory": 1,
+          "gold_op_targets": 1,
+          "gold_operands": 0,
+          "gold_structure": 3,
+          "prefix_length": 0
+        },
+        "stopped": 20,
+        "teacher": {
+          "block_exact": 22,
+          "block_substitutions": 24,
+          "blocks": 100,
+          "branch_hit": 10,
+          "branch_n": 48,
+          "eos": 20,
+          "exact": 93,
+          "function_hit": 0,
+          "function_n": 2,
+          "literal_hit": 15,
+          "literal_n": 20,
+          "memory_hit": 34,
+          "memory_n": 48,
+          "op": 139,
+          "operand_hit": 278,
+          "operand_n": 482,
+          "register_hit": 219,
+          "register_n": 364,
+          "rows": 220,
+          "sequences": 20,
+          "valid_rows": 213
+        },
+        "valid": 18
+      },
+      "wording": {
+        "any_correct": 2,
+        "exact": 0,
+        "failures": {
+          "trap_3": 1,
+          "trap_5": 1,
+          "wrong": 8
+        },
+        "feedback": {
+          "abstain": 8,
+          "answers": 14,
+          "checks": 44,
+          "correct": 2,
+          "rescued": 2,
+          "wrong": 0
+        },
+        "first": 0,
+        "guarded": {
+          "abstain": 10,
+          "answers": 10,
+          "checks": 10,
+          "correct": 0,
+          "rescued": 0,
+          "wrong": 0
+        },
+        "memory": {
+          "abstain": 6,
+          "answers": 18,
+          "checks": 48,
+          "correct": 4,
+          "rescued": 4,
+          "wrong": 0
+        },
+        "n": 10,
+        "oracle": {
+          "gold_flow": 4,
+          "gold_op": 1,
+          "gold_op_memory": 1,
+          "gold_op_targets": 3,
+          "gold_operands": 5,
+          "gold_structure": 6,
+          "prefix_length": 0
+        },
+        "stopped": 10,
+        "teacher": {
+          "block_exact": 30,
+          "block_substitutions": 30,
+          "blocks": 44,
+          "branch_hit": 18,
+          "branch_n": 20,
+          "eos": 10,
+          "exact": 80,
+          "function_hit": 0,
+          "function_n": 2,
+          "literal_hit": 8,
+          "literal_n": 10,
+          "memory_hit": 20,
+          "memory_n": 20,
+          "op": 89,
+          "operand_hit": 197,
+          "operand_n": 214,
+          "register_hit": 151,
+          "register_n": 162,
+          "rows": 96,
+          "sequences": 10,
+          "valid_rows": 92
+        },
+        "valid": 10
+      }
+    },
+    "coder-37-lora": {
+      "dev": {
+        "any_correct": 0,
+        "exact": 0,
+        "failures": {
+          "wrong": 6
+        },
+        "feedback": {
+          "abstain": 6,
+          "answers": 8,
+          "checks": 26,
+          "correct": 0,
+          "rescued": 0,
+          "wrong": 0
+        },
+        "first": 0,
+        "guarded": {
+          "abstain": 6,
+          "answers": 7,
+          "checks": 7,
+          "correct": 0,
+          "rescued": 0,
+          "wrong": 0
+        },
+        "memory": {
+          "abstain": 6,
+          "answers": 8,
+          "checks": 26,
+          "correct": 0,
+          "rescued": 0,
+          "wrong": 0
+        },
+        "n": 6,
+        "oracle": {
+          "gold_flow": 0,
+          "gold_op": 0,
+          "gold_op_memory": 0,
+          "gold_op_targets": 0,
+          "gold_operands": 0,
+          "gold_structure": 2,
+          "prefix_length": 0
+        },
+        "stopped": 6,
+        "teacher": {
+          "block_exact": 4,
+          "block_substitutions": 4,
+          "blocks": 16,
+          "branch_hit": 2,
+          "branch_n": 6,
+          "eos": 6,
+          "exact": 24,
+          "literal_hit": 4,
+          "literal_n": 4,
+          "memory_hit": 12,
+          "memory_n": 12,
+          "op": 30,
+          "operand_hit": 83,
+          "operand_n": 102,
+          "register_hit": 65,
+          "register_n": 80,
+          "rows": 44,
+          "sequences": 6,
+          "valid_rows": 42
+        },
+        "valid": 6
+      },
+      "test": {
+        "any_correct": 0,
+        "exact": 0,
+        "failures": {
+          "wrong": 20
+        },
+        "feedback": {
+          "abstain": 20,
+          "answers": 24,
+          "checks": 85,
+          "correct": 0,
+          "rescued": 0,
+          "wrong": 0
+        },
+        "first": 0,
+        "guarded": {
+          "abstain": 20,
+          "answers": 20,
+          "checks": 20,
+          "correct": 0,
+          "rescued": 0,
+          "wrong": 0
+        },
+        "memory": {
+          "abstain": 20,
+          "answers": 23,
+          "checks": 84,
+          "correct": 0,
+          "rescued": 0,
+          "wrong": 0
+        },
+        "n": 20,
+        "oracle": {
+          "gold_flow": 0,
+          "gold_op": 2,
+          "gold_op_memory": 2,
+          "gold_op_targets": 2,
+          "gold_operands": 0,
+          "gold_structure": 2,
+          "prefix_length": 0
+        },
+        "stopped": 20,
+        "teacher": {
+          "block_exact": 18,
+          "block_substitutions": 20,
+          "blocks": 100,
+          "branch_hit": 9,
+          "branch_n": 48,
+          "eos": 19,
+          "exact": 99,
+          "function_hit": 0,
+          "function_n": 2,
+          "literal_hit": 16,
+          "literal_n": 20,
+          "memory_hit": 42,
+          "memory_n": 48,
+          "op": 146,
+          "operand_hit": 326,
+          "operand_n": 482,
+          "register_hit": 259,
+          "register_n": 364,
+          "rows": 220,
+          "sequences": 20,
+          "valid_rows": 213
+        },
+        "valid": 20
+      },
+      "wording": {
+        "any_correct": 3,
+        "exact": 2,
+        "failures": {
+          "ok": 2,
+          "wrong": 8
+        },
+        "feedback": {
+          "abstain": 7,
+          "answers": 16,
+          "checks": 54,
+          "correct": 3,
+          "rescued": 1,
+          "wrong": 0
+        },
+        "first": 2,
+        "guarded": {
+          "abstain": 8,
+          "answers": 14,
+          "checks": 14,
+          "correct": 2,
+          "rescued": 0,
+          "wrong": 0
+        },
+        "memory": {
+          "abstain": 5,
+          "answers": 20,
+          "checks": 56,
+          "correct": 5,
+          "rescued": 3,
+          "wrong": 0
+        },
+        "n": 10,
+        "oracle": {
+          "gold_flow": 8,
+          "gold_op": 8,
+          "gold_op_memory": 8,
+          "gold_op_targets": 10,
+          "gold_operands": 4,
+          "gold_structure": 10,
+          "prefix_length": 2
+        },
+        "stopped": 10,
+        "teacher": {
+          "block_exact": 36,
+          "block_substitutions": 36,
+          "blocks": 44,
+          "branch_hit": 18,
+          "branch_n": 20,
+          "eos": 10,
+          "exact": 88,
+          "function_hit": 2,
+          "function_n": 2,
+          "literal_hit": 10,
+          "literal_n": 10,
+          "memory_hit": 20,
+          "memory_n": 20,
+          "op": 90,
+          "operand_hit": 212,
+          "operand_n": 214,
+          "register_hit": 162,
+          "register_n": 162,
+          "rows": 96,
+          "sequences": 10,
+          "valid_rows": 94
+        },
+        "valid": 10
+      }
+    },
+    "coder-37-structured": {
+      "dev": {
+        "any_correct": 0,
+        "exact": 0,
+        "failures": {
+          "trap_4": 1,
+          "wrong": 5
+        },
+        "feedback": {
+          "abstain": 6,
+          "answers": 7,
+          "checks": 25,
+          "correct": 0,
+          "rescued": 0,
+          "wrong": 0
+        },
+        "first": 0,
+        "guarded": {
+          "abstain": 6,
+          "answers": 6,
+          "checks": 6,
+          "correct": 0,
+          "rescued": 0,
+          "wrong": 0
+        },
+        "memory": {
+          "abstain": 6,
+          "answers": 7,
+          "checks": 25,
+          "correct": 0,
+          "rescued": 0,
+          "wrong": 0
+        },
+        "n": 6,
+        "oracle": {
+          "gold_flow": 0,
+          "gold_op": 0,
+          "gold_op_memory": 0,
+          "gold_op_targets": 0,
+          "gold_operands": 0,
+          "gold_structure": 2,
+          "prefix_length": 0
+        },
+        "stopped": 6,
+        "teacher": {
+          "block_exact": 4,
+          "block_substitutions": 4,
+          "blocks": 16,
+          "branch_hit": 2,
+          "branch_n": 6,
+          "eos": 6,
+          "exact": 24,
+          "literal_hit": 4,
+          "literal_n": 4,
+          "memory_hit": 12,
+          "memory_n": 12,
+          "op": 31,
+          "operand_hit": 82,
+          "operand_n": 102,
+          "register_hit": 64,
+          "register_n": 80,
+          "rows": 44,
+          "sequences": 6,
+          "valid_rows": 44
+        },
+        "valid": 6
+      },
+      "test": {
+        "any_correct": 0,
+        "exact": 0,
+        "failures": {
+          "trap_4": 1,
+          "trap_5": 1,
+          "wrong": 18
+        },
+        "feedback": {
+          "abstain": 20,
+          "answers": 21,
+          "checks": 81,
+          "correct": 0,
+          "rescued": 0,
+          "wrong": 0
+        },
+        "first": 0,
+        "guarded": {
+          "abstain": 20,
+          "answers": 20,
+          "checks": 20,
+          "correct": 0,
+          "rescued": 0,
+          "wrong": 0
+        },
+        "memory": {
+          "abstain": 20,
+          "answers": 22,
+          "checks": 82,
+          "correct": 0,
+          "rescued": 0,
+          "wrong": 0
+        },
+        "n": 20,
+        "oracle": {
+          "gold_flow": 0,
+          "gold_op": 2,
+          "gold_op_memory": 2,
+          "gold_op_targets": 2,
+          "gold_operands": 0,
+          "gold_structure": 2,
+          "prefix_length": 0
+        },
+        "stopped": 20,
+        "teacher": {
+          "block_exact": 21,
+          "block_substitutions": 22,
+          "blocks": 100,
+          "branch_hit": 14,
+          "branch_n": 48,
+          "eos": 20,
+          "exact": 100,
+          "function_hit": 0,
+          "function_n": 2,
+          "literal_hit": 16,
+          "literal_n": 20,
+          "memory_hit": 42,
+          "memory_n": 48,
+          "op": 140,
+          "operand_hit": 324,
+          "operand_n": 482,
+          "register_hit": 252,
+          "register_n": 364,
+          "rows": 220,
+          "sequences": 20,
+          "valid_rows": 215
+        },
+        "valid": 20
+      },
+      "wording": {
+        "any_correct": 3,
+        "exact": 2,
+        "failures": {
+          "ok": 2,
+          "trap_5": 1,
+          "wrong": 7
+        },
+        "feedback": {
+          "abstain": 7,
+          "answers": 16,
+          "checks": 52,
+          "correct": 3,
+          "rescued": 1,
+          "wrong": 0
+        },
+        "first": 2,
+        "guarded": {
+          "abstain": 8,
+          "answers": 14,
+          "checks": 14,
+          "correct": 2,
+          "rescued": 0,
+          "wrong": 0
+        },
+        "memory": {
+          "abstain": 5,
+          "answers": 20,
+          "checks": 54,
+          "correct": 5,
+          "rescued": 3,
+          "wrong": 0
+        },
+        "n": 10,
+        "oracle": {
+          "gold_flow": 7,
+          "gold_op": 8,
+          "gold_op_memory": 8,
+          "gold_op_targets": 10,
+          "gold_operands": 3,
+          "gold_structure": 10,
+          "prefix_length": 2
+        },
+        "stopped": 10,
+        "teacher": {
+          "block_exact": 36,
+          "block_substitutions": 36,
+          "blocks": 44,
+          "branch_hit": 18,
+          "branch_n": 20,
+          "eos": 10,
+          "exact": 87,
+          "function_hit": 2,
+          "function_n": 2,
+          "literal_hit": 10,
+          "literal_n": 10,
+          "memory_hit": 20,
+          "memory_n": 20,
+          "op": 89,
+          "operand_hit": 212,
+          "operand_n": 214,
+          "register_hit": 162,
+          "register_n": 162,
+          "rows": 96,
+          "sequences": 10,
+          "valid_rows": 94
+        },
+        "valid": 10
+      }
+    },
+    "guest": {
+      "dev": {
+        "any_correct": 0,
+        "exact": 0,
+        "failures": {
+          "trap_4": 1,
+          "wrong": 5
+        },
+        "feedback": {
+          "abstain": 6,
+          "answers": 6,
+          "checks": 6,
+          "correct": 0,
+          "rescued": 0,
+          "wrong": 0
+        },
+        "first": 0,
+        "guarded": {
+          "abstain": 6,
+          "answers": 6,
+          "checks": 6,
+          "correct": 0,
+          "rescued": 0,
+          "wrong": 0
+        },
+        "memory": {
+          "abstain": 6,
+          "answers": 6,
+          "checks": 18,
+          "correct": 0,
+          "rescued": 0,
+          "wrong": 0
+        },
+        "n": 6,
+        "stopped": 6,
+        "valid": 6
+      },
+      "test": {
+        "any_correct": 0,
+        "exact": 0,
+        "failures": {
+          "invalid": 5,
+          "trap_3": 1,
+          "trap_4": 2,
+          "trap_5": 1,
+          "wrong": 11
+        },
+        "feedback": {
+          "abstain": 20,
+          "answers": 20,
+          "checks": 20,
+          "correct": 0,
+          "rescued": 0,
+          "wrong": 0
+        },
+        "first": 0,
+        "guarded": {
+          "abstain": 20,
+          "answers": 20,
+          "checks": 20,
+          "correct": 0,
+          "rescued": 0,
+          "wrong": 0
+        },
+        "memory": {
+          "abstain": 20,
+          "answers": 22,
+          "checks": 62,
+          "correct": 0,
+          "rescued": 0,
+          "wrong": 0
+        },
+        "n": 20,
+        "stopped": 20,
+        "valid": 15
+      },
+      "wording": {
+        "any_correct": 2,
+        "exact": 2,
+        "failures": {
+          "invalid": 3,
+          "ok": 2,
+          "trap_5": 1,
+          "wrong": 4
+        },
+        "feedback": {
+          "abstain": 8,
+          "answers": 14,
+          "checks": 14,
+          "correct": 2,
+          "rescued": 0,
+          "wrong": 0
+        },
+        "first": 2,
+        "guarded": {
+          "abstain": 8,
+          "answers": 14,
+          "checks": 14,
+          "correct": 2,
+          "rescued": 0,
+          "wrong": 0
+        },
+        "memory": {
+          "abstain": 5,
+          "answers": 20,
+          "checks": 42,
+          "correct": 5,
+          "rescued": 3,
+          "wrong": 0
+        },
+        "n": 10,
+        "stopped": 10,
+        "valid": 7
+      }
+    },
+    "retrieval": {
+      "dev": {
+        "any_correct": 0,
+        "exact": 0,
+        "failures": {
+          "wrong": 6
+        },
+        "feedback": {
+          "abstain": 6,
+          "answers": 8,
+          "checks": 26,
+          "correct": 0,
+          "rescued": 0,
+          "wrong": 0
+        },
+        "first": 0,
+        "guarded": {
+          "abstain": 6,
+          "answers": 6,
+          "checks": 6,
+          "correct": 0,
+          "rescued": 0,
+          "wrong": 0
+        },
+        "n": 6,
+        "stopped": 6,
+        "valid": 6
+      },
+      "test": {
+        "any_correct": 0,
+        "exact": 0,
+        "failures": {
+          "wrong": 20
+        },
+        "feedback": {
+          "abstain": 20,
+          "answers": 25,
+          "checks": 85,
+          "correct": 0,
+          "rescued": 0,
+          "wrong": 0
+        },
+        "first": 0,
+        "guarded": {
+          "abstain": 20,
+          "answers": 22,
+          "checks": 22,
+          "correct": 0,
+          "rescued": 0,
+          "wrong": 0
+        },
+        "n": 20,
+        "stopped": 20,
+        "valid": 20
+      },
+      "wording": {
+        "any_correct": 7,
+        "exact": 1,
+        "failures": {
+          "ok": 1,
+          "wrong": 9
+        },
+        "feedback": {
+          "abstain": 3,
+          "answers": 24,
+          "checks": 55,
+          "correct": 7,
+          "rescued": 6,
+          "wrong": 0
+        },
+        "first": 1,
+        "guarded": {
+          "abstain": 9,
+          "answers": 12,
+          "checks": 12,
+          "correct": 1,
+          "rescued": 0,
+          "wrong": 0
+        },
+        "n": 10,
+        "stopped": 10,
+        "valid": 10
+      }
+    },
+    "small-17-distill": {
+      "dev": {
+        "any_correct": 0,
+        "exact": 0,
+        "failures": {
+          "invalid": 1,
+          "trap_3": 2,
+          "wrong": 3
+        },
+        "feedback": {
+          "abstain": 6,
+          "answers": 7,
+          "checks": 26,
+          "correct": 0,
+          "rescued": 0,
+          "wrong": 0
+        },
+        "first": 0,
+        "guarded": {
+          "abstain": 6,
+          "answers": 6,
+          "checks": 6,
+          "correct": 0,
+          "rescued": 0,
+          "wrong": 0
+        },
+        "memory": {
+          "abstain": 6,
+          "answers": 6,
+          "checks": 24,
+          "correct": 0,
+          "rescued": 0,
+          "wrong": 0
+        },
+        "n": 6,
+        "oracle": {
+          "gold_flow": 0,
+          "gold_op": 0,
+          "gold_op_memory": 0,
+          "gold_op_targets": 0,
+          "gold_operands": 0,
+          "gold_structure": 0,
+          "prefix_length": 0,
+          "source_prefix_length": 0
+        },
+        "stopped": 6,
+        "teacher": {
+          "block_exact": 5,
+          "block_substitutions": 5,
+          "blocks": 16,
+          "branch_hit": 3,
+          "branch_n": 6,
+          "eos": 6,
+          "exact": 25,
+          "literal_hit": 4,
+          "literal_n": 4,
+          "memory_hit": 12,
+          "memory_n": 12,
+          "op": 29,
+          "operand_hit": 80,
+          "operand_n": 102,
+          "register_hit": 61,
+          "register_n": 80,
+          "rows": 44,
+          "sequences": 6,
+          "source_exact": 19,
+          "valid_rows": 43
+        },
+        "valid": 5
+      },
+      "test": {
+        "any_correct": 0,
+        "exact": 0,
+        "failures": {
+          "invalid": 2,
+          "trap_3": 2,
+          "wrong": 16
+        },
+        "feedback": {
+          "abstain": 20,
+          "answers": 21,
+          "checks": 81,
+          "correct": 0,
+          "rescued": 0,
+          "wrong": 0
+        },
+        "first": 0,
+        "guarded": {
+          "abstain": 20,
+          "answers": 20,
+          "checks": 20,
+          "correct": 0,
+          "rescued": 0,
+          "wrong": 0
+        },
+        "memory": {
+          "abstain": 20,
+          "answers": 22,
+          "checks": 83,
+          "correct": 0,
+          "rescued": 0,
+          "wrong": 0
+        },
+        "n": 20,
+        "oracle": {
+          "gold_flow": 0,
+          "gold_op": 2,
+          "gold_op_memory": 2,
+          "gold_op_targets": 2,
+          "gold_operands": 0,
+          "gold_structure": 3,
+          "prefix_length": 0,
+          "source_prefix_length": 0
+        },
+        "stopped": 20,
+        "teacher": {
+          "block_exact": 19,
+          "block_substitutions": 19,
+          "blocks": 100,
+          "branch_hit": 13,
+          "branch_n": 48,
+          "eos": 19,
+          "exact": 97,
+          "function_hit": 0,
+          "function_n": 2,
+          "literal_hit": 16,
+          "literal_n": 20,
+          "memory_hit": 38,
+          "memory_n": 48,
+          "op": 143,
+          "operand_hit": 318,
+          "operand_n": 482,
+          "register_hit": 251,
+          "register_n": 364,
+          "rows": 220,
+          "sequences": 20,
+          "source_exact": 54,
+          "valid_rows": 205
+        },
+        "valid": 18
+      },
+      "wording": {
+        "any_correct": 5,
+        "exact": 4,
+        "failures": {
+          "ok": 4,
+          "wrong": 6
+        },
+        "feedback": {
+          "abstain": 5,
+          "answers": 20,
+          "checks": 69,
+          "correct": 5,
+          "rescued": 1,
+          "wrong": 0
+        },
+        "first": 4,
+        "guarded": {
+          "abstain": 6,
+          "answers": 18,
+          "checks": 18,
+          "correct": 4,
+          "rescued": 0,
+          "wrong": 0
+        },
+        "memory": {
+          "abstain": 3,
+          "answers": 24,
+          "checks": 64,
+          "correct": 7,
+          "rescued": 3,
+          "wrong": 0
+        },
+        "n": 10,
+        "oracle": {
+          "gold_flow": 7,
+          "gold_op": 7,
+          "gold_op_memory": 7,
+          "gold_op_targets": 10,
+          "gold_operands": 4,
+          "gold_structure": 10,
+          "prefix_length": 4,
+          "source_prefix_length": 5
+        },
+        "stopped": 10,
+        "teacher": {
+          "block_exact": 35,
+          "block_substitutions": 35,
+          "blocks": 44,
+          "branch_hit": 17,
+          "branch_n": 20,
+          "eos": 10,
+          "exact": 87,
+          "function_hit": 2,
+          "function_n": 2,
+          "literal_hit": 10,
+          "literal_n": 10,
+          "memory_hit": 20,
+          "memory_n": 20,
+          "op": 90,
+          "operand_hit": 211,
+          "operand_n": 214,
+          "register_hit": 162,
+          "register_n": 162,
+          "rows": 96,
+          "sequences": 10,
+          "source_exact": 87,
+          "valid_rows": 95
+        },
+        "valid": 10
+      }
+    },
+    "small-17-lora": {
+      "dev": {
+        "any_correct": 0,
+        "exact": 0,
+        "failures": {
+          "invalid": 1,
+          "wrong": 5
+        },
+        "feedback": {
+          "abstain": 6,
+          "answers": 8,
+          "checks": 28,
+          "correct": 0,
+          "rescued": 0,
+          "wrong": 0
+        },
+        "first": 0,
+        "guarded": {
+          "abstain": 6,
+          "answers": 7,
+          "checks": 7,
+          "correct": 0,
+          "rescued": 0,
+          "wrong": 0
+        },
+        "memory": {
+          "abstain": 6,
+          "answers": 7,
+          "checks": 26,
+          "correct": 0,
+          "rescued": 0,
+          "wrong": 0
+        },
+        "n": 6,
+        "oracle": {
+          "gold_flow": 0,
+          "gold_op": 0,
+          "gold_op_memory": 0,
+          "gold_op_targets": 0,
+          "gold_operands": 0,
+          "gold_structure": 0,
+          "prefix_length": 0
+        },
+        "stopped": 6,
+        "teacher": {
+          "block_exact": 4,
+          "block_substitutions": 4,
+          "blocks": 16,
+          "branch_hit": 2,
+          "branch_n": 6,
+          "eos": 6,
+          "exact": 24,
+          "literal_hit": 4,
+          "literal_n": 4,
+          "memory_hit": 10,
+          "memory_n": 12,
+          "op": 32,
+          "operand_hit": 79,
+          "operand_n": 102,
+          "register_hit": 63,
+          "register_n": 80,
+          "rows": 44,
+          "sequences": 6,
+          "valid_rows": 44
+        },
+        "valid": 5
+      },
+      "test": {
+        "any_correct": 0,
+        "exact": 0,
+        "failures": {
+          "trap_3": 1,
+          "trap_5": 3,
+          "wrong": 16
+        },
+        "feedback": {
+          "abstain": 20,
+          "answers": 23,
+          "checks": 85,
+          "correct": 0,
+          "rescued": 0,
+          "wrong": 0
+        },
+        "first": 0,
+        "guarded": {
+          "abstain": 20,
+          "answers": 22,
+          "checks": 22,
+          "correct": 0,
+          "rescued": 0,
+          "wrong": 0
+        },
+        "memory": {
+          "abstain": 20,
+          "answers": 24,
+          "checks": 84,
+          "correct": 0,
+          "rescued": 0,
+          "wrong": 0
+        },
+        "n": 20,
+        "oracle": {
+          "gold_flow": 0,
+          "gold_op": 2,
+          "gold_op_memory": 2,
+          "gold_op_targets": 2,
+          "gold_operands": 0,
+          "gold_structure": 3,
+          "prefix_length": 0
+        },
+        "stopped": 20,
+        "teacher": {
+          "block_exact": 15,
+          "block_substitutions": 17,
+          "blocks": 100,
+          "branch_hit": 9,
+          "branch_n": 48,
+          "eos": 18,
+          "exact": 86,
+          "function_hit": 0,
+          "function_n": 2,
+          "literal_hit": 18,
+          "literal_n": 20,
+          "memory_hit": 37,
+          "memory_n": 48,
+          "op": 141,
+          "operand_hit": 318,
+          "operand_n": 482,
+          "register_hit": 254,
+          "register_n": 364,
+          "rows": 220,
+          "sequences": 20,
+          "valid_rows": 207
+        },
+        "valid": 20
+      },
+      "wording": {
+        "any_correct": 0,
+        "exact": 0,
+        "failures": {
+          "invalid": 1,
+          "trap_3": 1,
+          "wrong": 8
+        },
+        "feedback": {
+          "abstain": 10,
+          "answers": 11,
+          "checks": 41,
+          "correct": 0,
+          "rescued": 0,
+          "wrong": 0
+        },
+        "first": 0,
+        "guarded": {
+          "abstain": 10,
+          "answers": 10,
+          "checks": 10,
+          "correct": 0,
+          "rescued": 0,
+          "wrong": 0
+        },
+        "memory": {
+          "abstain": 6,
+          "answers": 19,
+          "checks": 49,
+          "correct": 4,
+          "rescued": 4,
+          "wrong": 0
+        },
+        "n": 10,
+        "oracle": {
+          "gold_flow": 3,
+          "gold_op": 6,
+          "gold_op_memory": 6,
+          "gold_op_targets": 10,
+          "gold_operands": 0,
+          "gold_structure": 10,
+          "prefix_length": 0
+        },
+        "stopped": 10,
+        "teacher": {
+          "block_exact": 26,
+          "block_substitutions": 26,
+          "blocks": 44,
+          "branch_hit": 16,
+          "branch_n": 20,
+          "eos": 10,
+          "exact": 77,
+          "function_hit": 2,
+          "function_n": 2,
+          "literal_hit": 10,
+          "literal_n": 10,
+          "memory_hit": 20,
+          "memory_n": 20,
+          "op": 81,
+          "operand_hit": 210,
+          "operand_n": 214,
+          "register_hit": 162,
+          "register_n": 162,
+          "rows": 96,
+          "sequences": 10,
+          "valid_rows": 95
+        },
+        "valid": 9
+      }
+    },
+    "small-17-structured": {
+      "dev": {
+        "any_correct": 0,
+        "exact": 0,
+        "failures": {
+          "invalid": 1,
+          "wrong": 5
+        },
+        "feedback": {
+          "abstain": 6,
+          "answers": 7,
+          "checks": 25,
+          "correct": 0,
+          "rescued": 0,
+          "wrong": 0
+        },
+        "first": 0,
+        "guarded": {
+          "abstain": 6,
+          "answers": 6,
+          "checks": 6,
+          "correct": 0,
+          "rescued": 0,
+          "wrong": 0
+        },
+        "memory": {
+          "abstain": 6,
+          "answers": 6,
+          "checks": 24,
+          "correct": 0,
+          "rescued": 0,
+          "wrong": 0
+        },
+        "n": 6,
+        "oracle": {
+          "gold_flow": 0,
+          "gold_op": 0,
+          "gold_op_memory": 0,
+          "gold_op_targets": 0,
+          "gold_operands": 0,
+          "gold_structure": 0,
+          "prefix_length": 0
+        },
+        "stopped": 6,
+        "teacher": {
+          "block_exact": 5,
+          "block_substitutions": 5,
+          "blocks": 16,
+          "branch_hit": 3,
+          "branch_n": 6,
+          "eos": 6,
+          "exact": 26,
+          "literal_hit": 4,
+          "literal_n": 4,
+          "memory_hit": 10,
+          "memory_n": 12,
+          "op": 29,
+          "operand_hit": 77,
+          "operand_n": 102,
+          "register_hit": 60,
+          "register_n": 80,
+          "rows": 44,
+          "sequences": 6,
+          "valid_rows": 43
+        },
+        "valid": 5
+      },
+      "test": {
+        "any_correct": 0,
+        "exact": 0,
+        "failures": {
+          "invalid": 1,
+          "trap_3": 1,
+          "trap_5": 1,
+          "wrong": 17
+        },
+        "feedback": {
+          "abstain": 20,
+          "answers": 20,
+          "checks": 80,
+          "correct": 0,
+          "rescued": 0,
+          "wrong": 0
+        },
+        "first": 0,
+        "guarded": {
+          "abstain": 20,
+          "answers": 20,
+          "checks": 20,
+          "correct": 0,
+          "rescued": 0,
+          "wrong": 0
+        },
+        "memory": {
+          "abstain": 20,
+          "answers": 22,
+          "checks": 82,
+          "correct": 0,
+          "rescued": 0,
+          "wrong": 0
+        },
+        "n": 20,
+        "oracle": {
+          "gold_flow": 0,
+          "gold_op": 0,
+          "gold_op_memory": 0,
+          "gold_op_targets": 0,
+          "gold_operands": 0,
+          "gold_structure": 1,
+          "prefix_length": 0
+        },
+        "stopped": 20,
+        "teacher": {
+          "block_exact": 16,
+          "block_substitutions": 16,
+          "blocks": 100,
+          "branch_hit": 11,
+          "branch_n": 48,
+          "eos": 18,
+          "exact": 94,
+          "function_hit": 0,
+          "function_n": 2,
+          "literal_hit": 16,
+          "literal_n": 20,
+          "memory_hit": 37,
+          "memory_n": 48,
+          "op": 140,
+          "operand_hit": 313,
+          "operand_n": 482,
+          "register_hit": 249,
+          "register_n": 364,
+          "rows": 220,
+          "sequences": 20,
+          "valid_rows": 206
+        },
+        "valid": 19
+      },
+      "wording": {
+        "any_correct": 3,
+        "exact": 3,
+        "failures": {
+          "invalid": 1,
+          "ok": 3,
+          "trap_3": 1,
+          "wrong": 5
+        },
+        "feedback": {
+          "abstain": 7,
+          "answers": 17,
+          "checks": 53,
+          "correct": 3,
+          "rescued": 0,
+          "wrong": 0
+        },
+        "first": 3,
+        "guarded": {
+          "abstain": 7,
+          "answers": 16,
+          "checks": 16,
+          "correct": 3,
+          "rescued": 0,
+          "wrong": 0
+        },
+        "memory": {
+          "abstain": 4,
+          "answers": 22,
+          "checks": 57,
+          "correct": 6,
+          "rescued": 3,
+          "wrong": 0
+        },
+        "n": 10,
+        "oracle": {
+          "gold_flow": 7,
+          "gold_op": 7,
+          "gold_op_memory": 7,
+          "gold_op_targets": 10,
+          "gold_operands": 3,
+          "gold_structure": 10,
+          "prefix_length": 3
+        },
+        "stopped": 10,
+        "teacher": {
+          "block_exact": 32,
+          "block_substitutions": 32,
+          "blocks": 44,
+          "branch_hit": 17,
+          "branch_n": 20,
+          "eos": 10,
+          "exact": 84,
+          "function_hit": 2,
+          "function_n": 2,
+          "literal_hit": 10,
+          "literal_n": 10,
+          "memory_hit": 20,
+          "memory_n": 20,
+          "op": 87,
+          "operand_hit": 211,
+          "operand_n": 214,
+          "register_hit": 162,
+          "register_n": 162,
+          "rows": 96,
+          "sequences": 10,
+          "valid_rows": 94
+        },
+        "valid": 9
+      }
+    },
+    "small-17-text": {
+      "dev": {
+        "any_correct": 1,
+        "failures": {
+          "text_Reject": 2,
+          "wrong": 4
+        },
+        "feedback": {
+          "abstain": 5,
+          "answers": 8,
+          "checks": 28,
+          "correct": 1,
+          "rescued": 1,
+          "wrong": 0
+        },
+        "first": 0,
+        "guarded": {
+          "abstain": 6,
+          "answers": 6,
+          "checks": 6,
+          "correct": 0,
+          "rescued": 0,
+          "wrong": 0
+        },
+        "n": 6
+      },
+      "test": {
+        "any_correct": 4,
+        "failures": {
+          "ok": 2,
+          "text_Reject": 5,
+          "wrong": 13
+        },
+        "feedback": {
+          "abstain": 16,
+          "answers": 30,
+          "checks": 96,
+          "correct": 4,
+          "rescued": 2,
+          "wrong": 0
+        },
+        "first": 2,
+        "guarded": {
+          "abstain": 18,
+          "answers": 25,
+          "checks": 25,
+          "correct": 2,
+          "rescued": 0,
+          "wrong": 0
+        },
+        "n": 20
+      },
+      "wording": {
+        "any_correct": 9,
+        "failures": {
+          "ok": 8,
+          "wrong": 2
+        },
+        "feedback": {
+          "abstain": 1,
+          "answers": 28,
+          "checks": 106,
+          "correct": 9,
+          "rescued": 1,
+          "wrong": 0
+        },
+        "first": 8,
+        "guarded": {
+          "abstain": 2,
+          "answers": 26,
+          "checks": 26,
+          "correct": 8,
+          "rescued": 0,
+          "wrong": 0
+        },
+        "n": 10
+      }
+    },
+    "small-17-unadapted": {
+      "dev": {
+        "any_correct": 0,
+        "failures": {
+          "text_Reject": 5,
+          "wrong": 1
+        },
+        "feedback": {
+          "abstain": 6,
+          "answers": 6,
+          "checks": 6,
+          "correct": 0,
+          "rescued": 0,
+          "wrong": 0
+        },
+        "first": 0,
+        "guarded": {
+          "abstain": 6,
+          "answers": 6,
+          "checks": 6,
+          "correct": 0,
+          "rescued": 0,
+          "wrong": 0
+        },
+        "n": 6
+      },
+      "test": {
+        "any_correct": 0,
+        "failures": {
+          "text_Reject": 20
+        },
+        "feedback": {
+          "abstain": 20,
+          "answers": 20,
+          "checks": 20,
+          "correct": 0,
+          "rescued": 0,
+          "wrong": 0
+        },
+        "first": 0,
+        "guarded": {
+          "abstain": 20,
+          "answers": 20,
+          "checks": 20,
+          "correct": 0,
+          "rescued": 0,
+          "wrong": 0
+        },
+        "n": 20
+      },
+      "wording": {
+        "any_correct": 0,
+        "failures": {
+          "text_Reject": 10
+        },
+        "feedback": {
+          "abstain": 10,
+          "answers": 10,
+          "checks": 10,
+          "correct": 0,
+          "rescued": 0,
+          "wrong": 0
+        },
+        "first": 0,
+        "guarded": {
+          "abstain": 10,
+          "answers": 10,
+          "checks": 10,
+          "correct": 0,
+          "rescued": 0,
+          "wrong": 0
+        },
+        "n": 10
+      }
+    },
+    "small-17-vocab": {
+      "dev": {
+        "any_correct": 0,
+        "exact": 0,
+        "failures": {
+          "invalid": 2,
+          "trap_4": 1,
+          "wrong": 3
+        },
+        "feedback": {
+          "abstain": 6,
+          "answers": 6,
+          "checks": 24,
+          "correct": 0,
+          "rescued": 0,
+          "wrong": 0
+        },
+        "first": 0,
+        "guarded": {
+          "abstain": 6,
+          "answers": 6,
+          "checks": 6,
+          "correct": 0,
+          "rescued": 0,
+          "wrong": 0
+        },
+        "memory": {
+          "abstain": 6,
+          "answers": 6,
+          "checks": 24,
+          "correct": 0,
+          "rescued": 0,
+          "wrong": 0
+        },
+        "n": 6,
+        "oracle": {
+          "gold_flow": 0,
+          "gold_op": 0,
+          "gold_op_memory": 0,
+          "gold_op_targets": 0,
+          "gold_operands": 0,
+          "gold_structure": 0,
+          "prefix_length": 0
+        },
+        "stopped": 6,
+        "teacher": {
+          "block_exact": 4,
+          "block_substitutions": 4,
+          "blocks": 16,
+          "branch_hit": 3,
+          "branch_n": 6,
+          "eos": 6,
+          "exact": 22,
+          "literal_hit": 4,
+          "literal_n": 4,
+          "memory_hit": 10,
+          "memory_n": 12,
+          "op": 27,
+          "operand_hit": 62,
+          "operand_n": 102,
+          "register_hit": 45,
+          "register_n": 80,
+          "rows": 44,
+          "sequences": 6,
+          "valid_rows": 43
+        },
+        "valid": 4
+      },
+      "test": {
+        "any_correct": 1,
+        "exact": 0,
+        "failures": {
+          "invalid": 2,
+          "trap_3": 1,
+          "trap_4": 1,
+          "trap_5": 1,
+          "wrong": 15
+        },
+        "feedback": {
+          "abstain": 19,
+          "answers": 24,
+          "checks": 86,
+          "correct": 1,
+          "rescued": 1,
+          "wrong": 0
+        },
+        "first": 0,
+        "guarded": {
+          "abstain": 20,
+          "answers": 21,
+          "checks": 21,
+          "correct": 0,
+          "rescued": 0,
+          "wrong": 0
+        },
+        "memory": {
+          "abstain": 20,
+          "answers": 23,
+          "checks": 84,
+          "correct": 0,
+          "rescued": 0,
+          "wrong": 0
+        },
+        "n": 20,
+        "oracle": {
+          "gold_flow": 0,
+          "gold_op": 0,
+          "gold_op_memory": 0,
+          "gold_op_targets": 0,
+          "gold_operands": 0,
+          "gold_structure": 1,
+          "prefix_length": 0
+        },
+        "stopped": 20,
+        "teacher": {
+          "block_exact": 18,
+          "block_substitutions": 18,
+          "blocks": 100,
+          "branch_hit": 13,
+          "branch_n": 48,
+          "eos": 18,
+          "exact": 92,
+          "function_hit": 0,
+          "function_n": 2,
+          "literal_hit": 16,
+          "literal_n": 20,
+          "memory_hit": 34,
+          "memory_n": 48,
+          "op": 141,
+          "operand_hit": 272,
+          "operand_n": 482,
+          "register_hit": 209,
+          "register_n": 364,
+          "rows": 220,
+          "sequences": 20,
+          "valid_rows": 213
+        },
+        "valid": 18
+      },
+      "wording": {
+        "any_correct": 3,
+        "exact": 2,
+        "failures": {
+          "invalid": 1,
+          "ok": 2,
+          "trap_1": 1,
+          "trap_9": 1,
+          "wrong": 5
+        },
+        "feedback": {
+          "abstain": 7,
+          "answers": 16,
+          "checks": 52,
+          "correct": 3,
+          "rescued": 1,
+          "wrong": 0
+        },
+        "first": 2,
+        "guarded": {
+          "abstain": 8,
+          "answers": 14,
+          "checks": 14,
+          "correct": 2,
+          "rescued": 0,
+          "wrong": 0
+        },
+        "memory": {
+          "abstain": 5,
+          "answers": 20,
+          "checks": 54,
+          "correct": 5,
+          "rescued": 3,
+          "wrong": 0
+        },
+        "n": 10,
+        "oracle": {
+          "gold_flow": 4,
+          "gold_op": 2,
+          "gold_op_memory": 2,
+          "gold_op_targets": 3,
+          "gold_operands": 4,
+          "gold_structure": 5,
+          "prefix_length": 2
+        },
+        "stopped": 10,
+        "teacher": {
+          "block_exact": 30,
+          "block_substitutions": 30,
+          "blocks": 44,
+          "branch_hit": 16,
+          "branch_n": 20,
+          "eos": 10,
+          "exact": 80,
+          "function_hit": 0,
+          "function_n": 2,
+          "literal_hit": 8,
+          "literal_n": 10,
+          "memory_hit": 20,
+          "memory_n": 20,
+          "op": 87,
+          "operand_hit": 195,
+          "operand_n": 214,
+          "register_hit": 151,
+          "register_n": 162,
+          "rows": 96,
+          "sequences": 10,
+          "valid_rows": 93
+        },
+        "valid": 9
+      }
+    },
+    "small-37-lora": {
+      "dev": {
+        "any_correct": 0,
+        "exact": 0,
+        "failures": {
+          "wrong": 6
+        },
+        "feedback": {
+          "abstain": 6,
+          "answers": 6,
+          "checks": 24,
+          "correct": 0,
+          "rescued": 0,
+          "wrong": 0
+        },
+        "first": 0,
+        "guarded": {
+          "abstain": 6,
+          "answers": 6,
+          "checks": 6,
+          "correct": 0,
+          "rescued": 0,
+          "wrong": 0
+        },
+        "memory": {
+          "abstain": 6,
+          "answers": 6,
+          "checks": 24,
+          "correct": 0,
+          "rescued": 0,
+          "wrong": 0
+        },
+        "n": 6,
+        "oracle": {
+          "gold_flow": 0,
+          "gold_op": 0,
+          "gold_op_memory": 0,
+          "gold_op_targets": 0,
+          "gold_operands": 0,
+          "gold_structure": 0,
+          "prefix_length": 0
+        },
+        "stopped": 6,
+        "teacher": {
+          "block_exact": 4,
+          "block_substitutions": 4,
+          "blocks": 16,
+          "branch_hit": 3,
+          "branch_n": 6,
+          "eos": 6,
+          "exact": 24,
+          "literal_hit": 4,
+          "literal_n": 4,
+          "memory_hit": 10,
+          "memory_n": 12,
+          "op": 30,
+          "operand_hit": 81,
+          "operand_n": 102,
+          "register_hit": 64,
+          "register_n": 80,
+          "rows": 44,
+          "sequences": 6,
+          "valid_rows": 44
+        },
+        "valid": 6
+      },
+      "test": {
+        "any_correct": 0,
+        "exact": 0,
+        "failures": {
+          "trap_4": 1,
+          "wrong": 19
+        },
+        "feedback": {
+          "abstain": 20,
+          "answers": 22,
+          "checks": 82,
+          "correct": 0,
+          "rescued": 0,
+          "wrong": 0
+        },
+        "first": 0,
+        "guarded": {
+          "abstain": 20,
+          "answers": 21,
+          "checks": 21,
+          "correct": 0,
+          "rescued": 0,
+          "wrong": 0
+        },
+        "memory": {
+          "abstain": 20,
+          "answers": 23,
+          "checks": 84,
+          "correct": 0,
+          "rescued": 0,
+          "wrong": 0
+        },
+        "n": 20,
+        "oracle": {
+          "gold_flow": 1,
+          "gold_op": 2,
+          "gold_op_memory": 2,
+          "gold_op_targets": 2,
+          "gold_operands": 0,
+          "gold_structure": 4,
+          "prefix_length": 0
+        },
+        "stopped": 20,
+        "teacher": {
+          "block_exact": 20,
+          "block_substitutions": 20,
+          "blocks": 100,
+          "branch_hit": 10,
+          "branch_n": 48,
+          "eos": 19,
+          "exact": 96,
+          "function_hit": 0,
+          "function_n": 2,
+          "literal_hit": 16,
+          "literal_n": 20,
+          "memory_hit": 38,
+          "memory_n": 48,
+          "op": 134,
+          "operand_hit": 328,
+          "operand_n": 482,
+          "register_hit": 264,
+          "register_n": 364,
+          "rows": 220,
+          "sequences": 20,
+          "valid_rows": 208
+        },
+        "valid": 20
+      },
+      "wording": {
+        "any_correct": 6,
+        "exact": 4,
+        "failures": {
+          "ok": 4,
+          "wrong": 6
+        },
+        "feedback": {
+          "abstain": 4,
+          "answers": 22,
+          "checks": 70,
+          "correct": 6,
+          "rescued": 2,
+          "wrong": 0
+        },
+        "first": 4,
+        "guarded": {
+          "abstain": 6,
+          "answers": 18,
+          "checks": 18,
+          "correct": 4,
+          "rescued": 0,
+          "wrong": 0
+        },
+        "memory": {
+          "abstain": 2,
+          "answers": 26,
+          "checks": 64,
+          "correct": 8,
+          "rescued": 4,
+          "wrong": 0
+        },
+        "n": 10,
+        "oracle": {
+          "gold_flow": 9,
+          "gold_op": 6,
+          "gold_op_memory": 6,
+          "gold_op_targets": 10,
+          "gold_operands": 6,
+          "gold_structure": 10,
+          "prefix_length": 4
+        },
+        "stopped": 10,
+        "teacher": {
+          "block_exact": 35,
+          "block_substitutions": 35,
+          "blocks": 44,
+          "branch_hit": 16,
+          "branch_n": 20,
+          "eos": 10,
+          "exact": 87,
+          "function_hit": 2,
+          "function_n": 2,
+          "literal_hit": 10,
+          "literal_n": 10,
+          "memory_hit": 20,
+          "memory_n": 20,
+          "op": 91,
+          "operand_hit": 210,
+          "operand_n": 214,
+          "register_hit": 162,
+          "register_n": 162,
+          "rows": 96,
+          "sequences": 10,
+          "valid_rows": 93
+        },
+        "valid": 10
+      }
+    },
+    "small-37-structured": {
+      "dev": {
+        "any_correct": 0,
+        "exact": 0,
+        "failures": {
+          "wrong": 6
+        },
+        "feedback": {
+          "abstain": 6,
+          "answers": 6,
+          "checks": 24,
+          "correct": 0,
+          "rescued": 0,
+          "wrong": 0
+        },
+        "first": 0,
+        "guarded": {
+          "abstain": 6,
+          "answers": 6,
+          "checks": 6,
+          "correct": 0,
+          "rescued": 0,
+          "wrong": 0
+        },
+        "memory": {
+          "abstain": 6,
+          "answers": 6,
+          "checks": 24,
+          "correct": 0,
+          "rescued": 0,
+          "wrong": 0
+        },
+        "n": 6,
+        "oracle": {
+          "gold_flow": 0,
+          "gold_op": 0,
+          "gold_op_memory": 0,
+          "gold_op_targets": 0,
+          "gold_operands": 0,
+          "gold_structure": 0,
+          "prefix_length": 0
+        },
+        "stopped": 6,
+        "teacher": {
+          "block_exact": 5,
+          "block_substitutions": 5,
+          "blocks": 16,
+          "branch_hit": 3,
+          "branch_n": 6,
+          "eos": 6,
+          "exact": 25,
+          "literal_hit": 4,
+          "literal_n": 4,
+          "memory_hit": 10,
+          "memory_n": 12,
+          "op": 29,
+          "operand_hit": 80,
+          "operand_n": 102,
+          "register_hit": 63,
+          "register_n": 80,
+          "rows": 44,
+          "sequences": 6,
+          "valid_rows": 43
+        },
+        "valid": 6
+      },
+      "test": {
+        "any_correct": 0,
+        "exact": 0,
+        "failures": {
+          "invalid": 1,
+          "trap_3": 1,
+          "wrong": 18
+        },
+        "feedback": {
+          "abstain": 20,
+          "answers": 20,
+          "checks": 80,
+          "correct": 0,
+          "rescued": 0,
+          "wrong": 0
+        },
+        "first": 0,
+        "guarded": {
+          "abstain": 20,
+          "answers": 20,
+          "checks": 20,
+          "correct": 0,
+          "rescued": 0,
+          "wrong": 0
+        },
+        "memory": {
+          "abstain": 20,
+          "answers": 22,
+          "checks": 82,
+          "correct": 0,
+          "rescued": 0,
+          "wrong": 0
+        },
+        "n": 20,
+        "oracle": {
+          "gold_flow": 0,
+          "gold_op": 2,
+          "gold_op_memory": 2,
+          "gold_op_targets": 2,
+          "gold_operands": 0,
+          "gold_structure": 3,
+          "prefix_length": 0
+        },
+        "stopped": 20,
+        "teacher": {
+          "block_exact": 18,
+          "block_substitutions": 18,
+          "blocks": 100,
+          "branch_hit": 10,
+          "branch_n": 48,
+          "eos": 18,
+          "exact": 92,
+          "function_hit": 0,
+          "function_n": 2,
+          "literal_hit": 16,
+          "literal_n": 20,
+          "memory_hit": 38,
+          "memory_n": 48,
+          "op": 137,
+          "operand_hit": 325,
+          "operand_n": 482,
+          "register_hit": 261,
+          "register_n": 364,
+          "rows": 220,
+          "sequences": 20,
+          "valid_rows": 208
+        },
+        "valid": 19
+      },
+      "wording": {
+        "any_correct": 5,
+        "exact": 4,
+        "failures": {
+          "ok": 4,
+          "wrong": 6
+        },
+        "feedback": {
+          "abstain": 5,
+          "answers": 20,
+          "checks": 66,
+          "correct": 5,
+          "rescued": 1,
+          "wrong": 0
+        },
+        "first": 4,
+        "guarded": {
+          "abstain": 6,
+          "answers": 18,
+          "checks": 18,
+          "correct": 4,
+          "rescued": 0,
+          "wrong": 0
+        },
+        "memory": {
+          "abstain": 3,
+          "answers": 24,
+          "checks": 64,
+          "correct": 7,
+          "rescued": 3,
+          "wrong": 0
+        },
+        "n": 10,
+        "oracle": {
+          "gold_flow": 9,
+          "gold_op": 6,
+          "gold_op_memory": 6,
+          "gold_op_targets": 10,
+          "gold_operands": 5,
+          "gold_structure": 10,
+          "prefix_length": 4
+        },
+        "stopped": 10,
+        "teacher": {
+          "block_exact": 36,
+          "block_substitutions": 36,
+          "blocks": 44,
+          "branch_hit": 16,
+          "branch_n": 20,
+          "eos": 10,
+          "exact": 87,
+          "function_hit": 2,
+          "function_n": 2,
+          "literal_hit": 10,
+          "literal_n": 10,
+          "memory_hit": 20,
+          "memory_n": 20,
+          "op": 91,
+          "operand_hit": 210,
+          "operand_n": 214,
+          "register_hit": 162,
+          "register_n": 162,
+          "rows": 96,
+          "sequences": 10,
+          "valid_rows": 94
+        },
+        "valid": 10
+      }
+    },
+    "v16-coder": {
+      "dev": {
+        "any_correct": 0,
+        "exact": 0,
+        "failures": {
+          "wrong": 6
+        },
+        "feedback": {
+          "abstain": 6,
+          "answers": 6,
+          "checks": 24,
+          "correct": 0,
+          "rescued": 0,
+          "wrong": 0
+        },
+        "first": 0,
+        "guarded": {
+          "abstain": 6,
+          "answers": 6,
+          "checks": 6,
+          "correct": 0,
+          "rescued": 0,
+          "wrong": 0
+        },
+        "memory": {
+          "abstain": 6,
+          "answers": 6,
+          "checks": 24,
+          "correct": 0,
+          "rescued": 0,
+          "wrong": 0
+        },
+        "n": 6,
+        "stopped": 6,
+        "valid": 6
+      },
+      "test": {
+        "any_correct": 0,
+        "exact": 0,
+        "failures": {
+          "wrong": 20
+        },
+        "feedback": {
+          "abstain": 20,
+          "answers": 26,
+          "checks": 89,
+          "correct": 0,
+          "rescued": 0,
+          "wrong": 0
+        },
+        "first": 0,
+        "guarded": {
+          "abstain": 20,
+          "answers": 22,
+          "checks": 22,
+          "correct": 0,
+          "rescued": 0,
+          "wrong": 0
+        },
+        "memory": {
+          "abstain": 20,
+          "answers": 24,
+          "checks": 85,
+          "correct": 0,
+          "rescued": 0,
+          "wrong": 0
+        },
+        "n": 20,
+        "stopped": 20,
+        "valid": 20
+      },
+      "wording": {
+        "any_correct": 2,
+        "exact": 0,
+        "failures": {
+          "wrong": 10
+        },
+        "feedback": {
+          "abstain": 8,
+          "answers": 16,
+          "checks": 50,
+          "correct": 2,
+          "rescued": 2,
+          "wrong": 0
+        },
+        "first": 0,
+        "guarded": {
+          "abstain": 10,
+          "answers": 11,
+          "checks": 11,
+          "correct": 0,
+          "rescued": 0,
+          "wrong": 0
+        },
+        "memory": {
+          "abstain": 5,
+          "answers": 21,
+          "checks": 52,
+          "correct": 5,
+          "rescued": 5,
+          "wrong": 0
+        },
+        "n": 10,
+        "stopped": 10,
+        "valid": 10
+      }
+    },
+    "v16-small": {
+      "dev": {
+        "any_correct": 0,
+        "exact": 0,
+        "failures": {
+          "wrong": 6
+        },
+        "feedback": {
+          "abstain": 6,
+          "answers": 6,
+          "checks": 24,
+          "correct": 0,
+          "rescued": 0,
+          "wrong": 0
+        },
+        "first": 0,
+        "guarded": {
+          "abstain": 6,
+          "answers": 6,
+          "checks": 6,
+          "correct": 0,
+          "rescued": 0,
+          "wrong": 0
+        },
+        "memory": {
+          "abstain": 6,
+          "answers": 6,
+          "checks": 24,
+          "correct": 0,
+          "rescued": 0,
+          "wrong": 0
+        },
+        "n": 6,
+        "stopped": 6,
+        "valid": 6
+      },
+      "test": {
+        "any_correct": 0,
+        "exact": 0,
+        "failures": {
+          "wrong": 20
+        },
+        "feedback": {
+          "abstain": 20,
+          "answers": 29,
+          "checks": 97,
+          "correct": 0,
+          "rescued": 0,
+          "wrong": 0
+        },
+        "first": 0,
+        "guarded": {
+          "abstain": 20,
+          "answers": 24,
+          "checks": 24,
+          "correct": 0,
+          "rescued": 0,
+          "wrong": 0
+        },
+        "memory": {
+          "abstain": 20,
+          "answers": 28,
+          "checks": 91,
+          "correct": 0,
+          "rescued": 0,
+          "wrong": 0
+        },
+        "n": 20,
+        "stopped": 20,
+        "valid": 20
+      },
+      "wording": {
+        "any_correct": 1,
+        "exact": 0,
+        "failures": {
+          "ok": 1,
+          "wrong": 9
+        },
+        "feedback": {
+          "abstain": 9,
+          "answers": 14,
+          "checks": 48,
+          "correct": 1,
+          "rescued": 0,
+          "wrong": 0
+        },
+        "first": 1,
+        "guarded": {
+          "abstain": 9,
+          "answers": 13,
+          "checks": 13,
+          "correct": 1,
+          "rescued": 0,
+          "wrong": 0
+        },
+        "memory": {
+          "abstain": 5,
+          "answers": 21,
+          "checks": 53,
+          "correct": 5,
+          "rescued": 4,
+          "wrong": 0
+        },
+        "n": 10,
+        "stopped": 10,
+        "valid": 10
+      }
+    }
+  },
+  "training": {
+    "coder-17-distill": {
+      "adapter_bytes": 8047784,
+      "adapter_sha256": "76a8fc2f9da4c631b67f4ba729c32ad4052d358ada4d8f68c24e85c523350132",
+      "arm": "distill",
+      "batch": 12,
+      "batched_steps": 29,
+      "cache_seconds": 4.122341672016773,
+      "checkpoint": "final update",
+      "cuda": "12.4",
+      "decoder_parameters": 1683478,
+      "device": "NVIDIA A40",
+      "examples_per_second": 298.0840886974757,
+      "free_exact": 5,
+      "free_seconds": 1.1097332920180634,
+      "generate_calls": 0,
+      "lm_head_calls": 0,
+      "local_override": false,
+      "lora_parameters": 327680,
+      "losses": [
+        {
+          "grad_norm": 6.259030818939209,
+          "loss": 7.770208835601807,
+          "step": 1
+        },
+        {
+          "grad_norm": 0.7336122989654541,
+          "loss": 1.1445808410644531,
+          "step": 30
+        },
+        {
+          "grad_norm": 1.271492600440979,
+          "loss": 0.7874451279640198,
+          "step": 60
+        },
+        {
+          "grad_norm": 0.984146237373352,
+          "loss": 0.6405149698257446,
+          "step": 90
+        },
+        {
+          "grad_norm": 0.53284752368927,
+          "loss": 0.36067575216293335,
+          "step": 120
+        },
+        {
+          "grad_norm": 0.327998548746109,
+          "loss": 0.24611839652061462,
+          "step": 150
+        },
+        {
+          "grad_norm": 0.4178796410560608,
+          "loss": 0.2433982491493225,
+          "step": 180
+        }
+      ],
+      "model": "Qwen/Qwen2.5-Coder-7B-Instruct",
+      "pairs_sha256": "caf051a2de4c178ae6ed2b1adb46b860192e476f9fe5f0bb338d88396ecfb410",
+      "peak_allocated_bytes": 16743486976,
+      "revision": "c03e6d358207e414f1eca0bb1891e29f1db0e242",
+      "samples": 2160,
+      "scale": 9.045571327209473,
+      "seed": 17,
+      "steps": 180,
+      "supervised_units": 22022,
+      "targets_per_second": 3039.077685785097,
+      "teacher_exact_including_stop": 0.6035353535353535,
+      "text_decodes": 0,
+      "torch": "2.4.1+cu124",
+      "train_seconds": 7.246277416008525,
+      "trajectories": 144,
+      "transformers": "4.51.3",
+      "units": "native_rows_including_stop"
+    },
+    "coder-17-lora": {
+      "adapter_bytes": 6211496,
+      "adapter_sha256": "5687261b5368fc1efbd125a58d331ea201701c15fffc190e7dddbf469855ab2b",
+      "arm": "lora",
+      "batch": 12,
+      "batched_steps": 34,
+      "cache_seconds": 4.122341672016773,
+      "checkpoint": "final update",
+      "cuda": "12.4",
+      "decoder_parameters": 1224470,
+      "device": "NVIDIA A40",
+      "examples_per_second": 356.89589320935687,
+      "free_exact": 3,
+      "free_seconds": 1.3745558109949343,
+      "generate_calls": 0,
+      "lm_head_calls": 0,
+      "local_override": false,
+      "lora_parameters": 327680,
+      "losses": [
+        {
+          "grad_norm": 5.371705055236816,
+          "loss": 6.148349761962891,
+          "step": 1
+        },
+        {
+          "grad_norm": 0.8811725378036499,
+          "loss": 0.7365452647209167,
+          "step": 30
+        },
+        {
+          "grad_norm": 1.214686393737793,
+          "loss": 0.4846779704093933,
+          "step": 60
+        },
+        {
+          "grad_norm": 0.6684443950653076,
+          "loss": 0.2920774221420288,
+          "step": 90
+        },
+        {
+          "grad_norm": 0.4773063659667969,
+          "loss": 0.12326516211032867,
+          "step": 120
+        },
+        {
+          "grad_norm": 0.2799934446811676,
+          "loss": 0.055097900331020355,
+          "step": 150
+        },
+        {
+          "grad_norm": 0.27943935990333557,
+          "loss": 0.048320312052965164,
+          "step": 180
+        }
+      ],
+      "model": "Qwen/Qwen2.5-Coder-7B-Instruct",
+      "pairs_sha256": "caf051a2de4c178ae6ed2b1adb46b860192e476f9fe5f0bb338d88396ecfb410",
+      "peak_allocated_bytes": 16847195136,
+      "revision": "c03e6d358207e414f1eca0bb1891e29f1db0e242",
+      "samples": 2160,
+      "scale": 9.045571327209473,
+      "seed": 17,
+      "steps": 180,
+      "supervised_units": 22022,
+      "targets_per_second": 3638.685814933545,
+      "teacher_exact_including_stop": 0.6085858585858586,
+      "text_decodes": 0,
+      "torch": "2.4.1+cu124",
+      "train_seconds": 6.052185080014169,
+      "trajectories": 144,
+      "transformers": "4.51.3",
+      "units": "native_rows_including_stop"
+    },
+    "coder-17-structured": {
+      "adapter_bytes": 4899880,
+      "adapter_sha256": "334ad95f0b9d221f73caa36604c8cf52acdbbead5eb916929cbc8d295f3b03ff",
+      "arm": "structured",
+      "batch": 12,
+      "batched_steps": 34,
+      "cache_seconds": 4.122341672016773,
+      "checkpoint": "final update",
+      "cuda": "12.4",
+      "decoder_parameters": 1224470,
+      "device": "NVIDIA A40",
+      "examples_per_second": 416.0128978257392,
+      "free_exact": 5,
+      "free_seconds": 1.299620550009422,
+      "generate_calls": 0,
+      "lm_head_calls": 0,
+      "local_override": false,
+      "lora_parameters": 0,
+      "losses": [
+        {
+          "grad_norm": 5.3715128898620605,
+          "loss": 6.148349761962891,
+          "step": 1
+        },
+        {
+          "grad_norm": 0.6726586222648621,
+          "loss": 0.7520932555198669,
+          "step": 30
+        },
+        {
+          "grad_norm": 1.0290907621383667,
+          "loss": 0.4706778824329376,
+          "step": 60
+        },
+        {
+          "grad_norm": 1.0524344444274902,
+          "loss": 0.3209216892719269,
+          "step": 90
+        },
+        {
+          "grad_norm": 0.5334130525588989,
+          "loss": 0.14143335819244385,
+          "step": 120
+        },
+        {
+          "grad_norm": 0.33584871888160706,
+          "loss": 0.0662594735622406,
+          "step": 150
+        },
+        {
+          "grad_norm": 0.21405455470085144,
+          "loss": 0.05716819316148758,
+          "step": 180
+        }
+      ],
+      "model": "Qwen/Qwen2.5-Coder-7B-Instruct",
+      "pairs_sha256": "caf051a2de4c178ae6ed2b1adb46b860192e476f9fe5f0bb338d88396ecfb410",
+      "peak_allocated_bytes": 16845282304,
+      "revision": "c03e6d358207e414f1eca0bb1891e29f1db0e242",
+      "samples": 2160,
+      "scale": 9.045571327209473,
+      "seed": 17,
+      "steps": 180,
+      "supervised_units": 22022,
+      "targets_per_second": 4241.405572184458,
+      "teacher_exact_including_stop": 0.6085858585858586,
+      "text_decodes": 0,
+      "torch": "2.4.1+cu124",
+      "train_seconds": 5.192146712972317,
+      "trajectories": 144,
+      "transformers": "4.51.3",
+      "units": "native_rows_including_stop"
+    },
+    "coder-17-text": {
+      "adapter_bytes": 1311568,
+      "adapter_sha256": "f956b206c02a09e1ba7494096ff755c1ac644efab15622088e055f200f528f60",
+      "arm": "text",
+      "batch": 12,
+      "cache_seconds": 4.122341672016773,
+      "checkpoint": "final update",
+      "cuda": "12.4",
+      "decoder_parameters": 0,
+      "device": "NVIDIA A40",
+      "examples_per_second": 289.4208526725464,
+      "free_seconds": 13.888517682033125,
+      "local_override": false,
+      "lora_parameters": 327680,
+      "losses": [
+        {
+          "grad_norm": 0.06117378547787666,
+          "loss": 0.38479897379875183,
+          "step": 1
+        },
+        {
+          "grad_norm": 0.24304692447185516,
+          "loss": 0.08916281163692474,
+          "step": 30
+        },
+        {
+          "grad_norm": 0.139024555683136,
+          "loss": 0.012412737123668194,
+          "step": 60
+        },
+        {
+          "grad_norm": 0.20877978205680847,
+          "loss": 0.008649982511997223,
+          "step": 90
+        },
+        {
+          "grad_norm": 0.029104778543114662,
+          "loss": 0.0009963687043637037,
+          "step": 120
+        },
+        {
+          "grad_norm": 0.030821140855550766,
+          "loss": 0.0012012505903840065,
+          "step": 150
+        },
+        {
+          "grad_norm": 0.020460236817598343,
+          "loss": 0.0007917106850072742,
+          "step": 180
+        }
+      ],
+      "max_new_tokens": 220,
+      "model": "Qwen/Qwen2.5-Coder-7B-Instruct",
+      "pairs_sha256": "caf051a2de4c178ae6ed2b1adb46b860192e476f9fe5f0bb338d88396ecfb410",
+      "peak_allocated_bytes": 16703885312,
+      "revision": "c03e6d358207e414f1eca0bb1891e29f1db0e242",
+      "samples": 2160,
+      "scale": 9.045571327209473,
+      "seed": 17,
+      "steps": 180,
+      "supervised_units": 43482,
+      "targets_per_second": 5826.202553660955,
+      "torch": "2.4.1+cu124",
+      "train_seconds": 7.4631802790099755,
+      "trajectories": 144,
+      "transformers": "4.51.3",
+      "units": "target_text_tokens"
+    },
+    "coder-17-unadapted": {
+      "arm": "unadapted",
+      "batch": 12,
+      "cache_seconds": 4.122341672016773,
+      "checkpoint": "final update",
+      "cuda": "12.4",
+      "device": "NVIDIA A40",
+      "free_seconds": 8.404004035983235,
+      "local_override": false,
+      "max_new_tokens": 220,
+      "model": "Qwen/Qwen2.5-Coder-7B-Instruct",
+      "pairs_sha256": "caf051a2de4c178ae6ed2b1adb46b860192e476f9fe5f0bb338d88396ecfb410",
+      "peak_allocated_bytes": 15724810240,
+      "revision": "c03e6d358207e414f1eca0bb1891e29f1db0e242",
+      "scale": 9.045571327209473,
+      "seed": 17,
+      "torch": "2.4.1+cu124",
+      "trajectories": 36,
+      "transformers": "4.51.3"
+    },
+    "coder-17-vocab": {
+      "adapter_bytes": 4899880,
+      "adapter_sha256": "3dfca03804abf79cd91019d0e96847c220d9dd779b399dc70bf84e16379bd82c",
+      "arm": "vocab",
+      "batch": 12,
+      "batched_steps": 34,
+      "cache_seconds": 4.122341672016773,
+      "checkpoint": "final update",
+      "cuda": "12.4",
+      "decoder_parameters": 1224470,
+      "device": "NVIDIA A40",
+      "examples_per_second": 433.1904208796257,
+      "free_exact": 0,
+      "free_seconds": 1.3535520730074495,
+      "generate_calls": 0,
+      "lm_head_calls": 0,
+      "local_override": false,
+      "lora_parameters": 0,
+      "losses": [
+        {
+          "grad_norm": 4.963667869567871,
+          "loss": 7.538725852966309,
+          "step": 1
+        },
+        {
+          "grad_norm": 0.738278329372406,
+          "loss": 1.0495046377182007,
+          "step": 30
+        },
+        {
+          "grad_norm": 1.4239970445632935,
+          "loss": 0.7588494420051575,
+          "step": 60
+        },
+        {
+          "grad_norm": 0.7887347340583801,
+          "loss": 0.588622510433197,
+          "step": 90
+        },
+        {
+          "grad_norm": 0.461750328540802,
+          "loss": 0.37103766202926636,
+          "step": 120
+        },
+        {
+          "grad_norm": 0.44564852118492126,
+          "loss": 0.31963151693344116,
+          "step": 150
+        },
+        {
+          "grad_norm": 0.4555427134037018,
+          "loss": 0.2730429768562317,
+          "step": 180
+        }
+      ],
+      "model": "Qwen/Qwen2.5-Coder-7B-Instruct",
+      "pairs_sha256": "caf051a2de4c178ae6ed2b1adb46b860192e476f9fe5f0bb338d88396ecfb410",
+      "peak_allocated_bytes": 16845024256,
+      "revision": "c03e6d358207e414f1eca0bb1891e29f1db0e242",
+      "samples": 2160,
+      "scale": 9.045571327209473,
+      "seed": 17,
+      "steps": 180,
+      "supervised_units": 22022,
+      "targets_per_second": 4416.536781764406,
+      "teacher_exact_including_stop": 0.5833333333333334,
+      "text_decodes": 0,
+      "torch": "2.4.1+cu124",
+      "train_seconds": 4.986259842989966,
+      "trajectories": 144,
+      "transformers": "4.51.3",
+      "units": "native_rows_including_stop"
+    },
+    "coder-37-lora": {
+      "adapter_bytes": 6211496,
+      "adapter_sha256": "ec4fa6062e6bb7caa400f646f9b8d74e192bf4ec8d430e5e0e5412a37d27259f",
+      "arm": "lora",
+      "batch": 12,
+      "batched_steps": 16,
+      "cache_seconds": 1.159526845032815,
+      "checkpoint": "final update",
+      "cuda": "12.4",
+      "decoder_parameters": 1224470,
+      "device": "NVIDIA A40",
+      "examples_per_second": 341.5409022795696,
+      "free_exact": 2,
+      "free_seconds": 0.5334258759976365,
+      "generate_calls": 0,
+      "lm_head_calls": 0,
+      "local_override": false,
+      "lora_parameters": 327680,
+      "losses": [
+        {
+          "grad_norm": 4.687652587890625,
+          "loss": 6.340847015380859,
+          "step": 1
+        },
+        {
+          "grad_norm": 0.7022649049758911,
+          "loss": 0.6893167495727539,
+          "step": 30
+        },
+        {
+          "grad_norm": 0.6635348200798035,
+          "loss": 0.4750317335128784,
+          "step": 60
+        },
+        {
+          "grad_norm": 0.7308884263038635,
+          "loss": 0.3384891152381897,
+          "step": 90
+        },
+        {
+          "grad_norm": 0.5428225994110107,
+          "loss": 0.28828802704811096,
+          "step": 120
+        },
+        {
+          "grad_norm": 0.4537922441959381,
+          "loss": 0.2683306038379669,
+          "step": 150
+        },
+        {
+          "grad_norm": 0.43762096762657166,
+          "loss": 0.15978842973709106,
+          "step": 180
+        }
+      ],
+      "model": "Qwen/Qwen2.5-Coder-7B-Instruct",
+      "pairs_sha256": "caf051a2de4c178ae6ed2b1adb46b860192e476f9fe5f0bb338d88396ecfb410",
+      "peak_allocated_bytes": 16267504128,
+      "revision": "c03e6d358207e414f1eca0bb1891e29f1db0e242",
+      "samples": 2160,
+      "scale": 9.045571327209473,
+      "seed": 37,
+      "steps": 180,
+      "supervised_units": 21737,
+      "targets_per_second": 3437.0715707643535,
+      "teacher_exact_including_stop": 0.6212121212121212,
+      "text_decodes": 0,
+      "torch": "2.4.1+cu124",
+      "train_seconds": 6.324279129039496,
+      "trajectories": 144,
+      "transformers": "4.51.3",
+      "units": "native_rows_including_stop"
+    },
+    "coder-37-structured": {
+      "adapter_bytes": 4899880,
+      "adapter_sha256": "a9cd66b2a64e6d51ec51ff0c5ab42b09b9d841a40df30a1b6391411535682aa0",
+      "arm": "structured",
+      "batch": 12,
+      "batched_steps": 16,
+      "cache_seconds": 1.159526845032815,
+      "checkpoint": "final update",
+      "cuda": "12.4",
+      "decoder_parameters": 1224470,
+      "device": "NVIDIA A40",
+      "examples_per_second": 399.8429054973433,
+      "free_exact": 2,
+      "free_seconds": 0.5657350950059481,
+      "generate_calls": 0,
+      "lm_head_calls": 0,
+      "local_override": false,
+      "lora_parameters": 0,
+      "losses": [
+        {
+          "grad_norm": 4.687528133392334,
+          "loss": 6.340847015380859,
+          "step": 1
+        },
+        {
+          "grad_norm": 0.6972287893295288,
+          "loss": 0.692901074886322,
+          "step": 30
+        },
+        {
+          "grad_norm": 0.7307614088058472,
+          "loss": 0.5127981305122375,
+          "step": 60
+        },
+        {
+          "grad_norm": 0.5992631316184998,
+          "loss": 0.269885390996933,
+          "step": 90
+        },
+        {
+          "grad_norm": 0.46942245960235596,
+          "loss": 0.2840820252895355,
+          "step": 120
+        },
+        {
+          "grad_norm": 0.47424742579460144,
+          "loss": 0.26843059062957764,
+          "step": 150
+        },
+        {
+          "grad_norm": 0.5822728872299194,
+          "loss": 0.14217433333396912,
+          "step": 180
+        }
+      ],
+      "model": "Qwen/Qwen2.5-Coder-7B-Instruct",
+      "pairs_sha256": "caf051a2de4c178ae6ed2b1adb46b860192e476f9fe5f0bb338d88396ecfb410",
+      "peak_allocated_bytes": 16263567872,
+      "revision": "c03e6d358207e414f1eca0bb1891e29f1db0e242",
+      "samples": 2160,
+      "scale": 9.045571327209473,
+      "seed": 37,
+      "steps": 180,
+      "supervised_units": 21737,
+      "targets_per_second": 4023.789461479514,
+      "teacher_exact_including_stop": 0.6237373737373737,
+      "text_decodes": 0,
+      "torch": "2.4.1+cu124",
+      "train_seconds": 5.40212160901865,
+      "trajectories": 144,
+      "transformers": "4.51.3",
+      "units": "native_rows_including_stop"
+    },
+    "small-17-distill": {
+      "adapter_bytes": 2940064,
+      "adapter_sha256": "d5a1385fa22ad42e718f0794fa3afd479806dc0669bf81ee07d1853e1b135a43",
+      "arm": "distill",
+      "batch": 12,
+      "batched_steps": 34,
+      "cache_seconds": 1.4040198510047048,
+      "checkpoint": "final update",
+      "cuda": "12.4",
+      "decoder_parameters": 651286,
+      "device": "NVIDIA A40",
+      "examples_per_second": 307.93956012873105,
+      "free_exact": 4,
+      "free_seconds": 0.23492456797976047,
+      "generate_calls": 0,
+      "lm_head_calls": 0,
+      "local_override": false,
+      "lora_parameters": 82944,
+      "losses": [
+        {
+          "grad_norm": 4.892604827880859,
+          "loss": 7.664520740509033,
+          "step": 1
+        },
+        {
+          "grad_norm": 0.8281937837600708,
+          "loss": 1.0799485445022583,
+          "step": 30
+        },
+        {
+          "grad_norm": 1.0639269351959229,
+          "loss": 0.6620946526527405,
+          "step": 60
+        },
+        {
+          "grad_norm": 0.8182834982872009,
+          "loss": 0.4343738555908203,
+          "step": 90
+        },
+        {
+          "grad_norm": 1.0164185762405396,
+          "loss": 0.31984299421310425,
+          "step": 120
+        },
+        {
+          "grad_norm": 0.5105331540107727,
+          "loss": 0.2405160367488861,
+          "step": 150
+        },
+        {
+          "grad_norm": 0.238942489027977,
+          "loss": 0.2022986114025116,
+          "step": 180
+        }
+      ],
+      "model": "Qwen/Qwen2.5-0.5B-Instruct",
+      "pairs_sha256": "caf051a2de4c178ae6ed2b1adb46b860192e476f9fe5f0bb338d88396ecfb410",
+      "peak_allocated_bytes": 1425054208,
+      "revision": "7ae557604adf67be50417f59c2c2f167def9a775",
+      "samples": 2160,
+      "scale": 2.4513895511627197,
+      "seed": 17,
+      "steps": 180,
+      "supervised_units": 22022,
+      "targets_per_second": 3139.55786720135,
+      "teacher_exact_including_stop": 0.6161616161616161,
+      "text_decodes": 0,
+      "torch": "2.4.1+cu124",
+      "train_seconds": 7.0143634650157765,
+      "trajectories": 144,
+      "transformers": "4.51.3",
+      "units": "native_rows_including_stop"
+    },
+    "small-17-lora": {
+      "adapter_bytes": 2480032,
+      "adapter_sha256": "2bc5f8aa55b129af17644d94311909d2b7574eb443c1e43cec80434deedfc74c",
+      "arm": "lora",
+      "batch": 12,
+      "batched_steps": 34,
+      "cache_seconds": 1.4040198510047048,
+      "checkpoint": "final update",
+      "cuda": "12.4",
+      "decoder_parameters": 536342,
+      "device": "NVIDIA A40",
+      "examples_per_second": 350.46293287336977,
+      "free_exact": 0,
+      "free_seconds": 0.24253103701630607,
+      "generate_calls": 0,
+      "lm_head_calls": 0,
+      "local_override": false,
+      "lora_parameters": 82944,
+      "losses": [
+        {
+          "grad_norm": 4.46294641494751,
+          "loss": 6.05172061920166,
+          "step": 1
+        },
+        {
+          "grad_norm": 0.7795864939689636,
+          "loss": 0.7013928890228271,
+          "step": 30
+        },
+        {
+          "grad_norm": 1.039086937904358,
+          "loss": 0.3918197751045227,
+          "step": 60
+        },
+        {
+          "grad_norm": 0.9041269421577454,
+          "loss": 0.23057815432548523,
+          "step": 90
+        },
+        {
+          "grad_norm": 0.6324697136878967,
+          "loss": 0.13365128636360168,
+          "step": 120
+        },
+        {
+          "grad_norm": 0.34984785318374634,
+          "loss": 0.053972963243722916,
+          "step": 150
+        },
+        {
+          "grad_norm": 0.2775271236896515,
+          "loss": 0.04754995182156563,
+          "step": 180
+        }
+      ],
+      "model": "Qwen/Qwen2.5-0.5B-Instruct",
+      "pairs_sha256": "caf051a2de4c178ae6ed2b1adb46b860192e476f9fe5f0bb338d88396ecfb410",
+      "peak_allocated_bytes": 1424134656,
+      "revision": "7ae557604adf67be50417f59c2c2f167def9a775",
+      "samples": 2160,
+      "scale": 2.4513895511627197,
+      "seed": 17,
+      "steps": 180,
+      "supervised_units": 22022,
+      "targets_per_second": 3573.099401730254,
+      "teacher_exact_including_stop": 0.5580808080808081,
+      "text_decodes": 0,
+      "torch": "2.4.1+cu124",
+      "train_seconds": 6.163276618986856,
+      "trajectories": 144,
+      "transformers": "4.51.3",
+      "units": "native_rows_including_stop"
+    },
+    "small-17-pilot": {
+      "adapter_bytes": 2480032,
+      "adapter_sha256": "51e4ba1b9622f669543ae3ceee0435dcca1b2e91745e8f6e814d9ef8c7e2dfa2",
+      "arm": "pilot",
+      "batch": 4,
+      "batched_steps": 5,
+      "cache_seconds": 0.5066802120418288,
+      "checkpoint": "final update",
+      "cuda": "12.4",
+      "decoder_parameters": 536342,
+      "device": "NVIDIA A40",
+      "examples_per_second": 124.9959934655251,
+      "free_exact": 4,
+      "free_seconds": 0.09530100203119218,
+      "gate_pass": true,
+      "generate_calls": 0,
+      "lm_head_calls": 0,
+      "local_override": false,
+      "lora_parameters": 82944,
+      "losses": [
+        {
+          "grad_norm": 8.159768104553223,
+          "loss": 5.888952732086182,
+          "step": 1
+        },
+        {
+          "grad_norm": 0.0612439289689064,
+          "loss": 0.008641154505312443,
+          "step": 30
+        },
+        {
+          "grad_norm": 0.007579559925943613,
+          "loss": 0.0016384593909606338,
+          "step": 60
+        },
+        {
+          "grad_norm": 0.004920503590255976,
+          "loss": 0.0011126042809337378,
+          "step": 90
+        },
+        {
+          "grad_norm": 0.0040371171198785305,
+          "loss": 0.000927657587453723,
+          "step": 120
+        },
+        {
+          "grad_norm": 0.0036282006185501814,
+          "loss": 0.0008380783838219941,
+          "step": 150
+        },
+        {
+          "grad_norm": 0.0034019818995147943,
+          "loss": 0.0007878915639594197,
+          "step": 180
+        }
+      ],
+      "model": "Qwen/Qwen2.5-0.5B-Instruct",
+      "pairs_sha256": "caf051a2de4c178ae6ed2b1adb46b860192e476f9fe5f0bb338d88396ecfb410",
+      "peak_allocated_bytes": 1029401600,
+      "revision": "7ae557604adf67be50417f59c2c2f167def9a775",
+      "samples": 720,
+      "scale": 2.4180779457092285,
+      "seed": 17,
+      "steps": 180,
+      "supervised_units": 3240,
+      "targets_per_second": 562.481970594863,
+      "teacher_exact_including_stop": 1.0,
+      "text_decodes": 0,
+      "torch": "2.4.1+cu124",
+      "train_seconds": 5.7601846270263195,
+      "trajectories": 16,
+      "transformers": "4.51.3",
+      "units": "native_rows_including_stop"
+    },
+    "small-17-structured": {
+      "adapter_bytes": 2147368,
+      "adapter_sha256": "79d0bbe44374e9c2470a16f008a511872dddb2db843da0834ae95a2547399a10",
+      "arm": "structured",
+      "batch": 12,
+      "batched_steps": 34,
+      "cache_seconds": 1.4040198510047048,
+      "checkpoint": "final update",
+      "cuda": "12.4",
+      "decoder_parameters": 536342,
+      "device": "NVIDIA A40",
+      "examples_per_second": 431.0936670326598,
+      "free_exact": 3,
+      "free_seconds": 0.2115181819535792,
+      "generate_calls": 0,
+      "lm_head_calls": 0,
+      "local_override": false,
+      "lora_parameters": 0,
+      "losses": [
+        {
+          "grad_norm": 4.462162971496582,
+          "loss": 6.05172061920166,
+          "step": 1
+        },
+        {
+          "grad_norm": 0.7716354131698608,
+          "loss": 0.7066518068313599,
+          "step": 30
+        },
+        {
+          "grad_norm": 1.0306949615478516,
+          "loss": 0.4127601683139801,
+          "step": 60
+        },
+        {
+          "grad_norm": 0.7665632367134094,
+          "loss": 0.2831476330757141,
+          "step": 90
+        },
+        {
+          "grad_norm": 0.6772929430007935,
+          "loss": 0.1685800552368164,
+          "step": 120
+        },
+        {
+          "grad_norm": 0.4771002531051636,
+          "loss": 0.08261863887310028,
+          "step": 150
+        },
+        {
+          "grad_norm": 0.324199378490448,
+          "loss": 0.08463548123836517,
+          "step": 180
+        }
+      ],
+      "model": "Qwen/Qwen2.5-0.5B-Instruct",
+      "pairs_sha256": "caf051a2de4c178ae6ed2b1adb46b860192e476f9fe5f0bb338d88396ecfb410",
+      "peak_allocated_bytes": 1422974464,
+      "revision": "7ae557604adf67be50417f59c2c2f167def9a775",
+      "samples": 2160,
+      "scale": 2.4513895511627197,
+      "seed": 17,
+      "steps": 180,
+      "supervised_units": 22022,
+      "targets_per_second": 4395.15959971909,
+      "teacher_exact_including_stop": 0.601010101010101,
+      "text_decodes": 0,
+      "torch": "2.4.1+cu124",
+      "train_seconds": 5.010512019041926,
+      "trajectories": 144,
+      "transformers": "4.51.3",
+      "units": "native_rows_including_stop"
+    },
+    "small-17-text": {
+      "adapter_bytes": 332608,
+      "adapter_sha256": "6103d3491d577fa7ae0baa95f612a27aad7aef0145ff2630815ab80cea4d8626",
+      "arm": "text",
+      "batch": 12,
+      "cache_seconds": 1.4040198510047048,
+      "checkpoint": "final update",
+      "cuda": "12.4",
+      "decoder_parameters": 0,
+      "device": "NVIDIA A40",
+      "examples_per_second": 584.8093101370732,
+      "free_seconds": 7.331857162993401,
+      "local_override": false,
+      "lora_parameters": 82944,
+      "losses": [
+        {
+          "grad_norm": 0.7604956030845642,
+          "loss": 1.0608899593353271,
+          "step": 1
+        },
+        {
+          "grad_norm": 0.8933266401290894,
+          "loss": 0.20668379962444305,
+          "step": 30
+        },
+        {
+          "grad_norm": 0.5935949683189392,
+          "loss": 0.05957026779651642,
+          "step": 60
+        },
+        {
+          "grad_norm": 0.9029039740562439,
+          "loss": 0.09737954288721085,
+          "step": 90
+        },
+        {
+          "grad_norm": 0.7281394004821777,
+          "loss": 0.04775536060333252,
+          "step": 120
+        },
+        {
+          "grad_norm": 0.6953665614128113,
+          "loss": 0.040113240480422974,
+          "step": 150
+        },
+        {
+          "grad_norm": 0.4343883991241455,
+          "loss": 0.021414319053292274,
+          "step": 180
+        }
+      ],
+      "max_new_tokens": 220,
+      "model": "Qwen/Qwen2.5-0.5B-Instruct",
+      "pairs_sha256": "caf051a2de4c178ae6ed2b1adb46b860192e476f9fe5f0bb338d88396ecfb410",
+      "peak_allocated_bytes": 1870056448,
+      "revision": "7ae557604adf67be50417f59c2c2f167def9a775",
+      "samples": 2160,
+      "scale": 2.4513895511627197,
+      "seed": 17,
+      "steps": 180,
+      "supervised_units": 43482,
+      "targets_per_second": 11772.536307120472,
+      "torch": "2.4.1+cu124",
+      "train_seconds": 3.69351164996624,
+      "trajectories": 144,
+      "transformers": "4.51.3",
+      "units": "target_text_tokens"
+    },
+    "small-17-unadapted": {
+      "arm": "unadapted",
+      "batch": 12,
+      "cache_seconds": 1.4040198510047048,
+      "checkpoint": "final update",
+      "cuda": "12.4",
+      "device": "NVIDIA A40",
+      "free_seconds": 19.054254262009636,
+      "local_override": false,
+      "max_new_tokens": 220,
+      "model": "Qwen/Qwen2.5-0.5B-Instruct",
+      "pairs_sha256": "caf051a2de4c178ae6ed2b1adb46b860192e476f9fe5f0bb338d88396ecfb410",
+      "peak_allocated_bytes": 1122150912,
+      "revision": "7ae557604adf67be50417f59c2c2f167def9a775",
+      "scale": 2.4513895511627197,
+      "seed": 17,
+      "torch": "2.4.1+cu124",
+      "trajectories": 36,
+      "transformers": "4.51.3"
+    },
+    "small-17-vocab": {
+      "adapter_bytes": 2147368,
+      "adapter_sha256": "2dbf715b357de47650b3cea6fb3cb6b7eeb755da2ff9c9ae8397a165e9a7bbe2",
+      "arm": "vocab",
+      "batch": 12,
+      "batched_steps": 33,
+      "cache_seconds": 1.4040198510047048,
+      "checkpoint": "final update",
+      "cuda": "12.4",
+      "decoder_parameters": 536342,
+      "device": "NVIDIA A40",
+      "examples_per_second": 489.6182847488264,
+      "free_exact": 2,
+      "free_seconds": 0.2704533660435118,
+      "generate_calls": 0,
+      "lm_head_calls": 0,
+      "local_override": false,
+      "lora_parameters": 0,
+      "losses": [
+        {
+          "grad_norm": 4.057119846343994,
+          "loss": 7.380826473236084,
+          "step": 1
+        },
+        {
+          "grad_norm": 0.8808220028877258,
+          "loss": 0.9939192533493042,
+          "step": 30
+        },
+        {
+          "grad_norm": 1.0215282440185547,
+          "loss": 0.473838746547699,
+          "step": 60
+        },
+        {
+          "grad_norm": 1.4040236473083496,
+          "loss": 0.3127903938293457,
+          "step": 90
+        },
+        {
+          "grad_norm": 0.5890737175941467,
+          "loss": 0.13697421550750732,
+          "step": 120
+        },
+        {
+          "grad_norm": 0.37169408798217773,
+          "loss": 0.07916505634784698,
+          "step": 150
+        },
+        {
+          "grad_norm": 0.25925344228744507,
+          "loss": 0.05154835432767868,
+          "step": 180
+        }
+      ],
+      "model": "Qwen/Qwen2.5-0.5B-Instruct",
+      "pairs_sha256": "caf051a2de4c178ae6ed2b1adb46b860192e476f9fe5f0bb338d88396ecfb410",
+      "peak_allocated_bytes": 1418043392,
+      "revision": "7ae557604adf67be50417f59c2c2f167def9a775",
+      "samples": 2160,
+      "scale": 2.4513895511627197,
+      "seed": 17,
+      "steps": 180,
+      "supervised_units": 22022,
+      "targets_per_second": 4991.839753119748,
+      "teacher_exact_including_stop": 0.5757575757575758,
+      "text_decodes": 0,
+      "torch": "2.4.1+cu124",
+      "train_seconds": 4.411599948944058,
+      "trajectories": 144,
+      "transformers": "4.51.3",
+      "units": "native_rows_including_stop"
+    },
+    "small-37-lora": {
+      "adapter_bytes": 2480032,
+      "adapter_sha256": "8b7305029957810387ba57a003a567d3acff0b3a3d11e7591f3690c947e45ef8",
+      "arm": "lora",
+      "batch": 12,
+      "batched_steps": 34,
+      "cache_seconds": 0.7902342070010491,
+      "checkpoint": "final update",
+      "cuda": "12.4",
+      "decoder_parameters": 536342,
+      "device": "NVIDIA A40",
+      "examples_per_second": 354.93818378969667,
+      "free_exact": 4,
+      "free_seconds": 0.23676821199478582,
+      "generate_calls": 0,
+      "lm_head_calls": 0,
+      "local_override": false,
+      "lora_parameters": 82944,
+      "losses": [
+        {
+          "grad_norm": 3.7187488079071045,
+          "loss": 6.370314598083496,
+          "step": 1
+        },
+        {
+          "grad_norm": 0.6005165576934814,
+          "loss": 0.6714491248130798,
+          "step": 30
+        },
+        {
+          "grad_norm": 0.7709075808525085,
+          "loss": 0.3642183542251587,
+          "step": 60
+        },
+        {
+          "grad_norm": 0.5429211854934692,
+          "loss": 0.2312033772468567,
+          "step": 90
+        },
+        {
+          "grad_norm": 0.4538726806640625,
+          "loss": 0.18135371804237366,
+          "step": 120
+        },
+        {
+          "grad_norm": 0.6333250999450684,
+          "loss": 0.16733047366142273,
+          "step": 150
+        },
+        {
+          "grad_norm": 0.546389639377594,
+          "loss": 0.10035775601863861,
+          "step": 180
+        }
+      ],
+      "model": "Qwen/Qwen2.5-0.5B-Instruct",
+      "pairs_sha256": "caf051a2de4c178ae6ed2b1adb46b860192e476f9fe5f0bb338d88396ecfb410",
+      "peak_allocated_bytes": 1377282048,
+      "revision": "7ae557604adf67be50417f59c2c2f167def9a775",
+      "samples": 2160,
+      "scale": 2.4513895511627197,
+      "seed": 37,
+      "steps": 180,
+      "supervised_units": 21737,
+      "targets_per_second": 3571.8941208502947,
+      "teacher_exact_including_stop": 0.6111111111111112,
+      "text_decodes": 0,
+      "torch": "2.4.1+cu124",
+      "train_seconds": 6.085566723020747,
+      "trajectories": 144,
+      "transformers": "4.51.3",
+      "units": "native_rows_including_stop"
+    },
+    "small-37-structured": {
+      "adapter_bytes": 2147368,
+      "adapter_sha256": "21b34f2c1652737fbb2c495a787ea75a503921cee416f5ceab4fefe125ea22e3",
+      "arm": "structured",
+      "batch": 12,
+      "batched_steps": 34,
+      "cache_seconds": 0.7902342070010491,
+      "checkpoint": "final update",
+      "cuda": "12.4",
+      "decoder_parameters": 536342,
+      "device": "NVIDIA A40",
+      "examples_per_second": 413.919758850479,
+      "free_exact": 4,
+      "free_seconds": 0.25463316397508606,
+      "generate_calls": 0,
+      "lm_head_calls": 0,
+      "local_override": false,
+      "lora_parameters": 0,
+      "losses": [
+        {
+          "grad_norm": 3.7178115844726562,
+          "loss": 6.370314598083496,
+          "step": 1
+        },
+        {
+          "grad_norm": 0.6285821795463562,
+          "loss": 0.6847887635231018,
+          "step": 30
+        },
+        {
+          "grad_norm": 0.6820346117019653,
+          "loss": 0.3465421795845032,
+          "step": 60
+        },
+        {
+          "grad_norm": 0.6508864760398865,
+          "loss": 0.22677873075008392,
+          "step": 90
+        },
+        {
+          "grad_norm": 0.7383539080619812,
+          "loss": 0.16925910115242004,
+          "step": 120
+        },
+        {
+          "grad_norm": 0.5563335418701172,
+          "loss": 0.14499562978744507,
+          "step": 150
+        },
+        {
+          "grad_norm": 0.29360273480415344,
+          "loss": 0.0585319921374321,
+          "step": 180
+        }
+      ],
+      "model": "Qwen/Qwen2.5-0.5B-Instruct",
+      "pairs_sha256": "caf051a2de4c178ae6ed2b1adb46b860192e476f9fe5f0bb338d88396ecfb410",
+      "peak_allocated_bytes": 1376228864,
+      "revision": "7ae557604adf67be50417f59c2c2f167def9a775",
+      "samples": 2160,
+      "scale": 2.4513895511627197,
+      "seed": 37,
+      "steps": 180,
+      "supervised_units": 21737,
+      "targets_per_second": 4165.450832468918,
+      "teacher_exact_including_stop": 0.601010101010101,
+      "text_decodes": 0,
+      "torch": "2.4.1+cu124",
+      "train_seconds": 5.2184027309995145,
+      "trajectories": 144,
+      "transformers": "4.51.3",
+      "units": "native_rows_including_stop"
+    }
+  },
+  "workflows": {
+    "alternate": {
+      "append": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        1
+      ],
+      "attempts": [
+        {
+          "actual": [
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            1
+          ],
+          "admission_status": 7,
+          "admitted": false,
+          "correct": false,
+          "decoder_status": 0,
+          "emitted": [
+            [
+              2,
+              1,
+              0,
+              0
+            ],
+            [
+              5,
+              2,
+              1,
+              0
+            ],
+            [
+              9,
+              5,
+              3,
+              1
+            ],
+            [
+              15,
+              5,
+              9,
+              0
+            ],
+            [
+              18,
+              6,
+              0,
+              3
+            ],
+            [
+              9,
+              7,
+              6,
+              6
+            ],
+            [
+              15,
+              7,
+              9,
+              0
+            ],
+            [
+              6,
+              4,
+              4,
+              7
+            ],
+            [
+              6,
+              3,
+              3,
+              2
+            ],
+            [
+              14,
+              2,
+              0,
+              0
+            ],
+            [
+              13,
+              4,
+              0,
+              0
+            ]
+          ],
+          "entry_ms": 1589.002302,
+          "expected": 8,
+          "inferred_ms": 3.67820356791275,
+          "passes": 12,
+          "prompt": "Give me the total across all records.",
+          "validation_ms": 0.11874481647075961,
+          "validation_status": 0
+        },
+        {
+          "actual": [
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            1
+          ],
+          "admission_status": null,
+          "admitted": false,
+          "correct": false,
+          "decoder_status": 0,
+          "emitted": [
+            [
+              2,
+              1,
+              0,
+              0
+            ],
+            [
+              5,
+              2,
+              1,
+              0
+            ],
+            [
+              3,
+              4,
+              0,
+              0
+            ],
+            [
+              9,
+              5,
+              3,
+              1
+            ],
+            [
+              15,
+              5,
+              10,
+              0
+            ],
+            [
+              18,
+              6,
+              0,
+              3
+            ],
+            [
+              12,
+              7,
+              12,
+              6
+            ],
+            [
+              6,
+              4,
+              4,
+              7
+            ],
+            [
+              6,
+              3,
+              3,
+              2
+            ],
+            [
+              14,
+              2,
+              0,
+              0
+            ],
+            [
+              13,
+              4,
+              0,
+              0
+            ]
+          ],
+          "entry_ms": 1919.912447,
+          "expected": 81,
+          "inferred_ms": 1.788261787903493,
+          "passes": 12,
+          "prompt": "What is the sum of the squares of my measurements?",
+          "validation_ms": 0.031004259598192783,
+          "validation_status": 1
+        }
+      ],
+      "boot_ms": [
+        522.384685,
+        411.173012
+      ],
+      "disk_sha256": "5d8bb21e7a9a63276335f9079e2b19b23787ad9c6635a68b668527ca5d42bf94",
+      "frame_count": 91,
+      "frames": [
+        "00-empty.ppm",
+        "01-proposal0.ppm",
+        "02-decision0.ppm",
+        "03-new-row.ppm",
+        "04-proposal1.ppm",
+        "05-decision1.ppm",
+        "06-commit.ppm",
+        "07-restored.ppm",
+        "08-post-boot.ppm"
+      ],
+      "keyboard_lines": 12,
+      "post_boot": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        1
+      ],
+      "restored": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        1
+      ],
+      "restored_forwards": 0,
+      "rollback": true,
+      "workflow_correct": false,
+      "write_ms": [
+        19.768994918085554,
+        21.16525502376494,
+        21.042920192533575
+      ]
+    },
+    "primary": {
+      "append": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        1
+      ],
+      "attempts": [
+        {
+          "actual": [
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            1
+          ],
+          "admission_status": null,
+          "admitted": false,
+          "correct": false,
+          "decoder_status": 0,
+          "emitted": [
+            [
+              2,
+              1,
+              0,
+              0
+            ],
+            [
+              5,
+              2,
+              1,
+              0
+            ],
+            [
+              9,
+              5,
+              3,
+              1
+            ],
+            [
+              15,
+              5,
+              10,
+              0
+            ],
+            [
+              18,
+              6,
+              0,
+              3
+            ],
+            [
+              6,
+              7,
+              4,
+              6
+            ],
+            [
+              6,
+              4,
+              4,
+              7
+            ],
+            [
+              6,
+              3,
+              3,
+              2
+            ],
+            [
+              14,
+              2,
+              0,
+              0
+            ],
+            [
+              13,
+              4,
+              0,
+              0
+            ]
+          ],
+          "entry_ms": 1096.607878,
+          "expected": 8,
+          "inferred_ms": 3.191775483277223,
+          "passes": 11,
+          "prompt": "Add my readings together.",
+          "validation_ms": 0.08542984321956304,
+          "validation_status": 1
+        },
+        {
+          "actual": [
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            1
+          ],
+          "admission_status": 7,
+          "admitted": false,
+          "correct": false,
+          "decoder_status": 0,
+          "emitted": [
+            [
+              2,
+              1,
+              0,
+              0
+            ],
+            [
+              5,
+              2,
+              1,
+              0
+            ],
+            [
+              3,
+              9,
+              0,
+              0
+            ],
+            [
+              9,
+              5,
+              3,
+              1
+            ],
+            [
+              15,
+              5,
+              11,
+              0
+            ],
+            [
+              18,
+              6,
+              0,
+              3
+            ],
+            [
+              7,
+              7,
+              6,
+              9
+            ],
+            [
+              8,
+              7,
+              7,
+              7
+            ],
+            [
+              6,
+              4,
+              4,
+              7
+            ],
+            [
+              6,
+              3,
+              3,
+              2
+            ],
+            [
+              14,
+              3,
+              0,
+              0
+            ],
+            [
+              13,
+              4,
+              0,
+              0
+            ]
+          ],
+          "entry_ms": 1662.138847,
+          "expected": 81,
+          "inferred_ms": 3.109309043869411,
+          "passes": 13,
+          "prompt": "Sum every reading squared.",
+          "validation_ms": 0.08528017636038371,
+          "validation_status": 0
+        }
+      ],
+      "boot_ms": [
+        1679.899882,
+        687.617079
+      ],
+      "disk_sha256": "5d8bb21e7a9a63276335f9079e2b19b23787ad9c6635a68b668527ca5d42bf94",
+      "frame_count": 82,
+      "frames": [
+        "00-empty.ppm",
+        "01-proposal0.ppm",
+        "02-decision0.ppm",
+        "03-new-row.ppm",
+        "04-proposal1.ppm",
+        "05-decision1.ppm",
+        "06-commit.ppm",
+        "07-restored.ppm",
+        "08-post-boot.ppm"
+      ],
+      "keyboard_lines": 12,
+      "post_boot": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        1
+      ],
+      "restored": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        1
+      ],
+      "restored_forwards": 0,
+      "rollback": true,
+      "workflow_correct": false,
+      "write_ms": [
+        18.660793269569382,
+        21.67032440731924,
+        16.005682584227582
+      ]
+    },
+    "seen": {
+      "append": [
+        0,
+        1,
+        0,
+        0,
+        2,
+        0,
+        3,
+        0,
+        29,
+        1
+      ],
+      "attempts": [
+        {
+          "actual": [
+            0,
+            1,
+            0,
+            0,
+            1,
+            0,
+            8,
+            0,
+            23,
+            1
+          ],
+          "admission_status": 0,
+          "admitted": true,
+          "correct": true,
+          "decoder_status": 0,
+          "emitted": [
+            [
+              2,
+              1,
+              0,
+              0
+            ],
+            [
+              5,
+              2,
+              1,
+              0
+            ],
+            [
+              9,
+              5,
+              3,
+              1
+            ],
+            [
+              15,
+              5,
+              8,
+              0
+            ],
+            [
+              18,
+              6,
+              0,
+              3
+            ],
+            [
+              6,
+              4,
+              4,
+              6
+            ],
+            [
+              6,
+              3,
+              3,
+              2
+            ],
+            [
+              14,
+              2,
+              0,
+              0
+            ],
+            [
+              13,
+              4,
+              0,
+              0
+            ]
+          ],
+          "entry_ms": 1450.517261,
+          "expected": 8,
+          "inferred_ms": 3.0852314584853406,
+          "passes": 10,
+          "prompt": "Return the sum of all items.",
+          "validation_ms": 0.13858658970940754,
+          "validation_status": 0
+        },
+        {
+          "actual": [
+            0,
+            1,
+            0,
+            0,
+            1,
+            0,
+            81,
+            0,
+            41,
+            1
+          ],
+          "admission_status": 0,
+          "admitted": true,
+          "correct": true,
+          "decoder_status": 0,
+          "emitted": [
+            [
+              2,
+              1,
+              0,
+              0
+            ],
+            [
+              5,
+              2,
+              1,
+              0
+            ],
+            [
+              9,
+              5,
+              3,
+              1
+            ],
+            [
+              15,
+              5,
+              9,
+              0
+            ],
+            [
+              18,
+              6,
+              0,
+              3
+            ],
+            [
+              12,
+              7,
+              10,
+              6
+            ],
+            [
+              6,
+              4,
+              4,
+              7
+            ],
+            [
+              6,
+              3,
+              3,
+              2
+            ],
+            [
+              14,
+              2,
+              0,
+              0
+            ],
+            [
+              13,
+              4,
+              0,
+              0
+            ],
+            [
+              8,
+              1,
+              0,
+              0
+            ],
+            [
+              13,
+              1,
+              0,
+              0
+            ]
+          ],
+          "entry_ms": 1687.762098,
+          "expected": 81,
+          "inferred_ms": 1.9034058174958952,
+          "passes": 13,
+          "prompt": "Sum the squares of all values in xs.",
+          "validation_ms": 0.01436860962571563,
+          "validation_status": 0
+        }
+      ],
+      "boot_ms": [
+        392.037061,
+        426.214826
+      ],
+      "disk_sha256": "d15b8cab99f97d0d3294c4a16e9b61f92b556cd2de314aa21861b497150b7d4c",
+      "frame_count": 88,
+      "frames": [
+        "00-empty.ppm",
+        "01-proposal0.ppm",
+        "02-decision0.ppm",
+        "03-new-row.ppm",
+        "04-proposal1.ppm",
+        "05-decision1.ppm",
+        "06-commit.ppm",
+        "07-restored.ppm",
+        "08-post-boot.ppm"
+      ],
+      "keyboard_lines": 13,
+      "post_boot": [
+        0,
+        1,
+        0,
+        0,
+        2,
+        0,
+        90,
+        0,
+        50,
+        1
+      ],
+      "restored": [
+        0,
+        1,
+        0,
+        0,
+        1,
+        0,
+        81,
+        0,
+        41,
+        1
+      ],
+      "restored_forwards": 0,
+      "rollback": true,
+      "workflow_correct": true,
+      "write_ms": [
+        18.471342625963548,
+        17.108604490918378,
+        16.422644411905036
+      ]
+    }
+  }
+}

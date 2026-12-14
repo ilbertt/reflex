@@ -52,6 +52,7 @@ score)
   fi
   mod evaluate "$d/data/pairs.json" "$d/models" "$d/scores"
   mod repair "$d/data/pairs.json" "$d/models" "$d/repair"
+  mod stress "$d"
   python3 "$v/devices.py" --out "$d/devices"
   ;;
 build)
@@ -78,7 +79,7 @@ legacy)
   ;;
 audit)
   prior=${3:?pass original v17 evidence directory}
-  for name in layout.json devices/devices.json devices/detail.json repair/repair.json repair/repair-detail.json live/guest-safety.json; do
+  for name in layout.json devices/devices.json devices/detail.json repair/repair.json repair/repair-detail.json live/guest-safety.json stress.json; do
     cmp "$d/$name" "$prior/$name"
   done
   mod receipt "$prior" "$d" > "$d/receipt.json"

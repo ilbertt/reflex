@@ -179,7 +179,14 @@ def collect(root):
     require(prior["teacher_text_pass"] == 15 and prior["reachable"] == 10 and
             prior["v16_native_top8_pass"] == 0, "historical intervention")
     decoded, by_prompt = guest(root, records)
+    illustration=read(root/"illustration/illustration.json")
+    illustration.pop("frame_count")
+    illustration.pop("boots")
+    require(illustration["disk_sha256"]==digest(root/"illustration/disk.raw"),"illustration disk")
     return dict(images=images, corpus=info, prior=prior, models=models(root / "models",info["pairs_sha256"]),
+                illustration=no_time(illustration),devices=read(root/"devices/devices.json"),
+                repair=read(root/"repair/repair.json"),stress=read(root/"stress.json"),
+                guest_safety=read(root/"live/guest-safety.json"),
                 scores=scores(root / "scores",records), guest=decoded, live=live(root / "live",by_prompt),
                 legacy=legacy(root / "legacy"))
 
@@ -198,6 +205,8 @@ def check(old, new):
                 archived_source="RunPod predictions and features rescored on Boat",
                 deterministic_sections_sha256={k:sha(canonical(v).encode()) for k,v in b.items()},
                 corpus=b["corpus"], guest=b["guest"]["report"],
+                post_hoc=b["illustration"]["success"],controller=b["devices"]["methods"],
+                accepted_native_stress=b["stress"],safety=b["guest_safety"],
                 held_out={arm:dict(n=v["test"]["n"],first=v["test"]["first"],
                                    feedback=v["test"]["feedback"])
                           for arm,v in b["scores"]["summary"].items()},
@@ -214,7 +223,7 @@ def check(old, new):
                             "Timings, throughput, sampled frame counts, pixels and raw logs",
                             "V16 work during timed polling and derived completion/cancellation counters",
                             "V16 integrated disk digest across runs and unflushed phase-four generation",
-                            "Device-controller comparison verified separately"])
+                            "Hardware is synthetic and is not deployed in the guest"])
 
 
 if __name__=="__main__":
