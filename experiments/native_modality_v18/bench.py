@@ -104,9 +104,9 @@ def development():
         (2, 1, 0), (3, 2), (7, 3, 1, 2), (13, 3))
     yield "empty", "Report one for an empty list and zero otherwise.", (
         "return int(not xs), s"), simple((2, 1, 0), (5, 2, 0), (10, 3, 1, 2), (13, 3))
-    yield "sum_indices", "Sum positions of negative entries, starting at index zero.", (
-        "return sum(i for i in range(len(xs)) if xs[i]<0), s"), scan(
-            [(9, 6, 4, 5), (8, 7, 1, 6), (6, 8, 2, 7)], 8)
+    yield "sum_indices", "Sum positions of negative entries, starting at position one.", (
+        "return sum(i+1 for i in range(len(xs)) if xs[i]<0), s"), scan(
+            [(9, 6, 4, 5), (6, 9, 1, 3), (8, 7, 9, 6), (6, 8, 2, 7)], 8)
     yield "last", "Return the last element, or state on empty input.", (
         "return xs[-1] if xs else s, s"), simple(
             (2, 1, 0), *branch(1, (1,), (2, 0, 1)), *block(1), (3, 0), (13, 0),
@@ -221,8 +221,8 @@ def text_run(source, xs, s):
     try:
         score.need(isinstance(source, str) and len(source) <= 4096, "source")
         # Reuse the v16 contract parser. Keep the actual names in the body.
-        code, count = re.subn(r"\bdef\s+solve\s*\(\s*xs\s*,\s*s\s*\)\s*:",
-                              "def f(xs, state):", source, count=1)
+        code, count = re.subn(r"^(\s*(?:```(?:python|py)?\s*\n\s*)?)def\s+solve\s*\(\s*xs\s*,\s*s\s*\)\s*:",
+                              r"\1def f(xs, state):", source, count=1, flags=re.I)
         score.need(count == 1, "signature")
         m = TextMachine(xs, s)
         m.env["s"] = m.env.pop("state")
@@ -309,4 +309,3 @@ if __name__ == "__main__":
     if len(sys.argv) > 1:
         Path(sys.argv[1]).write_bytes(blob)
     print(json.dumps(dict(sha256=hashlib.sha256(blob).hexdigest(), splits=summary), indent=2))
-
