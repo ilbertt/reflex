@@ -6,6 +6,8 @@ import sys
 import zlib
 from experiments.native_modality_v14.machine.transport import Terminal, restore, save
 from experiments.native_modality_v14.study.guest import ok, one, select
+from ..desktop import receive
+import tempfile
 
 def change(blob,offset,data):
     p=bytearray(blob[:-4])
@@ -19,6 +21,15 @@ def verify(image, path):
     with Terminal(image) as t:
         assert one(restore(t,blob),"DONE")[0]==0
         assert save(t)==blob
+        with tempfile.TemporaryDirectory() as work:
+            dest=Path(work)/'checkpoint'
+            t.process.stdin.write(b"/save\n")
+            t.process.stdin.flush()
+            import contextlib, io
+            with contextlib.redirect_stdout(io.StringIO()):
+                receive(t,dest,once=True)
+            assert dest.read_bytes()==blob
+            checks.append("desktop captures exact guest checkpoint")
         records=select(ok(t,"/export 0"),"ENTRY")
         for field,index,value in [("level",0,1),("unknown object",1,7),
                                   ("bad port",3,4),("binding",6,1),("pin",8,99),

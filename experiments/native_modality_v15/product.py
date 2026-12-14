@@ -1,6 +1,7 @@
 """Disconnected human-input trials. No plans or machine actions sent by this driver.
 The test operator answers guest questions. Assertions below are outside the guest."""
 import argparse
+import os
 from contextlib import contextmanager
 import gzip
 import json
@@ -132,11 +133,14 @@ def expenses(factory,out):
 def run(image,disk,firmware,out):
     out.mkdir(parents=True,exist_ok=True)
     with tempfile.TemporaryDirectory() as work:
+        def recording(name):
+            root=os.environ.get("REFLEX_RECORD")
+            return Path(root)/name if root else None
         def direct():
-            return graphical(Terminal(image,timeout=25),work)
+            return graphical(Terminal(image,timeout=25),work,recording("expenses"))
         def uefi():
             vars=shutil.copyfile(firmware/'edk2-i386-vars.fd',Path(work)/'nvram')
-            t=graphical(FirmwareTerminal(disk,firmware,vars),work)
+            t=graphical(FirmwareTerminal(disk,firmware,vars),work,recording("garden"))
             t.timeout=25
             return t
         report={}

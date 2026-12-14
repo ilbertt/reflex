@@ -50,7 +50,7 @@ def _send(qmp, character):
     qmp("input-send-event", events=events)
 
 
-def graphical(t, folder):
+def graphical(t, folder, recording=None):
     """Call before entering the v14 Terminal or FirmwareTerminal context.
 
     The caller owns folder (including the QMP socket). Use a short path.
@@ -63,6 +63,12 @@ def graphical(t, folder):
     if "VGA" not in t.command:
         t.command += ["-device", "VGA"]
     t.command += ["-qmp", f"unix:{addr},server=on,wait=off"]
+    if recording:
+        recording.mkdir(parents=True,exist_ok=True)
+    def capture(qmp):
+        if recording:
+            dest=recording/f"{time.monotonic_ns()}.ppm"
+            qmp("screendump", filename=str(dest.resolve()))
 
     def shot(path):
         dest = Path(path)
@@ -70,6 +76,8 @@ def graphical(t, folder):
         with _monitor(addr) as qmp:
             # PPM is the default, older QEMU releases reject an explicit format.
             qmp("screendump", filename=str(dest.resolve()))
+            if recording:
+                os.link(dest, recording/f"{time.monotonic_ns()}.ppm")
         return dest
 
     def type_line(text, interval=None):
@@ -79,9 +87,11 @@ def graphical(t, folder):
             interval = float(os.environ.get("REFLEX_KEY_SECONDS", "0.025"))
         t.transcript.append(dict(direction="keyboard", ns=time.monotonic_ns()-t.start, line=text))
         with _monitor(addr) as qmp:
-            for c in text:
+            for index,c in enumerate(text):
                 _send(qmp, c)
                 time.sleep(interval)
+                if index%4==0 or index==len(text)-1:
+                    capture(qmp)
             _send(qmp, "\r")
         rows = []
         while True:
@@ -91,6 +101,9 @@ def graphical(t, folder):
             else:
                 rows.append(row)
             if row.startswith("DONE "):
+                if recording:
+                    with _monitor(addr) as qmp:
+                        capture(qmp)
                 return rows
 
     def click(dx, dy):
@@ -111,6 +124,7 @@ def graphical(t, folder):
                     {"type":"btn","data":{"button":"left","down":down}}
                 ])
                 time.sleep(.060)
+                capture(qmp)
 
     t.shot, t.type_line, t.click = shot, type_line, click
     return t

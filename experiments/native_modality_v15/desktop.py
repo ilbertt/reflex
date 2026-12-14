@@ -8,7 +8,7 @@ import zlib
 from experiments.native_modality_v14.machine.transport import Terminal, restore, _ok
 
 
-def receive(t, path):
+def receive(t, path, *, once=False):
     payload = None
     while True:
         try:
@@ -37,6 +37,8 @@ def receive(t, path):
                 os.fsync(f.fileno())
             os.replace(f.name,path)
             print("Saved",path,flush=True)
+            if once:
+                return
             payload = None
         else:
             print(line,flush=True)
