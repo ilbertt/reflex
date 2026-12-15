@@ -1,11 +1,11 @@
-# Reflex after v21
+# Reflex after v22
 
-## Separate request understanding from graph construction
+## Can a model transcribe a known correct program into numerical actions?
 
-[The direct numerical controller](experiments/native_modality_v21/REPORT.md) solved zero of 64 held-out requests. On generated development tasks, systematic rewording cut the selected model from 145 to 20 successes on 256 identical computations. The 1.5B text control solved twelve held-out tasks while its numerical counterpart solved zero.
+[The v22 evidence](experiments/native_modality_v22/TRANSFER_ANALYSIS.md) shows a gap before deployment. The same 1.5B backbone solved 18/64 natural requests conventionally, yet none through direct generation or translation of a correct solution. Supplying the plan alone yielded zero. Supplying the operations and non-producer fields enabled 19 verified solutions.
 
-1. Cross independently written language with familiar and unfamiliar program structure. Keep computation, expected behavior, number of checks and input distribution identical inside each wording pair.
-2. Compare the same backbone on conventional and numerical generation with a frozen readout and a trainable interface. Use execution, aligned-prefix diagnostics and controlled prompt changes to isolate semantic recognition, control-flow planning and producer binding. Preserve first-proposal correctness as the decision endpoint.
-3. Require genuine live neural correction and safe cold reuse. Both v21 guest successes came from unguided edits. Keep deterministic recovery controls and the failure panel.
+1. Select a small set of verified source programs stratified by length, control flow and dependency complexity. Use disjoint programs for validation. Measure training reconstruction before evaluating transfer.
+2. On identical inputs and judges, cross supplied operation identities with supplied producer bindings under fixed topology. Compare full and partial execution traces and the earliest divergent prefix.
+3. Keep the unassisted first proposal separate from interventions. Preserve the cold-boot, arithmetic, storage and isolation checks. Scale the program distribution only when the model demonstrates acquisition on the small set.
 
-Retain emulation and the verified rollback, arithmetic, protection and resource checks. [Historical releases](docs/milestones.md) remain reproducible from their original tags.
+Keep hardware deployment deferred. [Earlier milestones](docs/milestones.md) remain available for independent reproduction.

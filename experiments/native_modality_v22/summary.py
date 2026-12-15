@@ -129,7 +129,7 @@ def measure(d,out):
             else:
                 details.update(reason=inspect_graph(r['actions'])['errors'],stopped=r['stopped'])
             failures.append(details)
-    errors=read(base/'repair_supervision.json')
+    errors=read(inputs/'repair_supervision.json')
     outcomes={'training_errors':len(errors),'repairable':sum(any(e['passed'] for e in t['edits']) for t in errors),
               'strict':strict,'failed':len(failures)}
     for arm in ('repair-learned','repair-deterministic','repair-shuffled','direct22-regenerate'):
