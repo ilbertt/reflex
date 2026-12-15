@@ -1,0 +1,21 @@
+Anonymous Boat replay before tag publication
+Commit aa85dc4a18061ac0c7a69b196a07906adad0b67b
+Exit status 1. Paths shortened to the repository and replay directory.
+Traceback (most recent call last):
+  File "<frozen runpy>", line 198, in _run_module_as_main
+  File "<frozen runpy>", line 88, in _run_code
+  File "./experiments/native_modality_v22/provenance.py", line 85, in <module>
+    inspect(*map(Path,sys.argv[1:]))
+  File "./experiments/native_modality_v22/provenance.py", line 24, in inspect
+    metrics=read(base/'metrics.json')
+            ^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "./experiments/native_modality_v19/judge.py", line 15, in read
+    return json.loads(Path(path).read_bytes())
+                      ^^^^^^^^^^^^^^^^^^^^^^^
+  File "/usr/lib/python3.12/pathlib.py", line 1021, in read_bytes
+    with self.open(mode='rb') as f:
+         ^^^^^^^^^^^^^^^^^^^^
+  File "/usr/lib/python3.12/pathlib.py", line 1015, in open
+    return io.open(self, mode, buffering, encoding, errors, newline)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+FileNotFoundError: [Errno 2] No such file or directory: 'REPLAY/study/metrics.json'

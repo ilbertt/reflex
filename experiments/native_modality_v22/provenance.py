@@ -21,7 +21,6 @@ def inspect(d,out):
     bank=[identify(t['actions']) for t in broad]
     fingerprints={k:{t[k] for t in bank} for k in bank[0]}
     scores=read(base/'outcomes/outcomes.json')
-    metrics=read(base/'metrics.json')
     primary=read(base/'predictions/direct22/w2.json')
     interventions=read(base/'outcomes/interventions.json')
     shape={}
