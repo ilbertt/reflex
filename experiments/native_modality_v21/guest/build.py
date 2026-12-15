@@ -15,6 +15,7 @@ def prepare(out, probe):
     previous.prior.derive(out/'kernel.inc', out/'kernel.inc', [
         ('#include "program20.inc"', '#include "program20.inc"\n#include "program21.inc"'),
         ('int native=command20(s);', 'int native=command21(s);if(native<0)native=command20(s);'),
+        ("target16<0||!numbers(&q,v,1)||*q","target16<0||!approve21(&q,v)"),
         ('REFLEX / 20', 'REFLEX / 21')
     ])
 

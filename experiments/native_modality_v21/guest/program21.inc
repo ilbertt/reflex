@@ -165,9 +165,27 @@ static void edits21(struct trial21 *t,const struct graph19 *source,int id,int bu
     }
 }
 
+/* Scope the confirmation to the exact worker, generation and candidate.
+   Legacy drafts retain their original one-integer confirmation. */
+static int scope21[4],pending21;
+static int approve21(const char **q,int *a){
+    if(!pending21)return numbers(q,a,1)&&!**q;
+    int scope[4];
+    return target16==scope21[0]&&draft16.column==scope21[1]&&
+           draft19.generation==scope21[2]&&(int)hash19(&draft19)==scope21[3]&&
+           pool16.graphs[target16].generation==scope21[2]-1&&
+           numbers(q,a,1)&&numbers(q,scope,4)&&!**q&&!memcmp(scope21,scope,sizeof(scope));
+}
+
 static int command21(const char *s){
     const char *q=after(s,"/learn21 ");
-    if(!q)return -1;
+    if(!q){
+        if(target16<0||after(s,"/seek20 ")||after(s,"/task ")||after(s,"/new19 ")||
+           after(s,"/change19 ")||after(s,"/rebind19 ")||after(s,"/program ")||after(s,"/graph "))
+            pending21=0;
+        return -1;
+    }
+    pending21=0;
     target16=-1;
     const struct model21 *m=&student21;
     if((unsigned long)student21_end-(unsigned long)m!=sizeof(*m)||
@@ -220,8 +238,10 @@ static int command21(const char *s){
     draft16.decision[1]=draft19.generation;
     draft16.decision[2]=(int)hash19(&draft19);
     draft16.decision[3]=(int)checksum17(&draft16.p);
-    target16=a[0];
+    target16=a[0];pending21=1;
+    scope21[0]=a[0];scope21[1]=a[1];scope21[2]=draft19.generation;scope21[3]=draft16.decision[2];
+    vals("SCOPE21",scope21,4);
     show19(&draft19,&draft16.p);
-    say("G21 Verify this worker, then /admit answer or /cancel\n");
+    say("G21 Verify this worker, then /admit answer slot col generation hash or /cancel\n");
     return OK;
 }
