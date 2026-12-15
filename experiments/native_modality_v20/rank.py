@@ -117,7 +117,7 @@ def main(root,out,mode,aux=None):
         supervision=read(aux/'training.json')
         assert len(supervision)>=32
         records={r['id']:r for r in supervision}
-        train=[r for r in dev if r['id'] in records]
+        train=[r for r in read(aux/'paraphrases.json') if r['id'] in records]
         x,m,_=features(model,tok,train)
         net,stats=fit(x,m,[records[r['id']]['target'] for r in train],out/'repair.safetensors',
                       20,observations(records,train))
