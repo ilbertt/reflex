@@ -51,21 +51,21 @@
       "name": "text_direct22",
       "head": "../full/direct22",
       "stage": "text",
-      "only_primary": true,
+      "only_primary": false,
       "input": "gpu-public.json"
     },
     {
       "name": "text_progressive22",
       "head": "../full/progressive22",
       "stage": "text",
-      "only_primary": true,
+      "only_primary": false,
       "input": "gpu-public.json"
     },
     {
       "name": "text_mixed",
       "head": "../full/mixed",
       "stage": "text",
-      "only_primary": true,
+      "only_primary": false,
       "input": "gpu-public.json"
     },
     {
@@ -74,6 +74,12 @@
       "stage": "text",
       "only_primary": false,
       "input": "gpu-public.json"
+    },
+    {
+      "name": "no_delta",
+      "stage": "direct",
+      "input": "gpu-public.json",
+      "head": "../full/no_delta"
     },
     {
       "name": "direct22",
@@ -118,7 +124,7 @@
       "head": "../full/progressive32",
       "seed": 32,
       "extras": false,
-      "only_primary": true
+      "only_primary": false
     },
     {
       "name": "progressive42",
@@ -127,7 +133,7 @@
       "head": "../full/progressive42",
       "seed": 42,
       "extras": false,
-      "only_primary": true
+      "only_primary": false
     },
     {
       "name": "mixed",
@@ -253,7 +259,7 @@
       "head": "../full/random32",
       "seed": 32,
       "extras": false,
-      "only_primary": true
+      "only_primary": false
     },
     {
       "name": "random42",
@@ -262,14 +268,14 @@
       "head": "../full/random42",
       "seed": 42,
       "extras": false,
-      "only_primary": true
+      "only_primary": false
     },
     {
       "name": "large",
       "stage": "text",
       "model": "large",
       "input": "gpu-public.json",
-      "only_primary": true
+      "only_primary": false
     }
   ],
   "diagnostics": [
@@ -392,5 +398,16 @@
       "stage": "text",
       "input": "train/dev.json"
     }
-  ]
+  ],
+  "no_delta": {
+    "rep": "R2",
+    "semantic": true,
+    "steps": 512,
+    "batch": 32,
+    "size": 4000,
+    "model": "medium",
+    "name": "no_delta",
+    "seed": 22,
+    "gradient_intervention": "zero delta gradients"
+  }
 }
