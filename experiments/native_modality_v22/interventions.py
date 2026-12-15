@@ -135,17 +135,21 @@ def _aligned(pred, ref):
 
 def _diverge(vm, pred, gold, cases):
     pred, gold = _rows(pred), _rows(gold)
-    found = {"index": None, "kind": "none", "causal": "not_minimal"}
+    found = {"index": None, "kind": "none", "causal": "not_minimal", "first_behavior": None}
     for k in range(0, len(pred) + 1):
         hybrid = [list(r) for r in pred[:k]] + [list(r) for r in gold[k:]]
         kind, rec = _run(vm, hybrid, cases)
-        if not rec["ok"]:
+        if not rec["ok"] and found["index"] is None:
             found["index"] = k
             found["kind"] = "invalid" if kind == "invalid" else "behavior"
+        if kind=="behavior":
+            found["first_behavior"]=k
             return found
     if len(pred)<len(gold):
         kind,record=_run(vm,pred,cases)
-        if not record['ok']:
+        if kind=='behavior':
+            found['first_behavior']=len(pred)
+        if not record['ok'] and found['index'] is None:
             found.update(index=len(pred),kind='short_'+kind)
     return found
 

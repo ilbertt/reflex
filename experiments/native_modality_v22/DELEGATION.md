@@ -12,3 +12,5 @@ Four isolated branches rooted at v21 separate roles. The panel steward authors t
 * codex/r22-guest at 5cf594a supplies the causal guest student, scoped proposals, build and recovery scripts. The execution path has no v21 memory or edit fallback during the scored requests.
 
 The lead supplied dual numerical tapes, matched data selection, the multilayer transformer interface, privileged diagnostics, decision locking and localized feedback. The original authoring boundary remains recorded in the isolated Git commits.
+
+A second independent language worker, 8b2a5bd, authored English realizations of mathematical relations for the training-language supplement. The worker received the relation schema only. No generator code, canonical prompts or test material entered that assignment. The lead converted the scalar, piecewise and simple reduction subset to declarative relations and checked each against the original bounded interpreter on all sixteen corpus cases.

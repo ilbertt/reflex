@@ -1,0 +1,368 @@
+{
+  "supplemental": [
+    {
+      "rep": "R2",
+      "semantic": true,
+      "steps": 512,
+      "batch": 32,
+      "size": 4000,
+      "model": "medium",
+      "name": "independent",
+      "seed": 22,
+      "input": "author",
+      "wordings": 4
+    },
+    {
+      "rep": "R2",
+      "semantic": true,
+      "steps": 2048,
+      "batch": 32,
+      "size": 4000,
+      "model": "medium",
+      "name": "long4",
+      "seed": 22
+    },
+    {
+      "rep": "R2",
+      "semantic": true,
+      "steps": 2048,
+      "batch": 32,
+      "size": 64000,
+      "model": "medium",
+      "name": "long64",
+      "seed": 22,
+      "input": "expanded"
+    }
+  ],
+  "inference": [
+    {
+      "name": "training_errors",
+      "stage": "train-errors",
+      "input": "train",
+      "head": "../full/direct22"
+    },
+    {
+      "name": "stock",
+      "stage": "text",
+      "only_primary": false,
+      "input": "gpu-public.json"
+    },
+    {
+      "name": "text_direct22",
+      "head": "../full/direct22",
+      "stage": "text",
+      "only_primary": true,
+      "input": "gpu-public.json"
+    },
+    {
+      "name": "text_progressive22",
+      "head": "../full/progressive22",
+      "stage": "text",
+      "only_primary": true,
+      "input": "gpu-public.json"
+    },
+    {
+      "name": "text_mixed",
+      "head": "../full/mixed",
+      "stage": "text",
+      "only_primary": true,
+      "input": "gpu-public.json"
+    },
+    {
+      "name": "text_text",
+      "head": "../full/text",
+      "stage": "text",
+      "only_primary": false,
+      "input": "gpu-public.json"
+    },
+    {
+      "name": "direct22",
+      "stage": "direct",
+      "input": "gpu-public.json",
+      "head": "../full/direct22",
+      "seed": 22,
+      "extras": true,
+      "only_primary": false
+    },
+    {
+      "name": "direct32",
+      "stage": "direct",
+      "input": "gpu-public.json",
+      "head": "../full/direct32",
+      "seed": 32,
+      "extras": false,
+      "only_primary": false
+    },
+    {
+      "name": "direct42",
+      "stage": "direct",
+      "input": "gpu-public.json",
+      "head": "../full/direct42",
+      "seed": 42,
+      "extras": false,
+      "only_primary": false
+    },
+    {
+      "name": "progressive22",
+      "stage": "direct",
+      "input": "gpu-public.json",
+      "head": "../full/progressive22",
+      "seed": 22,
+      "extras": false,
+      "only_primary": false
+    },
+    {
+      "name": "progressive32",
+      "stage": "direct",
+      "input": "gpu-public.json",
+      "head": "../full/progressive32",
+      "seed": 32,
+      "extras": false,
+      "only_primary": true
+    },
+    {
+      "name": "progressive42",
+      "stage": "direct",
+      "input": "gpu-public.json",
+      "head": "../full/progressive42",
+      "seed": 42,
+      "extras": false,
+      "only_primary": true
+    },
+    {
+      "name": "mixed",
+      "stage": "direct",
+      "input": "gpu-public.json",
+      "head": "../full/mixed",
+      "seed": 22,
+      "extras": false,
+      "only_primary": false
+    },
+    {
+      "name": "opposite",
+      "stage": "direct",
+      "input": "gpu-public.json",
+      "head": "../full/opposite",
+      "seed": 22,
+      "extras": false,
+      "only_primary": false
+    },
+    {
+      "name": "init",
+      "stage": "direct",
+      "input": "gpu-public.json",
+      "head": "../full/init",
+      "seed": 22,
+      "extras": false,
+      "only_primary": false
+    },
+    {
+      "name": "left",
+      "stage": "direct",
+      "input": "gpu-public.json",
+      "head": "../full/left",
+      "seed": 22,
+      "extras": false,
+      "only_primary": false
+    },
+    {
+      "name": "right",
+      "stage": "direct",
+      "input": "gpu-public.json",
+      "head": "../full/right",
+      "seed": 22,
+      "extras": false,
+      "only_primary": false
+    },
+    {
+      "name": "narrow",
+      "stage": "direct",
+      "input": "gpu-public.json",
+      "head": "../full/narrow",
+      "seed": 22,
+      "extras": false,
+      "only_primary": false
+    },
+    {
+      "name": "language",
+      "stage": "direct",
+      "input": "gpu-public.json",
+      "head": "../full/language",
+      "seed": 22,
+      "extras": false,
+      "only_primary": false
+    },
+    {
+      "name": "sixteen",
+      "stage": "direct",
+      "input": "gpu-public.json",
+      "head": "../full/sixteen",
+      "seed": 22,
+      "extras": false,
+      "only_primary": false
+    },
+    {
+      "name": "frozen",
+      "stage": "frozen-infer",
+      "input": "gpu-public.json",
+      "head": "../full/frozen",
+      "seed": 22,
+      "extras": false,
+      "only_primary": false
+    },
+    {
+      "name": "independent",
+      "stage": "direct",
+      "input": "gpu-public.json",
+      "head": "../full/independent",
+      "seed": 22,
+      "extras": false,
+      "only_primary": false
+    },
+    {
+      "name": "long4",
+      "stage": "direct",
+      "input": "gpu-public.json",
+      "head": "../full/long4",
+      "seed": 22,
+      "extras": false,
+      "only_primary": false
+    },
+    {
+      "name": "long64",
+      "stage": "direct",
+      "input": "gpu-public.json",
+      "head": "../full/long64",
+      "seed": 22,
+      "extras": false,
+      "only_primary": false
+    },
+    {
+      "name": "random22",
+      "stage": "direct",
+      "input": "gpu-public.json",
+      "head": "../full/random22",
+      "seed": 22,
+      "extras": false,
+      "only_primary": false
+    },
+    {
+      "name": "random32",
+      "stage": "direct",
+      "input": "gpu-public.json",
+      "head": "../full/random32",
+      "seed": 32,
+      "extras": false,
+      "only_primary": true
+    },
+    {
+      "name": "random42",
+      "stage": "direct",
+      "input": "gpu-public.json",
+      "head": "../full/random42",
+      "seed": 42,
+      "extras": false,
+      "only_primary": true
+    },
+    {
+      "name": "large",
+      "stage": "text",
+      "model": "large",
+      "input": "gpu-public.json",
+      "only_primary": true
+    }
+  ],
+  "diagnostics": [
+    {
+      "name": "direct",
+      "stage": "privileged",
+      "mode": "direct",
+      "input": "privileged.json",
+      "head": "../full/direct22"
+    },
+    {
+      "name": "translate",
+      "stage": "privileged",
+      "mode": "translate",
+      "input": "privileged.json",
+      "head": "../full/translate"
+    },
+    {
+      "name": "spec",
+      "stage": "privileged",
+      "mode": "spec",
+      "input": "privileged.json",
+      "head": "../full/spec"
+    }
+  ],
+  "pilots": [
+    {
+      "name": "tmedium",
+      "model": "medium",
+      "stage": "text",
+      "input": "train/dev.json"
+    },
+    {
+      "name": "test-medium",
+      "model": "medium",
+      "steps": 32,
+      "batch": 16,
+      "size": 512
+    },
+    {
+      "name": "tsmall",
+      "model": "small",
+      "stage": "text",
+      "input": "train/dev.json"
+    },
+    {
+      "name": "test-small",
+      "model": "small",
+      "steps": 32,
+      "batch": 16,
+      "size": 512
+    }
+  ],
+  "representations": [
+    {
+      "name": "R1rnd",
+      "rep": "R1",
+      "semantic": false,
+      "steps": 128,
+      "batch": 16,
+      "size": 2000
+    },
+    {
+      "name": "R1sem",
+      "rep": "R1",
+      "semantic": true,
+      "steps": 128,
+      "batch": 16,
+      "size": 2000
+    },
+    {
+      "name": "R2rnd",
+      "rep": "R2",
+      "semantic": false,
+      "steps": 128,
+      "batch": 16,
+      "size": 2000
+    },
+    {
+      "name": "R2sem",
+      "rep": "R2",
+      "semantic": true,
+      "steps": 128,
+      "batch": 16,
+      "size": 2000
+    }
+  ],
+  "large": [
+    {
+      "name": "coder7",
+      "model": "large",
+      "stage": "text",
+      "input": "train/dev.json"
+    }
+  ]
+}
