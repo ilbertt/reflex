@@ -293,6 +293,34 @@
       "mode": "spec",
       "input": "privileged.json",
       "head": "../full/spec"
+    },
+    {
+      "name": "direct22-translate",
+      "stage": "privileged",
+      "mode": "translate",
+      "input": "privileged.json",
+      "head": "../full/direct22"
+    },
+    {
+      "name": "progressive22-translate",
+      "stage": "privileged",
+      "mode": "translate",
+      "input": "privileged.json",
+      "head": "../full/progressive22"
+    },
+    {
+      "name": "opposite-direct",
+      "stage": "privileged",
+      "mode": "direct",
+      "input": "privileged.json",
+      "head": "../full/opposite"
+    },
+    {
+      "name": "progressive22-direct",
+      "stage": "privileged",
+      "mode": "direct",
+      "input": "privileged.json",
+      "head": "../full/progressive22"
     }
   ],
   "pilots": [

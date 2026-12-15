@@ -52,6 +52,15 @@ def blind(root):
            preds/'direct22/w2.json',preds/'repair')
     if not (preds/'control').exists():
         controls(read(sealed/'public.json'),banks(root/'balanced')['broad'],preds/'control')
+    from ..native_modality_v21.search import order
+    memory=read(preds/'control/search-w2.json')
+    direct=read(preds/'direct22/w2.json')
+    guided={}
+    for i,items in memory.items():
+        rank=order([c['actions'] for c in items],direct[i]['actions'])
+        assert sorted(rank)==list(range(len(items)))
+        guided[i]=[items[k] for k in rank]
+    save(preds/'control/guided-w2.json',guided)
     lock(sealed/'public.json',preds,study/'lock.json')
 
 
