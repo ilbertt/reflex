@@ -43,7 +43,7 @@ if __name__ == '__main__':
     if a.fixture:
         a.flag.append('-DCUT20_FIXTURE')
     with patch.object(v17, 'prepare', prepare):
-        image = v17.build(a.out_dir, a.source, [ROOT,previous.ROOT,previous.previous.ROOT,previous.previous.prior.ROOT,
+        image = v17.build(a.out_dir, a.source, [a.out_dir,ROOT,previous.ROOT,previous.previous.ROOT,previous.previous.prior.ROOT,
                           previous.previous.prior.previous.ROOT,*a.include],
                           assets, a.fixture, a.flag, a.firmware_layout)
         print(image.rename(image.with_name(image.name.replace('v17','v22'))))
