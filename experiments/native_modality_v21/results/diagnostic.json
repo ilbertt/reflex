@@ -1,0 +1,83 @@
+{
+  "changes": {
+    "paraphrase": 64,
+    "shuffled": 64
+  },
+  "large-first": {
+    "correct": 27,
+    "unsupported/builtin": 1,
+    "unsupported/expression": 2,
+    "unsupported/syntax": 3,
+    "unsupported/type": 1,
+    "wrong": 30
+  },
+  "medium-first": {
+    "correct": 12,
+    "runtime/ValueError": 1,
+    "unsupported/builtin": 2,
+    "unsupported/contract": 2,
+    "unsupported/exponent": 2,
+    "unsupported/syntax": 2,
+    "unsupported/type": 7,
+    "wrong": 36
+  },
+  "medium_native-first": {
+    "lower": 57,
+    "mismatch": 7
+  },
+  "random-21": {
+    "changed": 256,
+    "count": 256,
+    "original": 11,
+    "paired": {
+      "difference": 0.04296875,
+      "exact_two_sided": 0.0009765625,
+      "interval95": [
+        0.01953125,
+        0.0703125
+      ],
+      "losses": 0,
+      "n": 256,
+      "wins": 11
+    },
+    "reworded": 0,
+    "valid": [
+      238,
+      73
+    ]
+  },
+  "small-first": {
+    "correct": 2,
+    "unsupported/contract": 6,
+    "unsupported/signature": 4,
+    "unsupported/statement": 1,
+    "unsupported/type": 4,
+    "wrong": 47
+  },
+  "wide-4000-21": {
+    "changed": 235,
+    "count": 256,
+    "original": 145,
+    "paired": {
+      "difference": 0.48828125,
+      "exact_two_sided": 4.70197740328915e-38,
+      "interval95": [
+        0.42578125,
+        0.546875
+      ],
+      "losses": 0,
+      "n": 256,
+      "wins": 125
+    },
+    "reworded": 20,
+    "valid": [
+      240,
+      151
+    ]
+  },
+  "wide-4000-21-first": {
+    "incomplete": 1,
+    "lower": 32,
+    "mismatch": 31
+  }
+}

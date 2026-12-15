@@ -1,5 +1,7 @@
 # Reflex milestone archive
 
+[v21 numerical programming](https://github.com/ilbertt/reflex/releases/tag/native-modality-v21-evidence) preserves the verified experience archive, independent 64-task panel, trained numerical heads and paired guest trials. Use `native-modality-v21-evidence` with the [report](../experiments/native_modality_v21/REPORT.md) and [replay guide](../experiments/native_modality_v21/README.md).
+
 [v20 structural discovery](https://github.com/ilbertt/reflex/releases/tag/native-modality-v20-evidence) preserves the paired guest recordings, host search traces and failure corpus. Use `native-modality-v20-evidence` with the [replay guide](../experiments/native_modality_v20/README.md) and [report](../experiments/native_modality_v20/REPORT.md).
 
 [v19 execution-grounded programming](https://github.com/ilbertt/reflex/releases/tag/native-modality-v19-evidence) preserves the numerical policies, correction experiments and editable guest. Use `native-modality-v19-evidence` with the [replay guide](../experiments/native_modality_v19/README.md). The [report](../experiments/native_modality_v19/REPORT.md) distinguishes research completion from the failed guest gate.

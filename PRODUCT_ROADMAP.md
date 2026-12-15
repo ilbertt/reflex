@@ -1,11 +1,11 @@
-# Reflex after v20
+# Reflex after v21
 
-## Which public probes distinguish incorrect programs?
+## Separate request understanding from graph construction
 
-[Structural discovery](experiments/native_modality_v20/REPORT.md) found unfamiliar executable graphs, including a guarded loop in the guest. The guided host solved 7/12 B tasks against 8/12 for deterministic feedback. The guest accepted twice the number of positive elements as a substitute for list length on three examples.
+[The direct numerical controller](experiments/native_modality_v21/REPORT.md) solved zero of 64 held-out requests. On generated development tasks, systematic rewording cut the selected model from 145 to 20 successes on 256 identical computations. The 1.5B text control solved twelve held-out tasks while its numerical counterpart solved zero.
 
-1. Compare the same typed candidate space under fixed examples, model-free disagreement probes and learned probe selection. Keep the answer budget equal. Measure wrong installations, abstentions, time to first correct and errors after reboot.
-2. Repeat the controlled diversity comparison with independently worded development tasks and more seeds. Check if the advantage survives unfamiliar phrasing. Compare replacement from real failures with regeneration and deterministic search.
-3. Require a live correct multi-block change, verified persistence and no incorrect installation before broadening deployment. Retain the checked arithmetic, storage, protection and concurrency gates.
+1. Cross independently written language with familiar and unfamiliar program structure. Keep computation, expected behavior, number of checks and input distribution identical inside each wording pair.
+2. Compare the same backbone on conventional and numerical generation with a frozen readout and a trainable interface. Use execution, aligned-prefix diagnostics and controlled prompt changes to isolate semantic recognition, control-flow planning and producer binding. Preserve first-proposal correctness as the decision endpoint.
+3. Require genuine live neural correction and safe cold reuse. Both v21 guest successes came from unguided edits. Keep deterministic recovery controls and the failure panel.
 
-Continue in emulation. Defer device expansion and physical deployment. [Earlier milestones](docs/milestones.md) retain their original evidence.
+Retain emulation and the verified rollback, arithmetic, protection and resource checks. [Historical releases](docs/milestones.md) remain reproducible from their original tags.

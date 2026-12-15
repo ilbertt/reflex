@@ -1,0 +1,228 @@
+{
+  "align": {
+    "dev_correct": 104,
+    "dev_valid": 240,
+    "errors": {
+      "duplicate block": 8,
+      "edge signature": 8,
+      "entry signature": 1,
+      "missing_stop": 3,
+      "unresolved targets": 8
+    },
+    "training_shapes": 35,
+    "unique_graphs": 33,
+    "valid": 36
+  },
+  "effect": {
+    "dev_correct": 14,
+    "dev_valid": 233,
+    "errors": {
+      "duplicate block": 3,
+      "edge signature": 7,
+      "entry signature": 3,
+      "function": 1,
+      "missing_stop": 1,
+      "unresolved targets": 12
+    },
+    "training_shapes": 36,
+    "unique_graphs": 36,
+    "valid": 37
+  },
+  "narrow-1000-21": {
+    "dev_correct": 6,
+    "dev_valid": 223,
+    "errors": {
+      "duplicate block": 14,
+      "edge signature": 10,
+      "extra edge": 1,
+      "missing_stop": 1,
+      "unresolved targets": 8
+    },
+    "training_shapes": 30,
+    "unique_graphs": 30,
+    "valid": 30
+  },
+  "narrow-1000-31": {
+    "dev_correct": 20,
+    "dev_valid": 230,
+    "errors": {
+      "duplicate block": 5,
+      "edge signature": 2,
+      "missing_stop": 3,
+      "unresolved targets": 13
+    },
+    "training_shapes": 41,
+    "unique_graphs": 39,
+    "valid": 41
+  },
+  "narrow-1000-41": {
+    "dev_correct": 4,
+    "dev_valid": 223,
+    "errors": {
+      "duplicate block": 6,
+      "edge signature": 7,
+      "entry signature": 1,
+      "missing_stop": 1,
+      "unresolved targets": 14
+    },
+    "training_shapes": 34,
+    "unique_graphs": 34,
+    "valid": 35
+  },
+  "narrow-4000-21": {
+    "dev_correct": 70,
+    "dev_valid": 237,
+    "errors": {
+      "duplicate block": 10,
+      "edge signature": 6,
+      "missing_stop": 1,
+      "unresolved targets": 8
+    },
+    "training_shapes": 36,
+    "unique_graphs": 39,
+    "valid": 39
+  },
+  "narrow-4000-31": {
+    "dev_correct": 123,
+    "dev_valid": 234,
+    "errors": {
+      "duplicate block": 6,
+      "edge signature": 10,
+      "missing_stop": 4,
+      "unresolved targets": 15
+    },
+    "training_shapes": 29,
+    "unique_graphs": 29,
+    "valid": 29
+  },
+  "narrow-4000-41": {
+    "dev_correct": 89,
+    "dev_valid": 236,
+    "errors": {
+      "duplicate block": 15,
+      "edge signature": 6,
+      "missing_stop": 1,
+      "unresolved targets": 6
+    },
+    "training_shapes": 35,
+    "unique_graphs": 35,
+    "valid": 36
+  },
+  "random-21": {
+    "dev_correct": 11,
+    "dev_valid": 238,
+    "errors": {
+      "duplicate block": 11,
+      "edge signature": 7,
+      "missing_stop": 1,
+      "unresolved targets": 16
+    },
+    "training_shapes": 27,
+    "unique_graphs": 29,
+    "valid": 29
+  },
+  "random-31": {
+    "dev_correct": 11,
+    "dev_valid": 223,
+    "errors": {
+      "duplicate block": 9,
+      "edge signature": 6,
+      "unresolved targets": 15
+    },
+    "training_shapes": 27,
+    "unique_graphs": 34,
+    "valid": 34
+  },
+  "random-41": {
+    "dev_correct": 10,
+    "dev_valid": 238,
+    "errors": {
+      "duplicate block": 12,
+      "edge signature": 6,
+      "extra edge": 1,
+      "unresolved targets": 11
+    },
+    "training_shapes": 30,
+    "unique_graphs": 34,
+    "valid": 34
+  },
+  "wide-1000-21": {
+    "dev_correct": 10,
+    "dev_valid": 205,
+    "errors": {
+      "argument type": 1,
+      "duplicate block": 7,
+      "edge signature": 11,
+      "function": 1,
+      "unresolved targets": 18
+    },
+    "training_shapes": 25,
+    "unique_graphs": 25,
+    "valid": 26
+  },
+  "wide-1000-31": {
+    "dev_correct": 12,
+    "dev_valid": 210,
+    "errors": {
+      "argument type": 1,
+      "duplicate block": 5,
+      "edge signature": 14,
+      "extra edge": 1,
+      "missing_stop": 1,
+      "unresolved targets": 21
+    },
+    "training_shapes": 19,
+    "unique_graphs": 21,
+    "valid": 21
+  },
+  "wide-1000-41": {
+    "dev_correct": 1,
+    "dev_valid": 218,
+    "errors": {
+      "duplicate block": 15,
+      "edge signature": 2,
+      "unresolved targets": 5
+    },
+    "training_shapes": 34,
+    "unique_graphs": 42,
+    "valid": 42
+  },
+  "wide-4000-21": {
+    "dev_correct": 145,
+    "dev_valid": 240,
+    "errors": {
+      "duplicate block": 9,
+      "edge signature": 18,
+      "missing_stop": 1,
+      "unresolved targets": 5
+    },
+    "training_shapes": 27,
+    "unique_graphs": 31,
+    "valid": 31
+  },
+  "wide-4000-31": {
+    "dev_correct": 108,
+    "dev_valid": 239,
+    "errors": {
+      "duplicate block": 3,
+      "edge signature": 12,
+      "missing_stop": 1,
+      "unresolved targets": 22
+    },
+    "training_shapes": 24,
+    "unique_graphs": 26,
+    "valid": 26
+  },
+  "wide-4000-41": {
+    "dev_correct": 8,
+    "dev_valid": 245,
+    "errors": {
+      "duplicate block": 7,
+      "edge signature": 6,
+      "unresolved targets": 5
+    },
+    "training_shapes": 44,
+    "unique_graphs": 42,
+    "valid": 46
+  }
+}

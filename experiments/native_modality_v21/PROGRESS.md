@@ -24,3 +24,9 @@ The resident controller digest 4402e12e6a15ef9c24969c645ebd4f56ac2f527658fc2c428
 ## Before final host generation
 
 All 17 main fits and the 1.5B diagnostic completed. The primary wide 4k seed-21 fit produced 105 public failures, of which 16 qualified as valid drafts with multiple replaced blocks and changed topology. Before collecting final requests we pooled genuine development errors from the six already fitted 4k cells, deduplicating by task ID, draft and stop status. The 893 distinct failed trajectories include 261 valid multi-block changes on 133 tasks. The 400-update warm replacement head uses those errors only. Preserve both the original yield and the expanded cohort. The original training source was fd50cce. Archive digests are in results/pre-inference.sha256.
+
+## Host decision lock and reproduction
+
+The final selection commitment 4662ee7f8b1be48a27c26de0379c36d416d9f4190900512d55f44d733506d5e4 covered 34 conditions before hidden scoring. No primary first program succeeded. The extra development wording intervention followed this lock and did not change the experiment. It reruns fixed heads with prompt substitutions and a prefix on the 256 development tasks. We preserved the original predictions.
+
+The public RunPod checkout at d8cdf1e matched the original training source files. The selected fit exactly reproduced the adapter and all four candidate sequences for every request. The pod was deleted after checksum verification. The guest pipeline was checked against the original archives. The first local staging check lacked the two restored images. Running the documented image restore before the receipt comparison resolved that preparation error. The final independent checkout uses the restore step in reproduce.sh. Replay evidence is attached separately.
