@@ -1,0 +1,38 @@
+# Reflex v22 preregistration
+
+## What counts
+
+One greedy numerical tape per request. No reranking, search, program retrieval, source translation, oracle structure, public answers or correction before scoring. Give all matched first-proposal conditions only the request and a fixed interface. Missing STOP, malformed rows, invalid control or any wrong case counts as failure. Exactness requires matching signed result and state, preserving the entire input and matching overflow at the operation with atomic rollback. Use the same VM, six public cases, 96 unseen cases per goal and 50,000-step bound for all four wordings and the separate development slice. Text programs use the restricted conventional interpreter at its own 50,000-charge limit. All models use a 96-row graph limit.
+
+Use W2 (independently authored natural requests) as the primary wording. One unit is an underlying goal, never a wording or individual input. W0 is canonical generator style, W1 controlled variation, W3 contextual conversational language from the same independent author. Supply the blind author only behavior descriptions. Freeze 64 targets in four equal cohorts, 16 development tasks and eight unrelated guest requests. All witnesses must pass reference and layout checks. Publish seeded data selection, overlap audits and representation coverage before fitting. Reference-only diagnostics are separate, after free decisions lock.
+
+## Six hypotheses
+
+* H1. Estimate paired W2 minus W0 and W3 minus W0 on identical computations. Report retention among W0 successes. A zero denominator is undefined. Report the W0–W3 matrix by actual exposure to the reference flow. Counterbalance exposure on supported A and B shapes across complementary training sets. C and new families are held out in both.
+* H2. Compare adaptation in at least two coding-transformer layers against a refit frozen v21 head on the same tasks and backbone. Require positive paired improvement and measure overlap with conventional wins. Record ordinary text competence before and after adaptation. No language generation in the numerical path.
+* H3. Compare the v21 normalized handle graph with a representation using implicit declarations, block-relative edges and scoped producer distances. Require lossless round-trip execution and report length, entropy, reference distances and validity. Freeze the representation choice from these data and development scores. If coverage differs, report common support and failures outside it.
+* H4. Attribute errors using a typed behavioral specification, translation, forced topology, forced operations and free operands, correct prefixes, targeted field interventions, and the deterministic executor. Report first prefix divergence that breaks validity or behavior with a known suffix, an offline diagnostic only. Aligned-position and teacher-forced rates are different.
+* H5. Hold optimization steps and draws fixed. Vary verified pool size (4k versus 16k), control-shape concentration and number of prompt forms separately. Report realized unique programs, forms, gradient norms, training loss, stability, checkpoint choice and seed spread. Extend to larger pools only if the smaller sweep and budget support additional distinct draws.
+* H6. Compare pretrained, random, shuffled-input, retrieval-only and unguided deterministic methods. Audit every selected success against the exact training bank and its normalized graphs, behavior, dependency and flow signatures. Compare semantic counterfactual pairs under the same wording.
+
+## Training and statistical decisions
+
+Try Qwen2.5-Coder 1.5B first and 0.5B as a smaller diagnostic, with a 7B text capability check if affordable. Choose the affordable coding model with better development conventional correctness, favoring 1.5B on ties. Use short timed GPU pilots before fixing the production schedule. Limit the trainable interface to numerical inputs and outputs, typed reference pointers and low-rank attention/feed-forward updates in the final two blocks. Benchmark semantic operation initialization and random initialization. Freeze the backbone ranking, representation and initialization before any held-out inference. Choose by development first successes, then lowering validity, then fewer supervised identifier decisions, favoring semantic initialization on a tie. Evaluate direct, mixed, progressive code-to-graph, conventional-only and matched frozen-random transformer conditions. The progressive course moves from conventional supervision through translation and paired training to numerical-only generation. Compare final checkpoints, no early selection on the test set. Use seeds 22, 32 and 42 for central direct, progressive and random comparisons. The primary condition is direct, dispersed 4k, seed 22, W2. Fix steps from development throughput and remaining budget in a public amendment before the full sweep.
+
+A reproducible advantage requires a positive mean paired difference and wins on at least two of three seeds against each of random and retrieval, with a task-cluster bootstrap interval above zero. Use 5,000 seeded paired resamples over IDs, aggregating repeated observations within ID. Report exact discordant-pair tests for primary seed comparisons. Keep descriptive small-group estimates separate. No pooled discovery count across wordings. Transfer retention is the fraction of matched stock conventional W2 successes that the direct model also solves. Require at least 16 conventional successes before judging the 50% target. Report adapted text separately.
+
+## Correction and product
+
+For each failed first attempt compare one regeneration, one localized learned edit, one deterministic edit and the same learned policy with shuffled numerical observations. Budget at most six visible checks for the original and six per replacement. No hidden counterexamples. Separate executable structural failures, invalid programs and easy single-site errors. Disclose unavailable edits and no-ops. Secondary search uses up to 64 numerical proposals, six visible calls per candidate, first survivor and ten seconds per task. Its output never replaces the primary draft.
+
+The guest receives eight frozen fresh requests. One directly trained resident proposal per request. No bank, editing fallback or host selection. Confirm only a graph passing the public challenge, persist through the existing checked transaction and exercise fresh data after reboot. Record all failures, cold inference counts, previous-generation recovery, storage, scheduling and protection checks. Hardware remains untouched.
+
+## Frozen gates
+
+1. Diagnostics require verified witnesses, equivalent representation judgments, paired wording and exposure contrasts, and interpretable ladder results.
+2. Intelligence requires at least 13/64 W2 first successes, at least four correct goals with unseen topology or new algorithm families, the prespecified advantage over both controls and evidence beyond copying and deterministic construction.
+3. Transfer requires at least 50% retention at adequate power, improvement over the frozen numerical architecture and measured conventional degradation.
+4. Language robustness requires retention of at least 70% of canonical successes under W2. Report absolute scores as well.
+5. Deployment requires at least four of eight, no incorrect persistent installations and successful cold reuse without inference. A panel with no installations cannot establish safety or reuse.
+
+A negative result is reportable. The next experiment follows the earliest measured loss. Do not attribute failure to numerical transfer where the same conventional backbone cannot solve the goal.
