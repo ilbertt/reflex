@@ -1,0 +1,5 @@
+# Division of work
+
+The lead owns infrastructure, benchmark boundaries, preregistration, corpus, GPU controls, integration, scoring and reproduction. Pi 1.10.0 advertised kimi-coding/k3.1-pro and xai/grok-4.7 with thinking controls. Kimi returned invalid on its single check. No further attempts. Grok authenticated. The medium-effort search session received only the numerical interface, no tools or secrets. Its first response stopped at an intention to inspect. The same session received the explicit inline delivery request.
+
+Temporary worktrees start from the verified v19 tag. The independent seal steward writes the reference, witness trajectories, task partition, calibration and live panel. The regions worker implements numerical edit contracts and checked lowering. The guest worker owns the freestanding paired search and persistence. These redistributed packages use Codex. The search worker uses Pi. Each hands off edits and test instructions. Compute remains centralized on Boat and RunPod. No worker may provision, publish, or choose checkpoints using hidden outcomes.
