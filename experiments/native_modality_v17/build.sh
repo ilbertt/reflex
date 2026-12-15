@@ -29,4 +29,5 @@ if [[ ${3:-} == graph18 ]]; then builder=experiments.native_modality_v18.build; 
 if [[ ${3:-} == graph19 ]]; then builder=experiments.native_modality_v19.build; fi
 if [[ ${3:-} == graph20 ]]; then builder=experiments.native_modality_v20.guest.build; fi
 if [[ ${3:-} == graph21 ]]; then builder=experiments.native_modality_v21.guest.build; fi
+if [[ ${3:-} == graph22 ]]; then builder=experiments.native_modality_v22.guest.build; fi
 "$py" -m "$builder" --out-dir "$out" "${args[@]}"
