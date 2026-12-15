@@ -1,0 +1,5 @@
+# Aligned causal checks
+
+The verifier replays the raw G18 output and the full checked witness. Each intervention replaces a particular kind of field at matching positions in a normalized prediction. It preserves length errors and missing stops. The topology intervention includes declarations, parameters and terminators. Control repairs target labels and callee references. Producer repairs target V, S and R inputs. Edge repairs replace outgoing argument rows. The separate live forced-plan experiments use model-generated prefixes.
+
+A failing splice consists of the first k predicted rows followed by all remaining witness rows. The earliest failing k is a diagnostic prefix length. Hybrid programs can become invalid even when the complete prediction is valid. This is neither proof of a minimal error nor a ranking signal. A short tape also undergoes a separate truncation check. Aligned free counts are separate from teacher forcing. Overlap indices use the canonical dependency and control keys plus normalized wording and family. No corrected candidate contributes to the direct score.
