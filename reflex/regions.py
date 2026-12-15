@@ -158,3 +158,121 @@ def edit(v, commands):
         out[field] = value
     build(out)
     return out
+
+
+def _payload(words):
+    _check(len(words) % 6 == 0, "region width")
+    return [words[j:j+6] for j in range(0, len(words), 6)]
+
+
+def _definitions(prefix):
+    kinds = {}
+    for op, a, b, c, *_ in prefix:
+        if _ROLES[op].startswith("D"):
+            kinds[a] = (1 if op == 1 else kinds[b] if op == 11 else c if op == 16
+                        else b if op == 24 else 0)
+    return kinds
+
+
+def _split(rows, i, label):
+    """Split before i. Thread live pointers as ordered block arguments."""
+    _checked(rows)
+    _check(0 < i < len(rows) and rows[i][0] not in (22, 23, 24)
+           and rows[i-1][0] != 25 and 1 <= label < 32, "split position")
+    start = max(j for j in range(i) if rows[j][0] == 23)
+    kinds = _definitions(rows[start+1:i])
+    live = []
+    for row in rows[i:]:
+        if row[0] in (22, 23):
+            break
+        for role, value in zip(_ROLES[row[0]], row[1:]):
+            if role in "VSR" and value in kinds and value not in live:
+                live.append(value)
+    rows[i:i] = [*(_row(25, 0, value) for value in live),
+                 _row(14, label), _row(23, label),
+                 *(_row(24, value, kinds[value]) for value in live)]
+
+
+def _combine(rows, jump):
+    """Inline a locally adjacent unconditional successor, renaming collisions."""
+    _checked(rows)
+    _check(0 <= jump < len(rows)-1 and rows[jump][0] == 14
+           and rows[jump+1][:2] == [23, rows[jump][1]], "combine position")
+    start = max(j for j in range(jump) if rows[j][0] == 23)
+    cut = jump
+    while rows[cut-1][0] == 25:
+        cut -= 1
+    args = [r[2] for r in rows[cut:jump]]
+    source = _definitions(rows[start+1:cut])
+    first = jump + 2 + len(args)
+    bindings = dict(zip([r[1] for r in rows[jump+2:first]], args, strict=True))
+    for row in rows[first:]:
+        if row[0] in (22, 23):
+            break
+        roles = _ROLES[row[0]]
+        for j, role in enumerate(roles, 1):
+            if role in "VSR":
+                row[j] = bindings[row[j]]
+        if roles.startswith("D"):
+            old = row[1]
+            new = old if old not in source else next((i for i in range(32) if i not in source), None)
+            _check(new is not None, "combined block handle pressure")
+            row[1] = bindings[old] = new
+            source[new] = None
+    del rows[cut:first]
+    # The final reachability and edge checks reject dangling predecessors.
+
+
+def transaction(actions, commands, *, verify=None, checkpoint=None):
+    """Prepare a fresh, checked graph. The caller owns publication and storage.
+
+    Numerical formats are specified in experiments/native_modality_v20/REGIONS.md.
+    The optional trusted verifier receives isolated copies of graph and lowering.
+    Interruptions and rejection leave the caller's graph and its generations intact.
+    """
+    def stage(name):
+        if checkpoint is not None:
+            checkpoint(name)
+
+    rows = _copy(actions)
+    if rows:
+        _checked(rows)
+    _check(isinstance(commands, (list, tuple)) and len(commands) <= LIMIT, "edit budget")
+    stage("construct")
+    for record in commands:
+        _check(isinstance(record, (list, tuple)) and 2 <= len(record) <= 3+LIMIT*6, "edit size")
+        op, i, *words = _words(record, len(record))
+        if op == 29:
+            _check(len(words) == 2 and 0 <= i < len(rows)
+                   and 1 <= rows[i][0] < len(_ROLES)
+                   and 1 <= words[0] <= len(_ROLES[rows[i][0]]), "rebind")
+            rows[i][words[0]] = words[1]
+            stage("rebind")
+        elif op == 30:
+            _check(words and 0 <= i <= len(rows) and 0 <= words[0] <= len(rows)-i, "splice")
+            rows[i:i+words[0]] = _payload(words[1:])
+            stage("replace")
+        elif op == 31 and len(words) == 1:
+            _split(rows, i, words[0])
+            stage("split")
+        elif op == 32 and not words:
+            _combine(rows, i)
+            stage("combine")
+        elif op == 33:
+            entries = [j for j, row in enumerate(rows) if row[:2] == [22, i]]
+            _check(len(entries) == 1, "function identity")
+            start = entries[0] + 1
+            end = next((j for j in range(start, len(rows)) if rows[j][0] == 22), len(rows))
+            body = _payload(words)
+            _check(all(row[0] != 22 for row in body), "nested function")
+            rows[start:end] = body
+            stage("function")
+        else:
+            raise ValueError("unknown structural edit")
+        _check(len(rows) <= LIMIT, "region capacity")
+    _checked(rows)
+    stage("lower")
+    if verify is not None:
+        _check(verify(_copy(rows), inspect_graph(rows)["rows"]) is True, "verification failed")
+    stage("verify")
+    return rows
