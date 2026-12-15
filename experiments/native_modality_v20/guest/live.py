@@ -1,5 +1,4 @@
 """Boat. Disconnected paired attempts, then a separate offline verification pass."""
-import hashlib
 import json
 import mmap
 from pathlib import Path
