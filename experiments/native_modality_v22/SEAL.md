@@ -33,6 +33,6 @@ The numerical witnesses use a restricted source compiler, with a steward-only ex
 
 * Do not copy the panel or language authoring files, checks, manifests, exclusions, witness code, hidden inputs, private labels or guest materials into a training worker.
 * The steward uses private records to compute exclusions and verify controlled exposure. Publish cryptographic commitments before fitting. Hashes alone do not enforce access separation.
-* Export only the needed ID and wording to direct inference. Six public examples are available separately for post-generation feedback. Every host and development task has 96 additional hidden cases. Guest tasks have three public checks, six challenges and 96 withheld cases. The 8,880 case count counts each input once, irrespective of paired prompts, layout repeats and instrumentation.
+* Export only the needed ID and wording to direct inference. Six public examples are available separately for post-generation feedback. Every host and development task has 96 additional hidden cases. Guest tasks have three public checks, six challenges and 96 withheld cases. The 9,000 case count counts each input once, irrespective of paired prompts, layout repeats and instrumentation.
 * Keep correct source, typed semantics, abstract plan and correct binding interventions strictly separate from the sealed direct condition. Access privileged diagnostic information only after direct outputs have been locked.
 * A release makes this panel retrospective. New blind trials require new independent tasks.
