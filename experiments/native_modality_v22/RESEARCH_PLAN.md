@@ -36,3 +36,9 @@ The guest receives eight frozen fresh requests. One directly trained resident pr
 5. Deployment requires at least four of eight, no incorrect persistent installations and successful cold reuse without inference. A panel with no installations cannot establish safety or reuse.
 
 A negative result is reportable. The next experiment follows the earliest measured loss. Do not attribute failure to numerical transfer where the same conventional backbone cannot solve the goal.
+
+## Schedule amendment after development only
+
+Both 0.5B and 1.5B text controls scored 0/16 in the pilot. The predefined tie chooses 1.5B. The larger model remains a capability diagnostic. The four 128-step representation pilots each consumed 2,000 distinct training programs in 14.4 to 15.0 seconds with 16 examples per update. None lowered on development. The secondary criteria therefore choose R2 for fewer supervised identifier fields and semantic initialization on the remaining tie. These are tie breaks, not evidence of superiority.
+
+The [frozen schedule](results/plan.json) fixes 512 updates at batch 32 for the direct and adapted comparisons. Task order cycles through seeded permutations. Up to 16,384 draws permit complete coverage of the 16k condition. The frozen v21 baseline uses its original batch 24 and decoder-specific optimizer. The 4k dispersed R2 direct model at seed 22 is primary. Hold direct, random and progressive seeds at 22, 32 and 42. One-seed sensitivity checks include R1, random operation initialization, extra wording, 16k tasks, concentration, complementary exposure, mixed training and text-only supervision. Translation and behavioral relation training are separate diagnostic arms. Only W2 contributes to the headline and paired pretraining criteria. Use the matched stock 1.5B conventional comparison for transfer and adapted conventional performance for retention of language ability.

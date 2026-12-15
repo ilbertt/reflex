@@ -1,0 +1,215 @@
+[
+  {
+    "rep": "R2",
+    "semantic": true,
+    "steps": 512,
+    "batch": 32,
+    "size": 4000,
+    "model": "medium",
+    "name": "direct22",
+    "seed": 22
+  },
+  {
+    "rep": "R2",
+    "semantic": true,
+    "steps": 512,
+    "batch": 32,
+    "size": 4000,
+    "model": "medium",
+    "name": "direct32",
+    "seed": 32
+  },
+  {
+    "rep": "R2",
+    "semantic": true,
+    "steps": 512,
+    "batch": 32,
+    "size": 4000,
+    "model": "medium",
+    "name": "direct42",
+    "seed": 42
+  },
+  {
+    "rep": "R2",
+    "semantic": true,
+    "steps": 512,
+    "batch": 32,
+    "size": 4000,
+    "model": "medium",
+    "name": "progressive22",
+    "seed": 22,
+    "mode": "progressive"
+  },
+  {
+    "rep": "R2",
+    "semantic": true,
+    "steps": 512,
+    "batch": 32,
+    "size": 4000,
+    "model": "medium",
+    "name": "progressive32",
+    "seed": 32,
+    "mode": "progressive"
+  },
+  {
+    "rep": "R2",
+    "semantic": true,
+    "steps": 512,
+    "batch": 32,
+    "size": 4000,
+    "model": "medium",
+    "name": "progressive42",
+    "seed": 42,
+    "mode": "progressive"
+  },
+  {
+    "rep": "R2",
+    "semantic": true,
+    "steps": 512,
+    "batch": 32,
+    "size": 4000,
+    "model": "medium",
+    "name": "mixed",
+    "mode": "mixed"
+  },
+  {
+    "rep": "R2",
+    "semantic": true,
+    "steps": 512,
+    "batch": 32,
+    "size": 4000,
+    "model": "medium",
+    "name": "text",
+    "mode": "text"
+  },
+  {
+    "rep": "R2",
+    "semantic": true,
+    "steps": 512,
+    "batch": 32,
+    "size": 4000,
+    "model": "medium",
+    "name": "translate",
+    "mode": "translate"
+  },
+  {
+    "rep": "R2",
+    "semantic": true,
+    "steps": 512,
+    "batch": 32,
+    "size": 4000,
+    "model": "medium",
+    "name": "spec",
+    "mode": "spec"
+  },
+  {
+    "rep": "R1",
+    "semantic": true,
+    "steps": 512,
+    "batch": 32,
+    "size": 4000,
+    "model": "medium",
+    "name": "opposite"
+  },
+  {
+    "rep": "R2",
+    "semantic": false,
+    "steps": 512,
+    "batch": 32,
+    "size": 4000,
+    "model": "medium",
+    "name": "init"
+  },
+  {
+    "rep": "R2",
+    "semantic": true,
+    "steps": 512,
+    "batch": 32,
+    "size": 4000,
+    "model": "medium",
+    "name": "left",
+    "split": "left"
+  },
+  {
+    "rep": "R2",
+    "semantic": true,
+    "steps": 512,
+    "batch": 32,
+    "size": 4000,
+    "model": "medium",
+    "name": "right",
+    "split": "right"
+  },
+  {
+    "rep": "R2",
+    "semantic": true,
+    "steps": 512,
+    "batch": 32,
+    "size": 4000,
+    "model": "medium",
+    "name": "narrow",
+    "split": "narrow"
+  },
+  {
+    "rep": "R2",
+    "semantic": true,
+    "steps": 512,
+    "batch": 32,
+    "size": 4000,
+    "model": "medium",
+    "name": "language",
+    "wordings": 4
+  },
+  {
+    "rep": "R2",
+    "semantic": true,
+    "steps": 512,
+    "batch": 32,
+    "size": 16000,
+    "model": "medium",
+    "name": "sixteen"
+  },
+  {
+    "rep": "R2",
+    "semantic": true,
+    "steps": 512,
+    "batch": 32,
+    "size": 4000,
+    "model": "medium",
+    "name": "frozen",
+    "stage": "frozen"
+  },
+  {
+    "rep": "R2",
+    "semantic": true,
+    "steps": 512,
+    "batch": 32,
+    "size": 4000,
+    "model": "medium",
+    "name": "random22",
+    "seed": 22,
+    "random": true
+  },
+  {
+    "rep": "R2",
+    "semantic": true,
+    "steps": 512,
+    "batch": 32,
+    "size": 4000,
+    "model": "medium",
+    "name": "random32",
+    "seed": 32,
+    "random": true
+  },
+  {
+    "rep": "R2",
+    "semantic": true,
+    "steps": 512,
+    "batch": 32,
+    "size": 4000,
+    "model": "medium",
+    "name": "random42",
+    "seed": 42,
+    "random": true
+  }
+]

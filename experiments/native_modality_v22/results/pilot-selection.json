@@ -1,0 +1,53 @@
+{
+  "choice": "medium",
+  "results": {
+    "test-medium": {
+      "loss": [
+        32,
+        "direct",
+        2.0167083740234375,
+        0.5736133456230164
+      ],
+      "peak": 4034643456,
+      "rep": "R2",
+      "score": [
+        0,
+        0
+      ],
+      "seconds": 3.9692315901629627,
+      "seen": 512,
+      "semantic": false,
+      "steps": 32
+    },
+    "test-small": {
+      "loss": [
+        32,
+        "direct",
+        1.9652146100997925,
+        0.6422829627990723
+      ],
+      "peak": 1537950208,
+      "rep": "R2",
+      "score": [
+        0,
+        0
+      ],
+      "seconds": 2.580234844237566,
+      "seen": 512,
+      "semantic": false,
+      "steps": 32
+    },
+    "tmedium": {
+      "score": [
+        0,
+        15
+      ]
+    },
+    "tsmall": {
+      "score": [
+        0,
+        13
+      ]
+    }
+  }
+}
