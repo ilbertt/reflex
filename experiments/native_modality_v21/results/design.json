@@ -1,0 +1,349 @@
+{
+  "development": {
+    "branch_count": {
+      "0": 12,
+      "1": 54,
+      "2": 129,
+      "3": 54,
+      "4": 7
+    },
+    "calls": 96,
+    "count": 256,
+    "depth": {
+      "0": 73,
+      "1": 165,
+      "2": 18
+    },
+    "distinct": {
+      "behavior": 256,
+      "coarse": 256,
+      "dependency": 256,
+      "exact": 256,
+      "flow": 66
+    },
+    "executions": 4096,
+    "families": {
+      "cascade": 24,
+      "conditional": 20,
+      "coupled": 33,
+      "endpoints": 13,
+      "first": 32,
+      "fold": 22,
+      "prefix": 17,
+      "scalar": 16,
+      "selective": 34,
+      "triangular": 18,
+      "two_pass": 27
+    },
+    "lowered_max": 50,
+    "near_duplicate_fraction": 0.0,
+    "operations": {
+      "1": 607,
+      "2": 429,
+      "3": 271,
+      "4": 197,
+      "5": 1020,
+      "6": 566,
+      "7": 449,
+      "8": 216,
+      "9": 384,
+      "10": 118,
+      "12": 146,
+      "13": 568,
+      "14": 525,
+      "15": 502,
+      "18": 310,
+      "22": 380,
+      "23": 1595,
+      "24": 2270,
+      "25": 2567
+    },
+    "passes": {
+      "0": 73,
+      "1": 156,
+      "2": 27
+    },
+    "rows_max": 92,
+    "rows_mean": 51.25,
+    "stateful": 137,
+    "steps": 208501
+  },
+  "narrow1000": {
+    "branch_count": {
+      "0": 42,
+      "1": 255,
+      "2": 512,
+      "3": 181,
+      "4": 10
+    },
+    "calls": 201,
+    "count": 1000,
+    "depth": {
+      "0": 238,
+      "1": 687,
+      "2": 75
+    },
+    "distinct": {
+      "behavior": 990,
+      "coarse": 939,
+      "dependency": 987,
+      "exact": 1000,
+      "flow": 22
+    },
+    "executions": 16000,
+    "families": {
+      "cascade": 79,
+      "conditional": 58,
+      "coupled": 144,
+      "endpoints": 50,
+      "first": 134,
+      "fold": 125,
+      "prefix": 73,
+      "scalar": 51,
+      "selective": 119,
+      "triangular": 75,
+      "two_pass": 92
+    },
+    "lowered_max": 49,
+    "near_duplicate_fraction": 0.061000000000000054,
+    "operations": {
+      "1": 2440,
+      "2": 1693,
+      "3": 1022,
+      "4": 706,
+      "5": 3875,
+      "6": 2361,
+      "7": 1562,
+      "8": 800,
+      "9": 1503,
+      "10": 359,
+      "12": 359,
+      "13": 1870,
+      "14": 2128,
+      "15": 1862,
+      "18": 1239,
+      "22": 1280,
+      "23": 5860,
+      "24": 8728,
+      "25": 10216
+    },
+    "passes": {
+      "0": 238,
+      "1": 670,
+      "2": 92
+    },
+    "rows_max": 96,
+    "rows_mean": 49.863,
+    "stateful": 511,
+    "steps": 812632
+  },
+  "narrow4000": {
+    "branch_count": {
+      "0": 181,
+      "1": 1100,
+      "2": 1957,
+      "3": 725,
+      "4": 37
+    },
+    "calls": 719,
+    "count": 4000,
+    "depth": {
+      "0": 977,
+      "1": 2753,
+      "2": 270
+    },
+    "distinct": {
+      "behavior": 3870,
+      "coarse": 3482,
+      "dependency": 3880,
+      "exact": 4000,
+      "flow": 25
+    },
+    "executions": 64000,
+    "families": {
+      "cascade": 263,
+      "conditional": 280,
+      "coupled": 567,
+      "endpoints": 211,
+      "first": 505,
+      "fold": 483,
+      "prefix": 252,
+      "scalar": 223,
+      "selective": 553,
+      "triangular": 270,
+      "two_pass": 393
+    },
+    "lowered_max": 50,
+    "near_duplicate_fraction": 0.12949999999999995,
+    "operations": {
+      "1": 9683,
+      "2": 6740,
+      "3": 4081,
+      "4": 2847,
+      "5": 15391,
+      "6": 9462,
+      "7": 6204,
+      "8": 3148,
+      "9": 5938,
+      "10": 1399,
+      "12": 1248,
+      "13": 7213,
+      "14": 8543,
+      "15": 7337,
+      "18": 4958,
+      "22": 4985,
+      "23": 23093,
+      "24": 34728,
+      "25": 40935
+    },
+    "passes": {
+      "0": 977,
+      "1": 2630,
+      "2": 393
+    },
+    "rows_max": 96,
+    "rows_mean": 49.48325,
+    "stateful": 2066,
+    "steps": 3222895
+  },
+  "wide1000": {
+    "branch_count": {
+      "0": 45,
+      "1": 220,
+      "2": 500,
+      "3": 204,
+      "4": 29,
+      "5": 2
+    },
+    "calls": 725,
+    "count": 1000,
+    "depth": {
+      "0": 238,
+      "1": 687,
+      "2": 75
+    },
+    "distinct": {
+      "behavior": 977,
+      "coarse": 971,
+      "dependency": 991,
+      "exact": 1000,
+      "flow": 272
+    },
+    "executions": 16000,
+    "families": {
+      "cascade": 79,
+      "conditional": 58,
+      "coupled": 144,
+      "endpoints": 50,
+      "first": 134,
+      "fold": 125,
+      "prefix": 73,
+      "scalar": 51,
+      "selective": 119,
+      "triangular": 75,
+      "two_pass": 92
+    },
+    "lowered_max": 53,
+    "near_duplicate_fraction": 0.029000000000000026,
+    "operations": {
+      "1": 2284,
+      "2": 1578,
+      "3": 860,
+      "4": 671,
+      "5": 3903,
+      "6": 2147,
+      "7": 1474,
+      "8": 1077,
+      "9": 1473,
+      "10": 485,
+      "12": 1255,
+      "13": 2626,
+      "14": 2076,
+      "15": 1958,
+      "18": 1181,
+      "22": 1888,
+      "23": 6660,
+      "24": 9300,
+      "25": 10014
+    },
+    "passes": {
+      "0": 238,
+      "1": 670,
+      "2": 92
+    },
+    "rows_max": 96,
+    "rows_mean": 52.91,
+    "stateful": 481,
+    "steps": 855416
+  },
+  "wide4000": {
+    "branch_count": {
+      "0": 191,
+      "1": 978,
+      "2": 1885,
+      "3": 837,
+      "4": 105,
+      "5": 4
+    },
+    "calls": 2405,
+    "count": 4000,
+    "depth": {
+      "0": 977,
+      "1": 2753,
+      "2": 270
+    },
+    "distinct": {
+      "behavior": 3834,
+      "coarse": 3750,
+      "dependency": 3932,
+      "exact": 4000,
+      "flow": 312
+    },
+    "executions": 64000,
+    "families": {
+      "cascade": 263,
+      "conditional": 280,
+      "coupled": 567,
+      "endpoints": 211,
+      "first": 505,
+      "fold": 483,
+      "prefix": 252,
+      "scalar": 223,
+      "selective": 553,
+      "triangular": 270,
+      "two_pass": 393
+    },
+    "lowered_max": 54,
+    "near_duplicate_fraction": 0.0625,
+    "operations": {
+      "1": 9285,
+      "2": 6521,
+      "3": 3755,
+      "4": 2629,
+      "5": 15456,
+      "6": 8936,
+      "7": 5960,
+      "8": 4185,
+      "9": 5777,
+      "10": 1922,
+      "12": 3764,
+      "13": 9690,
+      "14": 8381,
+      "15": 7699,
+      "18": 4744,
+      "22": 6938,
+      "23": 25770,
+      "24": 36635,
+      "25": 40342
+    },
+    "passes": {
+      "0": 977,
+      "1": 2630,
+      "2": 393
+    },
+    "rows_max": 96,
+    "rows_mean": 52.09725,
+    "stateful": 1890,
+    "steps": 3368783
+  }
+}

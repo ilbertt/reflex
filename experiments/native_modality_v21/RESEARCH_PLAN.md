@@ -31,3 +31,9 @@ Freeze the guest weights, request panel, policy and budgets before the first boo
 ## Reproduction
 
 Use Boat for independent replay and system work, the official RunPod connector for GPU jobs. Keep physical hardware untouched. Verify on a fresh anonymous checkout. Compare archive hashes and timing-independent decisions, rebuild boot media, rerun guest generation, retention, protection, concurrency, rollback and failure recovery. Distinguish host rescoring, fresh inference, repeated training and cross-device verification. Tag only the verified source. Publish corrections with distinct tags.
+
+## Frozen inputs before fitting
+
+The independent [panel manifest](results/manifest.json) has SHA-256 434d5d35654dd0c45ccdcb3cfcc52c8ca4069e49c02fc28bafdf079d6670c8af. See [training hashes](results/bank.sha), [growth](results/growth.json) and [cell profiles](results/design.json). The first 20,000 accepted programs supply 256 behavior-separated development records and the matched 1,000 and 4,000 program subsets. At 1,000 items the low and high arms have 22 and 272 flow shapes. At 4,000 they have 25 and 312. The 100,000 scale measures verified experience production. The training claims cover only fitted subsets.
+
+Primary backbone Qwen2.5-Coder-0.5B-Instruct at ea3f2471cf1b1f0db85067f1ef93848e38e88c25. Also benchmark 1.5B at 2e1fd397ee46e1388853d2af2c993145b0f1098a and 7B text at c03e6d358207e414f1eca0bb1891e29f1db0e242. The v20 ranker uses its original generic Qwen2.5-0.5B. Run the four-example training pilot for 160 updates, compare the three objectives over 600 steps, use 800 updates at batch 24 and last checkpoint for all primary trials. Correction uses 400 updates from the selected checkpoint. No pretrained backbone updates. The deployment uses its own fixed student, with no reference fallback.
