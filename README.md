@@ -2,7 +2,7 @@
 
 Reflex is an experimental neural computing environment for x86-64 emulation. A person describes a computation. A model in the guest emits numerical instructions, the runtime checks them, and the user confirms an example before installation. Saved programs can process new records after a reboot without running the model again.
 
-**Develop on `main`.** [v19 findings](experiments/native_modality_v19/REPORT.md) · [Evidence and boot media](https://github.com/ilbertt/reflex/releases/tag/native-modality-v19-evidence) · [Recorded control](https://github.com/ilbertt/reflex/releases/download/native-modality-v19-evidence/size.mp4) · [Historical tags](docs/milestones.md) · [Roadmap](PRODUCT_ROADMAP.md)
+**Develop on `main`.** [v20 findings](experiments/native_modality_v20/REPORT.md) · [Evidence and boot media](https://github.com/ilbertt/reflex/releases/tag/native-modality-v20-evidence) · [Recorded discovery](https://github.com/ilbertt/reflex/releases/download/native-modality-v20-evidence/neural-2.mp4) · [Historical tags](docs/milestones.md) · [Roadmap](PRODUCT_ROADMAP.md)
 
 ![A restored editable worker reports nine records after new input](experiments/native_modality_v19/results/restored.png)
 
@@ -14,11 +14,11 @@ Use Python 3.11+, curl and graphical QEMU x86-64 on an emulation host. Give the 
 git clone --branch main https://github.com/ilbertt/reflex.git
 cd reflex
 git config core.hooksPath .githooks
-python3 -m experiments.native_modality_v19.assets restore .runs/v19
-python3 -m reflex.workspace .runs/v19/reflex-v19.elf .runs/v19/mine.raw --new
+python3 -m experiments.native_modality_v20.guest.assets restore .runs/v20
+python3 -m reflex.workspace .runs/v20/reflex-v20.elf .runs/v20/mine.raw --new
 ```
 
-[Try the editable worker](experiments/native_modality_v19/README.md). The guest constructs a graph with `/new19`, stages a change with `/change19` and inspects a saved graph with `/object 0`. Use `/persist` to commit and omit `--new` to restart. The guest runs disconnected.
+[Try a guarded loop](experiments/native_modality_v20/README.md) with `/seek20` or [try the earlier editable worker](experiments/native_modality_v19/README.md). The guest constructs a graph with `/new19`, stages a change with `/change19` and inspects a saved graph with `/object 0`. Use `/persist` to commit and omit `--new` to restart. The guest runs disconnected.
 
 ## How it works
 
@@ -31,10 +31,11 @@ python3 -m reflex.workspace .runs/v19/reflex-v19.elf .runs/v19/mine.raw --new
 | [Guest decoder](experiments/native_modality_v17/guest/README.md) | A compact, independently trained model emits R16 rows and a stop signal directly from a human request. |
 | [Pretrained transfer research](experiments/native_modality_v17/train/README.md) | Separate host experiments compare numerical decoders, transformer adaptation, distillation and offline textual diagnostics. |
 | [Symbolic programming](experiments/native_modality_v18/GRAPH.md) | Typed values, block parameters, callable functions, graph edits and checked lowering. The [resident subset](experiments/native_modality_v19/guest/README.md) supports calls, scoped producer pointers and editable graph persistence. |
+| [Structural search](reflex/regions.py) | Numerical region transactions, typed loop dependencies, guards, state and calls. The [resident search](experiments/native_modality_v20/guest/README.md) uses three public examples. |
 
 ## What remains unreliable
 
-* **Unfamiliar programs.** The preselected model solved 0/16 requests with unfamiliar control flow. None of six fresh guest requests passed. The working example uses training prompts. Three checks cannot prove a program correct.
+* **Unfamiliar programs.** The host solved 7/12 unfamiliar tasks against 8/12 for model-free search. The guest solved 3/6 and committed one wrong prerequisite. Three checks cannot prove a program correct.
 * **Persistence.** The third slot protects retained generations across the tested failures. The spontaneous v17 I/O trigger is unknown. Keep independent backups. Do not mount upgraded data for writing with older guests.
 * **Hardware.** Earlier synthetic controllers failed on two new protocols. Boot, protection, input and disk drivers remain trusted. Physical deployment is deferred.
 

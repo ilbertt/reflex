@@ -1,11 +1,11 @@
-# Reflex after v19
+# Reflex after v20
 
-## Next test · can an execution-guided search build new control flow?
+## Which public probes distinguish incorrect programs?
 
-The [v19 evidence](experiments/native_modality_v19/REPORT.md) narrows the problem. The combined model improved teacher-forced operand binding, yet all 56 valid candidates on unfamiliar control-flow requests reused a training shape. Free generation, learned repairs, deterministic edits and both text controls scored zero on those 16 requests. The training corpus had 180 dependency graphs but just five control-flow shapes.
+[Structural discovery](experiments/native_modality_v20/REPORT.md) found unfamiliar executable graphs, including a guarded loop in the guest. The guided host solved 7/12 B tasks against 8/12 for deterministic feedback. The guest accepted twice the number of positive elements as a substitute for list length on three examples.
 
-1. **Measure reachability first.** Give the same typed block and region edits to bounded model-free and neural search. Demonstrate that the edit space can construct the targets from incomplete programs without oracle subgraphs. Include entirely withheld nesting, join and state-update families.
-2. **Learn to choose whole regions.** Use observed transitions, counterexamples and multiple equivalent implementations. Train on real failures that require a missing branch, block or dependency. Compare with scratch and retrieval under the same time and execution limits. Report abstentions and wrong installations.
-3. **Keep the product gate independent.** Require six fresh requests, successful graph modification after reboot and correct new inputs with inference off. Preserve all v18.1 and v19 checkpoint, isolation, arithmetic and compatibility tests.
+1. Compare the same typed candidate space under fixed examples, model-free disagreement probes and learned probe selection. Keep the answer budget equal. Measure wrong installations, abstentions, time to first correct and errors after reboot.
+2. Repeat the controlled diversity comparison with independently worded development tasks and more seeds. Check if the advantage survives unfamiliar phrasing. Compare replacement from real failures with regeneration and deterministic search.
+3. Require a live correct multi-block change, verified persistence and no incorrect installation before broadening deployment. Retain the checked arithmetic, storage, protection and concurrency gates.
 
-Keep autonomous device control secondary until it handles an unseen protocol transition. Continue in emulation and leave physical hardware and Omarchy untouched. [Historical milestones](docs/milestones.md) remain reproducible from their original tags.
+Continue in emulation. Defer device expansion and physical deployment. [Earlier milestones](docs/milestones.md) retain their original evidence.

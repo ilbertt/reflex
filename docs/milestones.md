@@ -1,5 +1,7 @@
 # Reflex milestone archive
 
+[v20 structural discovery](https://github.com/ilbertt/reflex/releases/tag/native-modality-v20-evidence) preserves the paired guest recordings, host search traces and failure corpus. Use `native-modality-v20-evidence` with the [replay guide](../experiments/native_modality_v20/README.md) and [report](../experiments/native_modality_v20/REPORT.md).
+
 [v19 execution-grounded programming](https://github.com/ilbertt/reflex/releases/tag/native-modality-v19-evidence) preserves the numerical policies, correction experiments and editable guest. Use `native-modality-v19-evidence` with the [replay guide](../experiments/native_modality_v19/README.md). The [report](../experiments/native_modality_v19/REPORT.md) distinguishes research completion from the failed guest gate.
 
 [v18 symbolic native programming](https://github.com/ilbertt/reflex/releases/tag/native-modality-v18.1-evidence) is the first milestone developed directly on main. The [first v18 replay](https://github.com/ilbertt/reflex/releases/tag/native-modality-v18-evidence) hit a flush polling limit. The v18.1 revision preserves that tag. Its [replay guide](../experiments/native_modality_v18/README.md) uses the immutable tag `native-modality-v18.1-evidence`.
