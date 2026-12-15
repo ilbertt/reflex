@@ -4,7 +4,16 @@ An independent author received the typed schema and the repository instructions.
 The author had no access to existing examples, prompts, implementations or test
 panels during drafting. These descriptions are synthetic, template-based English.
 Shared mathematical structure and vocabulary are expected even across different
-identifiers. This procedure alone cannot eidentifiers. This procedure alone cannot eidentifiers. This procedure alone cannot eidentifiers. This procedure alone cannot eidentifiers. This procedure alone cannot eidentifiers. This procedure alone cannot eidentifiers. This procedure alone cannot eidentifiers. This procedure alone cannot eidentifiers. This procedure alone cannot eidentifiers. This procedure alone cannot eidentifiers. This procedure alone cannot eidentifiers. This procedure alone cannot eidentifiers. This procedure alone cannot eidentifiers. This procedure alone d reduction, indices still refer to the original list. The
+identifiers. This procedure alone cannot establish generalization to human requests.
+
+`phrase(spec, conversational=False)` expects a well-formed specification. It uses
+the SHA-256 digest of the identifier to select consistent terms. The identifier
+itself stays out of the request. Conversational mode adds a short fictional
+background sentence and may change the request verb. Neither mode reads data,
+evaluates arithmetic, simplifies expressions or selects an answer branch.
+
+The wording keeps nested operations in parentheses because intermediate overflow
+matters. For a filtered reduction, indices still refer to the original list. The
 accumulator begins at the supplied initial value and updates in list order. The
 final choice applies after the whole list, even if nothing matched. The state
 instruction applies to either outcome.
