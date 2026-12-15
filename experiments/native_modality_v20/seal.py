@@ -269,7 +269,110 @@ def seal(folder):
     print(bytes_of(manifest).decode())
 
 
+def check_holdouts(rows, exclusions):
+    """Prove disjointness against the actual sampled corpus and development split."""
+    from .corpus import design, topology
+    trained = set()
+    for part in design(exclusions):
+        trained.update(topology(build(v)) for v in part)
+    reserved_targets = [r for r in rows if r["cohort"] in "BCDE"]
+    held = {topology(build(r["v"])) for r in reserved_targets}
+    if not held.isdisjoint(trained):
+        raise ValueError("held-out control topology leakage")
+    return dict(train_dev_shapes=len(trained), reserved_shapes=len(held),
+                reserved_tasks=len(reserved_targets))
+
+
+def local_graphs(v):
+    """Enumerate G18 operator and single-source substitutions in known signatures."""
+    from reflex.graph import inspect_graph
+    rows = build(v)
+    # Substitute one instruction using the same result and extant operand slots.
+    # JMP/JZ/RET topology and definitions, labels and immediates are fixed.
+    for i, row in enumerate(rows):
+        if row[0] in (6,7,8,9,10,20,21):
+            for op in (6,7,8,9,10,20,21):
+                if row[0] != op:
+                    yield ["opcode",i,op], [*rows[:i],[op,*row[1:]],*rows[i+1:]]
+    for i,j,choices in inspect_graph(rows)["compatible"]:
+        for x in choices:
+            if x != rows[i][j]:
+                new = list(rows[i])
+                new[j] = x
+                yield ["source",i,j,x], [*rows[:i],new,*rows[i+1:]]
+
+
+def local_audit(v, task, run):
+    from .corpus import topology
+
+    def passes(code, cases):
+        for xs,s,y,t in cases:
+            want = (6,0,s,xs) if y is None else (0,y,t,xs)
+            if run(code,xs,s)[:4] != want:
+                return False
+        return True
+
+    def neighborhood():
+        for i,k in enumerate(ARITIES):
+            for x in range(k):
+                if x != v[i]:
+                    yield ["field",i,x], build(edit(v,[[i,x]]))
+        yield from local_graphs(v)
+
+    source = build(v)
+    code = lower(source)
+    public = passes(code,task["public"])
+    wrong = not public or not passes(code,task["hidden"])
+    changed = topology(source) != topology(build(task["v"]))
+    tested, invalid = Counter(), Counter()
+    wins = []
+    for move, rows in neighborhood():
+        try:
+            code = lower(rows)
+        except ValueError:
+            invalid[move[0]] += 1
+            continue
+        tested[move[0]] += 1
+        if passes(code,task["public"]) and passes(code,task["hidden"]):
+            wins.append(move)
+    assert tested["field"] == sum(ARITIES)-len(v)
+    return dict(public=public, wrong=wrong, different_topology=changed, tested=tested,
+                invalid=invalid, local_wins=wins, strict=not public and changed and not wins)
+
+
+def correction_audit(folder, starts):
+    """Post-selection audit only. No repair or hidden feedback goes to a proposer."""
+    folder = Path(folder)
+    manifest = json.loads((folder/"manifest.json").read_bytes())
+    for name, value in manifest["sha256"].items():
+        if hashlib.sha256((folder/name).read_bytes()).hexdigest() != value:
+            raise ValueError("seal mismatch")
+    rows = json.loads((folder/"private.json").read_bytes())
+    initial = json.loads(Path(starts).read_bytes())
+    assert set(initial) == {r["id"] for r in rows}
+    answers = {}
+    with tempfile.TemporaryDirectory() as work:
+        run, traced, _ = engines(Path(work))
+        for r in rows:
+            if r["cohort"] == "E":
+                v = initial[r["id"]]
+                proof = verify(r,run,traced,v)
+                proof["audit"] = local_audit(v,r,run)
+                answers[r["id"]] = proof
+    record = dict(starts_sha256=hashlib.sha256(Path(starts).read_bytes()).hexdigest(),
+                  holdout=check_holdouts(rows, json.loads((folder/"blocked.json").read_bytes())),
+                  witnesses=answers)
+    with (folder/"correction-witnesses.json").open("xb") as f:
+        f.write(bytes_of(record))
+    print(digest(record))
+
+
 if __name__ == "__main__":
     if not __debug__:
         raise RuntimeError("sealing requires assertions")
-    seal(sys.argv[1])
+    if len(sys.argv) == 3:
+        correction_audit(*sys.argv[1:])
+    elif len(sys.argv) == 2:
+        seal(sys.argv[1])
+    else:
+        raise SystemExit("seal DIRECTORY [STARTS_JSON]")
