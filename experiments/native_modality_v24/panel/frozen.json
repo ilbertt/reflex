@@ -1,0 +1,319 @@
+[
+  {
+    "id": "S01",
+    "novel": false,
+    "turns": [
+      {
+        "ask": "Start an orchard packing sheet with one numeric column named Crates.",
+        "clarify": "Make an empty table with Crates as its only column. It takes whole numbers.",
+        "append": [[6], [9], [3]],
+        "expect": {"columns": ["Crates"]}
+      },
+      {
+        "ask": "Show the total of Crates across all the rows once.",
+        "clarify": "Add the entries in Crates from the first row to the last. Leave updating manual for now.",
+        "expect": {"columns": ["Crates"], "result": 18, "event": 0}
+      },
+      {
+        "ask": "Always do that when I add a row.",
+        "clarify": "Recalculate that same total automatically each time another packing record arrives.",
+        "append": [[8]],
+        "expect": {"columns": ["Crates"], "result": 26, "event": 1}
+      }
+    ],
+    "hidden": [
+      {"row": [11], "result": 37},
+      {"row": [-4], "result": 33},
+      {"row": [0], "result": 33},
+      {"row": [125], "result": 158}
+    ]
+  },
+  {
+    "id": "S02",
+    "novel": false,
+    "turns": [
+      {
+        "ask": "I want an incubator log. Give it a number column called Level.",
+        "clarify": "Create a single numeric field, Level.",
+        "append": [[400], [315]],
+        "expect": {"columns": ["Level"]}
+      },
+      {
+        "ask": "Our reference is 347. Subtract that from the newest Level for me once.",
+        "clarify": "For a manual check, start with the last Level and take away 347.",
+        "expect": {"columns": ["Level"], "result": -32, "event": 0}
+      },
+      {
+        "ask": "From now on do the same check whenever I enter a new reading.",
+        "clarify": "Keep the latest reading calculation and have it refresh by itself when a row is added.",
+        "append": [[420]],
+        "expect": {"columns": ["Level"], "result": 73, "event": 1}
+      }
+    ],
+    "hidden": [
+      {"row": [347], "result": 0},
+      {"row": [346], "result": -1},
+      {"row": [541], "result": 194},
+      {"row": [-2], "result": -349}
+    ]
+  },
+  {
+    "id": "S03",
+    "novel": false,
+    "turns": [
+      {
+        "ask": "For bus stops, add two number columns called Boarded and Exited in that order.",
+        "clarify": "Create Boarded first and then Exited. Both are counts.",
+        "append": [[21, 8], [54, 25]],
+        "expect": {"columns": ["Boarded", "Exited"]}
+      },
+      {
+        "ask": "For the latest stop show Boarded minus Exited.",
+        "clarify": "Take Exited away from Boarded in the most recent row.",
+        "expect": {"columns": ["Boarded", "Exited"], "result": 29}
+      },
+      {
+        "ask": "Replace the display with the sum of everyone who boarded at every stop.",
+        "clarify": "Total the Boarded column instead.",
+        "abort": true,
+        "expect": {"columns": ["Boarded", "Exited"], "result": 29}
+      },
+      {
+        "ask": "Actually reverse that original difference. Show Exited minus Boarded at the newest stop.",
+        "clarify": "Keep the same records. The answer should be the last Exited count less the last Boarded count.",
+        "expect": {"columns": ["Boarded", "Exited"], "result": -29}
+      }
+    ],
+    "hidden": [
+      {"row": [50, 70], "result": 20},
+      {"row": [21, 8], "result": -13},
+      {"row": [8, 8], "result": 0},
+      {"row": [0, 5], "result": 5}
+    ]
+  },
+  {
+    "id": "S04",
+    "novel": false,
+    "turns": [
+      {
+        "ask": "Make a print shop log with number fields Jobs, Minutes and Fee, in that order.",
+        "clarify": "Use a table. Jobs comes first, Minutes second and Fee third. Each is numeric.",
+        "append": [[1, 13, 70], [2, 44, 80]],
+        "expect": {"columns": ["Jobs", "Minutes", "Fee"]}
+      },
+      {
+        "ask": "What's the total of this column?",
+        "clarify": "Add all the values in the column I'm pointing to.",
+        "select": [1],
+        "expect": {"columns": ["Jobs", "Minutes", "Fee"], "result": 57}
+      },
+      {
+        "ask": "Make the result bigger so I can read it from across the room.",
+        "clarify": "Enlarge the number on the result display without changing how it is calculated.",
+        "expect": {"columns": ["Jobs", "Minutes", "Fee"], "result": 57, "big": true}
+      }
+    ],
+    "hidden": [
+      {"row": [8, 12, 101], "result": 69},
+      {"row": [13, 17, 101], "result": 86},
+      {"row": [5, 0, 9], "result": 86},
+      {"row": [4, 61, 23], "result": 147}
+    ]
+  },
+  {
+    "id": "S05",
+    "novel": true,
+    "turns": [
+      {
+        "ask": "Create a craft orders table with two numeric columns, Units followed by Rate.",
+        "clarify": "Add Units and Rate, in that order. Both take integers.",
+        "append": [[2, 35], [5, 11]],
+        "expect": {"columns": ["Units", "Rate"]}
+      },
+      {
+        "ask": "The fixed fee is 37 per order. For the last order, multiply Units by Rate and deduct the fee once.",
+        "clarify": "In the latest row, first multiply its two numbers. Subtract 37 from that product.",
+        "expect": {"columns": ["Units", "Rate"], "result": 18}
+      }
+    ],
+    "hidden": [
+      {"row": [1, 37], "result": 0},
+      {"row": [4, 25], "result": 63},
+      {"row": [0, 100], "result": -37},
+      {"row": [3, 9], "result": -10}
+    ]
+  },
+  {
+    "id": "S06",
+    "novel": false,
+    "turns": [
+      {
+        "ask": "Set up a rainwater collection log. I need one numeric column, Litres.",
+        "clarify": "Create just the Litres field, for whole numbers.",
+        "append": [[43], [88]],
+        "expect": {"columns": ["Litres"]}
+      },
+      {
+        "ask": "Show how many Litres we've collected in total.",
+        "clarify": "Add Litres from every row in the log.",
+        "expect": {"columns": ["Litres"], "result": 131}
+      },
+      {
+        "ask": "Make that result red only when the total is above 173.",
+        "clarify": "Keep the total. Show it in red if it exceeds 173 and in normal color otherwise.",
+        "expect": {"columns": ["Litres"], "result": 131, "red": false}
+      }
+    ],
+    "hidden": [
+      {"row": [42], "result": 173, "red": false},
+      {"row": [1], "result": 174, "red": true},
+      {"row": [-22], "result": 152, "red": false},
+      {"row": [300], "result": 452, "red": true}
+    ]
+  },
+  {
+    "id": "S07",
+    "novel": false,
+    "turns": [
+      {
+        "ask": "Give me a calibration sheet with just one signed number field called Reading.",
+        "clarify": "Add a single numeric column named Reading.",
+        "append": [[17], [-6]],
+        "expect": {"columns": ["Reading"]}
+      },
+      {
+        "ask": "The adjustment is -23. Ignore sensor number 630 and batch 14. Add -23 to the latest Reading.",
+        "clarify": "Apply the signed offset -23 once to the last Reading. The equipment numbers are irrelevant.",
+        "expect": {"columns": ["Reading"], "result": -29}
+      }
+    ],
+    "hidden": [
+      {"row": [-23], "result": -46},
+      {"row": [23], "result": 0},
+      {"row": [50], "result": 27},
+      {"row": [900], "result": 877}
+    ]
+  },
+  {
+    "id": "S08",
+    "novel": true,
+    "turns": [
+      {
+        "ask": "Create my listening history with Song as text, then Seconds and Plays as numbers.",
+        "clarify": "Use three columns in order. Song holds a word. Seconds and Plays hold whole numbers.",
+        "append": [["Tango", 180, 3], ["Blues", 95, 2]],
+        "expect": {"columns": ["Song", "Seconds", "Plays"]}
+      },
+      {
+        "ask": "How long have I listened altogether? Multiply Seconds by Plays on each row, then total those products.",
+        "clarify": "For every song, count its duration once per play. Sum those durations across the table.",
+        "expect": {"columns": ["Song", "Seconds", "Plays"], "result": 730}
+      }
+    ],
+    "hidden": [
+      {"row": ["Dawn", 42, 5], "result": 940},
+      {"row": ["Echo", 360, 0], "result": 940},
+      {"row": ["Flute", 57, 1], "result": 997},
+      {"row": ["Dusk", 90, 4], "result": 1357}
+    ]
+  },
+  {
+    "id": "S09",
+    "novel": true,
+    "turns": [
+      {
+        "ask": "I need a warehouse sheet with one number column named Stock.",
+        "clarify": "Create one numeric field called Stock.",
+        "append": [[101], [39]],
+        "expect": {"columns": ["Stock"]}
+      },
+      {
+        "ask": "Show surplus in the newest row. If Stock exceeds 54, report how far above 54 it is. Otherwise show 0.",
+        "clarify": "Subtract 54 from the latest Stock when it's above 54. Return 0 for anything at or below 54.",
+        "expect": {"columns": ["Stock"], "result": 0}
+      }
+    ],
+    "hidden": [
+      {"row": [54], "result": 0},
+      {"row": [55], "result": 1},
+      {"row": [9], "result": 0},
+      {"row": [203], "result": 149}
+    ]
+  },
+  {
+    "id": "S10",
+    "novel": false,
+    "turns": [
+      {
+        "ask": "Make a scoreboard. Give me East, West and Central in that order, all numeric.",
+        "clarify": "Three number columns please. First East, then West, then Central.",
+        "append": [[10, 77, 2], [8, 50, 12]],
+        "expect": {"columns": ["East", "West", "Central"]}
+      },
+      {
+        "ask": "Add these two together for the latest entry only.",
+        "clarify": "Use just the two selected columns on the newest row. Show their sum.",
+        "select": [2, 0],
+        "expect": {"columns": ["East", "West", "Central"], "result": 20}
+      },
+      {
+        "ask": "Put the result over here.",
+        "clarify": "Move the existing display to the spot I pointed at. Leave the calculation alone.",
+        "point": 2,
+        "expect": {"columns": ["East", "West", "Central"], "result": 20, "position": 2}
+      }
+    ],
+    "hidden": [
+      {"row": [90, 15, 0], "result": 90},
+      {"row": [3, 9, 4], "result": 7},
+      {"row": [6, 114, -1], "result": 5},
+      {"row": [1, 7, 30], "result": 31}
+    ]
+  },
+  {
+    "id": "S11",
+    "novel": true,
+    "turns": [
+      {
+        "ask": "Set up a service queue log with a single number column, Delay.",
+        "clarify": "Add one numeric field called Delay.",
+        "append": [[35], [7], [29], [60]],
+        "expect": {"columns": ["Delay"]}
+      },
+      {
+        "ask": "Count all rows with Delay strictly above 29.",
+        "clarify": "Total up a 1 for each Delay greater than 29 and a 0 for each other row.",
+        "expect": {"columns": ["Delay"], "result": 2}
+      }
+    ],
+    "hidden": [
+      {"row": [29], "result": 2},
+      {"row": [30], "result": 3},
+      {"row": [0], "result": 3},
+      {"row": [60], "result": 4}
+    ]
+  },
+  {
+    "id": "S12",
+    "novel": true,
+    "turns": [
+      {
+        "ask": "Create a work planning table with number fields Budget and Used, in that order.",
+        "clarify": "Please make a numeric Budget column and a numeric Used column, Budget first.",
+        "append": [[6, 4], [12, 17]],
+        "expect": {"columns": ["Budget", "Used"]}
+      },
+      {
+        "ask": "I pay 9 for each unused hour. For the latest entry subtract Used from Budget, then multiply that difference by 9. Keep negative answers.",
+        "clarify": "Only consider the most recent row. Take Budget minus Used first and multiply the signed amount by 9.",
+        "expect": {"columns": ["Budget", "Used"], "result": -45}
+      }
+    ],
+    "hidden": [
+      {"row": [8, 4], "result": 36},
+      {"row": [8, 9], "result": -9},
+      {"row": [9, 9], "result": 0},
+      {"row": [19, 3], "result": 144}
+    ]
+  }
+]

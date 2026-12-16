@@ -111,13 +111,22 @@ def main():
     parser.add_argument('--no-open',action='store_true')
     group=parser.add_mutually_exclusive_group()
     group.add_argument('--private-five',action='store_true')
-    group.add_argument('--replay',type=Path,metavar='RECORDING')
+    local=ROOT.parents[1]/'.runs/v24'
+    group.add_argument('--replay',nargs='?',type=Path,const=local/'recording.json',
+                       metavar='RECORDING',help='Use recorded numerical decisions, no model service')
     a=parser.parse_args()
+    if not a.boat and not a.image and (local/'reflex-v24.elf').is_file():
+        a.image=local/'reflex-v24.elf'
+        if not (a.replay or a.model_port or a.workspace or a.private_five):
+            a.replay=local/'recording.json'
     if not a.workspace:
         import secrets
         a.workspace='replay-'+secrets.token_hex(4) if a.replay else 'private-five' if a.private_five else 'personal'
+    if a.image and '/' not in a.workspace:
+        local.mkdir(parents=True,exist_ok=True)
+        a.workspace=str(local/a.workspace)
     if bool(a.image)==bool(a.boat):
-        parser.error('Choose an existing --boat ID or --image on the emulation host. No machine is provisioned.')
+        parser.error('Choose an existing --boat ID or --image, or restore the offline demo first. No machine is provisioned.')
     if a.private_five and not a.model_port:
         parser.error('Private evaluation requires --model-port.')
     if a.replay and a.model_port:

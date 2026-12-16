@@ -1,0 +1,127 @@
+[
+  {
+    "id": "Ledger",
+    "turns": [
+      {
+        "ask": "Name my workspace Expenses.",
+        "title": "Expenses",
+        "expect": {
+          "columns": []
+        }
+      },
+      {
+        "ask": "Add a Date field for dates, Description for text, Amount for numbers and Category for text.",
+        "append": [
+          [
+            "2026-11-18",
+            "Travel",
+            100,
+            "Work"
+          ],
+          [
+            "2026-12-01",
+            "Hotel",
+            1350,
+            "Work"
+          ]
+        ],
+        "expect": {
+          "columns": [
+            "Date",
+            "Description",
+            "Amount",
+            "Category"
+          ]
+        }
+      },
+      {
+        "select": [
+          2
+        ],
+        "voice": true,
+        "ask": "Show the total of this column.",
+        "expect": {
+          "columns": [
+            "Date",
+            "Description",
+            "Amount",
+            "Category"
+          ],
+          "result": 1450
+        }
+      },
+      {
+        "ask": "Instead double the first amount.",
+        "abort": true,
+        "expect": {
+          "columns": [
+            "Date",
+            "Description",
+            "Amount",
+            "Category"
+          ],
+          "result": 1450
+        }
+      },
+      {
+        "ask": "Make the result red when it is greater than 2,000.",
+        "expect": {
+          "columns": [
+            "Date",
+            "Description",
+            "Amount",
+            "Category"
+          ],
+          "result": 1450,
+          "red": false
+        },
+        "clarify": "Keep the existing total. Apply a red color threshold of 2000 to the displayed result only."
+      },
+      {
+        "ask": "Always update this on every new record.",
+        "append": [
+          [
+            "2026-12-04",
+            "Desk",
+            730,
+            "Office"
+          ]
+        ],
+        "expect": {
+          "columns": [
+            "Date",
+            "Description",
+            "Amount",
+            "Category"
+          ],
+          "result": 2180,
+          "event": 1,
+          "red": true
+        },
+        "clarify": "Subscribe the existing calculation to the append event. Keep the formula unchanged."
+      }
+    ],
+    "hidden": [
+      {
+        "row": [
+          "2026-12-06",
+          "Refund",
+          -120,
+          "Credit"
+        ],
+        "result": 2060,
+        "red": true
+      },
+      {
+        "row": [
+          "2026-11-14",
+          "Fee",
+          120,
+          "Travel"
+        ],
+        "result": 2180,
+        "red": true
+      }
+    ]
+  }
+]
