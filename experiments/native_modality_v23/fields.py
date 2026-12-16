@@ -1,0 +1,10 @@
+def group(t):
+    if t==0: return 'stop'
+    if t in (1,2): return 'argument'
+    if t in (3,4,5,6,7,8): return 'reference'
+    if t in (20,21,22): return 'binding'
+    if t in (23,24): return 'branch_or_end'
+    if t in (25,26,27): return 'loop'
+    if t==28: return 'return'
+    if t>=32: return 'constant'
+    return 'operation'
