@@ -83,7 +83,8 @@ def microphone(page, args):
     page.wait_for_function("() => document.querySelector('#request').value.trim().length > 0")
     page.screenshot(path=args.out / "transcribed.png")
     # Never submit the dictated text automatically.
-    return dict(mode="synthetic microphone, local draft only", seconds=duration, handle=args.select)
+    return dict(mode="synthetic microphone, local draft only", seconds=duration,
+                handle=args.select,transcript=r.json()['text'])
 
 
 def center(locator):

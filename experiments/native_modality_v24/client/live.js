@@ -428,9 +428,10 @@ async function beginVoice() {
   controls();
   try {
     const Ctx = window.AudioContext || window.webkitAudioContext;
-    take.ctx = new Ctx();
+    take.ctx = new Ctx({sampleRate:16000});
     const resume = take.ctx.resume().catch(() => undefined);
-    take.stream = await navigator.mediaDevices.getUserMedia({audio:{channelCount:1},video:false});
+    take.stream = await navigator.mediaDevices.getUserMedia({audio:{channelCount:1,
+      echoCancellation:false,noiseSuppression:false,autoGainControl:false},video:false});
     if (take !== capture) return releaseDevice(take);
     await resume;
     if (take !== capture) return releaseDevice(take);

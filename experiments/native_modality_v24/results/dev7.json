@@ -1,0 +1,62 @@
+{
+  "abstained": 1,
+  "attempts": 5,
+  "candidate_novel": 0,
+  "complete": 1,
+  "decisions": 27,
+  "first": 1,
+  "incorrect_installs": 0,
+  "panel_sha256": "902946f86fc73000488bceca50d5b4787fbf7d1c677771fc91b8b4e39fa321a7",
+  "sessions": 2,
+  "stages": {
+    "clarification": 0,
+    "feedback": 0,
+    "first": 4
+  },
+  "timing": {
+    "acknowledgment_ms": {
+      "median": 4.95,
+      "n": 5,
+      "p95": 7.023
+    },
+    "action_ack_ms": {
+      "median": 5.6615,
+      "n": 14,
+      "p95": 9.816
+    },
+    "complete_ms": {
+      "median": 897.212,
+      "n": 5,
+      "p95": 1001.838
+    },
+    "decision_ms": {
+      "median": 50.77416077256203,
+      "n": 27,
+      "p95": 91.1276419647038
+    },
+    "first_model_ms": {
+      "median": 150.392,
+      "n": 5,
+      "p95": 187.841
+    },
+    "first_visible_ms": {
+      "median": 372.001,
+      "n": 5,
+      "p95": 486.725
+    },
+    "interrupt_ms": {
+      "median": 5.856,
+      "n": 1,
+      "p95": 5.856
+    },
+    "sync_ms": {
+      "median": 5.786254,
+      "n": 47,
+      "p95": 45.315725
+    }
+  },
+  "tokens": {
+    "prefill": 5821,
+    "reused": 9127
+  }
+}

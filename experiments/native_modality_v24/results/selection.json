@@ -1,0 +1,30 @@
+{
+  "development": {
+    "adapt14": [
+      6,
+      0,
+      -1063.4495
+    ],
+    "adapt7": [
+      2,
+      -4,
+      -11654.849
+    ]
+  },
+  "digests": {
+    "controller.py": "da0aed4e66485fddba79695da718786ab3de2e5505f9cebaebc9c5d638a1cab0",
+    "evaluate.py": "e39baa71077bc0ae640c55eafaf935674b936a157b09d920ec3628d129865907",
+    "guest/live_core.h": "09a199d8458c731a9e21e060c6cb998caa894a57c0939ebe7acba02c2cbead17",
+    "oracle.py": "b53c9b959ac0d04e2898815fcef63e212533778b0d9ce4384784fa2636104856",
+    "panel/frozen.json": "13f692030565d73ea7c52b50554c43583afabde44ca37254bbf26a64ed7c771e",
+    "provider.py": "eaf70da72cb7682dfeeea928ab78cd9fa375ef0fce1386689c9eb79ea417ca84",
+    "service.py": "8264c746fe1fee24647dcba9db7516c15f07b5e291a26c40b3d3c4590ca6e077",
+    "session.py": "9fd9467ec494e2a62afbb176a589890b11dd485c8a97d28d8a3aed8c8a1d9852",
+    "wire.py": "09c15198f89468d4919070d7ef03a922c9444ff1a403be994416e4e5677a52c1"
+  },
+  "model": "14b",
+  "weights": [
+    "Qwen/Qwen2.5-Coder-14B-Instruct",
+    "aedcc2d42b622764e023cf882b6652e646b95671"
+  ]
+}

@@ -54,6 +54,7 @@ class Controller:
         self.stage=stage
         self.notify=notify
         self.values=literals(text)
+        self.request=text
         self.names=labels(text)
         self.handles=iter(handles or range(1001,1007))
         self.view=state
@@ -99,8 +100,9 @@ class Controller:
                 title=self.choose('Workspace caption?',[(v,v) for v in self.names])
                 self.apply([10,*ascii_words(title,24)],f'named workspace {title}')
             elif op==12:
-                mode=self.choose('Evaluation domain for the result?',[(0,'one calculation on the latest row or constants'),
-                    (1,'loop over every row from first to last with a running carry')])
+                mode=self.choose('Does the answer depend on multiple records, or on just one record?',[
+                    (1,'aggregate across the whole column or table by looping with an accumulator'),
+                    (0,'only use the last record or scalar constants, ignoring all earlier rows')])
                 seed=self.number('Initial carry before any row?', [0,1]) if mode else 0
                 self.apply([12,mode,seed],f'started {"fold" if mode else "latest-row expression"} with seed {seed}')
                 self.expr('next carry' if mode else 'result',0)
@@ -143,7 +145,8 @@ class Controller:
         if self.cancel.is_set():
             raise InterruptedError()
         names=[str(v) for _,v in options]
-        query=self.messages+[dict(role='assistant',content='I will choose one option.'),dict(role='user',content=question)]
+        query=self.messages+[dict(role='assistant',content='Ready for the next decision.'),
+            dict(role='user',content=f'User request: {self.request}\n{question}')]
         result=self.provider.choose(query,names,self.cancel)
         if self.cancel.is_set():
             raise InterruptedError()
@@ -180,9 +183,12 @@ class Controller:
         if s['modeCode']:
             leaves.append(((3,0),'previous running carry'))
         leaves.extend([((4,0),'number of rows'),((5,0),'row index'),((6,0),'current year and month YYYYMM')])
-        opts=leaves+([((op,0),name) for op,(name,_) in OPS.items()] if depth<5 else [])
-        op,arg=self.choose(f'Choose the outermost operator or leaf for {slot}. '
-                           'The inputs of an operator will be chosen next.',opts)
+        opts=([((op,0),name) for op,(name,_) in OPS.items()] if depth<5 else [])+leaves
+        scope=('This is a fold. The expression must produce the new accumulator from the previous carry '
+               'and the current record. Returning the previous carry alone will never change the answer. '
+               if s['modeCode'] else 'This expression returns the answer for the latest record. ')
+        op,arg=self.choose(scope+f'Choose the outermost operation or value for {slot}. '
+                           'If you need to combine two values, choose the operator first. Its operands come next.',opts)
         if op==2:
             arg=self.number(f'Choose the literal for {slot}.',[0,1,100])
         if op in OPS:

@@ -11,7 +11,14 @@ import struct
 import threading
 import time
 
-from .wire import recv_exact
+def recv_exact(sock,n):
+    buf=bytearray()
+    while len(buf)<n:
+        part=sock.recv(n-len(buf))
+        if not part:
+            raise ConnectionError('score channel closed')
+        buf.extend(part)
+    return buf
 
 MODELS={'7b':('Qwen/Qwen2.5-Coder-7B-Instruct','c03e6d358207e414f1eca0bb1891e29f1db0e242'),
         '14b':('Qwen/Qwen2.5-Coder-14B-Instruct','aedcc2d42b622764e023cf882b6652e646b95671')}
@@ -203,9 +210,14 @@ def main():
     parser.add_argument('--no-cache',action='store_true')
     a=parser.parse_args()
     token()
-    from ..native_modality_v21.gpu import backbone
+    import torch
+    from transformers import AutoModelForCausalLM,AutoTokenizer
     from .provider import Provider
-    base,tok=backbone(MODELS[a.model])
+    name,revision=MODELS[a.model]
+    tok=AutoTokenizer.from_pretrained(name,revision=revision,trust_remote_code=False)
+    base=AutoModelForCausalLM.from_pretrained(name,revision=revision,trust_remote_code=False,
+        torch_dtype=torch.bfloat16,attn_implementation='sdpa',device_map={'':0},
+        use_safetensors=True).eval().requires_grad_(False)
     provider=Provider(base,tok)
     test=provider.numerics_test([dict(role='user',content='Select a data type for counting items.')],
                                 ['Integer','Text','Date'])

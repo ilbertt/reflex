@@ -30,8 +30,12 @@ class Voice:
             if (wav.getframerate(),wav.getsampwidth(),wav.getnchannels())!=(16000,2,1):
                 raise ValueError('Expected 16 kHz mono PCM16')
             recognizer=KaldiRecognizer(self.model,16000)
-            recognizer.AcceptWaveform(wav.readframes(16_000*30))
-            return json.loads(recognizer.FinalResult())['text']
+            chunks=[]
+            while data:=wav.readframes(4000):
+                if recognizer.AcceptWaveform(data):
+                    chunks.append(json.loads(recognizer.Result())['text'])
+            chunks.append(json.loads(recognizer.FinalResult())['text'])
+            return ' '.join(x for x in chunks if x).strip()
 
 
 class Handler(BaseHTTPRequestHandler):
