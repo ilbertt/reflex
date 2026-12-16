@@ -25,7 +25,10 @@ PY
   for n in 10 11; do
     dir=experiments/native_modality_v$n
     test -d "$parent/base/source/$dir/.runs"
-    test -e "$dir/.runs" || ln -s "$parent/base/source/$dir/.runs" "$dir/.runs"
+    if [[ ! -e "$dir/.runs" ]]; then
+      mkdir "$dir/.runs"
+      for input in "$parent/base/source/$dir/.runs/"*; do ln -s "$input" "$dir/.runs/"; done
+    fi
   done
   for n in 20 21 22 23; do
     grep "  live$n.tgz$" "experiments/native_modality_v$n/results/SHA256SUMS" | (cd "$parent/v$n"; sha256sum -c -)

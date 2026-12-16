@@ -19,7 +19,10 @@ bash experiments/native_modality_v20/baseline.sh "$d/base"
 for n in 10 11; do
   dir=experiments/native_modality_v$n
   test -d "$d/base/source/$dir/.runs"
-  test -e "$dir/.runs" || ln -s "$d/base/source/$dir/.runs" "$dir/.runs"
+  if [[ ! -e "$dir/.runs" ]]; then
+    mkdir "$dir/.runs"
+    for input in "$d/base/source/$dir/.runs/"*; do ln -s "$input" "$dir/.runs/"; done
+  fi
 done
 for n in 20 21 22 23; do
   file=live$n.tgz
