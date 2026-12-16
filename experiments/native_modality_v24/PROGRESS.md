@@ -3,3 +3,13 @@
 Confirmed clean main and protected v23 tag at c9745a2. Inspected v14–23 results, guest build hooks, R16 dispatcher, storage driver and the pinned Freefall sources. Both compute inventories were empty at preflight. Requested fresh authorization before provisioning. No historical branches, release assets or hardware changes are required.
 
 The integration uses a polled second serial channel, separately versioned guest data on a marked disk, the existing checked R16 runtime and a loopback client. Keep all user and model activity on the guest state path. See the research plan and delegation log.
+
+## Checkpoint before compute
+
+The v24 preregistration and reference audit were pushed to main at 31d31ff. Freefall is pinned at df37774d3d7c7da9dc87eb2af8f74bdb2ba6e594. The main development candidate is staged in the temporary codex/v24-lab worktree. The first parent of the panel merge is the code-only candidate. Keep panel files and all future answer keys off RunPod. The independent author froze the panel on codex/v24-panel at 3d0410f before model selection.
+
+The lead requested authorization for Boat included credits only and one secure RunPod GPU at a time with a ceiling of US$1.00 including temporary storage. No v24 resources were provisioned. Do not rely on v23 authorization. Recheck live balances, trial availability, pricing and inventory before starting. Git operations on the Mac currently use DEVELOPER_DIR=/Library/Developer/CommandLineTools, leaving Xcode agreements untouched.
+
+After approval run the CPU harness, differential cases, panel self-check and QEMU smoke on Boat. Verify the loopback client and transport, exercise synthetic speech independently and review actual code paths. Only then compare model choices with development trials, freeze the selected configuration and run the numerical, disabled and relabeled panels. Test data-preserving edits, event persistence and interruption using the actual guest. Save all failures, timing and selection records. No model result, demo recording or bootability claim exists at this checkpoint.
+
+Before merging to main, fix and test any defects, then publish verified milestones regularly. Complete the report, product roadmap and evidence index based on measured results, finish the clean public replay and receipt, protect and release the verified tag, verify downloads, back up and delete experiment resources. Send the verified final handoff to Refine Reflex Ideas, conversation 6ada7691-aff4-83eb-bdc6-a7289e8c7e4d, when complete.

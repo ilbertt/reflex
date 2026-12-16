@@ -1,0 +1,5 @@
+#!/usr/bin/env bash
+# No provisioning, credentials or automatic downloads.
+set -euo pipefail
+cd "$(dirname "$0")"
+exec "${REFLEX_PYTHON:-python3}" -m experiments.native_modality_v24.app "$@"

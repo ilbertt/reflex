@@ -1,0 +1,12 @@
+[
+  {"id":"D1","turns":[
+    {"ask":"Create two integer fields called Input and Offset.","append":[[20,3],[8,5]],"expect":{"columns":["Input","Offset"]}},
+    {"ask":"Show the latest Input minus Offset.","expect":{"columns":["Input","Offset"],"result":3,"event":0}},
+    {"ask":"Always update it whenever a new record arrives.","append":[[12,19]],"expect":{"columns":["Input","Offset"],"result":-7,"event":1}}
+  ],"hidden":[{"row":[30,2],"result":28},{"row":[5,8],"result":-3}]},
+  {"id":"D2","turns":[
+    {"ask":"Make a table with one number called Distance.","append":[[20],[3]],"expect":{"columns":["Distance"]}},
+    {"select":[0],"ask":"Show the total of this column.","expect":{"columns":["Distance"],"result":23}},
+    {"ask":"Make the displayed total red when it is above 19.","expect":{"columns":["Distance"],"result":23,"red":true}}
+  ],"hidden":[{"row":[-8],"result":15,"red":false},{"row":[26],"result":41,"red":true}]}
+]
