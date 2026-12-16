@@ -1,4 +1,4 @@
-# Reflex after v22
+# Reflex v23 research priorities
 
 ## Can a model transcribe a known correct program into numerical actions?
 
@@ -9,3 +9,5 @@
 3. Keep the unassisted first proposal separate from interventions. Preserve the cold-boot, arithmetic, storage and isolation checks. Scale the program distribution only when the model demonstrates acquisition on the small set.
 
 Keep hardware deployment deferred. [Earlier milestones](docs/milestones.md) remain available for independent reproduction.
+
+Use the [v23 preregistration](experiments/native_modality_v23/RESEARCH_PLAN.md) for the next decision. Test exact aliases and training reconstruction before interpreting held-out accuracy. Keep offline conversion, autonomous construction and guest installation as separate results.
