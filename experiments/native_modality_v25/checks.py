@@ -5,7 +5,7 @@ import tempfile
 import sys
 from unittest.mock import patch
 from . import gpu, vault
-from .session import Session
+from .app import ManagedSession
 from .wire import Machine, ascii_words
 from .guest.smoke import graph,transact
 from .scope import scope_tests
@@ -53,7 +53,11 @@ def main(elf):
         check_lease()
         with vault.workspace('test') as path, Machine(elf,path) as m:
             transact(m,[[11,1001,1,*ascii_words('Reading',16)]]+graph(17,0,(1,1001)))
-            s=Session(m,Disabled(),'private')
+            s=ManagedSession(m,Disabled(),'private')
+            import time
+            cfg=dict(token='test',start=time.time(),end=time.time()+180,rate=.60,ready=True)
+            gpu.save(cfg)
+            s.bind(cfg)
             s.private_path=root/'record.jsonl'
             s.rating_path=root/'remaining'
             act(s,'connect')
@@ -70,6 +74,9 @@ def main(elf):
             assert s.remaining==3 and s.private_path.stat().st_mode & 0o777==0o600
             assert json.loads(s.private_path.read_text().splitlines()[-1])['attempts'][0]['decisions']
             assert 'synthetic input' not in s.private_path.read_text()
+            assert s.state()['connected'] and s.state()['gpu']['remaining']>0
+            gpu.LEASE.unlink()
+            assert not s.state()['connected'] and s.state()['gpu'] is None
         archive=root/'copy.raw'
         vault.copy(path,archive)
         vault.copy(archive,root/'second.raw',True)

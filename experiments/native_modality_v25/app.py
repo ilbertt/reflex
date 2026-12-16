@@ -38,6 +38,24 @@ class Voice:
             return ' '.join(x for x in chunks if x).strip()
 
 
+class ManagedSession(Session):
+    """Stop advertising a paid connection when its specific lease ends."""
+    def bind(self,cfg):
+        self.lease=cfg['token']
+        self.gpu=lambda:gpu.status(cfg)
+        self.touch=lambda:gpu.touch(cfg)
+
+    def state(self):
+        with self.guard:
+            if self.provider is not None and (gpu.current() or {}).get('token')!=self.lease:
+                self.connected=False
+                self._stop()
+                self.provider=None
+                self.gpu=lambda: None
+                self.note('system','Inference lease ended. Reopen this workspace for a new session.')
+            return super().state()
+
+
 class Handler(BaseHTTPRequestHandler):
     def log_message(self,*_):
         pass
@@ -103,6 +121,7 @@ def main():
     os.umask(0o077)
     if sys.argv[1:2]==['gpu']:
         return gpu.main(sys.argv[2:])
+    os.environ.pop('RUNPOD_API_KEY',None)
     if sys.argv[1:2]==['workspace']:
         return vault.main(sys.argv[2:])
     parser=argparse.ArgumentParser(description='Reflex Personal • no automatic provisioning')
@@ -149,12 +168,12 @@ def main():
     name=a.workspace or ('trial' if a.personal_trial else 'personal')
     with vault.workspace(name,bool(a.replay)) as path, Machine(a.image,path) as m, \
             ThreadingHTTPServer(('127.0.0.1',a.port),Handler) as server:
-        server.session=s=Session(m,provider,mode,a.replay)
+        kind=ManagedSession if cfg else Session
+        server.session=s=kind(m,provider,mode,a.replay)
         s.workspace=path.stem
         s.voice=bool(voice)
         if cfg:
-            s.gpu=lambda:gpu.status(cfg)
-            s.touch=lambda:gpu.touch(cfg)
+            s.bind(cfg)
         if a.personal_trial:
             s.private_path=vault.HOME/('trial-'+secrets.token_hex(8)+'.jsonl')
             s.rating_path=vault.HOME/'remaining'
