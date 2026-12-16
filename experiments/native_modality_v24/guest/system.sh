@@ -29,6 +29,9 @@ build)
   python3 -m experiments.native_modality_v17.machine.firmware --kernel "$d/firmware/reflex-v24.elf" --loader-dir "$d/loader" --out "$disk"
   sha256sum "$elf" "$fixture" "$disk" "$REFLEX_V23_STUDENT"
   ;;
+smoke)
+  python3 -m "$p.smoke" "$elf" "$d/smoke"
+  ;;
 test)
   cc -std=c11 -O2 -Wall -fsanitize=undefined -fno-sanitize-recover=all -I "$d/standalone" "$v/store_test.c" -o "$d/store24-test"
   "$d/store24-test"
