@@ -1,0 +1,159 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="referrer" content="no-referrer">
+  <meta name="color-scheme" content="light">
+  <title>Reflex Live</title>
+  <link rel="stylesheet" href="./live.css">
+  <script defer src="./live.js"></script>
+</head>
+<body>
+  <svg aria-hidden="true" class="icons" xmlns="http://www.w3.org/2000/svg">
+    <symbol id="mark" viewBox="0 0 32 32"><path fill="currentColor" stroke="none" fill-rule="evenodd" d="M1 4h20l-4 6H5zm4 9h11l-4 6H1zm15-2h10l-6 9h-5l9 9H17l-6-7z"/></symbol>
+    <symbol id="undo" viewBox="0 0 24 24"><path d="M9 5 3 11l6 6M3 11h11a6 6 0 0 1 6 6v2"/></symbol>
+    <symbol id="reset" viewBox="0 0 24 24"><path d="M4 10a8 8 0 1 1 1 7M4 4v6h6"/></symbol>
+    <symbol id="power" viewBox="0 0 24 24"><path d="M12 2v10M6 6a9 9 0 1 0 12 0"/></symbol>
+    <symbol id="check" viewBox="0 0 24 24"><path d="m4 12 5 5 11-11"/></symbol>
+    <symbol id="mic" viewBox="0 0 24 24"><rect x="9" y="2" width="6" height="13" rx="3"/><path d="M5 11a7 7 0 0 0 14 0m-7 7v4"/></symbol>
+    <symbol id="arrow" viewBox="0 0 24 24"><path d="M12 20V4m-7 7 7-7 7 7"/></symbol>
+    <symbol id="close" viewBox="0 0 24 24"><path d="m6 6 12 12M6 18 18 6"/></symbol>
+    <symbol id="play" viewBox="0 0 24 24"><path d="m6 4 13 8-13 8z"/></symbol>
+    <symbol id="plus" viewBox="0 0 24 24"><path d="M4 12h16M12 4v16"/></symbol>
+    <symbol id="pin" viewBox="0 0 24 24"><path d="M4 3l16 8-7 2-2 7z"/></symbol>
+    <symbol id="wave" viewBox="0 0 24 24"><path d="M1 12h5l3-9 5 18 3-9h6"/></symbol>
+    <symbol id="table" viewBox="0 0 24 24"><rect x="3" y="4" width="18" height="16" rx="2"/><path d="M3 10h18m-12 0v10"/></symbol>
+    <symbol id="more" viewBox="0 0 24 24"><path d="M6 12h.01m6 0h.01m6 0h.01" stroke-width="3.6"/></symbol>
+  </svg>
+
+  <header class="mast">
+    <div class="brand"><svg><use href="#mark"/></svg>Reflex<span>Live</span></div>
+    <span id="mode" class="mode">Starting</span>
+    <span class="space"></span>
+    <span class="line" id="link"><i></i><span id="link-text">Checking machine</span></span>
+    <button id="connection" disabled>Connect</button>
+    <details id="machine-menu">
+      <summary aria-label="Machine controls" title="Machine controls"><svg><use href="#more"/></svg></summary>
+      <div class="menu">
+        <p>Machine controls</p>
+        <button data-op="restart"><svg><use href="#reset"/></svg>Cold restart</button>
+        <button data-op="shutdown"><svg><use href="#power"/></svg>Shut down</button>
+      </div>
+    </details>
+  </header>
+
+  <main>
+    <article aria-label="Machine workspace">
+      <header class="titlebar">
+        <div>
+          <div class="meta"><span id="version">WORKSPACE</span><span id="draft" hidden>Preview</span></div>
+          <h1 id="title">Workspace</h1>
+        </div>
+        <button data-op="undo" id="undo-btn" disabled><svg><use href="#undo"/></svg>Undo</button>
+      </header>
+
+      <section id="workspace">
+        <div id="empty">
+          <div class="diagram" aria-hidden="true">
+            <svg viewBox="0 0 260 152">
+              <g class="edges"><path d="M62 50h32q13 0 13 13v13h19m-62 35h30q13 0 13-13V76m41 0h22q12 0 12-12V38h21m-21 26v43q0 12 12 12h15"/></g>
+              <rect x="14" y="32" width="48" height="36" rx="9"/>
+              <path d="M26 44h24M26 51h24m-24 7h15"/>
+              <rect x="29" y="94" width="35" height="35" rx="10"/>
+              <path d="M40 107h13m-13 8h13"/>
+              <circle cx="221" cy="38" r="18"/><path d="M214 38l5 5 9-10"/>
+              <rect x="209" y="103" width="37" height="32" rx="7"/><path d="M220 125v-5m7 5v-12m7 12v-8"/>
+              <rect class="core" x="112" y="52" width="48" height="48" rx="13"/>
+              <path class="spark" d="M136 64v24m-12-12h24"/>
+            </svg>
+          </div>
+          <h2 id="empty-title">Your workspace is empty</h2>
+          <p id="empty-note">Describe what you want to build in the conversation.</p>
+          <button id="begin" class="solid">Write a request<svg><use href="#arrow"/></svg></button>
+        </div>
+        <div id="objects" hidden>
+          <div class="places" aria-label="Result placement">
+            <button data-position="0">Point left</button>
+            <button data-position="1">Point center</button>
+            <button data-position="2">Point right</button>
+            <div id="result-card" hidden>
+              <div class="meta">Result</div>
+              <output id="result"></output>
+              <span id="trigger"></span>
+            </div>
+          </div>
+          <section id="records">
+            <div class="bar">
+              <svg><use href="#table"/></svg><h2>Records</h2><span id="count"></span>
+              <span class="space"></span>
+              <button data-op="invoke" id="invoke" disabled><svg><use href="#play"/></svg>Run</button>
+            </div>
+            <form id="entry">
+              <div class="scroll">
+                <table aria-label="Workspace records"><thead id="columns"></thead><tbody id="rows"></tbody><tfoot id="fields"></tfoot></table>
+              </div>
+              <div class="bar lower">
+                <span>Click a heading to select a column.</span>
+                <span class="space"></span>
+                <button id="add" type="submit" class="solid"><svg><use href="#plus"/></svg>Add row</button>
+              </div>
+            </form>
+          </section>
+          <details id="program-panel">
+            <summary><svg><use href="#wave"/></svg>Computation <span id="length"></span></summary>
+            <ol id="program"></ol>
+          </details>
+        </div>
+      </section>
+    </article>
+
+    <aside aria-label="Conversation">
+      <div class="bar conversation">
+        <h2>Conversation</h2><span class="space"></span>
+        <span class="line" id="state" role="status"><i></i><span id="status">Starting</span></span>
+      </div>
+      <div id="notice" hidden></div>
+      <div id="history">
+        <div id="intro"><svg><use href="#mark"/></svg><p id="help">Describe the data you need and what should happen when it changes.</p></div>
+        <div id="messages" role="log" aria-label="Session messages"></div>
+        <details id="trace" hidden>
+          <summary><svg><use href="#wave"/></svg><span id="activity">Activity</span></summary>
+          <ol id="steps"></ol>
+        </details>
+      </div>
+      <div id="controls">
+        <div id="alert" role="alert" hidden></div>
+        <div class="bar review" id="review" hidden>
+          <span>Review changes</span><span class="space"></span>
+          <button data-op="confirm" class="solid"><svg><use href="#check"/></svg>Confirm</button>
+        </div>
+        <button class="solid" data-op="replay" id="replay" hidden><svg><use href="#play"/></svg>Play recording</button>
+        <div id="context" hidden><svg><use href="#pin"/></svg><span id="targets"></span><button id="clear" title="Clear column selection" aria-label="Clear column selection"><svg><use href="#close"/></svg></button></div>
+        <form id="composer" autocomplete="off">
+          <textarea id="request" rows="3" aria-label="Request" placeholder="Describe a change…" maxlength="2000" disabled></textarea>
+          <div class="bar">
+            <button type="button" id="talk" title="Hold to speak. Audio goes only to the local service. Review the transcript before sending." aria-pressed="false" disabled><svg><use href="#mic"/></svg><span>Hold to talk</span></button>
+            <span class="space"></span>
+            <button type="submit" class="solid" id="send" aria-label="Send request" disabled><svg><use href="#arrow"/></svg></button>
+          </div>
+        </form>
+        <div class="bar interrupt">
+          <button data-op="cancel" id="cancel" disabled><span class="stop"></span>Interrupt <kbd>Esc</kbd></button>
+          <span class="space"></span>
+          <small id="hint">Enter to send</small>
+        </div>
+      </div>
+    </aside>
+  </main>
+
+  <dialog id="confirm-machine">
+    <form method="dialog">
+      <h2 id="question"></h2>
+      <p>Any unconfirmed changes will be lost.</p>
+      <div class="bar"><span class="space"></span><button value="no" autofocus>Cancel</button><button value="yes" class="solid" id="proceed">Continue</button></div>
+    </form>
+  </dialog>
+  <noscript>Enable JavaScript to connect to the local Reflex machine.</noscript>
+</body>
+</html>
