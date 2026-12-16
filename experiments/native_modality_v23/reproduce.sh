@@ -77,8 +77,11 @@ python3 -m "$p.score" final "$d/data/lab" "$src/gen" "$d/study" "$selected"
 python3 -m "$p.profile" "$d/data/lab" "$src/gen/guided/lengths.json" "$d/study/profile.json"
 python3 -m "$p.breakdown" "$d/data/lab" "$src/gen" "$d/study"
 python3 -m "$p.detail" "$d/data/lab" "$src/gen" "$d/study"
+python3 -m "$p.factor" prepare "$d/data/lab" "$d/factor.json"
+cmp "$d/factor.json" "$src/factor.json"
+python3 -m "$p.factor" score "$d/data/lab" "$src/gen" "$d/study/factor.json"
 "$TORCH_PYTHON" -m "$p.plots" "$d/study"
-for f in decisions metrics profile failures adapters breakdown detail; do cmp "$d/study/$f.json" "$src/study/$f.json"; done
+for f in decisions metrics profile failures adapters breakdown detail factor; do cmp "$d/study/$f.json" "$src/study/$f.json"; done
 wait "$guest_pid" || { tail -60 "$d/guest.log"; exit 1; }
 python3 -m "$p.last_boot" "$d/guest23"
 cmp "$d/guest23/last.json" "$v/results/last.json"

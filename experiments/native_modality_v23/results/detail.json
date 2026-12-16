@@ -1,0 +1,3221 @@
+{
+  "first_difference": [
+    {
+      "constant": 3
+    },
+    {
+      "argument": 2,
+      "constant": 6,
+      "correct": 7,
+      "operation": 1
+    },
+    {
+      "argument": 8,
+      "constant": 5,
+      "correct": 2,
+      "operation": 1
+    },
+    {
+      "argument": 2,
+      "constant": 4,
+      "correct": 7,
+      "operation": 3
+    },
+    {
+      "argument": 16
+    },
+    {
+      "constant": 3,
+      "loop": 2,
+      "reference": 11
+    },
+    {
+      "argument": 5,
+      "constant": 8,
+      "operation": 3
+    },
+    {
+      "argument": 7,
+      "binding": 7,
+      "constant": 2
+    }
+  ],
+  "primitives": {
+    "A-T3": {
+      "free": {
+        "matches": 1631,
+        "operations": 3689
+      },
+      "teacher": {
+        "fields": [
+          3648,
+          4421
+        ],
+        "op": [
+          2762,
+          3689
+        ]
+      }
+    },
+    "B-T3": {
+      "free": {
+        "all": [
+          411,
+          2057
+        ],
+        "fields": {
+          "argument": {
+            "after_first": 329,
+            "first": 42,
+            "matches": 137,
+            "missing": 83,
+            "propagated": 273,
+            "total": 452
+          },
+          "binding": {
+            "after_first": 112,
+            "first": 16,
+            "matches": 63,
+            "missing": 9,
+            "propagated": 65,
+            "total": 144
+          },
+          "branch_or_end": {
+            "after_first": 208,
+            "matches": 18,
+            "missing": 46,
+            "propagated": 190,
+            "total": 208
+          },
+          "constant": {
+            "after_first": 136,
+            "first": 37,
+            "matches": 23,
+            "missing": 33,
+            "propagated": 126,
+            "total": 186
+          },
+          "loop": {
+            "after_first": 55,
+            "matches": 17,
+            "propagated": 47,
+            "total": 64
+          },
+          "operation": {
+            "after_first": 358,
+            "first": 8,
+            "matches": 40,
+            "missing": 56,
+            "propagated": 328,
+            "total": 376
+          },
+          "reference": {
+            "after_first": 336,
+            "first": 10,
+            "matches": 81,
+            "missing": 47,
+            "propagated": 258,
+            "total": 349
+          },
+          "return": {
+            "after_first": 161,
+            "matches": 18,
+            "missing": 73,
+            "propagated": 145,
+            "total": 163
+          },
+          "stop": {
+            "after_first": 113,
+            "matches": 14,
+            "missing": 71,
+            "propagated": 101,
+            "total": 115
+          }
+        }
+      },
+      "teacher": {
+        "all": [
+          1186,
+          2057
+        ],
+        "fields": {
+          "argument": {
+            "after_first": 328,
+            "first": 41,
+            "matches": 257,
+            "propagated": 154,
+            "total": 452
+          },
+          "binding": {
+            "after_first": 111,
+            "first": 16,
+            "matches": 115,
+            "propagated": 13,
+            "total": 144
+          },
+          "branch_or_end": {
+            "after_first": 208,
+            "matches": 143,
+            "propagated": 65,
+            "total": 208
+          },
+          "constant": {
+            "after_first": 136,
+            "first": 37,
+            "matches": 76,
+            "propagated": 73,
+            "total": 186
+          },
+          "loop": {
+            "after_first": 54,
+            "matches": 31,
+            "propagated": 33,
+            "total": 64
+          },
+          "operation": {
+            "after_first": 358,
+            "first": 8,
+            "matches": 74,
+            "propagated": 294,
+            "total": 376
+          },
+          "reference": {
+            "after_first": 335,
+            "first": 11,
+            "matches": 247,
+            "propagated": 91,
+            "total": 349
+          },
+          "return": {
+            "after_first": 161,
+            "matches": 128,
+            "propagated": 35,
+            "total": 163
+          },
+          "stop": {
+            "after_first": 113,
+            "matches": 115,
+            "propagated": 0,
+            "total": 115
+          }
+        }
+      }
+    },
+    "B-T7": {
+      "free": {
+        "all": [
+          271,
+          2057
+        ],
+        "fields": {
+          "argument": {
+            "after_first": 330,
+            "first": 46,
+            "matches": 101,
+            "missing": 124,
+            "propagated": 305,
+            "total": 452
+          },
+          "binding": {
+            "after_first": 113,
+            "first": 15,
+            "matches": 47,
+            "missing": 22,
+            "propagated": 82,
+            "total": 144
+          },
+          "branch_or_end": {
+            "after_first": 208,
+            "matches": 21,
+            "missing": 68,
+            "propagated": 187,
+            "total": 208
+          },
+          "constant": {
+            "after_first": 136,
+            "first": 34,
+            "matches": 25,
+            "missing": 38,
+            "propagated": 127,
+            "total": 186
+          },
+          "loop": {
+            "after_first": 59,
+            "matches": 9,
+            "missing": 1,
+            "propagated": 55,
+            "total": 64
+          },
+          "operation": {
+            "after_first": 354,
+            "first": 13,
+            "matches": 24,
+            "missing": 108,
+            "propagated": 339,
+            "total": 376
+          },
+          "reference": {
+            "after_first": 339,
+            "first": 6,
+            "matches": 40,
+            "missing": 67,
+            "propagated": 303,
+            "total": 349
+          },
+          "return": {
+            "after_first": 162,
+            "matches": 3,
+            "missing": 118,
+            "propagated": 160,
+            "total": 163
+          },
+          "stop": {
+            "after_first": 114,
+            "matches": 1,
+            "missing": 107,
+            "propagated": 114,
+            "total": 115
+          }
+        }
+      },
+      "teacher": {
+        "all": [
+          1156,
+          2057
+        ],
+        "fields": {
+          "argument": {
+            "after_first": 330,
+            "first": 46,
+            "matches": 249,
+            "propagated": 157,
+            "total": 452
+          },
+          "binding": {
+            "after_first": 113,
+            "first": 15,
+            "matches": 108,
+            "propagated": 21,
+            "total": 144
+          },
+          "branch_or_end": {
+            "after_first": 208,
+            "matches": 134,
+            "propagated": 74,
+            "total": 208
+          },
+          "constant": {
+            "after_first": 136,
+            "first": 34,
+            "matches": 84,
+            "propagated": 68,
+            "total": 186
+          },
+          "loop": {
+            "after_first": 59,
+            "matches": 31,
+            "propagated": 33,
+            "total": 64
+          },
+          "operation": {
+            "after_first": 354,
+            "first": 13,
+            "matches": 62,
+            "propagated": 301,
+            "total": 376
+          },
+          "reference": {
+            "after_first": 339,
+            "first": 6,
+            "matches": 226,
+            "propagated": 117,
+            "total": 349
+          },
+          "return": {
+            "after_first": 162,
+            "matches": 147,
+            "propagated": 16,
+            "total": 163
+          },
+          "stop": {
+            "after_first": 114,
+            "matches": 115,
+            "propagated": 0,
+            "total": 115
+          }
+        }
+      }
+    },
+    "C-T3": {
+      "free": {
+        "all": [
+          695,
+          2057
+        ],
+        "fields": {
+          "argument": {
+            "after_first": 291,
+            "first": 39,
+            "matches": 227,
+            "missing": 54,
+            "propagated": 186,
+            "total": 452
+          },
+          "binding": {
+            "after_first": 108,
+            "first": 5,
+            "matches": 87,
+            "missing": 14,
+            "propagated": 52,
+            "total": 144
+          },
+          "branch_or_end": {
+            "after_first": 192,
+            "matches": 40,
+            "missing": 51,
+            "propagated": 168,
+            "total": 208
+          },
+          "constant": {
+            "after_first": 121,
+            "first": 36,
+            "matches": 47,
+            "missing": 19,
+            "propagated": 103,
+            "total": 186
+          },
+          "loop": {
+            "after_first": 50,
+            "first": 4,
+            "matches": 18,
+            "propagated": 42,
+            "total": 64
+          },
+          "operation": {
+            "after_first": 333,
+            "first": 15,
+            "matches": 94,
+            "missing": 48,
+            "propagated": 267,
+            "total": 376
+          },
+          "reference": {
+            "after_first": 321,
+            "first": 10,
+            "matches": 79,
+            "missing": 61,
+            "propagated": 260,
+            "total": 349
+          },
+          "return": {
+            "after_first": 149,
+            "matches": 58,
+            "missing": 65,
+            "propagated": 105,
+            "total": 163
+          },
+          "stop": {
+            "after_first": 109,
+            "matches": 45,
+            "missing": 53,
+            "propagated": 70,
+            "total": 115
+          }
+        }
+      },
+      "teacher": {
+        "all": [
+          1175,
+          2057
+        ],
+        "fields": {
+          "argument": {
+            "after_first": 291,
+            "first": 39,
+            "matches": 271,
+            "propagated": 142,
+            "total": 452
+          },
+          "binding": {
+            "after_first": 108,
+            "first": 5,
+            "matches": 114,
+            "propagated": 25,
+            "total": 144
+          },
+          "branch_or_end": {
+            "after_first": 192,
+            "matches": 102,
+            "propagated": 106,
+            "total": 208
+          },
+          "constant": {
+            "after_first": 121,
+            "first": 37,
+            "matches": 73,
+            "propagated": 76,
+            "total": 186
+          },
+          "loop": {
+            "after_first": 50,
+            "first": 4,
+            "matches": 21,
+            "propagated": 39,
+            "total": 64
+          },
+          "operation": {
+            "after_first": 334,
+            "first": 14,
+            "matches": 131,
+            "propagated": 231,
+            "total": 376
+          },
+          "reference": {
+            "after_first": 321,
+            "first": 10,
+            "matches": 214,
+            "propagated": 125,
+            "total": 349
+          },
+          "return": {
+            "after_first": 149,
+            "matches": 134,
+            "propagated": 29,
+            "total": 163
+          },
+          "stop": {
+            "after_first": 109,
+            "matches": 115,
+            "propagated": 0,
+            "total": 115
+          }
+        }
+      }
+    },
+    "C-T7": {
+      "free": {
+        "all": [
+          615,
+          2057
+        ],
+        "fields": {
+          "argument": {
+            "after_first": 323,
+            "first": 52,
+            "matches": 200,
+            "missing": 48,
+            "propagated": 200,
+            "total": 452
+          },
+          "binding": {
+            "after_first": 124,
+            "first": 2,
+            "matches": 85,
+            "missing": 3,
+            "propagated": 57,
+            "total": 144
+          },
+          "branch_or_end": {
+            "after_first": 206,
+            "matches": 45,
+            "missing": 32,
+            "propagated": 163,
+            "total": 208
+          },
+          "constant": {
+            "after_first": 135,
+            "first": 37,
+            "matches": 37,
+            "missing": 13,
+            "propagated": 112,
+            "total": 186
+          },
+          "loop": {
+            "after_first": 52,
+            "first": 1,
+            "matches": 31,
+            "propagated": 32,
+            "total": 64
+          },
+          "operation": {
+            "after_first": 359,
+            "first": 10,
+            "matches": 66,
+            "missing": 25,
+            "propagated": 300,
+            "total": 376
+          },
+          "reference": {
+            "after_first": 334,
+            "first": 11,
+            "matches": 69,
+            "missing": 49,
+            "propagated": 269,
+            "total": 349
+          },
+          "return": {
+            "after_first": 160,
+            "matches": 49,
+            "missing": 69,
+            "propagated": 114,
+            "total": 163
+          },
+          "stop": {
+            "after_first": 113,
+            "matches": 33,
+            "missing": 67,
+            "propagated": 82,
+            "total": 115
+          }
+        }
+      },
+      "teacher": {
+        "all": [
+          1169,
+          2057
+        ],
+        "fields": {
+          "argument": {
+            "after_first": 323,
+            "first": 51,
+            "matches": 256,
+            "propagated": 145,
+            "total": 452
+          },
+          "binding": {
+            "after_first": 124,
+            "first": 2,
+            "matches": 116,
+            "propagated": 26,
+            "total": 144
+          },
+          "branch_or_end": {
+            "after_first": 206,
+            "matches": 125,
+            "propagated": 83,
+            "total": 208
+          },
+          "constant": {
+            "after_first": 134,
+            "first": 37,
+            "matches": 75,
+            "propagated": 74,
+            "total": 186
+          },
+          "loop": {
+            "after_first": 52,
+            "first": 1,
+            "matches": 31,
+            "propagated": 32,
+            "total": 64
+          },
+          "operation": {
+            "after_first": 358,
+            "first": 11,
+            "matches": 99,
+            "propagated": 266,
+            "total": 376
+          },
+          "reference": {
+            "after_first": 334,
+            "first": 11,
+            "matches": 207,
+            "propagated": 131,
+            "total": 349
+          },
+          "return": {
+            "after_first": 160,
+            "matches": 145,
+            "propagated": 18,
+            "total": 163
+          },
+          "stop": {
+            "after_first": 113,
+            "matches": 115,
+            "propagated": 0,
+            "total": 115
+          }
+        }
+      }
+    },
+    "D-R1": {
+      "free": {
+        "all": [
+          644,
+          2057
+        ],
+        "fields": {
+          "argument": {
+            "after_first": 310,
+            "first": 37,
+            "matches": 186,
+            "missing": 67,
+            "propagated": 229,
+            "total": 452
+          },
+          "binding": {
+            "after_first": 108,
+            "first": 12,
+            "matches": 72,
+            "missing": 16,
+            "propagated": 60,
+            "total": 144
+          },
+          "branch_or_end": {
+            "after_first": 203,
+            "matches": 42,
+            "missing": 51,
+            "propagated": 166,
+            "total": 208
+          },
+          "constant": {
+            "after_first": 123,
+            "first": 38,
+            "matches": 50,
+            "missing": 22,
+            "propagated": 98,
+            "total": 186
+          },
+          "loop": {
+            "after_first": 53,
+            "first": 2,
+            "matches": 14,
+            "propagated": 48,
+            "total": 64
+          },
+          "operation": {
+            "after_first": 344,
+            "first": 9,
+            "matches": 114,
+            "missing": 59,
+            "propagated": 253,
+            "total": 376
+          },
+          "reference": {
+            "after_first": 331,
+            "first": 9,
+            "matches": 90,
+            "missing": 64,
+            "propagated": 250,
+            "total": 349
+          },
+          "return": {
+            "after_first": 154,
+            "matches": 43,
+            "missing": 67,
+            "propagated": 120,
+            "total": 163
+          },
+          "stop": {
+            "after_first": 107,
+            "matches": 33,
+            "missing": 64,
+            "propagated": 82,
+            "total": 115
+          }
+        }
+      },
+      "teacher": {
+        "all": [
+          1306,
+          2057
+        ],
+        "fields": {
+          "argument": {
+            "after_first": 311,
+            "first": 36,
+            "matches": 280,
+            "propagated": 136,
+            "total": 452
+          },
+          "binding": {
+            "after_first": 109,
+            "first": 12,
+            "matches": 118,
+            "propagated": 14,
+            "total": 144
+          },
+          "branch_or_end": {
+            "after_first": 203,
+            "matches": 156,
+            "propagated": 52,
+            "total": 208
+          },
+          "constant": {
+            "after_first": 123,
+            "first": 38,
+            "matches": 96,
+            "propagated": 52,
+            "total": 186
+          },
+          "loop": {
+            "after_first": 53,
+            "first": 2,
+            "matches": 28,
+            "propagated": 34,
+            "total": 64
+          },
+          "operation": {
+            "after_first": 344,
+            "first": 10,
+            "matches": 153,
+            "propagated": 213,
+            "total": 376
+          },
+          "reference": {
+            "after_first": 332,
+            "first": 9,
+            "matches": 232,
+            "propagated": 108,
+            "total": 349
+          },
+          "return": {
+            "after_first": 154,
+            "matches": 129,
+            "propagated": 34,
+            "total": 163
+          },
+          "stop": {
+            "after_first": 107,
+            "matches": 114,
+            "missing": 1,
+            "propagated": 1,
+            "total": 115
+          }
+        }
+      }
+    },
+    "D-R2": {
+      "free": {
+        "all": [
+          138,
+          2057
+        ],
+        "fields": {
+          "argument": {
+            "after_first": 348,
+            "first": 40,
+            "matches": 77,
+            "missing": 154,
+            "propagated": 335,
+            "total": 452
+          },
+          "binding": {
+            "after_first": 110,
+            "first": 34,
+            "matches": 5,
+            "missing": 45,
+            "propagated": 105,
+            "total": 144
+          },
+          "branch_or_end": {
+            "after_first": 208,
+            "missing": 139,
+            "propagated": 208,
+            "total": 208
+          },
+          "constant": {
+            "after_first": 138,
+            "first": 39,
+            "matches": 15,
+            "missing": 62,
+            "propagated": 132,
+            "total": 186
+          },
+          "loop": {
+            "after_first": 64,
+            "missing": 3,
+            "propagated": 64,
+            "total": 64
+          },
+          "operation": {
+            "after_first": 369,
+            "first": 2,
+            "matches": 27,
+            "missing": 158,
+            "propagated": 347,
+            "total": 376
+          },
+          "reference": {
+            "after_first": 349,
+            "matches": 9,
+            "missing": 167,
+            "propagated": 340,
+            "total": 349
+          },
+          "return": {
+            "after_first": 163,
+            "matches": 4,
+            "missing": 122,
+            "propagated": 159,
+            "total": 163
+          },
+          "stop": {
+            "after_first": 115,
+            "matches": 1,
+            "missing": 106,
+            "propagated": 114,
+            "total": 115
+          }
+        }
+      },
+      "teacher": {
+        "all": [
+          957,
+          2057
+        ],
+        "fields": {
+          "argument": {
+            "after_first": 348,
+            "first": 40,
+            "matches": 207,
+            "propagated": 205,
+            "total": 452
+          },
+          "binding": {
+            "after_first": 110,
+            "first": 34,
+            "matches": 25,
+            "propagated": 85,
+            "total": 144
+          },
+          "branch_or_end": {
+            "after_first": 208,
+            "matches": 128,
+            "propagated": 80,
+            "total": 208
+          },
+          "constant": {
+            "after_first": 138,
+            "first": 39,
+            "matches": 32,
+            "propagated": 115,
+            "total": 186
+          },
+          "loop": {
+            "after_first": 64,
+            "matches": 28,
+            "propagated": 36,
+            "total": 64
+          },
+          "operation": {
+            "after_first": 369,
+            "first": 2,
+            "matches": 107,
+            "propagated": 267,
+            "total": 376
+          },
+          "reference": {
+            "after_first": 349,
+            "matches": 167,
+            "propagated": 182,
+            "total": 349
+          },
+          "return": {
+            "after_first": 163,
+            "matches": 148,
+            "propagated": 15,
+            "total": 163
+          },
+          "stop": {
+            "after_first": 115,
+            "matches": 115,
+            "propagated": 0,
+            "total": 115
+          }
+        }
+      }
+    },
+    "D-R3": {
+      "free": {
+        "all": [
+          104,
+          2057
+        ],
+        "fields": {
+          "argument": {
+            "after_first": 353,
+            "first": 98,
+            "matches": 7,
+            "missing": 69,
+            "propagated": 347,
+            "total": 452
+          },
+          "binding": {
+            "after_first": 144,
+            "matches": 10,
+            "propagated": 134,
+            "total": 144
+          },
+          "branch_or_end": {
+            "after_first": 208,
+            "matches": 6,
+            "missing": 22,
+            "propagated": 202,
+            "total": 208
+          },
+          "constant": {
+            "after_first": 169,
+            "first": 17,
+            "missing": 16,
+            "propagated": 169,
+            "total": 186
+          },
+          "loop": {
+            "after_first": 64,
+            "propagated": 64,
+            "total": 64
+          },
+          "operation": {
+            "after_first": 376,
+            "matches": 16,
+            "missing": 41,
+            "propagated": 360,
+            "total": 376
+          },
+          "reference": {
+            "after_first": 349,
+            "matches": 35,
+            "missing": 35,
+            "propagated": 314,
+            "total": 349
+          },
+          "return": {
+            "after_first": 163,
+            "matches": 15,
+            "missing": 72,
+            "propagated": 148,
+            "total": 163
+          },
+          "stop": {
+            "after_first": 115,
+            "matches": 15,
+            "missing": 70,
+            "propagated": 100,
+            "total": 115
+          }
+        }
+      },
+      "teacher": {
+        "all": [
+          710,
+          2057
+        ],
+        "fields": {
+          "argument": {
+            "after_first": 353,
+            "first": 98,
+            "matches": 41,
+            "propagated": 313,
+            "total": 452
+          },
+          "binding": {
+            "after_first": 144,
+            "matches": 68,
+            "propagated": 76,
+            "total": 144
+          },
+          "branch_or_end": {
+            "after_first": 208,
+            "matches": 128,
+            "propagated": 80,
+            "total": 208
+          },
+          "constant": {
+            "after_first": 169,
+            "first": 17,
+            "matches": 4,
+            "propagated": 165,
+            "total": 186
+          },
+          "loop": {
+            "after_first": 64,
+            "matches": 30,
+            "propagated": 34,
+            "total": 64
+          },
+          "operation": {
+            "after_first": 376,
+            "matches": 49,
+            "propagated": 327,
+            "total": 376
+          },
+          "reference": {
+            "after_first": 349,
+            "matches": 124,
+            "propagated": 225,
+            "total": 349
+          },
+          "return": {
+            "after_first": 163,
+            "matches": 151,
+            "propagated": 12,
+            "total": 163
+          },
+          "stop": {
+            "after_first": 115,
+            "matches": 115,
+            "propagated": 0,
+            "total": 115
+          }
+        }
+      }
+    },
+    "D-T1": {
+      "free": {
+        "all": [
+          54,
+          2057
+        ],
+        "fields": {
+          "argument": {
+            "after_first": 349,
+            "first": 67,
+            "matches": 36,
+            "missing": 156,
+            "propagated": 349,
+            "total": 452
+          },
+          "binding": {
+            "after_first": 130,
+            "first": 14,
+            "missing": 68,
+            "propagated": 130,
+            "total": 144
+          },
+          "branch_or_end": {
+            "after_first": 208,
+            "matches": 6,
+            "missing": 136,
+            "propagated": 202,
+            "total": 208
+          },
+          "constant": {
+            "after_first": 152,
+            "first": 34,
+            "missing": 73,
+            "propagated": 152,
+            "total": 186
+          },
+          "loop": {
+            "after_first": 64,
+            "missing": 44,
+            "propagated": 64,
+            "total": 64
+          },
+          "operation": {
+            "after_first": 376,
+            "matches": 3,
+            "missing": 221,
+            "propagated": 373,
+            "total": 376
+          },
+          "reference": {
+            "after_first": 349,
+            "matches": 9,
+            "missing": 251,
+            "propagated": 340,
+            "total": 349
+          },
+          "return": {
+            "after_first": 163,
+            "missing": 87,
+            "propagated": 163,
+            "total": 163
+          },
+          "stop": {
+            "after_first": 115,
+            "missing": 58,
+            "propagated": 115,
+            "total": 115
+          }
+        }
+      },
+      "teacher": {
+        "all": [
+          809,
+          2057
+        ],
+        "fields": {
+          "argument": {
+            "after_first": 349,
+            "first": 66,
+            "matches": 88,
+            "propagated": 298,
+            "total": 452
+          },
+          "binding": {
+            "after_first": 128,
+            "first": 16,
+            "matches": 67,
+            "propagated": 61,
+            "total": 144
+          },
+          "branch_or_end": {
+            "after_first": 208,
+            "matches": 128,
+            "propagated": 80,
+            "total": 208
+          },
+          "constant": {
+            "after_first": 153,
+            "first": 33,
+            "propagated": 153,
+            "total": 186
+          },
+          "loop": {
+            "after_first": 64,
+            "matches": 32,
+            "propagated": 32,
+            "total": 64
+          },
+          "operation": {
+            "after_first": 376,
+            "matches": 28,
+            "propagated": 348,
+            "total": 376
+          },
+          "reference": {
+            "after_first": 349,
+            "matches": 205,
+            "propagated": 144,
+            "total": 349
+          },
+          "return": {
+            "after_first": 163,
+            "matches": 146,
+            "propagated": 17,
+            "total": 163
+          },
+          "stop": {
+            "after_first": 115,
+            "matches": 115,
+            "propagated": 0,
+            "total": 115
+          }
+        }
+      }
+    },
+    "D-T3": {
+      "free": {
+        "all": [
+          753,
+          2057
+        ],
+        "fields": {
+          "argument": {
+            "after_first": 269,
+            "first": 40,
+            "matches": 224,
+            "missing": 57,
+            "propagated": 188,
+            "total": 452
+          },
+          "binding": {
+            "after_first": 102,
+            "first": 7,
+            "matches": 78,
+            "missing": 14,
+            "propagated": 59,
+            "total": 144
+          },
+          "branch_or_end": {
+            "after_first": 190,
+            "matches": 54,
+            "missing": 48,
+            "propagated": 154,
+            "total": 208
+          },
+          "constant": {
+            "after_first": 116,
+            "first": 31,
+            "matches": 56,
+            "missing": 20,
+            "propagated": 99,
+            "total": 186
+          },
+          "loop": {
+            "after_first": 51,
+            "first": 2,
+            "matches": 14,
+            "propagated": 48,
+            "total": 64
+          },
+          "operation": {
+            "after_first": 316,
+            "first": 8,
+            "matches": 129,
+            "missing": 45,
+            "propagated": 239,
+            "total": 376
+          },
+          "reference": {
+            "after_first": 312,
+            "first": 11,
+            "matches": 98,
+            "missing": 48,
+            "propagated": 240,
+            "total": 349
+          },
+          "return": {
+            "after_first": 138,
+            "matches": 58,
+            "missing": 59,
+            "propagated": 105,
+            "total": 163
+          },
+          "stop": {
+            "after_first": 99,
+            "matches": 42,
+            "missing": 57,
+            "propagated": 73,
+            "total": 115
+          }
+        }
+      },
+      "teacher": {
+        "all": [
+          1313,
+          2057
+        ],
+        "fields": {
+          "argument": {
+            "after_first": 270,
+            "first": 41,
+            "matches": 284,
+            "propagated": 127,
+            "total": 452
+          },
+          "binding": {
+            "after_first": 102,
+            "first": 7,
+            "matches": 122,
+            "propagated": 15,
+            "total": 144
+          },
+          "branch_or_end": {
+            "after_first": 190,
+            "matches": 151,
+            "propagated": 57,
+            "total": 208
+          },
+          "constant": {
+            "after_first": 116,
+            "first": 31,
+            "matches": 98,
+            "propagated": 57,
+            "total": 186
+          },
+          "loop": {
+            "after_first": 52,
+            "first": 2,
+            "matches": 29,
+            "propagated": 33,
+            "total": 64
+          },
+          "operation": {
+            "after_first": 317,
+            "first": 8,
+            "matches": 162,
+            "propagated": 206,
+            "total": 376
+          },
+          "reference": {
+            "after_first": 313,
+            "first": 10,
+            "matches": 223,
+            "propagated": 116,
+            "total": 349
+          },
+          "return": {
+            "after_first": 138,
+            "matches": 129,
+            "propagated": 34,
+            "total": 163
+          },
+          "stop": {
+            "after_first": 99,
+            "matches": 115,
+            "propagated": 0,
+            "total": 115
+          }
+        }
+      }
+    },
+    "D-T7": {
+      "free": {
+        "all": [
+          714,
+          2057
+        ],
+        "fields": {
+          "argument": {
+            "after_first": 303,
+            "first": 35,
+            "matches": 220,
+            "missing": 39,
+            "propagated": 197,
+            "total": 452
+          },
+          "binding": {
+            "after_first": 115,
+            "first": 2,
+            "matches": 99,
+            "missing": 11,
+            "propagated": 43,
+            "total": 144
+          },
+          "branch_or_end": {
+            "after_first": 200,
+            "matches": 62,
+            "missing": 26,
+            "propagated": 146,
+            "total": 208
+          },
+          "constant": {
+            "after_first": 121,
+            "first": 40,
+            "matches": 54,
+            "missing": 18,
+            "propagated": 92,
+            "total": 186
+          },
+          "loop": {
+            "after_first": 44,
+            "first": 1,
+            "matches": 26,
+            "missing": 1,
+            "propagated": 37,
+            "total": 64
+          },
+          "operation": {
+            "after_first": 344,
+            "first": 14,
+            "matches": 89,
+            "missing": 36,
+            "propagated": 273,
+            "total": 376
+          },
+          "reference": {
+            "after_first": 322,
+            "first": 19,
+            "matches": 91,
+            "missing": 30,
+            "propagated": 239,
+            "total": 349
+          },
+          "return": {
+            "after_first": 155,
+            "matches": 44,
+            "missing": 65,
+            "propagated": 119,
+            "total": 163
+          },
+          "stop": {
+            "after_first": 111,
+            "matches": 29,
+            "missing": 67,
+            "propagated": 86,
+            "total": 115
+          }
+        }
+      },
+      "teacher": {
+        "all": [
+          1255,
+          2057
+        ],
+        "fields": {
+          "argument": {
+            "after_first": 303,
+            "first": 34,
+            "matches": 273,
+            "propagated": 145,
+            "total": 452
+          },
+          "binding": {
+            "after_first": 115,
+            "first": 2,
+            "matches": 118,
+            "propagated": 24,
+            "total": 144
+          },
+          "branch_or_end": {
+            "after_first": 200,
+            "matches": 148,
+            "propagated": 60,
+            "total": 208
+          },
+          "constant": {
+            "after_first": 120,
+            "first": 40,
+            "matches": 90,
+            "propagated": 56,
+            "total": 186
+          },
+          "loop": {
+            "after_first": 44,
+            "first": 1,
+            "matches": 28,
+            "propagated": 35,
+            "total": 64
+          },
+          "operation": {
+            "after_first": 343,
+            "first": 15,
+            "matches": 138,
+            "propagated": 223,
+            "total": 376
+          },
+          "reference": {
+            "after_first": 322,
+            "first": 19,
+            "matches": 213,
+            "propagated": 117,
+            "total": 349
+          },
+          "return": {
+            "after_first": 155,
+            "matches": 132,
+            "propagated": 31,
+            "total": 163
+          },
+          "stop": {
+            "after_first": 111,
+            "matches": 115,
+            "propagated": 0,
+            "total": 115
+          }
+        }
+      }
+    },
+    "E-T3": {
+      "free": {
+        "all": [
+          651,
+          2057
+        ],
+        "fields": {
+          "argument": {
+            "after_first": 300,
+            "first": 42,
+            "matches": 218,
+            "missing": 32,
+            "propagated": 192,
+            "total": 452
+          },
+          "binding": {
+            "after_first": 106,
+            "first": 2,
+            "matches": 88,
+            "missing": 7,
+            "propagated": 54,
+            "total": 144
+          },
+          "branch_or_end": {
+            "after_first": 206,
+            "matches": 40,
+            "missing": 23,
+            "propagated": 168,
+            "total": 208
+          },
+          "constant": {
+            "after_first": 130,
+            "first": 33,
+            "matches": 46,
+            "missing": 18,
+            "propagated": 107,
+            "total": 186
+          },
+          "loop": {
+            "after_first": 41,
+            "first": 1,
+            "matches": 29,
+            "propagated": 34,
+            "total": 64
+          },
+          "operation": {
+            "after_first": 346,
+            "first": 11,
+            "matches": 84,
+            "missing": 30,
+            "propagated": 281,
+            "total": 376
+          },
+          "reference": {
+            "after_first": 319,
+            "first": 22,
+            "matches": 85,
+            "missing": 30,
+            "propagated": 242,
+            "total": 349
+          },
+          "return": {
+            "after_first": 159,
+            "first": 1,
+            "matches": 33,
+            "missing": 45,
+            "propagated": 129,
+            "total": 163
+          },
+          "stop": {
+            "after_first": 112,
+            "matches": 28,
+            "missing": 57,
+            "propagated": 87,
+            "total": 115
+          }
+        }
+      },
+      "teacher": {
+        "all": [
+          1255,
+          2057
+        ],
+        "fields": {
+          "argument": {
+            "after_first": 300,
+            "first": 42,
+            "matches": 283,
+            "propagated": 127,
+            "total": 452
+          },
+          "binding": {
+            "after_first": 106,
+            "first": 2,
+            "matches": 130,
+            "propagated": 12,
+            "total": 144
+          },
+          "branch_or_end": {
+            "after_first": 206,
+            "matches": 143,
+            "propagated": 65,
+            "total": 208
+          },
+          "constant": {
+            "after_first": 130,
+            "first": 33,
+            "matches": 85,
+            "propagated": 68,
+            "total": 186
+          },
+          "loop": {
+            "after_first": 41,
+            "first": 1,
+            "matches": 31,
+            "propagated": 32,
+            "total": 64
+          },
+          "operation": {
+            "after_first": 346,
+            "first": 11,
+            "matches": 99,
+            "propagated": 266,
+            "total": 376
+          },
+          "reference": {
+            "after_first": 319,
+            "first": 22,
+            "matches": 251,
+            "propagated": 76,
+            "total": 349
+          },
+          "return": {
+            "after_first": 159,
+            "first": 1,
+            "matches": 118,
+            "propagated": 44,
+            "total": 163
+          },
+          "stop": {
+            "after_first": 112,
+            "matches": 115,
+            "propagated": 0,
+            "total": 115
+          }
+        }
+      }
+    },
+    "E-T7": {
+      "free": {
+        "all": [
+          597,
+          2057
+        ],
+        "fields": {
+          "argument": {
+            "after_first": 305,
+            "first": 41,
+            "matches": 203,
+            "missing": 41,
+            "propagated": 208,
+            "total": 452
+          },
+          "binding": {
+            "after_first": 106,
+            "first": 7,
+            "matches": 81,
+            "missing": 1,
+            "propagated": 56,
+            "total": 144
+          },
+          "branch_or_end": {
+            "after_first": 200,
+            "matches": 42,
+            "missing": 11,
+            "propagated": 166,
+            "total": 208
+          },
+          "constant": {
+            "after_first": 132,
+            "first": 35,
+            "matches": 41,
+            "missing": 11,
+            "propagated": 110,
+            "total": 186
+          },
+          "loop": {
+            "after_first": 44,
+            "first": 6,
+            "matches": 19,
+            "propagated": 39,
+            "total": 64
+          },
+          "operation": {
+            "after_first": 347,
+            "first": 9,
+            "matches": 70,
+            "missing": 26,
+            "propagated": 297,
+            "total": 376
+          },
+          "reference": {
+            "after_first": 324,
+            "first": 14,
+            "matches": 78,
+            "missing": 15,
+            "propagated": 257,
+            "total": 349
+          },
+          "return": {
+            "after_first": 157,
+            "first": 1,
+            "matches": 37,
+            "missing": 58,
+            "propagated": 125,
+            "total": 163
+          },
+          "stop": {
+            "after_first": 113,
+            "matches": 26,
+            "missing": 66,
+            "propagated": 89,
+            "total": 115
+          }
+        }
+      },
+      "teacher": {
+        "all": [
+          1251,
+          2057
+        ],
+        "fields": {
+          "argument": {
+            "after_first": 305,
+            "first": 41,
+            "matches": 276,
+            "propagated": 135,
+            "total": 452
+          },
+          "binding": {
+            "after_first": 106,
+            "first": 7,
+            "matches": 129,
+            "propagated": 8,
+            "total": 144
+          },
+          "branch_or_end": {
+            "after_first": 200,
+            "matches": 147,
+            "propagated": 61,
+            "total": 208
+          },
+          "constant": {
+            "after_first": 132,
+            "first": 35,
+            "matches": 90,
+            "propagated": 61,
+            "total": 186
+          },
+          "loop": {
+            "after_first": 44,
+            "first": 6,
+            "matches": 26,
+            "propagated": 32,
+            "total": 64
+          },
+          "operation": {
+            "after_first": 347,
+            "first": 9,
+            "matches": 100,
+            "propagated": 267,
+            "total": 376
+          },
+          "reference": {
+            "after_first": 324,
+            "first": 14,
+            "matches": 235,
+            "propagated": 100,
+            "total": 349
+          },
+          "return": {
+            "after_first": 157,
+            "first": 1,
+            "matches": 133,
+            "propagated": 29,
+            "total": 163
+          },
+          "stop": {
+            "after_first": 113,
+            "matches": 115,
+            "propagated": 0,
+            "total": 115
+          }
+        }
+      }
+    },
+    "F-T3": {
+      "free": {
+        "all": [
+          612,
+          2057
+        ],
+        "fields": {
+          "argument": {
+            "after_first": 321,
+            "first": 52,
+            "matches": 192,
+            "missing": 51,
+            "propagated": 208,
+            "total": 452
+          },
+          "binding": {
+            "after_first": 115,
+            "first": 6,
+            "matches": 83,
+            "missing": 2,
+            "propagated": 55,
+            "total": 144
+          },
+          "branch_or_end": {
+            "after_first": 207,
+            "matches": 42,
+            "missing": 34,
+            "propagated": 166,
+            "total": 208
+          },
+          "constant": {
+            "after_first": 138,
+            "first": 28,
+            "matches": 26,
+            "missing": 16,
+            "propagated": 132,
+            "total": 186
+          },
+          "loop": {
+            "after_first": 52,
+            "matches": 32,
+            "propagated": 32,
+            "total": 64
+          },
+          "operation": {
+            "after_first": 349,
+            "first": 16,
+            "matches": 58,
+            "missing": 26,
+            "propagated": 302,
+            "total": 376
+          },
+          "reference": {
+            "after_first": 333,
+            "first": 12,
+            "matches": 74,
+            "missing": 22,
+            "propagated": 263,
+            "total": 349
+          },
+          "return": {
+            "after_first": 162,
+            "matches": 59,
+            "missing": 48,
+            "propagated": 104,
+            "total": 163
+          },
+          "stop": {
+            "after_first": 114,
+            "matches": 46,
+            "missing": 37,
+            "propagated": 69,
+            "total": 115
+          }
+        }
+      },
+      "teacher": {
+        "all": [
+          1251,
+          2057
+        ],
+        "fields": {
+          "argument": {
+            "after_first": 321,
+            "first": 52,
+            "matches": 286,
+            "propagated": 114,
+            "total": 452
+          },
+          "binding": {
+            "after_first": 115,
+            "first": 6,
+            "matches": 134,
+            "propagated": 4,
+            "total": 144
+          },
+          "branch_or_end": {
+            "after_first": 207,
+            "matches": 148,
+            "propagated": 60,
+            "total": 208
+          },
+          "constant": {
+            "after_first": 138,
+            "first": 29,
+            "matches": 60,
+            "propagated": 97,
+            "total": 186
+          },
+          "loop": {
+            "after_first": 52,
+            "matches": 32,
+            "propagated": 32,
+            "total": 64
+          },
+          "operation": {
+            "after_first": 350,
+            "first": 15,
+            "matches": 124,
+            "propagated": 237,
+            "total": 376
+          },
+          "reference": {
+            "after_first": 333,
+            "first": 12,
+            "matches": 221,
+            "propagated": 116,
+            "total": 349
+          },
+          "return": {
+            "after_first": 162,
+            "matches": 131,
+            "propagated": 32,
+            "total": 163
+          },
+          "stop": {
+            "after_first": 114,
+            "matches": 115,
+            "propagated": 0,
+            "total": 115
+          }
+        }
+      }
+    },
+    "F-T7": {
+      "free": {
+        "all": [
+          598,
+          2057
+        ],
+        "fields": {
+          "argument": {
+            "after_first": 325,
+            "first": 50,
+            "matches": 186,
+            "missing": 68,
+            "propagated": 216,
+            "total": 452
+          },
+          "binding": {
+            "after_first": 116,
+            "first": 8,
+            "matches": 84,
+            "missing": 2,
+            "propagated": 52,
+            "total": 144
+          },
+          "branch_or_end": {
+            "after_first": 208,
+            "matches": 49,
+            "missing": 36,
+            "propagated": 159,
+            "total": 208
+          },
+          "constant": {
+            "after_first": 140,
+            "first": 32,
+            "matches": 24,
+            "missing": 16,
+            "propagated": 130,
+            "total": 186
+          },
+          "loop": {
+            "after_first": 52,
+            "first": 1,
+            "matches": 28,
+            "propagated": 35,
+            "total": 64
+          },
+          "operation": {
+            "after_first": 355,
+            "first": 12,
+            "matches": 53,
+            "missing": 29,
+            "propagated": 311,
+            "total": 376
+          },
+          "reference": {
+            "after_first": 334,
+            "first": 11,
+            "matches": 83,
+            "missing": 20,
+            "propagated": 255,
+            "total": 349
+          },
+          "return": {
+            "after_first": 162,
+            "matches": 53,
+            "missing": 60,
+            "propagated": 110,
+            "total": 163
+          },
+          "stop": {
+            "after_first": 114,
+            "matches": 38,
+            "missing": 48,
+            "propagated": 77,
+            "total": 115
+          }
+        }
+      },
+      "teacher": {
+        "all": [
+          1235,
+          2057
+        ],
+        "fields": {
+          "argument": {
+            "after_first": 325,
+            "first": 50,
+            "matches": 284,
+            "propagated": 118,
+            "total": 452
+          },
+          "binding": {
+            "after_first": 116,
+            "first": 8,
+            "matches": 131,
+            "propagated": 5,
+            "total": 144
+          },
+          "branch_or_end": {
+            "after_first": 208,
+            "matches": 152,
+            "propagated": 56,
+            "total": 208
+          },
+          "constant": {
+            "after_first": 140,
+            "first": 32,
+            "matches": 51,
+            "propagated": 103,
+            "total": 186
+          },
+          "loop": {
+            "after_first": 52,
+            "first": 1,
+            "matches": 31,
+            "propagated": 32,
+            "total": 64
+          },
+          "operation": {
+            "after_first": 355,
+            "first": 12,
+            "matches": 119,
+            "propagated": 245,
+            "total": 376
+          },
+          "reference": {
+            "after_first": 334,
+            "first": 11,
+            "matches": 217,
+            "propagated": 121,
+            "total": 349
+          },
+          "return": {
+            "after_first": 162,
+            "matches": 135,
+            "propagated": 28,
+            "total": 163
+          },
+          "stop": {
+            "after_first": 114,
+            "matches": 115,
+            "propagated": 0,
+            "total": 115
+          }
+        }
+      }
+    },
+    "random-T3": {
+      "free": {
+        "all": [
+          634,
+          2057
+        ],
+        "fields": {
+          "argument": {
+            "after_first": 309,
+            "first": 15,
+            "matches": 238,
+            "missing": 53,
+            "propagated": 199,
+            "total": 452
+          },
+          "binding": {
+            "after_first": 108,
+            "matches": 92,
+            "missing": 17,
+            "propagated": 52,
+            "total": 144
+          },
+          "branch_or_end": {
+            "after_first": 208,
+            "matches": 35,
+            "missing": 37,
+            "propagated": 173,
+            "total": 208
+          },
+          "constant": {
+            "after_first": 109,
+            "first": 68,
+            "matches": 10,
+            "missing": 18,
+            "propagated": 108,
+            "total": 186
+          },
+          "loop": {
+            "after_first": 41,
+            "matches": 32,
+            "propagated": 32,
+            "total": 64
+          },
+          "operation": {
+            "after_first": 367,
+            "first": 9,
+            "matches": 62,
+            "missing": 27,
+            "propagated": 305,
+            "total": 376
+          },
+          "reference": {
+            "after_first": 326,
+            "first": 23,
+            "matches": 86,
+            "missing": 56,
+            "propagated": 240,
+            "total": 349
+          },
+          "return": {
+            "after_first": 163,
+            "matches": 43,
+            "missing": 73,
+            "propagated": 120,
+            "total": 163
+          },
+          "stop": {
+            "after_first": 115,
+            "matches": 36,
+            "missing": 64,
+            "propagated": 79,
+            "total": 115
+          }
+        }
+      },
+      "teacher": {
+        "all": [
+          1287,
+          2057
+        ],
+        "fields": {
+          "argument": {
+            "after_first": 309,
+            "first": 15,
+            "matches": 314,
+            "propagated": 123,
+            "total": 452
+          },
+          "binding": {
+            "after_first": 108,
+            "matches": 143,
+            "propagated": 1,
+            "total": 144
+          },
+          "branch_or_end": {
+            "after_first": 208,
+            "matches": 152,
+            "propagated": 56,
+            "total": 208
+          },
+          "constant": {
+            "after_first": 109,
+            "first": 68,
+            "matches": 30,
+            "propagated": 88,
+            "total": 186
+          },
+          "loop": {
+            "after_first": 41,
+            "matches": 32,
+            "propagated": 32,
+            "total": 64
+          },
+          "operation": {
+            "after_first": 367,
+            "first": 9,
+            "matches": 120,
+            "propagated": 247,
+            "total": 376
+          },
+          "reference": {
+            "after_first": 326,
+            "first": 23,
+            "matches": 237,
+            "propagated": 89,
+            "total": 349
+          },
+          "return": {
+            "after_first": 163,
+            "matches": 144,
+            "propagated": 19,
+            "total": 163
+          },
+          "stop": {
+            "after_first": 115,
+            "matches": 115,
+            "propagated": 0,
+            "total": 115
+          }
+        }
+      }
+    },
+    "random-T7": {
+      "free": {
+        "all": [
+          637,
+          2057
+        ],
+        "fields": {
+          "argument": {
+            "after_first": 311,
+            "first": 23,
+            "matches": 223,
+            "missing": 74,
+            "propagated": 206,
+            "total": 452
+          },
+          "binding": {
+            "after_first": 107,
+            "matches": 94,
+            "missing": 15,
+            "propagated": 50,
+            "total": 144
+          },
+          "branch_or_end": {
+            "after_first": 208,
+            "matches": 41,
+            "missing": 46,
+            "propagated": 167,
+            "total": 208
+          },
+          "constant": {
+            "after_first": 117,
+            "first": 65,
+            "matches": 5,
+            "missing": 18,
+            "propagated": 116,
+            "total": 186
+          },
+          "loop": {
+            "after_first": 41,
+            "matches": 32,
+            "propagated": 32,
+            "total": 64
+          },
+          "operation": {
+            "after_first": 372,
+            "first": 4,
+            "matches": 64,
+            "missing": 42,
+            "propagated": 308,
+            "total": 376
+          },
+          "reference": {
+            "after_first": 326,
+            "first": 23,
+            "matches": 93,
+            "missing": 51,
+            "propagated": 233,
+            "total": 349
+          },
+          "return": {
+            "after_first": 163,
+            "matches": 48,
+            "missing": 76,
+            "propagated": 115,
+            "total": 163
+          },
+          "stop": {
+            "after_first": 115,
+            "matches": 37,
+            "missing": 60,
+            "propagated": 78,
+            "total": 115
+          }
+        }
+      },
+      "teacher": {
+        "all": [
+          1214,
+          2057
+        ],
+        "fields": {
+          "argument": {
+            "after_first": 311,
+            "first": 23,
+            "matches": 288,
+            "propagated": 141,
+            "total": 452
+          },
+          "binding": {
+            "after_first": 107,
+            "matches": 142,
+            "propagated": 2,
+            "total": 144
+          },
+          "branch_or_end": {
+            "after_first": 208,
+            "matches": 147,
+            "propagated": 61,
+            "total": 208
+          },
+          "constant": {
+            "after_first": 117,
+            "first": 65,
+            "matches": 26,
+            "propagated": 95,
+            "total": 186
+          },
+          "loop": {
+            "after_first": 41,
+            "matches": 32,
+            "propagated": 32,
+            "total": 64
+          },
+          "operation": {
+            "after_first": 372,
+            "first": 4,
+            "matches": 97,
+            "propagated": 275,
+            "total": 376
+          },
+          "reference": {
+            "after_first": 326,
+            "first": 23,
+            "matches": 227,
+            "propagated": 99,
+            "total": 349
+          },
+          "return": {
+            "after_first": 163,
+            "matches": 141,
+            "propagated": 22,
+            "total": 163
+          },
+          "stop": {
+            "after_first": 115,
+            "matches": 114,
+            "missing": 1,
+            "propagated": 1,
+            "total": 115
+          }
+        }
+      }
+    }
+  },
+  "training": {
+    "A-23": {
+      "clipped_samples": 23,
+      "exposure": {
+        "translate": 480
+      },
+      "fields": {},
+      "final_loss": 0.2769668996334076,
+      "parameters": 1617194,
+      "peak_sampled_norm": 6.0742506980896,
+      "samples": 49,
+      "seconds": 20.753161158878356
+    },
+    "A-33": {
+      "clipped_samples": 16,
+      "exposure": {
+        "translate": 480
+      },
+      "fields": {},
+      "final_loss": 0.3079245090484619,
+      "parameters": 1617194,
+      "peak_sampled_norm": 6.583667278289795,
+      "samples": 49,
+      "seconds": 24.907816713210195
+    },
+    "A-43": {
+      "clipped_samples": 15,
+      "exposure": {
+        "translate": 480
+      },
+      "fields": {},
+      "final_loss": 0.24050793051719666,
+      "parameters": 1617194,
+      "peak_sampled_norm": 6.039077281951904,
+      "samples": 49,
+      "seconds": 23.46202375832945
+    },
+    "B-23": {
+      "clipped_samples": 16,
+      "exposure": {
+        "T1": 1440,
+        "T3": 7200,
+        "T7": 2880
+      },
+      "fields": {
+        "argument": [
+          73.21301018446684,
+          91
+        ],
+        "binding": [
+          11.238953114603646,
+          35
+        ],
+        "branch_or_end": [
+          6.502453233581036,
+          31
+        ],
+        "constant": [
+          40.85666289366782,
+          37
+        ],
+        "loop": [
+          1.3404603553935885,
+          7
+        ],
+        "operation": [
+          142.04788897931576,
+          74
+        ],
+        "reference": [
+          17.539746004971676,
+          61
+        ],
+        "return": [
+          8.970818173140287,
+          29
+        ],
+        "stop": [
+          2.569865378551185,
+          24
+        ]
+      },
+      "final_loss": 0.7543830275535583,
+      "parameters": 87808,
+      "peak_sampled_norm": 6.718559265136719,
+      "samples": 25,
+      "seconds": 18.352643766906112
+    },
+    "B-33": {
+      "clipped_samples": 13,
+      "exposure": {
+        "T1": 1440,
+        "T3": 7200,
+        "T7": 2880
+      },
+      "fields": {
+        "argument": [
+          78.16074861958623,
+          92
+        ],
+        "binding": [
+          14.24418837018311,
+          33
+        ],
+        "branch_or_end": [
+          6.802931884303689,
+          33
+        ],
+        "constant": [
+          34.711924785748124,
+          41
+        ],
+        "loop": [
+          1.6642977017909288,
+          7
+        ],
+        "operation": [
+          143.69415099918842,
+          73
+        ],
+        "reference": [
+          18.573684792558197,
+          60
+        ],
+        "return": [
+          13.557704230770469,
+          32
+        ],
+        "stop": [
+          1.9121534819714725,
+          24
+        ]
+      },
+      "final_loss": 0.7956868410110474,
+      "parameters": 87808,
+      "peak_sampled_norm": 6.749056339263916,
+      "samples": 25,
+      "seconds": 18.013175736181438
+    },
+    "B-43": {
+      "clipped_samples": 15,
+      "exposure": {
+        "T1": 1440,
+        "T3": 7200,
+        "T7": 2880
+      },
+      "fields": {
+        "argument": [
+          78.08129192516208,
+          98
+        ],
+        "binding": [
+          15.503150110016577,
+          47
+        ],
+        "branch_or_end": [
+          8.94636547146365,
+          39
+        ],
+        "constant": [
+          27.234467770904303,
+          35
+        ],
+        "loop": [
+          1.9157956021372229,
+          9
+        ],
+        "operation": [
+          148.55860320478678,
+          90
+        ],
+        "reference": [
+          31.274320606840774,
+          87
+        ],
+        "return": [
+          10.058912444859743,
+          30
+        ],
+        "stop": [
+          1.5392143395729363,
+          24
+        ]
+      },
+      "final_loss": 0.7853029370307922,
+      "parameters": 87808,
+      "peak_sampled_norm": 7.436347007751465,
+      "samples": 25,
+      "seconds": 18.84710754081607
+    },
+    "C-23": {
+      "clipped_samples": 24,
+      "exposure": {
+        "R1": 960,
+        "R2": 480,
+        "R3": 960,
+        "T1": 1440,
+        "T3": 4800,
+        "T7": 2880
+      },
+      "fields": {
+        "argument": [
+          22.30614041746594,
+          91
+        ],
+        "binding": [
+          1.3206044465769082,
+          35
+        ],
+        "branch_or_end": [
+          1.0967759252380347,
+          31
+        ],
+        "constant": [
+          14.700966848060489,
+          37
+        ],
+        "loop": [
+          0.0816191021585837,
+          7
+        ],
+        "operation": [
+          69.023499653209,
+          74
+        ],
+        "reference": [
+          2.791815120144747,
+          61
+        ],
+        "return": [
+          1.3242543714586645,
+          29
+        ],
+        "stop": [
+          0.07036430848529562,
+          24
+        ]
+      },
+      "final_loss": 0.3303140699863434,
+      "parameters": 253696,
+      "peak_sampled_norm": 11.127708435058594,
+      "samples": 25,
+      "seconds": 26.43874723603949
+    },
+    "C-33": {
+      "clipped_samples": 25,
+      "exposure": {
+        "R1": 960,
+        "R2": 480,
+        "R3": 960,
+        "T1": 1440,
+        "T3": 4800,
+        "T7": 2880
+      },
+      "fields": {
+        "argument": [
+          23.99536405893741,
+          92
+        ],
+        "binding": [
+          3.940942944260314,
+          33
+        ],
+        "branch_or_end": [
+          1.4576498626265675,
+          33
+        ],
+        "constant": [
+          10.008426742628217,
+          41
+        ],
+        "loop": [
+          0.10161664057523012,
+          7
+        ],
+        "operation": [
+          68.0735436193645,
+          73
+        ],
+        "reference": [
+          4.1367371220258065,
+          60
+        ],
+        "return": [
+          0.5296524072764441,
+          32
+        ],
+        "stop": [
+          0.237539911922795,
+          24
+        ]
+      },
+      "final_loss": 0.37152183055877686,
+      "parameters": 253696,
+      "peak_sampled_norm": 10.69405460357666,
+      "samples": 25,
+      "seconds": 25.708581247832626
+    },
+    "C-43": {
+      "clipped_samples": 23,
+      "exposure": {
+        "R1": 960,
+        "R2": 480,
+        "R3": 960,
+        "T1": 1440,
+        "T3": 4800,
+        "T7": 2880
+      },
+      "fields": {
+        "argument": [
+          20.12466186087113,
+          98
+        ],
+        "binding": [
+          1.6977767581120133,
+          47
+        ],
+        "branch_or_end": [
+          1.547611922447686,
+          39
+        ],
+        "constant": [
+          10.701151438057423,
+          35
+        ],
+        "loop": [
+          0.06795608391985297,
+          9
+        ],
+        "operation": [
+          84.33898366522044,
+          90
+        ],
+        "reference": [
+          3.854205292998813,
+          87
+        ],
+        "return": [
+          1.2381863431073725,
+          30
+        ],
+        "stop": [
+          0.09653902981517604,
+          24
+        ]
+      },
+      "final_loss": 0.36615756154060364,
+      "parameters": 253696,
+      "peak_sampled_norm": 12.314388275146484,
+      "samples": 25,
+      "seconds": 27.399131840094924
+    },
+    "D-23": {
+      "clipped_samples": 25,
+      "exposure": {
+        "T1": 1440,
+        "T3": 7200,
+        "T7": 2880
+      },
+      "fields": {
+        "argument": [
+          3.4186843197421695,
+          91
+        ],
+        "binding": [
+          0.20864264175179414,
+          35
+        ],
+        "branch_or_end": [
+          0.2509180441556964,
+          31
+        ],
+        "constant": [
+          2.664045670768246,
+          37
+        ],
+        "loop": [
+          0.018558145362476353,
+          7
+        ],
+        "operation": [
+          37.3679329236038,
+          74
+        ],
+        "reference": [
+          0.6515333885236032,
+          61
+        ],
+        "return": [
+          1.4169550540118507,
+          29
+        ],
+        "stop": [
+          0.01865021036246617,
+          24
+        ]
+      },
+      "final_loss": 0.1723519265651703,
+      "parameters": 253696,
+      "peak_sampled_norm": 6.756893634796143,
+      "samples": 25,
+      "seconds": 23.893499094061553
+    },
+    "D-33": {
+      "clipped_samples": 25,
+      "exposure": {
+        "T1": 1440,
+        "T3": 7200,
+        "T7": 2880
+      },
+      "fields": {
+        "argument": [
+          5.441363917329909,
+          92
+        ],
+        "binding": [
+          0.3150696188022266,
+          33
+        ],
+        "branch_or_end": [
+          0.26059499493567273,
+          33
+        ],
+        "constant": [
+          1.3550362253881758,
+          41
+        ],
+        "loop": [
+          0.018787256456562318,
+          7
+        ],
+        "operation": [
+          39.55617319373414,
+          73
+        ],
+        "reference": [
+          1.2039202927803672,
+          60
+        ],
+        "return": [
+          0.19575924352466245,
+          32
+        ],
+        "stop": [
+          0.02338982518631383,
+          24
+        ]
+      },
+      "final_loss": 0.20528584718704224,
+      "parameters": 253696,
+      "peak_sampled_norm": 6.884084224700928,
+      "samples": 25,
+      "seconds": 22.93619323708117
+    },
+    "D-43": {
+      "clipped_samples": 25,
+      "exposure": {
+        "T1": 1440,
+        "T3": 7200,
+        "T7": 2880
+      },
+      "fields": {
+        "argument": [
+          3.4197226438154757,
+          98
+        ],
+        "binding": [
+          0.33616923329100246,
+          47
+        ],
+        "branch_or_end": [
+          0.34143864722864237,
+          39
+        ],
+        "constant": [
+          1.6755103508476168,
+          35
+        ],
+        "loop": [
+          0.032165382348466665,
+          9
+        ],
+        "operation": [
+          40.64342332771048,
+          90
+        ],
+        "reference": [
+          2.1231792006473142,
+          87
+        ],
+        "return": [
+          0.35772172072029207,
+          30
+        ],
+        "stop": [
+          0.009357668432130595,
+          24
+        ]
+      },
+      "final_loss": 0.20314763486385345,
+      "parameters": 253696,
+      "peak_sampled_norm": 7.469637870788574,
+      "samples": 25,
+      "seconds": 22.85196409979835
+    },
+    "E-23": {
+      "clipped_samples": 9,
+      "exposure": {
+        "T1": 1440,
+        "T3": 4320,
+        "T6": 2880,
+        "T7": 2880
+      },
+      "fields": {},
+      "final_loss": 0.33982938528060913,
+      "parameters": 253696,
+      "peak_sampled_norm": 1.5311626195907593,
+      "samples": 25,
+      "seconds": 36.04527215100825
+    },
+    "E-33": {
+      "clipped_samples": 7,
+      "exposure": {
+        "T1": 1440,
+        "T3": 4320,
+        "T6": 2880,
+        "T7": 2880
+      },
+      "fields": {},
+      "final_loss": 0.4058179259300232,
+      "parameters": 253696,
+      "peak_sampled_norm": 2.2304840087890625,
+      "samples": 25,
+      "seconds": 31.428305241279304
+    },
+    "E-43": {
+      "clipped_samples": 7,
+      "exposure": {
+        "T1": 1440,
+        "T3": 4320,
+        "T6": 2880,
+        "T7": 2880
+      },
+      "fields": {},
+      "final_loss": 0.4452766180038452,
+      "parameters": 253696,
+      "peak_sampled_norm": 2.0291407108306885,
+      "samples": 25,
+      "seconds": 30.903468613978475
+    },
+    "F-23": {
+      "clipped_samples": 25,
+      "exposure": {
+        "T1": 1440,
+        "T3": 7200,
+        "T7": 2880
+      },
+      "fields": {
+        "argument": [
+          38.489400123857195,
+          91
+        ],
+        "binding": [
+          2.0196275912821875,
+          35
+        ],
+        "branch_or_end": [
+          0.7368455693358555,
+          31
+        ],
+        "constant": [
+          49.89661141112447,
+          37
+        ],
+        "loop": [
+          0.2778939723284566,
+          7
+        ],
+        "operation": [
+          67.95221298746765,
+          74
+        ],
+        "reference": [
+          3.548338373773923,
+          61
+        ],
+        "return": [
+          1.4308703206170321,
+          29
+        ],
+        "stop": [
+          0.02123074326391361,
+          24
+        ]
+      },
+      "final_loss": 0.4783658981323242,
+      "parameters": 253696,
+      "peak_sampled_norm": 4.348023891448975,
+      "samples": 25,
+      "seconds": 21.671650944277644
+    },
+    "F-33": {
+      "clipped_samples": 25,
+      "exposure": {
+        "T1": 1440,
+        "T3": 7200,
+        "T7": 2880
+      },
+      "fields": {
+        "argument": [
+          32.10935578027784,
+          92
+        ],
+        "binding": [
+          1.484026479505701,
+          33
+        ],
+        "branch_or_end": [
+          0.5982971207922674,
+          33
+        ],
+        "constant": [
+          21.60684866271913,
+          41
+        ],
+        "loop": [
+          0.001884941644675564,
+          7
+        ],
+        "operation": [
+          76.83694183174521,
+          73
+        ],
+        "reference": [
+          2.7152418426503573,
+          60
+        ],
+        "return": [
+          0.35465460697741946,
+          32
+        ],
+        "stop": [
+          0.014746411026862916,
+          24
+        ]
+      },
+      "final_loss": 0.39654219150543213,
+      "parameters": 253696,
+      "peak_sampled_norm": 4.013208389282227,
+      "samples": 25,
+      "seconds": 22.858877655118704
+    },
+    "F-43": {
+      "clipped_samples": 25,
+      "exposure": {
+        "T1": 1440,
+        "T3": 7200,
+        "T7": 2880
+      },
+      "fields": {
+        "argument": [
+          42.64162607197795,
+          98
+        ],
+        "binding": [
+          3.737955831515137,
+          47
+        ],
+        "branch_or_end": [
+          0.5089468478549861,
+          39
+        ],
+        "constant": [
+          73.34721983969212,
+          35
+        ],
+        "loop": [
+          0.01798513077312691,
+          9
+        ],
+        "operation": [
+          75.47826169943437,
+          90
+        ],
+        "reference": [
+          2.3619889171426394,
+          87
+        ],
+        "return": [
+          0.6811595156032126,
+          30
+        ],
+        "stop": [
+          0.04617832222720608,
+          24
+        ]
+      },
+      "final_loss": 0.49466457962989807,
+      "parameters": 253696,
+      "peak_sampled_norm": 4.607895374298096,
+      "samples": 25,
+      "seconds": 23.10547919385135
+    },
+    "random-23": {
+      "clipped_samples": 20,
+      "exposure": {
+        "T1": 1440,
+        "T3": 7200,
+        "T7": 2880
+      },
+      "fields": {
+        "argument": [
+          35.79151528448074,
+          91
+        ],
+        "binding": [
+          1.3976104680668868,
+          35
+        ],
+        "branch_or_end": [
+          1.4468826695811003,
+          31
+        ],
+        "constant": [
+          91.87922489643097,
+          37
+        ],
+        "loop": [
+          0.03819809315609746,
+          7
+        ],
+        "operation": [
+          84.93157611601055,
+          74
+        ],
+        "reference": [
+          7.582261376945667,
+          61
+        ],
+        "return": [
+          2.7514191601731,
+          29
+        ],
+        "stop": [
+          0.1513751334665585,
+          24
+        ]
+      },
+      "final_loss": 0.5543386936187744,
+      "parameters": 253696,
+      "peak_sampled_norm": 4.217624664306641,
+      "samples": 25,
+      "seconds": 23.22669364605099
+    },
+    "random-33": {
+      "clipped_samples": 18,
+      "exposure": {
+        "T1": 1440,
+        "T3": 7200,
+        "T7": 2880
+      },
+      "fields": {
+        "argument": [
+          33.65099147321234,
+          92
+        ],
+        "binding": [
+          1.8612147065578029,
+          33
+        ],
+        "branch_or_end": [
+          1.5315211586130317,
+          33
+        ],
+        "constant": [
+          96.5278137922287,
+          41
+        ],
+        "loop": [
+          0.021260497451294214,
+          7
+        ],
+        "operation": [
+          91.54647487774491,
+          73
+        ],
+        "reference": [
+          4.232769819233226,
+          60
+        ],
+        "return": [
+          1.7177710542455316,
+          32
+        ],
+        "stop": [
+          0.03663849701547406,
+          24
+        ]
+      },
+      "final_loss": 0.5996100902557373,
+      "parameters": 253696,
+      "peak_sampled_norm": 4.028327941894531,
+      "samples": 25,
+      "seconds": 22.001244612969458
+    },
+    "random-43": {
+      "clipped_samples": 20,
+      "exposure": {
+        "T1": 1440,
+        "T3": 7200,
+        "T7": 2880
+      },
+      "fields": {
+        "argument": [
+          45.31687158470959,
+          98
+        ],
+        "binding": [
+          2.038535953603059,
+          47
+        ],
+        "branch_or_end": [
+          2.0032209980417974,
+          39
+        ],
+        "constant": [
+          83.7809830904007,
+          35
+        ],
+        "loop": [
+          0.034541098211775534,
+          9
+        ],
+        "operation": [
+          89.24849310144782,
+          90
+        ],
+        "reference": [
+          7.432994724806008,
+          87
+        ],
+        "return": [
+          1.2510999224032275,
+          30
+        ],
+        "stop": [
+          0.026116789652633088,
+          24
+        ]
+      },
+      "final_loss": 0.6035293340682983,
+      "parameters": 253696,
+      "peak_sampled_norm": 4.518714427947998,
+      "samples": 25,
+      "seconds": 23.3497909209691
+    }
+  }
+}

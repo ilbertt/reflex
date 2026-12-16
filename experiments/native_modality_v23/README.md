@@ -2,7 +2,7 @@
 
 [Plan](RESEARCH_PLAN.md) · [Architecture](ARCHITECTURE.md) · [Representation ladder](REPRESENTATIONS.md) · [Paired programs](DATASET.md) · [Historical audit](V22_AUDIT.md) · [Guest](guest/README.md) · [Training](TRAIN.md)
 
-This milestone isolates numerical transcription from program invention. R4 uses elementary stack actions, lowered through G18 to checked R16. The standalone guest uses a separately trained scalar subset. The CPU replay below independently rebuilds data, fits the tiny and guest models, rescales no scores, executes archived host proposals and runs the disconnected system checks. It does not rent a GPU.
+This milestone isolates numerical transcription from program invention. R4 uses elementary stack actions, lowered through G18 to checked R16. The standalone guest uses a separately trained scalar subset. The CPU replay below independently rebuilds data, fits the tiny and guest models, executes archived host proposals and runs the disconnected system checks. It does not rent a GPU.
 
 ## Public replay on Boat
 

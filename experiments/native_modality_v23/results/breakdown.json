@@ -1,0 +1,1312 @@
+{
+  "aliases": {
+    "fresh": {
+      "input_tokens": 7536,
+      "n": 24,
+      "readouts": 3336,
+      "same": 24
+    },
+    "history": {
+      "input_tokens": 19376,
+      "n": 64,
+      "readouts": 9032,
+      "same": 64
+    },
+    "test": {
+      "input_tokens": 32630,
+      "n": 115,
+      "readouts": 12919,
+      "same": 115
+    }
+  },
+  "by": {
+    "distance<=14": {
+      "A-23": 4,
+      "D-23": 16,
+      "R1": 9,
+      "R2": 0,
+      "R3": 0,
+      "T0": 67,
+      "T1": 0,
+      "T2": 67,
+      "T4": 0,
+      "args": 23,
+      "control": 16,
+      "first": 24,
+      "n": 67,
+      "ops": 24
+    },
+    "distance>14": {
+      "A-23": 0,
+      "D-23": 0,
+      "R1": 0,
+      "R2": 0,
+      "R3": 0,
+      "T0": 48,
+      "T1": 0,
+      "T2": 48,
+      "T4": 0,
+      "args": 0,
+      "control": 0,
+      "first": 0,
+      "n": 48,
+      "ops": 0
+    },
+    "familiar_dependencies-False": {
+      "A-23": 0,
+      "D-23": 7,
+      "R1": 2,
+      "R2": 0,
+      "R3": 0,
+      "T0": 86,
+      "T1": 0,
+      "T2": 86,
+      "T4": 0,
+      "args": 8,
+      "control": 7,
+      "first": 10,
+      "n": 86,
+      "ops": 12
+    },
+    "familiar_dependencies-True": {
+      "A-23": 4,
+      "D-23": 9,
+      "R1": 7,
+      "R2": 0,
+      "R3": 0,
+      "T0": 29,
+      "T1": 0,
+      "T2": 29,
+      "T4": 0,
+      "args": 15,
+      "control": 9,
+      "first": 14,
+      "n": 29,
+      "ops": 12
+    },
+    "familiar_stack-False": {
+      "A-23": 0,
+      "D-23": 7,
+      "R1": 2,
+      "R2": 0,
+      "R3": 0,
+      "T0": 86,
+      "T1": 0,
+      "T2": 86,
+      "T4": 0,
+      "args": 8,
+      "control": 7,
+      "first": 10,
+      "n": 86,
+      "ops": 12
+    },
+    "familiar_stack-True": {
+      "A-23": 4,
+      "D-23": 9,
+      "R1": 7,
+      "R2": 0,
+      "R3": 0,
+      "T0": 29,
+      "T1": 0,
+      "T2": 29,
+      "T4": 0,
+      "args": 15,
+      "control": 9,
+      "first": 14,
+      "n": 29,
+      "ops": 12
+    },
+    "length<=18": {
+      "A-23": 4,
+      "D-23": 16,
+      "R1": 9,
+      "R2": 0,
+      "R3": 0,
+      "T0": 61,
+      "T1": 0,
+      "T2": 61,
+      "T4": 0,
+      "args": 23,
+      "control": 16,
+      "first": 24,
+      "n": 61,
+      "ops": 23
+    },
+    "length>18": {
+      "A-23": 0,
+      "D-23": 0,
+      "R1": 0,
+      "R2": 0,
+      "R3": 0,
+      "T0": 54,
+      "T1": 0,
+      "T2": 54,
+      "T4": 0,
+      "args": 0,
+      "control": 0,
+      "first": 0,
+      "n": 54,
+      "ops": 1
+    },
+    "new_literal": {
+      "A-23": 0,
+      "D-23": 0,
+      "R1": 0,
+      "R2": 0,
+      "R3": 0,
+      "T0": 49,
+      "T1": 0,
+      "T2": 49,
+      "T4": 0,
+      "args": 6,
+      "control": 0,
+      "first": 2,
+      "n": 49,
+      "ops": 0
+    },
+    "one_binary_L1": {
+      "A-23": 2,
+      "D-23": 7,
+      "R1": 6,
+      "R2": 0,
+      "R3": 0,
+      "T0": 16,
+      "T1": 0,
+      "T2": 16,
+      "T4": 0,
+      "args": 11,
+      "control": 7,
+      "first": 10,
+      "n": 16,
+      "ops": 10
+    },
+    "seen_literals_only": {
+      "A-23": 4,
+      "D-23": 16,
+      "R1": 9,
+      "R2": 0,
+      "R3": 0,
+      "T0": 66,
+      "T1": 0,
+      "T2": 66,
+      "T4": 0,
+      "args": 17,
+      "control": 16,
+      "first": 22,
+      "n": 66,
+      "ops": 24
+    },
+    "tree<=52": {
+      "A-23": 4,
+      "D-23": 16,
+      "R1": 9,
+      "R2": 0,
+      "R3": 0,
+      "T0": 60,
+      "T1": 0,
+      "T2": 60,
+      "T4": 0,
+      "args": 23,
+      "control": 16,
+      "first": 24,
+      "n": 60,
+      "ops": 23
+    },
+    "tree>52": {
+      "A-23": 0,
+      "D-23": 0,
+      "R1": 0,
+      "R2": 0,
+      "R3": 0,
+      "T0": 55,
+      "T1": 0,
+      "T2": 55,
+      "T4": 0,
+      "args": 0,
+      "control": 0,
+      "first": 0,
+      "n": 55,
+      "ops": 1
+    }
+  },
+  "changes": {
+    "T5": {
+      "binding": [
+        0,
+        4
+      ],
+      "conditional": [
+        0,
+        4
+      ],
+      "constant": [
+        0,
+        4
+      ],
+      "inversion": [
+        0,
+        4
+      ],
+      "loop_body": [
+        0,
+        4
+      ],
+      "operation": [
+        0,
+        4
+      ]
+    },
+    "T8": {
+      "binding": [
+        0,
+        4
+      ],
+      "conditional": [
+        0,
+        4
+      ],
+      "constant": [
+        0,
+        4
+      ],
+      "inversion": [
+        0,
+        4
+      ],
+      "loop_body": [
+        0,
+        4
+      ],
+      "operation": [
+        0,
+        4
+      ]
+    }
+  },
+  "contrasts": {
+    "A": {
+      "interval95": [
+        0.04057971014492754,
+        0.13333333333333333
+      ],
+      "mean": 0.08405797101449275,
+      "tasks": 115
+    },
+    "B": {
+      "interval95": [
+        0.05507246376811594,
+        0.16231884057971016
+      ],
+      "mean": 0.10724637681159421,
+      "tasks": 115
+    },
+    "C": {
+      "interval95": [
+        0.020289855072463767,
+        0.10144927536231883
+      ],
+      "mean": 0.05797101449275362,
+      "tasks": 115
+    },
+    "D": {
+      "interval95": [
+        0.0,
+        0.0
+      ],
+      "mean": 0.0,
+      "tasks": 115
+    },
+    "E": {
+      "interval95": [
+        0.04927536231884058,
+        0.1536231884057971
+      ],
+      "mean": 0.09855072463768116,
+      "tasks": 115
+    },
+    "F": {
+      "interval95": [
+        0.06666666666666667,
+        0.17971014492753623
+      ],
+      "mean": 0.12173913043478261,
+      "tasks": 115
+    },
+    "frozen": {
+      "interval95": [
+        0.05507246376811594,
+        0.16231884057971016
+      ],
+      "mean": 0.10724637681159421,
+      "tasks": 115
+    },
+    "initialization": {
+      "interval95": [
+        0.06666666666666667,
+        0.17971014492753623
+      ],
+      "mean": 0.12173913043478261,
+      "tasks": 115
+    },
+    "migration": {
+      "interval95": [
+        -0.10144927536231883,
+        -0.020289855072463767
+      ],
+      "mean": -0.05797101449275362,
+      "tasks": 115
+    },
+    "pretraining": {
+      "interval95": [
+        0.06956521739130435,
+        0.1855072463768116
+      ],
+      "mean": 0.1246376811594203,
+      "tasks": 115
+    },
+    "random": {
+      "interval95": [
+        0.06956521739130435,
+        0.1855072463768116
+      ],
+      "mean": 0.1246376811594203,
+      "tasks": 115
+    }
+  },
+  "sweep": {
+    "C-0": {
+      "bands": [
+        [
+          0,
+          35
+        ],
+        [
+          0,
+          32
+        ],
+        [
+          0,
+          32
+        ],
+        [
+          0,
+          16
+        ]
+      ],
+      "by_level": [
+        [
+          0,
+          3
+        ],
+        [
+          0,
+          16
+        ],
+        [
+          0,
+          16
+        ],
+        [
+          0,
+          16
+        ],
+        [
+          0,
+          16
+        ],
+        [
+          0,
+          16
+        ],
+        [
+          0,
+          16
+        ],
+        [
+          0,
+          16
+        ],
+        [
+          0,
+          0
+        ]
+      ],
+      "exact": 0,
+      "n": 115,
+      "reasons": {
+        "invalid": 92,
+        "mismatch": 23
+      },
+      "total": 0
+    },
+    "C-10": {
+      "bands": [
+        [
+          0,
+          35
+        ],
+        [
+          0,
+          32
+        ],
+        [
+          0,
+          32
+        ],
+        [
+          0,
+          16
+        ]
+      ],
+      "by_level": [
+        [
+          0,
+          3
+        ],
+        [
+          0,
+          16
+        ],
+        [
+          0,
+          16
+        ],
+        [
+          0,
+          16
+        ],
+        [
+          0,
+          16
+        ],
+        [
+          0,
+          16
+        ],
+        [
+          0,
+          16
+        ],
+        [
+          0,
+          16
+        ],
+        [
+          0,
+          0
+        ]
+      ],
+      "exact": 0,
+      "n": 115,
+      "reasons": {
+        "invalid": 86,
+        "mismatch": 29
+      },
+      "total": 0
+    },
+    "C-100": {
+      "bands": [
+        [
+          3,
+          35
+        ],
+        [
+          3,
+          32
+        ],
+        [
+          0,
+          32
+        ],
+        [
+          0,
+          16
+        ]
+      ],
+      "by_level": [
+        [
+          0,
+          3
+        ],
+        [
+          2,
+          16
+        ],
+        [
+          1,
+          16
+        ],
+        [
+          3,
+          16
+        ],
+        [
+          0,
+          16
+        ],
+        [
+          0,
+          16
+        ],
+        [
+          0,
+          16
+        ],
+        [
+          0,
+          16
+        ],
+        [
+          0,
+          0
+        ]
+      ],
+      "exact": 6,
+      "n": 115,
+      "reasons": {
+        "invalid": 48,
+        "mismatch": 59,
+        "ok": 6,
+        "overflow": 2
+      },
+      "total": 6
+    },
+    "C-25": {
+      "bands": [
+        [
+          0,
+          35
+        ],
+        [
+          0,
+          32
+        ],
+        [
+          0,
+          32
+        ],
+        [
+          0,
+          16
+        ]
+      ],
+      "by_level": [
+        [
+          0,
+          3
+        ],
+        [
+          0,
+          16
+        ],
+        [
+          0,
+          16
+        ],
+        [
+          0,
+          16
+        ],
+        [
+          0,
+          16
+        ],
+        [
+          0,
+          16
+        ],
+        [
+          0,
+          16
+        ],
+        [
+          0,
+          16
+        ],
+        [
+          0,
+          0
+        ]
+      ],
+      "exact": 0,
+      "n": 115,
+      "reasons": {
+        "invalid": 87,
+        "mismatch": 28
+      },
+      "total": 0
+    },
+    "C-50": {
+      "bands": [
+        [
+          3,
+          35
+        ],
+        [
+          0,
+          32
+        ],
+        [
+          0,
+          32
+        ],
+        [
+          0,
+          16
+        ]
+      ],
+      "by_level": [
+        [
+          0,
+          3
+        ],
+        [
+          2,
+          16
+        ],
+        [
+          1,
+          16
+        ],
+        [
+          0,
+          16
+        ],
+        [
+          0,
+          16
+        ],
+        [
+          0,
+          16
+        ],
+        [
+          0,
+          16
+        ],
+        [
+          0,
+          16
+        ],
+        [
+          0,
+          0
+        ]
+      ],
+      "exact": 3,
+      "n": 115,
+      "reasons": {
+        "invalid": 58,
+        "mismatch": 54,
+        "ok": 3
+      },
+      "total": 3
+    },
+    "C-75": {
+      "bands": [
+        [
+          3,
+          35
+        ],
+        [
+          2,
+          32
+        ],
+        [
+          0,
+          32
+        ],
+        [
+          0,
+          16
+        ]
+      ],
+      "by_level": [
+        [
+          0,
+          3
+        ],
+        [
+          2,
+          16
+        ],
+        [
+          1,
+          16
+        ],
+        [
+          2,
+          16
+        ],
+        [
+          0,
+          16
+        ],
+        [
+          0,
+          16
+        ],
+        [
+          0,
+          16
+        ],
+        [
+          0,
+          16
+        ],
+        [
+          0,
+          0
+        ]
+      ],
+      "exact": 5,
+      "n": 115,
+      "reasons": {
+        "invalid": 50,
+        "mismatch": 59,
+        "ok": 5,
+        "overflow": 1
+      },
+      "total": 5
+    },
+    "D-0": {
+      "bands": [
+        [
+          0,
+          35
+        ],
+        [
+          0,
+          32
+        ],
+        [
+          0,
+          32
+        ],
+        [
+          0,
+          16
+        ]
+      ],
+      "by_level": [
+        [
+          0,
+          3
+        ],
+        [
+          0,
+          16
+        ],
+        [
+          0,
+          16
+        ],
+        [
+          0,
+          16
+        ],
+        [
+          0,
+          16
+        ],
+        [
+          0,
+          16
+        ],
+        [
+          0,
+          16
+        ],
+        [
+          0,
+          16
+        ],
+        [
+          0,
+          0
+        ]
+      ],
+      "exact": 0,
+      "n": 115,
+      "reasons": {
+        "invalid": 115
+      },
+      "total": 0
+    },
+    "D-10": {
+      "bands": [
+        [
+          0,
+          35
+        ],
+        [
+          0,
+          32
+        ],
+        [
+          0,
+          32
+        ],
+        [
+          0,
+          16
+        ]
+      ],
+      "by_level": [
+        [
+          0,
+          3
+        ],
+        [
+          0,
+          16
+        ],
+        [
+          0,
+          16
+        ],
+        [
+          0,
+          16
+        ],
+        [
+          0,
+          16
+        ],
+        [
+          0,
+          16
+        ],
+        [
+          0,
+          16
+        ],
+        [
+          0,
+          16
+        ],
+        [
+          0,
+          0
+        ]
+      ],
+      "exact": 0,
+      "n": 115,
+      "reasons": {
+        "invalid": 115
+      },
+      "total": 0
+    },
+    "D-100": {
+      "bands": [
+        [
+          9,
+          35
+        ],
+        [
+          7,
+          32
+        ],
+        [
+          0,
+          32
+        ],
+        [
+          0,
+          16
+        ]
+      ],
+      "by_level": [
+        [
+          0,
+          3
+        ],
+        [
+          7,
+          16
+        ],
+        [
+          2,
+          16
+        ],
+        [
+          7,
+          16
+        ],
+        [
+          0,
+          16
+        ],
+        [
+          0,
+          16
+        ],
+        [
+          0,
+          16
+        ],
+        [
+          0,
+          16
+        ],
+        [
+          0,
+          0
+        ]
+      ],
+      "exact": 16,
+      "n": 115,
+      "reasons": {
+        "invalid": 56,
+        "mismatch": 42,
+        "ok": 16,
+        "overflow": 1
+      },
+      "total": 16
+    },
+    "D-25": {
+      "bands": [
+        [
+          0,
+          35
+        ],
+        [
+          0,
+          32
+        ],
+        [
+          0,
+          32
+        ],
+        [
+          0,
+          16
+        ]
+      ],
+      "by_level": [
+        [
+          0,
+          3
+        ],
+        [
+          0,
+          16
+        ],
+        [
+          0,
+          16
+        ],
+        [
+          0,
+          16
+        ],
+        [
+          0,
+          16
+        ],
+        [
+          0,
+          16
+        ],
+        [
+          0,
+          16
+        ],
+        [
+          0,
+          16
+        ],
+        [
+          0,
+          0
+        ]
+      ],
+      "exact": 0,
+      "n": 115,
+      "reasons": {
+        "invalid": 115
+      },
+      "total": 0
+    },
+    "D-50": {
+      "bands": [
+        [
+          2,
+          35
+        ],
+        [
+          0,
+          32
+        ],
+        [
+          0,
+          32
+        ],
+        [
+          0,
+          16
+        ]
+      ],
+      "by_level": [
+        [
+          0,
+          3
+        ],
+        [
+          1,
+          16
+        ],
+        [
+          1,
+          16
+        ],
+        [
+          0,
+          16
+        ],
+        [
+          0,
+          16
+        ],
+        [
+          0,
+          16
+        ],
+        [
+          0,
+          16
+        ],
+        [
+          0,
+          16
+        ],
+        [
+          0,
+          0
+        ]
+      ],
+      "exact": 2,
+      "n": 115,
+      "reasons": {
+        "invalid": 82,
+        "mismatch": 19,
+        "missing stop": 12,
+        "ok": 2
+      },
+      "total": 2
+    },
+    "D-75": {
+      "bands": [
+        [
+          7,
+          35
+        ],
+        [
+          0,
+          32
+        ],
+        [
+          0,
+          32
+        ],
+        [
+          0,
+          16
+        ]
+      ],
+      "by_level": [
+        [
+          0,
+          3
+        ],
+        [
+          5,
+          16
+        ],
+        [
+          2,
+          16
+        ],
+        [
+          0,
+          16
+        ],
+        [
+          0,
+          16
+        ],
+        [
+          0,
+          16
+        ],
+        [
+          0,
+          16
+        ],
+        [
+          0,
+          16
+        ],
+        [
+          0,
+          0
+        ]
+      ],
+      "exact": 7,
+      "n": 115,
+      "reasons": {
+        "invalid": 83,
+        "mismatch": 18,
+        "missing stop": 7,
+        "ok": 7
+      },
+      "total": 7
+    }
+  },
+  "transfers": {
+    "fresh": {
+      "covered_reference_sources": 24,
+      "direct_on_stock": 0,
+      "novel": 0,
+      "reference_on_stock": 0,
+      "stock": 4,
+      "successes": [],
+      "translated_on_supported": 0,
+      "via_correct_source": 0,
+      "via_total": 0
+    },
+    "history": {
+      "covered_reference_sources": 52,
+      "direct_on_stock": 0,
+      "novel": 0,
+      "reference_on_stock": 0,
+      "stock": 1,
+      "successes": [],
+      "translated_on_supported": 1,
+      "via_correct_source": 0,
+      "via_total": 0
+    },
+    "test": {
+      "covered_reference_sources": 115,
+      "direct_on_stock": 0,
+      "novel": 1,
+      "reference_on_stock": 0,
+      "stock": 10,
+      "successes": [
+        {
+          "dependency": "cd3c74b22767350d7222d0abee70f06191e0edc8ae48aea570a823e1a7e4be32",
+          "exact_training": false,
+          "familiar_dependencies": true,
+          "id": "test-1-005",
+          "prompt": "Report (list length minus 2) and preserve state.",
+          "tape": [
+            2,
+            34,
+            11,
+            1,
+            28
+          ]
+        },
+        {
+          "dependency": "f6b5dd3e81da91784a53db17d3dc60b68d66cb5a623a00dec76051994351e019",
+          "exact_training": false,
+          "familiar_dependencies": true,
+          "id": "test-1-006",
+          "prompt": "Report (original state times 9) and preserve state.",
+          "tape": [
+            1,
+            41,
+            12,
+            1,
+            28
+          ]
+        },
+        {
+          "dependency": "6898c8f09233cbd810c3b3bdacb2d81bb71a3f6345949793ea07a22ca38f16f8",
+          "exact_training": false,
+          "familiar_dependencies": true,
+          "id": "test-1-014",
+          "prompt": "Report (8 plus original state) and preserve state.",
+          "tape": [
+            1,
+            40,
+            10,
+            1,
+            28
+          ]
+        },
+        {
+          "dependency": "c624819624b87db18d8a4178c1c8510409b9c7656266c3954971397fb43cc959",
+          "exact_training": false,
+          "familiar_dependencies": true,
+          "id": "test-2-004",
+          "prompt": "Report ((original state minus 5) minus list length) and preserve state.",
+          "tape": [
+            1,
+            37,
+            11,
+            2,
+            11,
+            1,
+            28
+          ]
+        },
+        {
+          "dependency": "2e7b3493ca7fe5bf4ac75a10c860d59be5a111c4e16cde42fb6726f52cdc277d",
+          "exact_training": false,
+          "familiar_dependencies": false,
+          "id": "test-3-004",
+          "prompt": "Set a to (original state minus 4). If (a exceeds list length), do [Report 4 and preserve state.]. Report (a minus 4) and preserve state.",
+          "tape": [
+            1,
+            36,
+            11,
+            20,
+            3,
+            2,
+            15,
+            23,
+            36,
+            1,
+            28,
+            24,
+            3,
+            36,
+            11,
+            1,
+            28
+          ]
+        },
+        {
+          "dependency": "941e4930bf33c6c2d5d93868841eb22fb216ee230078d88754db7bac797bf52f",
+          "exact_training": false,
+          "familiar_dependencies": true,
+          "id": "test-3-012",
+          "prompt": "Set a to (original state plus 0). If (a differs from list length), do [Report 0 and preserve state.]. Report (a plus 0) and preserve state.",
+          "tape": [
+            1,
+            32,
+            10,
+            20,
+            3,
+            2,
+            16,
+            23,
+            32,
+            1,
+            28,
+            24,
+            3,
+            32,
+            11,
+            1,
+            28
+          ]
+        }
+      ],
+      "translated_on_supported": 16,
+      "via_correct_source": 0,
+      "via_total": 0
+    }
+  }
+}

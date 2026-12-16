@@ -1,13 +1,11 @@
-# Reflex v23 research priorities
+# Reflex after v23
 
-## Can a model transcribe a known correct program into numerical actions?
+## Can the numerical interface preserve operand identity?
 
-[The v22 evidence](experiments/native_modality_v22/TRANSFER_ANALYSIS.md) shows a gap before deployment. The same 1.5B backbone solved 18/64 natural requests conventionally, yet none through direct generation or translation of a correct solution. Supplying the plan alone yielded zero. Supplying the operations and non-producer fields enabled 19 verified solutions.
+[The v23 experiments](experiments/native_modality_v23/REPORT.md) found a reproducible translation advantage for the stack over direct graph generation. The selected model solved 16 of 115 known programs but copied no held-out numerical tape. Fresh numerical programming from human intent scored zero. The [resident scalar student](experiments/native_modality_v23/guest/README.md) restored five correct applications after reboot.
 
-1. Select a small set of verified source programs stratified by length, control flow and dependency complexity. Use disjoint programs for validation. Measure training reconstruction before evaluating transfer.
-2. On identical inputs and judges, cross supplied operation identities with supplied producer bindings under fixed topology. Compare full and partial execution traces and the earliest divergent prefix.
-3. Keep the unassisted first proposal separate from interventions. Preserve the cold-boot, arithmetic, storage and isolation checks. Scale the program distribution only when the model demonstrates acquisition on the small set.
+1. Cross familiar and withheld literal values with known and unseen structure. Start with one operand and two-operand permutations. Include noncommutative operations, renamed inputs and intermediate traps. Preserve the same goals and behavior judge at every stage.
+2. Compare exact ID aliases to one-to-one untied input and output rows with the same positions and competing logits. Next introduce compression alone. Separate exposure to a new symbol from learning a new computational composition. Require reliable copy and binding before adding loops.
+3. Keep the numerical stack and checked graph back end available as separate learning and execution interfaces. Preserve the historical guest and cold restoration checks. Delay hardware work until explicitly authorized.
 
-Keep hardware deployment deferred. [Earlier milestones](docs/milestones.md) remain available for independent reproduction.
-
-Use the [v23 preregistration](experiments/native_modality_v23/RESEARCH_PLAN.md) for the next decision. Test exact aliases and training reconstruction before interpreting held-out accuracy. Keep offline conversion, autonomous construction and guest installation as separate results.
+[Historical releases](docs/milestones.md) retain the original experiments and reproduction procedures.

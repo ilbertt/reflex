@@ -2,7 +2,7 @@
 
 Reflex is an experimental neural computing environment for x86-64 emulation. A person describes a computation. A model in the guest emits numerical instructions, the runtime checks them, and the user confirms an example before installation. Saved programs can process new records after a reboot without running the model again.
 
-**Develop on `main`.** [v22 findings](experiments/native_modality_v22/REPORT.md) · [Evidence and boot media](https://github.com/ilbertt/reflex/releases/tag/native-modality-v22-evidence) · [Recorded direct trial](https://github.com/ilbertt/reflex/releases/download/native-modality-v22-evidence/direct-3.mp4) · [Historical tags](docs/milestones.md) · [Roadmap](PRODUCT_ROADMAP.md)
+**Develop on `main`.** [v23 findings](experiments/native_modality_v23/REPORT.md) · [Evidence and boot media](https://github.com/ilbertt/reflex/releases/tag/native-modality-v23-evidence) · [Recorded replacement](https://github.com/ilbertt/reflex/releases/download/native-modality-v23-evidence/direct-4.mp4) · [Historical tags](docs/milestones.md) · [Roadmap](PRODUCT_ROADMAP.md)
 
 ![A restored editable worker reports nine records after new input](experiments/native_modality_v19/results/restored.png)
 
@@ -14,8 +14,8 @@ Use Python 3.11+, curl and graphical QEMU x86-64 on an emulation host. Give the 
 git clone --branch main https://github.com/ilbertt/reflex.git
 cd reflex
 git config core.hooksPath .githooks
-python3 -m experiments.native_modality_v22.guest.assets restore .runs/v22
-python3 -m reflex.workspace .runs/v22/reflex-v22.elf .runs/v22/mine.raw --new
+python3 -m experiments.native_modality_v23.guest.assets restore .runs/v23
+python3 -m reflex.workspace .runs/v23/reflex-v23.elf .runs/v23/mine.raw --new
 ```
 
 Read the [direct programming and installation guide](experiments/native_modality_v22/README.md). [Try the earlier guarded loop](experiments/native_modality_v20/README.md) with `/seek20` or [try the earlier editable worker](experiments/native_modality_v19/README.md). The guest constructs a graph with `/new19`, stages a change with `/change19` and inspects a saved graph with `/object 0`. Use `/persist` to commit and omit `--new` to restart. The guest runs disconnected.
@@ -34,6 +34,8 @@ Read the [direct programming and installation guide](experiments/native_modality
 | [Structural search](reflex/regions.py) | Numerical region transactions, typed loop dependencies, guards, state and calls. The [resident search](experiments/native_modality_v20/guest/README.md) uses three public examples. |
 
 ## Native programming research
+
+[V23](experiments/native_modality_v23/REPORT.md) tests whether the model can transcribe a known computation. An elementary numerical stack translated 16/115 programs against 4/115 for a matched graph translator. It solved 0/24 independently written requests directly. The separate [scalar guest](experiments/native_modality_v23/guest/README.md) uses `/stack23` for scoped creation or replacement and restored five of eight requests with no incorrect installs. See the [replay guide](experiments/native_modality_v23/README.md).
 
 [V22](experiments/native_modality_v22/REPORT.md) tests direct numerical embeddings in adapted coding-transformer layers. The matched 1.5B model solved 18 of 64 natural requests conventionally and zero directly through the numerical interface. The [direct-only guest](experiments/native_modality_v22/guest/README.md) rejected all eight proposals. [Transfer analysis](experiments/native_modality_v22/TRANSFER_ANALYSIS.md) separates language, planning and operand choices.
 

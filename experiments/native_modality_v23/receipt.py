@@ -63,7 +63,7 @@ def verify(d,src):
     lab=d/'data/lab'
     for k in ('pilot','recall','select'):
         assert read(d/f'{k}.json')==read(RESULTS/f'{k}.json')
-    for k in ('metrics','breakdown','profile','adapters'):
+    for k in ('metrics','breakdown','profile','adapters','factor','detail'):
         assert read(d/f'study/{k}.json')==read(RESULTS/f'{k}.json')
     for file in ('manifest.sha','lab/train.json','lab/dev.json','lab/test.json','lab/fresh.json','lab/history.json'):
         assert sha(d/'data'/file)==sha(src/'data5'/file)
