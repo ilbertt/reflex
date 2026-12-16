@@ -11,7 +11,8 @@ import tempfile
 from reflex.graph import lower
 from ..native_modality_v17.corpus.build import engines
 from ..native_modality_v19.judge import read,save
-from ..native_modality_v20.text_judge import body,run
+from ..native_modality_v20.text_judge import body
+from .source import run
 from ..native_modality_v21.judge import _expect
 from ..native_modality_v22.data import contract
 from ..native_modality_v22.representation import encode as pack, decode as unpack
@@ -107,6 +108,8 @@ def describe(source):
             return 'list length' if n.func.id=='len' else 'magnitude of ('+expr(n.args[0])+')'
         if isinstance(n,ast.Subscript):
             return 'reading at '+expr(n.slice)
+        if isinstance(n,ast.UnaryOp):
+            return "not ("+expr(n.operand)+")"
         if isinstance(n,ast.BoolOp):
             return (' and ' if isinstance(n.op,ast.And) else ' or ').join(map(expr,n.values))
         ops={ast.Add:'plus',ast.Sub:'minus',ast.Mult:'times',ast.Eq:'equals',
@@ -155,8 +158,8 @@ def verify(vm,r,bank):
         assert _expect(vm(code,xs,s),case)[0],(r,case,vm(code,xs,s))
         checks.append(case)
     r.update(tape=tape,normal=norm,prefix=pre,ops=ops,actions=rows,spec=contract(vm,rows),
-             prompt=r.get('prompt') or describe(source),public=checks[:6],hidden=checks[6:],
-             words=[r.get('prompt') or describe(source)])
+             prompt=r.get('prompt') or describe(norm),public=checks[:6],hidden=checks[6:],
+             words=[r.get('prompt') or describe(norm)])
     return r
 
 
@@ -188,6 +191,11 @@ def build(vm,folder,probe=False):
         assert add(encode(r['source'])),r['id']
         verify(vm,r,bank)
     splits['fresh']=fresh
+    # Reserve the finite L0 domain before higher levels can consume it.
+    simple={"test":[42,43,44],"dev":[41],"train":[1,2,32,33,34,35,36,37]}
+    for tokens in simple.values():
+        for t in tokens:
+            assert add([t,1,28])
     for split,sizes in [('test',[3]+[16]*7),('dev',[1]+[4]*7),
                         ('train',[8,64,200,170,170,150,150,128])]:
         rows=[]
@@ -195,6 +203,9 @@ def build(vm,folder,probe=False):
             count=2 if probe and l else count
             for n in range(count):
                 for _ in range(3000):
+                    if l==0:
+                        src=normalize_from([simple[split][n],1,28])+"\n"
+                        break
                     src=propose(rng,l,split)
                     tape=encode(src)
                     if split=='test' and l==0 and tape[0] not in (42,43,44):

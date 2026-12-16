@@ -19,7 +19,9 @@ from .plans import SEEDS,CENTRAL
 def grade(vm,r,p,target='source'):
     cases=r['public']+r['hidden']
     if 'text' in p:
-        ok,why,*_=_one(vm,p,cases)
+        from .source import check
+        count,why=check(p["text"],cases)
+        ok=count==len(cases) and why=="correct"
         return dict(ok=ok,reason=why,exact=p['text'].strip()==r[target].strip())
     if 'actions' in p:
         ok,why,*_=_one(vm,p,cases)
