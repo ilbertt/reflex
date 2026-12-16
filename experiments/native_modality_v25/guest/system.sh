@@ -34,9 +34,14 @@ build)
 smoke)
   python3 -m "$p.smoke" "$elf" "$d/smoke"
   ;;
+reliability)
+  abi=experiments/native_modality_v16/abi
+  cc -std=c11 -O2 -Wall -Wextra -fsanitize=undefined -fno-sanitize-recover=all -I "$abi" "$v/../core_test.c" "$abi/vm.c" -o "$d/core"
+  python3 -m "$p.reliability" "$elf" "$d/reliability" "$d/core"
+  ;;
 test)
-  cc -std=c11 -O2 -Wall -fsanitize=undefined -fno-sanitize-recover=all -I "$d/standalone" "$v/store_test.c" -o "$d/store24-test"
-  "$d/store24-test"
+  cc -std=c11 -O2 -Wall -fsanitize=undefined -fno-sanitize-recover=all -I "$d/standalone" "$v/store_test.c" -o "$d/store25-test"
+  "$d/store25-test"
   "${TORCH_PYTHON:?CPU torch interpreter}" -m unittest -v experiments.native_modality_v23.guest.test_student
   "$TORCH_PYTHON" -m unittest -v experiments.native_modality_v22.guest.test_student
   python3 -m unittest -v experiments.native_modality_v21.guest.test_student
