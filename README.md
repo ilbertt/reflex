@@ -1,12 +1,14 @@
 # Reflex
 
-Reflex is an experimental neural computing environment for x86-64 emulation. Describe a task, select a field and review numerical changes while the machine builds them. Reflex Live uses a remote model to choose numerical actions. The bootable guest owns the data, computation, display and saved applications. New records can trigger installed functions after the model disconnects and the machine restarts.
+Reflex is an experimental neural computer for x86-64 emulation. Describe a goal or point to something already in the workspace. A pretrained model chooses numerical actions. The guest owns the data, verified programs, event bindings and persistent results. Installed functions can run after the model disconnects and the machine restarts.
 
-**Develop on `main`.** [Watch Reflex Live](https://github.com/ilbertt/reflex/releases/download/native-modality-v24-evidence/reflex-live.mp4) · [Start here](experiments/native_modality_v24/README.md) · [Results and limits](experiments/native_modality_v24/REPORT.md) · [Evidence and boot media](https://github.com/ilbertt/reflex/releases/tag/native-modality-v24-evidence) · [Historical tags](docs/milestones.md) · [Roadmap](PRODUCT_ROADMAP.md)
+**Develop on main.** [Quick start](experiments/native_modality_v25/QUICKSTART.md) · [Watch Personal](https://github.com/ilbertt/reflex/releases/download/native-modality-v25-evidence/reflex-personal.mp4) · [Research](experiments/native_modality_v25/REPORT.md) · [Boot media](https://github.com/ilbertt/reflex/releases/tag/native-modality-v25-evidence) · [Milestones](docs/milestones.md) · [Roadmap](PRODUCT_ROADMAP.md)
 
-![The expense workspace after a cold restart and a refund](experiments/native_modality_v24/results/live.png)
+![A selected computation after disconnection and cold boot](experiments/native_modality_v25/results/film25.png)
 
-Run `./reflex-live` after [restoring the demo](experiments/native_modality_v24/README.md). Press **Play recording**, then add a row of your own. The replay uses archived decisions and executes new data in the guest. The launcher never provisions paid infrastructure.
+Run `./reflex-live setup` once on a fresh checkout. Then `./reflex-live` opens a local personal workspace. To try the recorded example choose `./reflex-live --replay`. For new decisions explicitly start paid inference with `./reflex-live gpu start`, wait for READY and open Reflex in a second terminal. Stop billing separately with `./reflex-live gpu stop`. The [guide](experiments/native_modality_v25/QUICKSTART.md) covers setup, privacy, backup and limits. Use `--v24` as the first argument with legacy Live disks.
+
+Personal supports one six-column table, 256 records and four independent scalar functions. It completed 21 of 24 seeded synthetic sessions. The historical panel exposed one incorrect installation. Review previews, use test data and keep backups. Human validation remains open.
 
 ## Boot the earlier v23 workspace
 
