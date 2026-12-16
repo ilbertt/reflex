@@ -1,6 +1,7 @@
 /* Included in terminal.c on the privileged side. COM2 is a point-to-point
    stream on a private QEMU socket. COM1 remains the human legacy console. */
 #include "abi/vm.h"
+extern int live24_disk_present(void);
 extern int live24_disk_load(void *,int,int);
 extern int live24_disk_save(const void *,int);
 static int live_load(void *dest,int bytes,int prior){
@@ -30,6 +31,15 @@ static void uart24_out(int index,unsigned char byte){
     __asm__ volatile("outb %0,%1"::"a"(byte),"d"((u16)(PORT24+index)):"memory");
 }
 static void uart24_init(void){
+    if(live24_disk_present()){
+        int query[]={0,0,0};
+        int n=live_request(query,3,uart24.response);
+        if(n>0&&!uart24.response[0]){
+            uart24.active=1;
+            uart24.tick=ticks()+1000*tsc_ms;
+            live24_paint();
+        }
+    }
     if(uart24_in(5)==255)return;
     uart24_out(3,3);
     uart24_out(1,0); /* polling, no new IRQ ownership */
@@ -80,13 +90,13 @@ static int uart24_busy(void){
     return uart24.tx<uart24.pending||uart24.rx!=0;
 }
 static void uart24_poll(void){
-    if(!uart24.available)return;
     u64 now=ticks();
     if(uart24.active&&now>=uart24.tick){
         uart24.tick=now+1000*tsc_ms;
         live_tick();
         live24_paint();
     }
+    if(!uart24.available)return;
     if(uart24.rx&&now>=uart24.deadline)uart24_reset();
     /* At most one request per poll and never wait for the rest of a
        frame. QEMU back-pressures input when the receive FIFO is full. */

@@ -15,7 +15,7 @@ static void live24_paint(void){
     int n=live_view(words);
     if(n<36||n>4096)return;
     int nc=words[2],nr=words[3];
-    if((unsigned)nc>6||(unsigned)nr>32||n<36+18*nc+nr*nc)return;
+    if((unsigned)words[11]>40||(unsigned)nc>6||(unsigned)nr>32||n<36+18*nc+nr*nc)return;
     if(last==n&&!memcmp(words,old,n*4))return;
     memcpy(old,words,n*4);
     last=n;
@@ -43,6 +43,10 @@ static void live24_paint(void){
     }else{
         int width=752/nc,start=nr>9?nr-9:0;
         int *data=words+36+18*nc;
+        int first_text=36+18*nc+nr*nc+9+2*words[11];
+        int strings=0;
+        for(int j=0;j<nc;j++)strings+=words[36+j*18+1]==2;
+        int ordinal=0;
         for(int j=0;j<nc;j++){
             int x=24+j*width;
             int *col=words+36+18*j;
@@ -59,10 +63,18 @@ static void live24_paint(void){
                 int v=data[i*nc+j];
                 int inset=col[1]==2?12:0;
                 d_rect(x,y,width,1,rule);
+                if(inset){
+                    int pos=first_text+16*(i*strings+ordinal);
+                    if(pos>=0&&pos<=n-16){
+                        caption24(x+10,y+9,words+pos,16,ink,scale);
+                        continue;
+                    }
+                }
                 if(inset)d_text(x+10,y+9,"#",sub,1);
                 int number_scale=(nc<=4||(v>=-999999&&v<=9999999))?2:1;
                 d_num(x+10+inset,y+8,v,ink,number_scale);
             }
+            ordinal+=col[1]==2;
         }
         if(!nr)d_text(302,284,"WAITING FOR DATA",sub,2);
     }

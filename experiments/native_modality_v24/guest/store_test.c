@@ -40,8 +40,10 @@ static void write24(int value){
 int main(void){
     static u8 data[32768];
     memset(disk,0x53,1024*512); /* existing guest generations */
+    assert(!live24_disk_present());
     assert(live24_disk_load(data,sizeof data,0)==1);
     write24(10);
+    assert(live24_disk_present());
     assert(live24_disk_load(data,sizeof data,1)==1);
     write24(11);
     memcpy(saved,disk,sizeof disk);
@@ -75,6 +77,7 @@ int main(void){
     assert(live24_disk_load(data,sizeof data,0)<0);
     assert(live24_disk_save(data,sizeof data));
     mounted16=0;
+    assert(!live24_disk_present());
     assert(live24_disk_load(data,sizeof data,0)==1);
     assert(live24_disk_save(data,sizeof data));
     puts("Live disk: 5 write phases, 3 generations, CRC recovery and fencing passed");

@@ -44,3 +44,18 @@ int live24_disk_save(const void *src,int bytes){
     }
     return 0;
 }
+
+/* Only a recognized Live header can switch the boot display. The complete
+   loader still checks the payload and semantic schema before installation. */
+int live24_disk_present(void){
+    if(!mounted16||fault16||blocked16)return 0;
+    for(int i=0;i<3;i++){
+        u8 header[512];
+        if(disk16_read(live24_slot_base(i),header))return 0;
+        if(live24_slot_word(header)==0x344c5852u&&
+           live24_slot_word(header+4)==(unsigned)i&&
+           live24_slot_word(header+508)==~live24_slot_crc(~0u,header,508))
+            return 1;
+    }
+    return 0;
+}
