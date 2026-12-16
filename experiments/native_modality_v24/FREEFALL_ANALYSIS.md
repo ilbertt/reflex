@@ -1,0 +1,15 @@
+# Architectural references
+
+Reviewed [OpenAI's Skydive announcement](https://openai.com/index/meet-skydive/) and [Freefall at df37774](https://github.com/walidboulanouar/freefall/tree/df37774d3d7c7da9dc87eb2af8f74bdb2ba6e594). The announcement describes continuous video and voice input, overlapping actions, visual hints, user takeover and confirmation of consequential effects. Reflex takes the interaction goals and substitutes the guest's own typed handles for desktop perception. A client may render a view or relay a selection. It has no application executor.
+
+## Source inspection
+
+The following paths refer to the pinned Freefall revision df37774d3d7c7da9dc87eb2af8f74bdb2ba6e594.
+
+* [Wire schema](https://github.com/walidboulanouar/freefall/blob/df37774d3d7c7da9dc87eb2af8f74bdb2ba6e594/protocol/README.md) and app/Sources/FreefallCore/Protocol.swift specify a session WebSocket, event envelopes, acknowledged commands, input rejections and separate media frames. The cross-language fixtures impose a closed payload schema. Live separates human input from fixed-word numerical guest packets. No video or audio travels to the intelligence service.
+* [Provider contract](https://github.com/walidboulanouar/freefall/blob/df37774d3d7c7da9dc87eb2af8f74bdb2ba6e594/src/freefall/providers/base.py) exposes async deltas and transport clocks. openai_compatible.py streams Chat Completions through SSE. openai_realtime.py supports streamed PCM. Reflex needs access to alternative logits, so the primary provider hosts the open weights itself and returns numerical indices.
+* [StreamGuard](https://github.com/walidboulanouar/freefall/blob/df37774d3d7c7da9dc87eb2af8f74bdb2ba6e594/src/freefall/brain/stream_guard.py) tracks offsets and attempts, drops repeated chunks, buffers gaps and detects divergent replay. For transactions we reject stale work and abandon uncertain sessions. A duplicate arithmetic action could otherwise alter the computation.
+* [Session](https://github.com/walidboulanouar/freefall/blob/df37774d3d7c7da9dc87eb2af8f74bdb2ba6e594/src/freefall/server/session.py) coordinates early speech, pending work, cancellation and reset. The voice path in audio/voice.py supports activity detection, early transcripts and final corrections. Live starts with intentional push-to-talk and editable, locally transcribed input to keep accidental partial speech from committing.
+* [Benchmarks](https://github.com/walidboulanouar/freefall/blob/df37774d3d7c7da9dc87eb2af8f74bdb2ba6e594/BENCHMARKS.md) separate endpoint, feedback, pointer, action acknowledgment and finish. The baseline simulated search median feedback was 829 ms and action acknowledgment 2,058 ms. These include synthetic delays. src/freefall/bench_live.py uses generated speech, an app fixture and independent label checks. These numbers do not estimate Reflex speed. Time actual inference and guest acknowledgment independently.
+
+Freefall is MIT licensed, copyright 2026 Freefall contributors. These are design references. No upstream implementation, media or artwork is vendored. No Accessibility, desktop automation, screen analysis or synthetic mouse control is part of the computational path.
