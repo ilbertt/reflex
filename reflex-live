@@ -1,5 +1,13 @@
 #!/usr/bin/env bash
-# No provisioning, credentials or automatic downloads.
 set -euo pipefail
 cd "$(dirname "$0")"
-exec "${REFLEX_PYTHON:-python3}" -m experiments.native_modality_v24.app "$@"
+if [[ ${1:-} == --v24 ]]; then
+  shift
+  exec "${REFLEX_PYTHON:-python3}" -m experiments.native_modality_v24.app "$@"
+fi
+if [[ ${1:-} == setup ]]; then
+  exec bash experiments/native_modality_v25/setup.sh "${2:-}"
+fi
+py=python3
+if [[ -x "$HOME/.reflex-personal/client/bin/python" ]]; then py="$HOME/.reflex-personal/client/bin/python"; fi
+exec "${REFLEX_PYTHON:-$py}" -m experiments.native_modality_v25.app "$@"
