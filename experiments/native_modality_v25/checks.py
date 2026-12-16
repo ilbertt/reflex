@@ -20,7 +20,7 @@ def check_lease():
         if name=='list_pods':
             return dict(pods=pods)
         if name=='get_balance':
-            return dict(balanceAmount=1)
+            return dict(balanceAmount=1,billingMode='PREPAID')
         if name=='create_pod':
             b=args['body']
             assert b['disk']==65 and b['ports']==['22/tcp'] and b['stopAt']
@@ -32,7 +32,7 @@ def check_lease():
             assert args['id']==pods.pop()['id']
             return {}
         raise AssertionError(name)
-    with patch.object(gpu,'Cloud',return_value=api),patch.object(gpu,'SSH',Path(__file__)), \
+    with patch.object(gpu.shutil,'which',return_value='/usr/bin/ssh'),patch.object(gpu,'Cloud',return_value=api),patch.object(gpu,'SSH',Path(__file__)), \
          patch('builtins.input',return_value='START'),patch.object(gpu.time,'sleep'), \
          patch.object(gpu,'monitor',side_effect=ConnectionError('simulate failure')):
         try:

@@ -1,0 +1,61 @@
+{
+  "before_crash": {
+    "cycles_ms": 3207844,
+    "elapsed_ms": 0,
+    "flushes": 39,
+    "late_status": 0,
+    "lba": 0,
+    "max_flush_us": 6032,
+    "max_gap_cycles": 832,
+    "opcode": 231,
+    "phase": 5,
+    "polls": 1222,
+    "reason": 0,
+    "stage": 0,
+    "status": 80
+  },
+  "boots": 3,
+  "duplicate_rejected": true,
+  "functions": 4,
+  "interrupted": true,
+  "legacy_prefix_unchanged": true,
+  "loaded_commits_ms": [
+    31.058,
+    29.599,
+    35.989,
+    32.093,
+    33.962,
+    46.597,
+    33.935,
+    34.758,
+    30.356,
+    28.317,
+    44.196,
+    30.611
+  ],
+  "one_winner": true,
+  "overflow_atomic": true,
+  "restored_values": [
+    61,
+    234,
+    14,
+    8
+  ],
+  "revision": 25,
+  "under_load": {
+    "cycles_ms": 3206484,
+    "elapsed_ms": 0,
+    "flushes": 36,
+    "late_status": 0,
+    "lba": 0,
+    "max_flush_us": 1794,
+    "max_gap_cycles": 37024,
+    "opcode": 231,
+    "phase": 5,
+    "polls": 6148,
+    "reason": 0,
+    "stage": 0,
+    "status": 80
+  },
+  "workspace_sha256": "13f5aad03547e864de5910c5569106ddca0457c59c39a7eef6b49cd567bbb8d5"
+}

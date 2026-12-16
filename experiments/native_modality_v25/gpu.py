@@ -6,6 +6,8 @@ import getpass
 import ipaddress
 import json
 import os
+import re
+import shutil
 from pathlib import Path
 import secrets
 import signal
@@ -21,6 +23,11 @@ LEASE=HOME/'lease.json'
 SSH=Path.home()/'.ssh/runpod_key'
 RATE=.60
 IMAGE='runpod/pytorch:2.4.0-py3.11-cuda12.4.1-devel-ubuntu22.04'
+
+
+class NoRedirect(urllib.request.HTTPRedirectHandler):
+    def redirect_request(self,*args,**kwargs):
+        raise RuntimeError('Refusing to forward credentials across HTTP redirects')
 
 
 class Cloud:
@@ -40,7 +47,8 @@ class Cloud:
         while True:
             result=self.request('tools/list',params)
             for item in result['tools']:
-                self.names[item['name'].replace('-','_')]=item['name']
+                name=re.sub(r'(?<!^)(?=[A-Z])','_',item['name']).lower().replace('-','_')
+                self.names[name.removeprefix('runpod_')]=item['name']
             if not result.get('nextCursor'):
                 break
             params={'cursor':result['nextCursor']}
@@ -53,12 +61,13 @@ class Cloud:
         if reply:
             payload['id']=secrets.randbits(32)
         req=urllib.request.Request('https://mcp.runpod.io/',json.dumps(payload).encode(),self.headers)
-        with urllib.request.urlopen(req,timeout=35) as res:
+        with urllib.request.build_opener(NoRedirect).open(req,timeout=35) as res:
             if res.headers.get('Mcp-Session-Id'):
                 self.headers['Mcp-Session-Id']=res.headers['Mcp-Session-Id']
             if not reply:
                 return
             if 'event-stream' in res.headers.get('Content-Type',''):
+                msg={}
                 for line in res:
                     if line.startswith(b'data:'):
                         msg=json.loads(line[5:])
@@ -74,6 +83,8 @@ class Cloud:
         r=self.request('tools/call',dict(name=self.names[name],arguments=args))
         if r.get('isError'):
             raise RuntimeError('RunPod refused '+name+' — check account access, balance and stock.')
+        if name=='delete_pod':
+            return {}
         return r.get('structuredContent') or json.loads(r['content'][0]['text'] or '{}')
 
 
@@ -176,6 +187,8 @@ def release(api,cfg):
 def start(minutes):
     if LEASE.exists():
         raise ValueError('Run gpu stop before creating another lease')
+    if not shutil.which('ssh'):
+        raise ValueError('Install an OpenSSH client first')
     if not SSH.is_file():
         raise ValueError('Register ~/.ssh/runpod_key.pub with RunPod before first use')
     api=Cloud()
@@ -183,7 +196,8 @@ def start(minutes):
     card=next(g for g in cards if g['id']=='NVIDIA A40')
     if card['availability']=='NONE' or not 0<float(card['price']['secure'])<=.59:
         raise ValueError('No Secure A40 available within the price ceiling')
-    if api('list_pods')['pods'] or api('get_balance')['balanceAmount']<RATE*minutes/60:
+    balance=api('get_balance')
+    if api('list_pods')['pods'] or balance.get('billingMode')!='PREPAID' or balance['balanceAmount']<RATE*minutes/60:
         raise ValueError('Existing pods or insufficient prepaid balance')
     if input(f'One Secure A40, ~${RATE:.2f}/h including 65 GB temporary disk. Up to {minutes} min (~${RATE*minutes/60:.2f}). Type START: ')!='START':
         return

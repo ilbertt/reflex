@@ -1,0 +1,108 @@
+{
+  "harness": {
+    "rows": 256,
+    "text_cells": 1536,
+    "full_rejected": true,
+    "failed_save_atomic": true,
+    "undo": true
+  },
+  "loaded_commits": [
+    {
+      "legacy_wall_ms": 12.957,
+      "legacy_guest_ms": 11.149,
+      "personal_wall_ms": 20.766
+    },
+    {
+      "legacy_wall_ms": 17.092,
+      "legacy_guest_ms": 15.648,
+      "personal_wall_ms": 81.149
+    },
+    {
+      "legacy_wall_ms": 182.6,
+      "legacy_guest_ms": 180.948,
+      "personal_wall_ms": 76.298
+    },
+    {
+      "legacy_wall_ms": 46.109,
+      "legacy_guest_ms": 44.835,
+      "personal_wall_ms": 111.876
+    },
+    {
+      "legacy_wall_ms": 35.83,
+      "legacy_guest_ms": 34.248,
+      "personal_wall_ms": 50.235
+    },
+    {
+      "legacy_wall_ms": 60.443,
+      "legacy_guest_ms": 58.894,
+      "personal_wall_ms": 104.555
+    },
+    {
+      "legacy_wall_ms": 116.98,
+      "legacy_guest_ms": 114.963,
+      "personal_wall_ms": 111.457
+    },
+    {
+      "legacy_wall_ms": 126.456,
+      "legacy_guest_ms": 125.013,
+      "personal_wall_ms": 43.822
+    },
+    {
+      "legacy_wall_ms": 35.56,
+      "legacy_guest_ms": 34.333,
+      "personal_wall_ms": 40.103
+    },
+    {
+      "legacy_wall_ms": 34.77,
+      "legacy_guest_ms": 32.839,
+      "personal_wall_ms": 58.546
+    },
+    {
+      "legacy_wall_ms": 73.577,
+      "legacy_guest_ms": 72.046,
+      "personal_wall_ms": 102.957
+    },
+    {
+      "legacy_wall_ms": 48.036,
+      "legacy_guest_ms": 46.529,
+      "personal_wall_ms": 125.719
+    },
+    {
+      "legacy_wall_ms": 119.864,
+      "legacy_guest_ms": 115.75,
+      "personal_wall_ms": 186.392
+    },
+    {
+      "legacy_wall_ms": 46.847,
+      "legacy_guest_ms": 45.52,
+      "personal_wall_ms": 90.799
+    },
+    {
+      "legacy_wall_ms": 71.645,
+      "legacy_guest_ms": 70.372,
+      "personal_wall_ms": 33.941
+    },
+    {
+      "legacy_wall_ms": 23.861,
+      "legacy_guest_ms": 22.708,
+      "personal_wall_ms": 28.313
+    }
+  ],
+  "diag": {
+    "opcode": 231,
+    "lba": 0,
+    "stage": 0,
+    "status": 80,
+    "phase": 5,
+    "reason": 0,
+    "polls": 845,
+    "cycles_ms": 3209040,
+    "elapsed_ms": 0,
+    "max_gap_cycles": 2656,
+    "late_status": 0,
+    "max_flush_us": 89441,
+    "flushes": 99
+  },
+  "legacy_recovery": true,
+  "isolated": true
+}

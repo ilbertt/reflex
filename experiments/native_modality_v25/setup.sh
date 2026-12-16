@@ -5,8 +5,11 @@ dir="$HOME/.reflex-personal"
 mkdir -p "$dir"
 if [[ ${1:-} == voice ]]; then
   command -v uv >/dev/null || { echo 'Install uv with brew install uv'; exit 1; }
-  uv venv --python 3.11 "$dir/client"
-  uv pip install --python "$dir/client/bin/python" vosk==0.3.45
+  if [[ -d "$dir/speech" && -x "$dir/client/bin/python" ]]; then echo "Speech already prepared"; exit; fi
+  if [[ ! -x "$dir/client/bin/python" ]]; then uv venv --python 3.11 "$dir/client"; fi
+  vosk=0.3.45
+  if [[ $(uname) == Darwin ]]; then vosk=0.3.44; fi
+  uv pip install --python "$dir/client/bin/python" "vosk==$vosk"
   temp=$(mktemp -d)
   cd "$temp"
   curl -fsSL --retry 3 https://alphacephei.com/vosk/models/vosk-model-small-en-us-0.15.zip -o voice.zip
