@@ -1,0 +1,10 @@
+[
+ {"id":"G0","request":"please return state plus 7 and keep state","tape":[1,39,10,1,28]},
+ {"id":"G1","request":"please return length times 6 and keep state","tape":[2,38,12,1,28]},
+ {"id":"G2","request":"give me the row count minus 4 without touching state","tape":[2,36,11,1,28]},
+ {"id":"G3","request":"please return 9 minus state and keep state","tape":[41,1,11,1,28]},
+ {"id":"G4","request":"change to return state minus 8 and keep state","tape":[1,40,11,1,28]},
+ {"id":"G5","request":"change to return length plus 5 and keep state","tape":[2,37,10,1,28]},
+ {"id":"G6","request":"instead give me 3 times the saved state and leave state alone","tape":[35,1,12,1,28]},
+ {"id":"G7","request":"change to return length plus state times 2 using the sum first and keep state","tape":[2,1,10,34,12,1,28]}
+]

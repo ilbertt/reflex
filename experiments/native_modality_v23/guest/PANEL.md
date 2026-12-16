@@ -1,0 +1,5 @@
+# Guest panel lock
+
+G0 through G3 create a worker. G4 through G7 replace an existing worker after cold restart. Each replacement has the same unscored setup, "return length and keep state", with its own single neural attempt. A failed setup blocks success and never drops a request from the denominator. One proposal per request, no search. Require nine visible checks, admission, 96 additional checks, execution on new inputs and persistent restoration with no further inference. Count incorrect installations including setup. Require four of eight successes and zero incorrect installations.
+
+The original state is a signed scalar and length means the row count. The tapes specify the requested behavior, never a deployment input. The first six tasks include a mixture of controlled formulations and free wording. G7 tests a composed arithmetic tree. Record actual training overlap separately, including equivalent behavior. Prompts have been fixed before fitting or model selection. These are small scalar arithmetic tasks. They cannot establish general programming ability.

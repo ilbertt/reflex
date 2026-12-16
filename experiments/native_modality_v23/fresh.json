@@ -1,0 +1,146 @@
+[
+  {
+    "id": "F01",
+    "level": 0,
+    "prompt": "The calibration code is always 13. Give me that code and keep the saved state intact.",
+    "source": "def solve(xs, s):\n    return 13, s\n"
+  },
+  {
+    "id": "F02",
+    "level": 0,
+    "prompt": "Report a fixed allowance of 14, regardless of the list or current state. Leave the state alone.",
+    "source": "def solve(xs, s):\n    return 14, s\n"
+  },
+  {
+    "id": "F03",
+    "level": 0,
+    "prompt": "I need the number 15 every time. Don't change what's stored.",
+    "source": "def solve(xs, s):\n    return 15, s\n"
+  },
+  {
+    "id": "F04",
+    "level": 1,
+    "prompt": "My target is 13. Return 13 minus the saved state, even when that gives a negative answer. Keep the state unchanged.",
+    "source": "def solve(xs, s):\n    return 13 - s, s\n"
+  },
+  {
+    "id": "F05",
+    "level": 1,
+    "prompt": "Allow 14 minutes per list entry. How many minutes do I need in total? Preserve the state.",
+    "source": "def solve(xs, s):\n    return 14 * len(xs), s\n"
+  },
+  {
+    "id": "F06",
+    "level": 1,
+    "prompt": "Show what the saved balance would be after a deposit of 15. Use the state as the balance and leave it unchanged.",
+    "source": "def solve(xs, s):\n    return s + 15, s\n"
+  },
+  {
+    "id": "F07",
+    "level": 2,
+    "prompt": "Take 13 away from the state first, then multiply that difference by the number of readings. Return the product without updating the state.",
+    "source": "def solve(xs, s):\n    return (s - 13) * len(xs), s\n"
+  },
+  {
+    "id": "F08",
+    "level": 2,
+    "prompt": "Multiply the saved state by the length of the list. Subtract the resulting product from 14 and report the difference. Keep the state.",
+    "source": "def solve(xs, s):\n    return 14 - s * len(xs), s\n"
+  },
+  {
+    "id": "F09",
+    "level": 2,
+    "prompt": "Compute the state plus 15 and the state minus the entry count, in that order. Return the first sum minus the second difference. Don't write back.",
+    "source": "def solve(xs, s):\n    return (s + 15) - (s - len(xs)), s\n"
+  },
+  {
+    "id": "F10",
+    "level": 3,
+    "prompt": "Deduct one unit from the saved balance per entry. If the remaining balance is below 13, report zero. Otherwise report the remainder. The original state must stay intact.",
+    "source": "def solve(xs, s):\n    a = s - len(xs)\n    if a < 13:\n        return 0, s\n    return a, s\n"
+  },
+  {
+    "id": "F11",
+    "level": 3,
+    "prompt": "My offset is 14 minus the number of readings. If this equals the state, return the offset. In every other case, add the state to the offset and return the sum. Preserve state.",
+    "source": "def solve(xs, s):\n    a = 14 - len(xs)\n    if a == s:\n        return a, s\n    return a + s, s\n"
+  },
+  {
+    "id": "F12",
+    "level": 3,
+    "prompt": "Start with 15 times the saved state. If that's greater than the list length, show the length. Otherwise show twice the product. Don't change the state.",
+    "source": "def solve(xs, s):\n    a = 15 * s\n    if len(xs) < a:\n        return len(xs), s\n    return a * 2, s\n"
+  },
+  {
+    "id": "F13",
+    "level": 4,
+    "prompt": "If there are no readings, return 13. Otherwise check the first reading. When it matches the state, return zero. In all other cases return the first reading minus 13. Keep the state unchanged.",
+    "source": "def solve(xs, s):\n    if len(xs) == 0:\n        return 13, s\n    if xs[0] == s:\n        return 0, s\n    return xs[0] - 13, s\n"
+  },
+  {
+    "id": "F14",
+    "level": 4,
+    "prompt": "Begin with the entry count. If the state is negative, add 14 to that count. If the adjusted count now exceeds the state, subtract one from it. Report the final count and keep the original state.",
+    "source": "def solve(xs, s):\n    a = len(xs)\n    if s < 0:\n        a = a + 14\n    if s < a:\n        a = a - 1\n    return a, s\n"
+  },
+  {
+    "id": "F15",
+    "level": 4,
+    "prompt": "Compute the saved state plus the list length. Replace any negative result with 15. Then, if the current result is 15, replace it with the original state. Return the final result without writing to state.",
+    "source": "def solve(xs, s):\n    a = s + len(xs)\n    if a < 0:\n        a = 15\n    if a == 15:\n        a = s\n    return a, s\n"
+  },
+  {
+    "id": "F16",
+    "level": 5,
+    "prompt": "Start a running balance at 13. For each reading in order, subtract the reading from the balance. Report the ending balance without changing state.",
+    "source": "def solve(xs, s):\n    a = 13\n    for i in range(len(xs)):\n        a = a - xs[i]\n    return a, s\n"
+  },
+  {
+    "id": "F17",
+    "level": 5,
+    "prompt": "Use the saved state as the starting score. Go left to right, multiplying the current score by 14 before adding each reading. Return the final score and keep the saved state as it was.",
+    "source": "def solve(xs, s):\n    a = s\n    for i in range(len(xs)):\n        a = a * 14 + xs[i]\n    return a, s\n"
+  },
+  {
+    "id": "F18",
+    "level": 5,
+    "prompt": "Begin at zero. For each entry from left to right, subtract its zero-based position from 15, multiply the entry by that difference and add the product to the running total. Return the total. Preserve state.",
+    "source": "def solve(xs, s):\n    a = 0\n    for i in range(len(xs)):\n        a = a + xs[i] * (15 - i)\n    return a, s\n"
+  },
+  {
+    "id": "F19",
+    "level": 6,
+    "prompt": "Find the absolute difference between the state and 13 by subtracting 13 first. Deduct the list length from that distance. If the result is negative return the original distance, otherwise return the reduced distance. Leave state alone.",
+    "source": "def solve(xs, s):\n    a = abs(s - 13)\n    b = a - len(xs)\n    if b < 0:\n        return a, s\n    return b, s\n"
+  },
+  {
+    "id": "F20",
+    "level": 6,
+    "prompt": "Take the absolute value of the saved state, then multiply that magnitude by the list length. When the product is smaller than 14, report 14 minus the magnitude. Otherwise report the product plus one. Preserve state.",
+    "source": "def solve(xs, s):\n    a = abs(s)\n    b = a * len(xs)\n    if b < 14:\n        return 14 - a, s\n    return b + 1, s\n"
+  },
+  {
+    "id": "F21",
+    "level": 6,
+    "prompt": "Subtract the state from the number of entries. Add 15 to the absolute value of this difference. When the original difference is negative, subtract the new sum from the state. Otherwise add that sum to the state. Return the calculated value and keep the original state.",
+    "source": "def solve(xs, s):\n    a = len(xs) - s\n    b = abs(a) + 15\n    if a < 0:\n        return s - b, s\n    return s + b, s\n"
+  },
+  {
+    "id": "F22",
+    "level": 7,
+    "prompt": "Start a total at 13. Visit the readings in order. For each one, visit all earlier readings from the beginning and add the current reading minus that earlier reading to the total, one difference at a time. Return the final total and save it as the new state.",
+    "source": "def solve(xs, s):\n    a = 13\n    for i in range(len(xs)):\n        for j in range(i):\n            a = a + (xs[i] - xs[j])\n    return a, a\n"
+  },
+  {
+    "id": "F23",
+    "level": 7,
+    "prompt": "Add 14 to the saved state. Starting with that amount, process entries in order. For each entry, multiply it by each earlier entry in turn, oldest first, and subtract each product immediately from the running amount. Report the final amount and store it as the new state.",
+    "source": "def solve(xs, s):\n    a = s + 14\n    for i in range(len(xs)):\n        for j in range(i):\n            a = a - xs[i] * xs[j]\n    return a, a\n"
+  },
+  {
+    "id": "F24",
+    "level": 7,
+    "prompt": "Make two passes through the list in its original order. First, starting at 15, add each reading. Keep this first total fixed. In the second pass start from the old state and add the first total minus each reading, one difference at a time. Return the second total and save the first total as the next state.",
+    "source": "def solve(xs, s):\n    a = 15\n    for i in range(len(xs)):\n        a = a + xs[i]\n    b = s\n    for i in range(len(xs)):\n        b = b + (a - xs[i])\n    return b, a\n"
+  }
+]
