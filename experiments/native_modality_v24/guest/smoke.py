@@ -81,6 +81,8 @@ def exercise(elf,out):
         assert request(c,QUERY)[:13]==first[:13]
         request(c,[1,0,81])
         request(c,[10,0,81,*title('Draft')])
+        request(c,[10,0,81,*title("Duplicate")],False)
+        request(c,[10+256,0,81,*title("Revised")])
         request(c,[3,0,81])
         clear=request(c,QUERY)
         assert clear[1]==0 and clear[13:37]==first[13:37]
@@ -103,7 +105,7 @@ def exercise(elf,out):
     assert disk.read_bytes()[:1024*512]==legacy
     report=dict(boots=2,committed=installed[1],recovered=recovered[1],aborted=True,
                 stale_rejected=True,legacy_prefix_unchanged=True,fragmented=True,
-                malformed_headers=3,expired_partial=True,interrupted=True)
+                malformed_headers=3,expired_partial=True,duplicate_rejected=True,interrupted=True)
     (out/'checks.json').write_text(json.dumps(report,indent=2,sort_keys=True)+'\n')
     print(report,flush=True)
 
