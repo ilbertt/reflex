@@ -2,6 +2,7 @@
 from pathlib import Path
 import hashlib
 import json
+import statistics
 import sys
 from .evaluate import check,check_rows,write,summarize,projected
 from .replay import stable
@@ -91,7 +92,13 @@ def analyze(root):
             tool=data['tool'][i]['complete'],steps=s['program'],event=s['event'],
             interruption=[t['interrupt_ms'] for t in r['attempts'] if 'interrupt_ms' in t and not
                           t.get('visible_rejection') and not t.get('timeout')]))
+    def times(v):
+        x=sorted(v)
+        return dict(n=len(x),median=statistics.median(x),p95=x[(95*len(x)-1)//100]) if x else None
+    committed={k:times(t['elapsed_ms'] for r in data[k] for t in r['turns']
+                       if t['success'] and 'elapsed_ms' in t) for k in ARMS}
     return dict(arms=summaries,sessions=sessions,distinct_unfamiliar=len(novel),
+                successful_turn_ms=committed,
                 selection=select(root),stable_outcomes=sum(x['complete']==x['repeat'] for x in sessions),
                 same_decisions=sum(x['exact_repeat'] for x in sessions),
                 stable_relabeled=sum(x['complete']==x['relabeled'] for x in sessions))

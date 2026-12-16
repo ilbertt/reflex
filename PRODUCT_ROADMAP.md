@@ -1,11 +1,10 @@
-# Reflex after v23
+# Reflex after Live
 
-## Can the numerical interface preserve operand identity?
+The [v24 report](experiments/native_modality_v24/REPORT.md) shows that a remote model can construct bounded numerical applications which the standalone machine keeps running. Eight of twelve independent sessions passed. Both requests to make a one-time calculation permanent failed on the frozen panel, although two development workflows succeeded.
 
-[The v23 experiments](experiments/native_modality_v23/REPORT.md) found a reproducible translation advantage for the stack over direct graph generation. The selected model solved 16 of 115 known programs but copied no held-out numerical tape. Fresh numerical programming from human intent scored zero. The [resident scalar student](experiments/native_modality_v23/guest/README.md) restored five correct applications after reboot.
+1. Reserve the five private trials for Luca. Ask for the intended effect and compare it to visible changes and offline behavior. Capture friction separately from correctness. Keep private requests and records local except for explicit model conditioning.
+2. Test preserving an existing graph when changing only a trigger. Show the previous and proposed function, selected fields, expected event and new behavior before admission. Compare the same requests across application domains. Keep every rejection and wrong persistent installation.
+3. Improve conditional composition and calendar filtering. Compare new requests against the exact saved graph and expose the first divergent numerical decision. Keep the primary path free of application-specific deterministic implementations.
+4. Address guest storage timing under contention, including the observed flush timeout. Keep marked virtual disks, revision checks, rollback and power-cut tests. Continue in emulation until separately authorized.
 
-1. Cross familiar and withheld literal values with known and unseen structure. Start with one operand and two-operand permutations. Include noncommutative operations, renamed inputs and intermediate traps. Preserve the same goals and behavior judge at every stage.
-2. Compare exact ID aliases to one-to-one untied input and output rows with the same positions and competing logits. Next introduce compression alone. Separate exposure to a new symbol from learning a new computational composition. Require reliable copy and binding before adding loops.
-3. Keep the numerical stack and checked graph back end available as separate learning and execution interfaces. Preserve the historical guest and cold restoration checks. Delay hardware work until explicitly authorized.
-
-[Historical releases](docs/milestones.md) retain the original experiments and reproduction procedures.
+[Historical releases](docs/milestones.md) and independently reproducible experiments remain available.

@@ -1,5 +1,7 @@
 # Reflex milestone archive
 
+[v24 Reflex Live](https://github.com/ilbertt/reflex/releases/tag/native-modality-v24-evidence) preserves the external numerical controller, standalone guest, application disks, interactive client, human-input recordings and evaluation receipts. Use `native-modality-v24-evidence` with the [launcher guide](../experiments/native_modality_v24/README.md), [results](../experiments/native_modality_v24/REPORT.md) and [independent receipt](https://github.com/ilbertt/reflex/releases/download/native-modality-v24-evidence/clean-checkout-verification.json).
+
 [v23 transcription](https://github.com/ilbertt/reflex/releases/tag/native-modality-v23-evidence) preserves the paired laboratory, translation and migration controls, eight scalar guest trials and model exports. Use `native-modality-v23-evidence` with the [report](../experiments/native_modality_v23/REPORT.md), [replay guide](../experiments/native_modality_v23/README.md) and [independent receipt](https://github.com/ilbertt/reflex/releases/download/native-modality-v23-evidence/clean-checkout-verification.json).
 
 [v22 numerical transfer](https://github.com/ilbertt/reflex/releases/tag/native-modality-v22-evidence) preserves the paired language and structural experiment, host adapters, causal diagnostics and eight direct guest recordings. Use `native-modality-v22-evidence` with the [report](../experiments/native_modality_v22/REPORT.md) and [replay guide](../experiments/native_modality_v22/README.md).

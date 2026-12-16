@@ -1,12 +1,32 @@
-# Reflex Live · candidate setup
+# Reflex Live · a numerical workspace
 
-This checkout is an unverified development candidate. The published v23 release remains the verified baseline. Use the launcher only after the Boat pilot and guest checks pass. No command in the launcher provisions a machine or resumes a stopped one.
+[Watch the live run](https://github.com/ilbertt/reflex/releases/download/native-modality-v24-evidence/reflex-live.mp4) · [Watch offline replay](https://github.com/ilbertt/reflex/releases/download/native-modality-v24-evidence/offline-replay.mp4) · [Findings and limitations](REPORT.md) · [Evidence](https://github.com/ilbertt/reflex/releases/tag/native-modality-v24-evidence)
+
+![Restored expense calculation](results/live.png)
+
+## Try it offline
+
+On a prepared emulation host with Python 3.11+ and QEMU x86-64 on PATH, run `./reflex-live` from the repository root. Press **Play recording**. A new guest disk receives the archived numerical decisions. After the cold restart, enter a date, description, signed integer amount and category. Click **Add row**. The guest recomputes the total using its installed program. No model is connected. The example uses integer units and totals every date. The automatic monthly filter failed.
+
+On a new checkout restore the files first. The delta bundle uses the pinned v11 base. The following commands download public artifacts. They never provision a machine.
+
+```bash
+git clone --branch native-modality-v24-evidence https://github.com/ilbertt/reflex.git
+cd reflex
+git config core.hooksPath .githooks
+python3 -m experiments.native_modality_v24.guest.assets restore .runs/v24
+curl -fsSL --retry 4 https://github.com/ilbertt/reflex/releases/download/native-modality-v24-evidence/recording.json -o .runs/v24/recording.json
+grep '  recording.json$' experiments/native_modality_v24/results/SHA256SUMS | (cd .runs/v24 && shasum -a 256 -c -)
+./reflex-live --replay
+```
+
+By default a replay gets a new random workspace under .runs/v24. Use `./reflex-live --replay --workspace example` once for a named disk, then `./reflex-live --workspace example` to open it again. Choose **Shut down** from the machine menu to close the guest. Keep the disk file to retain your changes. No launcher mode provisions or resumes a stopped machine.
 
 [Architecture](ARCHITECTURE.md) · [Wire format](LIVE_PROTOCOL.md) · [Numerical actions](NUMERICAL_INTERFACE.md) · [Research plan](RESEARCH_PLAN.md) · [Freefall audit](FREEFALL_ANALYSIS.md) · [Guest](guest/README.md)
 
 ## Start an interactive session
 
-Use Python 3.11 or newer. After preparing an existing authorized Boat machine at /home/user/reflex and placing its verified ELF under .runs/v24, set BOAT_CLI to the installed Boat CLI path if it is absent from PATH. On the Mac, in this checkout, set REFLEX_BOAT to the running sandbox ID. The launcher controls a disconnected QEMU machine on Boat and opens a local browser. All commands below run in tmux.
+For a remote guest, prepare an existing authorized Boat machine at /home/user/reflex and put its verified ELF under .runs/v24. Set BOAT_CLI to the installed Boat CLI path if absent from PATH. On the Mac, set REFLEX_BOAT to the running sandbox ID. The launcher controls disconnected QEMU over a private forward and opens a local browser. Unset REFLEX_BOAT for a local interactive demo. Run terminal sessions under tmux.
 
 ```bash
 ./reflex-live --workspace personal
@@ -40,10 +60,10 @@ The script restores earlier boot prerequisites by digest and runs checks using C
 First confirm cost, available balance and approval. Use the official RunPod integration to create a single Secure Cloud GPU with SSH, temporary storage only, and an explicit stop deadline. A 48 GB A40 can be used to try one of the pinned 7B and 14B coding models at a time in bf16. Use a clean training-free checkout containing the provider and service without the panel. Install the GPU image's PyTorch and use Python 3.11. Generate a fresh random secret of at least 32 characters for REFLEX_LIVE_KEY. Supply the same value privately at the service and client. Keep it out of command history, commits, screenshots, logs and recordings.
 
 ```bash
-bash experiments/native_modality_v24/runpod.sh 7b
+bash experiments/native_modality_v24/runpod.sh 14b
 ```
 
-Wait for the local server's model and cache diagnostic. The default listener is 127.0.0.1:8241. Use SSH local forwarding to that listener with the host and port returned by RunPod. Do not expose the scoring port on the public Internet. For Boat experiments use a private reverse forward to the Mac tunnel via `boat forward --reverse --local 8241 --remote 8241 BOX_ID`. Close both forwards when finished. Deleting a GPU requires separate artifact verification and cleanup through the official integration.
+Wait for the local server's model and cache diagnostic. Use the direct SSH host and port returned by RunPod with your registered key and `ssh -N -L 127.0.0.1:8241:127.0.0.1:8241 -p PORT root@HOST`. Never expose the scoring port on the public Internet. For Boat experiments use a private reverse forward to the Mac tunnel via `boat forward --reverse --local 8241 --remote 8241 BOX_ID`. Close both forwards when finished. Verify the research artifacts and delete the pod through the official integration. Use the same private secret at the service and client. For example, generate it locally with `openssl rand -hex 32` and provide it as REFLEX_LIVE_KEY through private session configuration. Never include it in a report or recording.
 
 [Qwen2.5-Coder 7B](https://huggingface.co/Qwen/Qwen2.5-Coder-7B-Instruct) and [14B](https://huggingface.co/Qwen/Qwen2.5-Coder-14B-Instruct) are Apache-2.0 models with existing coding competence and direct PyTorch access to next-token scores. Pinned revisions are in service.py. These two sizes allow the same decision interface and model family across price-performance tests. The larger model requires roughly 28 GB for bf16 weights before runtime and cache overhead. Only the selected letter-column logits are used, with temperature-free argmax. No training or text program generation is required.
 
@@ -61,7 +81,14 @@ python3 -m "$p.evaluate" "$elf" /home/user/relabel --relabel
 python3 -m "$p.evaluate" "$elf" /home/user/disabled --disabled
 bash "$v/voice.sh" /home/user/voice24
 "$TORCH_PYTHON" -m "$p.evaluate" "$elf" /home/user/demo --panel "$v/demo.json" --voice-model "$VOSK_MODEL" --speech-wav /home/user/voice24/voice.wav
-python3 -m "$p.replay" export "$v/demo.json" /home/user/demo /home/user/recording.json
+"$TORCH_PYTHON" -m "$p.evaluate" "$elf" /home/user/ledger --panel "$v/ledger.json" --voice-model "$VOSK_MODEL" --speech-wav /home/user/voice24/voice.wav
+python3 -m "$p.replay" export "$v/ledger.json" /home/user/ledger /home/user/recording.json
 ```
 
-The demo uses a fixed December 2026 calendar in the evaluation harness and synthetic speech for one selected-column request. Replaying a calendar-dependent trial requires the same clock. A failed trial must not be relabeled as a successful recording. External files, release checksum manifests and measured claims are pending actual experiments. See PROGRESS.md before resuming.
+The evaluation uses a fixed December 2026 calendar and synthetic speech for a selected-column request. The speech fixture used the local Vosk small en-us 0.15 model, archive SHA-256 `30f26242c4eb449f948e42cb302dd7a686cb29a3423a8367f99ff41780942498`. The unfiltered ledger and the unsuccessful monthly request are separate trials. The 7B and 14B first trials used the original controller at d224605. The updated development comparisons used the code locked at e2140a9. For the fresh GPU repeat a new service and evaluation tree were staged from that commit with the same pinned weights. The model service received only provider.py and service.py. The independent panel was available only to the evaluator.
+
+## Full replay from the public tag
+
+On a fresh authorized Boat sandbox with uv and the standard build environment, run `bash experiments/native_modality_v24/reproduce.sh /home/user/final24`. Use a new absolute destination. This replays earlier prerequisites, builds the ELF and UEFI media, verifies digests and numerical records, re-executes applications on disposable disks and checks recovery. The optional REFLEX_V24_PREREQ is a prepared root containing verified base/run and base/source and v20 through v23 student archives, with TORCH_PYTHON and QEMU_ROM set. REFLEX_V24_CACHE may contain a local mirror of the release. All files are digest checked in either mode.
+
+The [verification receipt](https://github.com/ilbertt/reflex/releases/download/native-modality-v24-evidence/clean-checkout-verification.json) is separate from the source commit. The live24 archive includes attempted choices and rejections, approved mutations, clocked observations, outcomes and the independent repeat. The two MP4 files show live and recorded runs respectively. The live video includes the synthetic utterance mixed at its microphone interval. The workspaces24 archive contains three small guest disks. Copy a disk to a private location before opening it with `--workspace /absolute/path/to/copy.raw`. recovery24 preserves the regression evidence. The two boot images restore from the image bundle.

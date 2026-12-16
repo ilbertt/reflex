@@ -7,7 +7,36 @@ d=${1:?new absolute path}
 p=experiments.native_modality_v24
 v=experiments/native_modality_v24
 test -s "$v/results/SHA256SUMS"
-bash "$v/boat.sh" "$d"
+if [[ -z "${REFLEX_V24_PREREQ:-}" ]]; then
+  bash "$v/boat.sh" "$d"
+else
+  # A separate Boat sandbox may prepare the immutable predecessor during evaluation.
+  parent=$REFLEX_V24_PREREQ
+  test -x "$TORCH_PYTHON"
+  export OMP_NUM_THREADS=1 OPENBLAS_NUM_THREADS=1
+  python3 - "$parent/base/run/verification.json" <<'PY'
+import sys,json
+r=json.load(open(sys.argv[1]))
+assert r['commit']=='5d272dcf84e9783f68e5777161d7a360c02c4be8'
+assert r['contexts']==30 and r['recovered_media_commits']==60
+PY
+  mkdir "$d"
+  bash "$v/pilot.sh" "$d/pilot"
+  for n in 10 11; do
+    dir=experiments/native_modality_v$n
+    test -d "$parent/base/source/$dir/.runs"
+    test -e "$dir/.runs" || ln -s "$parent/base/source/$dir/.runs" "$dir/.runs"
+  done
+  for n in 20 21 22 23; do
+    grep "  live$n.tgz$" "experiments/native_modality_v$n/results/SHA256SUMS" | (cd "$parent/v$n"; sha256sum -c -)
+    mkdir "$d/v$n"
+    tar xzf "$parent/v$n/live$n.tgz" -C "$d/v$n" --no-same-owner model
+    export "REFLEX_V${n}_STUDENT=$d/v$n/model/guest.bin"
+  done
+  for phase in build smoke test live legacy pack; do
+    bash "$v/guest/system.sh" "$phase" "$d/guest" "$parent/base/run"
+  done
+fi
 mkdir "$d/downloads" "$d/recorded"
 url=https://github.com/ilbertt/reflex/releases/download/native-modality-v24-evidence
 while read -r hash file; do
@@ -23,8 +52,17 @@ python3 -m experiments.native_modality_v19.audit "$d/downloads/"*.tgz "$d/downlo
 python3 -m "$p.guest.assets" restore "$d/downloads"
 for f in reflex-v24.elf reflex-v24-uefi.img; do cmp "$d/guest/$f" "$d/downloads/$f"; done
 tar xzf "$d/downloads/live24.tgz" --no-same-owner -C "$d/recorded"
-for arm in numerical disabled relabel; do
+mkdir "$d/examples"
+tar xzf "$d/downloads/workspaces24.tgz" --no-same-owner -C "$d/examples"
+for arm in numerical disabled relabel tool repeat24; do
   python3 -m "$p.replay" "$d/guest/reflex-v24.elf" "$v/panel/frozen.json" "$d/recorded/$arm" "$d/replayed-$arm"
 done
+for arm in ledger demo adapt14; do
+  file=$arm
+  if [[ "$arm" == adapt14 ]]; then file=development; fi
+  python3 -m "$p.replay" "$d/guest/reflex-v24.elf" "$v/$file.json" "$d/recorded/$arm" "$d/replayed-$arm"
+done
+python3 -m "$p.replay" export "$v/ledger.json" "$d/recorded/ledger" "$d/check-recording.json"
+cmp "$d/check-recording.json" "$d/downloads/recording.json"
 test -z "$(git status --porcelain)"
-git rev-parse HEAD
+python3 -m "$p.receipt" "$d"

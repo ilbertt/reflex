@@ -932,5 +932,28 @@
     }
   ],
   "stable_outcomes": 12,
-  "stable_relabeled": 12
+  "stable_relabeled": 12,
+  "successful_turn_ms": {
+    "disabled": null,
+    "numerical": {
+      "median": 1329.3959049999999,
+      "n": 26,
+      "p95": 2140.104299
+    },
+    "relabel": {
+      "median": 1379.9563395,
+      "n": 26,
+      "p95": 2118.884435
+    },
+    "repeat24": {
+      "median": 1346.2145475,
+      "n": 26,
+      "p95": 2141.821602
+    },
+    "tool": {
+      "median": 5912.7826545,
+      "n": 24,
+      "p95": 13746.205541
+    }
+  }
 }
