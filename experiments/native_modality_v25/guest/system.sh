@@ -35,6 +35,8 @@ smoke)
   python3 -m "$p.smoke" "$elf" "$d/smoke"
   ;;
 reliability)
+  cc -std=c11 -O2 -Wall -Wextra -fsanitize=undefined -fno-sanitize-recover=all -I "$d/standalone" "$v/wait_test.c" -o "$d/clock"
+  "$d/clock"
   abi=experiments/native_modality_v16/abi
   cc -std=c11 -O2 -Wall -Wextra -fsanitize=undefined -fno-sanitize-recover=all -I "$abi" "$v/../core_test.c" "$abi/vm.c" -o "$d/core"
   python3 -m "$p.reliability" "$elf" "$d/reliability" "$d/core"
