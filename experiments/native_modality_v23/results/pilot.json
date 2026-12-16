@@ -1,0 +1,142 @@
+{
+  "choice": "small",
+  "results": {
+    "medium": {
+      "bands": [
+        [
+          4,
+          9
+        ],
+        [
+          1,
+          8
+        ],
+        [
+          4,
+          8
+        ],
+        [
+          0,
+          4
+        ]
+      ],
+      "by_level": [
+        [
+          0,
+          1
+        ],
+        [
+          0,
+          4
+        ],
+        [
+          4,
+          4
+        ],
+        [
+          1,
+          4
+        ],
+        [
+          0,
+          4
+        ],
+        [
+          1,
+          4
+        ],
+        [
+          3,
+          4
+        ],
+        [
+          0,
+          4
+        ],
+        [
+          0,
+          0
+        ]
+      ],
+      "exact": 0,
+      "n": 29,
+      "reasons": {
+        "correct": 9,
+        "unsupported/exponent": 1,
+        "unsupported/type": 4,
+        "wrong": 15
+      },
+      "total": 9
+    },
+    "small": {
+      "bands": [
+        [
+          2,
+          9
+        ],
+        [
+          0,
+          8
+        ],
+        [
+          1,
+          8
+        ],
+        [
+          0,
+          4
+        ]
+      ],
+      "by_level": [
+        [
+          0,
+          1
+        ],
+        [
+          0,
+          4
+        ],
+        [
+          2,
+          4
+        ],
+        [
+          0,
+          4
+        ],
+        [
+          0,
+          4
+        ],
+        [
+          0,
+          4
+        ],
+        [
+          1,
+          4
+        ],
+        [
+          0,
+          4
+        ],
+        [
+          0,
+          0
+        ]
+      ],
+      "exact": 0,
+      "n": 29,
+      "reasons": {
+        "correct": 3,
+        "runtime/IndexError": 1,
+        "unsupported/statement": 3,
+        "unsupported/syntax": 2,
+        "unsupported/type": 6,
+        "unsupported/unbound": 1,
+        "wrong": 13
+      },
+      "total": 3
+    }
+  }
+}

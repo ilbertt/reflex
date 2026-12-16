@@ -1,0 +1,260 @@
+{
+  "abstentions": 3,
+  "direct_correct": 5,
+  "proposals": 12,
+  "queries": 108,
+  "setup_successes": 4,
+  "successes": 5,
+  "tasks": [
+    {
+      "admission": 0,
+      "change": false,
+      "correct": true,
+      "direct_correct": true,
+      "exact": true,
+      "fresh": true,
+      "hidden": [
+        96,
+        96
+      ],
+      "id": "G0",
+      "observations": [
+        1,
+        0,
+        9,
+        1,
+        9,
+        1,
+        0
+      ],
+      "restored_forwards": 0,
+      "success": true,
+      "tape": [
+        1,
+        39,
+        10,
+        1,
+        28
+      ]
+    },
+    {
+      "admission": 0,
+      "change": false,
+      "correct": true,
+      "direct_correct": true,
+      "exact": true,
+      "fresh": true,
+      "hidden": [
+        96,
+        96
+      ],
+      "id": "G1",
+      "observations": [
+        1,
+        0,
+        9,
+        1,
+        9,
+        1,
+        0
+      ],
+      "restored_forwards": 0,
+      "success": true,
+      "tape": [
+        2,
+        38,
+        12,
+        1,
+        28
+      ]
+    },
+    {
+      "admission": null,
+      "change": false,
+      "correct": false,
+      "direct_correct": false,
+      "exact": false,
+      "fresh": false,
+      "hidden": [
+        6,
+        96
+      ],
+      "id": "G2",
+      "observations": [
+        1,
+        0,
+        9,
+        1,
+        4,
+        0,
+        0
+      ],
+      "restored_forwards": 0,
+      "success": false,
+      "tape": [
+        36,
+        2,
+        11,
+        1,
+        28
+      ]
+    },
+    {
+      "admission": 0,
+      "change": false,
+      "correct": true,
+      "direct_correct": true,
+      "exact": true,
+      "fresh": true,
+      "hidden": [
+        96,
+        96
+      ],
+      "id": "G3",
+      "observations": [
+        1,
+        0,
+        9,
+        1,
+        9,
+        1,
+        0
+      ],
+      "restored_forwards": 0,
+      "success": true,
+      "tape": [
+        41,
+        1,
+        11,
+        1,
+        28
+      ]
+    },
+    {
+      "admission": 0,
+      "change": true,
+      "correct": true,
+      "direct_correct": true,
+      "exact": true,
+      "fresh": true,
+      "hidden": [
+        96,
+        96
+      ],
+      "id": "G4",
+      "observations": [
+        1,
+        0,
+        9,
+        1,
+        9,
+        1,
+        0
+      ],
+      "restored_forwards": 0,
+      "success": true,
+      "tape": [
+        1,
+        40,
+        11,
+        1,
+        28
+      ]
+    },
+    {
+      "admission": 0,
+      "change": true,
+      "correct": true,
+      "direct_correct": true,
+      "exact": true,
+      "fresh": true,
+      "hidden": [
+        96,
+        96
+      ],
+      "id": "G5",
+      "observations": [
+        1,
+        0,
+        9,
+        1,
+        9,
+        1,
+        0
+      ],
+      "restored_forwards": 0,
+      "success": true,
+      "tape": [
+        2,
+        37,
+        10,
+        1,
+        28
+      ]
+    },
+    {
+      "admission": null,
+      "change": true,
+      "correct": false,
+      "direct_correct": false,
+      "exact": false,
+      "fresh": false,
+      "hidden": [
+        24,
+        96
+      ],
+      "id": "G6",
+      "observations": [
+        1,
+        0,
+        9,
+        1,
+        1,
+        0,
+        0
+      ],
+      "restored_forwards": 0,
+      "success": false,
+      "tape": [
+        35,
+        1,
+        12,
+        2,
+        28
+      ]
+    },
+    {
+      "admission": null,
+      "change": true,
+      "correct": false,
+      "direct_correct": false,
+      "exact": false,
+      "fresh": false,
+      "hidden": [
+        0,
+        96
+      ],
+      "id": "G7",
+      "observations": [
+        1,
+        0,
+        9,
+        1,
+        1,
+        0,
+        0
+      ],
+      "restored_forwards": 0,
+      "success": false,
+      "tape": [
+        2,
+        40,
+        14,
+        1,
+        28
+      ]
+    }
+  ],
+  "valid": 8,
+  "wrong_installs": 0
+}
