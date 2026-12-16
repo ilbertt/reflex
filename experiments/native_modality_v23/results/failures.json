@@ -1,0 +1,5584 @@
+[
+  {
+    "draft": {
+      "stopped": true,
+      "tape": [
+        32,
+        10,
+        1,
+        28
+      ]
+    },
+    "first_failed_splice": [
+      1,
+      "mismatch"
+    ],
+    "gold": [
+      42,
+      1,
+      28
+    ],
+    "id": "test-0-000",
+    "level": 0,
+    "source": "def solve(xs, s):\n    return (10, s)\n",
+    "verdict": {
+      "exact": false,
+      "ok": false,
+      "reason": "invalid"
+    }
+  },
+  {
+    "draft": {
+      "stopped": true,
+      "tape": [
+        1,
+        33,
+        1,
+        28
+      ]
+    },
+    "first_failed_splice": [
+      1,
+      "mismatch"
+    ],
+    "gold": [
+      43,
+      1,
+      28
+    ],
+    "id": "test-0-001",
+    "level": 0,
+    "source": "def solve(xs, s):\n    return (11, s)\n",
+    "verdict": {
+      "exact": false,
+      "ok": false,
+      "reason": "invalid"
+    }
+  },
+  {
+    "draft": {
+      "stopped": true,
+      "tape": [
+        1,
+        12,
+        1,
+        28
+      ]
+    },
+    "first_failed_splice": [
+      1,
+      "mismatch"
+    ],
+    "gold": [
+      44,
+      1,
+      28
+    ],
+    "id": "test-0-002",
+    "level": 0,
+    "source": "def solve(xs, s):\n    return (12, s)\n",
+    "verdict": {
+      "exact": false,
+      "ok": false,
+      "reason": "invalid"
+    }
+  },
+  {
+    "draft": {
+      "stopped": true,
+      "tape": [
+        2,
+        33,
+        11,
+        1,
+        28
+      ]
+    },
+    "first_failed_splice": [
+      2,
+      "mismatch"
+    ],
+    "gold": [
+      2,
+      42,
+      11,
+      1,
+      28
+    ],
+    "id": "test-1-000",
+    "level": 1,
+    "source": "def solve(xs, s):\n    return len(xs) - 10, s\n",
+    "verdict": {
+      "case": 0,
+      "exact": false,
+      "got": [
+        0,
+        4,
+        3
+      ],
+      "ok": false,
+      "reason": "mismatch"
+    }
+  },
+  {
+    "draft": {
+      "stopped": true,
+      "tape": [
+        1,
+        2,
+        1,
+        12,
+        1,
+        28
+      ]
+    },
+    "first_failed_splice": [
+      1,
+      "mismatch"
+    ],
+    "gold": [
+      2,
+      1,
+      12,
+      1,
+      28
+    ],
+    "id": "test-1-002",
+    "level": 1,
+    "source": "def solve(xs, s):\n    return len(xs) * s, s\n",
+    "verdict": {
+      "exact": false,
+      "ok": false,
+      "reason": "invalid"
+    }
+  },
+  {
+    "draft": {
+      "stopped": true,
+      "tape": [
+        2,
+        34,
+        11,
+        1,
+        28
+      ]
+    },
+    "first_failed_splice": [
+      2,
+      "mismatch"
+    ],
+    "gold": [
+      2,
+      44,
+      11,
+      1,
+      28
+    ],
+    "id": "test-1-003",
+    "level": 1,
+    "source": "def solve(xs, s):\n    return len(xs) - 12, s\n",
+    "verdict": {
+      "case": 0,
+      "exact": false,
+      "got": [
+        0,
+        3,
+        3
+      ],
+      "ok": false,
+      "reason": "mismatch"
+    }
+  },
+  {
+    "draft": {
+      "stopped": true,
+      "tape": [
+        2,
+        33,
+        12,
+        1,
+        28
+      ]
+    },
+    "first_failed_splice": [
+      2,
+      "mismatch"
+    ],
+    "gold": [
+      2,
+      43,
+      12,
+      1,
+      28
+    ],
+    "id": "test-1-004",
+    "level": 1,
+    "source": "def solve(xs, s):\n    return len(xs) * 11, s\n",
+    "verdict": {
+      "case": 0,
+      "exact": false,
+      "got": [
+        0,
+        5,
+        3
+      ],
+      "ok": false,
+      "reason": "mismatch"
+    }
+  },
+  {
+    "draft": {
+      "stopped": true,
+      "tape": [
+        1,
+        2,
+        1,
+        28
+      ]
+    },
+    "first_failed_splice": [
+      1,
+      "mismatch"
+    ],
+    "gold": [
+      2,
+      1,
+      14,
+      1,
+      28
+    ],
+    "id": "test-1-007",
+    "level": 1,
+    "source": "def solve(xs, s):\n    return len(xs) == s, s\n",
+    "verdict": {
+      "exact": false,
+      "ok": false,
+      "reason": "invalid"
+    }
+  },
+  {
+    "draft": {
+      "stopped": true,
+      "tape": [
+        1,
+        2,
+        11,
+        1,
+        28
+      ]
+    },
+    "first_failed_splice": [
+      3,
+      "mismatch"
+    ],
+    "gold": [
+      1,
+      2,
+      16,
+      1,
+      28
+    ],
+    "id": "test-1-008",
+    "level": 1,
+    "source": "def solve(xs, s):\n    return s != len(xs), s\n",
+    "verdict": {
+      "case": 0,
+      "exact": false,
+      "got": [
+        0,
+        -2,
+        3
+      ],
+      "ok": false,
+      "reason": "mismatch"
+    }
+  },
+  {
+    "draft": {
+      "stopped": true,
+      "tape": [
+        2,
+        33,
+        12,
+        1,
+        15,
+        1,
+        28
+      ]
+    },
+    "first_failed_splice": [
+      2,
+      "mismatch"
+    ],
+    "gold": [
+      2,
+      42,
+      15,
+      1,
+      28
+    ],
+    "id": "test-1-011",
+    "level": 1,
+    "source": "def solve(xs, s):\n    return len(xs) > 10, s\n",
+    "verdict": {
+      "case": 0,
+      "exact": false,
+      "got": [
+        0,
+        1,
+        3
+      ],
+      "ok": false,
+      "reason": "mismatch"
+    }
+  },
+  {
+    "draft": {
+      "stopped": true,
+      "tape": [
+        1,
+        33,
+        11,
+        1,
+        28
+      ]
+    },
+    "first_failed_splice": [
+      2,
+      "mismatch"
+    ],
+    "gold": [
+      1,
+      42,
+      11,
+      1,
+      28
+    ],
+    "id": "test-1-013",
+    "level": 1,
+    "source": "def solve(xs, s):\n    return s - 10, s\n",
+    "verdict": {
+      "case": 0,
+      "exact": false,
+      "got": [
+        0,
+        2,
+        3
+      ],
+      "ok": false,
+      "reason": "mismatch"
+    }
+  },
+  {
+    "draft": {
+      "stopped": true,
+      "tape": [
+        2,
+        33,
+        11,
+        2,
+        11,
+        1,
+        28
+      ]
+    },
+    "first_failed_splice": [
+      1,
+      "mismatch"
+    ],
+    "gold": [
+      43,
+      2,
+      11,
+      1,
+      28
+    ],
+    "id": "test-1-015",
+    "level": 1,
+    "source": "def solve(xs, s):\n    return 11 - len(xs), s\n",
+    "verdict": {
+      "case": 0,
+      "exact": false,
+      "got": [
+        0,
+        -1,
+        3
+      ],
+      "ok": false,
+      "reason": "mismatch"
+    }
+  },
+  {
+    "draft": {
+      "stopped": true,
+      "tape": [
+        1,
+        33,
+        10,
+        20,
+        3,
+        33,
+        10,
+        1,
+        28
+      ]
+    },
+    "first_failed_splice": [
+      2,
+      "mismatch"
+    ],
+    "gold": [
+      1,
+      43,
+      10,
+      1,
+      10,
+      1,
+      28
+    ],
+    "id": "test-2-000",
+    "level": 2,
+    "source": "def solve(xs, s):\n    return (s + 11) + s, s\n",
+    "verdict": {
+      "case": 0,
+      "exact": false,
+      "got": [
+        0,
+        5,
+        3
+      ],
+      "ok": false,
+      "reason": "mismatch"
+    }
+  },
+  {
+    "draft": {
+      "stopped": true,
+      "tape": [
+        1,
+        34,
+        10,
+        1,
+        10,
+        1,
+        28
+      ]
+    },
+    "first_failed_splice": [
+      5,
+      "mismatch"
+    ],
+    "gold": [
+      1,
+      34,
+      10,
+      1,
+      11,
+      1,
+      28
+    ],
+    "id": "test-2-001",
+    "level": 2,
+    "source": "def solve(xs, s):\n    return (s + 2) - s, s\n",
+    "verdict": {
+      "case": 0,
+      "exact": false,
+      "got": [
+        0,
+        8,
+        3
+      ],
+      "ok": false,
+      "reason": "mismatch"
+    }
+  },
+  {
+    "draft": {
+      "stopped": true,
+      "tape": [
+        1,
+        33,
+        10,
+        1,
+        10,
+        1,
+        28
+      ]
+    },
+    "first_failed_splice": [
+      2,
+      "mismatch"
+    ],
+    "gold": [
+      1,
+      44,
+      10,
+      44,
+      12,
+      1,
+      28
+    ],
+    "id": "test-2-002",
+    "level": 2,
+    "source": "def solve(xs, s):\n    return (s + 12) * 12, s\n",
+    "verdict": {
+      "case": 0,
+      "exact": false,
+      "got": [
+        0,
+        7,
+        3
+      ],
+      "ok": false,
+      "reason": "mismatch"
+    }
+  },
+  {
+    "draft": {
+      "stopped": true,
+      "tape": [
+        2,
+        34,
+        11,
+        1,
+        10,
+        1,
+        28
+      ]
+    },
+    "first_failed_splice": [
+      1,
+      "mismatch"
+    ],
+    "gold": [
+      1,
+      2,
+      34,
+      10,
+      1,
+      11,
+      11,
+      1,
+      28
+    ],
+    "id": "test-2-003",
+    "level": 2,
+    "source": "def solve(xs, s):\n    return s - ((len(xs) + 2) - s), s\n",
+    "verdict": {
+      "case": 0,
+      "exact": false,
+      "got": [
+        0,
+        6,
+        3
+      ],
+      "ok": false,
+      "reason": "mismatch"
+    }
+  },
+  {
+    "draft": {
+      "stopped": true,
+      "tape": [
+        2,
+        34,
+        11,
+        1,
+        15,
+        1,
+        28
+      ]
+    },
+    "first_failed_splice": [
+      2,
+      "mismatch"
+    ],
+    "gold": [
+      2,
+      1,
+      44,
+      11,
+      44,
+      11,
+      11,
+      1,
+      28
+    ],
+    "id": "test-2-005",
+    "level": 2,
+    "source": "def solve(xs, s):\n    return len(xs) - ((s - 12) - 12), s\n",
+    "verdict": {
+      "case": 0,
+      "exact": false,
+      "got": [
+        0,
+        0,
+        3
+      ],
+      "ok": false,
+      "reason": "mismatch"
+    }
+  },
+  {
+    "draft": {
+      "stopped": true,
+      "tape": [
+        1,
+        33,
+        11,
+        20,
+        3,
+        33,
+        11,
+        1,
+        28
+      ]
+    },
+    "first_failed_splice": [
+      2,
+      "mismatch"
+    ],
+    "gold": [
+      1,
+      43,
+      11,
+      1,
+      12,
+      1,
+      28
+    ],
+    "id": "test-2-006",
+    "level": 2,
+    "source": "def solve(xs, s):\n    return (s - 11) * s, s\n",
+    "verdict": {
+      "case": 0,
+      "exact": false,
+      "got": [
+        0,
+        1,
+        3
+      ],
+      "ok": false,
+      "reason": "mismatch"
+    }
+  },
+  {
+    "draft": {
+      "stopped": true,
+      "tape": [
+        1,
+        33,
+        11,
+        2,
+        33,
+        13,
+        1,
+        28
+      ]
+    },
+    "first_failed_splice": [
+      1,
+      "mismatch"
+    ],
+    "gold": [
+      2,
+      1,
+      43,
+      11,
+      2,
+      12,
+      11,
+      1,
+      28
+    ],
+    "id": "test-2-008",
+    "level": 2,
+    "source": "def solve(xs, s):\n    return len(xs) - ((s - 11) * len(xs)), s\n",
+    "verdict": {
+      "exact": false,
+      "ok": false,
+      "reason": "invalid"
+    }
+  },
+  {
+    "draft": {
+      "stopped": true,
+      "tape": [
+        2,
+        33,
+        12,
+        1,
+        15,
+        1,
+        28
+      ]
+    },
+    "first_failed_splice": [
+      1,
+      "mismatch"
+    ],
+    "gold": [
+      1,
+      2,
+      44,
+      12,
+      1,
+      11,
+      11,
+      1,
+      28
+    ],
+    "id": "test-2-009",
+    "level": 2,
+    "source": "def solve(xs, s):\n    return s - ((len(xs) * 12) - s), s\n",
+    "verdict": {
+      "case": 0,
+      "exact": false,
+      "got": [
+        0,
+        1,
+        3
+      ],
+      "ok": false,
+      "reason": "mismatch"
+    }
+  },
+  {
+    "draft": {
+      "stopped": true,
+      "tape": [
+        2,
+        33,
+        11,
+        1,
+        15,
+        1,
+        28
+      ]
+    },
+    "first_failed_splice": [
+      1,
+      "mismatch"
+    ],
+    "gold": [
+      1,
+      2,
+      43,
+      10,
+      1,
+      12,
+      11,
+      1,
+      28
+    ],
+    "id": "test-2-010",
+    "level": 2,
+    "source": "def solve(xs, s):\n    return s - ((len(xs) + 11) * s), s\n",
+    "verdict": {
+      "case": 0,
+      "exact": false,
+      "got": [
+        0,
+        1,
+        3
+      ],
+      "ok": false,
+      "reason": "mismatch"
+    }
+  },
+  {
+    "draft": {
+      "stopped": true,
+      "tape": [
+        1,
+        34,
+        11,
+        2,
+        10,
+        1,
+        28
+      ]
+    },
+    "first_failed_splice": [
+      1,
+      "mismatch"
+    ],
+    "gold": [
+      2,
+      1,
+      34,
+      10,
+      2,
+      12,
+      11,
+      1,
+      28
+    ],
+    "id": "test-2-011",
+    "level": 2,
+    "source": "def solve(xs, s):\n    return len(xs) - ((s + 2) * len(xs)), s\n",
+    "verdict": {
+      "case": 0,
+      "exact": false,
+      "got": [
+        0,
+        6,
+        3
+      ],
+      "ok": false,
+      "reason": "mismatch"
+    }
+  },
+  {
+    "draft": {
+      "stopped": true,
+      "tape": [
+        1,
+        32,
+        11,
+        1,
+        11,
+        1,
+        28
+      ]
+    },
+    "first_failed_splice": [
+      2,
+      "mismatch"
+    ],
+    "gold": [
+      1,
+      42,
+      11,
+      1,
+      10,
+      1,
+      28
+    ],
+    "id": "test-2-012",
+    "level": 2,
+    "source": "def solve(xs, s):\n    return (s - 10) + s, s\n",
+    "verdict": {
+      "case": 0,
+      "exact": false,
+      "got": [
+        0,
+        0,
+        3
+      ],
+      "ok": false,
+      "reason": "mismatch"
+    }
+  },
+  {
+    "draft": {
+      "stopped": true,
+      "tape": [
+        1,
+        33,
+        11,
+        2,
+        33,
+        13,
+        1,
+        28
+      ]
+    },
+    "first_failed_splice": [
+      1,
+      "mismatch"
+    ],
+    "gold": [
+      2,
+      1,
+      43,
+      10,
+      2,
+      11,
+      11,
+      1,
+      28
+    ],
+    "id": "test-2-013",
+    "level": 2,
+    "source": "def solve(xs, s):\n    return len(xs) - ((s + 11) - len(xs)), s\n",
+    "verdict": {
+      "exact": false,
+      "ok": false,
+      "reason": "invalid"
+    }
+  },
+  {
+    "draft": {
+      "stopped": true,
+      "tape": [
+        2,
+        36,
+        11,
+        1,
+        11,
+        1,
+        28
+      ]
+    },
+    "first_failed_splice": [
+      1,
+      "mismatch"
+    ],
+    "gold": [
+      1,
+      2,
+      36,
+      11,
+      36,
+      12,
+      11,
+      1,
+      28
+    ],
+    "id": "test-2-014",
+    "level": 2,
+    "source": "def solve(xs, s):\n    return s - ((len(xs) - 4) * 4), s\n",
+    "verdict": {
+      "case": 0,
+      "exact": false,
+      "got": [
+        0,
+        -2,
+        3
+      ],
+      "ok": false,
+      "reason": "mismatch"
+    }
+  },
+  {
+    "draft": {
+      "stopped": true,
+      "tape": [
+        1,
+        33,
+        10,
+        1,
+        10,
+        1,
+        28
+      ]
+    },
+    "first_failed_splice": [
+      2,
+      "mismatch"
+    ],
+    "gold": [
+      1,
+      44,
+      10,
+      1,
+      10,
+      1,
+      28
+    ],
+    "id": "test-2-015",
+    "level": 2,
+    "source": "def solve(xs, s):\n    return (s + 12) + s, s\n",
+    "verdict": {
+      "case": 0,
+      "exact": false,
+      "got": [
+        0,
+        7,
+        3
+      ],
+      "ok": false,
+      "reason": "mismatch"
+    }
+  },
+  {
+    "draft": {
+      "stopped": true,
+      "tape": [
+        2,
+        33,
+        12,
+        20,
+        3,
+        1,
+        14,
+        23,
+        1,
+        1,
+        28,
+        24,
+        3,
+        1,
+        12,
+        1,
+        28
+      ]
+    },
+    "first_failed_splice": [
+      1,
+      "mismatch"
+    ],
+    "gold": [
+      1,
+      42,
+      12,
+      20,
+      3,
+      2,
+      14,
+      23,
+      1,
+      1,
+      28,
+      24,
+      3,
+      1,
+      12,
+      1,
+      28
+    ],
+    "id": "test-3-001",
+    "level": 3,
+    "source": "def solve(xs, s):\n    a = s * 10\n    if a == len(xs):\n        return s, s\n    return a * s, s\n",
+    "verdict": {
+      "case": 0,
+      "exact": false,
+      "got": [
+        0,
+        15,
+        3
+      ],
+      "ok": false,
+      "reason": "mismatch"
+    }
+  },
+  {
+    "draft": {
+      "stopped": true,
+      "tape": [
+        2,
+        33,
+        12,
+        20,
+        3,
+        1,
+        14,
+        23,
+        1,
+        1,
+        28,
+        24,
+        3,
+        1,
+        11,
+        1,
+        28
+      ]
+    },
+    "first_failed_splice": [
+      2,
+      "mismatch"
+    ],
+    "gold": [
+      2,
+      43,
+      12,
+      20,
+      3,
+      1,
+      14,
+      23,
+      1,
+      1,
+      28,
+      24,
+      3,
+      1,
+      11,
+      1,
+      28
+    ],
+    "id": "test-3-002",
+    "level": 3,
+    "source": "def solve(xs, s):\n    a = len(xs) * 11\n    if a == s:\n        return s, s\n    return a - s, s\n",
+    "verdict": {
+      "case": 0,
+      "exact": false,
+      "got": [
+        0,
+        2,
+        3
+      ],
+      "ok": false,
+      "reason": "mismatch"
+    }
+  },
+  {
+    "draft": {
+      "stopped": true,
+      "tape": [
+        1,
+        37,
+        12,
+        20,
+        3,
+        2,
+        13,
+        23,
+        1,
+        1,
+        28,
+        24,
+        3,
+        1,
+        12,
+        1,
+        28
+      ]
+    },
+    "first_failed_splice": [
+      15,
+      "mismatch"
+    ],
+    "gold": [
+      1,
+      37,
+      12,
+      20,
+      3,
+      2,
+      13,
+      23,
+      1,
+      1,
+      28,
+      24,
+      3,
+      1,
+      10,
+      1,
+      28
+    ],
+    "id": "test-3-006",
+    "level": 3,
+    "source": "def solve(xs, s):\n    a = s * 5\n    if a < len(xs):\n        return s, s\n    return a + s, s\n",
+    "verdict": {
+      "case": 0,
+      "exact": false,
+      "got": [
+        0,
+        45,
+        3
+      ],
+      "ok": false,
+      "reason": "mismatch"
+    }
+  },
+  {
+    "draft": {
+      "stopped": true,
+      "tape": [
+        2,
+        20,
+        1,
+        33,
+        14,
+        23,
+        1,
+        1,
+        1,
+        14,
+        23,
+        33,
+        12,
+        1,
+        12,
+        1,
+        28
+      ]
+    },
+    "first_failed_splice": [
+      1,
+      "mismatch"
+    ],
+    "gold": [
+      1,
+      44,
+      12,
+      20,
+      3,
+      2,
+      14,
+      23,
+      44,
+      1,
+      28,
+      24,
+      3,
+      44,
+      10,
+      1,
+      28
+    ],
+    "id": "test-3-008",
+    "level": 3,
+    "source": "def solve(xs, s):\n    a = s * 12\n    if a == len(xs):\n        return 12, s\n    return a + 12, s\n",
+    "verdict": {
+      "exact": false,
+      "ok": false,
+      "reason": "invalid"
+    }
+  },
+  {
+    "draft": {
+      "stopped": true,
+      "tape": [
+        1,
+        33,
+        12,
+        20,
+        3,
+        2,
+        15,
+        23,
+        1,
+        1,
+        28,
+        24,
+        3,
+        1,
+        12,
+        1,
+        28
+      ]
+    },
+    "first_failed_splice": [
+      2,
+      "mismatch"
+    ],
+    "gold": [
+      1,
+      42,
+      12,
+      20,
+      3,
+      2,
+      15,
+      23,
+      1,
+      1,
+      28,
+      24,
+      3,
+      1,
+      12,
+      1,
+      28
+    ],
+    "id": "test-3-009",
+    "level": 3,
+    "source": "def solve(xs, s):\n    a = s * 10\n    if a > len(xs):\n        return s, s\n    return a * s, s\n",
+    "verdict": {
+      "case": 0,
+      "exact": false,
+      "got": [
+        0,
+        9,
+        3
+      ],
+      "ok": false,
+      "reason": "mismatch"
+    }
+  },
+  {
+    "draft": {
+      "stopped": true,
+      "tape": [
+        2,
+        36,
+        12,
+        20,
+        3,
+        1,
+        15,
+        23,
+        36,
+        1,
+        28,
+        24,
+        3,
+        36,
+        12,
+        1,
+        28
+      ]
+    },
+    "first_failed_splice": [
+      3,
+      "mismatch"
+    ],
+    "gold": [
+      2,
+      36,
+      10,
+      20,
+      3,
+      1,
+      15,
+      23,
+      36,
+      1,
+      28,
+      24,
+      3,
+      36,
+      12,
+      1,
+      28
+    ],
+    "id": "test-3-011",
+    "level": 3,
+    "source": "def solve(xs, s):\n    a = len(xs) + 4\n    if a > s:\n        return 4, s\n    return a * 4, s\n",
+    "verdict": {
+      "case": 6,
+      "exact": false,
+      "got": [
+        0,
+        0,
+        0
+      ],
+      "ok": false,
+      "reason": "mismatch"
+    }
+  },
+  {
+    "draft": {
+      "stopped": true,
+      "tape": [
+        1,
+        33,
+        11,
+        20,
+        3,
+        2,
+        13,
+        23,
+        2,
+        1,
+        28,
+        24,
+        3,
+        2,
+        11,
+        1,
+        28
+      ]
+    },
+    "first_failed_splice": [
+      2,
+      "mismatch"
+    ],
+    "gold": [
+      1,
+      43,
+      11,
+      20,
+      3,
+      2,
+      13,
+      23,
+      2,
+      1,
+      28,
+      24,
+      3,
+      2,
+      12,
+      1,
+      28
+    ],
+    "id": "test-3-013",
+    "level": 3,
+    "source": "def solve(xs, s):\n    a = s - 11\n    if a < len(xs):\n        return len(xs), s\n    return a * len(xs), s\n",
+    "verdict": {
+      "case": 42,
+      "exact": false,
+      "got": [
+        0,
+        2147483646,
+        2147483647
+      ],
+      "ok": false,
+      "reason": "mismatch"
+    }
+  },
+  {
+    "draft": {
+      "stopped": true,
+      "tape": [
+        1,
+        36,
+        11,
+        20,
+        3,
+        2,
+        13,
+        23,
+        1,
+        1,
+        28,
+        24,
+        3,
+        1,
+        11,
+        1,
+        28
+      ]
+    },
+    "first_failed_splice": [
+      15,
+      "overflow"
+    ],
+    "gold": [
+      1,
+      36,
+      11,
+      20,
+      3,
+      2,
+      13,
+      23,
+      1,
+      1,
+      28,
+      24,
+      3,
+      1,
+      12,
+      1,
+      28
+    ],
+    "id": "test-3-014",
+    "level": 3,
+    "source": "def solve(xs, s):\n    a = s - 4\n    if a < len(xs):\n        return s, s\n    return a * s, s\n",
+    "verdict": {
+      "case": 42,
+      "exact": false,
+      "got": [
+        0,
+        -4,
+        2147483647
+      ],
+      "ok": false,
+      "reason": "overflow"
+    }
+  },
+  {
+    "draft": {
+      "stopped": true,
+      "tape": [
+        2,
+        20,
+        2,
+        33,
+        13,
+        23,
+        2,
+        1,
+        1,
+        28,
+        24,
+        3,
+        2,
+        12,
+        1,
+        28
+      ]
+    },
+    "first_failed_splice": [
+      2,
+      "invalid"
+    ],
+    "gold": [
+      2,
+      42,
+      12,
+      20,
+      3,
+      1,
+      13,
+      23,
+      2,
+      1,
+      28,
+      24,
+      3,
+      2,
+      12,
+      1,
+      28
+    ],
+    "id": "test-3-015",
+    "level": 3,
+    "source": "def solve(xs, s):\n    a = len(xs) * 10\n    if a < s:\n        return len(xs), s\n    return a * len(xs), s\n",
+    "verdict": {
+      "exact": false,
+      "ok": false,
+      "reason": "invalid"
+    }
+  },
+  {
+    "draft": {
+      "stopped": true,
+      "tape": [
+        2,
+        20,
+        1,
+        39,
+        14,
+        1,
+        39,
+        12,
+        20,
+        24,
+        3,
+        39,
+        11,
+        1,
+        28
+      ]
+    },
+    "first_failed_splice": [
+      6,
+      "mismatch"
+    ],
+    "gold": [
+      2,
+      20,
+      1,
+      39,
+      14,
+      2,
+      1,
+      13,
+      19,
+      23,
+      1,
+      1,
+      12,
+      20,
+      24,
+      3,
+      39,
+      14,
+      23,
+      2,
+      1,
+      28,
+      24,
+      3,
+      39,
+      11,
+      1,
+      28
+    ],
+    "id": "test-4-000",
+    "level": 4,
+    "source": "def solve(xs, s):\n    a = len(xs)\n    if (s == 7) or (len(xs) < s):\n        a = s * s\n    if a == 7:\n        return len(xs), s\n    return a - 7, s\n",
+    "verdict": {
+      "exact": false,
+      "ok": false,
+      "reason": "invalid"
+    }
+  },
+  {
+    "draft": {
+      "stopped": true,
+      "tape": [
+        2,
+        20,
+        3,
+        2,
+        14,
+        23,
+        1,
+        13,
+        23,
+        1,
+        1,
+        13,
+        23,
+        1,
+        12,
+        1,
+        28
+      ]
+    },
+    "first_failed_splice": [
+      1,
+      "mismatch"
+    ],
+    "gold": [
+      1,
+      20,
+      2,
+      44,
+      14,
+      1,
+      1,
+      13,
+      18,
+      23,
+      2,
+      1,
+      11,
+      20,
+      24,
+      3,
+      44,
+      14,
+      23,
+      1,
+      1,
+      28,
+      24,
+      3,
+      44,
+      12,
+      1,
+      28
+    ],
+    "id": "test-4-001",
+    "level": 4,
+    "source": "def solve(xs, s):\n    a = s\n    if (len(xs) == 12) and (s < s):\n        a = len(xs) - s\n    if a == 12:\n        return s, s\n    return a * 12, s\n",
+    "verdict": {
+      "exact": false,
+      "ok": false,
+      "reason": "invalid"
+    }
+  },
+  {
+    "draft": {
+      "stopped": true,
+      "tape": [
+        2,
+        40,
+        20,
+        3,
+        2,
+        40,
+        13,
+        1,
+        40,
+        1,
+        1,
+        40,
+        13,
+        1,
+        40,
+        13,
+        23,
+        40,
+        11,
+        1,
+        28
+      ]
+    },
+    "first_failed_splice": [
+      1,
+      "mismatch"
+    ],
+    "gold": [
+      1,
+      20,
+      2,
+      40,
+      14,
+      1,
+      40,
+      13,
+      19,
+      23,
+      2,
+      40,
+      10,
+      20,
+      24,
+      3,
+      40,
+      14,
+      23,
+      1,
+      1,
+      28,
+      24,
+      3,
+      40,
+      11,
+      1,
+      28
+    ],
+    "id": "test-4-002",
+    "level": 4,
+    "source": "def solve(xs, s):\n    a = s\n    if (len(xs) == 8) or (s < 8):\n        a = len(xs) + 8\n    if a == 8:\n        return s, s\n    return a - 8, s\n",
+    "verdict": {
+      "exact": false,
+      "ok": false,
+      "reason": "invalid"
+    }
+  },
+  {
+    "draft": {
+      "stopped": true,
+      "tape": [
+        2,
+        20,
+        2,
+        39,
+        14,
+        1,
+        39,
+        13,
+        1,
+        39,
+        1,
+        28,
+        24,
+        3,
+        1,
+        28
+      ]
+    },
+    "first_failed_splice": [
+      1,
+      "mismatch"
+    ],
+    "gold": [
+      1,
+      20,
+      2,
+      39,
+      14,
+      1,
+      39,
+      13,
+      19,
+      23,
+      2,
+      39,
+      11,
+      20,
+      24,
+      3,
+      39,
+      14,
+      23,
+      1,
+      1,
+      28,
+      24,
+      3,
+      39,
+      11,
+      1,
+      28
+    ],
+    "id": "test-4-003",
+    "level": 4,
+    "source": "def solve(xs, s):\n    a = s\n    if (len(xs) == 7) or (s < 7):\n        a = len(xs) - 7\n    if a == 7:\n        return s, s\n    return a - 7, s\n",
+    "verdict": {
+      "exact": false,
+      "ok": false,
+      "reason": "invalid"
+    }
+  },
+  {
+    "draft": {
+      "stopped": true,
+      "tape": [
+        2,
+        20,
+        2,
+        33,
+        13,
+        1,
+        33,
+        10,
+        20,
+        3,
+        33,
+        13,
+        23,
+        1,
+        28
+      ]
+    },
+    "first_failed_splice": [
+      1,
+      "mismatch"
+    ],
+    "gold": [
+      1,
+      20,
+      2,
+      33,
+      13,
+      1,
+      1,
+      13,
+      19,
+      23,
+      2,
+      1,
+      10,
+      20,
+      24,
+      3,
+      33,
+      14,
+      23,
+      1,
+      1,
+      28,
+      24,
+      3,
+      33,
+      10,
+      1,
+      28
+    ],
+    "id": "test-4-004",
+    "level": 4,
+    "source": "def solve(xs, s):\n    a = s\n    if (len(xs) < 1) or (s < s):\n        a = len(xs) + s\n    if a == 1:\n        return s, s\n    return a + 1, s\n",
+    "verdict": {
+      "exact": false,
+      "ok": false,
+      "reason": "invalid"
+    }
+  },
+  {
+    "draft": {
+      "stopped": true,
+      "tape": [
+        2,
+        20,
+        2,
+        33,
+        14,
+        2,
+        33,
+        13,
+        1,
+        33,
+        13,
+        1,
+        33,
+        11,
+        20,
+        3,
+        33,
+        16,
+        1,
+        28
+      ]
+    },
+    "first_failed_splice": [
+      1,
+      "mismatch"
+    ],
+    "gold": [
+      1,
+      20,
+      2,
+      43,
+      14,
+      1,
+      2,
+      13,
+      19,
+      23,
+      2,
+      2,
+      12,
+      20,
+      24,
+      3,
+      43,
+      14,
+      23,
+      1,
+      1,
+      28,
+      24,
+      3,
+      43,
+      11,
+      1,
+      28
+    ],
+    "id": "test-4-005",
+    "level": 4,
+    "source": "def solve(xs, s):\n    a = s\n    if (len(xs) == 11) or (s < len(xs)):\n        a = len(xs) * len(xs)\n    if a == 11:\n        return s, s\n    return a - 11, s\n",
+    "verdict": {
+      "exact": false,
+      "ok": false,
+      "reason": "invalid"
+    }
+  },
+  {
+    "draft": {
+      "stopped": true,
+      "tape": [
+        2,
+        20,
+        2,
+        33,
+        14,
+        23,
+        33,
+        13,
+        23,
+        33,
+        13,
+        23,
+        33,
+        12,
+        20,
+        24,
+        3,
+        33,
+        12,
+        1,
+        28
+      ]
+    },
+    "first_failed_splice": [
+      1,
+      "overflow"
+    ],
+    "gold": [
+      1,
+      20,
+      2,
+      43,
+      15,
+      1,
+      43,
+      13,
+      19,
+      23,
+      2,
+      43,
+      11,
+      20,
+      24,
+      3,
+      43,
+      14,
+      23,
+      1,
+      1,
+      28,
+      24,
+      3,
+      43,
+      12,
+      1,
+      28
+    ],
+    "id": "test-4-006",
+    "level": 4,
+    "source": "def solve(xs, s):\n    a = s\n    if (len(xs) > 11) or (s < 11):\n        a = len(xs) - 11\n    if a == 11:\n        return s, s\n    return a * 11, s\n",
+    "verdict": {
+      "exact": false,
+      "ok": false,
+      "reason": "invalid"
+    }
+  },
+  {
+    "draft": {
+      "stopped": true,
+      "tape": [
+        1,
+        20,
+        2,
+        39,
+        14,
+        23,
+        1,
+        39,
+        13,
+        1,
+        28,
+        24,
+        3,
+        39,
+        12,
+        1,
+        28
+      ]
+    },
+    "first_failed_splice": [
+      1,
+      "mismatch"
+    ],
+    "gold": [
+      2,
+      20,
+      1,
+      39,
+      15,
+      2,
+      39,
+      13,
+      19,
+      23,
+      1,
+      39,
+      11,
+      20,
+      24,
+      3,
+      39,
+      14,
+      23,
+      2,
+      1,
+      28,
+      24,
+      3,
+      39,
+      12,
+      1,
+      28
+    ],
+    "id": "test-4-007",
+    "level": 4,
+    "source": "def solve(xs, s):\n    a = len(xs)\n    if (s > 7) or (len(xs) < 7):\n        a = s - 7\n    if a == 7:\n        return len(xs), s\n    return a * 7, s\n",
+    "verdict": {
+      "case": 0,
+      "exact": false,
+      "got": [
+        0,
+        21,
+        3
+      ],
+      "ok": false,
+      "reason": "mismatch"
+    }
+  },
+  {
+    "draft": {
+      "stopped": true,
+      "tape": [
+        2,
+        37,
+        20,
+        3,
+        2,
+        37,
+        13,
+        1,
+        37,
+        1,
+        1,
+        37,
+        13,
+        23,
+        37,
+        13,
+        23
+      ]
+    },
+    "first_failed_splice": [
+      1,
+      "mismatch"
+    ],
+    "gold": [
+      1,
+      20,
+      2,
+      37,
+      16,
+      1,
+      37,
+      13,
+      19,
+      23,
+      2,
+      37,
+      12,
+      20,
+      24,
+      3,
+      37,
+      14,
+      23,
+      1,
+      1,
+      28,
+      24,
+      3,
+      37,
+      12,
+      1,
+      28
+    ],
+    "id": "test-4-008",
+    "level": 4,
+    "source": "def solve(xs, s):\n    a = s\n    if (len(xs) != 5) or (s < 5):\n        a = len(xs) * 5\n    if a == 5:\n        return s, s\n    return a * 5, s\n",
+    "verdict": {
+      "exact": false,
+      "ok": false,
+      "reason": "invalid"
+    }
+  },
+  {
+    "draft": {
+      "stopped": true,
+      "tape": [
+        2,
+        37,
+        20,
+        3,
+        2,
+        37,
+        13,
+        1,
+        37,
+        1,
+        1,
+        37,
+        13,
+        23,
+        1,
+        37,
+        13,
+        23
+      ]
+    },
+    "first_failed_splice": [
+      1,
+      "mismatch"
+    ],
+    "gold": [
+      1,
+      20,
+      2,
+      37,
+      13,
+      1,
+      37,
+      13,
+      18,
+      23,
+      2,
+      37,
+      12,
+      20,
+      24,
+      3,
+      37,
+      14,
+      23,
+      1,
+      1,
+      28,
+      24,
+      3,
+      37,
+      12,
+      1,
+      28
+    ],
+    "id": "test-4-009",
+    "level": 4,
+    "source": "def solve(xs, s):\n    a = s\n    if (len(xs) < 5) and (s < 5):\n        a = len(xs) * 5\n    if a == 5:\n        return s, s\n    return a * 5, s\n",
+    "verdict": {
+      "exact": false,
+      "ok": false,
+      "reason": "invalid"
+    }
+  },
+  {
+    "draft": {
+      "stopped": true,
+      "tape": [
+        2,
+        20,
+        2,
+        39,
+        14,
+        23,
+        2,
+        1,
+        12,
+        20,
+        24,
+        3,
+        39,
+        12,
+        1,
+        28
+      ]
+    },
+    "first_failed_splice": [
+      1,
+      "mismatch"
+    ],
+    "gold": [
+      1,
+      20,
+      2,
+      39,
+      13,
+      1,
+      2,
+      13,
+      19,
+      23,
+      2,
+      2,
+      12,
+      20,
+      24,
+      3,
+      39,
+      14,
+      23,
+      1,
+      1,
+      28,
+      24,
+      3,
+      39,
+      10,
+      1,
+      28
+    ],
+    "id": "test-4-010",
+    "level": 4,
+    "source": "def solve(xs, s):\n    a = s\n    if (len(xs) < 7) or (s < len(xs)):\n        a = len(xs) * len(xs)\n    if a == 7:\n        return s, s\n    return a + 7, s\n",
+    "verdict": {
+      "case": 0,
+      "exact": false,
+      "got": [
+        0,
+        35,
+        3
+      ],
+      "ok": false,
+      "reason": "mismatch"
+    }
+  },
+  {
+    "draft": {
+      "stopped": true,
+      "tape": [
+        2,
+        20,
+        2,
+        33,
+        16,
+        23,
+        1,
+        33,
+        10,
+        20,
+        24,
+        3,
+        33,
+        11,
+        1,
+        28
+      ]
+    },
+    "first_failed_splice": [
+      1,
+      "mismatch"
+    ],
+    "gold": [
+      1,
+      20,
+      2,
+      33,
+      14,
+      1,
+      2,
+      13,
+      19,
+      23,
+      2,
+      2,
+      10,
+      20,
+      24,
+      3,
+      33,
+      14,
+      23,
+      1,
+      1,
+      28,
+      24,
+      3,
+      33,
+      11,
+      1,
+      28
+    ],
+    "id": "test-4-011",
+    "level": 4,
+    "source": "def solve(xs, s):\n    a = s\n    if (len(xs) == 1) or (s < len(xs)):\n        a = len(xs) + len(xs)\n    if a == 1:\n        return s, s\n    return a - 1, s\n",
+    "verdict": {
+      "case": 0,
+      "exact": false,
+      "got": [
+        0,
+        3,
+        3
+      ],
+      "ok": false,
+      "reason": "mismatch"
+    }
+  },
+  {
+    "draft": {
+      "stopped": true,
+      "tape": [
+        1,
+        20,
+        2,
+        32,
+        16,
+        23,
+        1,
+        32,
+        1,
+        1,
+        28,
+        24,
+        3,
+        1,
+        12,
+        1,
+        28
+      ]
+    },
+    "first_failed_splice": [
+      6,
+      "invalid"
+    ],
+    "gold": [
+      1,
+      20,
+      2,
+      32,
+      16,
+      1,
+      32,
+      13,
+      19,
+      23,
+      2,
+      32,
+      12,
+      20,
+      24,
+      3,
+      32,
+      14,
+      23,
+      1,
+      1,
+      28,
+      24,
+      3,
+      32,
+      12,
+      1,
+      28
+    ],
+    "id": "test-4-012",
+    "level": 4,
+    "source": "def solve(xs, s):\n    a = s\n    if (len(xs) != 0) or (s < 0):\n        a = len(xs) * 0\n    if a == 0:\n        return s, s\n    return a * 0, s\n",
+    "verdict": {
+      "exact": false,
+      "ok": false,
+      "reason": "invalid"
+    }
+  },
+  {
+    "draft": {
+      "stopped": true,
+      "tape": [
+        1,
+        20,
+        2,
+        34,
+        14,
+        23,
+        1,
+        34,
+        12,
+        20,
+        24,
+        3,
+        34,
+        12,
+        1,
+        28
+      ]
+    },
+    "first_failed_splice": [
+      1,
+      "mismatch"
+    ],
+    "gold": [
+      2,
+      20,
+      1,
+      34,
+      15,
+      2,
+      34,
+      13,
+      19,
+      23,
+      1,
+      34,
+      10,
+      20,
+      24,
+      3,
+      34,
+      14,
+      23,
+      2,
+      1,
+      28,
+      24,
+      3,
+      34,
+      12,
+      1,
+      28
+    ],
+    "id": "test-4-013",
+    "level": 4,
+    "source": "def solve(xs, s):\n    a = len(xs)\n    if (s > 2) or (len(xs) < 2):\n        a = s + 2\n    if a == 2:\n        return len(xs), s\n    return a * 2, s\n",
+    "verdict": {
+      "case": 0,
+      "exact": false,
+      "got": [
+        0,
+        6,
+        3
+      ],
+      "ok": false,
+      "reason": "mismatch"
+    }
+  },
+  {
+    "draft": {
+      "stopped": true,
+      "tape": [
+        1,
+        20,
+        2,
+        36,
+        13,
+        23,
+        1,
+        36,
+        1,
+        1,
+        1,
+        1,
+        11,
+        20,
+        24,
+        3,
+        36,
+        12,
+        1,
+        28
+      ]
+    },
+    "first_failed_splice": [
+      6,
+      "invalid"
+    ],
+    "gold": [
+      1,
+      20,
+      2,
+      36,
+      13,
+      1,
+      1,
+      13,
+      18,
+      23,
+      2,
+      1,
+      10,
+      20,
+      24,
+      3,
+      36,
+      14,
+      23,
+      1,
+      1,
+      28,
+      24,
+      3,
+      36,
+      12,
+      1,
+      28
+    ],
+    "id": "test-4-014",
+    "level": 4,
+    "source": "def solve(xs, s):\n    a = s\n    if (len(xs) < 4) and (s < s):\n        a = len(xs) + s\n    if a == 4:\n        return s, s\n    return a * 4, s\n",
+    "verdict": {
+      "exact": false,
+      "ok": false,
+      "reason": "invalid"
+    }
+  },
+  {
+    "draft": {
+      "stopped": true,
+      "tape": [
+        2,
+        20,
+        2,
+        33,
+        14,
+        1,
+        33,
+        16,
+        2,
+        33,
+        16,
+        1,
+        33,
+        12,
+        20,
+        24,
+        3,
+        33,
+        12,
+        1,
+        28
+      ]
+    },
+    "first_failed_splice": [
+      3,
+      "mismatch"
+    ],
+    "gold": [
+      2,
+      20,
+      1,
+      43,
+      16,
+      2,
+      2,
+      13,
+      19,
+      23,
+      1,
+      2,
+      10,
+      20,
+      24,
+      3,
+      43,
+      14,
+      23,
+      2,
+      1,
+      28,
+      24,
+      3,
+      43,
+      12,
+      1,
+      28
+    ],
+    "id": "test-4-015",
+    "level": 4,
+    "source": "def solve(xs, s):\n    a = len(xs)\n    if (s != 11) or (len(xs) < len(xs)):\n        a = s + len(xs)\n    if a == 11:\n        return len(xs), s\n    return a * 11, s\n",
+    "verdict": {
+      "exact": false,
+      "ok": false,
+      "reason": "invalid"
+    }
+  },
+  {
+    "draft": {
+      "stopped": true,
+      "tape": [
+        1,
+        20,
+        2,
+        36,
+        10,
+        20,
+        24,
+        3,
+        36,
+        11,
+        20,
+        24,
+        3,
+        1,
+        28
+      ]
+    },
+    "first_failed_splice": [
+      4,
+      "invalid"
+    ],
+    "gold": [
+      1,
+      20,
+      2,
+      25,
+      6,
+      8,
+      36,
+      13,
+      23,
+      27,
+      24,
+      3,
+      6,
+      36,
+      10,
+      11,
+      20,
+      24,
+      3,
+      1,
+      28
+    ],
+    "id": "test-5-000",
+    "level": 5,
+    "source": "def solve(xs, s):\n    a = s\n    for i in range(len(xs)):\n        if xs[i] < 4:\n            break\n        a = a - (i + 4)\n    return a, s\n",
+    "verdict": {
+      "exact": false,
+      "ok": false,
+      "reason": "invalid"
+    }
+  },
+  {
+    "draft": {
+      "stopped": true,
+      "tape": [
+        40,
+        20,
+        2,
+        25,
+        3,
+        6,
+        8,
+        40,
+        12,
+        12,
+        20,
+        24,
+        3,
+        40,
+        12,
+        12,
+        1,
+        28
+      ]
+    },
+    "first_failed_splice": [
+      5,
+      "runtime"
+    ],
+    "gold": [
+      40,
+      20,
+      2,
+      25,
+      6,
+      8,
+      40,
+      14,
+      23,
+      27,
+      24,
+      3,
+      6,
+      8,
+      40,
+      12,
+      12,
+      20,
+      24,
+      3,
+      1,
+      28
+    ],
+    "id": "test-5-001",
+    "level": 5,
+    "source": "def solve(xs, s):\n    a = 8\n    for i in range(len(xs)):\n        if xs[i] == 8:\n            break\n        a = a * (xs[i] * 8)\n    return a, s\n",
+    "verdict": {
+      "exact": false,
+      "ok": false,
+      "reason": "invalid"
+    }
+  },
+  {
+    "draft": {
+      "stopped": true,
+      "tape": [
+        2,
+        20,
+        2,
+        25,
+        3,
+        6,
+        32,
+        11,
+        12,
+        20,
+        24,
+        3,
+        1,
+        28
+      ]
+    },
+    "first_failed_splice": [
+      5,
+      "runtime"
+    ],
+    "gold": [
+      2,
+      20,
+      2,
+      25,
+      6,
+      8,
+      32,
+      13,
+      23,
+      27,
+      24,
+      3,
+      6,
+      32,
+      12,
+      12,
+      20,
+      24,
+      3,
+      1,
+      28
+    ],
+    "id": "test-5-002",
+    "level": 5,
+    "source": "def solve(xs, s):\n    a = len(xs)\n    for i in range(len(xs)):\n        if xs[i] < 0:\n            break\n        a = a * (i * 0)\n    return a, s\n",
+    "verdict": {
+      "case": 3,
+      "exact": false,
+      "got": [
+        0,
+        0,
+        0
+      ],
+      "ok": false,
+      "reason": "mismatch"
+    }
+  },
+  {
+    "draft": {
+      "stopped": true,
+      "tape": [
+        1,
+        20,
+        2,
+        25,
+        3,
+        6,
+        8,
+        33,
+        11,
+        12,
+        20,
+        24,
+        3,
+        1,
+        28
+      ]
+    },
+    "first_failed_splice": [
+      1,
+      "mismatch"
+    ],
+    "gold": [
+      42,
+      20,
+      2,
+      25,
+      6,
+      8,
+      42,
+      14,
+      23,
+      27,
+      24,
+      3,
+      6,
+      42,
+      12,
+      11,
+      20,
+      24,
+      3,
+      1,
+      28
+    ],
+    "id": "test-5-003",
+    "level": 5,
+    "source": "def solve(xs, s):\n    a = 10\n    for i in range(len(xs)):\n        if xs[i] == 10:\n            break\n        a = a - (i * 10)\n    return a, s\n",
+    "verdict": {
+      "case": 0,
+      "exact": false,
+      "got": [
+        0,
+        0,
+        3
+      ],
+      "ok": false,
+      "reason": "mismatch"
+    }
+  },
+  {
+    "draft": {
+      "stopped": true,
+      "tape": [
+        1,
+        20,
+        2,
+        25,
+        3,
+        6,
+        33,
+        12,
+        12,
+        20,
+        24,
+        3,
+        1,
+        28
+      ]
+    },
+    "first_failed_splice": [
+      5,
+      "runtime"
+    ],
+    "gold": [
+      1,
+      20,
+      2,
+      25,
+      6,
+      8,
+      42,
+      13,
+      23,
+      27,
+      24,
+      3,
+      6,
+      42,
+      12,
+      12,
+      20,
+      24,
+      3,
+      1,
+      28
+    ],
+    "id": "test-5-004",
+    "level": 5,
+    "source": "def solve(xs, s):\n    a = s\n    for i in range(len(xs)):\n        if xs[i] < 10:\n            break\n        a = a * (i * 10)\n    return a, s\n",
+    "verdict": {
+      "case": 0,
+      "exact": false,
+      "got": [
+        0,
+        0,
+        3
+      ],
+      "ok": false,
+      "reason": "mismatch"
+    }
+  },
+  {
+    "draft": {
+      "stopped": true,
+      "tape": [
+        2,
+        20,
+        2,
+        25,
+        3,
+        6,
+        37,
+        13,
+        23,
+        37,
+        10,
+        20,
+        24,
+        3,
+        3,
+        3,
+        1,
+        28
+      ]
+    },
+    "first_failed_splice": [
+      5,
+      "runtime"
+    ],
+    "gold": [
+      2,
+      20,
+      2,
+      25,
+      6,
+      8,
+      37,
+      13,
+      23,
+      27,
+      24,
+      3,
+      6,
+      37,
+      10,
+      12,
+      20,
+      24,
+      3,
+      1,
+      28
+    ],
+    "id": "test-5-005",
+    "level": 5,
+    "source": "def solve(xs, s):\n    a = len(xs)\n    for i in range(len(xs)):\n        if xs[i] < 5:\n            break\n        a = a * (i + 5)\n    return a, s\n",
+    "verdict": {
+      "exact": false,
+      "ok": false,
+      "reason": "invalid"
+    }
+  },
+  {
+    "draft": {
+      "stopped": true,
+      "tape": [
+        2,
+        20,
+        2,
+        36,
+        12,
+        20,
+        24,
+        3,
+        6,
+        36,
+        12,
+        20,
+        24,
+        3,
+        1,
+        28
+      ]
+    },
+    "first_failed_splice": [
+      4,
+      "invalid"
+    ],
+    "gold": [
+      2,
+      20,
+      2,
+      25,
+      6,
+      8,
+      36,
+      13,
+      23,
+      27,
+      24,
+      3,
+      6,
+      36,
+      12,
+      12,
+      20,
+      24,
+      3,
+      1,
+      28
+    ],
+    "id": "test-5-006",
+    "level": 5,
+    "source": "def solve(xs, s):\n    a = len(xs)\n    for i in range(len(xs)):\n        if xs[i] < 4:\n            break\n        a = a * (i * 4)\n    return a, s\n",
+    "verdict": {
+      "exact": false,
+      "ok": false,
+      "reason": "invalid"
+    }
+  },
+  {
+    "draft": {
+      "stopped": true,
+      "tape": [
+        2,
+        20,
+        2,
+        25,
+        3,
+        6,
+        8,
+        10,
+        20,
+        24,
+        3,
+        1,
+        28
+      ]
+    },
+    "first_failed_splice": [
+      5,
+      "runtime"
+    ],
+    "gold": [
+      2,
+      20,
+      2,
+      25,
+      6,
+      8,
+      44,
+      14,
+      23,
+      27,
+      24,
+      3,
+      6,
+      8,
+      44,
+      10,
+      11,
+      20,
+      24,
+      3,
+      1,
+      28
+    ],
+    "id": "test-5-007",
+    "level": 5,
+    "source": "def solve(xs, s):\n    a = len(xs)\n    for i in range(len(xs)):\n        if xs[i] == 12:\n            break\n        a = a - (xs[i] + 12)\n    return a, s\n",
+    "verdict": {
+      "case": 0,
+      "exact": false,
+      "got": [
+        0,
+        11,
+        3
+      ],
+      "ok": false,
+      "reason": "mismatch"
+    }
+  },
+  {
+    "draft": {
+      "stopped": true,
+      "tape": [
+        1,
+        20,
+        2,
+        25,
+        3,
+        6,
+        33,
+        16,
+        23,
+        33,
+        11,
+        20,
+        24,
+        3,
+        3,
+        3,
+        28
+      ]
+    },
+    "first_failed_splice": [
+      5,
+      "runtime"
+    ],
+    "gold": [
+      1,
+      20,
+      2,
+      25,
+      6,
+      8,
+      43,
+      14,
+      23,
+      27,
+      24,
+      3,
+      6,
+      43,
+      11,
+      12,
+      20,
+      24,
+      3,
+      1,
+      28
+    ],
+    "id": "test-5-008",
+    "level": 5,
+    "source": "def solve(xs, s):\n    a = s\n    for i in range(len(xs)):\n        if xs[i] == 11:\n            break\n        a = a * (i - 11)\n    return a, s\n",
+    "verdict": {
+      "exact": false,
+      "ok": false,
+      "reason": "invalid"
+    }
+  },
+  {
+    "draft": {
+      "stopped": true,
+      "tape": [
+        1,
+        20,
+        2,
+        25,
+        3,
+        6,
+        33,
+        12,
+        20,
+        24,
+        3,
+        6,
+        8,
+        33,
+        11,
+        1,
+        28
+      ]
+    },
+    "first_failed_splice": [
+      5,
+      "runtime"
+    ],
+    "gold": [
+      1,
+      20,
+      2,
+      25,
+      6,
+      8,
+      43,
+      15,
+      23,
+      27,
+      24,
+      3,
+      6,
+      8,
+      43,
+      12,
+      11,
+      20,
+      24,
+      3,
+      1,
+      28
+    ],
+    "id": "test-5-009",
+    "level": 5,
+    "source": "def solve(xs, s):\n    a = s\n    for i in range(len(xs)):\n        if xs[i] > 11:\n            break\n        a = a - (xs[i] * 11)\n    return a, s\n",
+    "verdict": {
+      "exact": false,
+      "ok": false,
+      "reason": "invalid"
+    }
+  },
+  {
+    "draft": {
+      "stopped": true,
+      "tape": [
+        2,
+        20,
+        2,
+        25,
+        3,
+        6,
+        33,
+        13,
+        23,
+        33,
+        12,
+        20,
+        24,
+        3,
+        1,
+        28
+      ]
+    },
+    "first_failed_splice": [
+      5,
+      "runtime"
+    ],
+    "gold": [
+      2,
+      20,
+      2,
+      25,
+      6,
+      8,
+      33,
+      13,
+      23,
+      27,
+      24,
+      3,
+      6,
+      33,
+      12,
+      12,
+      20,
+      24,
+      3,
+      1,
+      28
+    ],
+    "id": "test-5-010",
+    "level": 5,
+    "source": "def solve(xs, s):\n    a = len(xs)\n    for i in range(len(xs)):\n        if xs[i] < 1:\n            break\n        a = a * (i * 1)\n    return a, s\n",
+    "verdict": {
+      "exact": false,
+      "ok": false,
+      "reason": "invalid"
+    }
+  },
+  {
+    "draft": {
+      "stopped": true,
+      "tape": [
+        1,
+        20,
+        2,
+        25,
+        3,
+        6,
+        33,
+        11,
+        10,
+        20,
+        24,
+        3,
+        1,
+        28
+      ]
+    },
+    "first_failed_splice": [
+      5,
+      "runtime"
+    ],
+    "gold": [
+      1,
+      20,
+      2,
+      25,
+      6,
+      8,
+      44,
+      14,
+      23,
+      27,
+      24,
+      3,
+      6,
+      44,
+      11,
+      10,
+      20,
+      24,
+      3,
+      1,
+      28
+    ],
+    "id": "test-5-011",
+    "level": 5,
+    "source": "def solve(xs, s):\n    a = s\n    for i in range(len(xs)):\n        if xs[i] == 12:\n            break\n        a = a + (i - 12)\n    return a, s\n",
+    "verdict": {
+      "case": 0,
+      "exact": false,
+      "got": [
+        0,
+        8,
+        3
+      ],
+      "ok": false,
+      "reason": "mismatch"
+    }
+  },
+  {
+    "draft": {
+      "stopped": true,
+      "tape": [
+        1,
+        20,
+        2,
+        25,
+        3,
+        6,
+        8,
+        33,
+        12,
+        20,
+        24,
+        3,
+        1,
+        28
+      ]
+    },
+    "first_failed_splice": [
+      5,
+      "runtime"
+    ],
+    "gold": [
+      1,
+      20,
+      2,
+      25,
+      6,
+      8,
+      42,
+      15,
+      23,
+      27,
+      24,
+      3,
+      6,
+      8,
+      42,
+      12,
+      12,
+      20,
+      24,
+      3,
+      1,
+      28
+    ],
+    "id": "test-5-012",
+    "level": 5,
+    "source": "def solve(xs, s):\n    a = s\n    for i in range(len(xs)):\n        if xs[i] > 10:\n            break\n        a = a * (xs[i] * 10)\n    return a, s\n",
+    "verdict": {
+      "exact": false,
+      "ok": false,
+      "reason": "invalid"
+    }
+  },
+  {
+    "draft": {
+      "stopped": true,
+      "tape": [
+        1,
+        20,
+        2,
+        25,
+        3,
+        6,
+        8,
+        1,
+        28
+      ]
+    },
+    "first_failed_splice": [
+      1,
+      "mismatch"
+    ],
+    "gold": [
+      42,
+      20,
+      2,
+      25,
+      6,
+      8,
+      42,
+      14,
+      23,
+      27,
+      24,
+      3,
+      6,
+      8,
+      42,
+      11,
+      12,
+      20,
+      24,
+      3,
+      1,
+      28
+    ],
+    "id": "test-5-013",
+    "level": 5,
+    "source": "def solve(xs, s):\n    a = 10\n    for i in range(len(xs)):\n        if xs[i] == 10:\n            break\n        a = a * (xs[i] - 10)\n    return a, s\n",
+    "verdict": {
+      "exact": false,
+      "ok": false,
+      "reason": "invalid"
+    }
+  },
+  {
+    "draft": {
+      "stopped": true,
+      "tape": [
+        1,
+        20,
+        2,
+        25,
+        3,
+        6,
+        33,
+        13,
+        23,
+        33,
+        10,
+        20,
+        24,
+        3,
+        1,
+        28
+      ]
+    },
+    "first_failed_splice": [
+      1,
+      "mismatch"
+    ],
+    "gold": [
+      43,
+      20,
+      2,
+      25,
+      6,
+      8,
+      43,
+      13,
+      23,
+      27,
+      24,
+      3,
+      6,
+      8,
+      43,
+      10,
+      10,
+      20,
+      24,
+      3,
+      1,
+      28
+    ],
+    "id": "test-5-014",
+    "level": 5,
+    "source": "def solve(xs, s):\n    a = 11\n    for i in range(len(xs)):\n        if xs[i] < 11:\n            break\n        a = a + (xs[i] + 11)\n    return a, s\n",
+    "verdict": {
+      "exact": false,
+      "ok": false,
+      "reason": "invalid"
+    }
+  },
+  {
+    "draft": {
+      "stopped": true,
+      "tape": [
+        2,
+        20,
+        2,
+        25,
+        3,
+        6,
+        8,
+        40,
+        11,
+        12,
+        20,
+        24,
+        3,
+        1,
+        28
+      ]
+    },
+    "first_failed_splice": [
+      5,
+      "runtime"
+    ],
+    "gold": [
+      2,
+      20,
+      2,
+      25,
+      6,
+      8,
+      40,
+      13,
+      23,
+      27,
+      24,
+      3,
+      6,
+      8,
+      40,
+      11,
+      12,
+      20,
+      24,
+      3,
+      1,
+      28
+    ],
+    "id": "test-5-015",
+    "level": 5,
+    "source": "def solve(xs, s):\n    a = len(xs)\n    for i in range(len(xs)):\n        if xs[i] < 8:\n            break\n        a = a * (xs[i] - 8)\n    return a, s\n",
+    "verdict": {
+      "case": 0,
+      "exact": false,
+      "got": [
+        0,
+        -50400,
+        3
+      ],
+      "ok": false,
+      "reason": "mismatch"
+    }
+  },
+  {
+    "draft": {
+      "stopped": true,
+      "tape": [
+        2,
+        33,
+        12,
+        9,
+        20,
+        1,
+        3,
+        12,
+        21,
+        4,
+        33,
+        16,
+        23,
+        4,
+        33,
+        16,
+        23,
+        4,
+        3,
+        11,
+        1,
+        28
+      ]
+    },
+    "first_failed_splice": [
+      2,
+      "mismatch"
+    ],
+    "gold": [
+      2,
+      43,
+      11,
+      9,
+      20,
+      1,
+      3,
+      12,
+      21,
+      4,
+      43,
+      16,
+      23,
+      4,
+      1,
+      28,
+      24,
+      4,
+      3,
+      11,
+      9,
+      1,
+      28
+    ],
+    "id": "test-6-000",
+    "level": 6,
+    "source": "def solve(xs, s):\n    a = abs(len(xs) - 11)\n    b = s * a\n    if b != 11:\n        return b, s\n    return abs(b - a), s\n",
+    "verdict": {
+      "exact": false,
+      "ok": false,
+      "reason": "invalid"
+    }
+  },
+  {
+    "draft": {
+      "stopped": true,
+      "tape": [
+        2,
+        37,
+        10,
+        9,
+        20,
+        1,
+        3,
+        12,
+        21,
+        4,
+        3,
+        11,
+        21,
+        4,
+        1,
+        28
+      ]
+    },
+    "first_failed_splice": [
+      3,
+      "mismatch"
+    ],
+    "gold": [
+      2,
+      37,
+      12,
+      9,
+      20,
+      1,
+      3,
+      11,
+      21,
+      4,
+      1,
+      14,
+      23,
+      4,
+      1,
+      28,
+      24,
+      4,
+      3,
+      11,
+      9,
+      1,
+      28
+    ],
+    "id": "test-6-001",
+    "level": 6,
+    "source": "def solve(xs, s):\n    a = abs(len(xs) * 5)\n    b = s - a\n    if b == s:\n        return b, s\n    return abs(b - a), s\n",
+    "verdict": {
+      "case": 0,
+      "exact": false,
+      "got": [
+        0,
+        20,
+        3
+      ],
+      "ok": false,
+      "reason": "mismatch"
+    }
+  },
+  {
+    "draft": {
+      "stopped": true,
+      "tape": [
+        2,
+        33,
+        11,
+        9,
+        20,
+        1,
+        3,
+        11,
+        21,
+        4,
+        3,
+        1,
+        16,
+        23,
+        4,
+        3,
+        11,
+        1,
+        28
+      ]
+    },
+    "first_failed_splice": [
+      11,
+      "mismatch"
+    ],
+    "gold": [
+      2,
+      33,
+      11,
+      9,
+      20,
+      1,
+      3,
+      11,
+      21,
+      4,
+      2,
+      16,
+      23,
+      4,
+      1,
+      28,
+      24,
+      4,
+      3,
+      11,
+      9,
+      1,
+      28
+    ],
+    "id": "test-6-002",
+    "level": 6,
+    "source": "def solve(xs, s):\n    a = abs(len(xs) - 1)\n    b = s - a\n    if b != len(xs):\n        return b, s\n    return abs(b - a), s\n",
+    "verdict": {
+      "exact": false,
+      "ok": false,
+      "reason": "invalid"
+    }
+  },
+  {
+    "draft": {
+      "stopped": true,
+      "tape": [
+        2,
+        34,
+        11,
+        9,
+        20,
+        1,
+        3,
+        11,
+        21,
+        4,
+        33,
+        13,
+        23,
+        4,
+        33,
+        10,
+        21,
+        24,
+        4,
+        3,
+        11,
+        1,
+        28
+      ]
+    },
+    "first_failed_splice": [
+      2,
+      "mismatch"
+    ],
+    "gold": [
+      2,
+      44,
+      10,
+      9,
+      20,
+      1,
+      3,
+      11,
+      21,
+      4,
+      44,
+      13,
+      23,
+      4,
+      1,
+      28,
+      24,
+      4,
+      3,
+      11,
+      9,
+      1,
+      28
+    ],
+    "id": "test-6-003",
+    "level": 6,
+    "source": "def solve(xs, s):\n    a = abs(len(xs) + 12)\n    b = s - a\n    if b < 12:\n        return b, s\n    return abs(b - a), s\n",
+    "verdict": {
+      "case": 0,
+      "exact": false,
+      "got": [
+        0,
+        -2,
+        3
+      ],
+      "ok": false,
+      "reason": "mismatch"
+    }
+  },
+  {
+    "draft": {
+      "stopped": true,
+      "tape": [
+        2,
+        33,
+        12,
+        9,
+        20,
+        1,
+        3,
+        12,
+        21,
+        4,
+        33,
+        13,
+        23,
+        4,
+        33,
+        15,
+        23,
+        4,
+        3,
+        11,
+        1,
+        10,
+        21,
+        24,
+        4,
+        3,
+        11,
+        1,
+        28
+      ]
+    },
+    "first_failed_splice": [
+      2,
+      "mismatch"
+    ],
+    "gold": [
+      2,
+      43,
+      10,
+      9,
+      20,
+      1,
+      3,
+      12,
+      21,
+      4,
+      43,
+      14,
+      23,
+      4,
+      1,
+      28,
+      24,
+      4,
+      3,
+      11,
+      9,
+      1,
+      28
+    ],
+    "id": "test-6-004",
+    "level": 6,
+    "source": "def solve(xs, s):\n    a = abs(len(xs) + 11)\n    b = s * a\n    if b == 11:\n        return b, s\n    return abs(b - a), s\n",
+    "verdict": {
+      "exact": false,
+      "ok": false,
+      "reason": "invalid"
+    }
+  },
+  {
+    "draft": {
+      "stopped": true,
+      "tape": [
+        1,
+        41,
+        11,
+        9,
+        20,
+        2,
+        3,
+        12,
+        21,
+        4,
+        3,
+        11,
+        21,
+        4,
+        1,
+        15,
+        23,
+        4,
+        3,
+        11,
+        1,
+        28
+      ]
+    },
+    "first_failed_splice": [
+      11,
+      "mismatch"
+    ],
+    "gold": [
+      1,
+      41,
+      11,
+      9,
+      20,
+      2,
+      3,
+      12,
+      21,
+      4,
+      1,
+      15,
+      23,
+      4,
+      1,
+      28,
+      24,
+      4,
+      3,
+      11,
+      9,
+      1,
+      28
+    ],
+    "id": "test-6-005",
+    "level": 6,
+    "source": "def solve(xs, s):\n    a = abs(s - 9)\n    b = len(xs) * a\n    if b > s:\n        return b, s\n    return abs(b - a), s\n",
+    "verdict": {
+      "exact": false,
+      "ok": false,
+      "reason": "invalid"
+    }
+  },
+  {
+    "draft": {
+      "stopped": true,
+      "tape": [
+        2,
+        40,
+        10,
+        9,
+        20,
+        1,
+        3,
+        12,
+        21,
+        4,
+        1,
+        14,
+        23,
+        4,
+        1,
+        10,
+        21,
+        24,
+        4,
+        3,
+        11,
+        1,
+        28
+      ]
+    },
+    "first_failed_splice": [
+      3,
+      "mismatch"
+    ],
+    "gold": [
+      2,
+      40,
+      11,
+      9,
+      20,
+      1,
+      3,
+      10,
+      21,
+      4,
+      1,
+      14,
+      23,
+      4,
+      1,
+      28,
+      24,
+      4,
+      3,
+      11,
+      9,
+      1,
+      28
+    ],
+    "id": "test-6-006",
+    "level": 6,
+    "source": "def solve(xs, s):\n    a = abs(len(xs) - 8)\n    b = s + a\n    if b == s:\n        return b, s\n    return abs(b - a), s\n",
+    "verdict": {
+      "case": 0,
+      "exact": false,
+      "got": [
+        0,
+        26,
+        3
+      ],
+      "ok": false,
+      "reason": "mismatch"
+    }
+  },
+  {
+    "draft": {
+      "stopped": true,
+      "tape": [
+        1,
+        32,
+        10,
+        9,
+        20,
+        2,
+        3,
+        10,
+        21,
+        4,
+        1,
+        14,
+        23,
+        4,
+        1,
+        14,
+        23,
+        4,
+        3,
+        11,
+        1,
+        28
+      ]
+    },
+    "first_failed_splice": [
+      11,
+      "mismatch"
+    ],
+    "gold": [
+      1,
+      32,
+      10,
+      9,
+      20,
+      2,
+      3,
+      10,
+      21,
+      4,
+      2,
+      14,
+      23,
+      4,
+      1,
+      28,
+      24,
+      4,
+      3,
+      11,
+      9,
+      1,
+      28
+    ],
+    "id": "test-6-007",
+    "level": 6,
+    "source": "def solve(xs, s):\n    a = abs(s + 0)\n    b = len(xs) + a\n    if b == len(xs):\n        return b, s\n    return abs(b - a), s\n",
+    "verdict": {
+      "exact": false,
+      "ok": false,
+      "reason": "invalid"
+    }
+  },
+  {
+    "draft": {
+      "stopped": true,
+      "tape": [
+        1,
+        33,
+        12,
+        9,
+        20,
+        2,
+        3,
+        12,
+        21,
+        4,
+        3,
+        11,
+        21,
+        4,
+        1,
+        15,
+        23,
+        4,
+        3,
+        11,
+        1,
+        10,
+        21,
+        24,
+        4,
+        3,
+        11,
+        1,
+        28
+      ]
+    },
+    "first_failed_splice": [
+      2,
+      "mismatch"
+    ],
+    "gold": [
+      1,
+      43,
+      12,
+      9,
+      20,
+      2,
+      3,
+      12,
+      21,
+      4,
+      2,
+      13,
+      23,
+      4,
+      1,
+      28,
+      24,
+      4,
+      3,
+      11,
+      9,
+      1,
+      28
+    ],
+    "id": "test-6-008",
+    "level": 6,
+    "source": "def solve(xs, s):\n    a = abs(s * 11)\n    b = len(xs) * a\n    if b < len(xs):\n        return b, s\n    return abs(b - a), s\n",
+    "verdict": {
+      "case": 0,
+      "exact": false,
+      "got": [
+        0,
+        9,
+        3
+      ],
+      "ok": false,
+      "reason": "mismatch"
+    }
+  },
+  {
+    "draft": {
+      "stopped": true,
+      "tape": [
+        2,
+        33,
+        12,
+        9,
+        20,
+        1,
+        3,
+        12,
+        21,
+        4,
+        1,
+        14,
+        23,
+        4,
+        1,
+        28
+      ]
+    },
+    "first_failed_splice": [
+      2,
+      "mismatch"
+    ],
+    "gold": [
+      2,
+      43,
+      10,
+      9,
+      20,
+      1,
+      3,
+      12,
+      21,
+      4,
+      1,
+      16,
+      23,
+      4,
+      1,
+      28,
+      24,
+      4,
+      3,
+      11,
+      9,
+      1,
+      28
+    ],
+    "id": "test-6-009",
+    "level": 6,
+    "source": "def solve(xs, s):\n    a = abs(len(xs) + 11)\n    b = s * a\n    if b != s:\n        return b, s\n    return abs(b - a), s\n",
+    "verdict": {
+      "exact": false,
+      "ok": false,
+      "reason": "invalid"
+    }
+  },
+  {
+    "draft": {
+      "stopped": true,
+      "tape": [
+        1,
+        35,
+        10,
+        9,
+        20,
+        2,
+        3,
+        11,
+        21,
+        4,
+        3,
+        11,
+        21,
+        24,
+        4,
+        1,
+        10,
+        21,
+        24,
+        4,
+        3,
+        11,
+        1,
+        28
+      ]
+    },
+    "first_failed_splice": [
+      11,
+      "mismatch"
+    ],
+    "gold": [
+      1,
+      35,
+      10,
+      9,
+      20,
+      2,
+      3,
+      11,
+      21,
+      4,
+      2,
+      13,
+      23,
+      4,
+      1,
+      28,
+      24,
+      4,
+      3,
+      11,
+      9,
+      1,
+      28
+    ],
+    "id": "test-6-010",
+    "level": 6,
+    "source": "def solve(xs, s):\n    a = abs(s + 3)\n    b = len(xs) - a\n    if b < len(xs):\n        return b, s\n    return abs(b - a), s\n",
+    "verdict": {
+      "exact": false,
+      "ok": false,
+      "reason": "invalid"
+    }
+  },
+  {
+    "draft": {
+      "stopped": true,
+      "tape": [
+        2,
+        33,
+        12,
+        9,
+        20,
+        1,
+        3,
+        12,
+        21,
+        4,
+        33,
+        15,
+        23,
+        4,
+        33,
+        15,
+        23,
+        4,
+        3,
+        11,
+        1,
+        28
+      ]
+    },
+    "first_failed_splice": [
+      2,
+      "mismatch"
+    ],
+    "gold": [
+      2,
+      43,
+      12,
+      9,
+      20,
+      1,
+      3,
+      12,
+      21,
+      4,
+      2,
+      15,
+      23,
+      4,
+      1,
+      28,
+      24,
+      4,
+      3,
+      11,
+      9,
+      1,
+      28
+    ],
+    "id": "test-6-011",
+    "level": 6,
+    "source": "def solve(xs, s):\n    a = abs(len(xs) * 11)\n    b = s * a\n    if b > len(xs):\n        return b, s\n    return abs(b - a), s\n",
+    "verdict": {
+      "exact": false,
+      "ok": false,
+      "reason": "invalid"
+    }
+  },
+  {
+    "draft": {
+      "stopped": true,
+      "tape": [
+        2,
+        33,
+        10,
+        9,
+        20,
+        1,
+        3,
+        12,
+        21,
+        4,
+        33,
+        16,
+        23,
+        4,
+        1,
+        16,
+        23,
+        4,
+        3,
+        11,
+        1,
+        28
+      ]
+    },
+    "first_failed_splice": [
+      2,
+      "mismatch"
+    ],
+    "gold": [
+      2,
+      43,
+      11,
+      9,
+      20,
+      1,
+      3,
+      10,
+      21,
+      4,
+      2,
+      16,
+      23,
+      4,
+      1,
+      28,
+      24,
+      4,
+      3,
+      11,
+      9,
+      1,
+      28
+    ],
+    "id": "test-6-012",
+    "level": 6,
+    "source": "def solve(xs, s):\n    a = abs(len(xs) - 11)\n    b = s + a\n    if b != len(xs):\n        return b, s\n    return abs(b - a), s\n",
+    "verdict": {
+      "exact": false,
+      "ok": false,
+      "reason": "invalid"
+    }
+  },
+  {
+    "draft": {
+      "stopped": true,
+      "tape": [
+        2,
+        40,
+        11,
+        9,
+        20,
+        1,
+        3,
+        11,
+        21,
+        4,
+        40,
+        15,
+        23,
+        4,
+        40,
+        10,
+        21,
+        24,
+        4,
+        3,
+        11,
+        1,
+        28
+      ]
+    },
+    "first_failed_splice": [
+      3,
+      "mismatch"
+    ],
+    "gold": [
+      2,
+      40,
+      12,
+      9,
+      20,
+      1,
+      3,
+      11,
+      21,
+      4,
+      40,
+      15,
+      23,
+      4,
+      1,
+      28,
+      24,
+      4,
+      3,
+      11,
+      9,
+      1,
+      28
+    ],
+    "id": "test-6-013",
+    "level": 6,
+    "source": "def solve(xs, s):\n    a = abs(len(xs) * 8)\n    b = s - a\n    if b > 8:\n        return b, s\n    return abs(b - a), s\n",
+    "verdict": {
+      "case": 0,
+      "exact": false,
+      "got": [
+        0,
+        -3,
+        3
+      ],
+      "ok": false,
+      "reason": "mismatch"
+    }
+  },
+  {
+    "draft": {
+      "stopped": true,
+      "tape": [
+        2,
+        33,
+        10,
+        9,
+        20,
+        1,
+        3,
+        12,
+        21,
+        4,
+        1,
+        15,
+        23,
+        4,
+        1,
+        10,
+        21,
+        24,
+        4,
+        3,
+        11,
+        1,
+        28
+      ]
+    },
+    "first_failed_splice": [
+      2,
+      "mismatch"
+    ],
+    "gold": [
+      2,
+      42,
+      11,
+      9,
+      20,
+      1,
+      3,
+      10,
+      21,
+      4,
+      1,
+      15,
+      23,
+      4,
+      1,
+      28,
+      24,
+      4,
+      3,
+      11,
+      9,
+      1,
+      28
+    ],
+    "id": "test-6-014",
+    "level": 6,
+    "source": "def solve(xs, s):\n    a = abs(len(xs) - 10)\n    b = s + a\n    if b > s:\n        return b, s\n    return abs(b - a), s\n",
+    "verdict": {
+      "case": 0,
+      "exact": false,
+      "got": [
+        0,
+        15,
+        3
+      ],
+      "ok": false,
+      "reason": "mismatch"
+    }
+  },
+  {
+    "draft": {
+      "stopped": true,
+      "tape": [
+        2,
+        33,
+        12,
+        9,
+        20,
+        1,
+        3,
+        12,
+        21,
+        4,
+        33,
+        14,
+        23,
+        4,
+        33,
+        10,
+        21,
+        24,
+        4,
+        3,
+        11,
+        1,
+        28
+      ]
+    },
+    "first_failed_splice": [
+      1,
+      "mismatch"
+    ],
+    "gold": [
+      1,
+      44,
+      11,
+      9,
+      20,
+      2,
+      3,
+      10,
+      21,
+      4,
+      44,
+      14,
+      23,
+      4,
+      1,
+      28,
+      24,
+      4,
+      3,
+      11,
+      9,
+      1,
+      28
+    ],
+    "id": "test-6-015",
+    "level": 6,
+    "source": "def solve(xs, s):\n    a = abs(s - 12)\n    b = len(xs) + a\n    if b == 12:\n        return b, s\n    return abs(b - a), s\n",
+    "verdict": {
+      "case": 0,
+      "exact": false,
+      "got": [
+        0,
+        10,
+        3
+      ],
+      "ok": false,
+      "reason": "mismatch"
+    }
+  },
+  {
+    "draft": {
+      "stopped": true,
+      "tape": [
+        37,
+        20,
+        24,
+        2,
+        25,
+        3,
+        1,
+        28,
+        24,
+        3,
+        1,
+        11,
+        20,
+        24,
+        3,
+        1,
+        28
+      ]
+    },
+    "first_failed_splice": [
+      3,
+      "invalid"
+    ],
+    "gold": [
+      37,
+      20,
+      2,
+      25,
+      6,
+      26,
+      3,
+      6,
+      8,
+      7,
+      8,
+      11,
+      12,
+      20,
+      24,
+      24,
+      3,
+      3,
+      28
+    ],
+    "id": "test-7-000",
+    "level": 7,
+    "source": "def solve(xs, s):\n    a = 5\n    for i in range(len(xs)):\n        for j in range(i):\n            a = a * (xs[i] - xs[j])\n    return a, a\n",
+    "verdict": {
+      "exact": false,
+      "ok": false,
+      "reason": "invalid"
+    }
+  },
+  {
+    "draft": {
+      "stopped": true,
+      "tape": [
+        1,
+        33,
+        12,
+        20,
+        24,
+        3,
+        1,
+        28,
+        24,
+        3,
+        1,
+        28,
+        24,
+        3,
+        1,
+        12,
+        20,
+        24,
+        3,
+        32,
+        11,
+        24,
+        3,
+        28
+      ]
+    },
+    "first_failed_splice": [
+      1,
+      "mismatch"
+    ],
+    "gold": [
+      42,
+      20,
+      2,
+      25,
+      6,
+      26,
+      3,
+      6,
+      7,
+      8,
+      12,
+      12,
+      20,
+      24,
+      24,
+      3,
+      3,
+      28
+    ],
+    "id": "test-7-001",
+    "level": 7,
+    "source": "def solve(xs, s):\n    a = 10\n    for i in range(len(xs)):\n        for j in range(i):\n            a = a * (i * xs[j])\n    return a, a\n",
+    "verdict": {
+      "exact": false,
+      "ok": false,
+      "reason": "invalid"
+    }
+  },
+  {
+    "draft": {
+      "stopped": true,
+      "tape": [
+        39,
+        10,
+        20,
+        24,
+        3,
+        1,
+        28,
+        24,
+        3,
+        1,
+        28,
+        24,
+        3,
+        1,
+        11,
+        20,
+        24,
+        3,
+        3,
+        3,
+        3,
+        28
+      ]
+    },
+    "first_failed_splice": [
+      2,
+      "invalid"
+    ],
+    "gold": [
+      39,
+      20,
+      2,
+      25,
+      6,
+      26,
+      3,
+      6,
+      7,
+      8,
+      12,
+      11,
+      20,
+      24,
+      24,
+      3,
+      3,
+      28
+    ],
+    "id": "test-7-002",
+    "level": 7,
+    "source": "def solve(xs, s):\n    a = 7\n    for i in range(len(xs)):\n        for j in range(i):\n            a = a - (i * xs[j])\n    return a, a\n",
+    "verdict": {
+      "exact": false,
+      "ok": false,
+      "reason": "invalid"
+    }
+  },
+  {
+    "draft": {
+      "stopped": true,
+      "tape": [
+        39,
+        11,
+        20,
+        24,
+        3,
+        1,
+        28
+      ]
+    },
+    "first_failed_splice": [
+      2,
+      "invalid"
+    ],
+    "gold": [
+      39,
+      20,
+      2,
+      25,
+      6,
+      26,
+      3,
+      6,
+      7,
+      8,
+      11,
+      11,
+      20,
+      24,
+      24,
+      3,
+      3,
+      28
+    ],
+    "id": "test-7-003",
+    "level": 7,
+    "source": "def solve(xs, s):\n    a = 7\n    for i in range(len(xs)):\n        for j in range(i):\n            a = a - (i - xs[j])\n    return a, a\n",
+    "verdict": {
+      "exact": false,
+      "ok": false,
+      "reason": "invalid"
+    }
+  },
+  {
+    "draft": {
+      "stopped": true,
+      "tape": [
+        1,
+        6,
+        11,
+        20,
+        24,
+        2,
+        11,
+        32,
+        11,
+        1,
+        11,
+        20,
+        24,
+        3,
+        1,
+        11,
+        1,
+        28
+      ]
+    },
+    "first_failed_splice": [
+      1,
+      "mismatch"
+    ],
+    "gold": [
+      2,
+      20,
+      2,
+      25,
+      6,
+      26,
+      3,
+      6,
+      7,
+      8,
+      11,
+      10,
+      20,
+      24,
+      24,
+      3,
+      3,
+      28
+    ],
+    "id": "test-7-004",
+    "level": 7,
+    "source": "def solve(xs, s):\n    a = len(xs)\n    for i in range(len(xs)):\n        for j in range(i):\n            a = a + (i - xs[j])\n    return a, a\n",
+    "verdict": {
+      "exact": false,
+      "ok": false,
+      "reason": "invalid"
+    }
+  },
+  {
+    "draft": {
+      "stopped": true,
+      "tape": [
+        1,
+        6,
+        12,
+        20,
+        24,
+        2,
+        11,
+        1,
+        11,
+        20,
+        24,
+        3,
+        1,
+        28,
+        24,
+        3,
+        1,
+        11,
+        20,
+        24,
+        3,
+        3,
+        28
+      ]
+    },
+    "first_failed_splice": [
+      1,
+      "mismatch"
+    ],
+    "gold": [
+      2,
+      20,
+      2,
+      25,
+      6,
+      26,
+      3,
+      6,
+      8,
+      7,
+      8,
+      11,
+      12,
+      20,
+      24,
+      24,
+      3,
+      3,
+      28
+    ],
+    "id": "test-7-005",
+    "level": 7,
+    "source": "def solve(xs, s):\n    a = len(xs)\n    for i in range(len(xs)):\n        for j in range(i):\n            a = a * (xs[i] - xs[j])\n    return a, a\n",
+    "verdict": {
+      "exact": false,
+      "ok": false,
+      "reason": "invalid"
+    }
+  },
+  {
+    "draft": {
+      "stopped": true,
+      "tape": [
+        1,
+        6,
+        12,
+        20,
+        24,
+        2,
+        10,
+        23,
+        36,
+        11,
+        1,
+        28,
+        24,
+        3,
+        1,
+        11,
+        1,
+        28
+      ]
+    },
+    "first_failed_splice": [
+      1,
+      "mismatch"
+    ],
+    "gold": [
+      2,
+      20,
+      2,
+      25,
+      6,
+      26,
+      3,
+      6,
+      7,
+      8,
+      10,
+      12,
+      20,
+      24,
+      24,
+      3,
+      3,
+      28
+    ],
+    "id": "test-7-006",
+    "level": 7,
+    "source": "def solve(xs, s):\n    a = len(xs)\n    for i in range(len(xs)):\n        for j in range(i):\n            a = a * (i + xs[j])\n    return a, a\n",
+    "verdict": {
+      "exact": false,
+      "ok": false,
+      "reason": "invalid"
+    }
+  },
+  {
+    "draft": {
+      "stopped": true,
+      "tape": [
+        1,
+        6,
+        8,
+        1,
+        10,
+        20,
+        24,
+        3,
+        1,
+        28,
+        24,
+        3,
+        1,
+        28,
+        24,
+        3,
+        32,
+        11,
+        20,
+        24,
+        3,
+        28
+      ]
+    },
+    "first_failed_splice": [
+      2,
+      "invalid"
+    ],
+    "gold": [
+      1,
+      20,
+      2,
+      25,
+      6,
+      26,
+      3,
+      6,
+      8,
+      7,
+      8,
+      10,
+      10,
+      20,
+      24,
+      24,
+      3,
+      3,
+      28
+    ],
+    "id": "test-7-007",
+    "level": 7,
+    "source": "def solve(xs, s):\n    a = s\n    for i in range(len(xs)):\n        for j in range(i):\n            a = a + (xs[i] + xs[j])\n    return a, a\n",
+    "verdict": {
+      "exact": false,
+      "ok": false,
+      "reason": "invalid"
+    }
+  },
+  {
+    "draft": {
+      "stopped": true,
+      "tape": [
+        1,
+        6,
+        12,
+        20,
+        24,
+        2,
+        10,
+        1,
+        11,
+        20,
+        24,
+        3,
+        1,
+        28,
+        24,
+        3,
+        1,
+        28
+      ]
+    },
+    "first_failed_splice": [
+      1,
+      "mismatch"
+    ],
+    "gold": [
+      2,
+      20,
+      2,
+      25,
+      6,
+      26,
+      3,
+      6,
+      8,
+      7,
+      8,
+      12,
+      10,
+      20,
+      24,
+      24,
+      3,
+      3,
+      28
+    ],
+    "id": "test-7-008",
+    "level": 7,
+    "source": "def solve(xs, s):\n    a = len(xs)\n    for i in range(len(xs)):\n        for j in range(i):\n            a = a + (xs[i] * xs[j])\n    return a, a\n",
+    "verdict": {
+      "exact": false,
+      "ok": false,
+      "reason": "invalid"
+    }
+  },
+  {
+    "draft": {
+      "stopped": true,
+      "tape": [
+        1,
+        6,
+        10,
+        20,
+        24,
+        2,
+        11,
+        32,
+        11,
+        1,
+        11,
+        20,
+        24,
+        3,
+        1,
+        11,
+        1,
+        28
+      ]
+    },
+    "first_failed_splice": [
+      1,
+      "mismatch"
+    ],
+    "gold": [
+      42,
+      20,
+      2,
+      25,
+      6,
+      26,
+      3,
+      6,
+      7,
+      8,
+      11,
+      10,
+      20,
+      24,
+      24,
+      3,
+      3,
+      28
+    ],
+    "id": "test-7-009",
+    "level": 7,
+    "source": "def solve(xs, s):\n    a = 10\n    for i in range(len(xs)):\n        for j in range(i):\n            a = a + (i - xs[j])\n    return a, a\n",
+    "verdict": {
+      "exact": false,
+      "ok": false,
+      "reason": "invalid"
+    }
+  },
+  {
+    "draft": {
+      "stopped": true,
+      "tape": [
+        1,
+        6,
+        11,
+        20,
+        24,
+        2,
+        11,
+        1,
+        11,
+        20,
+        24,
+        3,
+        1,
+        28,
+        24,
+        3,
+        1,
+        11,
+        20,
+        24,
+        3,
+        28
+      ]
+    },
+    "first_failed_splice": [
+      1,
+      "mismatch"
+    ],
+    "gold": [
+      2,
+      20,
+      2,
+      25,
+      6,
+      26,
+      3,
+      6,
+      8,
+      7,
+      8,
+      10,
+      11,
+      20,
+      24,
+      24,
+      3,
+      3,
+      28
+    ],
+    "id": "test-7-010",
+    "level": 7,
+    "source": "def solve(xs, s):\n    a = len(xs)\n    for i in range(len(xs)):\n        for j in range(i):\n            a = a - (xs[i] + xs[j])\n    return a, a\n",
+    "verdict": {
+      "exact": false,
+      "ok": false,
+      "reason": "invalid"
+    }
+  },
+  {
+    "draft": {
+      "stopped": true,
+      "tape": [
+        1,
+        6,
+        8,
+        10,
+        20,
+        24,
+        3,
+        1,
+        28
+      ]
+    },
+    "first_failed_splice": [
+      2,
+      "invalid"
+    ],
+    "gold": [
+      1,
+      20,
+      2,
+      25,
+      6,
+      26,
+      3,
+      6,
+      7,
+      8,
+      10,
+      10,
+      20,
+      24,
+      24,
+      3,
+      3,
+      28
+    ],
+    "id": "test-7-011",
+    "level": 7,
+    "source": "def solve(xs, s):\n    a = s\n    for i in range(len(xs)):\n        for j in range(i):\n            a = a + (i + xs[j])\n    return a, a\n",
+    "verdict": {
+      "exact": false,
+      "ok": false,
+      "reason": "invalid"
+    }
+  },
+  {
+    "draft": {
+      "stopped": true,
+      "tape": [
+        1,
+        6,
+        12,
+        20,
+        24,
+        2,
+        12,
+        20,
+        24,
+        3,
+        1,
+        11,
+        20,
+        24,
+        3,
+        1,
+        28
+      ]
+    },
+    "first_failed_splice": [
+      1,
+      "mismatch"
+    ],
+    "gold": [
+      2,
+      20,
+      2,
+      25,
+      6,
+      26,
+      3,
+      6,
+      7,
+      8,
+      12,
+      11,
+      20,
+      24,
+      24,
+      3,
+      3,
+      28
+    ],
+    "id": "test-7-012",
+    "level": 7,
+    "source": "def solve(xs, s):\n    a = len(xs)\n    for i in range(len(xs)):\n        for j in range(i):\n            a = a - (i * xs[j])\n    return a, a\n",
+    "verdict": {
+      "exact": false,
+      "ok": false,
+      "reason": "invalid"
+    }
+  },
+  {
+    "draft": {
+      "stopped": true,
+      "tape": [
+        1,
+        6,
+        8,
+        1,
+        10,
+        20,
+        24,
+        3,
+        1,
+        28,
+        24,
+        3,
+        1,
+        28,
+        24,
+        3,
+        3,
+        1,
+        28
+      ]
+    },
+    "first_failed_splice": [
+      2,
+      "invalid"
+    ],
+    "gold": [
+      1,
+      20,
+      2,
+      25,
+      6,
+      26,
+      3,
+      6,
+      8,
+      7,
+      8,
+      11,
+      10,
+      20,
+      24,
+      24,
+      3,
+      3,
+      28
+    ],
+    "id": "test-7-013",
+    "level": 7,
+    "source": "def solve(xs, s):\n    a = s\n    for i in range(len(xs)):\n        for j in range(i):\n            a = a + (xs[i] - xs[j])\n    return a, a\n",
+    "verdict": {
+      "exact": false,
+      "ok": false,
+      "reason": "invalid"
+    }
+  },
+  {
+    "draft": {
+      "stopped": true,
+      "tape": [
+        1,
+        6,
+        8,
+        12,
+        20,
+        24,
+        3,
+        1,
+        28
+      ]
+    },
+    "first_failed_splice": [
+      2,
+      "invalid"
+    ],
+    "gold": [
+      1,
+      20,
+      2,
+      25,
+      6,
+      26,
+      3,
+      6,
+      7,
+      8,
+      11,
+      12,
+      20,
+      24,
+      24,
+      3,
+      3,
+      28
+    ],
+    "id": "test-7-014",
+    "level": 7,
+    "source": "def solve(xs, s):\n    a = s\n    for i in range(len(xs)):\n        for j in range(i):\n            a = a * (i - xs[j])\n    return a, a\n",
+    "verdict": {
+      "exact": false,
+      "ok": false,
+      "reason": "invalid"
+    }
+  },
+  {
+    "draft": {
+      "stopped": true,
+      "tape": [
+        1,
+        6,
+        8,
+        12,
+        20,
+        24,
+        3,
+        1,
+        28
+      ]
+    },
+    "first_failed_splice": [
+      2,
+      "invalid"
+    ],
+    "gold": [
+      1,
+      20,
+      2,
+      25,
+      6,
+      26,
+      3,
+      6,
+      7,
+      8,
+      12,
+      11,
+      20,
+      24,
+      24,
+      3,
+      3,
+      28
+    ],
+    "id": "test-7-015",
+    "level": 7,
+    "source": "def solve(xs, s):\n    a = s\n    for i in range(len(xs)):\n        for j in range(i):\n            a = a - (i * xs[j])\n    return a, a\n",
+    "verdict": {
+      "exact": false,
+      "ok": false,
+      "reason": "invalid"
+    }
+  }
+]

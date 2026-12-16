@@ -19,10 +19,11 @@ from .plans import SEEDS,CENTRAL
 def grade(vm,r,p,target='source'):
     cases=r['public']+r['hidden']
     if 'text' in p:
-        from .source import check
+        from .source import check,unframe
         count,why=check(p["text"],cases)
         ok=count==len(cases) and why=="correct"
-        return dict(ok=ok,reason=why,exact=p['text'].strip()==r[target].strip())
+        return dict(ok=ok,reason=why,exact=p['text']==r[target],
+                    unframed_exact=unframe(p['text'])==r[target].strip())
     if 'actions' in p:
         ok,why,*_=_one(vm,p,cases)
         return dict(ok=ok,reason=why,exact=p['stopped'] and p['tape']==pack(r['actions'],'R2'))
@@ -48,7 +49,14 @@ def grade(vm,r,p,target='source'):
         assert _expect(result,independent)[0],(r['id'],tape,c,result,expected)
         if not match:
             return dict(ok=False,reason=why,case=n,got=list(result[:3]),exact=False)
-    return dict(ok=True,reason='ok',exact=tape==r.get('tape'))
+    reference=r.get('tape')
+    if reference is None:
+        from .ladder import encode
+        try:
+            reference=encode(r['source'])
+        except ValueError:
+            pass
+    return dict(ok=True,reason='ok',exact=tape==reference)
 
 
 def judge(vm,rows,pred,target='source'):

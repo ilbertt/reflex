@@ -12,6 +12,13 @@ from .oracle import execute
 
 
 class Stack(unittest.TestCase):
+    def test_formal_names_are_not_semantics(self):
+        from .source import check
+        x='def solve(old_xs, old_s):\n    return len(old_xs)-old_s, old_s'
+        self.assertEqual(check(x,[[[1,2],7,-5,7]]),(1,'correct'))
+        self.assertNotEqual(check(x.replace('len(old_xs)','len(xs)'),[[[1,2],7,-5,7]])[0],1)
+        self.assertNotEqual(check(x.replace('-old_s','+old_s'),[[[1,2],7,-5,7]])[0],1)
+
     def test_order_and_control(self):
         rows=[
             ['return s - len(xs), s'],
