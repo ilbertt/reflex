@@ -76,9 +76,12 @@ selected=$(python3 -c 'import json,sys; print(json.load(open(sys.argv[1]))["choi
 python3 -m "$p.score" final "$d/data/lab" "$src/gen" "$d/study" "$selected"
 python3 -m "$p.profile" "$d/data/lab" "$src/gen/guided/lengths.json" "$d/study/profile.json"
 python3 -m "$p.breakdown" "$d/data/lab" "$src/gen" "$d/study"
+python3 -m "$p.detail" "$d/data/lab" "$src/gen" "$d/study"
 "$TORCH_PYTHON" -m "$p.plots" "$d/study"
-for f in decisions metrics profile failures adapters breakdown; do cmp "$d/study/$f.json" "$src/study/$f.json"; done
+for f in decisions metrics profile failures adapters breakdown detail; do cmp "$d/study/$f.json" "$src/study/$f.json"; done
 wait "$guest_pid" || { tail -60 "$d/guest.log"; exit 1; }
+python3 -m "$p.last_boot" "$d/guest23"
+cmp "$d/guest23/last.json" "$v/results/last.json"
 for f in reflex-v23.elf reflex-v23-uefi.img; do cmp "$d/guest23/$f" "$d/downloads/$f"; done
 for f in model/guest.bin model/train.json model/fit.json live23/summary.json; do
   cmp "$d/guest23/$f" "$src/guest23/$f"
