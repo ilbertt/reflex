@@ -1,0 +1,110 @@
+# Reflex 26 · Mac
+
+Python 3.11+, QEMU x86 system emulator, checkout root. V26 is opt-in. The
+unqualified launcher still runs v25 and `--v24` still selects v24. No command
+here orders a GPU. Do not mount physical media or a v25 disk.
+
+```bash
+# When a verified bundle is present in .runs/v26, or after evidence publication:
+./reflex-live --v26 setup
+./reflex-live --v26 --fresh --offline
+```
+
+The verified development machine already has both images; skip setup there.
+Until an evidence release exists, a clean checkout needs the build route,
+not the release downloader. The first restore needs the public v11 tensor
+base. The Mac app verifies the full resulting ELF before opening QEMU.
+Offline on a *blank* disk means empty, not an intelligence demo. Open the
+displayed inspector link to see actual guest state. Choose **Shut down**.
+Reopen with `./reflex-live --v26 --workspace NAME --offline`, substituting
+the displayed workspace name. The owner-only directory `~/.reflex-v26`
+holds separate disks and cold backups. Never share this directory.
+
+## Live model, separately authorized
+
+Use synthetic requests only. A scorer sees descriptions, request text and
+selected state, never a disk or the grading key. Use **only** an already
+authorized GPU, a private tunnel to loopback, and a fresh random shared
+`REFLEX_LIVE_KEY` of at least 32 ASCII characters, delivered out of band.
+Do not expose a server on a public port. Copy only `native_modality_v24/`
+`provider.py` and `service.py` plus v26 `service.py`, `gs1_provider.py`,
+`pilot.sh` and `benchmark.py` preserving their `experiments/` package paths.
+Do not upload the panel, trial data, workspace files or Git credentials.
+
+```bash
+# GPU shell in the staged tree, no public listeners. Requires a CUDA PyTorch
+# runtime for Qwen, Python >=3.11, git, pip, venv and GNU timeout.
+export REFLEX_STAGE=/tmp/reflex26 REFLEX_SECONDS=900
+pilot=experiments/native_modality_v26/pilot.sh
+timeout -k 15 900 bash "$pilot" prepare 0.8B
+bash "$pilot" benchmark 0.8B /tmp/reflex26/gs1.jsonl
+bash "$pilot" serve 0.8B 8261
+# Stop it before changing models on a tight GPU.
+timeout -k 15 900 bash "$pilot" prepare 14b
+bash "$pilot" serve 14b 8263
+```
+
+Serve commands block and expire. Run one at a time unless both fit the
+approved allocation. **A process timeout does not terminate a paid pod**.
+Require an independent provider-side lease, start with the pilot only,
+collect logs and metrics, verify hashes, then terminate the owned pod and
+check inventory and billing. Never leave a GPU up awaiting a user. The
+GS1 runtime and Qwen use separate environments. Model loading, memory
+headroom and wall time remain empirical questions until a live pilot.
+
+On the Mac, after forwarding the corresponding ports over the authenticated
+tunnel and setting the same secret:
+
+```bash
+./reflex-live --v26 --fresh --model-port 8263 --talk-port 8264
+# Hybrid, only if both services are live:
+./reflex-live --v26 --fresh --model-port 8261 --reason-port 8263 --talk-port 8264
+```
+
+Only confirmed drafts are saved. Point at a saved item before sending a
+message to include it. **Interrupt** revokes pending work. **Disconnect**
+keeps the guest running. Append a compatible row under Saved information
+to exercise installed behavior; **Undo** restores the preceding generation.
+For local speech, pass `--voice-model PATH` and use an interpreter with
+Vosk installed. Dictation puts text into the editor; review before sending.
+
+## No-GPU engineering walkthrough
+
+Two terminals, same fresh `REFLEX_LIVE_KEY` in each. The fixture has one
+fixed sequence, cannot accept arbitrary objectives and exits after ten
+minutes. No live model involved.
+
+```bash
+python3 -m experiments.native_modality_v26.fixture_service --port 18267
+./reflex-live --v26 --fresh --fixture --model-port 18267 --talk-port 18268
+```
+
+Ask “What is a sensor reading?”, then “Please save a reading.”, then
+“Remember reading 37.” Confirm. Send “Save Triple as reading times 3, on
+append.” Confirm. Send “interruption check” and interrupt. Disconnect,
+add −19 manually, see −57 and undo to 111. Reconnect or shut down.
+`--fixture` labels the decisions visibly; do not score this as intelligence.
+
+## Local GS1-0.8B on a Mac
+
+This checkout's verified local development environment is under `.runs/v26`
+(ignored). Install the pinned GS1 project in a private Python 3.11 environment
+or point `PYTHONPATH` at the pinned upstream tree. The local snapshot must
+contain `config.json`, tokenizer, preprocessor and template assets and the
+exact safetensors file listed in `GS1_ANALYSIS.md`. No Hub code is executed.
+For a reproducible snapshot use `huggingface_hub.snapshot_download` with
+the repository and SHA in `GS1_ANALYSIS.md` and `allow_patterns` restricted
+to `*.json`, `*.jinja`, `*.safetensors`, `LICENSE`.
+
+```bash
+# Terminal 1; new private key for this session, shared only with the client
+export REFLEX_LIVE_KEY="$(openssl rand -hex 32)"
+export HF_HUB_OFFLINE=1 OMP_NUM_THREADS=2
+.runs/v26/native/bin/python -m experiments.native_modality_v26.local \
+  .runs/v26/gs1-08 --out ".runs/v26/load-$(date +%s).jsonl" --port 18271 --seconds 600
+# Terminal 2, same key, after LOCAL-READY
+./reflex-live --v26 --fresh --model-port 18271
+```
+
+This runs only the numerical controller. General discussion needs Qwen's
+separate socket. It is not a GPU substitute for the latency comparison.

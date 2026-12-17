@@ -1,0 +1,87 @@
+# V26 · engineering checkpoint, not a final model comparison
+
+The real GS1-0.8B head twice selected a guest worker from observations, with
+no intervening user input. This is a narrow positive finding. In the next
+request it kept writing the correct value to a draft and failed to finish.
+The guest did not save it. A correct intermediate decision is not a
+completed objective.
+
+The [protocol](RESEARCH_PLAN.md) was published at `2484cdf`, the independent
+panel at `34dbbf5`, and the A/B code at `a6ffd1b`. The panel was authored
+independently but visible to the integrator. Model scores never receive the
+answer key. Data are synthetic. Human acceptance is outside this report.
+
+## What ran
+
+* **A.** Disabled 0/24 on individual blank guest disks with cold boots.
+  The Qwen 16/24 gate is unmeasured, not failed. The scorer compares
+  structured effects. It cannot certify free prose or that a clarification
+  was useful. The limited display vocabulary does not cover every authored
+  answer, in particular named refusals. Do not repair responses in grading.
+* **B.** On the simulated trajectories disabled did nothing, getting 4/32
+  and missing 35 effects. Always first (explicit wait) got 2/32, missing 29
+  and adding 38. Random valid decisions got 2/32, missing 30 and adding 74.
+  None solved both members of a pair. This panel has arrivals and timers;
+  other conditions are initial state, not independent transition types.
+  See the separate real guest pilot in [GS1 analysis](GS1_ANALYSIS.md).
+* **C.** Real guest R16 quanta. Release times, capacity, preferences and
+  deadlines are simulated. Four runs per policy, eight jobs per run. All
+  completed, throughput 32/112 jobs per slot. Four policies made zero
+  inference calls. There were no voluntary idle quanta or calls made in
+  the blackout slots. This does not measure OS energy or hardware wakeups.
+* **D.** A constant matching one example failed verification. A hand-authored
+  offset graph ran 7/7 disconnected probes, a second offset change ran 6/6,
+  both survived cold boot and preserved an unrelated cell. Constant replay
+  got 0/7 and 0/6. This is not neural acquisition or a comparison with
+  general program synthesis. Neural break-even remains unmeasured.
+
+| Guest scheduler | Interactive p50 / p95 slots | Deadline misses / 32 | Max consecutive unserved slots |
+|---|---:|---:|---:|
+| FIFO | 6 / 8 | 16 | 6 |
+| Interactive priority | 1 / 2 | 2 | 3 |
+| Earliest deadline | 1 / 3 | 0 | 3 |
+| Preference and aging | 2 / 3 | 0 | 3 |
+
+The hand-adaptive policy reacts to preference reversal but does not beat
+earliest deadline here. This is a strong baseline, not a neural result.
+
+## Engineering and product
+
+Real QEMU checks: two workers with independent state, numerical mutations,
+fault confinement, ordered edits, duplicate ticket rejection after a lost
+reply, intentional repeat, cold restore, previous generation and rollback.
+Direct and firmware media were built. The retained suite passed 129 fixture,
+57 protection and 30 context checks plus 60 recovered-media commits.
+The historical timeout remains [open](STORAGE_RELIABILITY.md).
+
+Mac conversation, preview, confirmation retry, pointing controls, interrupt,
+disconnection, saved calculation, undo and reconnect were exercised using
+scripted scores and a real guest. The 32.8-second Boat recording has ten
+checkpoints and a cold guest restart. No private acceptance or unconstrained
+model conversation is implied. The first take stopped at an inspector wait
+that violated CSP; the second uses a locator, not weaker security.
+
+## Research questions
+
+1. **New neural decisions:** whether to grant a quantum and which worker to
+   advance; allocation, destination and write-value selection in a draft.
+2. **Direct state:** yes for volatile execution and speculative memory; no
+   completed direct save in the original neural pilot.
+3. **Without new human input:** yes on the paired real timer deliveries.
+   The objective and event source were supplied.
+4. **Unexpected change:** not established by a scripted preference reversal.
+5. **Effective resource management:** not established by isolated grants.
+6. **GS1 versus Qwen:** no validated latency, accuracy or efficiency win.
+7. **Deliberation split:** implemented as separate channels and optional
+   handoff; no measured advantage yet.
+8. **Acquisition:** checked installation and disconnected execution work;
+   autonomous generalization by a model is not yet demonstrated.
+9. **Manual semantics:** developers define primitives, compatible operands,
+   source spans, scopes, expression traversal, clocks, safe defaults,
+   permission and replay policies, and task generators and judges. See
+   [control boundary](NEURAL_CONTROL_UNIT.md). A legal menu leaks information
+   even when explicitly visible state is masked.
+10. **Closer?** Yes in the narrow sense of a real neural dispatch path and
+    direct guest operands. No evidence yet that the system can replace
+    a general scheduler, reason reliably about persistence or acquire
+    arbitrary applications on its own.

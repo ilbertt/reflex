@@ -1,0 +1,25 @@
+{
+  "source": "a6ffd1b3f44bb7bd8002569e858555cff8c7fa73",
+  "panel": "127735977bcc6ecc91e1533a3fa3d224f0669e09e01f5454566249cc5fce2b24",
+  "A": {"execution":"guest", "disabled":{"cases":24, "passed":0, "calls":0}},
+  "B": {
+    "execution":"simulation", "cases":32,
+    "disabled":{"passed":4,"pairs":0,"missed":35,"extra":0,"calls":0},
+    "first":{"passed":2,"pairs":0,"missed":29,"extra":38,"calls":0},
+    "random":{"passed":2,"pairs":0,"missed":30,"extra":74,"calls":0}
+  },
+  "C": {
+    "execution":"two guest VM contexts", "time":"synthetic slots",
+    "policy_runs":4, "jobs_per_policy":32, "interactive_per_policy":16,
+    "fifo":{"p50":6,"p95":8,"missed":16,"unfinished":0,"max_wait":6,"elapsed_s":3.604328353000028},
+    "priority":{"p50":1,"p95":2,"missed":2,"unfinished":0,"max_wait":3,"elapsed_s":3.384958668999957},
+    "edf":{"p50":1,"p95":3,"missed":0,"unfinished":0,"max_wait":3,"elapsed_s":2.9546133630000213},
+    "adaptive":{"p50":2,"p95":3,"missed":0,"unfinished":0,"max_wait":3,"elapsed_s":3.7268747010000425}
+  },
+  "D": {
+    "authority":"human graph fixture", "execution":"guest", "model_constructed":false,
+    "false_candidate_rejected":true, "calls_after_installation":0,
+    "before":{"correct":7,"total":7,"constant_replay":0,"cold_equal":true,"sentinel":true},
+    "after":{"correct":6,"total":6,"constant_replay":0,"cold_equal":true,"sentinel":true}
+  }
+}

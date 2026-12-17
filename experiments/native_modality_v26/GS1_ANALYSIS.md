@@ -41,3 +41,29 @@ The upstream project pins torch 2.9.1 and Transformers 5.3.0; check compatibilit
 with the reference scorer before sharing a process. Published short-question
 timings do not include our transport, admission or observation. No Reflex
 performance measurement is implied by this audit.
+
+## Exploratory Mac CPU · 17 December 2026
+
+Native reference, FP32, two PyTorch threads, M3 Pro. Neither CUDA nor
+emulation of GPU performance. Pinned file `model.safetensors` is 3317936704
+bytes (`50f012dbbb44ace968e715a70a0af9aba4931620dfa94d89e517984ffbaca2a0`).
+Engine checkpoint identity `52baaf3922701e3d9ef922c8cce6fef86e2855910d550368767d9a6403cdb4dc`.
+Initial engine load 2.872 s excludes imports, download and external SHA check.
+Two opposed worker requests selected dispatch then 202 and dispatch then 201.
+Their four calls took 3104, 2390, 2332 and 2281 ms, not enough samples
+for a speed claim. Process maximum resident set reported 2564980736 bytes.
+
+A separate process served authenticated numerical choices over a private
+loopback tunnel to Boat. Two timer deliveries drove real R16 grants on worker
+202 (5→9→13, worker 201 unchanged). The host supplied the objective,
+subscription and two jobs; the model chose the operation and target each time.
+The next user request selected allocate and five writes of 47 before the
+90-second turn deadline. Finish probabilities after a write ranged from
+0.062 to 0.176, despite 47 already being in the draft. No commit.
+During this pilot the scorer was shared with B; wall time includes queueing.
+Do not interpret the service/round-trip difference as isolated network cost.
+
+The separate `guest.stop_probe` is exploratory: same human request on a
+fresh guest without the two preloaded workers or objective, and a binary
+completion question before subsequent operations. A different initial state
+and service load are confounds. Do not pool it with the original attempt.

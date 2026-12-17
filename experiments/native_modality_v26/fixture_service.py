@@ -7,10 +7,14 @@ from .service import TalkServer
 
 
 class Fixture:
-    def __init__(self):
-        self.steps = iter(["Answer", "Ask for", "Define", "reading", "signed", "Insert", "37", "Finish",
-                           "Construct", "last", "multiplication", "record field", "reading", "integer literal",
-                           "3", "Triple", "Set its trigger", "10:", "on append", "Finish"])
+    def __init__(self, extended=False):
+        steps = ["Answer", "Ask for", "Define", "reading", "signed", "Insert", "37", "Finish"]
+        if extended:
+            steps.extend(["Subscribe", "free position 1", "resource", "Finish",
+                          "Notify", "2", "Notify", "0"])
+        self.steps = iter(steps + ["Construct", "last", "multiplication", "record field",
+                                 "reading", "integer literal", "3", "Triple", "Set its trigger",
+                                 "10:", "on append", "Finish"])
 
     def choose(self, messages, choices, cancelled):
         if "interruption check" in messages[1]["content"]:

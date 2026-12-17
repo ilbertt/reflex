@@ -53,3 +53,14 @@ Stopped a pending call, disconnected, appended −19 to see −57, undid to
 Checked desktop and narrow layouts in light and dark. No personal data.
 The first launch lost the executable bit during editing; restored it before
 running. Cold guest read-back, not a model utterance, is the save witness.
+
+The A/B harness and Mac session were published at `a6ffd1b`. Disabled A
+used real guest disks. B controls were simulated. See `results/controls.json`
+for C (guest quanta, synthetic time) and D (human fixtures). Initial film
+failed on a CSP-incompatible wait and string-path cleanup. Retry passed
+without changing CSP. All development artifacts transferred and digested.
+The v26 verifier passed against assembled development artifacts, which is
+not the independent replay. Optional local two-thread GS1 ran natively.
+Two opposed microprobes succeeded, then a different server instance handled
+actual guest worker grants. The subsequent direct memory attempt reached
+its deadline. Retain `live-failed.json`. No GPU was provisioned.

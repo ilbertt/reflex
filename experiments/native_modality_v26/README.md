@@ -1,0 +1,71 @@
+# Reflex 26 · The Neural Control Unit
+
+**What decides the next meaningful state change?** A scorer can choose an
+operation, its arguments and its target again after each observation. The
+guest can reject it, stage it, or execute it exactly. A saved calculation
+continues after the model goes away. Those are separable claims.
+
+* [Start the Mac client](QUICKSTART.md) · `./reflex-live --v26 --fresh`.
+  This defaults to offline. No implicit GPU lease. Use the documented
+  authenticated provider or the visibly scripted walkthrough.
+* [Results and limitations](REPORT.md) · [Preregistration](RESEARCH_PLAN.md)
+  · [independent synthetic panel](panel/README.md).
+* [Architecture](ARCHITECTURE.md) · [execution cycle](NEURAL_CONTROL_UNIT.md)
+  · [actuator matrix](ACTUATORS.md) · [storage evidence](STORAGE_RELIABILITY.md)
+  · [acquisition protocol](BEHAVIOR_MATERIALIZATION.md).
+* [GS1](GS1_ANALYSIS.md) · [Doppio](DOPPIO_ANALYSIS.md) · [decisions](DECISIONS.md)
+  · [delegation](DELEGATION.md) · [continuation log](PROGRESS.md).
+
+## Reproduce on Boat
+
+Use the Linux dependencies and ROM links in the v25 `boat.sh`, including
+the v19 CPU environment (`TORCH_PYTHON`) and `QEMU_ROM`. Use a new public
+clone, no Git credentials and a fresh absolute scratch path. Avoid a shallow
+partial checkout of the experiment itself. Have at least 40 GB scratch
+available. Use a time-limited included sandbox only.
+
+```bash
+export GIT_MASTER=1
+bash experiments/native_modality_v26/reproduce.sh /tmp/check26
+```
+
+Default mode rebuilds both media from digest-pinned public inputs, checks
+the generated manifest, runs the legacy suite and repeats the non-neural
+experiments. It regenerates **no** pretrained model outputs. Optional
+`FILM_PYTHON` points to a Python with Playwright 1.51.0 and its FFmpeg
+installed, with Chrome at `/usr/bin/google-chrome`. The recorder uses
+scripted choices, an emulated guest and a real service disconnect. It
+starts at a running blank machine and cold-boots the same disk.
+
+`REFLEX_V26_RESTORE_ONLY=1` skips the predecessor rebuild and legacy suite.
+Set `REFLEX_V26_CACHE` to the directory containing the boot delta before
+publication. The boot identities are in `results/images.json`. `results/SHA256SUMS`
+records archived artifacts; a recorded digest alone is not public availability.
+
+## Evaluation
+
+Run from the root. Give each arm a new directory. No raw disks in Git.
+
+```bash
+p=experiments.native_modality_v26
+elf=.runs/v26/reflex-v26.elf
+python3 -m "$p.panel.check"
+python3 -m "$p.evaluate" B /tmp/b0 --arm disabled
+python3 -m "$p.evaluate" B /tmp/b0 --score
+python3 -m "$p.resources" /tmp/fifo --image "$elf" --arm fifo
+python3 -m "$p.guest.materialize_check" "$elf" /tmp/d-check
+```
+
+For fresh inference provide an authorized service as in the quick start.
+```bash
+python3 -m "$p.evaluate" A /tmp/qwen-a --arm qwen --port 8263 --image "$elf"
+python3 -m "$p.evaluate" B /tmp/gs-b --arm gs1 --port 8261
+python3 -m "$p.materialize" /tmp/qwen-d --image "$elf" --port 8263
+```
+
+B variants are `order`, `handles`,
+`mask`, `shuffle`. For `hybrid`, `--second` is a Qwen **score** port;
+for `objective`, it is a separate **discussion** port. `resources` uses
+`--reason-port` for the optional second scorer. `materialize` runs separate
+autonomous and requested trials. Apply
+the protocol before scoring; do not combine exploration and primary arms.
