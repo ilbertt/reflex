@@ -53,6 +53,7 @@ earliest deadline here. This is a strong baseline, not a neural result.
 | Original | 10/32 | 2/16 | 12 | 48 | 157 |
 | State masked | 8/32 | 1/16 | 27 | 15 | 78 |
 | Objective shuffled | 0/32 | 0/16 | 27 | 47 | 109 |
+| Handles relabeled | 11/32 | 3/16 | 5 | 44 | 162 |
 
 Original-only versus masked-only: 7 vs 5. Original-only versus
 objective-shuffled-only: 10 vs 0. Both-correct original pairs: B04
@@ -62,6 +63,8 @@ hide legality or available worker handles, and it also removes result
 operands from the candidate pool. Objective shuffling crosses tasks;
 it is not equivalent to changing only the user's preferred worker.
 No inference about out-of-panel superiority follows.
+The relabeling run retained the original ten hits and gained B14b. This
+one mapping does not establish invariance to other mappings.
 
 Many unnecessary actions were repeated notifications and waits after
 successful dispatch. The simulator allows up to three effects per event;
@@ -87,6 +90,12 @@ scripted scores and a real guest. The 32.8-second Boat recording has ten
 checkpoints and a cold guest restart. No private acceptance or unconstrained
 model conversation is implied. The first take stopped at an inspector wait
 that violated CSP; the second uses a locator, not weaker security.
+
+The [actual local GS1 launcher attempt](results/mac-request.json) had no
+fixture or supplied schema. “Remember the reading 12.” produced one equality
+and seven multiplications before the 90-second deadline, with 32 completed
+decisions and zero committed changes. The UI reported a limit, not a save.
+The optional discussion model was not connected.
 
 ## Research questions
 

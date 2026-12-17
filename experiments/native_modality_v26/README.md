@@ -9,7 +9,7 @@ continues after the model goes away. Those are separable claims.
   This defaults to offline. No implicit GPU lease. Use the documented
   authenticated provider or the visibly scripted walkthrough.
 * [Results and limitations](REPORT.md) · [Preregistration](RESEARCH_PLAN.md)
-  · [independent synthetic panel](panel/README.md).
+  · [independent synthetic panel](panel/README.md) · [authority audit](AUTHORITY.md).
 * [Architecture](ARCHITECTURE.md) · [execution cycle](NEURAL_CONTROL_UNIT.md)
   · [actuator matrix](ACTUATORS.md) · [storage evidence](STORAGE_RELIABILITY.md)
   · [acquisition protocol](BEHAVIOR_MATERIALIZATION.md).

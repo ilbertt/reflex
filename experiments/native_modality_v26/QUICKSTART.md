@@ -87,6 +87,18 @@ add −19 manually, see −57 and undo to 111. Reconnect or shut down.
 
 ## Local GS1-0.8B on a Mac
 
+On the prepared Mac the shortest path is:
+
+```bash
+./reflex-live --v26 --local --fresh
+```
+
+The local model uses two CPU threads and a private ephemeral loopback port;
+there is no remote account, GPU or model download. Shut down the workspace
+to release model memory. Select **Disconnect** to test installed behavior
+without further decisions; in-process weights remain loaded until shutdown.
+This is a numerical research controller, not an ordinary conversational model.
+
 This checkout's verified local development environment is under `.runs/v26`
 (ignored). Install the pinned GS1 project in a private Python 3.11 environment
 or point `PYTHONPATH` at the pinned upstream tree. The local snapshot must
@@ -95,6 +107,8 @@ exact safetensors file listed in `GS1_ANALYSIS.md`. No Hub code is executed.
 For a reproducible snapshot use `huggingface_hub.snapshot_download` with
 the repository and SHA in `GS1_ANALYSIS.md` and `allow_patterns` restricted
 to `*.json`, `*.jinja`, `*.safetensors`, `LICENSE`.
+
+For a separate process with a ten-minute lease instead:
 
 ```bash
 # Terminal 1; new private key for this session, shared only with the client

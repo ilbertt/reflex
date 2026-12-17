@@ -6,6 +6,17 @@ if [[ ${1:-} == --v26 ]]; then
   if [[ ${1:-} == setup ]]; then
     exec "${REFLEX_PYTHON:-python3}" -m experiments.native_modality_v26.guest.assets restore .runs/v26
   fi
+  for option in "$@"; do
+    if [[ $option == --local ]]; then
+      py=.runs/v26/native/bin/python
+      if [[ ! -x "$py" ]]; then
+        echo "Local GS1 isn't installed. See experiments/native_modality_v26/QUICKSTART.md." >&2
+        exit 1
+      fi
+      export OMP_NUM_THREADS=2 OPENBLAS_NUM_THREADS=1 TOKENIZERS_PARALLELISM=false HF_HUB_OFFLINE=1
+      exec "$py" -m experiments.native_modality_v26.app "$@"
+    fi
+  done
   exec "${REFLEX_PYTHON:-python3}" -m experiments.native_modality_v26.app "$@"
 fi
 if [[ ${1:-} == --v24 ]]; then

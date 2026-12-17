@@ -74,3 +74,12 @@ Initial idle-close regression fixture was malformed and the old server
 correctly rejected it. Corrected the messages and verified two consecutive
 API replies. Added session-only temporary worker consent, idle recovery,
 late-worker refusal and stale-objective tests. Preserve the A/B code pin.
+
+Verified `9daa42e` on main. The idle retry now has a real socket regression
+test. During a film repeat, navigation broke a pending HTTP reply; attempting
+a second error response on the same dead stream caused a traceback. Closed
+that stream instead and repeated the film. The interactive worker approval
+checks passed. Score receipts regraded without weights. Mac launcher
+initially missed `--local` after other options and selected system Python;
+fixed argument scanning and verified the explicit local entry point against
+a new QEMU disk. `results/mac-request.json` preserves the failed request.

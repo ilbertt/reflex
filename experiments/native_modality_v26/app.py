@@ -8,12 +8,14 @@ import shutil
 import threading
 import wave
 import webbrowser
+from contextlib import ExitStack
 from http.server import ThreadingHTTPServer
 from pathlib import Path
 
 from ..native_modality_v25 import vault
 from ..native_modality_v25.app import Handler as PersonalHandler, Voice
 from .guest.assets import ELF, META
+from .local import load as load_local
 from .service import Scorer, Conversation
 from .session import Session
 from .wire import Machine
@@ -87,6 +89,7 @@ def main():
     parser.add_argument("--fixture", action="store_true", help="Label an external scripted test service")
     parser.add_argument("--voice-model", type=Path)
     mode = parser.add_mutually_exclusive_group()
+    mode.add_argument("--local", action="store_true", help="Load the pinned CPU GS1-0.8B model, no network")
     mode.add_argument("--model-port", type=int, help="Local numerical service port")
     mode.add_argument("--offline", action="store_true")
     parser.add_argument("--reason-port", type=int, help="Optional separate Qwen numerical port")
@@ -106,7 +109,21 @@ def main():
     reasoning = Scorer(args.reason_port) if args.reason_port else None
     vault.HOME = Path.home()/".reflex-v26"
     workspace = "fresh-"+secrets.token_hex(4) if args.fresh else args.workspace
-    with vault.workspace(workspace) as disk, Machine(args.image, disk) as guest:
+    with ExitStack() as stack:
+        disk = stack.enter_context(vault.workspace(workspace))
+        if args.local:
+            from ..native_modality_v24.service import Server
+            directory = ROOT.parents[1]/".runs/v26/gs1-08"
+            if not (directory/"model.safetensors").is_file():
+                parser.error("Restore the pinned 0.8B model as described in QUICKSTART.md.")
+            os.environ["REFLEX_LIVE_KEY"] = secrets.token_hex(32)
+            provider, _ = load_local(directory)
+            stack.callback(provider.close)
+            scorer = stack.enter_context(Server(provider, 0))
+            threading.Thread(target=scorer.serve_forever, daemon=True).start()
+            stack.callback(scorer.shutdown)
+            primary = Scorer(scorer.server_address[1])
+        guest = stack.enter_context(Machine(args.image, disk))
         session = Session(guest, primary, conversation, reasoning)
         with ThreadingHTTPServer(("127.0.0.1", args.port), Handler) as server:
             server.session = session

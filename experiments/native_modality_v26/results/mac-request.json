@@ -1,0 +1,25 @@
+{
+  "scope": "exploratory synthetic Mac entry point, not A",
+  "request": "Remember the reading 12.",
+  "model": "bigai/GS1-0.8B",
+  "precision": "fp32",
+  "device": "cpu",
+  "execution": "QEMU guest",
+  "completed_decisions": 32,
+  "guest_actions_and_values": [
+    [[31,13,12,12],1],
+    [[31,9,12,12],144],
+    [[31,9,12,144],1728],
+    [[31,9,12,12],144],
+    [[31,9,12,144],1728],
+    [[31,9,12,144],1728],
+    [[31,9,12,12],144],
+    [[31,9,12,12],144]
+  ],
+  "deadline_seconds": 90,
+  "outcome": "EndOfBudget",
+  "revision_before": 0,
+  "revision_after": 0,
+  "reported_saved": false,
+  "success": false
+}
