@@ -22,3 +22,16 @@ whether a chat transcript looks useful. Never inspect reserved user data.
    Qualify both before paid evaluation; no infrastructure reserved between
    experiments. Larger checkpoints are exploratory, never replacements for
    a poor predeclared result.
+
+## 2026-12-17 · additional CPU evidence
+
+No fresh GPU authorization received. The A primary remains Qwen. Run an
+**exploratory** GS1-0.8B FP32 version on the Mac coupled to Boat guest disks
+using `blank_slice`, the same `evaluate.blank`, exact menus, wall limits and
+case order. A turn that exceeds the wall budget fails. End each bounded
+lease between cases and resume without revisiting any recorded outcome.
+Do not compare this as an accuracy-only test: a many-field row requires
+multiple serialized calls and may hit the deadline even on a correct path.
+CPU-only GS1 C and D are supplemental; the requested Qwen and hybrid
+comparisons remain independent requirements. Timing includes the private
+tunnel. No training or fallback graphs.
