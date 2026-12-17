@@ -52,7 +52,8 @@ def render(display):
         return "Record " + str(-display["id"]) + ": " + " · ".join(values)
     if "saved" in display:
         item = display["saved"]
-        return f"{item['count']} records and {len(item['functions'])} calculations in this workspace."
+        return (f"Records: {item['count']}. Saved values: {len(item['memory'])}. "
+                f"Calculations: {len(item['functions'])}. Ongoing requests: {len(item['standing'])}.")
     if "time" in display:
         return display["time"]
     value = display["value"]

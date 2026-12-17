@@ -91,3 +91,30 @@ prior. Same three objectives, order, model, 90-second turn limit, simulator
 consent and verification as the explicit editor, with one attempt per task.
 Keep all failures. A positive result is scoped, exploratory, and cannot
 replace D or establish that a neural policy chose to materialize.
+
+`435f761` produced **2/3** working explicitly requested graphs. The
+offset candidate added input to itself; refused. The model chose the
+input field and absolute value for magnitude, and the same field twice
+and multiplication for square. It selected an arrival trigger in each.
+Both returned **7/7** after disconnect and cold boot, versus 1/7 copying
+the last answer each time. The unaffected cell survived. Construction
+including verification took 22.255 s / 7 decisions and 25.876 s / 8.
+Throughput was 5.20 and 8.89 appends/s, with initial restarts of 802
+and 643 ms. The two requested modifications failed: negation instead
+of negative magnitude, and an unchanged square instead of twice the
+square. Both were rejected. These are exploratory results, not 2/3
+autonomous acquisitions. The model did not choose to enter the editor.
+
+### Additional verification and reuse cost · fixed after linked results
+
+For the two successes only, replay the exact recorded opcodes on a clean
+guest, require the same graph as the archived candidate, then verify on
+**additional** inputs −31, 23, −2, 7, −199, 99, −46340. No scorer is
+called on this path. Separately evaluate all seven once per goal with
+fresh GS1 decisions using `Cycle.compute`: the human requests one
+arithmetic operation each time, not which operation or operands to use.
+No general planning or stopping required. Both paths include row insertion.
+Measure construction / mean per-input savings, rounded up, only when all
+seven repeated results are correct and savings are positive. Report this
+conditional estimate separately, not as the break-even for autonomous D.
+No further graph searches or repairs.

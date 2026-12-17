@@ -60,6 +60,10 @@ python3 -m "$p.evidence" /tmp/evidence
 python3 -m "$p.paired" /tmp/evidence
 python3 -m "$p.bench_report" /tmp/evidence/boat-benchmark.jsonl
 python3 -m "$p.trace_replay" /tmp/evidence/boat-D.tgz "$elf" /tmp/literal-replay
+python3 -m "$p.reuse" "$elf" /tmp/evidence /tmp/reuse-offline
+python3 -m "$p.guest.guided_replay" "$elf" /tmp/evidence /tmp/guided-replay
+# Optional, with the film environment on Boat:
+"$FILM_PYTHON" -m "$p.client.readback" "$elf" /tmp/guided-replay/guided.raw /tmp/cold-views
 ```
 
 For fresh inference provide an authorized service as in the quick start.
@@ -84,6 +88,9 @@ scripts only the operator, including consent to unsuccessful proposals.
 ```bash
 export OMP_NUM_THREADS=2 OPENBLAS_NUM_THREADS=1 TOKENIZERS_PARALLELISM=false HF_HUB_OFFLINE=1
 bash experiments/native_modality_v26/boat_cpu.sh /tmp/supplement editor
+bash experiments/native_modality_v26/boat_cpu.sh /tmp/supplement linked
+# Start with the verified boat-linked.tgz in /tmp/evidence:
+bash experiments/native_modality_v26/boat_cpu.sh /tmp/evidence reuse
 timeout -k 15 4200 /tmp/native/bin/python -m "$p.benchmark" /tmp/boat-benchmark.jsonl --boat-cpu /tmp/gs
 timeout -k 15 900 /tmp/native/bin/python -m "$p.client.native_record" /tmp/reflex-v26.elf /tmp/gs /tmp/guided
 ```

@@ -100,7 +100,8 @@ function renderWorkspace(work, idle) {
     });
     const cells = work.memory.map(({value}) => node("p", `Memory: ${value}`));
     const info = work.count ? `${work.count} record${work.count === 1 ? "" : "s"}${work.count > 6 ? " · latest six" : ""}` :
-      work.columns.length ? "No records yet." : "Nothing saved yet.";
+      work.columns.length || work.memory.length || work.functions.length || work.standing.length || work.title
+        ? "No records yet." : "Nothing saved yet.";
     find("saved").replaceChildren(node("p", info), ...rows, ...cells);
     const functions = work.functions.map(fn => {
       const box = node("div", "", "result");

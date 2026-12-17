@@ -57,6 +57,8 @@ class SessionTests(unittest.TestCase):
             self.assertEqual("cobalt" in request.evidence(), selected == 1)
         self.assertEqual(render({"id":-1,"record":["",0]}),"Record 1: (empty) · 0")
         self.assertEqual(render({"name":"A","value":None}),"A: no result yet")
+        overview = {"count":0, "memory":[{"id":301,"value":37}], "functions":[], "standing":[]}
+        self.assertIn("Saved values: 1.",render({"saved":overview}))
 
     def test_bad_readback_cannot_reopen_or_repeat_commit(self):
         requests = []

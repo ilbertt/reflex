@@ -8,6 +8,11 @@ request it kept writing the correct value to a draft and failed to finish.
 The guest did not save it. A correct intermediate decision is not a
 completed objective.
 
+The strongest positive result was in a later, **explicitly requested**
+editor: GS1 chose two executable numerical graphs that continued to work
+on new inputs with no scorer. It did not establish the ability to discover
+when to acquire a capability, or reliably modify it.
+
 The [protocol](RESEARCH_PLAN.md) was published at `2484cdf`, the independent
 panel at `34dbbf5`, and the A/B code at `a6ffd1b`. The panel was authored
 independently but visible to the integrator. Model scores never receive the
@@ -40,7 +45,10 @@ answer key. Data are synthetic. Human acceptance is outside this report.
   offset graph ran 7/7 disconnected probes, a second offset change ran 6/6,
   both survived cold boot and preserved an unrelated cell. Constant replay
   got 0/7 and 0/6. This is not neural acquisition or a comparison with
-  general program synthesis. Neural break-even remains unmeasured.
+  general program synthesis. In separate explicit editors the original
+  grammar yielded 0/3 and the linked operand grammar 2/3 (magnitude and
+  square), both 7/7 disconnected. Both attempted changes were rejected.
+  Autonomous neural break-even remains unmeasured.
 
 | Guest scheduler | Interactive p50 / p95 slots | Deadline misses / 32 | Longest service gap (slots) |
 |---|---:|---:|---:|
@@ -143,6 +151,20 @@ and seven multiplications before the 90-second deadline, with 32 completed
 decisions and zero committed changes. The UI reported a limit, not a save.
 The optional discussion model was not connected.
 
+**Watch both films, not just the successful one.** `demo.mp4` scripts the
+scores. `guided.mp4` runs live GS1 on Boat at `d309891` for 176.04 seconds,
+with five scripted human messages, a one-change review limit, and automatic
+approval of every proposal. It failed the user task. The guest received
+allocation `26,301`, then `27,301,37`: one integer cell instead of a field
+and row. No subscription was made. Neither capacity change produced a wake.
+After a timeout the model installed a constant zero named “trigger” with
+manual invocation, not the requested Triple. No compatible column existed
+for an offline append. The exact wrong state survived restart. A separate
+no-model replay confirmed all three revisions and invoked the constant.
+The early UI incorrectly said “Nothing saved yet” beside the saved value;
+the corrected cold client displays “No records yet” and “Memory: 37”.
+Keep the original film as evidence of this error.
+
 ## Reproduction scope
 
 An anonymous Boat clone at `9b26842cf69e74f08212fe55d652112e385da4d9`
@@ -160,8 +182,8 @@ archived separately and excluded from complete policy comparisons.
 
 1. **New neural decisions:** selecting a quantum grant and routing it to
    the named worker; allocation, destination and write-value selection in a draft.
-2. **Direct state:** yes for volatile execution and speculative memory; no
-   completed direct save in the original neural pilot.
+2. **Direct state:** yes. The guided controller saved 37 to a cell without
+   constructing a program. That was the wrong representation for a record.
 3. **Without new human input:** yes on the paired real timer deliveries.
    The objective and event source were supplied.
 4. **Unexpected change:** responded to preference reversals in both paired
@@ -171,8 +193,9 @@ archived separately and excluded from complete policy comparisons.
 6. **GS1 versus Qwen:** no validated latency, accuracy or efficiency win.
 7. **Deliberation split:** implemented as separate channels and optional
    handoff; no measured advantage yet.
-8. **Acquisition:** checked installation and disconnected execution work;
-   autonomous generalization by a model is not yet demonstrated.
+8. **Acquisition:** two requested model-authored graphs generalized on the
+   measured inputs, but no successful transition from repeated incremental
+   work to autonomous installation occurred.
 9. **Manual semantics:** developers define primitives, compatible operands,
    source spans, scopes, expression traversal, clocks, safe defaults,
    permission and replay policies, and task generators and judges. See

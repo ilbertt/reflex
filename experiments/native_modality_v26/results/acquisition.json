@@ -13,5 +13,15 @@
   "explicit_requests_delivered": 0,
   "installations": 0,
   "neural_break_even": null,
-  "calls_avoided": null
+  "calls_avoided": null,
+  "separate_explicit_probes": [
+    {"archive":"boat-editor.tgz","code":"d309891bd70c795cde06f3bce3e24d455da414ec",
+     "new_passed":0,"new_attempted":3,"change_attempted":0},
+    {"archive":"boat-linked.tgz","code":"435f7618dbc57e3f48366acb98f9425e8a064e0a",
+     "new_passed":2,"new_attempted":3,"change_attempted":2,"change_passed":0,
+     "disconnected":[
+       {"task":"magnitude","calls":7,"construction_ms":22254.772,"matches":7,"total":7,"calls_after":0},
+       {"task":"square","calls":8,"construction_ms":25875.864,"matches":7,"total":7,"calls_after":0}
+     ]}
+  ]
 }
