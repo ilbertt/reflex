@@ -2,8 +2,9 @@
 from dataclasses import dataclass
 
 from .controller import Cycle, OPERATORS, Outcome
-from .transaction import Superseded
-from .wire import Worker
+from ..native_modality_v25.wire import Refused
+from .transaction import Superseded, Uncertain
+from .wire import ProtocolError, Worker
 
 
 @dataclass(frozen=True)
@@ -61,8 +62,13 @@ class Interactive(Cycle):
             if candidate.op in (33,35) and not capacity:
                 raise Superseded
             row = [candidate.op, rev, 0, candidate.handle, *candidate.args]
-            reply = self.machine.immediate(row)
-            worker = Worker.parse(candidate.handle, reply)
+            try:
+                reply = self.machine.immediate(row)
+                worker = Worker.parse(candidate.handle, reply)
+            except Refused:
+                raise
+            except (OSError, ProtocolError, ValueError) as error:
+                raise Uncertain from error
             self.policy.trace.append({"kind":"guest", "action":row, "worker":worker.handle,
                                       "status":worker.phase, "value":worker.value, "elapsed_ms":self.machine.elapsed[-1]})
             return worker

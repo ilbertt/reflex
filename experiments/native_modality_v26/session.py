@@ -8,7 +8,7 @@ from .controller import compact
 from .interactive import Interactive
 from .decision import Decision, EndOfBudget
 from .events import Event, Inbox, NAMES, NOTIFY, Wake, react
-from .transaction import Superseded, Ticket, Uncertain
+from .transaction import Draft, Superseded, Ticket, Uncertain
 from .wire import ProtocolError
 
 
@@ -142,7 +142,8 @@ class Session:
         self.pending = []
         self.trace.append({"kind": "rejected", "category": type(error).__name__})
         if isinstance(error, Uncertain):
-            self.error = "I lost the save receipt. Reopen this workspace and check the records before trying again."
+            self.connected = False
+            self.error = "I couldn’t verify the last machine action. Shut down and reopen this workspace before trying again. Temporary jobs won’t survive."
             self.status = "uncertain"
         elif isinstance(error, (ConnectionError, OSError, TimeoutError)):
             self.connected = False
@@ -266,6 +267,35 @@ class Session:
         if count:
             self.trace.append({"kind": "wake", "event": kind.name, "value": value})
 
+    def append(self, data):
+        ticket = Ticket(data["base"],data["id"])
+        if type(ticket.identity) is not int or not 0 < ticket.identity < 2**31:
+            raise ValueError("Invalid request")
+        words = [24, *row_words(self.view, data["values"])]
+        if ticket.matches(self.view):
+            if not self.view["rows"] or row_words(self.view,self.view["rows"][-1]) != words[1:]:
+                raise Superseded
+            return
+        if ticket.base != self.view["revision"]:
+            raise Superseded
+        before = self.view
+        draft = Draft(self.machine, ticket, threading.Event())
+        try:
+            draft.stage(words)
+            self.view = draft.commit()
+        except Refused:
+            draft.abort()
+            raise
+        except (OSError,ValueError,ProtocolError,Uncertain) as exc:
+            self.failure(Uncertain())
+            raise Uncertain from exc
+        effects = describe_change(before,self.view)
+        ran = any(f["event"] == 1 for f in before["functions"])
+        self.trace.append({"kind":"materialized" if ran else "guest", "action":words,
+                           "effects":effects, "elapsed_ms":self.machine.elapsed[-2]})
+        self.emit(Wake.ARRIVAL,len(self.view["rows"]))
+        self.note("Saved.\n" + "\n".join(effects))
+
     def background(self):
         while not self.shutdown.wait(.25):
             with self.guard:
@@ -355,27 +385,24 @@ class Session:
             elif op == "capacity" and type(data["value"]) is int and data["value"] in (0, 1, 2):
                 self.capacity = data["value"]
                 self.emit(Wake.RESOURCE, self.capacity)
-            elif op in ("undo", "append", "invoke"):
+            elif op == "append":
+                self.append(data)
+            elif op in ("undo", "invoke"):
                 if data["base"] != rev:
                     raise Superseded
                 if op == "undo":
                     words = [4, rev, 0]
-                elif op == "append":
-                    words = [6, rev, 0, *row_words(self.view, data["values"])]
                 else:
                     words = [7, rev, 0, data["handle"]]
                 before = self.view
                 self.view = self.machine.request(words)
                 effects = describe_change(before, self.view)
-                ran = op == "invoke" or op == "append" and any(f["event"] == 1 for f in before["functions"])
-                self.trace.append({"kind": "materialized" if ran else "guest",
+                self.trace.append({"kind": "materialized" if op == "invoke" else "guest",
                                    "action": words, "effects": effects, "elapsed_ms": self.machine.elapsed[-2]})
-                if op == "append":
-                    self.emit(Wake.ARRIVAL, len(self.view["rows"]))
                 if op == "invoke":
                     fn = next(f for f in self.view["functions"] if f["id"] == data["handle"])
                     effects = [render({"name": fn["name"], "value": fn["result"]})]
-                self.note(("Undone." if op == "undo" else "Saved." if op == "append" else "Ran.") +
+                self.note(("Undone." if op == "undo" else "Ran.") +
                           "\n" + "\n".join(effects))
             else:
                 raise ValueError("Invalid operation")

@@ -8,6 +8,9 @@
   "cases_per_arm": 32,
   "events_per_arm": 44,
   "gate": 24,
+  "panel_sha256": "127735977bcc6ecc91e1533a3fa3d224f0669e09e01f5454566249cc5fce2b24",
+  "sensitivity_gate": "not established: cross-task rotation and menu-changing mask",
+  "archive_prefix": "mac-gs1-",
   "percentiles": ["p50", "p95"],
   "normal": {
     "passed":10,"pairs":2,"calls":157,"forced":13,"missed":12,"extra":48,

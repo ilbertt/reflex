@@ -6,6 +6,7 @@ import types
 import unittest
 from unittest import mock
 
+from experiments.native_modality_v26.benchmark import bench
 from experiments.native_modality_v26.gs1_provider import GS1Provider, MODELS
 
 
@@ -78,6 +79,18 @@ class GS1ProviderTest(unittest.TestCase):
 
     def tearDown(self):
         self.patch.stop()
+
+    def test_batch_counts_shared_tokens_once_and_grades_each_reply(self):
+        batches = bench(self.provider)
+        serial, joint = next(batches), next(batches)
+        self.assertEqual(len(serial["samples"]), 10)
+        self.assertEqual(len(joint["samples"]), 10)
+        for sample in joint["samples"]:
+            self.assertEqual(sample["input_tokens"], 4+3*4)
+            self.assertEqual(len(sample["answers"]), 4)
+            for answer in sample["answers"]:
+                probability = answer["confidence"]
+                self.assertAlmostEqual(answer["squared_error"], (probability-int(answer["correct"]))**2)
 
     def test_reversible_order_and_finite_log_scores(self):
         first = self.provider.choose(self.messages, ["A", "B"], self.event)

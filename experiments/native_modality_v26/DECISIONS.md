@@ -45,3 +45,14 @@ with guest and score process on the same host. Preserve the completed
 first C workload and the interruption on the second as incomplete Mac
 evidence. Run fresh C from the beginning on Boat, not as spliced timings.
 No A or D model attempt ran locally. B Mac results stand on their own.
+
+### Supplemental CPU scaling, before opening benchmark output
+
+On a separate included Boat instance run `benchmark --boat-cpu /tmp/gs`
+on the pinned 0.8B reference. Apply the registered grid and ten retained
+samples after a warmup per cell. Use the same question instruction for
+single and joint submissions. All four replies to the repeated question
+are graded; they share context and are **not** independent trials. Record
+the compiler's token count once per native submission. Report Linux process
+RSS and wall time, not accelerator usage. A 4200-second process cap may
+leave partial coverage. No adaptive prompt or benchmark selection.

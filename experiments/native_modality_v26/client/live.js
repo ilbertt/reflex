@@ -232,13 +232,14 @@ if (inspector) {
       if (!find("send").disabled && !find("send").hidden) find("composer").requestSubmit();
     }
   };
+  const identity = () => (crypto.getRandomValues(new Uint32Array(1))[0] % 2147483647)+1;
   let ticket;
   find("composer").onsubmit = async e => {
     e.preventDefault();
     const text = input.value.trim();
     if (!text || input.disabled) return;
     if (!ticket || ticket.text !== text) {
-      ticket = {id: (crypto.getRandomValues(new Uint32Array(1))[0] % 2147483647)+1,
+      ticket = {id: identity(),
         base:state.workspace.revision, text};
     }
     if (await act("message", ticket)) {
@@ -247,10 +248,19 @@ if (inspector) {
       input.oninput();
     }
   };
+  let appendTicket;
   find("insert").onsubmit = async e => {
     e.preventDefault();
     const fields = [...find("insert").querySelectorAll("input")];
-    if (await act("append", {values:fields.map(i => i.value)})) fields.forEach(i => i.value = "");
+    const values = fields.map(i => i.value);
+    if (!appendTicket || JSON.stringify(appendTicket.values) !== JSON.stringify(values)) {
+      appendTicket = {id:identity(), base:state.workspace.revision, values};
+    }
+    const request = appendTicket;
+    if (await act("append", request) && appendTicket === request) {
+      fields.forEach((field, i) => { if (field.value === values[i]) field.value = ""; });
+      appendTicket = null;
+    }
   };
 }
 update();

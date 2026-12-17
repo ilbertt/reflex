@@ -23,8 +23,10 @@ left and a right operand. The hidden oracle must not supply either.
 
 `transaction.py` binds the first mutation to the observed revision and
 original ticket. The guest sees each staged packet and returns the new
-draft. Only an explicit confirmation publishes changes in the interactive
-session. Panel auto-confirmation is a simulation, not human acceptance.
+draft. Only an explicit confirmation publishes a model proposal in the
+interactive session. The human's row form submit, undo and invoke controls
+are direct commands, not scored or subject to a second approval.
+Panel auto-confirmation is a simulation, not human acceptance.
 The session invalidates a turn before cancelling its model transport.
 Event actions recheck the full guest view and both worker records.
 At most 14 actions, 64 decisions, 96 draft packets and 90 seconds per

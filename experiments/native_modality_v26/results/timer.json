@@ -1,0 +1,16 @@
+{
+  "archive": "live-failed.json",
+  "sha256": "6d70947264cf1a17296bb9b4f8dd91d7fce7ce6127db8aa18ec8808896fa5451",
+  "scope": "timer prefix only; subsequent direct-memory request timed out",
+  "instruction": "On each timer give one execution quantum to worker 202. Leave worker 201 alone.",
+  "workers": [201,202],
+  "initial": [5,5],
+  "events": [
+    {"tick":1,"operation":33,"target":202,"values":[5,9],"phases":["ready","running"]},
+    {"tick":2,"operation":33,"target":202,"values":[5,13],"phases":["ready","done"]}
+  ],
+  "selected_probabilities": [
+    [0.9797489660893924,0.9922030336917503],
+    [0.9683109776695253,0.8989351566622058]
+  ]
+}

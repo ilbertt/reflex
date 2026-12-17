@@ -9,7 +9,7 @@ from .decision import Decision
 from .events import Event, Wake, react
 from .fixture_service import Fixture
 from .service import Scorer
-from .transaction import Superseded
+from .transaction import Draft, Superseded, Ticket, Uncertain
 from .wire import Worker
 
 
@@ -31,6 +31,29 @@ class Workers:
 
 
 class SessionTests(unittest.TestCase):
+    def test_bad_readback_cannot_reopen_or_repeat_commit(self):
+        requests = []
+
+        class BadReadback:
+            lock = threading.RLock()
+
+            def state(self):
+                return {"revision":8, "tx":42}
+
+            def request(self, words):
+                requests.append(words)
+                raise ValueError("truncated guest frame")
+
+        draft = Draft(BadReadback(),Ticket(8,42),threading.Event())
+        draft.open = True
+        draft.actions.append([24,17])
+        with self.assertRaises(Uncertain):
+            draft.commit()
+        draft.abort()
+        with self.assertRaises(Superseded):
+            draft.commit()
+        self.assertEqual(requests,[[2,8,42]])
+
     def test_idle_socket_closed_only_reissues_inference(self):
         with patch.dict(os.environ,REFLEX_LIVE_KEY=secrets.token_hex(32)):
             provider = Fixture()

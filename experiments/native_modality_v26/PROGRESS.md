@@ -96,3 +96,16 @@ ephemeral credential and verified closed ports. Use Boat-only computation
 going forward. The same pinned GS1 checkpoint, freshly loaded on Boat,
 chose worker 202 then 201 on the two opposed pilot prompts. Full Boat C,
 D, B and supplemental A are separate runs, never spliced with Mac data.
+
+At `7396947`, Boat C completed 32/32 jobs. Two missed deadlines versus
+zero for EDF. `paired.py` checked the service gaps and preference switches,
+the five Mac B archives, all three control menus/receipts and the timer
+extract on a second Boat. Corrected the storage counts from the v26 archive,
+not earlier runs. Withdrawn sensitivity claim; preserve all original scores.
+No new GPU authorization.
+
+Boat admission recheck: 13 contract tests, 44 fixture scores, the scripted
+browser sequence and cold manual row retries passed. Fault injection then
+reproduced the lost BEGIN with an unhandled connection error. After the
+change lost BEGIN and worker replies fail closed, and the same guest
+suite passed including four rejected draft mutations. See DELEGATION.md.

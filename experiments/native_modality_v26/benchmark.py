@@ -2,6 +2,7 @@
 import argparse
 import json
 import math
+import resource
 import threading
 import time
 from pathlib import Path
@@ -29,7 +30,7 @@ def bench(provider, device=None):
                     if device is not None:
                         device.synchronize()
                     start = time.perf_counter()
-                    if isinstance(provider, GS1Provider) and batch > 1:
+                    if isinstance(provider, GS1Provider):
                         replies = list(provider.choose_questions(messages, [
                             {"id": str(i), "instructions": "Select the requested value.", "choices": choices}
                             for i in range(batch)
@@ -41,15 +42,19 @@ def bench(provider, device=None):
                     elapsed = (time.perf_counter()-start)*1000
                     if step == 0:
                         continue
-                    answer = replies[0]
-                    scores = answer["scores"]
-                    confidence = 1/sum(math.exp(x-max(scores)) for x in scores)
-                    correct = choices[answer["index"]] == str(target)
-                    values.append(dict(ms=elapsed, service_ms=answer["ms"], correct=correct,
-                                       target=target, reversed=not step % 2, confidence=confidence,
-                                       squared_error=(confidence-int(correct))**2,
-                                       input_tokens=answer["prefill"]+answer["reused"],
-                                       reused=answer["reused"], scores=scores))
+                    answers = []
+                    for answer in replies:
+                        scores = answer["scores"]
+                        confidence = 1/sum(math.exp(x-max(scores)) for x in scores)
+                        correct = choices[answer["index"]] == str(target)
+                        answers.append(dict(correct=correct, confidence=confidence,
+                                            squared_error=(confidence-int(correct))**2, scores=scores))
+                    joint = isinstance(provider, GS1Provider)
+                    totals = replies[:1] if joint else replies
+                    values.append(dict(ms=elapsed, service_ms=sum(r["ms"] for r in totals),
+                                       target=target, reversed=not step % 2,
+                                       input_tokens=sum(r["prefill"]+r["reused"] for r in totals),
+                                       reused=sum(r["reused"] for r in totals), answers=answers))
                 times = [v["ms"] for v in values]
                 yield dict(candidates=size, padding=padding, batch=batch,
                            submission="joint" if isinstance(provider, GS1Provider) and batch > 1 else "serial",
@@ -62,12 +67,17 @@ def main():
     sources = parser.add_mutually_exclusive_group(required=True)
     sources.add_argument("--model", choices=["14b", *MODELS])
     sources.add_argument("--port", type=int)
+    sources.add_argument("--boat-cpu", type=Path, help="Verified GS1-0.8B snapshot on a Boat host")
     opts = parser.parse_args()
     device = None
     if opts.model:
         import torch
         device = torch.cuda
         provider, metadata = load(opts.model)
+    elif opts.boat_cpu:
+        from .local import load as load_cpu
+        provider, metadata = load_cpu(opts.boat_cpu)
+        metadata.update(device="Boat CPU", precision="fp32", threads=2)
     else:
         provider = Scorer(opts.port)
         metadata = {"remote": True}
@@ -78,6 +88,9 @@ def main():
                 print(json.dumps(trial), file=stream, flush=True)
             if device is not None:
                 print(json.dumps({"peak_bytes": device.max_memory_allocated()}), file=stream)
+            if opts.boat_cpu:
+                print(json.dumps({"linux_max_rss_kib":resource.getrusage(resource.RUSAGE_SELF).ru_maxrss}),
+                      file=stream, flush=True)
     finally:
         if isinstance(provider, GS1Provider):
             provider.close()

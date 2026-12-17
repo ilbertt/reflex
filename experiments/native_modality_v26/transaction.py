@@ -3,6 +3,7 @@ from dataclasses import dataclass
 from threading import Event
 
 from ..native_modality_v25.scope import check_scope
+from ..native_modality_v25.wire import Refused
 from .wire import Machine, ProtocolError, View
 
 
@@ -11,7 +12,7 @@ class Superseded(RuntimeError):
 
 
 class Uncertain(RuntimeError):
-    """The guest could have committed before a transport failure."""
+    """Guest may have acted. Do not send further commands on this channel."""
 
 
 @dataclass(frozen=True, slots=True)
@@ -50,7 +51,14 @@ class Draft:
                 raise ProtocolError("Invalid draft action.")
             rev, tx = self.ticket.base, self.ticket.identity
             if not self.open:
-                self.machine.request([1, rev, tx])
+                try:
+                    self.machine.request([1, rev, tx])
+                except Refused:
+                    raise
+                except (OSError, ProtocolError, ValueError) as error:
+                    # The guest may own tx even though we have no aligned
+                    # response stream on which to confirm or abort it.
+                    raise Uncertain from error
                 self.open = True
             after = self.machine.request([row[0]+256*seq, rev, tx, *row[1:]])
             if row[0] in (12, 14, 15, 19, 21, 22, 23):
@@ -72,11 +80,11 @@ class Draft:
             self.open = False
             try:
                 saved = self.machine.request([2, self.ticket.base, self.ticket.identity])
-            except (OSError, ProtocolError) as error:
-                raise Uncertain from error
-            except ValueError:
+            except Refused:
                 self.open = True
                 raise
+            except (OSError, ProtocolError, ValueError) as error:
+                raise Uncertain from error
             if not self.ticket.matches(saved) or any(
                 preview[key] != saved[key] for key in ("rows", "columns", "functions", "objectives", "cells", "title")
             ):

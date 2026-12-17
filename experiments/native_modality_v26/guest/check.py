@@ -37,7 +37,19 @@ def exercise(elf: Path, out: Path) -> None:
                      [[39, 63, *ascii_words("Triple", 16)], [15, 63, 1, 1]])
         assert s["functions"][0]["name"] == "Triple" and s["result"] == -27
         m.request([1, 4, 859])
+        preview = m.state()
+        reject(m, [38, 4, 859, 401, 1, 65, 31], 1)
+        assert m.state() == preview
+        reject(m, [25, 4, 859, -1, *ascii_words("partial", 16)], 1)
+        assert m.state() == preview
         reject(m, [24, 4, 859, *row_words(s, ["over", MAX])], 6)
+        assert m.state() == preview
+        ops = graph(64, 0, (1, 834))
+        for seq, (op, *args) in enumerate(ops):
+            m.request([op+seq*256, 4, 859, *args])
+        preview = m.state()
+        reject(m, [39+len(ops)*256, 4, 859, 64, *ascii_words("Triple",16)], 2)
+        assert m.state() == preview
         assert m.request([3, 4, 859]) == s
         s = transact(m, [insert])
         assert s["result"] == 24 and s["rows"] == [["swale", -9], ["swale", 8]]

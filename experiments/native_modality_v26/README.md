@@ -54,6 +54,8 @@ python3 -m "$p.evaluate" B /tmp/b0 --arm disabled
 python3 -m "$p.evaluate" B /tmp/b0 --score
 python3 -m "$p.resources" /tmp/fifo --image "$elf" --arm fifo
 python3 -m "$p.guest.materialize_check" "$elf" /tmp/d-check
+# Archived comparisons only, from the directory of verified evidence assets:
+python3 -m "$p.paired" /tmp/evidence
 ```
 
 For fresh inference provide an authorized service as in the quick start.

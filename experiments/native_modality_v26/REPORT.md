@@ -1,7 +1,9 @@
 # V26 · engineering checkpoint, not a final model comparison
 
-The real GS1-0.8B head twice selected a guest worker from observations, with
-no intervening user input. This is a narrow positive finding. In the next
+On two supplied timer deliveries, GS1-0.8B selected dispatch and routed
+the quantum to the explicitly requested worker 202 without further input.
+This tests instruction routing, not discovery of a scheduling policy.
+See the [guest readings and scores](results/timer.json). In the next
 request it kept writing the correct value to a draft and failed to finish.
 The guest did not save it. A correct intermediate decision is not a
 completed objective.
@@ -18,16 +20,16 @@ answer key. Data are synthetic. Human acceptance is outside this report.
   structured effects. It cannot certify free prose or that a clarification
   was useful. The limited display vocabulary does not cover every authored
   answer, in particular named refusals. Do not repair responses in grading.
-* **B.** Fresh GS1-0.8B on the Mac CPU got **10/32**, below the 24/32
+* **B.** GS1-0.8B on the Mac CPU got **10/32**, below the 24/32
   gate. On the simulated trajectories disabled did nothing, getting 4/32
-  and missing 35 effects. Always first (explicit wait) got 2/32, missing 29
-  and adding 38. Random valid decisions got 2/32, missing 30 and adding 74.
+  and missing 35 effects. Menu index zero (explicit wait) got 2/32, missing 29
+  and adding 38. Uniform menu sampling (seed 2601) got 2/32, missing 30 and adding 74.
   None solved both members of a pair. This panel has arrivals and timers;
   other conditions are initial state, not independent transition types.
   See the separate real guest pilot in [GS1 analysis](GS1_ANALYSIS.md).
 * **C.** Real guest R16 quanta. Release times, capacity, preferences and
   deadlines are simulated. Four runs per policy, eight jobs per run. All
-  completed, throughput 32/112 jobs per slot. Four policies made zero
+  completed, throughput 32 jobs in 112 slots per policy. Four policies made zero
   inference calls. There were no voluntary idle quanta or calls made in
   the blackout slots. This does not measure OS energy or hardware wakeups.
 * **D.** A constant matching one example failed verification. A hand-authored
@@ -36,17 +38,31 @@ answer key. Data are synthetic. Human acceptance is outside this report.
   got 0/7 and 0/6. This is not neural acquisition or a comparison with
   general program synthesis. Neural break-even remains unmeasured.
 
-| Guest scheduler | Interactive p50 / p95 slots | Deadline misses / 32 | Max consecutive unserved slots |
+| Guest scheduler | Interactive p50 / p95 slots | Deadline misses / 32 | Longest service gap (slots) |
 |---|---:|---:|---:|
 | FIFO | 6 / 8 | 16 | 6 |
 | Interactive priority | 1 / 2 | 2 | 3 |
 | Earliest deadline | 1 / 3 | 0 | 3 |
 | Preference and aging | 2 / 3 | 0 | 3 |
+| GS1-0.8B on Boat CPU | 2 / 3 | 2 | 3 |
 
-The hand-adaptive policy reacts to preference reversal but does not beat
-earliest deadline here. This is a strong baseline, not a neural result.
+The [paired replay](paired.py) reconstructs gaps from release and actual
+service timestamps. The original `max_wait` samples after a grant and
+skips blackout slots. Recalculation gives the same maxima for these runs,
+not a general starvation bound.
 
-### Reactive decisions · fresh Mac FP32, simulated Boat events
+The first grant to diverge with an identical schedule prefix was at slot
+14 of workload 0 (202 vs 201) and slot 7 of workload 1 (201 vs 202).
+In both cases the grant followed the reversed preference. No preference
+was inferred from a human conversation. The controller met the narrow
+switching test, not a real-time scheduling target. Of 654.594 seconds,
+644.164 went to 96 scoring calls. The hand-adaptive scheduler took 3.727
+seconds and missed no deadlines. Earliest deadline took 2.955 seconds.
+The CPU scorer therefore matched simulated throughput, **not** wall-clock
+throughput. Candidate eligibility came from the host, including whether
+two workers could compete at all. No Qwen scheduler was run.
+
+### Reactive decisions · live Mac FP32, simulated Boat events
 
 | Conditioning | Sequences | Both sides | Missed effects | Extra effects | Calls |
 |---|---:|---:|---:|---:|---:|
@@ -58,16 +74,23 @@ earliest deadline here. This is a strong baseline, not a neural result.
 
 Original-only versus masked-only: 7 vs 5. Original-only versus
 objective-shuffled-only: 10 vs 0. Both-correct original pairs: B04
-(armed versus unarmed) and B13 (different objectives). The narrow
-sensitivity gate passes at these point estimates. Masking does not
+(armed versus unarmed) and B13 (different objectives). **The preregistered
+sensitivity gate is not met.** Masking does not
 hide legality or available worker handles, and it also removes result
 operands from the candidate pool. Objective shuffling crosses tasks;
-it is not equivalent to changing only the user's preferred worker.
+it is not a within-compatible-scenario permutation. The normal arm
+shared a loaded process and service queue with the separate guest pilot,
+not an isolated model reload. Decisions were newly scored, not replayed.
 No inference about out-of-panel superiority follows.
 The relabeling run retained the original ten hits and gained B14b.
 Permutation gained B02a and B07b. Neither is evidence for invariance:
 the actual effect sequences differed from the originals in 10 and 12
 cases respectively. See [per-arm measurements](results/reactive.json).
+The archived baseline menus confirm that the first entry was always wait
+and reproduce each random selection from the seed. Both controls passed
+B02b and B12a. The normal arm alone passed eight cases relative to
+disabled; disabled alone passed B09b and B14b. `paired.py` prints the
+discordant IDs for every comparison.
 
 Many unnecessary actions were repeated notifications and waits after
 successful dispatch. The simulator allows up to three effects per event;
@@ -87,7 +110,7 @@ Direct and firmware media were built. The retained suite passed 129 fixture,
 57 protection and 30 context checks plus 60 recovered-media commits.
 The historical timeout remains [open](STORAGE_RELIABILITY.md).
 
-Mac conversation, preview, confirmation retry, pointing controls, interrupt,
+Mac conversation, preview, confirmation retry, interrupt,
 disconnection, saved calculation, undo and reconnect were exercised using
 scripted scores and a real guest. The 32.8-second Boat recording has ten
 checkpoints and a cold guest restart. No private acceptance or unconstrained
@@ -115,14 +138,16 @@ archived separately and excluded from complete policy comparisons.
 
 ## Research questions
 
-1. **New neural decisions:** whether to grant a quantum and which worker to
-   advance; allocation, destination and write-value selection in a draft.
+1. **New neural decisions:** selecting a quantum grant and routing it to
+   the named worker; allocation, destination and write-value selection in a draft.
 2. **Direct state:** yes for volatile execution and speculative memory; no
    completed direct save in the original neural pilot.
 3. **Without new human input:** yes on the paired real timer deliveries.
    The objective and event source were supplied.
-4. **Unexpected change:** not established by a scripted preference reversal.
-5. **Effective resource management:** not established by isolated grants.
+4. **Unexpected change:** responded to preference reversals in both paired
+   synthetic workloads. General adaptation is unproved.
+5. **Effective resource management:** all jobs completed, but two misses
+   and substantial CPU latency versus zero misses for two hand policies.
 6. **GS1 versus Qwen:** no validated latency, accuracy or efficiency win.
 7. **Deliberation split:** implemented as separate channels and optional
    handoff; no measured advantage yet.
