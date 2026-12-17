@@ -12,7 +12,7 @@ py=${REFLEX_CPU_PYTHON:-/tmp/native/bin/python}
 model=${REFLEX_GS1_DIR:-/tmp/gs}
 elf=${REFLEX_CPU_ELF:-/tmp/reflex-v26.elf}
 dest=${1:?absolute output directory}
-arm=${2:?A, B, C, D or live}
+arm=${2:?A, B, C, D, editor or live}
 [[ "$dest" == /* && "$dest" != / ]]
 mkdir -p "$dest"
 test -x "$py" && test -f "$elf" && test -f "$model/model.safetensors" || exit 1
@@ -36,8 +36,9 @@ try:
         thread.start()
         try:
             port = str(server.server_address[1])
-            if arm == "live":
-                args = ["guest.live_check", image, base/arm, port]
+            if arm in ("live","editor"):
+                name = "guest.live_check" if arm == "live" else "graph_probe"
+                args = [name, image, base/arm, port]
             elif arm == "B":
                 args = ["evaluate", arm, base/arm, "--arm", "gs1", "--port", port]
             elif arm in ("A","C","D"):

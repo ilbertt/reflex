@@ -32,7 +32,11 @@ answer key. Data are synthetic. Human acceptance is outside this report.
   completed, throughput 32 jobs in 112 slots per policy. Four policies made zero
   inference calls. There were no voluntary idle quanta or calls made in
   the blackout slots. This does not measure OS energy or hardware wakeups.
-* **D.** A constant matching one example failed verification. A hand-authored
+* **D.** All six supplementary GS1 runs hit their budget during the first
+  incremental turn. No trial reached an acquisition opportunity. The
+  requested and unsolicited conditions never diverged. See the [failure
+  traces and constraints](BEHAVIOR_MATERIALIZATION.md). A constant matching
+  one example failed verification. A hand-authored
   offset graph ran 7/7 disconnected probes, a second offset change ran 6/6,
   both survived cold boot and preserved an unrelated cell. Constant replay
   got 0/7 and 0/6. This is not neural acquisition or a comparison with

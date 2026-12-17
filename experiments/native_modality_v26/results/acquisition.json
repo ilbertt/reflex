@@ -1,0 +1,17 @@
+{
+  "archive": "boat-D.tgz",
+  "code": "7396947ed1efd738d5373c5ffd70b03b210f2d16",
+  "device": "Boat CPU",
+  "model": "GS1-0.8B reference FP32",
+  "tasks": ["offset", "magnitude", "square"],
+  "arms": {
+    "autonomous": {"first_turn_budget_failures": 3, "completed_calls": [10,12,12]},
+    "requested": {"first_turn_budget_failures": 3, "completed_calls": [13,12,9]}
+  },
+  "completed_incremental_turns": 0,
+  "opportunities_after_repetition": 0,
+  "explicit_requests_delivered": 0,
+  "installations": 0,
+  "neural_break_even": null,
+  "calls_avoided": null
+}

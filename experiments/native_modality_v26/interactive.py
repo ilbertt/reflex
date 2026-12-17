@@ -72,3 +72,14 @@ class Interactive(Cycle):
             self.policy.trace.append({"kind":"guest", "action":row, "worker":worker.handle,
                                       "status":worker.phase, "value":worker.value, "elapsed_ms":self.machine.elapsed[-1]})
             return worker
+
+
+class ReviewEach(Interactive):
+    """A human requests review after one mutation, not automatic completion."""
+
+    def perform(self, op):
+        result = super().perform(op)
+        if result is None and self.draft.open:
+            self.policy.trace.append({"kind":"validation", "effect":"One-change review limit"})
+            return Outcome("preview", self.displays)
+        return result

@@ -109,3 +109,19 @@ browser sequence and cold manual row retries passed. Fault injection then
 reproduced the lost BEGIN with an unhandled connection error. After the
 change lost BEGIN and worker replies fail closed, and the same guest
 suite passed including four rejected draft mutations. See DELEGATION.md.
+
+`a261b4c` verified on public main. Admission film and trace retained;
+separate CPU benchmark started on Boat. A new review limit passed the guest
+test: proposed row stayed out of saved state until approval, then survived
+restart. First native film import failed before inference: Playwright was in
+the 3.12 environment, not the GS1 interpreter's 3.11 environment. Use an
+isolated 3.11 browser environment, not a change to the model packages.
+
+All 39 evaluated Python/shell files in the Boat overlay matched the Git
+blobs in `7396947` (the underlying checkout was `06c0b14`). D archive
+transferred by digest. Six starts, 68 completed scores, zero second inputs.
+No actual explicit request was delivered. A later narrower authoring probe
+is defined separately in BEHAVIOR_MATERIALIZATION.md. Before live use, 14
+contracts and real guest checks passed, including a rejected constant,
+two fixture-authored definitions and a single-step row consent. The
+3.11 browser import and driver startup now pass.

@@ -32,6 +32,7 @@ python3 -m "$p.guest.check" "$elf" "$d/check"
 python3 -m "$p.guest.cycle_check" "$elf" "$d/cycle"
 python3 -m "$p.guest.session_check" "$elf" "$d/session"
 python3 -m "$p.guest.materialize_check" "$elf" "$d/materialize"
+python3 -m "$p.guest.editor_check" "$elf" "$d/editor"
 for pair in A-disabled B-disabled B-first B-random; do
   python3 -m "$p.evaluate" "${pair%-*}" "$d/control/$pair" --arm "${pair#*-}" --image "$elf"
   python3 -m "$p.evaluate" "${pair%-*}" "$d/control/$pair" --score | tee "$d/control/$pair.json"

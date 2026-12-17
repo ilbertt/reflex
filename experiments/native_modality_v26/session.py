@@ -5,7 +5,7 @@ from dataclasses import asdict
 
 from ..native_modality_v25.wire import Refused, row_words
 from .controller import compact
-from .interactive import Interactive
+from .interactive import Interactive, ReviewEach
 from .decision import Decision, EndOfBudget
 from .events import Event, Inbox, NAMES, NOTIFY, Wake, react
 from .transaction import Draft, Superseded, Ticket, Uncertain
@@ -59,11 +59,12 @@ def render(display):
 
 
 class Session:
-    def __init__(self, machine, primary=None, conversation=None, reasoning=None):
+    def __init__(self, machine, primary=None, conversation=None, reasoning=None, *, review_each=False):
         self.machine = machine
         self.primary = primary
         self.talk = conversation
         self.reasoning = reasoning
+        self.review_each = review_each
         self.guard = threading.RLock()
         self.view = machine.state()
         self.signal = threading.Event()
@@ -192,7 +193,8 @@ class Session:
             if signal.is_set():
                 return
             policy = Decision(self.primary, signal, fallback=self.reasoning, trace=self.trace)
-            cycle = self.cycle = Interactive(self.machine, policy, text, ticket, tuple(self.history), self.point)
+            controller = ReviewEach if self.review_each else Interactive
+            cycle = self.cycle = controller(self.machine, policy, text, ticket, tuple(self.history), self.point)
             self.point = None
         outcome = cycle.run()
         message = None
@@ -213,6 +215,8 @@ class Session:
                                 describe_change(self.view, cycle.state))
                 if not self.pending:
                     raise ValueError("No visible change")
+                if self.review_each and not cycle.proposed:
+                    self.pending.insert(0, "One change for review. The full request may need more steps.")
                 self.status = "preview"
                 return
             self.cycle = None

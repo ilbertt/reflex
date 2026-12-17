@@ -30,3 +30,34 @@ expression tree or how to install it. For each, change the objective once.
 Negative cases and engineering fixtures must remain in the record. A
 manually chosen definition, even when it passes every input after a cold
 boot, is a substrate check only.
+
+## What happened on Boat
+
+The [six GS1 trials](results/acquisition.json) never completed the first
+incremental turn. With 4 as input, the offset trials computed 4 + 1,
+magnitude repeatedly selected the literal 4 for display, and square
+computed 0 × 0. None finished within 90 seconds. The offset request
+spelled out “seven”; the literal menu extracts digits, so 7 was not a
+direct alternative. This is a representational confound, not evidence
+that a model cannot add. These were six starts, **not** six independent
+decisions against reuse. They never reached the divergent third request.
+The host-side timing and held-out comparisons therefore exist only for
+the hand fixture: 3.64 and 6.01 appends/s, cold starts 1.55 and 1.43 s,
+including guest writes but not inference. The replay baseline repeats
+the last answer; it is weaker than an action-trace interpreter.
+
+## Separate explicit-editor probe · frozen after the above failures
+
+`graph_probe.py` tests the narrower question of whether an already
+requested definition can be authored. Use all three tasks once, on
+separate disks, digit constants, a field, sentinel and one initial input
+of 13. The human grants only definition (or replacement), clarification
+or refusal. The host asks for a binding on the sole target. No trial
+or previous wrong answer is supplied to the model. The same `Cycle`
+scores mode, each expression node, input reference, literal, label and
+trigger. No parser selects the algorithm. Use the same probe and held-out
+checks; count wrong names, timeouts and rejected candidates as failures.
+Attempt a changed definition only after a successful disconnected test.
+This intentionally removes operation discovery and stopping, and cannot
+establish spontaneous acquisition or estimate break-even versus a working
+incremental controller. Keep outputs apart from both original D arms.

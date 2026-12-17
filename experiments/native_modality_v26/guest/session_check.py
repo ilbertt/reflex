@@ -94,6 +94,16 @@ def verify(image, root):
             raise AssertionError("Mismatched retry accepted")
         restored.act(dict(request,id=776,base=2))
         assert guest.restart()["rows"] == [[0],[0]]
+        one = Session(guest, Fixture("Insert", "17"), review_each=True)
+        one.connected = True
+        one.act({"op":"message", "text":"Add 17 and 18.", "id":832, "base":3})
+        one.thread.join(10)
+        assert one.status == "preview" and one.pending[0].startswith("One change")
+        assert not one.primary.pending
+        assert one.view["rows"] == [[0],[0]]
+        assert one.cycle.draft.actions == [[24,17]]
+        one.act({"op":"commit","base":3,"id":832})
+        assert guest.restart()["rows"] == [[0],[0],[17]]
         print("Temporary grants, duplicate approval and cold isolation passed")
 
 

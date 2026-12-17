@@ -98,6 +98,34 @@ Every invocation loads the weights on Boat, starts a loopback-only numerical
 server, runs the guest client there, and closes the server. Use a fresh
 directory for independent repeats. Preserve failed attempts.
 
+For interactive use, run the following **inside an existing, time-limited
+Boat sandbox** with the same model environment. Set `REFLEX_LIVE_KEY` to a
+fresh shared secret on both ends through a private channel. Never commit
+it or put it in a shell argument. No sandbox creation or model download
+is involved here.
+
+```bash
+export OMP_NUM_THREADS=2 OPENBLAS_NUM_THREADS=1 TOKENIZERS_PARALLELISM=false HF_HUB_OFFLINE=1
+timeout -k 15 720 /tmp/native/bin/python -m experiments.native_modality_v26.local \
+  /tmp/gs --out "/tmp/gs1-load-$(date +%s).jsonl" --port 18271 --seconds 600
+```
+
+Once the service prints `LOCAL-READY`, on the Mac forward the private
+port, then start the client in a second terminal:
+
+```bash
+boat forward "$SANDBOX_ID" --remote 18271 --local 18271 --bind 127.0.0.1
+./reflex-live --v26 --fresh --model-port 18271 --review-each
+```
+
+The Mac hosts the emulated workspace, **not** the model. This numerical
+service has no discussion socket. `--review-each` stops after one proposed
+mutation per message, even if the request has more parts. Review its effect,
+approve or discard, and send a new message to continue. It never picks the
+operation, supplies operands or completes a partial request automatically.
+Leave off this flag for the recurrent multi-action controller. Close the
+forwarder and retire the sandbox after copying verified artifacts.
+
 ## Optional GS1-0.8B on a Mac
 
 Only for a deliberately short local demo, not evaluation or sustained

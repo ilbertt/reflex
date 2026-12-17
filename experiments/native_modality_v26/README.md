@@ -71,3 +71,15 @@ for `objective`, it is a separate **discussion** port. `resources` uses
 `--reason-port` for the optional second scorer. `materialize` runs separate
 autonomous and requested trials. Apply
 the protocol before scoring; do not combine exploration and primary arms.
+
+Supplemental experiments on prepared Boat hosts, not the preregistered
+comparison (see [decision log](DECISIONS.md)). For the last command make
+the film dependencies available to the 3.11 interpreter. The recorder
+scripts only the operator, including consent to unsuccessful proposals.
+
+```bash
+export OMP_NUM_THREADS=2 OPENBLAS_NUM_THREADS=1 TOKENIZERS_PARALLELISM=false HF_HUB_OFFLINE=1
+bash experiments/native_modality_v26/boat_cpu.sh /tmp/supplement editor
+timeout -k 15 4200 /tmp/native/bin/python -m "$p.benchmark" /tmp/boat-benchmark.jsonl --boat-cpu /tmp/gs
+timeout -k 15 900 /tmp/native/bin/python -m "$p.client.native_record" /tmp/reflex-v26.elf /tmp/gs /tmp/guided
+```

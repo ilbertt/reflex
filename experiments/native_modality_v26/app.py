@@ -87,6 +87,8 @@ def main():
     parser.add_argument("--port", type=int, default=0)
     parser.add_argument("--no-open", action="store_true")
     parser.add_argument("--fixture", action="store_true", help="Label an external scripted test service")
+    parser.add_argument("--review-each", action="store_true",
+                        help="Pause at the first proposed change in each message, without inferring completion")
     parser.add_argument("--voice-model", type=Path)
     mode = parser.add_mutually_exclusive_group()
     mode.add_argument("--local", action="store_true", help="Load the pinned CPU GS1-0.8B model, no network")
@@ -124,7 +126,7 @@ def main():
             stack.callback(scorer.shutdown)
             primary = Scorer(scorer.server_address[1])
         guest = stack.enter_context(Machine(args.image, disk))
-        session = Session(guest, primary, conversation, reasoning)
+        session = Session(guest, primary, conversation, reasoning, review_each=args.review_each)
         with ThreadingHTTPServer(("127.0.0.1", args.port), Handler) as server:
             server.session = session
             server.fixture = args.fixture

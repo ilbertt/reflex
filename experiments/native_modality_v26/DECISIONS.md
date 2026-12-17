@@ -56,3 +56,15 @@ are graded; they share context and are **not** independent trials. Record
 the compiler's token count once per native submission. Report Linux process
 RSS and wall time, not accelerator usage. A 4200-second process cap may
 leave partial coverage. No adaptive prompt or benchmark selection.
+
+### Guided single-change demo, after the stop pilot
+
+The optional `--review-each` intervention replaces the need to infer a
+stop **after a single mutation** with a human-specified review boundary.
+It does not fix a bad choice. Preserve the full menu and model-selected
+arguments. In `client.native_record` all five messages and both capacity
+changes are scripted in advance. Each visible proposal receives simulated
+approval on a fresh synthetic disk even if wrong. No retries or scripted
+correction. Record the disconnected test only if a compatible numeric
+field exists. Do not mix with A–D or claim autonomous acquisition, natural
+discussion or a human rating. Record technical failures separately.
