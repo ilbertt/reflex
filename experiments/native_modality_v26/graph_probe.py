@@ -5,7 +5,7 @@ import threading
 import time
 from pathlib import Path
 
-from .controller import Cycle
+from .controller import Cycle, OPERATORS
 from .decision import Decision
 from .materialize import CHANGED, HELD, TASKS, Rejected, disconnected, setup, verify_and_install
 from .service import Scorer
@@ -45,14 +45,48 @@ class Editor(Cycle):
         self.stage(15, target, event, period)
 
 
-def attempt(machine, provider, description, reference, change, row):
+class LinkedEditor(Editor):
+    """Same one-field probe grammar; separate operator and source choices."""
+
+    def expression(self, target, role, depth=0):
+        if depth >= 6:
+            return self.source(target, role, depth, nested=False)
+        operation = self.ask(f"Which operation produces the {role}?",
+                             [(0,"Use a value directly without an operation"),
+                              *((op, description) for op,(description,_) in OPERATORS.items())])
+        if operation == 0:
+            return self.source(target, role, depth, nested=False)
+        name, arity = OPERATORS[operation]
+        roles = {1:("input",), 2:("left","right"), 3:("condition","true","false")}
+        for side in roles[arity]:
+            self.source(target, f"{side} operand of {name}", depth+1, nested=depth+1 < 6)
+        self.stage(13,target,operation,0)
+
+    def source(self, target, role, depth, *, nested):
+        menu = [(c["id"], f"Current record field: {c['name']}") for c in self.state["columns"]]
+        menu.extend([(3,"Previous accumulator"),(4,"Record count"),(5,"Record index"),(6,"Month")])
+        menu.extend((100+i,f"Constant {value}") for i,value in enumerate(self.numbers))
+        if nested:
+            menu.append((0,"Compute another expression for this operand"))
+        selected = self.ask(f"Which source supplies the {role}?",menu)
+        if selected == 0:
+            self.expression(target, role, depth)
+        elif selected >= 1001:
+            self.stage(13,target,1,selected)
+        elif selected >= 100:
+            self.stage(13,target,2,self.numbers[selected-100])
+        else:
+            self.stage(13,target,selected,0)
+
+
+def attempt(machine, provider, description, reference, change, row, editor_type=Editor):
     before = machine.state()
     text = ("Replace" if change else "Define")+" a calculation named Reading. "
     text += f"For each new record I want {description}."
     trace = []
     row.update(text=text, trace=trace, installed=False, passed=False)
     policy = Decision(provider, threading.Event(), trace=trace)
-    editor = Editor(machine, policy, text, Ticket(before["revision"], 970+int(change)))
+    editor = editor_type(machine, policy, text, Ticket(before["revision"], 970+int(change)))
     start = time.monotonic()
     try:
         editor.author(change)
@@ -77,10 +111,10 @@ def attempt(machine, provider, description, reference, change, row):
             raise AssertionError("Rejected graph changed saved state")
 
 
-def run(image, out, port):
+def run(image, out, port, editor_type=Editor):
     out.mkdir(parents=True, exist_ok=False)
     for i, (goal, oracle, change, changed) in enumerate(TASKS):
-        record = {"case":i, "scope":"explicit editor only", "initial":{}}
+        record = {"case":i, "scope":"explicit editor only", "grammar":editor_type.__name__, "initial":{}}
         provider = Scorer(port)
         part = record["initial"]
         try:
@@ -88,10 +122,10 @@ def run(image, out, port):
                 setup(machine)
                 machine.request([6,1,0,13])
                 # This intervention uses digit literals, unlike the original D wording.
-                attempt(machine,provider,goal.replace("seven","7"),oracle,False,part)
+                attempt(machine,provider,goal.replace("seven","7"),oracle,False,part,editor_type)
                 if part["passed"]:
                     part = record["change"] = {}
-                    attempt(machine,provider,change.replace("eleven","11"),changed,True,part)
+                    attempt(machine,provider,change.replace("eleven","11"),changed,True,part,editor_type)
         except (OSError, RuntimeError, ValueError, EOFError) as error:
             part["failure"] = str(error) if isinstance(error, Rejected) else type(error).__name__
         finally:
@@ -101,4 +135,6 @@ def run(image, out, port):
 
 
 if __name__ == "__main__":
-    run(Path(sys.argv[1]), Path(sys.argv[2]), int(sys.argv[3]))
+    if sys.argv[4:] not in ([],["--linked"]):
+        raise SystemExit("Expected image, new output directory, port and optional --linked")
+    run(Path(sys.argv[1]), Path(sys.argv[2]), int(sys.argv[3]), LinkedEditor if sys.argv[4:] else Editor)

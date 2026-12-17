@@ -72,3 +72,22 @@ Attempt a changed definition only after a successful disconnected test.
 This intentionally removes operation discovery and stopping, and cannot
 establish spontaneous acquisition or estimate break-even versus a working
 incremental controller. Keep outputs apart from both original D arms.
+
+The explicit editor at `d309891` installed **0/3**. Offset and square
+exceeded their time limits after 18 and 23 completed decisions. Magnitude
+used 13 and produced six nested absolute-value operations on the constant
+1, with no field dependency. The verifier rejected it before admission.
+No replacement opportunity occurred. See `boat-editor.tgz`.
+
+### Single follow-up, frozen before inference
+
+The repeated operator selections motivate **one** alternate presentation
+of the same one-field grammar (`boat_cpu.sh /tmp/supplement linked`).
+Separate operation choice from source selection. A source may refer to the
+input, a constant, accumulator, count, index, month or a nested expression.
+The host does not remove valid nested alternatives or select an operator.
+Flattening typed sources shortens some paths and changes the structural
+prior. Same three objectives, order, model, 90-second turn limit, simulator
+consent and verification as the explicit editor, with one attempt per task.
+Keep all failures. A positive result is scoped, exploratory, and cannot
+replace D or establish that a neural policy chose to materialize.

@@ -54,6 +54,8 @@ python3 -m "$p.evaluate" B /tmp/b0 --arm disabled
 python3 -m "$p.evaluate" B /tmp/b0 --score
 python3 -m "$p.resources" /tmp/fifo --image "$elf" --arm fifo
 python3 -m "$p.guest.materialize_check" "$elf" /tmp/d-check
+# Release assets: use an empty directory for anonymous verification.
+python3 -m "$p.evidence" /tmp/evidence
 # Archived comparisons only, from the directory of verified evidence assets:
 python3 -m "$p.paired" /tmp/evidence
 python3 -m "$p.bench_report" /tmp/evidence/boat-benchmark.jsonl
