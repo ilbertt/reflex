@@ -80,3 +80,29 @@ from data transfer and the external weight hash. Both opposed worker
 requests again selected dispatch and the named worker. Individual calls
 took 7339, 4028, 5220 and 4812 ms. Neither these four samples nor the
 earlier CPU run constitute a matched Qwen or GPU comparison.
+
+## Boat scaling · source `a261b4c`
+
+In-process reference engine, FP32, two CPU threads. Load 5.809 seconds,
+peak process RSS 2,779,576 KiB (not GPU memory). One warm-up, then ten
+timed submissions per cell. The extended context adds 40 repetitions of
+an irrelevant statement. Times are median / nearest-rank p95 milliseconds,
+including all four replies in a joint submission. No measured prefix hits.
+
+| Alternatives | Padding | Tokens, single / joint | Single ms | Four questions ms |
+|---:|---:|---:|---:|---:|
+| 2 | 0 | 59 / 170 | 989 / 1156 | 3541 / 4145 |
+| 2 | 40 | 299 / 410 | 2474 / 2640 | 10776 / 11475 |
+| 8 | 0 | 113 / 386 | 1441 / 1529 | 5558 / 5861 |
+| 8 | 40 | 353 / 626 | 2930 / 3229 | 13032 / 21081 |
+| 16 | 0 | 197–198 / 722–723 | 3411 / 4135 | 12696 / 17020 |
+| 16 | 40 | 437–438 / 962–963 | 5274 / 5830 | 21683 / 26318 |
+
+`bench_report.py` regrades choices and confidence from `boat-benchmark.jsonl`.
+120 retained submissions, 300/300 correct replies, mean squared confidence
+error ≈0.001461, maximum cell mean 0.008343. The four questions repeat the
+same target. For two options, reversal and target order even put the right
+answer in the same position each time. This is a latency workload, **not**
+evidence of reliable calibration on machine actions. Reference-mode joint
+submission is not a single fused model pass. No GS1-2B/4B or GPU timing
+is inferred from these numbers.

@@ -125,3 +125,12 @@ is defined separately in BEHAVIOR_MATERIALIZATION.md. Before live use, 14
 contracts and real guest checks passed, including a rejected constant,
 two fixture-authored definitions and a single-step row consent. The
 3.11 browser import and driver startup now pass.
+
+`d309891` verified on public main, exact anonymous checkout for the guided
+film and scoped editor. Newly loaded Boat B matched 157 selected IDs and
+32 trajectories. A post-hoc matched pair regrade is not a replacement for
+the missing preregistered contrasts. Boat completed the full CPU scaling
+grid at `a261b4c`. All 300 answers regraded. Literal replay of each D
+prefix ran against seven new guest inputs. All archives transferred by
+digest. Live context selection and empty-value tests pass on Boat; the
+scored panel and separately pinned guided demo retain their original scope.

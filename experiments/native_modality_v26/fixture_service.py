@@ -20,7 +20,10 @@ class Fixture:
         if "interruption check" in messages[1]["content"]:
             cancelled.wait(20)
             raise InterruptedError
-        label = next(self.steps, None)
+        if choices[0].startswith("Independent request"):
+            label = "Independent request"
+        else:
+            label = next(self.steps, None)
         if not label:
             raise ValueError("End of fixture")
         matches = [i for i, choice in enumerate(choices) if choice.startswith(label)]

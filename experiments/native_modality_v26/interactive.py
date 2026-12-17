@@ -1,7 +1,7 @@
 """Additional user-granted worker controls outside the frozen panel."""
 from dataclasses import dataclass
 
-from .controller import Cycle, OPERATORS, Outcome
+from .controller import Cycle, OPERATORS, Outcome, numbers, spans
 from ..native_modality_v25.wire import Refused
 from .transaction import Superseded, Uncertain
 from .wire import ProtocolError, Worker
@@ -17,6 +17,19 @@ class Proposal:
 
 class Interactive(Cycle):
     proposed: Proposal | None = None
+
+    def scope_history(self):
+        if not self.history:
+            return
+        choices = [(0, "Independent request; use no prior message")]
+        choices.extend((i, f"Follow up on message {i}") for i in range(1,len(self.history)+1))
+        index = self.ask("Which earlier human message, if any, is needed to interpret the current request? "
+                         "Prior messages are numbered oldest first. Do not combine unrelated goals.", choices)
+        self.history = (self.history[index-1],) if index else ()
+        if self.history:
+            available = self.text+"\n"+self.history[0]
+            self.words = spans(available)
+            self.numbers = numbers(available)
 
     def menu(self):
         menu = super().menu()

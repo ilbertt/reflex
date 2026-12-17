@@ -8,6 +8,8 @@ from ..native_modality_v24 import service
 from .decision import Decision
 from .events import Event, Wake, react
 from .fixture_service import Fixture
+from .interactive import Interactive
+from .session import render
 from .service import Scorer
 from .transaction import Draft, Superseded, Ticket, Uncertain
 from .wire import Worker
@@ -31,6 +33,31 @@ class Workers:
 
 
 class SessionTests(unittest.TestCase):
+    def test_scoped_followup_and_unrelated_question(self):
+        class Workspace(Workers):
+            def state(self):
+                return dict(super().state(),title="",columns=[],rows=[],functions=[],cells=[])
+
+        class Scope:
+            def __init__(self, selection):
+                self.selection = selection
+
+            def choose(self, messages, choices, cancelled):
+                return {"scores":[10 if i == self.selection else 0 for i in range(len(choices))]}
+
+        for selected in (0, 1):
+            policy = Decision(Scope(selected), threading.Event())
+            request = Interactive(Workspace(), policy, "What about the second one?", Ticket(8,44),
+                                  ("Record 432 in cobalt.", "Check 763 in amber."))
+            request.scope_history()
+            self.assertNotIn("amber",request.evidence())
+            self.assertNotIn(763,request.numbers)
+            self.assertEqual("cobalt" in request.words, selected == 1)
+            self.assertEqual(432 in request.numbers, selected == 1)
+            self.assertEqual("cobalt" in request.evidence(), selected == 1)
+        self.assertEqual(render({"id":-1,"record":["",0]}),"Record 1: (empty) · 0")
+        self.assertEqual(render({"name":"A","value":None}),"A: no result yet")
+
     def test_bad_readback_cannot_reopen_or_repeat_commit(self):
         requests = []
 

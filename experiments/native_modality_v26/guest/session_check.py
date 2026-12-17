@@ -56,12 +56,44 @@ def lost_replies(guest):
     assert guest.restart()["revision"] == 0
 
 
+def correction(guest):
+    class Selection(Fixture):
+        def choose(self, messages, choices, cancelled):
+            if choices[0].startswith("Independent request"):
+                return super().choose(messages, choices, cancelled)
+            if self.pending[0] == "Correct":
+                assert '"point":-3' in messages[1]["content"]
+            return super().choose(messages, choices, cancelled)
+
+    scores = Selection("Correct", "Record 3", "-8", "Finish",
+                       "Independent request", "Answer",
+                       "Independent request", "Ask for",
+                       "Follow up on message 3", "Insert", "23", "Finish")
+    session = Session(guest, scores)
+    session.connected = True
+    session.act({"op":"point","handle":-3})
+    for i, text in enumerate(("Actually this level should be -8.", "What can you do?",
+                              "Remember 23.", "As the next level.")):
+        before = guest.state()
+        ticket = {"base":before["revision"],"id":911+i}
+        session.act({"op":"message", "text":text, **ticket})
+        session.thread.join(10)
+        if i in (0,3):
+            assert session.status == "preview"
+            session.act({"op":"commit", **ticket})
+        else:
+            assert session.status == "idle" and guest.state() == before
+        assert not session.error and session.point is None
+    assert not scores.pending
+    assert guest.restart()["rows"] == [[0],[0],[-8],[23]]
+
+
 def verify(image, root):
     root.mkdir(exist_ok=False, parents=True)
     with Machine(image, root/"jobs.raw") as guest:
         lost_replies(guest)
         fixture = Fixture("Manage", "Prepare", "201:", "addition", "literal 4",
-                          "literal 7", "2", "Manage", "Run one", "201:")
+                          "literal 7", "2", "Follow up on message 1", "Manage", "Run one", "201:")
         session = Session(guest, fixture)
         session.connected = True
         for i, text in enumerate(("Start at 4 and add 7 for 2 steps.", "One step now.")):
@@ -104,6 +136,7 @@ def verify(image, root):
         assert one.cycle.draft.actions == [[24,17]]
         one.act({"op":"commit","base":3,"id":832})
         assert guest.restart()["rows"] == [[0],[0],[17]]
+        correction(guest)
         print("Temporary grants, duplicate approval and cold isolation passed")
 
 

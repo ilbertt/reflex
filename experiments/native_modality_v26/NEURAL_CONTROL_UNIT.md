@@ -56,7 +56,14 @@ optional, separately authenticated discussion socket on another. No score
 request can carry an executable text result. Generated discussion is
 display-only and is not a trusted statement of workspace fact. Prior
 human utterances condition future choices but cannot grant consent.
-Discussion replies are not fed back to the operational scorer. Free text
+Discussion replies are not fed back to the operational scorer. The live
+client now scores a choice between no prior request and one of the last
+four eligible human turns. Only the chosen turn can contribute additional
+literal operands or enter the discussion request. Rejected, abandoned and
+interrupted drafts are not added to that history. This filters conversation,
+not the guest's saved table, and a model can still choose the wrong topic.
+The frozen A–D runners and the guided film at `d309891` predate this change.
+Free text
 can still be wrong; UI labeling and the separate saved pane do not prove
 the zero-false-claims gate. The inspector shows selected alternatives,
 timing and validation, never model-private reasoning.

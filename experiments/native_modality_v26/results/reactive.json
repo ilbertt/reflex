@@ -12,6 +12,16 @@
   "sensitivity_gate": "not established: cross-task rotation and menu-changing mask",
   "archive_prefix": "mac-gs1-",
   "percentiles": ["p50", "p95"],
+  "boat_repeat": {
+    "device":"Boat CPU, FP32 reference","archive":"boat-B.tgz","score":"boat-B.json",
+    "code":"7396947ed1efd738d5373c5ffd70b03b210f2d16",
+    "passed":10,"pairs":2,"calls":157,"identical_choices":157,"changed_trajectories":0,
+    "service_ms":[2668.158,3531.519],"loopback_residual_ms":[1.010,1.757],
+    "within_pair_posthoc":{
+      "objective":{"cases":12,"original":5,"swapped":1,"changed_pairs":5},
+      "state":{"cases":20,"original":5,"swapped":0,"changed_pairs":8}
+    }
+  },
   "normal": {
     "passed":10,"pairs":2,"calls":157,"forced":13,"missed":12,"extra":48,
     "service_ms":[2463.195,2633.698],"roundtrip_ms":[2511.509,5537.383],

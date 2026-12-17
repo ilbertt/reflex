@@ -46,6 +46,17 @@ the hand fixture: 3.64 and 6.01 appends/s, cold starts 1.55 and 1.43 s,
 including guest writes but not inference. The replay baseline repeats
 the last answer; it is weaker than an action-trace interpreter.
 
+A separate [literal packet replay](trace_replay.py) reissued every recorded
+immediate arithmetic operation, in order, against seven new guest inputs
+on each of the six disks. Only the transport revision changed; no operand
+was substituted or inferred. The last arithmetic result was compared with
+the independent reference (no packet means no answer). In each arm the
+offset returned 5 on every input (0/7), magnitude had no arithmetic (0/7)
+and square returned 0 throughout (1/7, input zero). Cold state equalled
+pre-restart state. These are failed prefixes, not traces of a solved task.
+See `trace-replay.json`. A valid continuous neural cost and the break-even
+reuse count are unobserved, not zero.
+
 ## Separate explicit-editor probe · frozen after the above failures
 
 `graph_probe.py` tests the narrower question of whether an already

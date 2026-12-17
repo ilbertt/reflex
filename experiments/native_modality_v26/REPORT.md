@@ -105,6 +105,22 @@ includes shared-service queueing. This is **not** GPU performance.
 An exploratory binary stopping question caused premature completion at
 allocation (0 instead of 47); it did not solve the direct-memory failure.
 
+### Independent CPU repeat and post-hoc pair check
+
+Freshly loaded on Boat, GS1 reproduced the same 157 selected IDs, prompts
+and menus, as well as all 32 effect sequences (10 passed). This does not
+assert equal probabilities. Median/p95 service time was 2668/3532 ms;
+round-trip minus service was 1.01/1.76 ms over loopback, not a wide-area
+network test. These are new inferences on the same panel, not new cases.
+
+In a separate **post-hoc** regrade, we swapped the recorded trajectories
+of each pair. With identical initial state and events but opposite goals,
+original outcomes passed 5/12, swapped 1/12. With identical goals and
+events but different states, originals passed 5/20, swapped 0/20. Output
+changed in 5/6 and 8/10 pairs respectively. State changes can alter legal
+choices. No controller saw a new prompt in this regrade; the original
+preregistered sensitivity comparison remains unresolved.
+
 ## Engineering and product
 
 Real QEMU checks: two workers with independent state, numerical mutations,

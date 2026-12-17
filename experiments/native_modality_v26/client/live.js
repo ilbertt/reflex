@@ -92,7 +92,7 @@ function button(text, op, extra, cls) {
 function renderWorkspace(work, idle) {
   if (changed("data", [work.revision, state.point, idle, work.functions])) {
     const rows = work.recent_records.map(item => {
-      const b = button(item.values.map((v, i) => `${work.columns[i].name}: ${v}`).join(" · "),
+      const b = button(item.values.map((v, i) => `${work.columns[i].name}: ${v === "" ? "(empty)" : v}`).join(" · "),
         "point", {handle:state.point === item.id ? null : item.id}, "record");
       b.disabled = !idle;
       b.setAttribute("aria-pressed", String(state.point === item.id));

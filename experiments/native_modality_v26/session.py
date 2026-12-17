@@ -48,7 +48,8 @@ def render(display):
     if display.get("tag") == "count":
         return f"{display['value']} {display['of']}"
     if "record" in display:
-        return "Record " + str(-display["id"]) + ": " + " · ".join(map(str, display["record"]))
+        values = ("(empty)" if value == "" else str(value) for value in display["record"])
+        return "Record " + str(-display["id"]) + ": " + " · ".join(values)
     if "saved" in display:
         item = display["saved"]
         return f"{item['count']} records and {len(item['functions'])} calculations in this workspace."
@@ -196,6 +197,7 @@ class Session:
             controller = ReviewEach if self.review_each else Interactive
             cycle = self.cycle = controller(self.machine, policy, text, ticket, tuple(self.history), self.point)
             self.point = None
+        cycle.scope_history()
         outcome = cycle.run()
         message = None
         if outcome.disposition in ("answer", "clarify"):
@@ -209,7 +211,6 @@ class Session:
             if signal.is_set():
                 return
             cycle.draft.current()
-            self.history = [*self.history[-3:], text]
             if outcome.disposition in ("preview", "worker"):
                 self.pending = ([cycle.proposed.label] if cycle.proposed else
                                 describe_change(self.view, cycle.state))
@@ -219,6 +220,8 @@ class Session:
                     self.pending.insert(0, "One change for review. The full request may need more steps.")
                 self.status = "preview"
                 return
+            if outcome.disposition != "abstain":
+                self.history = [*self.history[-3:], text]
             self.cycle = None
             self.status = "idle"
             for display in outcome.displays:
@@ -240,6 +243,7 @@ class Session:
         before = self.view
         if self.cycle.proposed:
             worker = self.cycle.confirm_worker(self.capacity)
+            self.history = [*self.history[-3:], self.cycle.text]
             self.worker_ticket = ticket
             self.cycle = None
             self.pending = []
@@ -249,6 +253,7 @@ class Session:
                 self.emit(Wake.COMPLETION if not worker.error else Wake.FAILURE, worker.value)
             return
         saved = self.cycle.draft.commit()
+        self.history = [*self.history[-3:], self.cycle.text]
         self.view = saved
         self.cycle = None
         self.pending = []

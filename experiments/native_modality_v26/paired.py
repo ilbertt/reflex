@@ -40,6 +40,7 @@ def events(root):
         if audit(path)["condition"] != ["gs1", mode]:
             raise ValueError("Wrong arm")
         arms[mode] = records(path, stem+"/")
+    arms["boat"] = records(root/"boat-B.tgz", "B/")
     for mode in ("disabled", "first", "random"):
         rows = arms[mode] = records(root/"ab-control.tgz", "ab/B-"+mode+"/")
         rng = random.Random(2601)
@@ -64,7 +65,54 @@ def events(root):
                             variant_only=sorted(hits-reference), changed_trajectories=sum(
                                 row["observed"] != arms["normal"][key]["observed"]
                                 for key, row in rows.items()))
+    repeat = json.loads(checked(root/"boat-B.json").read_bytes())
+    if repeat["digest"] != verify() or repeat["successes"] != result["boat"]["successes"]:
+        raise ValueError("Wrong repeat key or grade")
+    timings, overheads = [], []
+    same = 0
+    for case in suite:
+        key = case["id"]
+        rows = [arms[arm][key] for arm in ("normal","boat")]
+        decisions = [[d for d in row["trace"] if d["kind"] == "decision"] for row in rows]
+        for i, decision in enumerate(decisions[1]):
+            menu, probs = decision["alternatives"], decision["probabilities"]
+            if (len(menu) != len(probs) or abs(sum(probs)-1) > 1e-6
+                    or menu[probs.index(max(probs))] != decision["selected"]):
+                raise ValueError("Invalid repeat score")
+            timings.append(decision["service_ms"])
+            overheads.append(decision["elapsed_ms"]-decision["service_ms"])
+            same += int(i < len(decisions[0]) and all(decisions[0][i][k] == decision[k]
+                        for k in ("prompt","alternatives","labels","selected")))
+    if len(timings) != repeat["completed_calls"]:
+        raise ValueError("Repeat coverage mismatch")
+    result["boat"].update(calls=len(timings), identical_choices=same,
+                          service_ms=[quantile(timings,q) for q in (.5,.95)],
+                          residual_ms=[quantile(overheads,q) for q in (.5,.95)])
+    result["within_pair"] = paired_swaps(suite, arms["boat"])
     return result
+
+
+def paired_swaps(suite, rows):
+    """Regrade each opposite-side trajectory, never call it new inference."""
+    groups = {}
+    for a,b in zip(suite[::2], suite[1::2], strict=True):
+        x,y = a["public"],b["public"]
+        dimension = "objective" if x["initial"] == y["initial"] else "state"
+        if (x["events"] != y["events"] or (x["objective"] == y["objective"]) != (dimension == "state")):
+            raise ValueError("Not a single-factor pair")
+        group = groups.setdefault(dimension, dict(original=[], swapped=[], both=[], changed=[], cases=0))
+        group["cases"] += 2
+        left, right = rows[a["id"]]["observed"], rows[b["id"]]["observed"]
+        if left != right:
+            group["changed"].append(a["id"][:-1])
+        if grade_events(a,left) and grade_events(b,right):
+            group["both"].append(a["id"][:-1])
+        for case, own, other in ((a,left,right),(b,right,left)):
+            if grade_events(case,own):
+                group["original"].append(case["id"])
+            if grade_events(case,other):
+                group["swapped"].append(case["id"])
+    return groups
 
 
 def scheduling(runs):

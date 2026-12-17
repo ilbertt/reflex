@@ -56,6 +56,8 @@ python3 -m "$p.resources" /tmp/fifo --image "$elf" --arm fifo
 python3 -m "$p.guest.materialize_check" "$elf" /tmp/d-check
 # Archived comparisons only, from the directory of verified evidence assets:
 python3 -m "$p.paired" /tmp/evidence
+python3 -m "$p.bench_report" /tmp/evidence/boat-benchmark.jsonl
+python3 -m "$p.trace_replay" /tmp/evidence/boat-D.tgz "$elf" /tmp/literal-replay
 ```
 
 For fresh inference provide an authorized service as in the quick start.
