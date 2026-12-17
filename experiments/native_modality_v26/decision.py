@@ -81,6 +81,7 @@ class Decision:
                 "elapsed_ms": round((time.monotonic()-start)*1000, 3),
                 "service_ms": reply.get("ms"), "prefill": reply.get("prefill"),
                 "reused": reply.get("reused"), "escalation": retry,
+                "reconnected": reply.get("reconnected", False),
             })
             if not retry:
                 return selected

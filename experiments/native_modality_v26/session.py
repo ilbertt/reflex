@@ -4,7 +4,8 @@ import time
 from dataclasses import asdict
 
 from ..native_modality_v25.wire import Refused, row_words
-from .controller import Cycle, compact
+from .controller import compact
+from .interactive import Interactive
 from .decision import Decision, EndOfBudget
 from .events import Event, Inbox, NAMES, NOTIFY, Wake, react
 from .transaction import Superseded, Ticket, Uncertain
@@ -84,13 +85,15 @@ class Session:
         self.shutdown = threading.Event()
         self.deliveries = 0
         self.claim = None
+        self.worker_ticket = None
 
     def note(self, text, role="reflex"):
         self.messages.append({"role": role, "text": text})
         del self.messages[:-100]
 
     def stop(self):
-        self.signal.set()
+        with self.machine.lock:
+            self.signal.set()
         for provider in (self.primary, self.reasoning, self.talk):
             if provider:
                 provider.cancel()
@@ -100,6 +103,8 @@ class Session:
         self.pending = []
         self.point = None
         self.watch = None
+        with self.inbox.changed:
+            self.inbox.pending.clear()
         self.status = "idle"
 
     def update(self):
@@ -113,10 +118,12 @@ class Session:
         with self.guard:
             if self.status == "idle":
                 self.update()
+            del self.trace[:-512]
             state = self.view
             workers = self.machine.workers(state["revision"], state["tx"]) if self.status == "idle" else ()
             return {"status": self.status, "connected": self.connected, "configured": bool(self.primary),
                     "ticket": asdict(self.cycle.draft.ticket) if self.status == "preview" else None,
+                    "temporary": bool(self.cycle and self.cycle.proposed),
                     "messages": self.messages.copy(), "pending": self.pending.copy(), "error": self.error,
                     "canUndo": state["canUndo"], "workspace": compact(state),
                     "workers": [asdict(w) for w in workers], "point": self.point,
@@ -126,7 +133,10 @@ class Session:
 
     def failure(self, error):
         if self.cycle:
-            self.cycle.draft.abort()
+            try:
+                self.cycle.draft.abort()
+            except (OSError, ValueError, ProtocolError):
+                error = Uncertain()
             self.cycle = None
         self.status = "idle"
         self.pending = []
@@ -169,7 +179,9 @@ class Session:
         if self.reasoning:
             self.reasoning.connect()
         with self.guard:
-            if not signal.is_set():
+            if signal.is_set():
+                return
+            if self.signal is signal:
                 self.connected = True
                 self.status = "idle"
                 self.deliveries = 0
@@ -179,7 +191,7 @@ class Session:
             if signal.is_set():
                 return
             policy = Decision(self.primary, signal, fallback=self.reasoning, trace=self.trace)
-            cycle = self.cycle = Cycle(self.machine, policy, text, ticket, tuple(self.history), self.point)
+            cycle = self.cycle = Interactive(self.machine, policy, text, ticket, tuple(self.history), self.point)
             self.point = None
         outcome = cycle.run()
         message = None
@@ -195,8 +207,9 @@ class Session:
                 return
             cycle.draft.current()
             self.history = [*self.history[-3:], text]
-            if outcome.disposition == "preview":
-                self.pending = describe_change(self.view, cycle.state)
+            if outcome.disposition in ("preview", "worker"):
+                self.pending = ([cycle.proposed.label] if cycle.proposed else
+                                describe_change(self.view, cycle.state))
                 if not self.pending:
                     raise ValueError("No visible change")
                 self.status = "preview"
@@ -207,7 +220,7 @@ class Session:
                 self.note(render(display))
             if message:
                 self.note(message, "discussion")
-                self.history.append(message[:1024])
+                self.trace.append({"kind":"discussion", "mode":outcome.disposition})
             elif outcome.wake:
                 self.watch = {"id": 0, "mask": outcome.wake, "text": text}
                 self.note("Waiting for " + Wake(outcome.wake).name.lower() + ".")
@@ -215,11 +228,21 @@ class Session:
                 self.note("I didn’t make any changes.")
 
     def admit(self, ticket):
-        if ticket.matches(self.view):
+        if ticket.matches(self.view) or ticket == self.worker_ticket:
             return
         if not self.cycle or self.status != "preview" or ticket != self.cycle.draft.ticket:
             raise Superseded
         before = self.view
+        if self.cycle.proposed:
+            worker = self.cycle.confirm_worker(self.capacity)
+            self.worker_ticket = ticket
+            self.cycle = None
+            self.pending = []
+            self.status = "idle"
+            self.note(f"Worker {'A' if worker.handle == 201 else 'B'}: {worker.phase}. Value: {worker.value}.")
+            if worker.phase in ("done","failed"):
+                self.emit(Wake.COMPLETION if not worker.error else Wake.FAILURE, worker.value)
+            return
         saved = self.cycle.draft.commit()
         self.view = saved
         self.cycle = None
@@ -344,7 +367,8 @@ class Session:
                 before = self.view
                 self.view = self.machine.request(words)
                 effects = describe_change(before, self.view)
-                self.trace.append({"kind": "materialized" if op != "undo" else "guest",
+                ran = op == "invoke" or op == "append" and any(f["event"] == 1 for f in before["functions"])
+                self.trace.append({"kind": "materialized" if ran else "guest",
                                    "action": words, "effects": effects, "elapsed_ms": self.machine.elapsed[-2]})
                 if op == "append":
                     self.emit(Wake.ARRIVAL, len(self.view["rows"]))

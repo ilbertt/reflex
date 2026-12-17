@@ -18,7 +18,8 @@ answer key. Data are synthetic. Human acceptance is outside this report.
   structured effects. It cannot certify free prose or that a clarification
   was useful. The limited display vocabulary does not cover every authored
   answer, in particular named refusals. Do not repair responses in grading.
-* **B.** On the simulated trajectories disabled did nothing, getting 4/32
+* **B.** Fresh GS1-0.8B on the Mac CPU got **10/32**, below the 24/32
+  gate. On the simulated trajectories disabled did nothing, getting 4/32
   and missing 35 effects. Always first (explicit wait) got 2/32, missing 29
   and adding 38. Random valid decisions got 2/32, missing 30 and adding 74.
   None solved both members of a pair. This panel has arrivals and timers;
@@ -44,6 +45,32 @@ answer key. Data are synthetic. Human acceptance is outside this report.
 
 The hand-adaptive policy reacts to preference reversal but does not beat
 earliest deadline here. This is a strong baseline, not a neural result.
+
+### Reactive decisions · fresh Mac FP32, simulated Boat events
+
+| Conditioning | Sequences | Both sides | Missed effects | Extra effects | Calls |
+|---|---:|---:|---:|---:|---:|
+| Original | 10/32 | 2/16 | 12 | 48 | 157 |
+| State masked | 8/32 | 1/16 | 27 | 15 | 78 |
+| Objective shuffled | 0/32 | 0/16 | 27 | 47 | 109 |
+
+Original-only versus masked-only: 7 vs 5. Original-only versus
+objective-shuffled-only: 10 vs 0. Both-correct original pairs: B04
+(armed versus unarmed) and B13 (different objectives). The narrow
+sensitivity gate passes at these point estimates. Masking does not
+hide legality or available worker handles, and it also removes result
+operands from the candidate pool. Objective shuffling crosses tasks;
+it is not equivalent to changing only the user's preferred worker.
+No inference about out-of-panel superiority follows.
+
+Many unnecessary actions were repeated notifications and waits after
+successful dispatch. The simulator allows up to three effects per event;
+the live session currently takes one. For the original 157 decisions
+13 had only one eligible choice. Reference-mode prefix hits: zero.
+Service p50/p95 2463/2634 ms, round-trip 2512/5537 ms. The latter
+includes shared-service queueing. This is **not** GPU performance.
+An exploratory binary stopping question caused premature completion at
+allocation (0 instead of 47); it did not solve the direct-memory failure.
 
 ## Engineering and product
 

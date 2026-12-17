@@ -26,16 +26,24 @@ FILES = {"/": ("index.html", "text/html; charset=utf-8"),
 
 
 class Handler(PersonalHandler):
+    def reply(self, obj, code=200, mime="application/json"):
+        try:
+            super().reply(obj, code, mime)
+        except (BrokenPipeError, ConnectionResetError):
+            # Navigation can close a pending poll. Never send a second reply
+            # on a dead stream or repeat an action whose response was lost.
+            self.close_connection = True
+
     def do_GET(self):
         if not self.allowed():
             return self.reply({}, 403)
         if self.path == "/state":
             try:
                 state = self.server.session.state()
-                return self.reply(dict(state, voice=bool(self.server.voice), workspaceName=self.server.workspace,
-                                       fixture=self.server.fixture))
             except (OSError, ValueError, RuntimeError):
                 return self.reply({"error": "Waiting for the local machine."}, 503)
+            return self.reply(dict(state, voice=bool(self.server.voice), workspaceName=self.server.workspace,
+                                   fixture=self.server.fixture))
         if self.path not in FILES:
             return self.reply({}, 404)
         file, mime = FILES[self.path]

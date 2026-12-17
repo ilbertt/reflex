@@ -27,6 +27,7 @@ class Event:
     kind: Wake
     value: int
     at_ns: int = field(default_factory=time.monotonic_ns)
+    owner: str | None = None
 
 
 class Inbox:
@@ -38,7 +39,8 @@ class Inbox:
 
     def deliver(self, objectives: list[dict], event: Event) -> int:
         with self.changed:
-            ready = [(obj["id"], event) for obj in objectives if event.kind & obj["mask"]]
+            ready = [(obj["id"], Event(event.kind, event.value, event.at_ns, obj.get("text")))
+                     for obj in objectives if event.kind & obj["mask"]]
             if len(ready)+len(self.pending) > 64:
                 raise BufferError("Wake queue full")
             self.pending.extend(ready)
@@ -118,7 +120,8 @@ def react(machine: Machine, policy: Decision, objective_id: int, event: Event,
         if initial["tx"]:
             raise Superseded
         obj = temporary or next((o for o in initial["objectives"] if o["id"] == objective_id), None)
-        if obj is None or not obj["mask"] & event.kind:
+        if (obj is None or not obj["mask"] & event.kind or
+                event.owner is not None and event.owner != obj["text"]):
             raise Superseded
         rev = initial["revision"]
         jobs = machine.workers(rev)
@@ -131,6 +134,7 @@ def react(machine: Machine, policy: Decision, objective_id: int, event: Event,
         now = machine.state()
         if now != initial or jobs != machine.workers(rev):
             raise Superseded
+        policy.check()
         policy.trace.append({"kind": "validation", "revision": rev, "objective": objective_id})
         if result.op in VALID:
             machine.immediate([result.op, rev, 0, result.handle])

@@ -297,7 +297,7 @@ class Cycle:
             actions.append((95, "Escalate this decision to the reasoning model"))
         return actions
 
-    def perform(self, op: int) -> None:
+    def perform(self, op: int) -> Outcome | None:
         match op:
             case 11:
                 self.field()
@@ -354,6 +354,8 @@ class Cycle:
                     return Outcome("preview", self.displays)
                 wake = self.ask("Which event should wake me?", [(w.value, w.name.lower()) for w in Wake])
                 return Outcome("wait", self.displays, wake)
-            self.perform(op)
+            handoff = self.perform(op)
+            if handoff is not None:
+                return handoff
             self.steps.append(dict(menu)[op])
         raise EndOfBudget("Action limit")

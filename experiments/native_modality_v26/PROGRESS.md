@@ -64,3 +64,13 @@ not the independent replay. Optional local two-thread GS1 ran natively.
 Two opposed microprobes succeeded, then a different server instance handled
 actual guest worker grants. The subsequent direct memory attempt reached
 its deadline. Retain `live-failed.json`. No GPU was provisioned.
+
+`9b26842` published and selected for a full independent public build. The
+development replay is separate. B original and masked ran with Mac native
+GS1 and a Boat simulator. The post-pilot stop variant committed 0 rather
+than 47: allocation alone was mistaken for completion. Never count that
+as correct. Masking leaves validity and typed options partly informative.
+Initial idle-close regression fixture was malformed and the old server
+correctly rejected it. Corrected the messages and verified two consecutive
+API replies. Added session-only temporary worker consent, idle recovery,
+late-worker refusal and stale-objective tests. Preserve the A/B code pin.

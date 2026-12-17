@@ -160,11 +160,12 @@ function render() {
     find("thread").scrollTop = find("thread").scrollHeight;
   }
   find("draft").hidden = !preview;
+  find("save").textContent = s.temporary ? "Approve job action" : "Save changes";
   find("proposal").textContent = s.pending.join("\n");
   find("save").disabled = find("discard").disabled = !preview;
   find("undo").disabled = !idle || !s.canUndo;
   find("activity").textContent = ({thinking:"Considering your request…", reacting:"Responding to a change…",
-    connecting:"Connecting…", preview:"Nothing has been saved yet."})[s.status] || "";
+    connecting:"Connecting…", preview:s.temporary ? "Temporary work ends on shutdown." : "Nothing has been saved yet."})[s.status] || "";
   find("stop").hidden = !busy;
   find("stop").disabled = !busy;
   find("send").hidden = busy;

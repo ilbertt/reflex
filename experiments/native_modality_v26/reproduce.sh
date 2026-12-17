@@ -12,7 +12,7 @@ unset GH_TOKEN GITHUB_TOKEN REFLEX_LIVE_KEY
 test -z "$(git status --porcelain)"
 mkdir -p "$d/guest" "$d/control"
 python3 -m "$p.panel.check"
-python3 -m unittest -v "$p.test_events" "$p.test_gs1"
+python3 -m unittest -v "$p.test_events" "$p.test_gs1" "$p.test_session"
 if [[ ${REFLEX_V26_RESTORE_ONLY:-0} == 1 ]]; then
   if [[ -n ${REFLEX_V26_CACHE:-} ]]; then
     cp "$REFLEX_V26_CACHE/reflex-v26-images.tar.gz" "$d/guest/"
@@ -30,6 +30,7 @@ fi
 elf="$d/guest/reflex-v26.elf"
 python3 -m "$p.guest.check" "$elf" "$d/check"
 python3 -m "$p.guest.cycle_check" "$elf" "$d/cycle"
+python3 -m "$p.guest.session_check" "$elf" "$d/session"
 python3 -m "$p.guest.materialize_check" "$elf" "$d/materialize"
 for pair in A-disabled B-disabled B-first B-random; do
   python3 -m "$p.evaluate" "${pair%-*}" "$d/control/$pair" --arm "${pair#*-}" --image "$elf"

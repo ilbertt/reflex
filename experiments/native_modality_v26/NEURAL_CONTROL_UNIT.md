@@ -41,11 +41,20 @@ permits cleanup of a failed worker and input selection at dispatch; the real
 guest initializes a worker with operands before granting its first quantum.
 Events awaiting delivery and in-flight work are not durable.
 
+The interactive client adds an opt-in temporary job path, outside the
+registered A/B alternatives. Worker choice, operation, two operands, length
+and subsequent grants are scored separately. A temporary proposal returns
+directly to the human for approval. Validate the worker snapshot and
+capacity immediately before acting. A replayed approval must not grant an
+extra step. The session clears queued deliveries on interruption; changing
+a subscription cannot inherit an event addressed to another objective.
+
 `service.py` serves v24 numerical frames on one loopback port and an
 optional, separately authenticated discussion socket on another. No score
 request can carry an executable text result. Generated discussion is
 display-only and is not a trusted statement of workspace fact. Prior
-utterances condition future choices but cannot grant consent. Free text
+human utterances condition future choices but cannot grant consent.
+Discussion replies are not fed back to the operational scorer. Free text
 can still be wrong; UI labeling and the separate saved pane do not prove
 the zero-false-claims gate. The inspector shows selected alternatives,
 timing and validation, never model-private reasoning.

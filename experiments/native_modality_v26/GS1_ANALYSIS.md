@@ -67,3 +67,6 @@ The separate `guest.stop_probe` is exploratory: same human request on a
 fresh guest without the two preloaded workers or objective, and a binary
 completion question before subsequent operations. A different initial state
 and service load are confounds. Do not pool it with the original attempt.
+It selected allocation (0.526) and then finish (0.817) without a write.
+With simulated consent the cold result was 0, not 47. This is a failed
+objective, not an acceptable alternative response.
