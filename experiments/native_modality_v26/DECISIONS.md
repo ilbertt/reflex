@@ -1,0 +1,24 @@
+# Decision log
+
+2026-12-17. This milestone supersedes previous v26 proposals. The experiment
+is whether a model controls the next state transition after a change, not
+whether a chat transcript looks useful. Never inspect reserved user data.
+
+1. Keep v25 as a separate launcher and immutable evidence. New guest layout,
+   fresh workspace root, no automatic migration. Extend the v25 builder and
+   R16 runtime rather than rewriting the machine. Preserve the existing
+   timeout, late samples and write fence.
+2. Use numerical choices for actions, operands, events, scope and output.
+   The v25 manual append is not a neural actuator. Put insertion in the
+   guest transaction. Do not infer completion from schema creation. No
+   implicit invocation of slot zero, even when it happens to be correct.
+3. Use a shared legal menu, not a workflow generator. Remove prompt recipes
+   for totals, products and conditional counts from the primary comparison.
+   Disable inference at the provider boundary for negative controls.
+4. Evaluate acquisition on a newly chosen expression, not a cached output.
+   No extraction of the correct program by the compiler or verifier. A
+   rejected candidate is a failure, not a signal for oracle-guided search.
+5. Prioritize a small, untrained GS1 head and the pinned Qwen reference.
+   Qualify both before paid evaluation; no infrastructure reserved between
+   experiments. Larger checkpoints are exploratory, never replacements for
+   a poor predeclared result.
