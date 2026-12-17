@@ -121,13 +121,39 @@ class Cycle:
             if col["type"] == "number":
                 value = self.literal(prompt, () if old is None else (old,))
             else:
-                options = self.words + ([] if old is None else [old])
+                options = self.words + [""] + ([] if old is None else [old])
                 value = self.string(prompt, list(dict.fromkeys(options)))
             row.append(value)
         self.stage(*([25, target] if target else [24]), *row_words(self.state, row))
 
     def row_id(self, prompt: str) -> int:
         return self.ask(prompt, [(-i-1, f"Record {i+1}: {row}") for i, row in enumerate(self.state["rows"])])
+
+    def inspect(self) -> None:
+        s = self.state
+        menu = [(0, "saved overview"), (1, "record count"), (2, "field count")]
+        if s["columns"]:
+            menu += [(3, "field type"), (4, "value at a record and field")]
+        item = self.ask("Which observation should be shown?", menu)
+        if item == 0:
+            self.displays.append({"saved": compact(s)})
+        elif item in (1, 2):
+            name, key = ("rows", "rows") if item == 1 else ("fields", "columns")
+            self.displays.append({"tag": "count", "of": name, "value": len(s[key])})
+        else:
+            index = self.ask("Field?", [(i, f["name"]) for i, f in enumerate(s["columns"])])
+            col = s["columns"][index]
+            if item == 3:
+                kind = "int" if col["type"] == "number" else col["type"]
+                self.displays.append({"tag": "kind", "field": col["name"], "value": kind})
+            else:
+                records = list(range(1, len(s["rows"])+1))
+                choices = dict.fromkeys(records + [n for n in self.numbers if 0 < n <= 256])
+                i = self.ask("Record number?", [(n, f"Record {n}") for n in choices])-1
+                if i < len(s["rows"]):
+                    self.displays.append({"tag": "cell", "row": i, "field": col["name"], "value": s["rows"][i][index]})
+                else:
+                    self.displays.append({"tag": "absent", "row": i})
 
     def scalar(self, prompt: str) -> int:
         mapping = {}
@@ -298,7 +324,7 @@ class Cycle:
                         fn = next(f for f in self.state["functions"] if f["id"] == target)
                         self.displays.append({"name": fn["name"], "value": fn["result"], "id": target})
             case 84:
-                self.displays.append({"saved": compact(self.state)})
+                self.inspect()
             case 85:
                 self.displays.append({"value": self.scalar("Which value should the user see?")})
             case 86:

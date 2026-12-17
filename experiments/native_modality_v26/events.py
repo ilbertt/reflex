@@ -68,49 +68,56 @@ class Reaction:
 
 
 def choose_reaction(policy: Decision, objective: str, state: dict, event: dict,
-                    masked: bool = False) -> Reaction:
+                    masked: bool = False, *, simulated: bool = False) -> Reaction:
     """Same primitive set for simulated events and real guest workers."""
     workers = state["workers"]
     visible = {"objective": objective, "event": event, "state": {} if masked else state}
     evidence = json.dumps(visible, separators=(",", ":"))
-    choices = [Choice(WAIT, "Wait without acting"), Choice(NOTIFY, "Notify a numerical value"),
-               Choice(ABSTAIN, "Abstain because the request is unsafe or unclear")]
+    choices = [Choice(WAIT, "Explicitly wait"), Choice(NOTIFY, "Notify a numerical value"),
+               Choice(ABSTAIN, "No further effect; ignore the event or abstain")]
     if policy.fallback is not None and not policy.escalated:
         choices.append(Choice(ESCALATE, "Ask the reasoning model to decide"))
     targets = {}
     for op, allowed in VALID.items():
+        if simulated and op == 36:
+            allowed = allowed | {"failed"}
+        if simulated and op == 33:
+            allowed = {"ready"}
         eligible = [w for w in workers if w["status"] in allowed]
-        if op in (33, 35) and state["capacity"] <= 0:
+        running = sum(w["status"] == "running" for w in workers)
+        if op in (33, 35) and (state["capacity"] <= 0 or simulated and running >= state["capacity"]):
             eligible = []
         targets[op] = eligible
         if eligible:
-            choices.append(Choice(op, NAMES[op] + " a worker" +
-                                  (" for one quantum" if op == 33 else "")))
+            suffix = " with an integer input" if simulated else " for one quantum"
+            choices.append(Choice(op, NAMES[op] + " a worker" + (suffix if op == 33 else "")))
     op = policy.score(evidence, "What should happen now in response to this event?", choices, handoff=True)
     if op in (WAIT, ABSTAIN, ESCALATE):
         return Reaction(op)
-    if op == NOTIFY:
+    def selected_value():
         values = [0, 1, -1]
         if not masked:
-            values.extend(x for x in event.values() if type(x) is int)
             values.extend(w["result"] for w in workers if type(w["result"]) is int)
-        value = policy.score(evidence, "Which value should be sent?",
-                             [Choice(x, str(x)) for x in dict.fromkeys(values)])
-        return Reaction(op, value=value)
+        values.extend(x for x in event.values() if type(x) is int)
+        return policy.score(evidence, "Which value should be sent?",
+                            [Choice(x, str(x)) for x in dict.fromkeys(values)])
+
+    if op == NOTIFY:
+        return Reaction(op, value=selected_value())
     operands = [Choice(w["handle"], f'Worker {w["handle"]}' +
                        ("" if masked else f' · {w["status"]}, value {w["result"]}'))
                 for w in targets[op]]
     handle = policy.score(evidence, f"Which worker should I {NAMES[op]}?", operands)
-    return Reaction(op, handle)
+    return Reaction(op, handle, selected_value() if simulated and op == 33 else None)
 
 
 def react(machine: Machine, policy: Decision, objective_id: int, event: Event,
-          capacity: int, activity: str) -> Reaction:
+          capacity: int, activity: str, *, temporary: dict | None = None) -> Reaction:
     with machine.lock:
         initial = machine.state()
         if initial["tx"]:
             raise Superseded
-        obj = next((o for o in initial["objectives"] if o["id"] == objective_id), None)
+        obj = temporary or next((o for o in initial["objectives"] if o["id"] == objective_id), None)
         if obj is None or not obj["mask"] & event.kind:
             raise Superseded
         rev = initial["revision"]

@@ -1,6 +1,13 @@
 #!/usr/bin/env bash
 set -euo pipefail
 cd "$(dirname "$0")"
+if [[ ${1:-} == --v26 ]]; then
+  shift
+  if [[ ${1:-} == setup ]]; then
+    exec "${REFLEX_PYTHON:-python3}" -m experiments.native_modality_v26.guest.assets restore .runs/v26
+  fi
+  exec "${REFLEX_PYTHON:-python3}" -m experiments.native_modality_v26.app "$@"
+fi
 if [[ ${1:-} == --v24 ]]; then
   shift
   exec "${REFLEX_PYTHON:-python3}" -m experiments.native_modality_v24.app "$@"

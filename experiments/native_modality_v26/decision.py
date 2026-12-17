@@ -79,7 +79,7 @@ class Decision:
                 "alternatives": [o.word for o in options], "labels": [o.label for o in options],
                 "probabilities": probs, "selected": selected,
                 "elapsed_ms": round((time.monotonic()-start)*1000, 3),
-                "service_ms": reply.get("ms"), "tokens": reply.get("prompt"),
+                "service_ms": reply.get("ms"), "prefill": reply.get("prefill"),
                 "reused": reply.get("reused"), "escalation": retry,
             })
             if not retry:

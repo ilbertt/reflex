@@ -43,3 +43,13 @@ produced −39 disconnected and on cold restart. `fixture.json` SHA-256
 `5127a28a9a1e4c9d5f0fcac90be460a8e35e8a4e0407f347670e5b8e1871dd20`.
 Guest evidence archive SHA-256 `73f76be374a3408cb3ac164dcb5e9bcd2964afb87c2bcf7293f678acb5843a23`.
 Fixture choices are supplied by a test, not neural results.
+
+Controller `06c0b14` on public main. In an isolated Mac browser,
+`./reflex-live --v26 --fresh` ran the named scripted fixture via the real
+score and discussion protocols. Question, clarification and row preview
+left revision 0; double-confirm produced one record. Saved calculation 111.
+Stopped a pending call, disconnected, appended −19 to see −57, undid to
+111, reconnected and shut down. Separate inspector labeled fixture scores.
+Checked desktop and narrow layouts in light and dark. No personal data.
+The first launch lost the executable bit during editing; restored it before
+running. Cold guest read-back, not a model utterance, is the save witness.

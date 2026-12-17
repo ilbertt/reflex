@@ -1,0 +1,22 @@
+<!doctype html>
+<html lang="en"><head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Reflex · Neural control inspector</title>
+<link rel="stylesheet" href="/live.css"><script defer src="/live.js"></script>
+</head><body class="engineering">
+<header><div class="brand">Reflex</div><span id="connection" role="status">Connecting…</span><nav><a href="/">Workspace</a></nav></header>
+<main>
+  <section id="timeline">
+    <h1>Control inspector</h1>
+    <p id="summary"></p><p id="warning" class="warning" role="alert"></p>
+    <div id="events"></div>
+  </section>
+  <aside>
+    <h2>Machine state</h2>
+    <pre id="state"></pre>
+    <h3>Synthetic events</h3>
+    <p>These controls change the simulated environment, not physical hardware.</p>
+    <label>Available slots<select id="capacity"><option>0</option><option>1</option><option>2</option></select></label>
+    <label>Activity<select id="user"><option>idle</option><option>busy</option></select></label>
+  </aside>
+</main></body></html>

@@ -1,0 +1,37 @@
+<!doctype html>
+<html lang="en"><head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Reflex · Workspace</title>
+<link rel="stylesheet" href="/live.css"><script defer src="/live.js"></script>
+</head><body>
+<header>
+  <div class="brand"><svg aria-hidden="true" viewBox="0 0 32 32"><path d="M2 17h6l4-12 6 22 5-15 3 5h4"/></svg>Reflex</div>
+  <span id="connection" role="status">Starting…</span>
+  <nav><button id="link" hidden>Connect</button><a href="/inspect" target="_blank" rel="noopener">Inspector ↗</a><button id="close">Shut down</button></nav>
+</header>
+<main>
+  <section class="conversation" aria-label="Conversation">
+    <div id="thread">
+      <div id="start"><h1>What’s on your mind?</h1><p id="welcome">Opening your workspace…</p></div>
+      <div id="messages" role="log"></div>
+    </div>
+    <div class="dock">
+      <section id="draft" hidden><h2>Review changes</h2><p id="proposal"></p>
+        <button id="save" class="primary">Save changes</button> <button id="discard">Discard</button>
+      </section>
+      <p class="warning" id="warning" role="alert"></p>
+      <div id="activity" aria-live="polite"></div>
+      <form id="composer"><textarea aria-label="Message Reflex" rows="2" maxlength="1024" placeholder="Ask a question or describe what you need"></textarea>
+        <div class="line"><button type="button" id="mic" hidden>Dictate</button><span id="context"></span>
+          <button type="button" id="stop" hidden>Interrupt</button><button class="primary" id="send" disabled>Send ↑</button></div>
+      </form>
+    </div>
+  </section>
+  <aside>
+    <div class="line"><h2>Workspace</h2><button id="undo" disabled>Undo</button></div>
+    <small id="name"></small>
+    <section><h3>Saved information</h3><div id="saved"></div><form id="insert" hidden></form></section>
+    <section><h3>Calculations</h3><div id="results"></div></section>
+    <section><h3>Watching for changes</h3><div id="ongoing"></div></section>
+  </aside>
+</main></body></html>
