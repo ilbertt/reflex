@@ -33,3 +33,13 @@ transferred by digest to `.runs/v26` outside Git. First transfer missed the
 destination directory; created it and verified both digests. The first
 Boat CLI path was absent; used an isolated checksum-verified CLI by its
 canonical basename. No changes to account settings or paid provisioning.
+
+`2a7f19c` verified on public main. Clean controller lab restored both images
+by digest. First integration test exposed a missing target on node packets,
+fixed in the encoder. Second caught an incorrect test opcode (5 selection,
+6 direct append). Third passed 44 fixture decisions including an explicit
+subscription, notification and an actual guest worker. An unseen −13
+produced −39 disconnected and on cold restart. `fixture.json` SHA-256
+`5127a28a9a1e4c9d5f0fcac90be460a8e35e8a4e0407f347670e5b8e1871dd20`.
+Guest evidence archive SHA-256 `73f76be374a3408cb3ac164dcb5e9bcd2964afb87c2bcf7293f678acb5843a23`.
+Fixture choices are supplied by a test, not neural results.
