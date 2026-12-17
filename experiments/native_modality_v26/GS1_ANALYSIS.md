@@ -70,3 +70,13 @@ and service load are confounds. Do not pool it with the original attempt.
 It selected allocation (0.526) and then finish (0.817) without a write.
 With simulated consent the cold result was 0, not 47. This is a failed
 objective, not an acceptable alternative response.
+
+## Boat-native reference follow-up
+
+The same immutable data and upstream revision ran directly on a four-vCPU
+Boat machine, two PyTorch threads and the standard CPU build. Native
+checkpoint identity matched. Initial engine load took 8.073 s, separate
+from data transfer and the external weight hash. Both opposed worker
+requests again selected dispatch and the named worker. Individual calls
+took 7339, 4028, 5220 and 4812 ms. Neither these four samples nor the
+earlier CPU run constitute a matched Qwen or GPU comparison.

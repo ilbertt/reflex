@@ -83,3 +83,16 @@ checks passed. Score receipts regraded without weights. Mac launcher
 initially missed `--local` after other options and selected system Python;
 fixed argument scanning and verified the explicit local entry point against
 a new QEMU disk. `results/mac-request.json` preserves the failed request.
+
+Completed full anonymous public replay at `9b26842cf69e74f08212fe55d652112e385da4d9`
+and a second fresh public checkout at `49b6f97de4078c7a82645f2dc729174ff059c6df`.
+The second used the first build's digest-pinned images and repeated session,
+browser, control and guest checks. Neither regenerated neural scores. Archived
+both receipts separately. No historical guest source changed.
+
+GS1 Mac B completed 5 × 32 sequences. Mac C completed one workload, then
+was interrupted. Stopped the local model and reverse tunnel, removed the
+ephemeral credential and verified closed ports. Use Boat-only computation
+going forward. The same pinned GS1 checkpoint, freshly loaded on Boat,
+chose worker 202 then 201 on the two opposed pilot prompts. Full Boat C,
+D, B and supplemental A are separate runs, never spliced with Mac data.

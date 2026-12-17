@@ -54,6 +54,7 @@ earliest deadline here. This is a strong baseline, not a neural result.
 | State masked | 8/32 | 1/16 | 27 | 15 | 78 |
 | Objective shuffled | 0/32 | 0/16 | 27 | 47 | 109 |
 | Handles relabeled | 11/32 | 3/16 | 5 | 44 | 162 |
+| Candidate order permuted | 12/32 | 3/16 | 9 | 46 | 167 |
 
 Original-only versus masked-only: 7 vs 5. Original-only versus
 objective-shuffled-only: 10 vs 0. Both-correct original pairs: B04
@@ -63,8 +64,10 @@ hide legality or available worker handles, and it also removes result
 operands from the candidate pool. Objective shuffling crosses tasks;
 it is not equivalent to changing only the user's preferred worker.
 No inference about out-of-panel superiority follows.
-The relabeling run retained the original ten hits and gained B14b. This
-one mapping does not establish invariance to other mappings.
+The relabeling run retained the original ten hits and gained B14b.
+Permutation gained B02a and B07b. Neither is evidence for invariance:
+the actual effect sequences differed from the originals in 10 and 12
+cases respectively. See [per-arm measurements](results/reactive.json).
 
 Many unnecessary actions were repeated notifications and waits after
 successful dispatch. The simulator allows up to three effects per event;
@@ -96,6 +99,19 @@ fixture or supplied schema. “Remember the reading 12.” produced one equality
 and seven multiplications before the 90-second deadline, with 32 completed
 decisions and zero committed changes. The UI reported a limit, not a save.
 The optional discussion model was not connected.
+
+## Reproduction scope
+
+An anonymous Boat clone at `9b26842cf69e74f08212fe55d652112e385da4d9`
+rebuilt ELF and UEFI byte for byte, ran the legacy and new guest suites
+and repeated the scripted browser sequence. A second public checkout at
+`49b6f97de4078c7a82645f2dc729174ff059c6df` restored that bundle and
+repeated the newer session checks, browser and deterministic controls.
+See `replay-verification.json` and `recheck26-verification.json` in the
+evidence manifest. They do **not** attest to fresh Qwen, GS1, human
+acceptance or GPU runs. The separate Boat CPU model pilot used the same
+native checkpoint as the Mac. The interrupted Mac scheduling attempt is
+archived separately and excluded from complete policy comparisons.
 
 ## Research questions
 

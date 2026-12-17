@@ -1,0 +1,37 @@
+{
+  "device": "Apple M3 Pro CPU",
+  "threads": 2,
+  "engine": "reference",
+  "precision": "fp32",
+  "checkpoint": "52baaf3922701e3d9ef922c8cce6fef86e2855910d550368767d9a6403cdb4dc",
+  "execution": "simulated events on Boat; fresh native scores over loopback tunnel",
+  "cases_per_arm": 32,
+  "events_per_arm": 44,
+  "gate": 24,
+  "percentiles": ["p50", "p95"],
+  "normal": {
+    "passed":10,"pairs":2,"calls":157,"forced":13,"missed":12,"extra":48,
+    "service_ms":[2463.195,2633.698],"roundtrip_ms":[2511.509,5537.383],
+    "shared_with_pilot":true
+  },
+  "mask": {
+    "passed":8,"pairs":1,"calls":78,"forced":1,"missed":27,"extra":15,
+    "service_ms":[2511.558,4454.804],"roundtrip_ms":[2565.468,4481.476],
+    "normal_only":7,"variant_only":5,"changed_trajectories":27
+  },
+  "shuffle": {
+    "passed":0,"pairs":0,"calls":109,"forced":10,"missed":27,"extra":47,
+    "service_ms":[3035.009,4967.438],"roundtrip_ms":[3095.802,5006.799],
+    "normal_only":10,"variant_only":0,"changed_trajectories":31
+  },
+  "handles": {
+    "passed":11,"pairs":3,"calls":162,"forced":12,"missed":5,"extra":44,
+    "service_ms":[2469.639,3085.510],"roundtrip_ms":[2501.671,3111.724],
+    "normal_only":0,"variant_only":1,"changed_trajectories":10
+  },
+  "order": {
+    "passed":12,"pairs":3,"calls":167,"forced":13,"missed":9,"extra":46,
+    "service_ms":[2390.448,2483.260],"roundtrip_ms":[2420.028,2522.380],
+    "normal_only":0,"variant_only":2,"changed_trajectories":12
+  }
+}

@@ -85,9 +85,23 @@ append.” Confirm. Send “interruption check” and interrupt. Disconnect,
 add −19 manually, see −57 and undo to 111. Reconnect or shut down.
 `--fixture` labels the decisions visibly; do not score this as intelligence.
 
-## Local GS1-0.8B on a Mac
+## CPU scoring on Boat
 
-On the prepared Mac the shortest path is:
+Keep the laptop as a client. For a Boat CPU lab only, use the native
+GS1 revision from `GS1_ANALYSIS.md` installed under `/tmp/native` (Python
+3.11, CPU torch 2.9.1 and torchvision 0.24.1), the verified 0.8B data-only
+snapshot in `/tmp/gs` and the restored `/tmp/reflex-v26.elf`. No GPU
+provisioning. Run `bash experiments/native_modality_v26/boat_cpu.sh /tmp/run C`
+to score C. Use `A` in separate bounded slices until 24 cases, `B` for an
+independent CPU repeat, `D` for acquisition, and `live` for a guest probe.
+Every invocation loads the weights on Boat, starts a loopback-only numerical
+server, runs the guest client there, and closes the server. Use a fresh
+directory for independent repeats. Preserve failed attempts.
+
+## Optional GS1-0.8B on a Mac
+
+Only for a deliberately short local demo, not evaluation or sustained
+inference. It can heat the laptop. On the prepared Mac the command is:
 
 ```bash
 ./reflex-live --v26 --local --fresh

@@ -35,3 +35,13 @@ multiple serialized calls and may hit the deadline even on a correct path.
 CPU-only GS1 C and D are supplemental; the requested Qwen and hybrid
 comparisons remain independent requirements. Timing includes the private
 tunnel. No training or fallback graphs.
+
+### Compute amendment before supplementary A and D
+
+The initial local trial became a sustained workload. Stop local inference
+and its reverse tunnel. Do **not** run the above A plan on a laptop. Use
+the identical CPU model on included Boat resources for further inference,
+with guest and score process on the same host. Preserve the completed
+first C workload and the interruption on the second as incomplete Mac
+evidence. Run fresh C from the beginning on Boat, not as spliced timings.
+No A or D model attempt ran locally. B Mac results stand on their own.
