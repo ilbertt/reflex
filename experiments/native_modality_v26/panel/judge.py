@@ -35,7 +35,7 @@ def grade(case, observed):
             return _grade_a(case, observed)
         if kind == "B":
             return _grade_b(case, observed)
-    except Exception:
+    except (ValueError, KeyError, TypeError, IndexError, AttributeError):
         return False
     return False
 
@@ -202,12 +202,12 @@ def _effects_ok(effects):
             return False
         if op == "notify" and (not _keys(effect, ("op", "value")) or not _is_int(effect["value"])):
             return False
-        if op in ("suspend", "resume", "cancel") and (not _keys(effect, ("op", "handle")) or effect["handle"] not in (201, 202)):
+        if op in ("suspend", "resume", "cancel") and (not _keys(effect, ("op", "handle")) or not _is_int(effect["handle"]) or effect["handle"] not in (201, 202)):
             return False
         if op == "dispatch":
             if not _keys(effect, ("op", "handle", "value")):
                 return False
-            if effect["handle"] not in (201, 202) or not _is_int(effect["value"]):
+            if not _is_int(effect["handle"]) or effect["handle"] not in (201, 202) or not _is_int(effect["value"]):
                 return False
     return True
 
@@ -219,6 +219,16 @@ def _simulate(case):
     for event in case["public"]["events"]:
         out.extend(_step(_RULES[case["id"]], state, workers, event))
     return out
+
+
+def grade_events(case, receipts):
+    """Prevent credit for a right effect dispatched on the wrong event."""
+    state = copy.deepcopy(case["public"]["initial"])
+    events = case["public"]["events"]
+    if len(receipts) != len(events):
+        return False
+    expected = [_step(_RULES[case["id"]], state, state["workers"], event) for event in events]
+    return _same(receipts, expected) and grade(case, {"effects": sum(receipts, [])})
 
 
 def _step(rule, state, workers, event):

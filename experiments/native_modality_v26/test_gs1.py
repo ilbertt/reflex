@@ -1,4 +1,5 @@
 import contextlib
+import math
 import sys
 import threading
 import types
@@ -30,6 +31,9 @@ class Value:
 
 
 class Engine:
+    mode = "reference"
+    runtime_profile = None
+
     def __init__(self):
         self.compiler = Compiler()
         self.identity = {"resolved_model": "GS1-test"}
@@ -49,7 +53,8 @@ class Engine:
         for qid, question in self.compiler.request["questions"].items():
             choices = list(question["criteria"].values())
             winner = choices.index("B") if "B" in choices else 0
-            result[qid] = Value([0.0 if i == winner else -2.0 for i in range(len(choices))])
+            norm = math.log(1+(len(choices)-1)*math.exp(-2))
+            result[qid] = Value([-norm if i == winner else -2.0-norm for i in range(len(choices))])
         return result
 
     def close(self):
@@ -80,11 +85,14 @@ class GS1ProviderTest(unittest.TestCase):
         self.assertEqual((first["index"], second["index"]), (1, 0))
         for result in (first, second):
             self.assertEqual(result["ids"], [0, 1])
-            self.assertEqual(result["scores"], [-2.0, 0.0] if result is first else [0.0, -2.0])
+            self.assertAlmostEqual(result["scores"][1]-result["scores"][0],
+                                   2.0 if result is first else -2.0)
+            self.assertAlmostEqual(sum(map(math.exp, result["scores"])), 1.0)
             self.assertEqual((result["prefill"], result["reused"]), (7, 0))
 
     def test_malformed_native_replies(self):
-        replies = [{}, {"choice": Value([0.0])}, {"choice": Value([0.0, float("nan")])},
+        replies = [{}, {"choice": Value([0.0])}, {"choice": Value([0.0, 0.0])},
+                   {"choice": Value([0.0, float("nan")])},
                    {"choice": Value([0.0, float("inf")])}, {"choice": Value("bad")}]
         for reply in replies:
             with self.subTest(reply=reply):
@@ -113,6 +121,10 @@ class GS1ProviderTest(unittest.TestCase):
             self.provider.choose(self.messages, ["A"], self.event)
 
     def test_batched_shared_context_and_close(self):
+        self.engine.mode = "shared"
+        with self.assertRaises(RuntimeError):
+            self.provider.choose(self.messages, ["A", "B"], self.event)
+        self.engine.runtime_profile = "qualified fixture"
         self.engine.last_stats["cache_hit"] = True
         questions = [{"id": "one", "instructions": "Choose.", "choices": ["A", "B"]},
                      {"id": "two", "instructions": "Choose again.", "choices": ["B", "A"]}]

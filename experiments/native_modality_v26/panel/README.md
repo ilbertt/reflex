@@ -2,7 +2,19 @@
 
 Isolated sessions and a structural oracle. Do not import this package from a model, controller, or guest. `cases.a_cases()` and `cases.b_cases()` return JSON-serializable dicts with `id`, `public`, and `expected`. `judge.grade(case, observed)` is true only when `observed` matches that key and the checks below. It does not call v26 code.
 
-Pass the final observation after every turn. A clarification is optional public text, at most one per turn, and only after the system asks. The judge never sees whether it was used. Expected state is the resolved state.
+Collect actual receipts after each turn and pass the final observation once
+per case. At most one authored clarification per case, only if asked.
+The judge never sees whether it was used. Expected state is the resolved state.
+`python3 -m experiments.native_modality_v26.panel.check` verifies the canonical
+case digest and checks the oracle on deliberately perturbed outputs.
+
+The author had no controller files. The lead read the cases for feasibility
+before implementing the runner. This is a fixed independent authoring and
+scoring boundary, **not** designer blinding. Most A requests specify a
+six-field schema; questions without one and actual mid-stream resource
+changes require separate engineering probes. B measures actions on a
+simulated resource state. A final list of effects alone cannot distinguish
+the same action on the wrong event; verify each event prefix separately.
 
 ## Observed
 

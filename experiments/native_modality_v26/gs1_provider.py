@@ -64,9 +64,9 @@ class GS1Provider:
         """Return the v24 numerical result; IDs are zero-based choice positions."""
         question = {"id": "choice", "instructions": "Select the best option for the conversation.",
                     "choices": choices}
-        return self.choose_questions(messages, [question], cancelled, shared=False)["choice"]
+        return self.choose_questions(messages, [question], cancelled)["choice"]
 
-    def choose_questions(self, messages, questions, cancelled, *, shared=True):
+    def choose_questions(self, messages, questions, cancelled):
         """Evaluate ordered question dictionaries over one shared native state.
 
         Each question has id, instructions and choices. The returned insertion-
@@ -76,7 +76,7 @@ class GS1Provider:
         if cancelled.is_set():
             raise InterruptedError()
         state = self._messages(messages)
-        if not isinstance(questions, (list, tuple)) or not questions:
+        if not isinstance(questions, (list, tuple)) or not 1 <= len(questions) <= 16:
             raise ValueError("questions must be a nonempty list or tuple")
         native = {}
         for question in questions:
@@ -101,6 +101,9 @@ class GS1Provider:
                 raise ValueError("native candidate order differs from request")
             if cancelled.is_set():
                 raise InterruptedError()
+            shared = self.engine.mode == "shared"
+            if shared and self.engine.runtime_profile is None:
+                raise RuntimeError("Shared scoring requires a qualified runtime profile")
             try:
                 import torch
                 with torch.inference_mode():
@@ -108,6 +111,8 @@ class GS1Provider:
                         compiled, tenant=self._tenant,
                         mode="shared" if shared else "reference", cancelled=cancelled.is_set)
             except TimeoutError as error:
+                if not cancelled.is_set():
+                    raise
                 raise InterruptedError() from error
             if cancelled.is_set():
                 raise InterruptedError()
@@ -126,6 +131,8 @@ class GS1Provider:
                                or not math.isfinite(x) for x in scores)):
                     raise ValueError("malformed native log probabilities")
                 scores = [float(x) for x in scores]
+                if max(scores) > 0 or abs(sum(map(math.exp, scores))-1) > 1e-5:
+                    raise ValueError("Unnormalized native distribution")
                 results[qid] = {
                     "index": max(range(count), key=scores.__getitem__),
                     "prefill": compiled.input_tokens,
@@ -134,8 +141,9 @@ class GS1Provider:
                     "ids": list(range(count)),
                     "scores": scores,
                 }
-            reused = (len(compiled.state) if shared and
-                      getattr(self.engine, "last_stats", {}).get("cache_hit", False) else 0)
+            stats = self.engine.last_stats
+            reused = (len(compiled.state) if shared and stats.get("cache_hit")
+                      and not stats.get("runtime_profile_fallback") else 0)
             for result in results.values():
                 result["reused"] = reused
             return results

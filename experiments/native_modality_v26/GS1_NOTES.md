@@ -24,7 +24,11 @@ Loading requires the separately installed native `gs1` runtime, compatible Trans
 
 BF16 is native autocast, not a claim that every operation is BF16: decision-head compute follows checkpoint configuration, and GS1 performs probability normalization/log-softmax in FP32. `load(..., precision="fp32")` selects native FP32 language execution.
 
-`choose()` uses the reference path and reports no prefix reuse. `choose_questions(messages, questions, cancelled, shared=True)` compiles all question branches over one state and requests native shared inference for text inputs. Each question is `{"id": str, "instructions": str, "choices": list[str]}`. The Engine's bounded, tenant-keyed cache can reuse the shared state prefix on warm calls; `reused` is state tokens only on an actual reported hit. This direct shared path is not a qualified CUDA-graph/runtime-profile performance claim.
+`choose()` and `choose_questions(messages, questions, cancelled)` use the loaded
+engine's mode. Shared mode requires a qualified runtime profile. Each question
+is `{"id": str, "instructions": str, "choices": list[str]}`. The bounded,
+tenant-keyed cache may reuse the state prefix. `reused` counts state tokens
+only on a reported hit without profile fallback. The reference path reports zero.
 
 `prefill` is `compiled.input_tokens`: logical native input tokens (state plus every question suffix), not character estimates or generated tokens. Batch results repeat whole-request `prefill`/`reused` totals, so do not sum them across answers. GS1 decisions have zero generated output tokens. `ms` includes compilation, inference and result validation.
 
