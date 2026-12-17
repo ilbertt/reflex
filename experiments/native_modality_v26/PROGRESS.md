@@ -18,3 +18,18 @@
 * Pi probes succeeded. Two isolated packages launched. No live v26 model
   results. Next: freeze independent panel, integrate guest actions and verify
   the recurrent path first. Record test evidence and negative runs here.
+
+## Boat guest checkpoint
+
+Protocol `2484cdf`, integrated panel and adapter checks `34dbbf5`, both
+verified on public main. Panel SHA-256 `127735977bcc6ecc91e1533a3fa3d224f0669e09e01f5454566249cc5fce2b24`.
+The guest builds on the restored v19 baseline with v20–23 resident weights.
+Real direct boot passed immediate arithmetic, two independent VM contexts,
+overflow rollback, append-driven execution, lost acknowledgment, intentional
+repeat and cold undo. Firmware boot ran the retained workspace checks.
+The predecessor replay and retained suite completed. Nine event/provider
+contract tests passed; not live inference. Boot delta and compact evidence
+transferred by digest to `.runs/v26` outside Git. First transfer missed the
+destination directory; created it and verified both digests. The first
+Boat CLI path was absent; used an isolated checksum-verified CLI by its
+canonical basename. No changes to account settings or paid provisioning.
