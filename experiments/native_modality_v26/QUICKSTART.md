@@ -11,8 +11,8 @@ here orders a GPU. Do not mount physical media or a v25 disk.
 ```
 
 The verified development machine already has both images; skip setup there.
-Until an evidence release exists, a clean checkout needs the build route,
-not the release downloader. The first restore needs the public v11 tensor
+The downloader targets the separate `native-modality-v26-cpu-evidence`
+checkpoint. The first restore needs the public v11 tensor
 base. The Mac app verifies the full resulting ELF before opening QEMU.
 Offline on a *blank* disk means empty, not an intelligence demo. Open the
 displayed inspector link to see actual guest state. Choose **Shut down**.

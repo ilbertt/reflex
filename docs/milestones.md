@@ -1,5 +1,11 @@
 # Reflex milestone archive
 
+[v26 CPU engineering checkpoint](https://github.com/ilbertt/reflex/releases/tag/native-modality-v26-cpu-evidence)
+preserves the neural control loop, two guest workers, GS1 CPU decisions,
+boot media, failed and scripted demonstrations, and disconnected numerical
+graphs. See the [scorecard and research limits](../experiments/native_modality_v26/REPORT.md).
+This is not the final GS1–Qwen comparison or private product acceptance.
+
 [v25 Reflex Personal](https://github.com/ilbertt/reflex/releases/tag/native-modality-v25-evidence) adds first-class computations, scoped scheduling and local personal workspaces. Use `native-modality-v25-evidence` with the [quick start](../experiments/native_modality_v25/QUICKSTART.md), [engineering and research results](../experiments/native_modality_v25/REPORT.md) and [independent receipt](https://github.com/ilbertt/reflex/releases/download/native-modality-v25-evidence/clean-checkout-verification.json). The five private objectives remain reserved.
 
 [v24 Reflex Live](https://github.com/ilbertt/reflex/releases/tag/native-modality-v24-evidence) preserves the external numerical controller, standalone guest, application disks, interactive client, human-input recordings and evaluation receipts. Use `native-modality-v24-evidence` with the [launcher guide](../experiments/native_modality_v24/README.md), [results](../experiments/native_modality_v24/REPORT.md) and [independent receipt](https://github.com/ilbertt/reflex/releases/download/native-modality-v24-evidence/clean-checkout-verification.json).

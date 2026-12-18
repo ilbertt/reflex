@@ -6,7 +6,7 @@ from unittest.mock import patch
 from ...native_modality_v17 import assets
 from ...native_modality_v25.guest.assets import BASE
 
-TAG = "native-modality-v26-evidence"
+TAG = "native-modality-v26-cpu-evidence"
 RELEASE = f"https://github.com/ilbertt/reflex/releases/download/{TAG}"
 ELF, UEFI, BUNDLE = "reflex-v26.elf", "reflex-v26-uefi.img", "reflex-v26-images.tar.gz"
 META = Path(__file__).resolve().parents[1] / "results/images.json"

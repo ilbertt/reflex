@@ -185,6 +185,18 @@ archived separately and excluded from complete policy comparisons.
 
 ## Research questions
 
+| Acceptance gate | CPU checkpoint verdict |
+|---|---|
+| Recurrent observation, checked direct mutation, independent workers, cold storage | Exercised on the emulated guest; not on physical hardware |
+| Exactly-once acknowledged writes, interrupted work, pure questions | Passed in the tested fault and fixture cases, not a universal proof |
+| Blank-workspace objectives | GS1 supplementary 0/24 (monitor only); primary Qwen not measured |
+| Reactive behavior, state/objective sensitivity | 10/32 in both live-score runs; original sensitivity gate not established |
+| Scheduler adaptation | Switched on both paired workloads; two missed deadlines versus zero for EDF |
+| Materialization and objective change | Explicit linked editor 2/3, modification 0/2; no autonomous acquisition |
+| No-inference execution and reuse | Both installed graphs correct on 14/14 total held-out inputs each across two suites; correctness-matched crossover undefined |
+| Matched GS1/Qwen latency, hybrid benefit | Not measured; no GPU was provisioned |
+| Interaction and independent acceptance | Scripted sequence passed; guided live objective failed; no private rating or general zero-false-claims result |
+
 1. **New neural decisions:** selecting a quantum grant and routing it to
    the named worker; allocation, destination and write-value selection in a draft.
 2. **Direct state:** yes. The guided controller saved 37 to a cell without
