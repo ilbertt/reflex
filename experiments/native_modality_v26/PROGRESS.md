@@ -134,3 +134,10 @@ grid at `a261b4c`. All 300 answers regraded. Literal replay of each D
 prefix ran against seven new guest inputs. All archives transferred by
 digest. Live context selection and empty-value tests pass on Boat; the
 scored panel and separately pinned guided demo retain their original scope.
+
+December 18: the supplementary blank run finished 0/24 and the reuse run
+finished 5/7 and 0/7 for immediate GS1 versus 7/7 twice offline. Both
+Boat sandboxes stopped automatically. Their `/tmp` archives did not survive
+resume. The reuse records were in `/home/user` and repacked byte-for-byte
+to the original digest. Only the monitor summary and digest survived for A;
+do not characterize its individual GS1 cases or claim an independent regrade.

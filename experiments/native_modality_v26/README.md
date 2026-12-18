@@ -42,6 +42,19 @@ Set `REFLEX_V26_CACHE` to the directory containing the boot delta before
 publication. The boot identities are in `results/images.json`. `results/SHA256SUMS`
 records archived artifacts; a recorded digest alone is not public availability.
 
+After publication, on a fresh public checkout, verify **all** listed assets
+and re-execute the recorded numerical graphs, literal operations and guided
+film receipts without model weights. Use two new directories:
+
+```bash
+bash experiments/native_modality_v26/verify_evidence.sh /tmp/assets26 /tmp/check-assets26
+```
+
+`REFLEX_ARCHIVED_ONLY=1` accepts a populated asset directory instead of
+downloading the release again. Image reconstruction also needs the public
+v11 base. The final clean-clone receipt is separate from the source
+manifest so it can identify the exact commit it verifies.
+
 ## Evaluation
 
 Run from the root. Give each arm a new directory. No raw disks in Git.
@@ -57,6 +70,7 @@ python3 -m "$p.guest.materialize_check" "$elf" /tmp/d-check
 # Release assets: use an empty directory for anonymous verification.
 python3 -m "$p.evidence" /tmp/evidence
 # Archived comparisons only, from the directory of verified evidence assets:
+python3 -m "$p.scorecard" /tmp/evidence
 python3 -m "$p.paired" /tmp/evidence
 python3 -m "$p.bench_report" /tmp/evidence/boat-benchmark.jsonl
 python3 -m "$p.trace_replay" /tmp/evidence/boat-D.tgz "$elf" /tmp/literal-replay

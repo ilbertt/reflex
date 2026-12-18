@@ -21,6 +21,11 @@ answer key. Data are synthetic. Human acceptance is outside this report.
 ## What ran
 
 * **A.** Disabled 0/24 on individual blank guest disks with cold boots.
+  The supplementary GS1 CPU scorer reported **0/24** in 275 completed
+  calls. The [original run summary](results/blank.json) and archive digest
+  survived, but Boat did not restore `/tmp` after the automatic stop.
+  The individual GS1 A trajectories are unavailable for independent regrading.
+  No replacement run was substituted.
   The Qwen 16/24 gate is unmeasured, not failed. The scorer compares
   structured effects. It cannot certify free prose or that a clarification
   was useful. The limited display vocabulary does not cover every authored

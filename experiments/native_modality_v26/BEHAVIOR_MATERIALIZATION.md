@@ -118,3 +118,9 @@ Measure construction / mean per-input savings, rounded up, only when all
 seven repeated results are correct and savings are positive. Report this
 conditional estimate separately, not as the break-even for autonomous D.
 No further graph searches or repairs.
+
+On these seven further inputs, each installed graph scored 7/7 without
+inference. Repeated one-shot GS1 computation got 5/7 for magnitude (14
+calls) and 0/7 for square (21 calls). It returned 4321 twice for magnitude
+and zero for every square. The recorded `boat-reuse.tgz` therefore has
+**no correctness-matched break-even count** for either computation.
