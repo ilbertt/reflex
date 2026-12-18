@@ -31,7 +31,13 @@ def load(name: str, offline: bool = True) -> tuple[object, dict]:
         provider = Provider(model, tok)
     else:
         repo, revision, _ = MODELS[name]
-        provider = GS1Provider.load(name, local_files_only=offline)
+        from gs1.inference.engine import Engine
+        from huggingface_hub import snapshot_download
+
+        # Resolve only the data that pilot.sh stages, not Hub-side Python.
+        directory = snapshot_download(repo_id=repo, revision=revision, local_files_only=offline,
+                                      allow_patterns=["*.json", "*.safetensors", "*.txt", "*.jinja", "*.model"])
+        provider = GS1Provider(Engine.from_pretrained(directory, local_files_only=True))
     torch.cuda.synchronize()
     metrics = dict(model=repo, revision=revision, load_seconds=time.monotonic()-start,
                    peak_bytes=torch.cuda.max_memory_allocated(), gpu=torch.cuda.get_device_name(0))

@@ -185,7 +185,7 @@ archived separately and excluded from complete policy comparisons.
 
 ## Research questions
 
-| Acceptance gate | CPU checkpoint verdict |
+| Acceptance gate | Evidence to date |
 |---|---|
 | Recurrent observation, checked direct mutation, independent workers, cold storage | Exercised on the emulated guest; not on physical hardware |
 | Exactly-once acknowledged writes, interrupted work, pure questions | Passed in the tested fault and fixture cases, not a universal proof |
@@ -194,7 +194,7 @@ archived separately and excluded from complete policy comparisons.
 | Scheduler adaptation | Switched on both paired workloads; two missed deadlines versus zero for EDF |
 | Materialization and objective change | Explicit linked editor 2/3, modification 0/2; no autonomous acquisition |
 | No-inference execution and reuse | Both installed graphs correct on 14/14 total held-out inputs each across two suites; correctness-matched crossover undefined |
-| Matched GS1/Qwen latency, hybrid benefit | Not measured; no GPU was provisioned |
+| Matched GS1/Qwen latency, hybrid benefit | Matched A40 label choices measured; no behavioral or hybrid comparison on that GPU |
 | Interaction and independent acceptance | Scripted sequence passed; guided live objective failed; no private rating or general zero-false-claims result |
 
 1. **New neural decisions:** selecting a quantum grant and routing it to
@@ -207,7 +207,11 @@ archived separately and excluded from complete policy comparisons.
    synthetic workloads. General adaptation is unproved.
 5. **Effective resource management:** all jobs completed, but two misses
    and substantial CPU latency versus zero misses for two hand policies.
-6. **GS1 versus Qwen:** no validated latency, accuracy or efficiency win.
+6. **GS1 versus Qwen:** on the same A40, GS1 used 3.33 GB at load
+   versus 29.54 GB for Qwen, but took 1091 ms versus 66 ms for the
+   median short two-option decision. Both got all ten labels right.
+   This is a memory advantage, not a latency or control-accuracy win.
+   See the [conditions and cache caveat](GS1_ANALYSIS.md).
 7. **Deliberation split:** implemented as separate channels and optional
    handoff; no measured advantage yet.
 8. **Acquisition:** two requested model-authored graphs generalized on the

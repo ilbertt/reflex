@@ -141,3 +141,18 @@ Boat sandboxes stopped automatically. Their `/tmp` archives did not survive
 resume. The reuse records were in `/home/user` and repacked byte-for-byte
 to the original digest. Only the monitor summary and digest survived for A;
 do not characterize its individual GS1 cases or claim an independent regrade.
+
+December 18, GPU follow-up: a single Secure Cloud A40 pilot was authorized,
+not the full A–D evaluation. The first placement failed for capacity. The
+second used a provider-side 20-minute stop and no persistent volume or public
+ports. The only task on the GPU is the public synthetic label benchmark;
+neither sealed cases nor private workspaces were staged. Qwen completed
+12 cells. The GS1 launch initially failed before any score: offline Hub
+resolution required three Python files omitted from the data-only snapshot.
+The retry resolves the same pinned data subset locally and loads the native
+engine from its directory. No scoring code, inputs or weights were changed.
+Retain this as a separate attempt, including the fallback-kernel warning.
+The retry wrote eight cells before the 300-second limit. Both final raw
+traces were copied and checked against pod-side SHA-256 before termination.
+Inventory then showed no pilot pod. The first billing query had no posted
+records; that is not evidence that the pilot cost zero.

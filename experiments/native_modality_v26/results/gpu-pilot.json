@@ -1,0 +1,429 @@
+{
+  "tag": "native-modality-v26-gpu-pilot-evidence",
+  "source": "ad23ab18a53bf923e4d7027d89bfc40e15749cef",
+  "gs_retry_service_sha256": "27a641dbc62c05f77c3f533aa77fa74fa3296b0eeb16cf4900f893b11f14a534",
+  "scope": "In-process synthetic choice microbenchmark only. Not A–D or hybrid.",
+  "runtime": {
+    "gpu": "NVIDIA A40",
+    "driver": "595.112.07",
+    "gs1_torch": "2.9.1+cu128",
+    "qwen_torch": "2.4.1+cu124",
+    "qwen_prefix_check": {
+      "ok": true,
+      "index": 0,
+      "cached_indices": [
+        0,
+        0
+      ],
+      "max_abs": 0,
+      "reused": [
+        0,
+        68
+      ]
+    }
+  },
+  "gs1": {
+    "cells": [
+      {
+        "answers": 10,
+        "batch": 1,
+        "candidates": 2,
+        "correct": 10,
+        "latency_ms": [
+          1091.48,
+          1288.75
+        ],
+        "mse": 0.00000805,
+        "padding": 0,
+        "reused_tokens": 0,
+        "token_range": [
+          59,
+          59
+        ]
+      },
+      {
+        "answers": 40,
+        "batch": 4,
+        "candidates": 2,
+        "correct": 40,
+        "latency_ms": [
+          5215.5,
+          6201.85
+        ],
+        "mse": 0.00000805,
+        "padding": 0,
+        "reused_tokens": 0,
+        "token_range": [
+          170,
+          170
+        ]
+      },
+      {
+        "answers": 10,
+        "batch": 1,
+        "candidates": 2,
+        "correct": 10,
+        "latency_ms": [
+          1305.41,
+          1798.69
+        ],
+        "mse": 0.00863292,
+        "padding": 40,
+        "reused_tokens": 0,
+        "token_range": [
+          299,
+          299
+        ]
+      },
+      {
+        "answers": 40,
+        "batch": 4,
+        "candidates": 2,
+        "correct": 40,
+        "latency_ms": [
+          5610.02,
+          6325.32
+        ],
+        "mse": 0.00863292,
+        "padding": 40,
+        "reused_tokens": 0,
+        "token_range": [
+          410,
+          410
+        ]
+      },
+      {
+        "answers": 10,
+        "batch": 1,
+        "candidates": 8,
+        "correct": 10,
+        "latency_ms": [
+          1106.86,
+          1294.72
+        ],
+        "mse": 9e-8,
+        "padding": 0,
+        "reused_tokens": 0,
+        "token_range": [
+          113,
+          113
+        ]
+      },
+      {
+        "answers": 40,
+        "batch": 4,
+        "candidates": 8,
+        "correct": 40,
+        "latency_ms": [
+          3910.13,
+          4579.08
+        ],
+        "mse": 9e-8,
+        "padding": 0,
+        "reused_tokens": 0,
+        "token_range": [
+          386,
+          386
+        ]
+      },
+      {
+        "answers": 10,
+        "batch": 1,
+        "candidates": 8,
+        "correct": 10,
+        "latency_ms": [
+          1393.77,
+          1719.71
+        ],
+        "mse": 0.00038304,
+        "padding": 40,
+        "reused_tokens": 0,
+        "token_range": [
+          353,
+          353
+        ]
+      },
+      {
+        "answers": 40,
+        "batch": 4,
+        "candidates": 8,
+        "correct": 40,
+        "latency_ms": [
+          5282.88,
+          7401.11
+        ],
+        "mse": 0.00038304,
+        "padding": 40,
+        "reused_tokens": 0,
+        "token_range": [
+          626,
+          626
+        ]
+      }
+    ],
+    "checkpoint": "cfd8b0eb8ba39b398d3d3750468792efbbfb01cd",
+    "complete": false,
+    "device": "NVIDIA A40",
+    "load_peak_bytes": 3332310016,
+    "loading_s": 8.43413881259039,
+    "missing_cells": [
+      [
+        16,
+        0,
+        1
+      ],
+      [
+        16,
+        0,
+        4
+      ],
+      [
+        16,
+        40,
+        1
+      ],
+      [
+        16,
+        40,
+        4
+      ]
+    ],
+    "model": "bigai/GS1-0.8B"
+  },
+  "qwen": {
+    "cells": [
+      {
+        "answers": 10,
+        "batch": 1,
+        "candidates": 2,
+        "correct": 10,
+        "latency_ms": [
+          66.46,
+          87.74
+        ],
+        "mse": 1.3e-7,
+        "padding": 0,
+        "reused_tokens": 270,
+        "token_range": [
+          62,
+          62
+        ]
+      },
+      {
+        "answers": 40,
+        "batch": 4,
+        "candidates": 2,
+        "correct": 40,
+        "latency_ms": [
+          67.08,
+          67.27
+        ],
+        "mse": 1.3e-7,
+        "padding": 0,
+        "reused_tokens": 2130,
+        "token_range": [
+          248,
+          248
+        ]
+      },
+      {
+        "answers": 10,
+        "batch": 1,
+        "candidates": 2,
+        "correct": 10,
+        "latency_ms": [
+          68.23,
+          69.09
+        ],
+        "mse": 0.00001067,
+        "padding": 40,
+        "reused_tokens": 2670,
+        "token_range": [
+          302,
+          302
+        ]
+      },
+      {
+        "answers": 40,
+        "batch": 4,
+        "candidates": 2,
+        "correct": 40,
+        "latency_ms": [
+          69.72,
+          73.69
+        ],
+        "mse": 0.00001067,
+        "padding": 40,
+        "reused_tokens": 11730,
+        "token_range": [
+          1208,
+          1208
+        ]
+      },
+      {
+        "answers": 10,
+        "batch": 1,
+        "candidates": 8,
+        "correct": 10,
+        "latency_ms": [
+          70.13,
+          70.51
+        ],
+        "mse": 0.00000386,
+        "padding": 0,
+        "reused_tokens": 270,
+        "token_range": [
+          104,
+          104
+        ]
+      },
+      {
+        "answers": 40,
+        "batch": 4,
+        "candidates": 8,
+        "correct": 40,
+        "latency_ms": [
+          71.14,
+          71.33
+        ],
+        "mse": 0.00000386,
+        "padding": 0,
+        "reused_tokens": 3390,
+        "token_range": [
+          416,
+          416
+        ]
+      },
+      {
+        "answers": 10,
+        "batch": 1,
+        "candidates": 8,
+        "correct": 10,
+        "latency_ms": [
+          72.38,
+          73.45
+        ],
+        "mse": 0.00001244,
+        "padding": 40,
+        "reused_tokens": 2670,
+        "token_range": [
+          344,
+          344
+        ]
+      },
+      {
+        "answers": 40,
+        "batch": 4,
+        "candidates": 8,
+        "correct": 40,
+        "latency_ms": [
+          74.38,
+          74.45
+        ],
+        "mse": 0.00001244,
+        "padding": 40,
+        "reused_tokens": 12990,
+        "token_range": [
+          1376,
+          1376
+        ]
+      },
+      {
+        "answers": 10,
+        "batch": 1,
+        "candidates": 16,
+        "correct": 10,
+        "latency_ms": [
+          92.61,
+          93.19
+        ],
+        "mse": 0.00000395,
+        "padding": 0,
+        "reused_tokens": 271,
+        "token_range": [
+          166,
+          167
+        ]
+      },
+      {
+        "answers": 40,
+        "batch": 4,
+        "candidates": 16,
+        "correct": 40,
+        "latency_ms": [
+          93.57,
+          94.02
+        ],
+        "mse": 0.00000395,
+        "padding": 0,
+        "reused_tokens": 5263,
+        "token_range": [
+          664,
+          668
+        ]
+      },
+      {
+        "answers": 10,
+        "batch": 1,
+        "candidates": 16,
+        "correct": 10,
+        "latency_ms": [
+          94.97,
+          95.79
+        ],
+        "mse": 0.00000733,
+        "padding": 40,
+        "reused_tokens": 2671,
+        "token_range": [
+          406,
+          407
+        ]
+      },
+      {
+        "answers": 40,
+        "batch": 4,
+        "candidates": 16,
+        "correct": 40,
+        "latency_ms": [
+          97.41,
+          98.03
+        ],
+        "mse": 0.00000733,
+        "padding": 40,
+        "reused_tokens": 14863,
+        "token_range": [
+          1624,
+          1628
+        ]
+      }
+    ],
+    "checkpoint": "aedcc2d42b622764e023cf882b6652e646b95671",
+    "device": "NVIDIA A40",
+    "load_peak_bytes": 29540483072,
+    "loading_s": 14.761035230010748,
+    "model": "Qwen/Qwen2.5-Coder-14B-Instruct",
+    "peak_bytes": 29677950464
+  },
+  "assets": [
+    {
+      "name": "gpu-q-257c873b843d.jsonl",
+      "sha256": "257c873b843dc05df7f8235f3c4185f4db8d65e247788a9e964ab1dd8f72debe"
+    },
+    {
+      "name": "gpu-gs-6115ad46c429.jsonl",
+      "sha256": "6115ad46c42910c3683135649586e1ec9e757015335233d81a756d25ee2c0c71"
+    },
+    {
+      "name": "gpu-gs-run.log",
+      "sha256": "f823a8c1deda7110ccceab13ede82efd082a7e9560f4cf1053fe85dc426aa00e"
+    },
+    {
+      "name": "gpu-gs-retry.log",
+      "sha256": "f9a08ad390c7686f0e21f4cac08e967111f2a5bbcd0c3ea155fe14b6efdb4eed"
+    },
+    {
+      "name": "gpu-q-run.log",
+      "sha256": "dc65e1b48dddb424068f9a57741a7a21bf7556dd25227393363b625ea66ed4d5"
+    }
+  ]
+}

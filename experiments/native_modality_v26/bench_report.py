@@ -1,16 +1,38 @@
 """Summarize bounded native scaling results; incomplete grids cannot pass."""
+import argparse
 import json
 import math
-import sys
 from pathlib import Path
 
 from .benchmark import quantile
 
 
-def summarize(source):
-    metadata, *grid, peak = map(json.loads, source.read_text().splitlines())
-    if metadata["device"] != "Boat CPU" or peak["linux_max_rss_kib"] <= 0:
-        raise ValueError("Missing CPU load or peak memory")
+def summarize(source, *, partial_gpu=False):
+    metadata, *grid = map(json.loads, source.read_text().splitlines())
+    if partial_gpu:
+        if "gpu" not in metadata or not grid or "samples" not in grid[-1]:
+            raise ValueError("Expected a GPU trace ending at a completed measurement cell")
+        peak = {}
+    else:
+        peak = grid.pop()
+    if "gpu" in metadata:
+        from .gs1_provider import MODELS
+        from ..native_modality_v24.service import MODELS as QWEN
+
+        revisions = {repo: revision for repo, revision, *_ in (*MODELS.values(), *QWEN.values())}
+        if (not metadata["gpu"] or revisions.get(metadata["model"]) != metadata["revision"]
+                or metadata["peak_bytes"] <= 0 or metadata["load_seconds"] <= 0
+                or not partial_gpu and metadata["peak_bytes"] > peak["peak_bytes"]):
+            raise ValueError("Missing or inconsistent GPU model identity, load time or allocation")
+        identity = dict(model=metadata["model"], checkpoint=metadata["revision"],
+                        device=metadata["gpu"], loading_s=metadata["load_seconds"],
+                        load_peak_bytes=metadata["peak_bytes"])
+    else:
+        if metadata["device"] != "Boat CPU" or peak["linux_max_rss_kib"] <= 0:
+            raise ValueError("Missing CPU load or peak memory")
+        identity = dict(model=metadata["model"], checkpoint=metadata["identity"]["checkpoint_id"],
+                        device=metadata["device"], threads=metadata["threads"], precision=metadata["precision"],
+                        loading_s=metadata["loading_s"])
     required = {(n,p,b) for n in (2,8,16) for p in (0,40) for b in (1,4)}
     cells = []
     for record in grid:
@@ -44,12 +66,16 @@ def summarize(source):
                           latency_ms=[round(quantile(times,q),2) for q in (.5,.95)],
                           reused_tokens=sum(s["reused"] for s in samples), correct=correct,
                           answers=len(errors), mse=round(sum(errors)/len(errors),8)))
-    if required:
+    if partial_gpu:
+        identity.update(complete=False, missing_cells=sorted(required))
+    elif required:
         raise ValueError("Missing measurement cells")
-    return dict(model=metadata["model"], checkpoint=metadata["identity"]["checkpoint_id"],
-                device=metadata["device"], threads=metadata["threads"], precision=metadata["precision"],
-                loading_s=metadata["loading_s"], **peak, cells=cells)
+    return dict(**identity, **peak, cells=cells)
 
 
 if __name__ == "__main__":
-    print(json.dumps(summarize(Path(sys.argv[1])),sort_keys=True))
+    parser = argparse.ArgumentParser(description=__doc__)
+    parser.add_argument("trace", type=Path)
+    parser.add_argument("--partial-gpu", action="store_true", help="Report completed cells, never a full-grid pass")
+    args = parser.parse_args()
+    print(json.dumps(summarize(args.trace, partial_gpu=args.partial_gpu), sort_keys=True))

@@ -106,3 +106,50 @@ answer in the same position each time. This is a latency workload, **not**
 evidence of reliable calibration on machine actions. Reference-mode joint
 submission is not a single fused model pass. No GS1-2B/4B or GPU timing
 is inferred from these numbers.
+
+## Same-GPU pilot · 18 December 2026
+
+Both pinned models loaded sequentially on one NVIDIA A40. This is the
+preregistered **in-process synthetic label workload**, not a neural
+controller solving a guest objective. No wide-area connection, guest or
+deliberation was included in the decision timings.
+
+Qwen loaded in 14.76 s, allocated 29.54 GB at load and peaked at 29.68
+GB (decimal, PyTorch allocation, not total device usage). Its prefix
+numerics check passed with maximum absolute difference zero. Across 12
+cells its median submission times ranged from about 66 to 97 ms;
+it selected all 300 recorded labels correctly.
+In every four-question submission, the inputs are identical. Qwen's
+serial provider can return cached scores for the last three requests;
+this measures neither four independent forwards nor general batch throughput.
+
+GS1 first failed before scoring because the Hub resolver requested three
+unstaged Python files. The retry loaded the pinned data directory through
+the installed upstream engine (8.43 s; 3.33 GB allocated at load). The
+runtime reported fallback to the PyTorch implementation rather than its
+optional fast path. For a single short two-option choice, the ten retained
+samples gave median/p95 **1091/1289 ms** for GS1 versus **66/88 ms** for
+Qwen, with both correct on all ten. The comparable extended-context
+single medians were **1305 vs 68 ms**. Thus GS1 used less memory at load
+but did not improve latency on these configurations. These observations
+do not establish an architectural speed ranking, realistic accuracy or
+hybrid benefit.
+
+The 300-second GS1 retry retained **8/12 cells** (2 or 8 alternatives);
+none of the 16-alternative cells finished. No final peak-allocation sample
+was written. Both providers answered all **200/200** matched labels
+correctly. Qwen's median was lower in every matched cell. Low-cost
+diagnostic commands overlapped portions of the GS1 run; the single pilot
+is not an isolated timing replication.
+
+Download the two JSONL assets from `native-modality-v26-gpu-pilot-evidence`.
+Verify against [the digest manifest and per-cell scores](results/gpu-pilot.json)
+and run from the repo root:
+
+```bash
+python3 -m experiments.native_modality_v26.bench_report gpu-q-257c873b843d.jsonl
+python3 -m experiments.native_modality_v26.bench_report gpu-gs-6115ad46c429.jsonl --partial-gpu
+```
+
+The partial flag does not impute failed cells or pretend that memory
+sampled at load was the maximum throughout execution.

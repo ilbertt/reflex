@@ -1,5 +1,10 @@
 # Reflex milestone archive
 
+[v26 same-GPU pilot](https://github.com/ilbertt/reflex/releases/tag/native-modality-v26-gpu-pilot-evidence)
+preserves the A40 label-choice measurements, first GS1 loader failure and
+partial retry. [Metrics and trace digests](../experiments/native_modality_v26/results/gpu-pilot.json).
+It is a provider comparison, not a behavioral evaluation of the hybrid.
+
 [v26 CPU engineering checkpoint](https://github.com/ilbertt/reflex/releases/tag/native-modality-v26-cpu-evidence)
 preserves the neural control loop, two guest workers, GS1 CPU decisions,
 boot media, failed and scripted demonstrations, and disconnected numerical
