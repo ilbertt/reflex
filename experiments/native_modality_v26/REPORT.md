@@ -1,4 +1,11 @@
-# V26 · engineering checkpoint, not a final model comparison
+# V26 · The Neural Control Unit
+
+**Qwen alone performed best on the 32 simulated event sequences, with
+14 successes. No controller met the 24/32 gate.** The hybrid improved on
+GS1 alone but took more calls and more time than Qwen. These are fresh
+scores on an existing independent panel, not new unseen scenarios. The
+new GPU comparison covers B only. The Qwen arms of A, C and D remain
+unmeasured; the supplementary guest and CPU evidence below is separate.
 
 On two supplied timer deliveries, GS1-0.8B selected dispatch and routed
 the quantum to the explicitly requested worker 202 without further input.
@@ -78,6 +85,51 @@ seconds and missed no deadlines. Earliest deadline took 2.955 seconds.
 The CPU scorer therefore matched simulated throughput, **not** wall-clock
 throughput. Candidate eligibility came from the host, including whether
 two workers could compete at all. No Qwen scheduler was run.
+
+### Matched reactive decisions · A40, December 20
+
+One A40, both checkpoints resident, 32 synthetic sequences (44 events)
+in fixed order per arm. The client simulated the environment and sent only
+the current conditioning and alternatives or one goal for restatement.
+Model processes were persistent. Service time excludes the remote command
+and local client; total time includes both. Recorded arms ran sequentially
+in the order below. The source was `c374449`. [Machine-readable comparison
+and archive digest](results/reactive-a40.json) · [service details](GS1_ANALYSIS.md).
+
+| Controller | Passed | Both in pair | Missed / extra effects | Calls | Total s |
+|---|---:|---:|---:|---:|---:|
+| Qwen 14B | 14/32 | 3/16 | 7 / 33 | 160 | 104.04 |
+| GS1 0.8B | 10/32 | 2/16 | 12 / 48 | 157 | 138.96 |
+| GS1 with escalation | 13/32 | 3/16 | 9 / 39 | 209 | 153.70 |
+| Qwen restatement then GS1 | 9/32 | 1/16 | 13 / 42 | 174 | 236.81 |
+
+The original disabled, first and random controls scored 4, 2 and 2 out of
+32 on the same panel. They are archived controls, not GPU inferences.
+GS1 reproduced the same 32 effect sequences as the Boat CPU run. Qwen
+and GS1 shared seven successes, with seven Qwen-only and three GS1-only.
+There were 37 hybrid handoffs in 44 events: 96 GS1 calls and 113 Qwen
+calls. The hybrid gained five cases and lost two relative to GS1. It
+gained one (B13a) and lost two (B02a, B12a) relative to Qwen. This is
+small-panel evidence, not a general ranking. Hybrid menus also offer
+explicit escalation, so this is not a pure model swap.
+
+The only execution failure, hybrid B10b, exhausted eight calls. It counted
+as a failure without retry. The frozen grader sees no final receipt and
+therefore counts one missed effect and no extras for B10b. Its last
+observation nevertheless shows two unwanted partial effects: dispatch
+of 1 instead of 3 to worker 201, then cancellation. The 39 extras in
+the table exclude those two. In a separate post-hoc diagnostic, discarding
+all but the first effect per event would repair eight failed Qwen cases
+and six failed GS1 cases. This is not a valid general policy: some
+objectives require multiple effects. No grade was changed.
+
+Restatement cost 32 text calls (median 2.94 s) plus 142 GS1 choices.
+The model saw only the goal, not the current state or expected effects.
+Restatement could change meaning: B05b lost the failed-worker condition;
+B15a added a timer-reset rule. Some replies listed explicit steps already
+in the original request. The text was retained, not repaired or interpreted
+as a program. This arm tests the actual restatement process, not an ideal
+decomposition into faithful abstract objectives.
 
 ### Reactive decisions · live Mac FP32, simulated Boat events
 
@@ -190,11 +242,11 @@ archived separately and excluded from complete policy comparisons.
 | Recurrent observation, checked direct mutation, independent workers, cold storage | Exercised on the emulated guest; not on physical hardware |
 | Exactly-once acknowledged writes, interrupted work, pure questions | Passed in the tested fault and fixture cases, not a universal proof |
 | Blank-workspace objectives | GS1 supplementary 0/24 (monitor only); primary Qwen not measured |
-| Reactive behavior, state/objective sensitivity | 10/32 in both live-score runs; original sensitivity gate not established |
+| Reactive behavior, state/objective sensitivity | Best A40 arm 14/32; GS1 10/32 on all three devices; original sensitivity gate not established |
 | Scheduler adaptation | Switched on both paired workloads; two missed deadlines versus zero for EDF |
 | Materialization and objective change | Explicit linked editor 2/3, modification 0/2; no autonomous acquisition |
 | No-inference execution and reuse | Both installed graphs correct on 14/14 total held-out inputs each across two suites; correctness-matched crossover undefined |
-| Matched GS1/Qwen latency, hybrid benefit | Matched A40 label choices measured; no behavioral or hybrid comparison on that GPU |
+| Matched GS1/Qwen latency, hybrid benefit | Qwen faster in the tested configuration; neither split beat Qwen on B |
 | Interaction and independent acceptance | Scripted sequence passed; guided live objective failed; no private rating or general zero-false-claims result |
 
 1. **New neural decisions:** selecting a quantum grant and routing it to
@@ -210,10 +262,12 @@ archived separately and excluded from complete policy comparisons.
 6. **GS1 versus Qwen:** on the same A40, GS1 used 3.33 GB at load
    versus 29.54 GB for Qwen, but took 1091 ms versus 66 ms for the
    median short two-option decision. Both got all ten labels right.
-   This is a memory advantage, not a latency or control-accuracy win.
+   On actual B choices, median service was 271 vs 75 ms and GS1 solved
+   four fewer sequences. This is a memory advantage, not a latency or control-accuracy win.
    See the [conditions and cache caveat](GS1_ANALYSIS.md).
-7. **Deliberation split:** implemented as separate channels and optional
-   handoff; no measured advantage yet.
+7. **Deliberation split:** escalation improved on GS1 by three cases
+   but trailed Qwen by one and used 49 more calls. Restatement lost a
+   case relative to GS1. Neither split reduced elapsed time here.
 8. **Acquisition:** two requested model-authored graphs generalized on the
    measured inputs, but no successful transition from repeated incremental
    work to autonomous installation occurred.

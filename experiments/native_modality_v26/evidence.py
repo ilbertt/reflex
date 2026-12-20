@@ -3,6 +3,7 @@ import argparse
 import hashlib
 import json
 import re
+import tarfile
 import tempfile
 from pathlib import Path
 
@@ -13,16 +14,22 @@ from .guest.assets import RELEASE
 
 RESULTS = Path(__file__).parent / "results"
 PILOT_TAG = "native-modality-v26-gpu-pilot-evidence"
+REACTIVE_TAG = "native-modality-v26-evidence"
 
 
 class EvidenceMismatch(ValueError):
     """Release data disagree with the committed evidence."""
 
 
-def collect(directory, offline, *, gpu_pilot=False):
+def collect(directory, offline, *, gpu_pilot=False, reactive=False):
     directory.mkdir(exist_ok=True, parents=True)
     seen = set()
-    if gpu_pilot:
+    if reactive:
+        manifest = RESULTS / "reactive-a40.json"
+        benchmark = json.loads(manifest.read_bytes())
+        release = RELEASE.rsplit("/", 1)[0] + "/" + REACTIVE_TAG
+        entries = [(benchmark["sha256"], "reactive-a40.tgz")]
+    elif gpu_pilot:
         manifest = RESULTS / "gpu-pilot.json"
         pilot = json.loads(manifest.read_bytes())
         if pilot["tag"] != PILOT_TAG or len(pilot["assets"]) != 5:
@@ -55,6 +62,9 @@ def collect(directory, offline, *, gpu_pilot=False):
     if not seen:
         raise ValueError("No evidence")
     receipt = {"assets":len(seen),"manifest_sha256":hashlib.sha256(manifest.read_bytes()).hexdigest()}
+    if reactive:
+        receipt.update(tag=REACTIVE_TAG, fresh_inference=False,
+                       replay=json.loads(replay_reactive(directory/"reactive-a40.tgz", manifest)))
     if gpu_pilot:
         cells = {}
         for model, prefix in (("gs1", "gpu-gs-"), ("qwen", "gpu-q-")):
@@ -68,10 +78,40 @@ def collect(directory, offline, *, gpu_pilot=False):
     return receipt
 
 
+def replay_reactive(archive: Path, manifest: Path) -> str:
+    from .evaluate import MODELS
+    from .panel.cases import b_cases
+    from .reactive_audit import compare
+
+    expected = json.loads(manifest.read_bytes())
+    with tempfile.TemporaryDirectory() as work, tarfile.open(archive, "r:gz") as store:
+        root = Path(work)
+        allowed = {f'{arm}/{case["id"]}.json' for arm in MODELS for case in b_cases()}
+        allowed.add("services.json")
+        for item in store:
+            if item.name not in allowed or not item.isfile() or not 0 < item.size <= 2_000_000:
+                raise EvidenceMismatch("Invalid reactive record")
+            allowed.remove(item.name)
+            data = store.extractfile(item).read()
+            if json.loads(data)["source"] != expected["source"]:
+                raise EvidenceMismatch("Mixed reactive source revisions")
+            target = root/item.name
+            target.parent.mkdir(exist_ok=True)
+            target.write_bytes(data)
+        if allowed:
+            raise EvidenceMismatch("Incomplete reactive archive")
+        report = compare([root/arm for arm in MODELS])
+        if json.loads(report) != expected["comparison"]:
+            raise EvidenceMismatch("Replayed decisions disagree with published metrics")
+        return report
+
+
 if __name__ == "__main__":
     parser = argparse.ArgumentParser()
     parser.add_argument("directory",type=Path)
     parser.add_argument("--offline",action="store_true",help="Verify existing files only")
-    parser.add_argument("--gpu-pilot", action="store_true", help="Verify and regrade the separate A40 pilot only")
+    group = parser.add_mutually_exclusive_group()
+    group.add_argument("--gpu-pilot", action="store_true", help="Verify and regrade the separate A40 pilot only")
+    group.add_argument("--reactive", action="store_true", help="Replay all four A40 event arms only")
     args = parser.parse_args()
-    print(json.dumps(collect(args.directory,args.offline,gpu_pilot=args.gpu_pilot),sort_keys=True))
+    print(json.dumps(collect(args.directory,args.offline,gpu_pilot=args.gpu_pilot,reactive=args.reactive),sort_keys=True))

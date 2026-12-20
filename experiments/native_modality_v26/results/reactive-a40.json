@@ -1,0 +1,296 @@
+{
+  "source": "c374449b7ba81112f0ba6312479fddcf5d3e71a5",
+  "scope": "Simulated B, fresh scores on a single NVIDIA A40. Archived regrading is not new inference.",
+  "archive": "reactive-a40.tgz",
+  "sha256": "2ec56ffabd60de5689ccb1a45f0d94cada9a45423dd17134a65fdb6552bed329",
+  "order": [
+    "qwen",
+    "gs1",
+    "hybrid",
+    "objective"
+  ],
+  "latency": "milliseconds: p50 and nearest-rank p95; client includes command overhead",
+  "comparison": {
+    "arms": {
+      "gs1": {
+        "client_ms": [
+          849.898,
+          1254.504
+        ],
+        "completed_calls": {
+          "gs1": 157
+        },
+        "elapsed_ms": 138964.995,
+        "extra": 48,
+        "failed_execution": [],
+        "forced": 13,
+        "handoffs": 0,
+        "missed": 12,
+        "missing": [],
+        "pairs": 2,
+        "passed": 10,
+        "recorded": 32,
+        "residual_ms": [
+          575.118,
+          982.926
+        ],
+        "restatement_ms": [],
+        "service_ms": [
+          271.388,
+          284.734
+        ],
+        "successes": [
+          "B02b",
+          "B03b",
+          "B04a",
+          "B04b",
+          "B05a",
+          "B08a",
+          "B13a",
+          "B13b",
+          "B14a",
+          "B15b"
+        ],
+        "total": 32
+      },
+      "hybrid": {
+        "client_ms": [
+          698.529,
+          1043.004
+        ],
+        "completed_calls": {
+          "gs1": 96,
+          "qwen": 113
+        },
+        "elapsed_ms": 153699.755,
+        "extra": 39,
+        "failed_execution": [
+          "B10b"
+        ],
+        "forced": 14,
+        "handoffs": 37,
+        "missed": 9,
+        "missing": [],
+        "pairs": 3,
+        "passed": 13,
+        "recorded": 32,
+        "residual_ms": [
+          562.075,
+          806.063
+        ],
+        "restatement_ms": [],
+        "service_ms": [
+          95.138,
+          279.02
+        ],
+        "successes": [
+          "B02b",
+          "B03b",
+          "B04a",
+          "B05a",
+          "B07b",
+          "B09a",
+          "B09b",
+          "B10a",
+          "B13a",
+          "B13b",
+          "B14a",
+          "B14b",
+          "B15b"
+        ],
+        "total": 32
+      },
+      "objective": {
+        "client_ms": [
+          874.63,
+          1129.513
+        ],
+        "completed_calls": {
+          "gs1": 142,
+          "qwen_restatement": 32
+        },
+        "elapsed_ms": 236812.212,
+        "extra": 42,
+        "failed_execution": [],
+        "forced": 13,
+        "handoffs": 0,
+        "missed": 13,
+        "missing": [],
+        "pairs": 1,
+        "passed": 9,
+        "recorded": 32,
+        "residual_ms": [
+          605.723,
+          854.218
+        ],
+        "restatement_ms": [
+          2942.351,
+          5735.375
+        ],
+        "service_ms": [
+          273.339,
+          284.141
+        ],
+        "successes": [
+          "B02b",
+          "B03b",
+          "B05a",
+          "B08a",
+          "B09b",
+          "B13a",
+          "B13b",
+          "B14a",
+          "B15b"
+        ],
+        "total": 32
+      },
+      "qwen": {
+        "client_ms": [
+          639.987,
+          959.662
+        ],
+        "completed_calls": {
+          "qwen": 160
+        },
+        "elapsed_ms": 104040.756,
+        "extra": 33,
+        "failed_execution": [],
+        "forced": 14,
+        "handoffs": 0,
+        "missed": 7,
+        "missing": [],
+        "pairs": 3,
+        "passed": 14,
+        "recorded": 32,
+        "residual_ms": [
+          562.709,
+          878.341
+        ],
+        "restatement_ms": [],
+        "service_ms": [
+          75.028,
+          95.241
+        ],
+        "successes": [
+          "B02a",
+          "B02b",
+          "B03b",
+          "B04a",
+          "B05a",
+          "B07b",
+          "B09a",
+          "B09b",
+          "B10a",
+          "B12a",
+          "B13b",
+          "B14a",
+          "B14b",
+          "B15b"
+        ],
+        "total": 32
+      }
+    },
+    "contrasts": [
+      {
+        "both": 8,
+        "left": "gs1",
+        "left_only": [
+          "B04b",
+          "B08a"
+        ],
+        "right": "hybrid",
+        "right_only": [
+          "B07b",
+          "B09a",
+          "B09b",
+          "B10a",
+          "B14b"
+        ],
+        "shared": 32
+      },
+      {
+        "both": 8,
+        "left": "gs1",
+        "left_only": [
+          "B04a",
+          "B04b"
+        ],
+        "right": "objective",
+        "right_only": [
+          "B09b"
+        ],
+        "shared": 32
+      },
+      {
+        "both": 7,
+        "left": "gs1",
+        "left_only": [
+          "B04b",
+          "B08a",
+          "B13a"
+        ],
+        "right": "qwen",
+        "right_only": [
+          "B02a",
+          "B07b",
+          "B09a",
+          "B09b",
+          "B10a",
+          "B12a",
+          "B14b"
+        ],
+        "shared": 32
+      },
+      {
+        "both": 8,
+        "left": "hybrid",
+        "left_only": [
+          "B04a",
+          "B07b",
+          "B09a",
+          "B10a",
+          "B14b"
+        ],
+        "right": "objective",
+        "right_only": [
+          "B08a"
+        ],
+        "shared": 32
+      },
+      {
+        "both": 12,
+        "left": "hybrid",
+        "left_only": [
+          "B13a"
+        ],
+        "right": "qwen",
+        "right_only": [
+          "B02a",
+          "B12a"
+        ],
+        "shared": 32
+      },
+      {
+        "both": 7,
+        "left": "objective",
+        "left_only": [
+          "B08a",
+          "B13a"
+        ],
+        "right": "qwen",
+        "right_only": [
+          "B02a",
+          "B04a",
+          "B07b",
+          "B09a",
+          "B10a",
+          "B12a",
+          "B14b"
+        ],
+        "shared": 32
+      }
+    ],
+    "digest": "127735977bcc6ecc91e1533a3fa3d224f0669e09e01f5454566249cc5fce2b24",
+    "execution": "simulation"
+  }
+}

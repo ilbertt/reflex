@@ -9,7 +9,8 @@ from pathlib import Path
 from typing import Final, TypedDict
 
 from .decision import EndOfBudget
-from .evaluate import MODELS, reactive
+from .benchmark import quantile
+from .evaluate import MODELS, grade_records, reactive
 from .panel.cases import b_cases
 from .panel.check import verify
 from .panel.judge import grade_events
@@ -147,12 +148,25 @@ def compare(paths: list[Path]) -> str:
                 failures.append(key)
             elif grade_events(case, row["observed"]):
                 hits.add(key)
+        grade = grade_records("B", path)
+        if (set(grade["successes"]) != hits or grade["completed_calls"] != sum(calls.values())
+                or grade["digest"] != digest or grade["covered"] != len(rows)):
+            raise InvalidTrace("Replay and original grading disagree")
+        decisions = [s for key in sorted(rows) for s in rows[key]["trace"] if s["kind"] == "decision"]
+        service = [s["service_ms"] for s in decisions if s["service_ms"] is not None]
+        elapsed = [s["elapsed_ms"] for s in decisions]
+        overhead = [s["elapsed_ms"]-s["service_ms"] for s in decisions if s["service_ms"] is not None]
+        restatement = [s["elapsed_ms"] for key in sorted(rows) for s in rows[key]["trace"]
+                       if s["kind"] == "objective"]
         coverage[arm] = set(rows)
         arms[arm] = dict(total=len(ids), recorded=len(rows), missing=sorted(ids-rows.keys()),
                          failed_execution=failures, passed=len(hits), successes=sorted(hits),
-                         completed_calls=calls, elapsed_ms=sum(r["ms"] for r in rows.values()),
-                         pairs=sum(a["id"] in hits and b["id"] in hits
-                                   for a, b in zip(suite[::2], suite[1::2], strict=True)))
+                         completed_calls=calls, elapsed_ms=round(grade["elapsed_ms"], 3),
+                         pairs=grade["pairs"], missed=grade["missed_effects"],
+                         extra=grade["unnecessary_effects"], forced=sum(len(s["labels"]) == 1 for s in decisions),
+                         handoffs=sum(s["escalation"] for s in decisions),
+                         service_ms=percentiles(service), client_ms=percentiles(elapsed),
+                         residual_ms=percentiles(overhead), restatement_ms=percentiles(restatement))
     contrasts = []
     for a, b in combinations(sorted(arms), 2):
         common = coverage[a] & coverage[b]
@@ -161,6 +175,10 @@ def compare(paths: list[Path]) -> str:
                               left_only=sorted(left-right), right_only=sorted(right-left)))
     return json.dumps(dict(digest=digest, execution="simulation", arms=arms, contrasts=contrasts),
                       allow_nan=False, sort_keys=True)
+
+
+def percentiles(values: list[float]) -> list[float]:
+    return [round(quantile(values, q), 3) for q in (.5, .95)] if values else []
 
 
 if __name__ == "__main__":

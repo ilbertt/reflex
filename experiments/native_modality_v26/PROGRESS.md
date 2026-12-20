@@ -176,3 +176,14 @@ counted one primary and one fallback call over a 32-case panel. Swapping
 route, provider ID convention, observed effect or probability was rejected.
 New B traces add raw score vectors; old archives have no route evidence.
 Neither replay nor fixtures count as a new model result.
+
+December 20: separately authorized **reactive-only** A40 run on source
+`c374449b7ba81112f0ba6312479fddcf5d3e71a5`. One machine with a 100-minute
+automatic stop, no public listeners, two resident services. The synthetic
+controller and independent oracle remained on the orchestration side.
+Recorded 128 attempts including hybrid B10b's budget failure. Verified all
+129 archive members including the services receipt before terminating the
+pod after about twelve minutes. No v26 GPU remained in inventory. No
+guest A, C or D trial used that authorization. See `results/reactive-a40.json`.
+Later replay exposes existing grading results and timing summaries; it
+does not change the policies, prompts or original scores.

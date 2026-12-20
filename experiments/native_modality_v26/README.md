@@ -50,11 +50,13 @@ film receipts without model weights. Use two new directories:
 bash experiments/native_modality_v26/verify_evidence.sh /tmp/assets26 /tmp/check-assets26
 ```
 
-`REFLEX_ARCHIVED_ONLY=1` accepts a directory populated with both the CPU
-and GPU pilot manifests' files instead of downloading them again.
+`REFLEX_ARCHIVED_ONLY=1` accepts a directory populated with the CPU,
+GPU pilot and reactive manifests' files instead of downloading them again.
 `gpu-pilot.log` records verification of the two numerical traces and
 three retained logs, plus regrading the eight GS1 and twelve Qwen cells.
-This does not rerun inference. Image reconstruction also needs the public
+`reactive.log` records a replay of the four A40 event arms from the
+archived score vectors. Neither command reruns inference. Image
+reconstruction also needs the public
 v11 base. The final clean-clone receipt is separate from the source
 manifest so it can identify the exact commit it verifies.
 
@@ -74,6 +76,8 @@ python3 -m "$p.guest.materialize_check" "$elf" /tmp/d-check
 python3 -m "$p.evidence" /tmp/evidence
 # Separate GPU pilot: fetch the five listed files and regrade the traces.
 python3 -m "$p.evidence" /tmp/evidence --gpu-pilot
+# Reactive experiment: fetch and reconstruct per-event decisions and compare grades.
+python3 -m "$p.evidence" /tmp/evidence --reactive
 # Archived comparisons only, from the directory of verified evidence assets:
 python3 -m "$p.scorecard" /tmp/evidence
 python3 -m "$p.paired" /tmp/evidence

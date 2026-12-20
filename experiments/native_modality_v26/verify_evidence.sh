@@ -18,6 +18,7 @@ else
 fi
 python3 -m "$p.evidence" "$assets" "${flags[@]}"
 python3 -m "$p.evidence" "$assets" --gpu-pilot "${flags[@]}" | tee "$out/gpu-pilot.log"
+python3 -m "$p.evidence" "$assets" --reactive "${flags[@]}" | tee "$out/reactive.log"
 python3 -m "$p.scorecard" "$assets" | tee "$out/scorecard.json"
 python3 -m "$p.guest.assets" restore "$assets"
 elf="$assets/reflex-v26.elf"

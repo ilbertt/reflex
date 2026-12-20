@@ -153,3 +153,30 @@ python3 -m experiments.native_modality_v26.bench_report gpu-gs-6115ad46c429.json
 
 The partial flag does not impute failed cells or pretend that memory
 sampled at load was the maximum throughout execution.
+
+## Reactive decisions · 20 December 2026
+
+The two pinned checkpoints fit concurrently on a single A40. A joint
+snapshot showed 32,100 MiB used (not a peak); Qwen and GS1 loaded in
+12.73 and 8.71 seconds respectively. The numerical head used its PyTorch
+fallback, and Qwen's prefix check passed. The Qwen runtime also warned
+that sliding-window attention was not implemented for SDPA. Use the
+recorded runtime, not this observation, to qualify another configuration.
+
+For these simulated events Qwen completed 160 decisions, with nonzero
+prefix reuse on every call. GS1 completed 157 in reference mode with
+zero prefix hits. Service median/p95 was 75/95 ms for Qwen versus
+271/285 ms for GS1. End-to-end it was 640/960 ms versus 850/1,255 ms.
+This includes an official remote command per decision and a short-lived
+loopback client, **not** a persistent WAN socket. The model processes
+stayed loaded. The median differences between paired client and service
+times were 563 and 575 ms, respectively. Do not equate this overhead
+with network propagation or extrapolate from the earlier label pilot:
+the prompts, cache state, CPU thread limits and launch method differ.
+
+No expected effects, partner cases or upcoming event lists were sent to
+the services. The orchestrator supplied the current conditioning and menu
+to `Scorer.choose`, or a single objective to `Conversation.answer`. Only
+the latter returns inert text. All scored effects came from `reactive`
+in `evaluate.py` at `c374449`; the orchestrator wrote each case on return.
+The [frozen judge](panel/judge.py) grades the whole sequence by event.

@@ -13,6 +13,14 @@ before interpreting the [results](experiments/native_modality_v26/REPORT.md).
 The earlier implementation plans are superseded; preserve the protected v25
 checkout and do not migrate personal disks automatically.
 
+The matched A40 comparison found 14/32 for Qwen, 13/32 for escalation,
+10/32 for GS1, and 9/32 after restatement. Keep Qwen as the behavioral
+reference. Investigate when to stop after a successful effect without
+removing legitimate multi-effect choices. Preserve original objectives
+alongside restatements to detect changed conditions. The next guest
+questions remain Qwen on blank disks, scheduling and autonomous acquisition;
+the reactive comparison does not answer them.
+
 ## Carried forward
 
 The [Personal report](experiments/native_modality_v25/REPORT.md) separates guest reliability from neural competence and personal usefulness. Installed functions, persistence and event edits now work in a bounded environment. A high score on seeded exercises does not establish that the computer chooses an appropriate strategy from an unfamiliar intention.

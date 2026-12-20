@@ -192,7 +192,7 @@ def run(args):
         print(case["id"],record.get("error","recorded"),flush=True)
 
 
-def summarize(panel, path):
+def grade_records(panel, path):
     from .panel.cases import a_cases, b_cases
     from .panel.judge import grade, grade_events, _step, _RULES
     from .panel.check import verify
@@ -240,7 +240,11 @@ def summarize(panel, path):
                                 for a,b in zip(cases[::2],cases[1::2],strict=True)))
     else:
         result["first"] = first
-    print(json.dumps(result,sort_keys=True))
+    return result
+
+
+def summarize(panel, path):
+    print(json.dumps(grade_records(panel, path), sort_keys=True))
 
 
 def main():
