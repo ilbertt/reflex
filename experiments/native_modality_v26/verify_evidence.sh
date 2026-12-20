@@ -11,11 +11,13 @@ out=${2:?new absolute replay directory}
 [[ "$assets" == /* && "$out" == /* && ! -e "$out" && "$out" != "$PWD/"* ]]
 mkdir -p "$out"
 if [[ ${REFLEX_ARCHIVED_ONLY:-0} == 1 ]]; then
-  python3 -m "$p.evidence" "$assets" --offline
+  flags=(--offline)
 else
   [[ ! -e "$assets" ]]
-  python3 -m "$p.evidence" "$assets"
+  flags=()
 fi
+python3 -m "$p.evidence" "$assets" "${flags[@]}"
+python3 -m "$p.evidence" "$assets" --gpu-pilot "${flags[@]}" | tee "$out/gpu-pilot.log"
 python3 -m "$p.scorecard" "$assets" | tee "$out/scorecard.json"
 python3 -m "$p.guest.assets" restore "$assets"
 elf="$assets/reflex-v26.elf"
