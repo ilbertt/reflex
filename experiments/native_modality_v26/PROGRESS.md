@@ -165,10 +165,7 @@ machine has been provisioned and no new result is implied. `behavior.sh`
 stages separate attempts in the guest host's home, with per-run digests.
 Use `--plan` to check the routing before any paid resource is started.
 
-December 20: resumed from `738d96e`. The Dec 18 A40 pilot is archived
-under `native-modality-v26-gpu-pilot-evidence`; its charge has posted.
-Both inventories showed no active machines at resumption. The Boat trial
-does not include the network controls previously requested. No new
-machine has been provisioned and no new result is implied. `behavior.sh`
-stages separate attempts in the guest host's home, with per-run digests.
-Use `--plan` to check the routing before any paid resource is started.
+Runner checks at `5bdc1f7`: ShellCheck, Bash syntax, all seven dry-run
+routes and six invalid inputs passed. A standalone archive-hook check
+preserved exit statuses 0 and 124 and verified both outer and inner
+checksums on disposable files. This is not a live service or guest run.
