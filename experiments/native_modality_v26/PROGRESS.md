@@ -169,3 +169,10 @@ Runner checks at `5bdc1f7`: ShellCheck, Bash syntax, all seven dry-run
 routes and six invalid inputs passed. A standalone archive-hook check
 preserved exit statuses 0 and 124 and verified both outer and inner
 checksums on disposable files. This is not a live service or guest run.
+
+December 20: `reactive_audit` replayed all 32 archived Boat B sequences
+from their probabilities with no model or guest. A one-case fixture
+counted one primary and one fallback call over a 32-case panel. Swapping
+route, provider ID convention, observed effect or probability was rejected.
+New B traces add raw score vectors; old archives have no route evidence.
+Neither replay nor fixtures count as a new model result.

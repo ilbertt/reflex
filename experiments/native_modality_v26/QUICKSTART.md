@@ -97,6 +97,23 @@ Copy each `.tgz` and `.sha256` off-host immediately. Check `sha256sum -c`
 on the archive and the extracted `SHA256SUMS` before cleanup. Retain the
 original on failure. Review the log for privacy before publication.
 
+After extracting each new B archive into its own directory, compare
+the recorded decisions without contacting a model:
+
+```bash
+python3 -m experiments.native_modality_v26.reactive_audit \
+  qwen/records gs1/records objective/records hybrid/records
+```
+
+Provide one directory per available arm. The audit reconstructs completed
+trajectories from numerical scores, including the switch to the second
+provider. GS1 sends positional IDs and Qwen sends letter-token IDs. These
+conventions can detect a swapped route but cannot attest model weights.
+Keep the load receipts separately. Execution failures remain failures and
+missing IDs are explicit. Contrasts only compare shared IDs. A restatement
+is a recorded input, not a verified paraphrase: review it separately for
+added strategy. This command never certifies fresh inference or guest work.
+
 ## No-GPU engineering walkthrough
 
 Two terminals, same fresh `REFLEX_LIVE_KEY` in each. The fixture has one

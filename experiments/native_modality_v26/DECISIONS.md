@@ -68,3 +68,16 @@ approval on a fresh synthetic disk even if wrong. No retries or scripted
 correction. Record the disconnected test only if a compatible numeric
 field exists. Do not mix with A–D or claim autonomous acquisition, natural
 discussion or a human rating. Record technical failures separately.
+
+### December 20 · before the matched B runs
+
+Prioritize the user-selected reactive comparison on the original 32
+sequences. No new model result was inspected for this amendment. Record
+the primary/fallback route, provider IDs, scores, event ordinal and
+restatement time for auditing, not conditioning. The eight-call budget,
+menus, threshold, simulation, case order and oracle are unchanged.
+Replay complete numerical trajectories before trusting the paired
+comparison. Do not infer the original checkpoint from a route name.
+An interrupted run reports its coverage and lower bound over 32, not
+accuracy on the surviving subset. Preserve separate attempt directories.
+This does not replace the guest experiments or allow an additional rental.

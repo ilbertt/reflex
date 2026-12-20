@@ -1,8 +1,14 @@
+import json
+import tempfile
 import threading
 import unittest
+from pathlib import Path
 
 from .decision import Choice, Decision, EndOfBudget
+from .evaluate import reactive
 from .events import Event, Inbox, Wake, choose_reaction
+from .panel.cases import b_cases
+from .reactive_audit import Condition, InvalidTrace, compare, reconstruct
 
 
 class FixtureScores:
@@ -60,3 +66,41 @@ class EventTests(unittest.TestCase):
         with self.assertRaises(InterruptedError):
             d.score("", "operand", [Choice(0, "zero"), Choice(1, "one")])
         self.assertEqual(d.trace, [])
+
+
+class EventAuditTests(unittest.TestCase):
+    def setUp(self) -> None:
+        # A tie at the native head must hand off before the wait is executed.
+        class Tie:
+            def choose(self, messages, choices, cancelled):
+                return {"scores": [0] * len(choices), "ids": list(range(len(choices)))}
+
+        class Wait:
+            def choose(self, messages, choices, cancelled):
+                return {"scores": [8] + [0] * (len(choices)-1),
+                        "ids": list(range(32, 32+len(choices)))}
+
+        self.case = next(case for case in b_cases() if case["id"] == "B02b")
+        trace = []
+        effects = reactive(self.case["public"], Tie(), Wait(), Condition("hybrid"), trace)
+        self.row = dict(id=self.case["id"], arm="hybrid", variant="normal", execution="simulation",
+                        trace=trace, observed=effects, ms=1)
+
+    def test_partial_run_keeps_full_denominator_and_both_routes(self) -> None:
+        with tempfile.TemporaryDirectory() as root:
+            (Path(root)/"B02b.json").write_text(json.dumps(self.row))
+            summary = json.loads(compare([Path(root)]))["arms"]["hybrid"]
+        self.assertEqual((summary["passed"], summary["recorded"], summary["total"]), (1, 1, 32))
+        self.assertEqual(summary["completed_calls"], {"gs1": 1, "qwen": 1})
+        self.assertEqual(summary["pairs"], 0)
+
+    def test_correct_inactivity_cannot_replace_selected_wait(self) -> None:
+        self.row["observed"] = [[]]
+        with self.assertRaises(InvalidTrace):
+            reconstruct(self.case, self.row)
+
+    def test_wrong_provider_ids_rejected_even_when_outcome_matches(self) -> None:
+        last = self.row["trace"][-1]
+        last["provider_ids"] = list(range(len(last["labels"])))
+        with self.assertRaises(InvalidTrace):
+            reconstruct(self.case, self.row)

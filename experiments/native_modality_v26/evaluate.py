@@ -9,12 +9,9 @@ import threading
 import time
 from pathlib import Path
 
-from .controller import Cycle
 from .decision import Decision
 from .events import ABSTAIN, WAIT, NAMES, choose_reaction
 from .service import Scorer, Conversation
-from .transaction import Ticket
-from .wire import Machine
 
 CONTROLS = ("disabled", "first", "random")
 MODELS = ("qwen", "gs1", "objective", "hybrid")
@@ -63,16 +60,20 @@ def reactive(public, provider, secondary, args, trace):
     inverse = {v: k for k, v in aliases.items()}
     if args.arm == "objective":
         original = objective
+        begin = time.perf_counter()
         objective = secondary.answer("objective", [objective], threading.Event())
-        trace.append({"kind": "objective", "from": original, "to": objective})
-    for event in public["events"]:
+        trace.append({"kind": "objective", "from": original, "to": objective,
+                      "elapsed_ms": (time.perf_counter()-begin)*1000})
+    for event_index, event in enumerate(public["events"]):
         effects = []
         observed.append(effects)
         if args.arm == "disabled":
             continue
         policy = scored(provider, args, trace, secondary, 8)
+        policy.record_vectors = True
         for _ in range(3):
-            trace.append({"kind": "observation", "state": copy.deepcopy(state), "event": event})
+            trace.append({"kind": "observation", "state": copy.deepcopy(state), "event": event,
+                          "event_index": event_index})
             action = choose_reaction(policy, objective, state, event, args.variant == "mask", simulated=True)
             if action.op == ABSTAIN:
                 break
@@ -112,6 +113,10 @@ def readback(state, answers):
 
 
 def blank(public, provider, secondary, args, trace, path):
+    from .controller import Cycle
+    from .transaction import Ticket
+    from .wire import Machine
+
     history, answers = [], []
     clarified = False
     with Machine(args.image, path) as guest:

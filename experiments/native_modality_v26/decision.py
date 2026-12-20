@@ -33,6 +33,7 @@ class Decision:
     trace: list[dict] = field(default_factory=list)
     started: float = field(default_factory=time.monotonic)
     escalated: bool = False
+    record_vectors: bool = False
 
     def check(self) -> None:
         if self.cancel.is_set():
@@ -83,6 +84,9 @@ class Decision:
                 "reused": reply.get("reused"), "escalation": retry,
                 "reconnected": reply.get("reconnected", False),
             })
+            if self.record_vectors:
+                self.trace[-1].update(route="fallback" if self.escalated else "primary",
+                                      scores=list(scores), provider_ids=reply.get("ids"))
             if not retry:
                 return selected
             self.escalated = True

@@ -5,10 +5,12 @@ import time
 from collections import deque
 from dataclasses import dataclass, field
 from enum import IntFlag
+from typing import TYPE_CHECKING
 
 from .decision import Choice, Decision
-from .transaction import Superseded
-from .wire import Machine
+
+if TYPE_CHECKING:
+    from .wire import Machine
 
 
 class Wake(IntFlag):
@@ -113,8 +115,10 @@ def choose_reaction(policy: Decision, objective: str, state: dict, event: dict,
     return Reaction(op, handle, selected_value() if simulated and op == 33 else None)
 
 
-def react(machine: Machine, policy: Decision, objective_id: int, event: Event,
+def react(machine: "Machine", policy: Decision, objective_id: int, event: Event,
           capacity: int, activity: str, *, temporary: dict | None = None) -> Reaction:
+    from .transaction import Superseded
+
     with machine.lock:
         initial = machine.state()
         if initial["tx"]:
