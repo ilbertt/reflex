@@ -50,7 +50,8 @@ Require an independent provider-side lease, start with the pilot only,
 collect logs and metrics, verify hashes, then terminate the owned pod and
 check inventory and billing. Never leave a GPU up awaiting a user. The
 GS1 runtime and Qwen use separate environments. Model loading, memory
-headroom and wall time remain empirical questions until a live pilot.
+headroom and wall time for joint service remain unverified. The
+[A40 label pilot](GS1_ANALYSIS.md) loaded one model at a time.
 
 On the Mac, after forwarding the corresponding ports over the authenticated
 tunnel and setting the same secret:
@@ -67,6 +68,34 @@ keeps the guest running. Append a compatible row under Saved information
 to exercise installed behavior; **Undo** restores the preceding generation.
 For local speech, pass `--voice-model PATH` and use an interpreter with
 Vosk installed. Dictation puts text into the editor; review before sending.
+
+## Behavioral comparisons on a separately authorized Boat guest host
+
+Use the clean public checkout, restored guest ELF and authenticated
+private forwards described above. No panel or oracle goes to the scorer.
+Do not run a scored arm until its service identity and readiness have
+been verified independently. The host runner records port routing, not
+proof of which checkpoint the other end loaded.
+
+```bash
+export REFLEX_ELF=/home/user/guest/reflex-v26.elf
+runner=experiments/native_modality_v26/behavior.sh
+bash "$runner" B qwen first 420 --plan
+# Only with a live authorized service and REFLEX_LIVE_KEY set:
+bash "$runner" B qwen first 420 --run
+```
+
+Default is plan-only. `A`, `C` and `D` accept `qwen`; `B` accepts `qwen`,
+`gs1`, `objective` and `hybrid`. The last two require both providers.
+GS1 defaults to 8261 and Qwen to 8263 (discussion on 8264). Override
+with `REFLEX_GS1_PORT` and `REFLEX_QWEN_PORT` on the guest host.
+Each invocation creates a distinct `$HOME/reflex-v26-evidence/PANEL-ARM-ATTEMPT`
+directory, never `/tmp`. A process timeout packages available JSON records,
+exit status, provenance and run log; a host shutdown can interrupt packaging.
+Do not count missing cases as successes or rerun under the same name.
+Copy each `.tgz` and `.sha256` off-host immediately. Check `sha256sum -c`
+on the archive and the extracted `SHA256SUMS` before cleanup. Retain the
+original on failure. Review the log for privacy before publication.
 
 ## No-GPU engineering walkthrough
 
@@ -91,7 +120,7 @@ Keep the laptop as a client. For a Boat CPU lab only, use the native
 GS1 revision from `GS1_ANALYSIS.md` installed under `/tmp/native` (Python
 3.11, CPU torch 2.9.1 and torchvision 0.24.1), the verified 0.8B data-only
 snapshot in `/tmp/gs` and the restored `/tmp/reflex-v26.elf`. No GPU
-provisioning. Run `bash experiments/native_modality_v26/boat_cpu.sh /tmp/run C`
+provisioning. Run `bash experiments/native_modality_v26/boat_cpu.sh "$HOME/run" C`
 to score C. Use `A` in separate bounded slices until 24 cases, `B` for an
 independent CPU repeat, `D` for acquisition, and `live` for a guest probe.
 Every invocation loads the weights on Boat, starts a loopback-only numerical
