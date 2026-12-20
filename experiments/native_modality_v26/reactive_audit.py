@@ -8,6 +8,7 @@ from itertools import combinations
 from pathlib import Path
 from typing import Final, TypedDict
 
+from .decision import EndOfBudget
 from .evaluate import MODELS, reactive
 from .panel.cases import b_cases
 from .panel.check import verify
@@ -16,6 +17,10 @@ from .panel.judge import grade_events
 
 class InvalidTrace(ValueError):
     """A stored observation or transition cannot be explained by its scores."""
+
+
+class MissingReply(InvalidTrace):
+    """Replay reached a request for which the attempt recorded no scores."""
 
 
 class Reply(TypedDict):
@@ -37,7 +42,7 @@ class Recorded:
 
     def choose(self, messages, choices, cancelled) -> Reply:
         if not self.scores:
-            raise InvalidTrace("Missing decision")
+            raise MissingReply("Missing decision")
         return self.scores.pop()
 
     def answer(self, mode, turns, cancelled) -> str:
@@ -58,9 +63,11 @@ def reconstruct(case, row, *, archived_gs1: bool = False) -> None:
             or row["execution"] != "simulation" or archived_gs1 and arm != "gs1"):
         raise InvalidTrace("Unexpected case or condition")
     trace = row["trace"]
-    if "error" in row:
-        if "observed" in row:
-            raise InvalidTrace("Failed case also claims effects")
+    failed = "error" in row
+    if failed and "observed" in row:
+        raise InvalidTrace("Failed case also claims effects")
+    if failed and not trace:
+        # A failed objective request may have produced no replies at all.
         return
     scores = []
     for step in trace:
@@ -83,8 +90,15 @@ def reconstruct(case, row, *, archived_gs1: bool = False) -> None:
     restatement = trace[0]["to"] if arm == "objective" and trace else ""
     recorded = Recorded(scores[::-1], restatement)
     replay = []
-    effects = reactive(case["public"], recorded, recorded, Condition(arm), replay)
-    if recorded.scores or len(replay) != len(trace) or effects != row["observed"]:
+    try:
+        effects = reactive(case["public"], recorded, recorded, Condition(arm), replay)
+    except (MissingReply, EndOfBudget) as stop:
+        if not failed or (isinstance(stop, EndOfBudget) and row["error"] != "EndOfBudget"):
+            raise InvalidTrace("Unexplained interruption") from stop
+    else:
+        if failed or effects != row["observed"]:
+            raise InvalidTrace("Unexpected completion or effects")
+    if recorded.scores or len(replay) != len(trace):
         raise InvalidTrace("Score count or effects disagree")
     for actual, expected in zip(trace, replay, strict=True):
         if actual["kind"] != expected["kind"]:

@@ -104,3 +104,18 @@ class EventAuditTests(unittest.TestCase):
         last["provider_ids"] = list(range(len(last["labels"])))
         with self.assertRaises(InvalidTrace):
             reconstruct(self.case, self.row)
+
+    def test_interrupted_handoff_counts_only_verified_primary_call(self) -> None:
+        del self.row["observed"]
+        self.row["error"] = "ConnectionError"
+        self.row["trace"].pop()
+        with tempfile.TemporaryDirectory() as root:
+            path = Path(root)/"B02b.json"
+            path.write_text(json.dumps(self.row))
+            summary = json.loads(compare([Path(root)]))["arms"]["hybrid"]
+            self.assertEqual(summary["failed_execution"], ["B02b"])
+            self.assertEqual(summary["completed_calls"], {"gs1": 1})
+            self.row["trace"][-1]["route"] = "fallback"
+            path.write_text(json.dumps(self.row))
+            with self.assertRaises(InvalidTrace):
+                compare([Path(root)])
