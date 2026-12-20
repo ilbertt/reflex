@@ -235,6 +235,16 @@ acceptance or GPU runs. The separate Boat CPU model pilot used the same
 native checkpoint as the Mac. The interrupted Mac scheduling attempt is
 archived separately and excluded from complete policy comparisons.
 
+The public CPU release at `ad23ab1` also had its 39 assets verified and
+regraded in a fresh anonymous Boat checkout. The guest build inputs
+(`guest/build.py`, `guest/system.sh`, `guest/actions26.inc`, `guest/state26.h`
+and the predecessor experiment sources) did not change from `9b26842`
+through the A40 comparison. The ELF and UEFI digests in that rebuild
+receipt match `results/images.json`. This does **not** extend the earlier
+Boat checks to later changes in the host, controller or evaluator. No
+fresh Boat clone of the final tag is claimed. The reactive archive was
+replayed separately from recorded scores, not regenerated on a second GPU.
+
 ## Research questions
 
 | Acceptance gate | Evidence to date |

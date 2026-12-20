@@ -56,9 +56,10 @@ GPU pilot and reactive manifests' files instead of downloading them again.
 three retained logs, plus regrading the eight GS1 and twelve Qwen cells.
 `reactive.log` records a replay of the four A40 event arms from the
 archived score vectors. Neither command reruns inference. Image
-reconstruction also needs the public
-v11 base. The final clean-clone receipt is separate from the source
-manifest so it can identify the exact commit it verifies.
+reconstruction also needs the public v11 base. The attached Boat receipts
+identify the earlier source revisions they verify. They are **not** a
+clean-clone receipt for the latest host code. See [the verification
+scope](REPORT.md#reproduction-scope).
 
 ## Evaluation
 

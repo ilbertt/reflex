@@ -1,5 +1,12 @@
 # Reflex milestone archive
 
+[v26 The Neural Control Unit](https://github.com/ilbertt/reflex/releases/tag/native-modality-v26-evidence)
+adds the matched A40 comparison and [replayable reactive scorecard](../experiments/native_modality_v26/results/reactive-a40.json).
+Qwen alone passed 14/32, escalation 13/32, GS1 10/32, and restatement
+9/32. The 24/32 gate was missed. See [the report](../experiments/native_modality_v26/REPORT.md)
+for the distinction between simulated effects, verified guest execution,
+and the exact earlier commits rebuilt or regraded on Boat.
+
 [v26 same-GPU pilot](https://github.com/ilbertt/reflex/releases/tag/native-modality-v26-gpu-pilot-evidence)
 preserves the A40 label-choice measurements, first GS1 loader failure and
 partial retry. [Metrics and trace digests](../experiments/native_modality_v26/results/gpu-pilot.json).
